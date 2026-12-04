@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="277" viewBox="0 0 720 277" role="img"><title>Equal volumes with different densities move a center of mass</title>
+<text x="24" y="30" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">SAME GEOMETRY</text>
+<text x="46" y="74" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="normal" text-anchor="start">Equal mass</text>
+<rect x="190" y="52" width="62" height="43" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="522" y="52" width="62" height="43" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M221 111L553 111" stroke="#536773" stroke-width="1.7"/>
+<circle cx="387" cy="111" r="6" fill="#126365" stroke="#126365" stroke-width="2"/>
+<text x="387" y="139" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">x = 30 mm</text>
+<text x="46" y="194" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="normal" text-anchor="start">Right mass × 3</text>
+<rect x="190" y="172" width="62" height="43" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="522" y="172" width="62" height="43" fill="#f8e9d5" stroke="#945421" stroke-width="2"/>
+<text x="553" y="199" fill="#945421" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">3m</text>
+<text x="221" y="199" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">m</text>
+<path d="M221 231L553 231" stroke="#536773" stroke-width="1.7"/>
+<circle cx="470" cy="231" r="6" fill="#126365" stroke="#126365" stroke-width="2"/>
+<text x="470" y="257" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">x = 40 mm</text>
+<text x="221" y="257" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">x = 10 mm</text>
+<text x="580" y="257" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">x = 50 mm</text>
+</svg>

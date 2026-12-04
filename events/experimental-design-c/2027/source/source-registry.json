@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "id": "E01",
+      "title": "2027 Division C Experimental Design rules",
+      "author": "Science Olympiad",
+      "locator": "C33–C34, §§1–4 and checklist",
+      "url": "https://www.soinc.org/rules-2027"
+    },
+    {
+      "id": "E02",
+      "title": "2027 Division C Student Report Form",
+      "author": "Science Olympiad",
+      "locator": "Posted October 20, 2026, Parts I and II",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/2027%20Div%20C%20Experimental%20Design%20Report%20Packet.pdf"
+    },
+    {
+      "id": "E03",
+      "title": "2027 Division C Experimental Design checklist",
+      "author": "Science Olympiad",
+      "locator": "C34, posted October 20, 2026",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/2027_Experimental_Design_Checklist_Div_B.pdf",
+      "note": "The filename ends in Div_B. The document heading and folio identify Division C."
+    },
+    {
+      "id": "E04",
+      "title": "Official national score sheets and current forms",
+      "author": "Science Olympiad",
+      "locator": "Experimental Design, Division C",
+      "url": "https://www.soinc.org/scoresheets"
+    },
+    {
+      "id": "E06",
+      "title": "National clarification export",
+      "author": "Science Olympiad",
+      "locator": "Complete Experimental Design C section checked November 30, 2026",
+      "url": "https://www.soinc.org/book/export/html/222"
+    },
+    {
+      "id": "E-2026",
+      "title": "2026 Division C Experimental Design rules",
+      "author": "Science Olympiad",
+      "locator": "C35, §§2–4",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf"
+    },
+    {
+      "id": "EDC-BEAM",
+      "title": "Mechanics and Materials I. Beam deflections",
+      "author": "MIT OpenCourseWare",
+      "locator": "Lecture 23, cantilever with tip load",
+      "url": "https://ocw.mit.edu/courses/2-001-mechanics-and-materials-i-fall-2006/e5a0d036c217b7c10b335ab17b56dcad_lec21.pdf"
+    },
+    {
+      "id": "EDC-BLOCK",
+      "title": "Randomized block designs",
+      "author": "NIST/SEMATECH",
+      "locator": "Section 5.3.3.2",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm"
+    },
+    {
+      "id": "EDC-SI",
+      "title": "Guide for the use of the International System of Units",
+      "author": "NIST",
+      "locator": "Appendix B.7.1, rounding",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+    },
+    {
+      "id": "EDC-SCORING",
+      "title": "Historical Division C scoring explanation",
+      "author": "Science Olympiad",
+      "locator": "July 2023, sections C and D",
+      "url": "https://drive.google.com/file/d/1DUTjK_NUCpP5ixhfqn6ki-YZunZdtwSe/view",
+      "note": "Useful descriptions of controls, constants and standard of comparison. The 2027 checklist governs points."
+    }
+  ]
+}

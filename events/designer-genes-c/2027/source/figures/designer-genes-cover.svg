@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1056" viewBox="0 0 816 1056">
+<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#242840"/><stop offset="1" stop-color="#4c405e"/></linearGradient></defs>
+<rect x="0" y="0" width="816" height="1056" fill="url(#paper)" stroke="none" rx="0"/>
+<path d="M64 354H752" fill="none" stroke="#e6ece6" stroke-width="1" stroke-opacity=".27"/>
+<path d="M64 434H752" fill="none" stroke="#e6ece6" stroke-width="1" stroke-opacity=".27"/>
+<path d="M64 514H752" fill="none" stroke="#e6ece6" stroke-width="1" stroke-opacity=".27"/>
+<path d="M64 594H752" fill="none" stroke="#e6ece6" stroke-width="1" stroke-opacity=".27"/>
+<path d="M64 674H752" fill="none" stroke="#e6ece6" stroke-width="1" stroke-opacity=".27"/>
+<path d="M64 754H752" fill="none" stroke="#e6ece6" stroke-width="1" stroke-opacity=".27"/>
+<path d="M64 834H752" fill="none" stroke="#e6ece6" stroke-width="1" stroke-opacity=".27"/>
+<path d="M119 598H253 M253 598V457H388 M253 598V735H388 M460 457H526 M526 457V386H672 M526 457V520H672 M460 735H526 M526 735V670H672 M526 735V804H672" fill="none" stroke="#e6ece6" stroke-width="3" stroke-opacity=".65"/>
+<path d="M67 507C97 570 152 631 183 689" fill="none" stroke="#f1d2a3" stroke-width="23" stroke-linecap="round"/><path d="M183 507C153 570 98 631 67 689" fill="none" stroke="#f1d2a3" stroke-width="23" stroke-linecap="round"/>
+<circle cx="125" cy="598" r="9" fill="#242840" stroke="#f1d2a3" stroke-width="3"/>
+<path d="M327 367C357 430 412 491 443 549" fill="none" stroke="#e5b2be" stroke-width="20" stroke-linecap="round"/><path d="M443 367C413 430 358 491 327 549" fill="none" stroke="#e5b2be" stroke-width="20" stroke-linecap="round"/>
+<circle cx="385" cy="458" r="9" fill="#242840" stroke="#e5b2be" stroke-width="3"/>
+<path d="M327 644C357 707 412 768 443 826" fill="none" stroke="#b8c5e8" stroke-width="20" stroke-linecap="round"/><path d="M443 644C413 707 358 768 327 826" fill="none" stroke="#b8c5e8" stroke-width="20" stroke-linecap="round"/>
+<circle cx="385" cy="735" r="9" fill="#242840" stroke="#b8c5e8" stroke-width="3"/>
+<circle cx="678" cy="386" r="17" fill="#e5b2be" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="386" r="9" fill="#242840" stroke="#e5b2be" stroke-width="3"/>
+<path d="M695 386H723" fill="none" stroke="#e5b2be" stroke-width="3" />
+<circle cx="678" cy="520" r="17" fill="#f1d2a3" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="520" r="9" fill="#242840" stroke="#f1d2a3" stroke-width="3"/>
+<path d="M695 520H723" fill="none" stroke="#f1d2a3" stroke-width="3" />
+<circle cx="678" cy="670" r="17" fill="#b8c5e8" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="670" r="9" fill="#242840" stroke="#b8c5e8" stroke-width="3"/>
+<path d="M695 670H723" fill="none" stroke="#b8c5e8" stroke-width="3" />
+<circle cx="678" cy="804" r="17" fill="#f1d2a3" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="804" r="9" fill="#242840" stroke="#f1d2a3" stroke-width="3"/>
+<path d="M695 804H723" fill="none" stroke="#f1d2a3" stroke-width="3" />
+</svg>

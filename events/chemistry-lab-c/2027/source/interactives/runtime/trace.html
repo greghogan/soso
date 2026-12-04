@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pressure and rate lab · Chemistry Lab C</title>
+  <link rel="stylesheet" href="trace.css">
+  <script defer src="trace.js"></script>
+</head>
+<body>
+  <main>
+    <nav aria-label="Guide"><a href="../study-guide.html#clc-proxy">Study guide</a></nav>
+    <h1>Pressure and rate lab</h1>
+    <p>Estimate the early rate from two pressure readings. Then double the headspace and see which quantities change.</p>
+    <form id="conditions">
+      <div class="controls">
+        <label>Headspace
+          <select id="headspace">
+            <option value="0.100">100 mL</option>
+            <option value="0.200">200 mL</option>
+            <option value="0.400">400 mL</option>
+          </select>
+        </label>
+        <label>Temperature
+          <select id="temperature">
+            <option>288</option>
+            <option selected>298</option>
+            <option>308</option>
+          </select> K
+        </label>
+        <label>End of rate interval
+          <select id="seconds">
+            <option>10</option>
+            <option selected>20</option>
+            <option>40</option>
+            <option>60</option>
+          </select> s
+        </label>
+      </div>
+      <button type="reset">Reset conditions</button>
+    </form>
+
+    <figure>
+      <svg viewBox="0 0 460 256" role="img" aria-labelledby="trace-title trace-desc">
+        <title id="trace-title">Modeled absolute headspace pressure</title>
+        <desc id="trace-desc">Time from zero to 60 seconds. Exact selected readings appear below.</desc>
+        <path class="axis" d="M49 29 V213 H434"></path>
+        <path class="grid" d="M49 29 H434 M49 121 H434"></path>
+        <g class="ticks">
+          <text x="13" y="33">125</text>
+          <text x="7" y="125">112.5</text>
+          <text x="13" y="217">100</text>
+          <text x="46" y="235">0</text>
+          <text x="233" y="235">30</text>
+          <text x="423" y="235">60</text>
+          <text x="49" y="18">Absolute pressure, kPa</text>
+          <text x="304" y="252">Time, s</text>
+        </g>
+        <path id="curve"></path>
+        <line id="interval" class="interval"></line>
+        <circle id="endpoint" r="5"></circle>
+      </svg>
+      <figcaption>All runs start at 100.000 kPa. The dashed line marks the end of the selected averaging interval.</figcaption>
+    </figure>
+
+    <div class="readings" aria-live="polite">
+      <p>End reading <output id="pressure">—</output></p>
+      <p>Average pressure rise <output id="slope">—</output></p>
+    </div>
+    <details>
+      <summary>Check the molar rate</summary>
+      <div aria-live="polite">
+        <p>Use Δn = VΔP/(RT) with liters, absolute kelvin and a pressure difference in kPa. Divide by elapsed seconds for average production.</p>
+        <p>Gas produced <output id="amount">—</output></p>
+        <p>Average production <output id="rate">—</output></p>
+        <p>Doubling the free volume halves the pressure rise for the same number of product molecules. Here the total moles produced in a given interval stay fixed when the volume changes.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Model assumptions</summary>
+      <p>The model uses a dry, ideal, fixed-volume headspace at constant temperature. Product gas stays in the headspace. Remaining reactant follows first-order decay, with at most 1.00 mmol of gas formed. At 298 K the rate constant is 0.0320 s⁻¹. The temperature control changes k via an assumed activation energy of 42.0 kJ/mol and changes the ideal-gas conversion as well. Real probes can lag, and a real sample can lose or dissolve gas.</p>
+    </details>
+  </main>
+</body>
+</html>

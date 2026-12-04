@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" role="img" aria-labelledby="title desc">
+  <title id="title">Two SPDT switches controlling one low-voltage LED</title>
+  <desc id="desc">Battery positive feeds common A. T1 connects the two contacts marked 0 and T2 connects the two contacts marked 1. Common B feeds the resistor in series with the red LED and returns to battery negative. Both switches are shown on T1.</desc>
+  <defs><marker id="ray" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#294b55"/></marker></defs>
+  <rect width="680" height="360" fill="#fff"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#162b32">
+    <text x="56" y="38" font-weight="bold" font-size="23">A · SPDT</text>
+    <text x="460" y="38" font-weight="bold" font-size="23">B · SPDT</text>
+    <text x="310" y="77" text-anchor="middle" font-size="20">Traveler T1</text>
+    <text x="310" y="171" text-anchor="middle" font-size="20">Traveler T2</text>
+    <text x="76" y="132" text-anchor="middle" font-size="17">Common</text>
+    <text x="540" y="132" text-anchor="middle" font-size="17">Common</text>
+    <g font-weight="bold" font-size="19">
+      <text x="176" y="89">0</text><text x="424" y="89">0</text>
+      <text x="176" y="226">1</text><text x="424" y="226">1</text>
+    </g>
+    <text x="150" y="269" text-anchor="middle" font-size="19">3 V battery</text>
+    <text x="126" y="302" font-size="21">+</text><text x="164" y="302" font-size="21">−</text>
+    <text x="586" y="221" font-size="17">330 Ω</text>
+    <text x="586" y="290" font-size="17">Red LED</text>
+  </g>
+  <g fill="none" stroke="#294b55" stroke-width="3" stroke-linejoin="round">
+    <path d="M146 319H55V153H105 M105 153L175 100 M187 100H430"/>
+    <path d="M187 194H430 M436 100L510 153H556V192L548 198L564 205L548 212L564 219L548 226L564 233L556 239V260 M556 294V319H156"/>
+    <path d="M146 303V335 M156 309V329"/>
+    <path d="M540 260H572L556 287Z M539 287H573 M556 287V294"/>
+    <path d="M571 269L585 256 M577 277L591 265" stroke-width="2" marker-end="url(#ray)"/>
+  </g>
+  <path d="M112 157L166 186 M503 157L448 186" fill="none" stroke="#607780" stroke-width="2" stroke-dasharray="5 5"/>
+  <g fill="#fff" stroke="#294b55" stroke-width="3">
+    <circle cx="105" cy="153" r="5"/><circle cx="510" cy="153" r="5"/>
+    <circle cx="181" cy="100" r="6"/><circle cx="436" cy="100" r="6"/>
+    <circle cx="181" cy="194" r="6"/><circle cx="436" cy="194" r="6"/>
+  </g>
+</svg>

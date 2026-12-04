@@ -1,0 +1,408 @@
+{
+  "lessons": [
+    {
+      "id": "pbb-sequence",
+      "chapter": "Read residues and backbone chemistry",
+      "title": "Follow a polypeptide from N to C",
+      "deck": "The backbone gives the chain a direction. The side chains give successive positions different chemistry.",
+      "panels": [
+        [
+          "Identify what the clip represents",
+          "A standard protein amino acid has an alpha carbon connected to an amino or substituted amino group, a carboxyl group, a side chain and hydrogen. Glycine’s side chain is a second hydrogen. A peptide bond links a carbonyl carbon of one residue to the backbone nitrogen of the next. A residue is the portion of the amino acid in the chain. The alpha carbon is a convenient backbone landmark for a model clip."
+        ],
+        [
+          "Read order before folding",
+          "Write or say the three-letter codes from the N-terminus toward the C-terminus. Ser–Leu–Cys has Cys at the C end. Cys–Leu–Ser is a different sequence. Bending the same chain leaves the order and peptide bonds intact. Primary structure is the sequence. Secondary structure is a local backbone organization. Tertiary structure describes how one full polypeptide is arranged in three dimensions."
+        ],
+        [
+          "Trace a change in two dimensions",
+          "A diagram may put distant sequence positions beside one another. Follow the continuous strand from one numbered marker to the next. At a crossing, distinguish a drawn overlap from a covalent connection. A separately marked connector can represent a disulfide if the residues and contact support one."
+        ]
+      ],
+      "question": "A projection shows residues 4 and 11 touching. How many steps along a consecutive chain separate them, and does contact change the primary structure?",
+      "answer": "Seven peptide-bond steps separate the residues, with six intervening residues. Folding can bring the sites close in space while leaving sequence order unchanged.",
+      "sources": [
+        "PB-PDB",
+        "PB-KIT"
+      ],
+      "figure": {
+        "file": "assets/diagrams/levels.svg",
+        "alt": "The same five-residue chain keeps its N-to-C order as its route bends.",
+        "caption": "The same five-residue chain keeps its N-to-C order as its route bends.",
+        "after_panel": 0,
+        "width_pt": 480,
+        "print_width_pt": 480
+      }
+    },
+    {
+      "id": "pbb-residue-groups",
+      "chapter": "Read residues and backbone chemistry",
+      "title": "Recognize clear side-chain tendencies",
+      "deck": "Properties overlap. Use the supplied chart for kit colors and the stated environment to reason about the molecules.",
+      "panels": [
+        [
+          "Read three-letter codes before colors",
+          "A common classroom kit groups many nonpolar, uncharged polar, acidic and basic side chains separately, with its own marker for cysteine. Color is only an aid. Match the identity of every supplied piece to the chart, especially Leu/Ile and Asp/Asn. Asp and Glu have acidic carboxyl groups. Asn and Gln have uncharged amides."
+        ],
+        [
+          "Use group chemistry near neutral pH",
+          "Val, Leu, Ile and Phe often pack with other nonpolar groups in soluble proteins. Ser, Thr, Asn and Gln can make polar contacts and often face water. Lys and Arg usually carry positive charge at near-neutral pH. Asp and Glu are usually negative. Histidine can be partly protonated near biologically relevant pH, depending on its neighborhood."
+        ],
+        [
+          "Allow mixed behavior",
+          "Tyr has a nonpolar aromatic ring and a polar hydroxyl. Trp is largely nonpolar but can donate a hydrogen bond. Methionine contains sulfur in a thioether and does not make the same disulfide link as a cysteine thiol. Solvent exposure, side-chain orientation and neighboring atoms affect whether a contact makes sense."
+        ]
+      ],
+      "question": "A model builder substitutes Asn for an Asp in a proposed Asp–Lys bridge. What property stays similar and what key ability changes?",
+      "answer": "Both have polar side chains of comparable reach, but Asn’s amide is usually uncharged near neutral pH. The original opposite-charge interaction can be lost even if a hydrogen bond remains possible.",
+      "sources": [
+        "PB-PDB",
+        "PB-KIT",
+        "PB-SOLVENT"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Tendency",
+          "Common examples",
+          "Likely reasoning"
+        ],
+        "rows": [
+          [
+            "Nonpolar",
+            "Ala, Val, Leu, Ile, Met, Phe, Trp",
+            "Pack with nonpolar surfaces"
+          ],
+          [
+            "Polar uncharged",
+            "Ser, Thr, Asn, Gln, Tyr",
+            "Hydrogen bonding or aqueous exposure"
+          ],
+          [
+            "Acidic / basic",
+            "Asp, Glu / Lys, Arg, His",
+            "Check charge and geometry"
+          ],
+          [
+            "Special geometry",
+            "Gly, Pro, Cys",
+            "Check flexibility, bend, or thiol contact"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pbb-special",
+      "chapter": "Read residues and backbone chemistry",
+      "title": "Explain what Gly, Pro and Cys can change",
+      "deck": "A small group can change available backbone conformations. Two suitable sulfur groups can link parts of a chain.",
+      "panels": [
+        [
+          "Distinguish flexibility and a constraint",
+          "Gly has only hydrogen as its side chain, so crowding is reduced and certain tight turns become possible. That flexibility can also increase the entropy of an unfolded state. Pro’s ring closes onto the backbone nitrogen and restricts its backbone angles. An internal Pro lacks a backbone N–H donor, which can interrupt a regular helix. Position matters. Pro can be tolerated in turns or near some helix ends."
+        ],
+        [
+          "Verify the two cysteine side chains",
+          "A disulfide is a covalent S–S bond between two cysteine side chains. Correct identity and closeness of the two sulfur groups are required, and redox conditions matter. Two Cys clips on the same chain give a possibility. A convincing model brings both side-chain tips into compatible positions across a fold."
+        ],
+        [
+          "Compare covalent and noncovalent consequences",
+          "Breaking a disulfide can give two regions more relative motion while leaving the peptide backbone intact. Removing a polar contact can also destabilize a fold, even though the atoms remain covalently connected. The size of the effect depends on how much other packing and bonding can compensate."
+        ]
+      ],
+      "question": "A short written prompt proposes Cys→Ser at one partner of a disulfide. Identify a direct change you can defend and an outcome that needs more evidence.",
+      "answer": "The specified cysteine–cysteine disulfide cannot be retained at that pair because serine has a hydroxyl instead of a thiol. The other contacts can partly stabilize the protein, so total loss of the fold or function needs evidence.",
+      "sources": [
+        "PB-PDB",
+        "PB-HANDOUT",
+        "PB-LYZ"
+      ]
+    },
+    {
+      "id": "pbb-helix",
+      "chapter": "Interpret helices, sheets and contacts",
+      "title": "Recognize an alpha helix by the backbone pattern",
+      "deck": "A coil is a picture clue. Regular backbone hydrogen bonds explain the repeated structure.",
+      "panels": [
+        [
+          "Track i to i + 4",
+          "A typical alpha helix winds right-handed with about 3.6 residues per turn. The backbone carbonyl oxygen at residue i can accept a hydrogen bond from the backbone N–H of residue i + 4. If residue 3 is an acceptor in that pattern, residue 7 is its donor. Side chains usually point outward around the helix."
+        ],
+        [
+          "Use geometry and connectivity together",
+          "Count the order of numbered residues and check whether the annotated donor and acceptor recur around the axis. A shortcut is to follow a ribbon as it loops over several turns. A straight projection down a helix can hide the pitch and can make ends appear close. Check another view for the continuous coiled path."
+        ],
+        [
+          "Separate local structure from global placement",
+          "The hydrophobic face of a helix may pack against a sheet while its polar face remains exposed. A helix drawn clearly in a station diagram establishes a local pattern. You need the whole fold and solvent context to determine which side contacts water or another region."
+        ]
+      ],
+      "question": "In a regular alpha helix, which backbone residue supplies the N–H donor to the carbonyl of residue 9? What happens to that specific donor if the residue is internal proline?",
+      "answer": "The expected donor is residue 13. Internal proline has no backbone N–H at that position, so that exact hydrogen bond is lost. Neighboring structure can sometimes adapt.",
+      "sources": [
+        "PB-PDB",
+        "PB-HANDOUT",
+        "PB-UBQ"
+      ],
+      "figure": {
+        "file": "assets/diagrams/helix-sheet.svg",
+        "alt": "A regular helix and an antiparallel sheet use backbone hydrogen bonding in different geometries.",
+        "caption": "A regular helix and an antiparallel sheet use backbone hydrogen bonding in different geometries.",
+        "after_panel": 1,
+        "width_pt": 480,
+        "print_width_pt": 480
+      }
+    },
+    {
+      "id": "pbb-sheet",
+      "chapter": "Interpret helices, sheets and contacts",
+      "title": "Read strand directions and distinguish turns",
+      "deck": "A beta sheet consists of neighboring extended strands. The arrowheads report the N-to-C direction of each strand.",
+      "panels": [
+        [
+          "Compare arrows before counting chains",
+          "Neighboring arrows with the same direction indicate parallel strands. Opposite arrows indicate an antiparallel arrangement. A sheet can mix both. Several arrows can come from the same polypeptide. Trace the connecting loops or inspect chain identifiers before counting chains."
+        ],
+        [
+          "Place contacts between backbone groups",
+          "Backbone carbonyls and N–H groups make the repeated hydrogen-bond pattern between neighboring strands. Many beta strand side chains alternate to opposite faces. If every other hydrophobic group points to one face, that face can pack into a core while the other contacts water."
+        ],
+        [
+          "Read a loop as a path with a job",
+          "A turn reverses direction over a short span. A loop may be longer, irregular and flexible. A loop can put side chains near a binding site or change the relative location of secondary elements. In the measured 76-residue ubiquitin structure 1UBQ, one chain forms a mixed five-strand sheet, an alpha helix and several turns."
+        ]
+      ],
+      "question": "Three connected arrow segments point right, left and left, in that order from top to bottom. Which neighboring pairs are antiparallel or parallel, and how many polypeptides could make the diagram?",
+      "answer": "The first pair is antiparallel and the second is parallel. A single continuous polypeptide can supply all three strands. Check the connections to confirm.",
+      "sources": [
+        "PB-PDB",
+        "PB-HANDOUT",
+        "PB-UBQ"
+      ]
+    },
+    {
+      "id": "pbb-contacts",
+      "chapter": "Interpret helices, sheets and contacts",
+      "title": "Distinguish four reasons residues can be close",
+      "deck": "A stabilizing interaction is a chemical explanation plus compatible geometry.",
+      "panels": [
+        [
+          "Identify the chemical partners",
+          "A hydrogen bond has a donor group bearing hydrogen and an acceptor atom with compatible geometry. Backbone carbonyls and N–H groups are common partners. A salt bridge involves opposite charges and useful proximity. An Arg near a Glu can be a good candidate near neutral pH. Two positive residues cannot make that opposite-charge pair."
+        ],
+        [
+          "Put water in the explanation",
+          "Burying nonpolar surface can reduce unfavorable exposure to water. Individual hydrophobic groups also pack together, but there is no separate covalent hydrophobic bond. Many polar groups are exposed to water. A buried polar group can still be favorable when it makes a good hydrogen bond or ionic contact."
+        ],
+        [
+          "Identify the covalent case",
+          "A disulfide joins two cysteine sulfurs. It often limits how far connected regions can unfold. Different redox environments make disulfides more or less favorable. The model demonstrates a proposed geometric relationship. Chemical identity and a structural measurement give stronger evidence."
+        ]
+      ],
+      "question": "For a nearby Ser and Asn at a surface, an Asp and Arg at compatible positions, and two nonpolar groups packed inside, name a plausible explanation for each placement.",
+      "answer": "Ser and Asn can make a hydrogen bond if their donor and acceptor geometry fits. Asp and Arg can make a salt bridge when they have opposite charges. The internal groups illustrate hydrophobic burial and packing.",
+      "sources": [
+        "PB-PDB",
+        "PB-SOLVENT",
+        "PB-LYZ"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Clue",
+          "Interaction",
+          "Strongest check"
+        ],
+        "rows": [
+          [
+            "Donor H and acceptor",
+            "Hydrogen bond",
+            "Atom identity and direction"
+          ],
+          [
+            "Positive and negative partner",
+            "Salt bridge",
+            "Charge state, distance and orientation"
+          ],
+          [
+            "Packed nonpolar groups",
+            "Hydrophobic effect",
+            "Exposure in the stated environment"
+          ],
+          [
+            "Two Cys sulfur groups",
+            "Covalent disulfide",
+            "Trace the S–S connection"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pbb-lysozyme",
+      "chapter": "Interpret helices, sheets and contacts",
+      "title": "Measure atoms that actually form a disulfide",
+      "deck": "Hen egg-white lysozyme gives a measured comparison between distance along the chain and proximity of the reacting side-chain atoms.",
+      "panels": [
+        [
+          "Read the deposited evidence",
+          "Structure 1LYZ is a 2.00 Å X-ray model of hen egg-white lysozyme. Chain A has 129 residues. The archive annotates four intrachain disulfides. The sulfur atom on each cysteine side chain is labeled SG. Alpha-carbon positions are labeled CA. Compare measurements for the appropriate atom pair."
+        ],
+        [
+          "Work the longest sequence jump",
+          "Cys6 and Cys127 differ by 121 positions, with 120 intervening residues. In the deposited structure their alpha carbons are 5.23 Å apart. Their sulfur atoms are 2.06 Å apart, and the deposit lists a bond. Cys6 and Cys30 have separate disulfide partners. Their sulfurs are 14.01 Å apart in this model."
+        ],
+        [
+          "Calibrate the inference",
+          "The four annotated pairs show the same chemical type but slightly different measured lengths. Ångström distances describe a coordinate model and its experimental support, while the contest uses centimeters along a model tie. A close pair in one view could lie at different depths. Use atom-to-atom distances and the structural annotation rather than a single projection."
+        ]
+      ],
+      "question": "Compare Cys64–Cys80 and Cys80–Cys94. The SG distances are 2.34 and 8.45 Å, respectively. Which pair is supported by the archive as a disulfide, and why does the shorter pair matter?",
+      "answer": "The archive annotates the linkage between Cys64 and Cys80. Their sulfurs sit close together at 2.34 Å in the deposited model. Cys80 and Cys94 are farther apart and are assigned different partners.",
+      "sources": [
+        "PB-LYZ"
+      ],
+      "figure": {
+        "file": "assets/diagrams/lysozyme.svg",
+        "alt": "Hen egg-white lysozyme, PDB 1LYZ by Diamond and colleagues. The numbered trace marks the six cysteines used for the comparison.",
+        "caption": "Hen egg-white lysozyme, PDB 1LYZ by Diamond and colleagues. The numbered trace marks the six cysteines used for the comparison.",
+        "after_panel": 1,
+        "width_pt": 480,
+        "print_width_pt": 480
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Cys pair",
+          "Sequence steps",
+          "Cα span",
+          "Sulfur span"
+        ],
+        "rows": [
+          [
+            "6–127",
+            "121",
+            "5.23 Å",
+            "2.06 Å"
+          ],
+          [
+            "30–115",
+            "85",
+            "6.35 Å",
+            "2.42 Å"
+          ],
+          [
+            "64–80",
+            "16",
+            "5.01 Å",
+            "2.34 Å"
+          ],
+          [
+            "76–94",
+            "18",
+            "5.68 Å",
+            "2.22 Å"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pbb-environment",
+      "chapter": "Predict changes from structural context",
+      "title": "Choose where nonpolar groups face in the given setting",
+      "deck": "The same residue can make sense in different places as solvent and interfaces change.",
+      "panels": [
+        [
+          "Soluble globular context",
+          "With water outside, place several nonpolar side chains toward a common buried region. Aim several polar or charged groups outward. Surface sites can still contain exposed hydrophobic patches where a partner binds. Judge the placement of nearby regions together."
+        ],
+        [
+          "Surface segment or interface",
+          "The prompt can describe part of a larger protein. A thin modeled segment may have a water-facing surface and a reverse face toward a buried protein interior. If a prompt instead describes a membrane-embedded surface, nonpolar groups can face the surrounding lipid tails. A fully wrapped ball can hide the face that the prompt asks you to display."
+        ],
+        [
+          "Distinguish a pocket from a void",
+          "A functional pocket can place chemically compatible residues near a ligand. Simple shape match is one kind of evidence. Charge, polarity and the availability of contacts matter as well. Compartment and solvent conditions can change how exposed atoms are stabilized."
+        ]
+      ],
+      "question": "A Val facing water on a soluble model is replaced by Ser. Under what condition could that make the surface more compatible with water, and under what condition could it reduce a partner contact?",
+      "answer": "An isolated exposed site can gain a hydroxyl capable of interacting with water. If the original Val packed against a matching nonpolar patch on a partner, changing its shape and polarity could weaken that contact.",
+      "sources": [
+        "PB-SOLVENT",
+        "PB-PDB",
+        "PB-KIT"
+      ],
+      "figure": {
+        "file": "assets/diagrams/context.svg",
+        "alt": "A soluble core and a surface segment place nonpolar groups on different faces relative to the visible water.",
+        "caption": "A soluble core and a surface segment place nonpolar groups on different faces relative to the visible water.",
+        "after_panel": 0,
+        "width_pt": 480,
+        "print_width_pt": 480
+      }
+    },
+    {
+      "id": "pbb-change",
+      "chapter": "Predict changes from structural context",
+      "title": "Predict one mechanism before predicting function",
+      "deck": "A substitution alters a local property. The most defensible prediction follows that change through one specific contact.",
+      "panels": [
+        [
+          "Work a charge reversal",
+          "Suppose an exposed Asp and Lys form a salt bridge near neutral pH. Asp→Lys replaces the negative side chain with a usually positive one. The opposite-charge contact is lost, and two positive groups could repel if they remain close. Local rearrangement or nearby partners could reduce the effect. The stated contact is the strongest supported prediction."
+        ],
+        [
+          "Work a buried polarity change",
+          "Leu→Asp in a tight nonpolar core can replace useful packing with a polar or charged group. If the Asp remains charged and unsatisfied, that often destabilizes burial. An alternate fold, water entry or protonation can alter this outcome. State whether the original site is exposed, buried or interface-facing before predicting a mechanism."
+        ],
+        [
+          "Work a pH change",
+          "Lowering pH can protonate an acidic side chain and reduce its negative charge. Histidine can gain positive charge as pH falls. Salt bridges and hydrogen-bond patterns can then change without the amino acid sequence changing. A model depicts a hypothesis. To test it, compare structural stability or activity under otherwise matched conditions."
+        ]
+      ],
+      "question": "In a near-neutral soluble model a Lys–Glu bridge is plausible. Give a mechanism by which lowering pH could weaken it. Would the original sequence on the tie need to change?",
+      "answer": "At sufficiently low pH, Glu can gain a proton and lose its negative charge, weakening the attraction to Lys. The chemical state can change with the same sequence. Leave the submitted physical model intact and explain this in writing.",
+      "sources": [
+        "PB-SOLVENT",
+        "PB-PDB",
+        "PB-RULES"
+      ]
+    },
+    {
+      "id": "pbb-stations",
+      "chapter": "Practice the written event",
+      "title": "Write an answer that a judge can score",
+      "deck": "Name the feature, identify the participating positions or atoms, then explain the change under the stated context.",
+      "panels": [
+        [
+          "Distinguish observation from inference",
+          "A station might show two arrows and a loop. The arrows are observed. If the arrows point in opposite directions and their backbones align with plausible bonds, an antiparallel sheet is an inference. If two residues look close in projection, state what extra viewing angle or atom distance would confirm it."
+        ],
+        [
+          "Include the consequence and its limit",
+          "For a plain explanation, connect the side-chain property to a contact and then to fold or function. For example, loss of a plausible ionic contact may weaken that local association. The effect on a binding site is strongest when the contact helps maintain that site’s shape or chemistry. Other interactions may compensate."
+        ],
+        [
+          "Treat the exam as a new task",
+          "The model is submitted before the written exam and stays untouched until released. Approximate scoring is 60% model and 40% written exam. Preselected written question scores break ties, especially sequence prediction and structure–function reasoning. Practice complete explanations on a clock and avoid depending on access to the original fold."
+        ]
+      ],
+      "question": [
+        "A station figure has two adjacent strands with opposite arrows and gaps between side chains. Name the local structure and the usual group types that link its strands.",
+        "A prompt replaces an internal helix residue with Pro. Write one expected local consequence and one cautious functional implication.",
+        "A model labels a salt bridge between two Asp residues near neutral pH. Identify the flaw and a chemical partner that could make a stronger candidate.",
+        "Cys6 and Cys127 are linked in 1LYZ. Why do both the sequence separation and the sulfur distance matter for the conclusion?"
+      ],
+      "answer": [
+        "It depicts an antiparallel beta sheet. Repeating backbone carbonyl oxygens and N–H donors form hydrogen bonds between strands.",
+        "Pro restricts local backbone angles and lacks an internal backbone N–H donor, so it can kink or disrupt the helix. If the helix positions a functional site, local disruption may change activity, but that depends on the surrounding fold.",
+        "Both Asp side chains are usually negative near neutral pH. A nearby positively charged Lys or Arg is a better candidate if its side chain points toward one of them.",
+        "The positions are 121 sequence steps apart, showing that the fold brings distant portions together. The deposited sulfur distance and the archive’s annotated disulfide support a direct crosslink rather than merely nearby alpha carbons."
+      ],
+      "sources": [
+        "PB-RULES",
+        "PB-PDB",
+        "PB-LYZ"
+      ]
+    }
+  ]
+}

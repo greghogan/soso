@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Routes to lymphoid organs</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#162d39"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="0" fill="#fbfdfb" stroke="none" stroke-width="2"/>
+<rect x="36" y="37" width="220" height="36" rx="5" fill="#e5f1ef" stroke="#1a6470" stroke-width="2"/><text x="146.0" y="62" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Bone marrow</text>
+<path d="M256 54L362 54" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="369" y="37" width="225" height="36" rx="5" fill="#e5f1ef" stroke="#1a6470" stroke-width="2"/><text x="481.5" y="62" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Thymus</text>
+<text x="628" y="60" font-size="23" text-anchor="start" fill="#162d39" font-weight="700">T-cell maturation</text>
+<text x="42" y="102" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">B-cell maturation</text>
+<rect x="36" y="144" width="220" height="36" rx="5" fill="#f7e9df" stroke="#1a6470" stroke-width="2"/><text x="146.0" y="169" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Tissue fluid</text>
+<path d="M256 161L362 161" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="369" y="144" width="225" height="36" rx="5" fill="#f7e9df" stroke="#1a6470" stroke-width="2"/><text x="481.5" y="169" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Lymph node</text>
+<text x="628" y="169" font-size="23" text-anchor="start" fill="#162d39" font-weight="700">Samples lymph</text>
+<text x="42" y="209" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Lymphatic vessels</text>
+<rect x="36" y="251" width="220" height="36" rx="5" fill="#e5f1ef" stroke="#1a6470" stroke-width="2"/><text x="146.0" y="276" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Circulating blood</text>
+<path d="M256 268L362 268" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="369" y="251" width="225" height="36" rx="5" fill="#e5f1ef" stroke="#1a6470" stroke-width="2"/><text x="481.5" y="276" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Spleen</text>
+<text x="628" y="276" font-size="23" text-anchor="start" fill="#162d39" font-weight="700">Samples blood</text>
+<text x="42" y="316" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Arterial inflow</text>
+</svg>

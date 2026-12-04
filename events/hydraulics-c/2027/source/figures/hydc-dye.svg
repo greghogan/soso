@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="280" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<rect x="38" y="57" width="724" height="69" fill="#d9eaed" stroke="#20363b" stroke-width="3" rx="5" />
+<rect x="38" y="194" width="724" height="69" fill="#d9eaed" stroke="#20363b" stroke-width="3" rx="5" />
+<line x1="55" y1="91" x2="742" y2="91" stroke="#096875" stroke-width="5" />
+<path d="M56 230H254Q280 228 301 220T354 232Q382 252 401 237T440 217Q455 208 483 237T524 245Q550 250 575 225T630 220Q676 245 740 220" fill="none" stroke="#096875" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 229Q451 250 483 251T546 235Q563 217 592 216Q622 249 651 236T740 240" fill="none" stroke="#465b62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490 233Q511 212 532 218T575 247Q615 252 635 229T740 224" fill="none" stroke="#465b62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="41" y="40" font-size="24" font-weight="700" text-anchor="start" fill="#20363b">Laminar · distinct streak</text>
+<text x="41" y="177" font-size="24" font-weight="700" text-anchor="start" fill="#20363b">Turbulent · streak breaks up and mixes</text>
+</svg>

@@ -1,0 +1,40 @@
+:root { color-scheme: light; background: #edf2ef; color: #142d36; font: 17px/1.55 system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page-head { padding: 2.1rem 1rem 2.5rem; color: #fff; background: #162f3a; }
+.identity, main { max-width: 72rem; margin: auto; }
+.identity nav, .stations, .timer { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.1rem; }
+.identity a { color: #d4ece6; }
+h1 { margin: .5rem 0 0; font-size: clamp(2rem, 6vw, 3.7rem); line-height: 1.05; letter-spacing: -.04em; }
+h2, h3 { line-height: 1.15; }
+h2 { margin-top: 0; }
+p { margin: .45rem 0 .7rem; }
+main { padding: 1rem; }
+.timer { padding: .85rem 1rem; background: #fff; border: 1px solid #a5b9b4; border-radius: .55rem; }
+.timer output { font-size: 1.4rem; letter-spacing: .04em; font-variant-numeric: tabular-nums; font-weight: 700; min-width: 5.3ch; }
+.stations { padding: .6rem 0 1.4rem; }
+.stations a { color: #1e564f; text-underline-offset: .18em; }
+section { padding: 1.25rem; margin-bottom: 1rem; background: #fff; border: 1px solid #a5b9b4; border-radius: .55rem; scroll-margin: 1rem; }
+.deck { color: #2e5757; font-weight: 650; }
+.station-grid { display: grid; gap: .8rem 1.3rem; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.station-grid > * { min-width: 0; }
+figure { margin: .65rem 0; }
+.exhibit-image { overflow-x: auto; border-radius: .25rem; }
+.exhibit-image img { display: block; width: 100%; min-width: 520px; height: auto; }
+figcaption, .rubric { font-size: .9rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+td, th { padding: .42rem; text-align: left; border-bottom: 1px solid #b1c6be; vertical-align: top; }
+th { font-weight: 650; }
+thead { background: #e8f1eb; }
+.response { display: grid; align-content: start; gap: .4rem; padding: .8rem; background: #f1f5f2; border-radius: .35rem; }
+.response label { font-weight: 650; }
+textarea, select, input, button { font: inherit; max-width: 100%; }
+textarea { width: 100%; padding: .5rem; border: 1px solid #73938e; border-radius: .25rem; }
+button { cursor: pointer; padding: .4rem .75rem; color: #fff; background: #224e50; border: 1px solid #224e50; border-radius: .3rem; }
+button:disabled { cursor: default; opacity: .7; }
+:focus-visible { outline: 3px solid #a14927; outline-offset: 3px; }
+.key { border-top: 1px solid #b1c6be; margin-top: 1rem; }
+.key input { width: 5ch; }
+.total { font-size: 1.3rem; font-weight: 700; }
+@media (max-width: 49rem) { .station-grid { grid-template-columns: 1fr; } section { padding: .8rem; } }

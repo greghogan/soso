@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 234" width="660" height="234" role="img" aria-labelledby="title desc">
+  <title id="title">One contact versus two separated contacts on the same sphere</title>
+  <desc id="desc">Cross-sections looking along the track at the bottom of the loop. On the flat track the only contact is directly below the center, a distance r. On two rails the contact points sit higher. Their midpoint is a shorter distance rho from the sphere's center. Half the actual contact separation is b. The radius r to the right contact remains unchanged.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path fill="#18334a" d="M0 0 7 3.5 0 7Z"/></marker>
+  </defs>
+  <rect width="660" height="234" fill="#fff"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#18334a">
+    <g font-size="19" font-weight="bold" text-anchor="middle">
+      <text x="160" y="33">Continuous surface</text>
+      <text x="492" y="33">Two symmetric rails</text>
+    </g>
+    <g stroke="#18334a" stroke-width="2.1" fill="#e8f1f5">
+      <circle cx="160" cy="119" r="56"/><circle cx="492" cy="119" r="56"/>
+      <path d="M77 175H243V190H77Z M429 185.14L457 162.71L439 193H429Z M555 185.14L527 162.71L545 193H555Z" fill="#cbd6db"/>
+    </g>
+    <g stroke="#18334a" stroke-width="1.5" fill="none">
+      <path d="M160 119V175 M492 119L527 162.71"/>
+      <path d="M492 119V162.71 M457 162.71H527" stroke-dasharray="4 3"/>
+      <path d="M492 153H502V162.71 M492 167V182 M527 166V182"/>
+      <path d="M496 182H523" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    </g>
+    <g fill="#0a4051">
+      <circle cx="160" cy="119" r="3.4"/><circle cx="160" cy="175" r="4"/>
+      <circle cx="492" cy="119" r="3.4"/><circle cx="457" cy="162.71" r="4"/><circle cx="527" cy="162.71" r="4"/>
+    </g>
+    <g font-size="17" font-style="italic">
+      <text x="170" y="147">r</text><text x="475" y="146">ρ</text><text x="515" y="139">r</text><text x="506" y="202">b</text>
+    </g>
+    <g font-size="14" text-anchor="middle">
+      <text x="160" y="222">Rolling radius equals ball radius r</text>
+      <text x="492" y="222">Rolling radius ρ is smaller than r</text>
+    </g>
+  </g>
+</svg>

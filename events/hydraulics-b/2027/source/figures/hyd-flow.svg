@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="270" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<path d="M45 93H280L349 121H446L518 93H755V182H518L446 154H349L280 182H45Z" fill="#d9eaed" stroke="#20363b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="166" y1="93" x2="166" y2="61" stroke="#20363b" stroke-width="3" />
+<ellipse cx="166" cy="61" rx="6" ry="6" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
+<line x1="397" y1="121" x2="397" y2="61" stroke="#20363b" stroke-width="3" />
+<ellipse cx="397" cy="61" rx="6" ry="6" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
+<line x1="631" y1="93" x2="631" y2="61" stroke="#20363b" stroke-width="3" />
+<ellipse cx="631" cy="61" rx="6" ry="6" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
+<line x1="78" y1="137" x2="241" y2="137" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="540" y1="137" x2="718" y2="137" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="165" y="46" font-size="23" font-weight="700" text-anchor="middle" fill="#20363b">Upstream</text>
+<text x="397" y="46" font-size="23" font-weight="700" text-anchor="middle" fill="#20363b">Throat</text>
+<text x="631" y="46" font-size="23" font-weight="700" text-anchor="middle" fill="#20363b">Downstream</text>
+<text x="397" y="212" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Higher speed in the throat</text>
+<text x="397" y="242" font-size="21" font-weight="400" text-anchor="middle" fill="#20363b">A real pipe recovers only part of the lost static pressure.</text>
+</svg>

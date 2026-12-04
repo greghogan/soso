@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">A cantilever frame carrying a load</title><desc id="desc">Stylized three-dimensional timber frame anchored to a wall, with two side frames joined by cross-bracing and a low suspended bucket.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#213c45"/></marker><linearGradient id="dark" x2="1" y2="1"><stop stop-color="#102630"/><stop offset="1" stop-color="#244b52"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#f9d79b"/><stop offset="1" stop-color="#926539"/></linearGradient></defs>
+
+<rect width="900" height="500" rx="19" fill="url(#dark)"/><g stroke="#8bb6b2" opacity=".18" fill="none"><path d="M0 430L900 295M0 460L900 325M0 490L900 355M400 500L670 280M550 500L810 280M700 500L950 280"/><circle cx="623" cy="231" r="180"/><circle cx="623" cy="231" r="217"/></g>
+<path d="M111 80L277 43L277 390L111 448Z" fill="#355d60" stroke="#84aaa8" stroke-width="3"/><path d="M124 98L265 64M124 139L265 104M124 179L265 144M124 224L265 189M124 264L265 229M124 304L265 269M124 344L265 309M124 384L265 349" stroke="#52807f"/>
+<path d="M260 143L235 146L207 168L230 174Z" fill="#d4e6dc"/><path d="M166 165L195 160L222 179L198 192Z" fill="#b8d4d2"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M248 156L757 205L248 293M188 180L688 228L188 334M248 156L188 180M248 293L188 334M757 205L688 228" stroke="#0e1d24" stroke-width="25"/><path d="M248 156L757 205L248 293L403 171M188 180L688 228L188 334L350 196M248 156L188 180M248 293L188 334M757 205L688 228M403 171L350 196M403 171L522 212M568 186L522 212" stroke="url(#wood)" stroke-width="14"/><path d="M189 176L688 224M188 330L687 224M248 152L758 201" stroke="#ffdda6" stroke-width="3"/></g>
+<path d="M688 216L749 206L767 218L705 230Z" fill="#e9c587"/><path d="M705 230L767 218L767 232L705 244Z" fill="#9e754b"/><path d="M733 238V305" stroke="#d8ebe3" stroke-width="5" stroke-dasharray="7 4"/><path d="M697 356Q733 280 765 352" fill="none" stroke="#d4e2df" stroke-width="4"/><path d="M686 350L778 348L768 415Q731 434 697 420Z" fill="#699b97" stroke="#a5c9bf" stroke-width="4"/><ellipse cx="732" cy="350" rx="45" ry="11" fill="#315b5c" stroke="#a5c9bf" stroke-width="3"/>
+
+</svg>

@@ -1,0 +1,44 @@
+{
+  "name": "Protein Modeling C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "protein-study.json",
+      "Study guide",
+      "Read folds, coordinate evidence and assemblies."
+    ],
+    [
+      "build",
+      "protein-build.json",
+      "Build guide",
+      "Make and check a physical model using a practice structure."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/ubiquitin-cover.svg",
+    "build": "source/figures/practice-build-cover.svg"
+  },
+  "cover_questions": {
+    "study": "How can two residues 62 steps apart be only 4.52 Å apart?",
+    "build": "Can two measured views catch a misplaced bend?"
+  },
+  "cover_purposes": {
+    "study": "Use a real ubiquitin structure to connect chain order, location, and the limits of an image.",
+    "build": "Shape a six-landmark backbone, check its spans and test whether it holds its fold."
+  },
+  "interactive_descriptions": {
+    "study": "Use the offline distance activity to compare four positions in human ubiquitin.",
+    "build": "Use the companion offline guide for the same construction sequence and explanations."
+  },
+  "introduction": "Follow a chain through a fold, use coordinates as evidence, and check a physical model.",
+  "compact_print_sources": true,
+  "models": [
+    {
+      "path": "interactives/ubiquitin-distance.html",
+      "title": "Measure a fold",
+      "description": "Compare straight-line distances with separation along the chain in human ubiquitin."
+    }
+  ]
+}

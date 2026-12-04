@@ -1,0 +1,57 @@
+[
+  {"title":"Habit, cleavage and quartz varieties","index":"Break vs. growth; quartz / calcite","cue":"Ask whether the surface formed during growth or on a break. Quartz: Mohs 7 and no cleavage. Calcite: Mohs 3 and three oblique cleavage directions; do not measure angles from these views.","cards":[
+    ["calcite","Calcite · growth","Flat exterior faces outline whole crystals. These are not broken cleavage surfaces."],
+    ["calcite-cleavage","Calcite · broken fragment","Inclined faces and small parallel steps near the lower-right edge are cleavage evidence."],
+    ["quartz","Quartz · rock crystal","A transparent prism with a pointed growth termination. Hardness and fracture matter more than clarity."],
+    ["amethyst","Quartz · amethyst","Multiple pointed crystals oriented differently. Purple is a variety cue only after the material is identified as quartz."]
+  ]},
+  {"title":"Blocky crystals and fine face marks","index":"Cubes; twinning; feldspar / fluorite","cue":"Repeated fine parallel lines on a suitable plagioclase face can support the identification; their absence in one view does not rule it out. Compare feldspar (about Mohs 6) with fluorite (4).","cards":[
+    ["plagioclase-striations","Labradorite · plagioclase","Look closely at the repeated parallel lines on the shiny face. They record multiple twinning."],
+    ["microcline","Amazonite · microcline","Angular faces and blue-green color occur here; neither identifies every potassium feldspar."],
+    ["fluorite","Fluorite · cubes on calcite","Cubic growth does not imply cubic cleavage. Fluorite has four cleavage directions; the pale host is calcite."]
+  ]},
+  {"title":"Metallic-looking minerals","index":"Metallic luster; streak; magnetism","cue":"For brassy material compare reported hardness: pyrite about 6–6.5, chalcopyrite 3.5–4. For dark iron minerals compare red-brown hematite streak against strong magnetism and dark streak in magnetite.","cards":[
+    ["pyrite","Pyrite","Distinct stacks of brassy cubes. Cubes support pyrite here but not all pyrite has this habit."],
+    ["chalcopyrite","Chalcopyrite on quartz","Bronze-yellow material on pale quartz. The dark lower image is a display reflection."],
+    ["hematite","Hematite","Rounded, dark metallic clusters illustrate a habit. A red-brown streak is independent evidence."],
+    ["magnetite","Magnetite","Dark octahedra on matrix. Strong magnetic attraction is independent evidence; it is not visible in this photo."]
+  ]},
+  {"title":"Igneous: size of crystals vs. composition","index":"Fine vs. coarse igneous grains","cue":"Read texture from grains, then classify composition from mineral evidence. Granite/rhyolite are typically felsic; gabbro/basalt mafic. Color alone and grain size alone do not determine composition.","cards":[
+    ["granite","Granite · coarse felsic","Several differently colored interlocking crystals stand out across the face; identify minerals separately."],
+    ["rhyolite","Rhyolite · typically fine felsic","Most of the pale face has no resolvable crystals in this view. Pale color alone does not establish rhyolite."],
+    ["gabbro","Gabbro · coarse mafic","Look for distinct crystalline grains across the face. The material is not a uniform dark mass."],
+    ["basalt","Basalt · typically fine mafic","Follow the continuous face: most grains are not individually resolved. Compare composition before naming a fine rock."]
+  ]},
+  {"title":"Igneous: vesicles and the glassy trap","index":"Vesicles; pumice / scoria","checks":[["Vesicles vs. loose grains","A cavity has no grain boundary of its own. Ash or pumice fragments inside a rock support a pyroclastic material rather than single coherent vesicular lava."],["Obsidian vs. scoria","A smooth curved fracture in a largely solid glassy surface supports obsidian. Numerous round bubble cavities are the decisive observation for a vesicular texture."],["Pore distribution","Compare holes throughout a broken face with pits only on its weathered exterior. A fresh interior matters when weathering has changed the surface."]],"cue":"Vesicles establish former gas bubbles, not rock identity. Texture, reported density and composition work together. A photo does not establish whether a sample floats; use supplied observations rather than a float test.","cards":[
+    ["pumice","Pumice","Foamlike field of many small cavities with thin walls. Often light in color and low density, but neither is absolute."],
+    ["scoria","Scoria","Conspicuous vesicles cut into the dark matrix. Often generally denser than pumice, even with prominent cavities."]
+  ]},
+  {"title":"Sedimentary: clasts and shells","index":"Gravel rounds; shells vs. matrix","cue":"For gravel compare corner shape separately from size/sorting. For carbonate, compare visible shell volume with fine matrix rather than using the color of the sample.","cards":[
+    ["breccia","Breccia","Trace sharp corners of several large fragments. Angularity alone does not identify a unique depositional process."],
+    ["conglomerate","Conglomerate","Rounded gravel grains have smoothed outlines. Rounding can be inherited, so it does not uniquely establish transport distance."],
+    ["coquina","Coquina","Packed shell fragments occupy most of the visible face. Compare fragment fraction, not just the presence of fossils."],
+    ["fossiliferous-limestone","Fossiliferous limestone","Visible fossil sections are embedded in substantial fine matrix on this cut face."]
+  ]},
+  {"title":"Metamorphic: follow the fabric","index":"Slaty cleavage; schist; gneiss","cue":"Planar cleavage → slate candidate; visible aligned flakes → schist candidate; bands of differing mineral proportions → gneiss candidate. Sheen can support phyllite between slate and schist. Not all rocks follow one sequence.","cards":[
+    ["slate","Slate · outcrop","Repeated planar surfaces trace slaty cleavage here. This field view is not a hand-specimen scale comparison."],
+    ["schist","Garnet schist","Look for the aligned micaceous matrix. Garnets are conspicuous here but are not required for schist."],
+    ["gneiss","Gneiss","Alternating light and dark bands through the sample reflect differing mineral proportions. Use the ruler only on this specimen."]
+  ]},
+  {"title":"Metamorphic: pale granular lookalikes","index":"Marble / quartzite / sandstone","checks":[["Marble vs. limestone","Interlocking recrystallized carbonate grains support marble. Fossils, shell fragments or bedding favor limestone."],["Quartzite vs. quartz sandstone","On a fresh break, a quartzite fracture often crosses former grains. In quartz sandstone it more often passes around them. The interior views show grain texture; their crack paths are undocumented."]],"cue":"Quartz-rich quartzite and quartz sandstone can both scratch glass. Calcite marble is softer and can react strongly with dilute acid. Dolomite marble may react weakly.","large_cards":true,"lossless_cards":["cenieh-quartz-arenite","cenieh-quartzite"],"cards":[
+    ["marble","Yule marble","Interlocking carbonate grains can give a sugary face. Compare composition and hardness rather than judging sparkle."],
+    ["quartzite","Harpers Formation quartzite","The broken face is also granular. A hard rock with quartz-rich interlocking grains supports quartzite."],
+    ["cenieh-quartz-arenite","Quartz sandstone · 50× interior","CENIEH.F.017. Coarse grains (>0.25 mm) have visible outlines. Scale bar 1 mm."],
+    ["cenieh-quartzite","Quartzite · 50× interior","CENIEH.216. Recrystallized rock with fine grains (<0.062 mm) gives a more uniform view. Scale bar 1 mm."]
+  ]},
+  {"title":"Field structures: trace lines and ridges","index":"Cross-beds; crack casts; ripples","cue":"Separate the observed pattern from the inference. Establish bedding orientation or top/bottom before interpreting direction, depth, or environment. The images are examples, not one unique process key.","cards":[
+    ["cross-bedding","Cross-beds · Navajo Sandstone","Follow each inclined set to the surface where its layers terminate. Trees give context, not a calibrated scale."],
+    ["mud-cracks","Mud-crack casts · underside","Raised polygon boundaries are sediment fills of old cracks. Relief can distinguish a cast from an open crack."],
+    ["ripple-marks","Ripples · Carmel Formation","Trace the repeated crests. A surface photograph at an angle can hide symmetry; use a cross-section for process evidence."]
+  ]},
+  {"title":"Carbonate lookalikes: texture and composition","index":"Limestone / dolostone","cue":"Describe the grain texture before naming the rock. Fine-grained carbonate can be either limestone or dolostone. A sugary surface is a useful comparison point for dolostone, but carbonate marble can also look sugary.","lossless_cards":["chen-yingshan-micrite","chen-qixia-sucrosic-dolostone","fhwa-fine-limestone","fhwa-very-fine-dolostone"],"cards":[
+    ["chen-yingshan-micrite","Limestone · Yingshan micrite","The face is rough at the scale of the chip. Individual calcite grains are hard to resolve. The initial sample was 96.9% calcite by X-ray diffraction."],
+    ["chen-qixia-sucrosic-dolostone","Dolostone · Qixia Formation","The pale surface has a sugar-like pattern of crystals. The initial sample was 98.8% dolomite by X-ray diffraction."],
+    ["fhwa-fine-limestone","Limestone · fine-grained","Pale flecks break up a dark face. The report identifies the rock as fine-grained limestone. The scale bar is 1 cm."],
+    ["fhwa-very-fine-dolostone","Dolostone · very fine-grained","The gray face has small pits and no readily visible grains. The scale bar is 1 cm. Compare this texture with the sugary dolostone above."]
+  ],"checks":[["Supplied acid observations","A strong reaction on an intact face supports calcite-rich limestone. Weak fizz on an intact face and stronger fizz on a powder support dolostone. Keep face and powder observations separate."],["Mineral evidence","When supplied, composition resolves the limestone–dolostone comparison. X-ray diffraction identifies minerals from their crystal structures. The percentages above are for the starting material in each study sample."]]}
+]

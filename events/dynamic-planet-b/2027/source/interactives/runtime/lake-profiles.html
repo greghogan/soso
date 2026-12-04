@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deep Creek Lake profile station · Dynamic Planet</title>
+  <link rel="stylesheet" href="lake-profiles.css">
+  <script defer src="profiles-data.js"></script>
+  <script defer src="lake-profiles.js"></script>
+</head>
+<body>
+<header>
+  <nav aria-label="Guide navigation"><a href="../study-guide.html#dp-profile">Study guide · Lake profiles</a></nav>
+  <h1>How deep did fall mixing reach?</h1>
+  <p>Compare temperature and dissolved oxygen from two stations at Deep Creek Lake, Maryland. Select a measured interval to calculate how much each property changed.</p>
+</header>
+<main>
+  <form id="profile-controls">
+    <label>Station
+      <select id="station"><option value="DPR0021">Dam (DPR0021)</option><option value="DPR0056">US 219 Bridge (DPR0056)</option></select>
+    </label>
+    <label>Measurement date
+      <select id="date"><option value="2018-08-07">August 7, 2018</option><option value="2018-10-25">October 25, 2018</option></select>
+    </label>
+    <label>Shallower sample <select id="shallow"></select></label>
+    <label>Deeper sample <select id="deep"></select></label>
+  </form>
+
+  <div class="charts" aria-label="Observed profiles">
+    <figure>
+      <figcaption id="temperature-caption">Water temperature (°C)</figcaption>
+      <svg id="temperature" viewBox="0 0 400 310" role="img" aria-labelledby="temperature-caption"></svg>
+    </figure>
+    <figure>
+      <figcaption id="oxygen-caption">Dissolved oxygen (mg/L)</figcaption>
+      <svg id="oxygen" viewBox="0 0 400 310" role="img" aria-labelledby="oxygen-caption"></svg>
+    </figure>
+  </div>
+  <div class="legend"><span class="aug">August 7 · circles</span><span class="oct">October 25 · squares</span><span class="selected">Shaded interval · selected depths</span></div>
+  <p class="result" id="readout" aria-live="polite"></p>
+
+  <section aria-labelledby="questions">
+    <h2 id="questions">Compare a depth transition and a site</h2>
+    <ol>
+      <li>At the dam in August, compare the 8–9 m, 9–10 m and 10–11 m intervals. Which has the largest temperature-gradient magnitude?</li>
+      <li>Switch to October. How does DO change over 16–17 m at the dam? Switch to the bridge. Do the deepest October samples there show a similar oxygen deficit?</li>
+    </ol>
+    <details><summary>Check your interpretation</summary>
+      <p>At the dam, the 9–10 m temperature gradient in August is −2.6 °C/m. The values on either side are −2.1 and −1.6 °C/m.</p>
+      <p>In October at the dam, DO falls from 5.2 to 0.6 mg/L over 16–17 m. October bridge readings remain above 8 mg/L through the deepest sampled depth, 13.8 m. Together with the nearly uniform bridge temperatures, that supports deeper mixing at the bridge relative to its sampled water column. Two dates cannot establish the day of turnover.</p>
+    </details>
+  </section>
+
+  <details>
+    <summary>Measured samples for the selected station and date</summary>
+    <table>
+      <caption id="samples-caption"></caption>
+      <thead><tr><th scope="col">Depth (m)</th><th scope="col">Temperature (°C)</th><th scope="col">Dissolved oxygen (mg/L)</th></tr></thead>
+      <tbody id="samples"></tbody>
+    </table>
+  </details>
+  <p class="credit">Source: Maryland Department of Natural Resources, <a href="https://www.eyesonthebay.dnr.maryland.gov/dcl/DeepCreekLakeReport_2009to2024.cfm">Deep Creek Lake Water &amp; Habitat Quality Data 2009–2024</a>. Plots show measured values at sampled depths. Connecting lines guide the eye.</p>
+</main>
+</body>
+</html>

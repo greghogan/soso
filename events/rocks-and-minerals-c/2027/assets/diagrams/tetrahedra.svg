@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 655 352" role="img" aria-labelledby="title">
+  <title id="title">Connections among silicate tetrahedra</title>
+  <style>
+    text {font-family: 'DejaVu Sans', sans-serif; fill:#172e3c; font-size:19px}
+    .axis {fill:none; stroke:#263e4b; stroke-width:2.5}
+    .grid {fill:none; stroke:#b2c2c8; stroke-width:1; stroke-dasharray:5 5}
+    .guide {fill:none; stroke:#365d68; stroke-width:1.6; stroke-dasharray:5 4}
+    .line {fill:none; stroke:#153e4d; stroke-width:3; stroke-linejoin:round}
+    .field {font-weight:700}
+    .small {font-size:16px}
+    .path {fill:none; stroke:#116d70; stroke-width:3.5; stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#116d70"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+<g transform="translate(98 81)">
+  <text y="-50" text-anchor="middle" class="field">Isolated</text>
+  <circle cx="0.0" cy="0.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <text y="61" text-anchor="middle" class="small">SiO₄ · olivine</text></g>
+<g transform="translate(329 81)">
+  <text y="-50" text-anchor="middle" class="field">Paired</text>
+  <polyline points="-23.0,0.0 23.0,0.0" class="line"/>
+  <circle cx="-23.0" cy="0.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="23.0" cy="0.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <text y="61" text-anchor="middle" class="small">Si₂O₇ · epidote groups</text></g>
+<g transform="translate(557 81)">
+  <text y="-50" text-anchor="middle" class="field">Single chain</text>
+  <polyline points="-66.0,8.0 -22.0,-8.0" class="line"/>
+  <polyline points="-22.0,-8.0 22.0,8.0" class="line"/>
+  <polyline points="22.0,8.0 66.0,-8.0" class="line"/>
+  <circle cx="-66.0" cy="8.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-22.0" cy="-8.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="22.0" cy="8.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="66.0" cy="-8.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <text y="61" text-anchor="middle" class="small">SiO₃ repeat · augite</text></g>
+<g transform="translate(98 245)">
+  <text y="-50" text-anchor="middle" class="field">Ring</text>
+  <polyline points="38.0,0.0 19.0,32.9" class="line"/>
+  <polyline points="19.0,32.9 -19.0,32.9" class="line"/>
+  <polyline points="-19.0,32.9 -38.0,0.0" class="line"/>
+  <polyline points="-38.0,0.0 -19.0,-32.9" class="line"/>
+  <polyline points="-19.0,-32.9 19.0,-32.9" class="line"/>
+  <polyline points="19.0,-32.9 38.0,0.0" class="line"/>
+  <circle cx="38.0" cy="0.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="19.0" cy="32.9" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-19.0" cy="32.9" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-38.0" cy="0.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-19.0" cy="-32.9" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="19.0" cy="-32.9" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <text y="61" text-anchor="middle" class="small">Si₆O₁₈ · beryl</text></g>
+<g transform="translate(329 245)">
+  <text y="-50" text-anchor="middle" class="field">Sheet</text>
+  <polyline points="-54.0,-22.0 -18.0,-35.0" class="line"/>
+  <polyline points="-18.0,-35.0 18.0,-22.0" class="line"/>
+  <polyline points="18.0,-22.0 54.0,-35.0" class="line"/>
+  <polyline points="-54.0,-22.0 -54.0,21.0" class="line"/>
+  <polyline points="18.0,-22.0 18.0,21.0" class="line"/>
+  <polyline points="-54.0,21.0 -18.0,35.0" class="line"/>
+  <polyline points="-18.0,35.0 18.0,21.0" class="line"/>
+  <polyline points="18.0,21.0 54.0,35.0" class="line"/>
+  <circle cx="-54.0" cy="-22.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-18.0" cy="-35.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="18.0" cy="-22.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="54.0" cy="-35.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-54.0" cy="21.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-18.0" cy="35.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="18.0" cy="21.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="54.0" cy="35.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <text y="61" text-anchor="middle" class="small">Si₂O₅ repeat · mica</text></g>
+<g transform="translate(557 245)">
+  <text y="-50" text-anchor="middle" class="field">Framework</text>
+  <polyline points="0.0,0.0 -54.0,5.0" class="line"/>
+  <polyline points="0.0,0.0 7.0,-36.0" class="line"/>
+  <polyline points="0.0,0.0 54.0,20.0" class="line"/>
+  <polyline points="0.0,0.0 -10.0,37.0" class="line"/>
+  <circle cx="0.0" cy="0.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-54.0" cy="5.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="7.0" cy="-36.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="54.0" cy="20.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <circle cx="-10.0" cy="37.0" r="10" fill="#d9ebec" stroke="#193f4b" stroke-width="2"/>
+  <text y="61" text-anchor="middle" class="small">SiO₂ repeat · quartz</text></g>
+  <path d="M16 154H638" stroke="#d7e2e5" stroke-width="1.5"/>
+  <text x="327" y="339" text-anchor="middle" class="small">Circle = tetrahedron center  ·  Line = shared oxygen</text>
+</svg>

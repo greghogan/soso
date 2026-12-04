@@ -1,0 +1,123 @@
+{
+  "sources": [
+    {
+      "id": "CC-RULES",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C66, §§1–4"
+    },
+    {
+      "id": "CC-COURSE",
+      "title": "Science Olympiad Code Craze course, C",
+      "url": "https://codehs.com/course/ScienceOlympiadHS/explore",
+      "author": "CodeHS",
+      "locator": "2026–27 course outline"
+    },
+    {
+      "id": "CC-HISTORICAL",
+      "title": "CodeHS 2025–26 practice module, C",
+      "url": "https://codehs.com/course/ScienceOlympiadHS/module/43332",
+      "author": "CodeHS",
+      "locator": "Public historical activity formats and names"
+    },
+    {
+      "id": "CC-TRIALS",
+      "title": "National featured trial resources",
+      "url": "https://www.soinc.org/learn/trial-events",
+      "author": "Science Olympiad",
+      "locator": "Code Craze listing, practice and registration resources"
+    },
+    {
+      "id": "CC-PYTHON",
+      "title": "The Python tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "author": "Python Software Foundation",
+      "locator": "Types, console input, output and expressions"
+    },
+    {
+      "id": "CC-CONTROL",
+      "title": "Control flow tools",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "author": "Python Software Foundation",
+      "locator": "Branch choice, ranges, loops and functions"
+    },
+    {
+      "id": "CC-ERRORS",
+      "title": "Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html",
+      "author": "Python Software Foundation",
+      "locator": "Syntax, runtime errors and specific handlers"
+    },
+    {
+      "id": "CC-DATA",
+      "title": "Data structures",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "author": "Python Software Foundation",
+      "locator": "Collections, mutability and dictionaries"
+    },
+    {
+      "id": "CC-CRYPTO",
+      "title": "Cryptographic standards and guidelines",
+      "url": "https://csrc.nist.gov/Projects/cryptographic-standards-and-guidelines",
+      "author": "NIST",
+      "locator": "Encryption, hashes, signatures and key management"
+    },
+    {
+      "id": "CC-TLS",
+      "title": "The TLS Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "author": "Eric Rescorla and IETF",
+      "locator": "Handshake, authentication and record protection"
+    },
+    {
+      "id": "CC-METRICS",
+      "title": "Classification metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "author": "Google",
+      "locator": "False positives, precision and recall"
+    },
+    {
+      "id": "CC-AIRISK",
+      "title": "Artificial Intelligence Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "author": "NIST",
+      "locator": "Trustworthiness, risks and evaluation"
+    },
+    {
+      "id": "CC-LIB",
+      "title": "The Python Standard Library",
+      "url": "https://docs.python.org/3/library/",
+      "author": "Python Software Foundation",
+      "locator": "CSV, statistics, random and math"
+    },
+    {
+      "id": "CC-SEARCH",
+      "title": "Informed Search",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html",
+      "author": "University of California, Berkeley · CS 188",
+      "locator": "Cost-aware search and Manhattan distance"
+    },
+    {
+      "id": "CC-LEARN",
+      "title": "Evaluating on a separate test set",
+      "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+      "author": "Google",
+      "locator": "Training, validation, test and leakage"
+    },
+    {
+      "id": "CC-QUBIT",
+      "title": "Quantum information in single systems",
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information",
+      "author": "IBM Quantum Learning",
+      "locator": "States, probability and the Hadamard operation"
+    },
+    {
+      "id": "CC-QMULTI",
+      "title": "Quantum information in multiple systems",
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information",
+      "author": "IBM Quantum Learning",
+      "locator": "Multiple-system measurement and entanglement"
+    }
+  ]
+}

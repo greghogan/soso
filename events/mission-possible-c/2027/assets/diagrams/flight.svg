@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" width="720" height="226" role="img"><title>Top flight guide and internal receiving chute</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<rect x="32" y="116" width="646" height="87" rx="0" fill="#f4f8f7" stroke="#475c64" stroke-width="1.8"/>
+<line x1="32" y1="116" x2="678" y2="116" stroke="#176c6c" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="77" y1="150" x2="258" y2="121" stroke="#176c6c" stroke-width="2"/>
+<polygon points="156,138 139,173 173,173" fill="#f5e9d9" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="251" cy="109" r="12" fill="#f5e9d9" stroke="#a45522" stroke-width="2"/>
+<path d="M253 107Q368 -42 515 110" stroke="#176c6c" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="516" cy="110" r="12" fill="#f5e9d9" stroke="#a45522" stroke-width="2"/>
+<path d="M489 145L510 175H573L597 145" stroke="#176c6c" fill="#d4e9df" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="113" y="193" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Lever and stop</text>
+<text x="546" y="194" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Internal catch</text>
+<line x1="253" y1="93" x2="516" y2="93" stroke="#173341" stroke-width="2"/>
+<line x1="253" y1="87" x2="253" y2="99" stroke="#173341" stroke-width="2"/>
+<line x1="516" y1="87" x2="516" y2="99" stroke="#173341" stroke-width="2"/>
+<text x="384.5" y="115" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal"></text>
+<text x="383" y="144" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Mark ≥ 200 mm at the top</text>
+<text x="362" y="27" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="middle" font-weight="bold">Free flight above the device</text>
+</svg>

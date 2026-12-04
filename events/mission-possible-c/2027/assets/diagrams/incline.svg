@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 239" width="720" height="239" role="img"><title>Loaded incline with marked horizontal run and vertical rise</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<polygon points="90,170 432,72 432,170" fill="white" stroke="#475c64" stroke-width="2" stroke-linejoin="round"/>
+<path d="M90 169L435 70" stroke="#176c6c" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="435" y1="70" x2="435" y2="170" stroke="#a45522" stroke-width="2" stroke-dasharray="6 5"/>
+<g transform="rotate(-16 175 139)">
+<rect x="144" y="113" width="64" height="25" rx="1" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<circle cx="155" cy="141" r="6" fill="#173341" stroke="none" stroke-width="2"/>
+<circle cx="196" cy="141" r="6" fill="#173341" stroke="none" stroke-width="2"/>
+</g>
+<circle cx="444" cy="67" r="14" fill="white" stroke="#173341" stroke-width="2"/>
+<line x1="441" y1="75" x2="498" y2="75" stroke="#173341" stroke-width="2"/>
+<line x1="498" y1="75" x2="498" y2="164" stroke="#173341" stroke-width="2"/>
+<rect x="481" y="157" width="35" height="29" rx="2" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<path d="M475 110V199H521V110" stroke="#176c6c" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540" y="138" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Guided input</text>
+<text x="540" y="159" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">280 g driver</text>
+<text x="295" y="88" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="normal">292 mm slope</text>
+<text x="424" y="153" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="end" font-weight="normal">110 mm rise</text>
+<line x1="90" y1="196" x2="432" y2="196" stroke="#173341" stroke-width="2"/>
+<line x1="90" y1="190" x2="90" y2="202" stroke="#173341" stroke-width="2"/>
+<line x1="432" y1="190" x2="432" y2="202" stroke="#173341" stroke-width="2"/>
+<text x="261.0" y="218" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">270 mm horizontal run</text>
+</svg>

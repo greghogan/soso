@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 265" width="720" height="265" role="img"><title>Constant-head water supply and tipping receiver</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<rect x="39" y="37" width="174" height="102" rx="4" fill="#eaf5f4" stroke="#176c6c" stroke-width="1.8"/>
+<rect x="40" y="73" width="172" height="64" rx="0" fill="#b4d8d5" stroke="none" stroke-width="1.8"/>
+<path d="M143 17V100" stroke="#173341" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="146" cy="92" r="4" fill="white" stroke="#176c6c" stroke-width="2"/>
+<circle cx="147" cy="82" r="5" fill="white" stroke="#176c6c" stroke-width="2"/>
+<path d="M213 112H291V156" stroke="#176c6c" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="241" y="97" width="22" height="28" rx="3" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<text x="16" y="24" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Air tube</text>
+<line x1="94" y1="21" x2="137" y2="21" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="222" y="73" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Pin-held outlet clamp</text>
+<line x1="266" y1="81" x2="254" y2="96" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="290" y1="157" x2="290" y2="170" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M257 165V203H332V165" stroke="#176c6c" fill="#d5ebe7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="263" y1="207" x2="468" y2="207" stroke="#173341" stroke-width="2"/>
+<polygon points="373,208 357,234 389,234" fill="#f5e9d9" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<rect x="436" y="191" width="28" height="13" rx="1" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<line x1="466" y1="199" x2="523" y2="151" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="531" y="129" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Beam tips,</text>
+<text x="531" y="150" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">clears release pin</text>
+<text x="416" y="182" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#173341" text-anchor="middle" font-weight="normal">Adjustable mass</text>
+<path d="M214 198V248H529V198" stroke="#475c64" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="371" y="261" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Secondary containment</text>
+<text x="54" y="166" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Air tip sets the head</text>
+</svg>

@@ -1,0 +1,11 @@
+% Keep the project attribution and license in PDF properties, not on the page.
+\newcommand{\sosoauthor}{Science Olympiad Study Omnibrary}
+\newcommand{\sosopdfmetadata}{\hypersetup{pdfauthor={\sosoauthor},pdfsubject={Original educational content: CC BY 4.0. Licensing and exceptions: https://github.com/greghogan/soso/blob/main/LICENSE.md}}}
+% Published PDFs live in events/<slug>/<year>/; keep links relative to the PDF.
+\newcommand{\sosobreadcrumb}[4]{% year, slug, event label, event display style
+  \href{../../../index.html}{\textbf{SOSO}}%
+  \enspace\textgreater\enspace
+  \href{../../../index.html\#year-#1}{#1}%
+  \enspace\textgreater\enspace
+  {\href{./index.html}{#4{#3}}}%
+}

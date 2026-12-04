@@ -1,0 +1,68 @@
+\RequirePackage{fix-cm}
+\documentclass[9pt,letterpaper]{extarticle}
+\usepackage[margin=.40in,top=.36in,bottom=.43in,footskip=16pt]{geometry}
+\usepackage{lmodern,amsmath}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Designer Genes C}{2027}{2}{designer-genes-c}
+\hypersetup{pdftitle={Designer Genes C 2027 Exam Reference}}
+\setlength{\parskip}{2.75pt}
+\setlength{\emergencystretch}{12pt}
+\newcommand{\entry}[2]{\par\vspace{.7pt}\textbf{#1}\enspace#2\par}
+\newenvironment{columns}{\noindent\begin{minipage}[t]{.483\textwidth}\raggedright}{\end{minipage}\par}
+\newcommand{\rightcolumn}{\end{minipage}\hfill\begin{minipage}[t]{.483\textwidth}\raggedright}
+\begin{document}\fontsize{11.0}{13.3}\selectfont
+\examheading{1 · Crosses, chromosomes and populations}{Use the cross and its assumptions to compute. Use the observations to test the cross.}
+\begin{columns}
+\examsection{Crosses and probability}
+\entry{Segregation}{A diploid heterozygote passes one allele per gamete, usually half of each. Genotype and phenotype must be tracked separately. Dominance describes the heterozygote, regardless of allele frequency.}
+\entry{Single locus}{\(Aa\times Aa\) gives \(1:2:1\) genotypes, \(3:1\) phenotypes with full dominance. Among \(A\_\), \(2/3\) are \(Aa\). Cross to \(aa\) to distinguish \(AA\) and \(Aa\) by progeny.}
+\entry{Independent loci}{\(AaBb\) gives four equiprobable gametes under independence. A double heterozygote self-cross yields \(9:3:3:1\) for separate fully dominant traits. Multiply independent conditions. Add mutually exclusive ways to qualify.}
+\entry{Trials}{Exactly one in \(n\) trials with fixed probability \(p\) gives \(np(1-p)^{n-1}\). At least one gives \(1-(1-p)^n\). Expected count \(= Np\).}
+\examsection{Pedigree elimination}
+\entry{Recessive}{Unaffected carrier parents can have an affected child. An X-linked recessive affected daughter in the simplified full-penetrance model needs a recessive paternal X. A son gets his X from his genetic mother.}
+\entry{Dominant}{Under full penetrance and no new mutation, an affected child of two unaffected parents conflicts with a dominant model. A small pedigree can fit more than one model.}
+\examsection{Interactions and linkage}
+\entry{Three independent loci}{Triple heterozygote makes eight equally likely gametes. In \(AaBbCc\) self, exactly two dominant phenotypes has probability \(27/64\). Motivate the product per locus.}
+\entry{Pool genotype cells}{Different alleles at one locus may share or blend phenotype. Complementation can restore \(AaBb\) from \(AAbb\times aaBB\). A dominant inhibitor example gives \(13:3\).}
+\entry{State and Nationals}{Recombinant progeny / total \(\times100\) approximates cM for a short interval. At Nationals, compare parentals with double crossovers to find the middle locus. Include both double-crossover classes in both interval numerators.}
+\rightcolumn
+\examsection{Cell division}
+\entry{Count centromeres}{S phase doubles DNA content and leaves the chromosome count unchanged. Mitosis separates sisters. Meiosis I separates homologs; meiosis II separates sisters.}
+\entry{Crossing over}{Nonsister chromatids in homolog pairs can exchange corresponding segments during prophase I. A recombinant class depends on the original allele phase.}
+\entry{Karyotype}{Compare chromosome count, relative length, centromere and bands. Trisomy has an extra member in a group. Structural changes can preserve chromosome count.}
+\entry{Nondisjunction}{One affected meiosis I can give \(2,2,0,0\) copies among products. One affected meiosis II lineage gives \(2,0,1,1\). A single two-copy product fits either.}
+\examsection{Population calculations}
+\entry{Observed allele fraction}{\(p_A=(2N_{AA}+N_{Aa})/(2N)\). \(q=1-p\). Under random gamete union the model gives \(p^2,2pq,q^2\). A recessive trait fraction equals \(q^2\) only under the relevant genotype and equilibrium assumptions.}
+\entry{Model assumptions}{Random mating, negligible drift, no net migration, mutation or selection in the ideal equilibrium model. Pooling populations can create a pooled heterozygote deficit.}
+\entry{Frequency change}{Drift samples randomly. A bottleneck reduces an existing population. A founder event creates a new population from a subset. For migrant fraction \(m\), mix \(p'=(1-m)p_{\rm res}+mp_{\rm mig}\). For selection multiply each genotype fraction by its relative fitness, then renormalize.}
+\entry{Additivity}{\(2n+1\) possible F2 additive scores for equal unlinked effects. For fixed parents under the simple model, estimated \(n=(\bar P_1-\bar P_2)^2/(8V_G)\).}
+\entry{State/Nationals · Heritability}{\(H^2=V_G/V_P\), \(h^2=V_A/V_P\), and realized estimate \(R/S\). \(R\) is offspring mean change. \(S\) is selected-parent mean minus original mean.}
+\entry{Gene trees}{\href{https://doi.org/10.2307/2412448}{Homologs share ancestry}. At the relevant node, speciation gives orthologs and duplication gives paralogs. An organellar tree may differ from a nuclear tree.}
+\end{columns}
+\newpage
+\examheading{2 · DNA, expression and experimental evidence}{Locate the direction of copying and identify what the measured signal represents.}
+\begin{columns}
+\examsection{DNA and replication}
+\entry{Structure}{Sugar–phosphate backbone and complementary bases \(A\!:\!T\), \(G\!:\!C\). Reverse the complement to report both strands \(5'\) to \(3'\). Chromatin packages nuclear DNA. Euchromatin is usually more accessible than heterochromatin.}
+\entry{\href{https://doi.org/10.1101/cshperspect.a010116}{Fork direction}}{Helicase opens the duplex, polymerase reads a template \(3'\) to \(5'\), and both daughters extend \(5'\) to \(3'\). Leading synthesis follows the fork; lagging synthesis uses fragments. Primer replacement and ligase close discontinuities. Proofreading checks the newly added end.}
+\entry{Mutation}{Substitution can be synonymous, missense or nonsense. A coding insertion or deletion shifts downstream frame unless its net length is a multiple of three. Inversions, duplications and translocations change context or dosage.}
+\examsection{DNA to RNA to protein}
+\entry{Transcription}{Initiation uses a promoter and factors. Polymerase makes RNA \(5'\) to \(3'\) from the template. Typical eukaryotic mRNA is capped, spliced and polyadenylated. Splicing can change exon content. The coding strand matches the retained RNA with T replaced by U.}
+\entry{Translation}{The start establishes the reading frame; mRNA codons match tRNA anticodons with A, P and E ribosome sites. A stop recruits a release factor. Compare sequence, abundance and protein function separately.}
+\entry{Repair}{Excision removes a segment around a bulky lesion. End joining reconnects broken DNA ends, sometimes changing the junction. Homology-directed repair uses intact corresponding sequence.}
+\entry{Cis or trans}{A promoter, enhancer or silencer is linked to the regulated DNA. A diffusible factor acts in trans. Allele-specific RNA in the same F1 can suggest a cis effect. Control for measurement and stability.}
+\entry{State/Nationals}{Telomerase extends a \(3'\) end from its RNA template. V(D)J changes recognition-region composition. Class switching can retain that region while changing constant region. DNA transposons move as DNA; retroelements use an RNA intermediate.}
+\rightcolumn
+\examsection{Choose a measurement}
+\entry{PCR and sequence}{Denaturation separates; annealing binds primers; extension copies. Sanger gives targeted base identity. Reverse-transcription qPCR gives a selected RNA-associated readout. Error-prone copying generates variation.}
+\entry{\href{https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet}{Short or long reads}}{Illumina typically gives many short reads. Nanopore tends to give longer reads with different error profiles. A read spanning unique flanks can assign variants inside a repeat.}
+\entry{Cloning evidence}{Verify the insert and its junctions separately from RNA and protein signals. Restriction, overlap and compatible-end assembly affect the DNA step. Transient signal need not persist through divisions.}
+\entry{Function tests}{Knockout removes function; knockdown reduces it. Compare with control and rescue for necessity. Gain of activity in a context that lacks the trait tests sufficiency.}
+\entry{\href{https://doi.org/10.1038/340245a0}{Yeast two-hybrid}}{A reporter can support interaction when binding and activation functions are brought together. Check lone-component activation and missing expression.}
+\examsection{State and Nationals · Advanced assays}
+\entry{\href{https://www.encodeproject.org/chip-seq/transcription_factor/}{ChIP-seq}}{Position-specific enrichment of protein-associated DNA or chromatin marks, subject to specificity and controls.}
+\entry{\href{https://doi.org/10.1126/science.1181369}{Hi-C}}{Contact frequency between bins. Proximity does not establish expression effect.}
+\entry{RNA-seq}{Bulk averages a mixture. Single-cell readouts can separate differences in abundance per cell from differences in the proportions of cell types. Low counts and sparse reads limit inference.}
+\end{columns}
+\end{document}

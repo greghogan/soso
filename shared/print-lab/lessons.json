@@ -1,0 +1,226 @@
+{
+  "2027": {
+    "boomilever-b": {
+      "boom-baseline-datums": [
+        "boomilever-seat-spacer"
+      ],
+      "boom-fit": [
+        "boom-pad-locator"
+      ]
+    },
+    "boomilever-c": {
+      "boom-baseline-datums": [
+        "boomilever-seat-spacer"
+      ],
+      "boom-fit": [
+        "boom-pad-locator"
+      ]
+    },
+    "elastic-launched-glider-b": {
+      "elg-incidence": [
+        "glider-tip-jig"
+      ],
+      "elg-structure": [
+        "wing-tip-pattern",
+        "flight-balance-stand"
+      ]
+    },
+    "electric-vehicle-c": {
+      "evc-chassis": [
+        "axle-v-block"
+      ],
+      "evc-drive": [
+        "ev-bearing-body",
+        "ev-bearing-cap"
+      ]
+    },
+    "engineering-cad-c": {
+      "cadc-flanged-bushing": [
+        "bore-ladder"
+      ],
+      "cadc-cross-pin": [
+        "cross-pin"
+      ],
+      "cadc-index-round": [
+        "station-base",
+        "station-pin",
+        "station-pad"
+      ]
+    },
+    "hovercraft-b": {
+      "hover-choices": [
+        "hover-shutter-gauge"
+      ],
+      "hover-bays": [
+        "hover-roll-tray",
+        "hover-roll-keeper"
+      ]
+    },
+    "hovercraft-c": {
+      "hover-choices": [
+        "hover-shutter-gauge"
+      ],
+      "hover-bays": [
+        "hover-roll-tray",
+        "hover-roll-keeper"
+      ]
+    },
+    "hydraulics-b": {
+      "hyd-deck": [
+        "hyd-rail-gauge"
+      ],
+      "hyd-reach": [
+        "hyd-end-block",
+        "hyd-carriage",
+        "hyd-finger",
+        "hyd-barrel-saddle",
+        "hyd-barrel-cap"
+      ]
+    },
+    "hydraulics-c": {
+      "hyd-deck": [
+        "hyd-rail-gauge"
+      ],
+      "hyd-reach": [
+        "hyd-end-block",
+        "hyd-carriage",
+        "hyd-finger",
+        "hyd-barrel-saddle",
+        "hyd-barrel-cap"
+      ]
+    },
+    "junkyard-challenge-c": {
+      "jcc-coin-alternatives": [
+        "sorter-windows"
+      ],
+      "jcc-coin-rehearsal": [
+        "sort-tray",
+        "sort-bridge",
+        "sorter-windows"
+      ]
+    },
+    "mission-possible-c": {
+      "mpc-coins": [
+        "coin-throat"
+      ],
+      "mpc-levers": [
+        "mission-stop-plate",
+        "mission-lever-arm",
+        "mission-pivot-bush"
+      ]
+    },
+    "ping-pong-parachute-b": {
+      "ppp-pattern": [
+        "canopy-corner-template"
+      ],
+      "ppp-carrier": [
+        "chute-card-former",
+        "chute-line-comb"
+      ]
+    },
+    "ping-pong-parachute-c": {
+      "ppp-pattern": [
+        "canopy-corner-template"
+      ],
+      "ppp-carrier": [
+        "chute-card-former",
+        "chute-line-comb"
+      ]
+    },
+    "protein-builders-b": {
+      "pbb-spacing": [
+        "spacing-comb"
+      ],
+      "pbb-handoff": [
+        "bench-card",
+        "bench-card-foot",
+        "tie-stop"
+      ]
+    },
+    "protein-modeling-c": {
+      "protein-gauge-comparison": [
+        "model-square"
+      ],
+      "model-audit": [
+        "bench-card",
+        "bench-card-foot"
+      ]
+    },
+    "roller-coaster-b": {
+      "track-joints": [
+        "coaster-joint-saddle"
+      ],
+      "timing-insert": [
+        "coaster-track-coupon"
+      ],
+      "baseline-route": [
+        "coaster-return",
+        "coaster-entry",
+        "coaster-exit"
+      ]
+    },
+    "scrambler-b": {
+      "scr-chassis": [
+        "scrambler-axle-square"
+      ],
+      "scr-arc": [
+        "scr-steering-truck",
+        "scr-shaft-cap",
+        "scr-pivot-bush"
+      ]
+    },
+    "thermodynamics-b": {
+      "thermo-build-baseline": [
+        "thermo-stop-template"
+      ],
+      "thermo-build-reflector": [
+        "thermo-cup-locator",
+        "thermo-throat-square",
+        "thermo-slope-block",
+        "thermo-hem-form"
+      ]
+    },
+    "thermodynamics-c": {
+      "thermo-build-baseline": [
+        "thermo-stop-template"
+      ],
+      "thermo-build-reflector": [
+        "thermo-cup-locator",
+        "thermo-throat-square",
+        "thermo-slope-block",
+        "thermo-hem-form"
+      ]
+    },
+    "water-quality-b": {
+      "wq-build-prototype": [
+        "water-stem-coupon",
+        "water-stem-jig"
+      ],
+      "wq-build-float-comparison": [
+        "water-float-body",
+        "water-ballast-tray",
+        "water-float-cap"
+      ]
+    },
+    "water-quality-c": {
+      "wq-build-prototype": [
+        "water-stem-coupon",
+        "water-stem-jig"
+      ],
+      "wq-build-float-comparison": [
+        "water-float-body",
+        "water-ballast-tray",
+        "water-float-cap"
+      ]
+    },
+    "wright-stuff-c": {
+      "wsc-wing": [
+        "wright-tip-block"
+      ],
+      "wsc-airframe": [
+        "wing-rib-template",
+        "wing-post-comb"
+      ]
+    }
+  }
+}

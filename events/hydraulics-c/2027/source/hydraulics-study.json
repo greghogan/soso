@@ -1,0 +1,386 @@
+{
+  "lesson_imports": {
+    "hydraulics": "events/hydraulics-b/2027/source/hydraulics-study.json"
+  },
+  "lessons": [
+    {
+      "id": "hyd-brief",
+      "chapter": "Density and fluids at rest",
+      "title": "What changes in the Division C trial?",
+      "deck": "The written test applies quantitative flow models. The device requirements match Division B.",
+      "panels": [
+        [
+          "2027 national format",
+          "A team of up to two has about 50 minutes. Part I assesses density and fluid mechanics. Part II uses an impounded hand-syringe device. Bring writing tools, up to two Class III calculators and a paper note collection of any size. Pages may come out of their container. Impound the prebuilt device, tools and spares with all needed water already sealed in the hydraulics."
+        ],
+        [
+          "Written scope and math",
+          "Expect questions from density, pressure and Pascal’s principle, gas laws, buoyancy and stability, hydraulic design, and flow. Division C explicitly includes continuity, Reynolds number and flow regimes, Hagen–Poiseuille flow, the Bernoulli equation, and Stokes flow and law. Use metric units and suitable significant figures unless directed otherwise. The manual allows ordinary arithmetic, powers, simple algebra and geometry."
+        ],
+        [
+          "Season and local format",
+          "This is the first national featured-trial Hydraulics C in the available 2018–2027 manuals. Earlier local pilots may have used other formats. Virginia published device-only testing for its 2027 state trial. Check your tournament’s notice before dividing practice time."
+        ]
+      ],
+      "question": "A team has paper notes, a second Class III calculator and a spare bottle of colored water. Which can be used in the national format?",
+      "answer": "Paper notes and the second Class III calculator are allowed. Coloring in the sealed working water is permitted. All water needed for the device must already be inside it at impound. The spare bottle cannot go into impound or be used to top off at the venue.",
+      "sources": [
+        "HY-RULES",
+        "HY-TRIAL",
+        "HY-VA"
+      ]
+    },
+    {
+      "id": "hyd-density",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-measure",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-depth",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-manometer",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-gas-state",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-gas-laws",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-buoyancy",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-stability",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-syringes",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-components",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-flow",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hydc-continuity",
+      "chapter": "Measure and model moving fluids",
+      "title": "Follow the volume through a split or narrowing",
+      "deck": "Calculate flow rate from collected volume or from area and average speed.",
+      "panels": [
+        [
+          "Count what crosses a section",
+          "Volume flow rate Q measures volume per time. A faster stream at the same area carries more fluid each second. Speed varies across a real pipe, so use the area-averaged speed. In a steady incompressible stream with no leak or storage, the same volume per second passes each section. At a junction, total inflow equals total outflow."
+        ],
+        [
+          "Worked example · split line",
+          "The main line has an 8.0 mm inside diameter and mean speed 0.30 m/s. Its area is about 50.3 mm², so the inflow is 15.1 mL/s. One branch is 4.0 mm across and carries water at 0.40 m/s, about 5.0 mL/s. The other branch carries the difference, about 10.1 mL/s. A 5.0 mm bore has about 19.6 mm² area, so its mean speed is about 0.51 m/s."
+        ],
+        [
+          "When volume is not conserved",
+          "The mass flow rate is density × area × mean speed. For a steady gas stream with an appreciable density change, conserve that product. Carry the given density on each side instead of setting volume flow rates equal. For steady incompressible flow the density cancels."
+        ]
+      ],
+      "question": "A gas flows steadily through two equal areas. It reaches the first section at 1.20 kg/m³ and 3.0 m/s, then expands to 0.90 kg/m³. Find the mean speed at the second section and describe its volume flow rate.",
+      "answer": "Mass is conserved, so 1.20 × 3.0 = 0.90 × 4.0 when area is the same. The second mean speed is 4.0 m/s and its volume flow is 4/3 of the first. A parcel occupies more volume at the lower density.",
+      "sources": [
+        "HY-RULES",
+        "HY-FLOW"
+      ],
+      "display_equations": [
+        {
+          "tex": "Q=\\frac{\\Delta V}{\\Delta t}=A\\bar v",
+          "mathml": "<mi>Q</mi><mo>=</mo><mfrac><mrow><mo>Δ</mo><mi>V</mi></mrow><mrow><mo>Δ</mo><mi>t</mi></mrow></mfrac><mo>=</mo><mi>A</mi><mover accent=\"true\"><mi>v</mi><mo>¯</mo></mover>",
+          "after_panel": 0
+        }
+      ],
+      "figure": {
+        "file": "source/figures/hydc-split.svg",
+        "alt": "A large pipe divides into two smaller pipes. Arrows and labels show a 15.1 mL/s inflow and 5.0 and 10.1 mL/s outflows.",
+        "caption": "Add branch flow rates. Unequal branch areas can produce unequal speeds even at equal flow.",
+        "print_width_pt": 444,
+        "height_pt": 156,
+        "after_panel": 1
+      }
+    },
+    {
+      "id": "hydc-bernoulli",
+      "chapter": "Measure and model moving fluids",
+      "title": "Account for pressure, speed and elevation",
+      "deck": "Compare static taps against the ideal energy balance.",
+      "panels": [
+        [
+          "Energy per volume along a streamline",
+          "In steady incompressible flow with negligible viscosity-related loss and no added work, static pressure p, kinetic energy per volume and gravitational energy per volume trade off. Each term has units of pascals. Use one elevation datum and the same pressure reference at both taps. In a simple ideal pipe problem, use the section speeds supplied or calculated from continuity."
+        ],
+        [
+          "Worked example · water flowing up a reducer",
+          "Water has density 1000 kg/m³. A 12 mm pipe carrying water at 0.30 m/s narrows to 6 mm, so the ideal speed at the second tap is 1.20 m/s. That tap is 0.25 m higher. The speed term costs 675 Pa and the elevation term costs about 2450 Pa. The ideal static pressure drop is about 3.13 kPa. If matched taps read a drop of 4.1 kPa under those conditions, about 1.0 kPa is unexplained by the ideal speed and elevation terms. In a steady passive line with verified taps, dissipation is a candidate."
+        ],
+        [
+          "What happens after a widening",
+          "A widening lowers the mean speed and can recover some static pressure. In a real horizontal expansion, eddies and shear can dissipate energy. Static pressure can rise downstream while the total mechanical energy per volume decreases."
+        ]
+      ],
+      "question": "At equal height, water goes from 1.0 to 0.50 m/s in a widening. A downstream static tap rises by 180 Pa. How much ideal pressure recovery would you predict at density 1000 kg/m³, and what gap remains?",
+      "answer": "Ideal recovery is ½ × 1000 × (1.0² − 0.50²) = 375 Pa, about 380 Pa. The measured recovery is about 195 Pa smaller, roughly 200 Pa. If the measurements and assumptions hold, this is the loss expressed as mechanical energy per unit volume.",
+      "sources": [
+        "HY-RULES",
+        "HY-FLOW"
+      ],
+      "display_equations": [
+        {
+          "tex": "p+\\tfrac12\\rho v^2+\\rho gz=\\text{constant}",
+          "mathml": "<mi>p</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>z</mi><mo>=</mo><mtext>constant</mtext>",
+          "after_panel": 0
+        }
+      ]
+    },
+    {
+      "id": "hydc-reynolds",
+      "chapter": "Measure and model moving fluids",
+      "title": "Estimate the regime before choosing a loss model",
+      "deck": "Reynolds number compares the importance of inertia and viscosity.",
+      "panels": [
+        [
+          "Pick the speed and length scale",
+          "For a round pipe use the inside diameter D and cross-section mean speed. Dynamic viscosity μ is given in Pa·s. With density in kg/m³ and speed in m/s, Reynolds number has no units. Laminar flow has orderly layers, while turbulent flow has fluctuating eddies that mix fluid across the pipe."
+        ],
+        [
+          "What a dye streak reveals",
+          "Reynolds introduced a thin colored streak into water flowing through a glass tube. At low speeds the streak remained distinct. At higher speeds it broke up and mixed. In ordinary round-pipe problems a value below about 2300 commonly suggests laminar flow, above about 4000 commonly suggests turbulence, and the interval is transitional. Inlet disturbances and geometry can shift the behavior. Use thresholds specified by the problem."
+        ],
+        [
+          "Worked example · change one assumption",
+          "In a 3.0 mm bore carrying 2.0 mL/s of water, mean speed is 0.28 m/s. Using 1000 kg/m³ and 0.0010 Pa·s gives Re ≈ 850. At a fixed flow rate, narrowing the pipe raises mean speed approximately as one over the diameter squared, so Re rises as one over diameter. At a fixed pressure difference, the flow rate itself changes."
+        ]
+      ],
+      "question": "An aquarium outlet uses a 4.0 mm tube at 0.35 m/s. Use 1000 kg/m³ and 0.0010 Pa·s to estimate Re. What would you expect if a test tripled the flow rate in the same tube?",
+      "answer": "Re starts at 1400, commonly laminar in a smooth pipe under the assumed conditions. With fixed area, tripling the flow triples mean speed and Re, giving about 4200. The second case is commonly turbulent. A laminar tube-loss calculation would need justification.",
+      "sources": [
+        "HY-RULES",
+        "HY-FLOW",
+        "HYC-RE"
+      ],
+      "display_equations": [
+        {
+          "tex": "\\mathrm{Re}=\\frac{\\rho\\bar vD}{\\mu}",
+          "mathml": "<mi mathvariant=\"normal\">Re</mi><mo>=</mo><mfrac><mrow><mi>ρ</mi><mover accent=\"true\"><mi>v</mi><mo>¯</mo></mover><mi>D</mi></mrow><mi>μ</mi></mfrac>",
+          "after_panel": 0
+        }
+      ],
+      "figure": {
+        "file": "source/figures/hydc-dye.svg",
+        "alt": "Two schematic channels show a continuous dye streak in laminar flow and a wavering streak that mixes into turbulent flow.",
+        "caption": "In Reynolds’s experiments the marked fluid traced whether layers persisted or mixed. A single dye streak does not report the numerical Reynolds number.",
+        "print_width_pt": 444,
+        "height_pt": 156,
+        "after_panel": 1
+      }
+    },
+    {
+      "id": "hydc-poiseuille",
+      "chapter": "Measure and model moving fluids",
+      "title": "Find the pressure spent in a straight tube",
+      "deck": "The fourth power of the inside radius dominates a laminar tube comparison.",
+      "panels": [
+        [
+          "Why a restriction costs pressure",
+          "A no-slip wall holds the fluid next to it almost stationary relative to the tube. Viscosity transfers momentum across the layers. In steady fully developed laminar flow of a Newtonian fluid in a straight circular tube, the speed profile is parabolic. The pressure difference drives flow even between two taps at the same elevation and mean speed."
+        ],
+        [
+          "Worked example · equal length and rate",
+          "At 2.0 mL/s, water of viscosity 0.0010 Pa·s passes through 0.50 m of smooth tube. Inside diameters of 4.0 and 2.0 mm give radii 2.0 and 1.0 mm. The straight-tube model gives about 0.16 kPa for the wider tube and 2.5 kPa for the narrower one. The ratio before rounding is 16. The corresponding Reynolds numbers are about 640 and 1270. Use a consistent conversion to m³/s and m."
+        ],
+        [
+          "Hold pressure instead",
+          "With both tubes at the same pressure difference and the same length, the wider tube has sixteen times the flow rate if both flows remain laminar and the other conditions still hold. An orifice, taper, kink or connector is not a length of uniform pipe. At rest there is zero steady-flow loss. In a real syringe circuit, the entrance, fittings and piston seals may change the total load."
+        ]
+      ],
+      "question": "Two equal-length smooth tubes have inside diameters of 2.0 mm and 3.0 mm. Their supplied pressure differences are equal. What is the predicted flow ratio, wider over narrower, and which case deserves a closer regime check?",
+      "answer": "The ratio is (3/2)^4 = 5.06. At a fixed pressure drop and length, Q grows as diameter to the fourth power and Re at fixed fluid as Q divided by diameter. The wider tube’s predicted Re is therefore (3/2)^3 = 3.38 times larger. Check it before relying on the laminar result.",
+      "sources": [
+        "HY-RULES",
+        "HY-FLOW"
+      ],
+      "display_equations": [
+        {
+          "tex": "\\Delta p=\\frac{8\\mu LQ}{\\pi r^4}",
+          "mathml": "<mo>Δ</mo><mi>p</mi><mo>=</mo><mfrac><mrow><mn>8</mn><mi>μ</mi><mi>L</mi><mi>Q</mi></mrow><mrow><mi>π</mi><msup><mi>r</mi><mn>4</mn></msup></mrow></mfrac>",
+          "after_panel": 0
+        }
+      ],
+      "model": {
+        "path": "interactives/tube-losses.html",
+        "label": "Compare the same two tubes at equal flow and then equal pressure."
+      }
+    },
+    {
+      "id": "hydc-stokes",
+      "chapter": "Measure and model moving fluids",
+      "title": "Balance drag with the buoyancy-adjusted weight",
+      "deck": "Terminal speed is constant when the net force vanishes.",
+      "panels": [
+        [
+          "From motion to drag",
+          "A sphere settling through still fluid has weight downward, buoyancy upward and drag opposite its motion. In unbounded, Newtonian creeping flow, where the particle Reynolds number is much smaller than one, Stokes drag grows linearly with relative speed. Use radius in the drag law and diameter in the particle Reynolds number. Nearby walls, a close bottom and noticeable inertia break the ideal assumptions."
+        ],
+        [
+          "Derive the radius dependence",
+          "Weight minus buoyancy is the density difference times sphere volume times gravity. Sphere volume grows with the cube of radius, while drag at the same speed grows linearly with radius. At terminal speed the two forces balance, so speed grows with radius squared when all conditions still hold. A light sphere can rise and reverses drag direction."
+        ],
+        [
+          "Worked example · a slow falling bead",
+          "A sphere of radius 1.0 mm exceeds the fluid density by 1200 kg/m³. For viscosity 1.0 Pa·s, the ideal terminal speed is 0.0026 m/s, or 2.6 mm/s. If fluid density is 1200 kg/m³, the corresponding particle Re is about 0.0063. That supports a creeping-flow calculation. If radius doubles and the model still holds, speed increases fourfold and Re increases eightfold."
+        ]
+      ],
+      "question": "A 1.0 mm-radius bead settles at 2.6 mm/s in the unbounded model. The same bead is observed at 2.0 mm/s in a narrow tube. What direction would the uncorrected viscosity estimate shift, and how could you check the wall effect?",
+      "answer": "Viscosity inferred from the ideal fall speed is proportional to 1/v, so it is about 2.6/2.0 = 1.3 times the unconfined estimate for the same inputs. Use a wider tube at the same temperature and time a central segment with both timing marks far from the ends. Confirm a speed plateau before using the estimate.",
+      "sources": [
+        "HY-RULES",
+        "HY-FLOW",
+        "HYC-MELT"
+      ],
+      "display_equations": [
+        {
+          "tex": "F_{\\mathrm{d}}=6\\pi\\mu r v,\\qquad v_{\\mathrm{t}}=\\frac{2(\\rho_{\\mathrm{s}}-\\rho_{\\mathrm{f}})gr^2}{9\\mu}",
+          "mathml": "<msub><mi>F</mi><mtext>d</mtext></msub><mo>=</mo><mn>6</mn><mi>π</mi><mi>μ</mi><mi>r</mi><mi>v</mi><mspace width=\"1em\"/><msub><mi>v</mi><mtext>t</mtext></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mo>(</mo><msub><mi>ρ</mi><mtext>s</mtext></msub><mo>−</mo><msub><mi>ρ</mi><mtext>f</mtext></msub><mo>)</mo><mi>g</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><mrow><mn>9</mn><mi>μ</mi></mrow></mfrac>",
+          "after_panel": 0
+        }
+      ],
+      "figure": {
+        "file": "source/figures/hydc-stokes.svg",
+        "alt": "Sphere moving downward in a chamber. Two up arrows represent buoyancy and drag, and a down arrow represents weight. A second view shows the sphere near a chamber wall and bottom.",
+        "caption": "Once the sphere reaches a constant speed, its buoyancy and drag add to its weight. The surrounding chamber can change the drag.",
+        "print_width_pt": 444,
+        "height_pt": 156,
+        "after_panel": 1
+      }
+    },
+    {
+      "id": "hydc-melt",
+      "chapter": "Measure and model moving fluids",
+      "title": "Interpret a falling sphere in a real capsule",
+      "deck": "A very small Reynolds number and a large wall correction can coexist.",
+      "panels": [
+        [
+          "Read the actual observations",
+          "Ashley and colleagues imaged rhenium spheres falling through molten albite. The table below uses two experiments from their Table 5. The measured settling speeds describe the actual capsules. The viscosities on the last two rows are reported model estimates. The wall-only estimate corrects for interaction with the cylindrical sides. The measured sphere-to-bottom distance shows why the experimenters also considered an end correction."
+        ],
+        [
+          "Worked example · recover an apparent viscosity",
+          "For T2824 use 63.5 µm radius, 5.43 µm/s settling speed and a density difference of 19,010 kg/m³. The uncorrected Stokes estimate is 30.8 Pa·s. Using the melt density and uncorrected viscosity gives a particle Re around 0.000000054. Inertia is small by that estimate, yet the wall-only correction lowers the viscosity to about 23.6 Pa·s. A model can handle inertia well and still need a wall correction."
+        ],
+        [
+          "Compare a geometry difference",
+          "The sphere-to-capsule diameter ratio is about 0.32 in T2745 and 0.11 in T2824. The ratio of bottom clearance to sphere diameter is about 0.09 versus 0.71, respectively. Wall and end effects are more plausible sources of bias in T2745. The two experiments also differ in pressure, temperature and sphere size. They cannot isolate a temperature effect by simple subtraction."
+        ]
+      ],
+      "question": "In T2745, by what percentage does the wall-only correction reduce the reported apparent viscosity? Why would repeating the same run many more times leave that correction necessary?",
+      "answer": "Using the rounded values, the reduction is (48 − 18.9)/48 ≈ 61%. Repetition can reduce random uncertainty in the mean. The sphere is still large compared with the capsule in every repeat, so the systematic wall drag persists.",
+      "sources": [
+        "HY-RULES",
+        "HYC-MELT"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Quantity",
+          "T2745",
+          "T2824"
+        ],
+        "rows": [
+          [
+            "Capsule bore (µm)",
+            "1350",
+            "1130"
+          ],
+          [
+            "Sphere diameter (µm)",
+            "430",
+            "127"
+          ],
+          [
+            "Mean bottom gap (µm)",
+            "40",
+            "90"
+          ],
+          [
+            "Measured fall speed (µm/s)",
+            "40",
+            "5.43"
+          ],
+          [
+            "Apparent viscosity (Pa·s)",
+            "48",
+            "30.8"
+          ],
+          [
+            "Wall-only estimate (Pa·s)",
+            "18.9",
+            "23.6"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hyd-mock",
+      "chapter": "Division C written rehearsal",
+      "title": "Eight problems for a 20-minute written rehearsal",
+      "deck": "Use a Class III calculator and the paper reference. Record the assumptions behind each equation.",
+      "panels": [
+        [
+          "Practice format",
+          "Survey the prompts before calculating. Put a mark beside any case that needs two steps. For flow, include the conserved quantity, the Reynolds number or the model assumptions where they affect the result. This time limit is a training target."
+        ],
+        [
+          "Questions",
+          [
+            "A sealed bottle has a mass of 98.0 g and external volume 112 cm³. It floats in liquid of density 1.06 g/cm³. Find displaced volume and the submerged fraction.",
+            "An absolute pressure of 115 kPa acts inside a chamber. The atmosphere is 99.0 kPa. Find the net force on a flat 2.00 cm² piston.",
+            "A rigid tank reads 20.0 kPa gauge at 288 K under 100 kPa atmospheric pressure. Find its gauge pressure at 312 K if the atmosphere is unchanged.",
+            "A 10 mm driver advances 44 mm, and the follower needs 27 mm and 12 N. A 13 mm follower is available and the driver hand supplies 8.0 N. Is the ideal force and stroke combination adequate?",
+            "A 6.0 mm line at 0.20 m/s narrows to 3.0 mm at the same height. Find the new speed and ideal pressure drop. Use 1000 kg/m³.",
+            "A 2.0 mm bore carries 6.0 mL/s of water. Find Re with 1000 kg/m³ and 0.0010 Pa·s, then decide whether a laminar calculation is sound.",
+            "A 0.60 m tube with 2.0 mm inside diameter carries 1.0 mL/s of water with viscosity 0.0010 Pa·s. Find the laminar pressure drop and describe what happens to it after the flow stops.",
+            "A sphere with radius 1.5 mm and density 2400 kg/m³ settles through liquid of density 1200 kg/m³ and viscosity 1.20 Pa·s. Estimate its unbounded terminal speed. Check particle Re."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "Displaced volume is 98.0/1.06 = 92.5 cm³. Submerged fraction is about 0.825 (82.5%). Use the external volume for the denominator.",
+            "The pressure difference is 16 kPa. Multiply 16,000 Pa by 0.000200 m² for about 3.2 N toward the lower-pressure side.",
+            "Initial absolute pressure is 120 kPa. At constant volume it becomes 130 kPa because 312/288 = 13/12. Subtract 100 kPa to obtain 30 kPa gauge.",
+            "Area ratio is 1.69. Ideal force is 13.5 N and stroke is about 26.0 mm, so it falls short on stroke even before losses. An intermediate bore, a different linkage or a longer control stroke could help.",
+            "Area quarters so speed quadruples to 0.80 m/s. The drop is ½ × 1000 × (0.80² − 0.20²) = 300 Pa, about 0.30 kPa.",
+            "Using area π(0.0010 m)², speed is 1.91 m/s and Re is about 3800. This is in the conventional transition range. The result alone does not justify the laminar model.",
+            "Using the 0.0010 m radius, the modeled loss is about 1530 Pa, or 1.5 kPa. The loss due to steady viscous flow vanishes at zero flow. A hydrostatic pressure difference can remain if the tap heights differ.",
+            "The terminal speed is about 0.0049 m/s. Particle Re = 1200 × 0.0049 × 0.0030/1.20 ≈ 0.015, which is small enough to support the creeping-flow assumption for this exercise. A nearby wall would be a separate effect."
+          ]
+        ]
+      ],
+      "question": "Which two questions would both be answered incorrectly by treating a 2.0 mm bore as a 2.0 mm radius?",
+      "answer": "Questions 6 and 7. In question 6, using the wrong radius in the area calculation would make mean speed four times too low. In question 7, doubling the radius in the formula would make pressure drop sixteen times too low. Write diameter and radius explicitly before converting either.",
+      "sources": [
+        "HY-RULES",
+        "HY-STATIC",
+        "HY-FLOW",
+        "HY-GAS"
+      ],
+      "print_page_start": true
+    }
+  ]
+}

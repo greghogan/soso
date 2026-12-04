@@ -1,0 +1,221 @@
+{
+  "sources": [
+    {
+      "id": "CB-RULE",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B16–B17 and B69"
+    },
+    {
+      "id": "CB-FAQ",
+      "title": "Crime Busters official FAQs",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "October 19 and 28, 2026, §2.c"
+    },
+    {
+      "id": "CB-SOLUTIONS",
+      "title": "Chemistry 2e",
+      "author": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes",
+      "locator": "§11.2, Electrolytes"
+    },
+    {
+      "id": "CB-REACTIONS",
+      "title": "Classifying Chemical Reactions",
+      "author": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+      "locator": "Solubility, acid–base and activity series"
+    },
+    {
+      "id": "CB-PH",
+      "title": "Acid–Base Equilibria",
+      "author": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-introduction",
+      "locator": "§§14.2–14.4"
+    },
+    {
+      "id": "CB-ALKA",
+      "title": "Alka-Seltzer Original effervescent tablet label",
+      "author": "Bayer HealthCare via DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5be36a7f-7d1f-468d-9c29-92c8cd3ef1bc",
+      "locator": "Active ingredients"
+    },
+    {
+      "id": "CB-STARCH",
+      "title": "Detecting starch in food on a microscale",
+      "author": "Royal Society of Chemistry and Nuffield Foundation",
+      "url": "https://edu.rsc.org/experiments/detecting-starch-in-food-on-a-microscale/563.article",
+      "locator": "Observations, blue-black color"
+    },
+    {
+      "id": "CB-VITC",
+      "title": "Measuring vitamin C in fruit using a microscale titration",
+      "author": "Royal Society of Chemistry",
+      "url": "https://edu.rsc.org/concentration-of-solutions-and-titration/measuring-vitamin-c-in-fruit-using-a-microscale-titration-14-16-years/104.article",
+      "locator": "Iodine reduction and starch endpoint"
+    },
+    {
+      "id": "CB-GLUTEN",
+      "title": "Wheat and Flour Testing Methods",
+      "author": "Wheat Marketing Center via Kansas State University",
+      "url": "https://www.grains.k-state.edu/igp/wheat-flour-testing/wheatflourbook/fb/wheatflourbook_opf_files/pdfs/wheatflourbook__.pdf#page=55",
+      "locator": "Wet gluten, elasticity and washing"
+    },
+    {
+      "id": "CB-GYPSUM",
+      "title": "Calcium sulfate dihydrate",
+      "author": "ILO and WHO",
+      "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=1734",
+      "locator": "ICSC 1734, solubility"
+    },
+    {
+      "id": "CB-YEAST",
+      "title": "Saccharomyces cerevisiae",
+      "author": "UC Davis Department of Viticulture and Enology",
+      "url": "https://wine.ucdavis.edu/industry-info/enology/wine-microbiology/yeast-mold/saccharomyces-cerevisiae",
+      "locator": "Budding cell morphology and fermentation"
+    },
+    {
+      "id": "CB-GELATIN",
+      "title": "Vyse Gelatin product and application guide",
+      "author": "Nitta Gelatin",
+      "url": "https://nitta-gelatin.com/wp-content/uploads/2023/08/Vyse-Gelatin-Brochure_2023.pdf#page=6",
+      "locator": "p. 6, hydration, melting and gelation"
+    },
+    {
+      "id": "CB-METALS",
+      "title": "Periodic table",
+      "author": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/",
+      "locator": "Density fields for Mg, Al, Zn, Sn, Fe and Cu; handbook values vary slightly"
+    },
+    {
+      "id": "CB-PEROXIDE",
+      "title": "A Catalyst and the Rate of Reaction",
+      "author": "American Chemical Society",
+      "url": "https://www.acs.org/content/dam/acsorg/msc/downloads/chapter-6/lesson-5/ch6-l5-lesson-plan.pdf",
+      "locator": "Chapter 6, lesson 5, peroxide decomposition and bubbles"
+    },
+    {
+      "id": "CB-IPA",
+      "title": "2-Propanol ≥70%, VWR Chemicals BDH",
+      "author": "Avantor",
+      "url": "https://www.vwr.com/pr/en/product/NA2023073/2-propanol-70-vwr-chemicals-bdh",
+      "locator": "Density specification at 20 °C"
+    },
+    {
+      "id": "CB-DENSITY",
+      "title": "Identifying polymers by density",
+      "author": "Royal Society of Chemistry",
+      "url": "https://edu.rsc.org/experiments/identifying-polymers-by-density/385.article",
+      "locator": "Example float/sink comparisons and polymer reference table"
+    },
+    {
+      "id": "CB-PLASTICS",
+      "title": "Science assessment of plastic pollution",
+      "author": "Environment and Climate Change Canada and Health Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/science-assessment-plastic-pollution.html",
+      "locator": "Table 2-2, selected densities of polymers; see also RSC density activity"
+    },
+    {
+      "id": "CB-HAIR-H",
+      "title": "Microscopy of Hair Part I: A Practical Guide and Manual for Human Hairs",
+      "author": "Douglas W. Deedrick and Sandra L. Koch, FBI",
+      "url": "https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/jan2004/research/2004_01_research01b.htm",
+      "locator": "Hair morphology and medullary features"
+    },
+    {
+      "id": "CB-HAIR-A",
+      "title": "Microscopy of Hair Part II: A Practical Guide and Manual for Animal Hairs",
+      "author": "Douglas W. Deedrick and Sandra L. Koch, FBI",
+      "url": "https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/july2004/research/2004_03_research02.htm",
+      "locator": "Dog and cat comparison entries"
+    },
+    {
+      "id": "CB-HAIR-STUDY",
+      "title": "Hair histology as a tool for forensic identification of some domestic animal species",
+      "author": "Yasser A. Ahmed, Safwat Ali and Ahmed Ghallab",
+      "url": "https://doi.org/10.17179/excli2018-1478",
+      "locator": "Table 1 and Figs. 2–3, particularly H (dog) and I (cat)"
+    },
+    {
+      "id": "CB-FIBERS",
+      "title": "Trace evidence quality assurance guidelines: fiber training addendum",
+      "author": "Federal Bureau of Investigation",
+      "url": "https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/jan2000/fiber.htm",
+      "locator": "Classification, morphology, thermal methods and comparison"
+    },
+    {
+      "id": "CB-CHROM",
+      "title": "Color Quest",
+      "author": "American Chemical Society",
+      "url": "https://www.acs.org/content/dam/acsorg/education/outreach/kidszone/acs-kids-zone-color-quest.pdf",
+      "locator": "Paper chromatography, origin above solvent"
+    },
+    {
+      "id": "CB-PRINT",
+      "title": "Fingerprint pattern classification",
+      "author": "National Institute of Standards and Technology",
+      "url": "https://tsapps.nist.gov/trainingtool/FundamentalAFISSearching/PatternClassification.html",
+      "locator": "Ridge flow and pattern regions"
+    },
+    {
+      "id": "CB-DNA",
+      "title": "DNA mixtures: a forensic science explainer",
+      "author": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/feature-stories/dna-mixtures-forensic-science-explainer",
+      "locator": "STR positions and mixture interpretation"
+    },
+    {
+      "id": "CB-FOOTWEAR",
+      "title": "Forensic Laboratory Capabilities & Limitations",
+      "author": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/system/files/documents/2020/08/26/CSI_Guide_07302020_ForPublication.pdf",
+      "locator": "Footwear and tire impressions"
+    },
+    {
+      "id": "CB-SOIL",
+      "title": "Best Practice Manual for the Forensic Comparison of Soil Traces",
+      "author": "European Network of Forensic Science Institutes",
+      "url": "https://www.nist.gov/system/files/documents/2021/07/26/Best%20Practice%20Manual%20for%20the%20Forensic%20Comparison%20of%20Soil%20Traces%20-%20ENFSI_BPM_APST_Soil_Examination-vs1.0.pdf",
+      "locator": "Representative sampling, mixtures and comparative examination"
+    },
+    {
+      "id": "CB-SPATTER",
+      "title": "Study Assesses Accuracy and Reproducibility of Bloodstain Pattern Analysis",
+      "author": "National Institute of Justice",
+      "url": "https://nij.ojp.gov/topics/articles/study-assesses-accuracy-and-reproducibility-bloodstain-pattern-analysis",
+      "locator": "Classification and interpretation variability"
+    },
+    {
+      "id": "CB-BULL",
+      "title": "2026 BullSO Invitational Crime Busters test and key",
+      "author": "BullSO Invitational",
+      "url": "https://drive.google.com/drive/folders/1UdQl2ulKxsW5IFjP9qL2cfobdNm6peyK",
+      "locator": "Station evidence tables, ink calculations and suspect explanation"
+    },
+    {
+      "id": "CB-BERKELEY",
+      "title": "2026 Berkeley Invitational Crime Busters materials",
+      "author": "Science Olympiad at Berkeley",
+      "url": "https://drive.google.com/drive/folders/132TjlumvLCP0Js4h001DyQh_QQIV1yyw",
+      "locator": "Supervisor key, evidence packet and answer sheet"
+    },
+    {
+      "id": "CB-PEMBROKE",
+      "title": "2026 Pembroke Hill Invitational Crime Busters test",
+      "author": "Pembroke Hill Invitational",
+      "url": "https://drive.google.com/drive/folders/16TVAVp8wNSyjC8AShyHBFmY0V2YHAqWw",
+      "locator": "Printed test sections, values and case prompts"
+    },
+    {
+      "id": "CB-PMMA",
+      "title": "ISO 1183: Determination of plastics density by immersion",
+      "author": "Radwag",
+      "url": "https://radwag.com/php/moduly/produkty/pobieraj.php?url=%2Fpdf%2Fpublikacje_new%2Fen%2FISO-1183-determination-of-plastics-density-using-the-immersion-method.pdf",
+      "locator": "Illustrative PMMA density range, p. 2"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "generated_illustrations": [
+    {
+      "path": "assets/illustrations/explore-alveoli.jxl",
+      "sha256": "ef343b6dfd3da8a45d86a4b4aabfac4bc1443f26623473395e76dbaf4936487d",
+      "created": "2026-12-11",
+      "generator": "OpenAI image generation",
+      "reference_inputs": [],
+      "prompt": "Create one landscape 3:2 full bleed illustration for a high-end science textbook, no text or marks. A medical atlas conceptual illustration looking at the very tip of a terminal bronchial tree, at microscopic scale, floating against dark ocean-blue depth. A single tan small branching air passage enters from upper left and divides into thin-walled lobulated clusters of little air sacs in the middle and right. In the foreground a cutaway opens a couple of alveoli into adjoining empty honeycomb-like cups with extremely thin walls. A fine dense branching mesh of narrow red blood capillaries hugs the OUTSIDE of the thin walls, wrapping over and between air sacs. Show a shared open air space. Avoid heaps of separated grapes, avoid balls inside air sacs, no detached objects, no organ silhouette, no heart. Elegant precise painted natural history realism, luminous directional light, atmospheric depth, subtly textured true materials, refined limited palette of deep petrol shadow, teal and warm ochre sun, crystal clear structural edges, meticulous focal detail. Compose a unified specific scene all the way to the edges. No letters, captions, charts, border, frame, arrows, humans, numbers, logo or watermark.",
+      "modifications": "Lossless JPEG XL master. Matched decoded RGB bytes against the generated PNG. Numbered links are separate print and web overlays.",
+      "use": "Conceptual cutaway. The wall thickness and vessel sizes are exaggerated.",
+      "visual_review": "2026-12-11. Examined the full source at 1536 × 1024. Use the schematic for reasoning about relationships only."
+    }
+  ]
+}

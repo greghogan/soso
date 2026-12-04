@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" font-family="DejaVu Sans,sans-serif">
+  <title>Balance the fluxes in an opaque one-layer model</title>
+  <desc>At equilibrium the surface gains 238 watts per square meter from sunlight and 238 from the layer. It emits 476 as infrared. The layer absorbs all 476 and emits 238 upward to space and 238 downward to the surface.</desc>
+  <rect width="1000" height="450" fill="#eff6f5"/>
+  <rect width="1000" height="56" fill="#d9e6e9"/>
+  <rect y="170" width="1000" height="71" fill="#b4d5d6"/>
+  <rect y="369" width="1000" height="81" fill="#f2dfc2"/>
+  <g fill="#102d3d" font-size="26" font-weight="700">
+    <text x="23" y="37">Space</text>
+    <text x="972" y="37" text-anchor="end">Energy flux in W/m<tspan dy="-11" font-size="19">2</tspan></text>
+    <text x="104" y="214">3   Infrared-absorbing layer</text>
+    <text x="972" y="214" text-anchor="end">476 in = 238 up + 238 down</text>
+    <text x="24" y="419">Surface</text>
+    <text x="972" y="419" text-anchor="end">238 solar + 238 infrared = 476 emitted</text>
+  </g>
+  <!-- Flux is proportional to shaft width. The shortwave beam crosses the layer. -->
+  <path d="M42 56H70V335H84L56 369L28 335H42Z" fill="#ffca60" stroke="#774619" stroke-width="3"/>
+  <path d="M519 369V281H496L547 241L598 281H575V369Z" fill="#994521" stroke="#662a1b" stroke-width="3"/>
+  <path d="M670 170V90H656L684 56L712 90H698V170Z M670 241V335H656L684 369L712 335H698V241Z" fill="#006d70" stroke="#104d55" stroke-width="3"/>
+  <g font-size="25" fill="#102d3d">
+    <text x="104" y="102" font-weight="700">1   Absorbed sunlight</text>
+    <text x="104" y="140">238 reaches the surface.</text>
+    <text x="104" y="293" font-weight="700">2   Surface infrared</text>
+    <text x="104" y="334">476 enters the layer.</text>
+    <text x="733" y="105" font-weight="700">238 infrared</text>
+    <text x="733" y="140">to space</text>
+    <text x="733" y="293" font-weight="700">238 infrared</text>
+    <text x="733" y="334">to the surface</text>
+  </g>
+</svg>

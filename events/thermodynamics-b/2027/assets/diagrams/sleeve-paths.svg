@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="660" height="280" viewBox="0 0 660 280" role="img" aria-labelledby="title desc">
+<title id="title">Three cup-support paths</title>
+<desc id="desc">A dark metal exterior receiver touches the low outer cup wall at a few places; a fixed draft shield leaves an air gap; a snug jacket follows the cup upward rather than staying on the base.</desc>
+<defs>
+<linearGradient id="metal"><stop stop-color="#4c6775"/><stop offset=".65" stop-color="#b5ccd0"/><stop offset="1" stop-color="#7894a1"/></linearGradient>
+<linearGradient id="cup" x2="0" y2="1"><stop stop-color="#edf9fb"/><stop offset="1" stop-color="#96d1d6"/></linearGradient>
+<marker id="lift" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0 0 8 5 0 10Z" fill="#176967"/></marker>
+<g id="vessel">
+ <path d="M0 0 11 90Q38 103 65 90L76 0Z" fill="url(#cup)" stroke="#234352" stroke-width="2"/>
+ <path d="M7 52Q37 65 69 52l-4 38Q38 103 11 90Z" fill="#50aeb3" opacity=".8"/>
+ <ellipse cx="38" cy="52" rx="31" ry="7" fill="#bceaf0"/>
+ <ellipse cx="38" cy="0" rx="38" ry="9" fill="#e2f5f5" stroke="#234352" stroke-width="2"/>
+</g>
+<g id="block"><path d="M-38 104 54 92l57 22-89 19Z" fill="#e2eaeb" stroke="#637f8a"/><path d="M-38 104v8l60 30 89-19v-9l-89 19Z" fill="#a8b9bc" stroke="#637f8a"/></g>
+</defs>
+<path fill="#f7faf9" stroke="#b6c9cb" d="M4 4h208v272H4Zm220 0h208v272H224Zm220 0h212v272H444Z"/>
+<g fill="#1c3a4a" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle">
+<text x="108" y="32">Contact receiver</text><text x="328" y="32">Fixed draft shield</text><text x="550" y="32">Snug jacket</text></g>
+<g transform="translate(68 91)">
+<use xlink:href="#block"/><use xlink:href="#vessel"/>
+<path d="M-16 77 10 82l2 11-28-4Zm82 5 29-9v12l-31 9Z" fill="url(#metal)" stroke="#31576b" stroke-width="2"/>
+<path d="M40-13v-25" stroke="#176967" stroke-width="2.6" marker-end="url(#lift)"/></g>
+<g transform="translate(288 91)">
+<use xlink:href="#block"/><path d="M-30 47 29 31l-1 69-58 14Z" fill="url(#metal)" stroke="#31576b" stroke-width="2"/>
+<use xlink:href="#vessel"/>
+<path d="M85 43 99 37v76l-14 8Zm-32 78 32-8 14 0-46 13Z" fill="url(#metal)" stroke="#31576b" stroke-width="2"/>
+<path d="M40-13v-25" stroke="#176967" stroke-width="2.6" marker-end="url(#lift)"/></g>
+<g transform="translate(510 72)">
+<use xlink:href="#block" y="19"/><use xlink:href="#vessel"/>
+<path d="M3 32Q40 45 72 32l-7 58Q38 103 11 90Z" fill="url(#metal)" stroke="#31576b" stroke-width="2"/>
+<path d="M40-13v-16" stroke="#176967" stroke-width="2.6" marker-end="url(#lift)"/>
+<path d="M40 102v11" stroke="#8e4a24" stroke-width="3" stroke-dasharray="3 3"/></g>
+<g fill="#1c3a4a" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-size="16">
+ <text x="108" y="249">Dry tabs touch cup</text><text x="328" y="249">Air gap; wall stays put</text><text x="550" y="249">May lift with the cup</text>
+</g>
+</svg>

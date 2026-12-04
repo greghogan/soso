@@ -1,0 +1,38 @@
+{
+  "2027": {
+    "plans": [
+      "thermodynamics",
+      "water-quality",
+      "hydraulics",
+      "roller-coaster-b",
+      "electric-vehicle-c",
+      "scrambler-b",
+      "boomilever",
+      "elastic-launched-glider-b",
+      "wright-stuff-c",
+      "ping-pong-parachute",
+      "hovercraft",
+      "mission-possible-c",
+      "engineering-cad-c",
+      "junkyard-challenge-c",
+      "protein-modeling-c",
+      "protein-builders-b"
+    ],
+    "flight_logs": [
+      "ppp-flight-log",
+      "wsc-flight-log",
+      "elg-trial-log"
+    ],
+    "study_guides": [
+      "engineering-cad-c",
+      "protein-modeling-c"
+    ],
+    "practice": {
+      "engineering-cad-c": [
+        "practice-starters.zip",
+        "practice-solutions.zip"
+      ]
+    },
+    "instructions": "Engineering CAD C and Protein Modeling C also include their study guides. For the CAD rounds, extract practice-starters.zip before working, then practice-solutions.zip to check."
+  }
+}

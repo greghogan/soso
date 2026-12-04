@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1430 1927" font-family="DejaVu Sans, sans-serif">
+  <title>Matched locations on the March 18 Aqua CERES maps</title>
+  <desc>The bright cloud band east of Japan and a patch of ocean to its south occupy the same positions in both panels. White is high on the upper scale but low on the lower one.</desc>
+  <!-- Both panels are equal halves of the 2860 by 3854 teaching plate.
+       Keep the original color keys. Repeat each tick and unit at larger size. -->
+  <defs>
+    <g id="pointers" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M413 174L526 230 M747 155L659 246 M755 427L675 349"/>
+      <circle cx="646" cy="264" r="22"/><circle cx="658" cy="333" r="22"/>
+    </g>
+    <g id="places">
+      <use xlink:href="#pointers" stroke="#0b1825" stroke-width="12"/>
+      <use xlink:href="#pointers" stroke="#ffe09a" stroke-width="6"/>
+      <g fill="#fff" stroke="#0b1825" stroke-width="4">
+        <rect x="252" y="121" width="171" height="64" rx="10"/>
+        <rect x="727" y="98" width="177" height="64" rx="10"/>
+        <rect x="735" y="414" width="185" height="64" rx="10"/>
+      </g>
+      <g fill="#102d3d" font-size="45" font-weight="700" text-anchor="middle">
+        <text x="337" y="168">Japan</text>
+        <text x="815" y="146">Cloud</text>
+        <text x="827" y="462">Ocean</text>
+      </g>
+      <rect width="1430" height="55" fill="#fff"/>
+      <rect y="844" width="1430" height="119" fill="#000"/>
+      <text x="715" y="944" text-anchor="middle" font-size="42" fill="#fff">Watts per square meter</text>
+    </g>
+  </defs>
+  <use xlink:href="#places"/>
+  <text x="12" y="42" font-size="46" font-weight="700" fill="#102d3d">A · Reflected shortwave</text>
+  <g fill="#fff" font-size="47" font-weight="700" text-anchor="middle">
+    <text x="88" y="889">50</text><text x="402" y="889">225</text>
+    <text x="716" y="889">400</text><text x="1029" y="889">575</text><text x="1343" y="889">750</text>
+  </g>
+  <g transform="translate(0 963.5)">
+    <use xlink:href="#places"/>
+    <text x="12" y="42" font-size="46" font-weight="700" fill="#102d3d">B · Outgoing longwave</text>
+    <g fill="#fff" font-size="47" font-weight="700" text-anchor="middle">
+      <text x="88" y="889">150</text><text x="402" y="889">200</text>
+      <text x="716" y="889">250</text><text x="1029" y="889">300</text><text x="1343" y="889">350</text>
+    </g>
+  </g>
+</svg>

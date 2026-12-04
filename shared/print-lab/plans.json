@@ -1,0 +1,1073 @@
+[
+  {
+    "events": {
+      "thermodynamics-b": "thermo-build-reflector",
+      "thermodynamics-c": "thermo-build-reflector"
+    },
+    "name": "Center the cup and set four panels without drilling a base",
+    "conventional": "Mark the center on a flat stable metal plate. Practice placing the cup by eye. For positive stops, use slotted angles on prepunched metal and check the bolt heads and nuts clear the seat and table.",
+    "hybrid": "Transfer the 90 mm square from the printed guide to the center of a 280 mm carrier. Mock up four card faces. Set opposite slopes with the two printed blocks, then check the other pair. Retain a marked metal seat.",
+    "intensive": "Try the loose three-pad insert inside the square with the lamp off. The cup rests on the plate. Use the tab former on card. This set rehearses a complete layout without drilling. For a working collector, reproduce the geometry in suitable metal or evaluate a student-designed locator with independently verified heat suitability.",
+    "assembly": "Print the cold tools in PLA. Drop the 78 mm ring through the 78.6 mm opening. Set each pad face at half the largest cup diameter measured 18 mm up plus 2 mm. For four faces use centered 90 and 260 mm edges spaced 147 mm apart, with tabs outside. The slope is 54.7° above horizontal. For the metal build try prepunched angle stock, slotted braces and M3 bolts with locking nuts sized to the measured stack. Lock the panels and check tool clearance.",
+    "test": "Try three cold lifts per cup with 100 mL. Reject sliding, gripping or tipping. Remove the mockup. With adult supervision compare metal base alone against base plus panels at the same setting for ten minutes, then reverse the order. Use fresh equal starts. Record gain, prediction error and removal delay.",
+    "limit": "Keep every supplied plastic piece and all card out of heating trials. Check lamp instructions and the 300 mm cube including cup and fittings. Leave the cup unaltered, dry outside and freely removable. Keep all parts out of the water. No touching during heating. Separate cup and device fully for the unmixed reading.",
+    "parts": {
+      "thermo-cup-locator": 1,
+      "thermo-throat-square": 1,
+      "thermo-slope-block": 2,
+      "thermo-hem-form": 1
+    },
+    "minutes": 35,
+    "view": [
+      24,
+      44
+    ],
+    "pieces": [
+      [
+        "thermo-throat-square",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -8
+        ]
+      ],
+      [
+        "thermo-cup-locator",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          22
+        ]
+      ]
+    ],
+    "id": "thermodynamics",
+    "first_print": {
+      "part": "thermo-slope-block",
+      "test": "Reuse one taped gauge on all four card faces. Trace the square on paper."
+    }
+  },
+  {
+    "events": {
+      "water-quality-b": "wq-build-float-comparison",
+      "water-quality-c": "wq-build-float-comparison"
+    },
+    "name": "Fit a low ballast tray and sealed float cap",
+    "conventional": "Start with a weighted straight straw or a watertight screw-cap body. Use crossed cards to hold the plugged tube upright. Mark the scale only after the ballast is fixed.",
+    "hybrid": "Measure a smooth straight-sided container and fit just the washer tray. Keep the stock lid if it seals well. For a replacement cap, match the flat rim and internal diameter and test a spare before committing.",
+    "intensive": "Re-slice for PETG before printing the body, tray and cap. Keep a straight smooth commercial stem for consistent wetting. The assembly shows the three printed pieces without ballast, stem or sealant. A printed wall can leak.",
+    "assembly": "Measure the bare parts and both plugs. Center stainless washers in the tray, fix them and seat the tray on the floor. Test the 7 mm tube in the 7.3 mm bore. Set it flush with the inner boss, plug both ends and seal the joint. Invert the cap and seal its full rim. Use compatible waterproof adhesive under adult supervision. Allow full cure. Include the sealant when planning a trial total near 13.4 g.",
+    "test": "Check for bubbles and a change in blotted mass after soaking. Try both endpoints in 400 mL in two different standard beakers. Require upright recovery clear of walls and bottom. Calibrate separately, then alternate three placements per device on each blind 2%, 6% and 9% sample. Compare maximum absolute error.",
+    "limit": "The 26 × 23 mm assembled body is an approximation to the worked cylinder. Weigh every revision. Prepare a new sealed build if needed. Report percent mass per final volume to a tenth. Check Category C protection for testing. No extra calibration sheet beyond the single allowed team reference.",
+    "parts": {
+      "water-float-body": 1,
+      "water-ballast-tray": 1,
+      "water-float-cap": 1
+    },
+    "minutes": 30,
+    "view": [
+      26,
+      32
+    ],
+    "pieces": [
+      [
+        "water-float-body",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -15
+        ]
+      ],
+      [
+        "water-ballast-tray",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1.6
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      [
+        "water-float-cap",
+        [
+          180,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          23
+        ],
+        [
+          0,
+          0,
+          19
+        ]
+      ]
+    ],
+    "id": "water-quality",
+    "first_print": {
+      "part": "water-ballast-tray",
+      "test": "Check the fit in an existing watertight container before making a hull."
+    }
+  },
+  {
+    "events": {
+      "hydraulics-b": "hyd-reach",
+      "hydraulics-c": "hyd-reach"
+    },
+    "name": "Slide a removable finger along paired rails",
+    "conventional": "Bore two hardwood guides together. Fit a rounded wooden finger and use plywood cheeks to capture each actuator flange. Verify the rods stay parallel before connecting water lines.",
+    "hybrid": "Use two printed end blocks to locate 6 mm rods on 20 mm centers. Slide the existing gauge along both rods. Fit a hand-made carriage and compare binding and play before trying the printed one.",
+    "intensive": "Print both supports, carriage, finger and two pairs of actuator holders. Keep straight metal rails, smooth metal pins and commercial fluid components. The view shows the carriage and finger. This variant puts the reach lever above the carriage to clear the hanging finger.",
+    "assembly": "Through-bolt each end block to a rigid end bridge with one M4 fastener. Fit the carriage before capturing both rods. Bolt the finger to its outward face with two M3 × 30 screws, washers and locknuts. Aim for a 7 mm gap with rail centers 87 mm high. Pass a smooth 4 mm pin through the carriage and 4.5 mm lever slot. Allow free sliding between washers. Bolt each saddle and keeper to a separate swiveling actuator bracket through the two 3.4 mm bores.",
+    "test": "The finger center leads the pin by 11 mm. Map the actual travel before setting stops. Reverse three times under light load. Check for sag and contact near both extremes. Alternate three runs per build on one obstructed layout. Log full finishes, upright counts, marked-cell movement, lag and time.",
+    "limit": "Check the trial format locally. Keep all feet inside 250 × 250 mm. Use hand-powered syringes with flexible tubing as the sole link from controls to device. No stored-energy returns. Use only water or air, seal required water before impound and stop for leaks. Keep the finger clear of the board.",
+    "parts": {
+      "hyd-end-block": 2,
+      "hyd-carriage": 1,
+      "hyd-finger": 1,
+      "hyd-barrel-saddle": 2,
+      "hyd-barrel-cap": 2
+    },
+    "minutes": 65,
+    "view": [
+      32,
+      25
+    ],
+    "pieces": [
+      [
+        "hyd-carriage",
+        [
+          90,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ]
+      ],
+      [
+        "hyd-finger",
+        [
+          90,
+          0,
+          0
+        ],
+        [
+          0,
+          -16,
+          0
+        ],
+        [
+          0,
+          -22,
+          0
+        ]
+      ]
+    ],
+    "id": "hydraulics",
+    "first_print": {
+      "part": "hyd-end-block",
+      "test": "Check both rods in one block before committing to a pair."
+    }
+  },
+  {
+    "events": {
+      "roller-coaster-b": "baseline-route"
+    },
+    "name": "Carry a 16 mm ball through a descending return",
+    "conventional": "Cut a card floor between radii 32 and 54 mm. Tape separate wall tabs underneath and support the two ends and crown. Watch for a sag on the way out.",
+    "hybrid": "Print the curved bed alone. Butt the card straights to the 9 and 3 mm floor heights. A thin smooth liner can reduce chatter on the printed steps. Match its thickness across seams.",
+    "intensive": "Print the bend and both straight adapters for one turn. For the other end, mirror the set left to right across the plane through the two joints. Rotating the bend in plan puts its downhill end at the inlet.",
+    "assembly": "Use PLA on one flat shelf, with seven M3 screws through the external ears and slots. Set the right shelf top 122 mm above the base. The floors at B, crown and C should read 131, 128 and 125 mm before lining. Start with the 36 mm inlet and 32 mm outlet loose. Align the 22 mm trough, eliminate any uphill lip and tighten without bowing. The mirrored left shelf top is 91 mm.",
+    "test": "With the same release compare card and print on the full route, five runs at each of two entry speeds per design. Log the first click, stall or escape and the spread of completed times. Require ten finishes and repeat after refitting.",
+    "limit": "The ball must remain visible. Check the whole device envelope and keep Start and Finish fixed relative to each other after impound. A clean turn alone cannot establish the 30 to 60 second timing range.",
+    "parts": {
+      "coaster-return": 1,
+      "coaster-entry": 1,
+      "coaster-exit": 1
+    },
+    "minutes": 35,
+    "view": [
+      -64,
+      52
+    ],
+    "pieces": [
+      [
+        "coaster-return",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          0,
+          0
+        ]
+      ],
+      [
+        "coaster-entry",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -43,
+          0
+        ],
+        [
+          -12,
+          -5,
+          9
+        ]
+      ],
+      [
+        "coaster-exit",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          43,
+          0
+        ],
+        [
+          -12,
+          5,
+          0
+        ]
+      ]
+    ],
+    "id": "roller-coaster-b",
+    "first_print": {
+      "part": "coaster-exit",
+      "test": "Try the short outlet on a card bend first. Check the seam for a hop."
+    }
+  },
+  {
+    "events": {
+      "electric-vehicle-c": "evc-drive"
+    },
+    "name": "Retain both rear axle bearings",
+    "conventional": "Drill two hardwood bearing blocks together. Mark an edge so they return to the same orientation. Compare loaded rolling resistance after a wheel change.",
+    "hybrid": "Fit a printed pocket to each rigid side plate and cut flat retainers by hand. Reduce pocket depth by 1 mm if omitting the raised pilot on each printed cap.",
+    "intensive": "Use both printed bodies with their indexing caps. Keep metal bearings, a straight steel shaft and a rigid frame. One carrier and its cap are shown without the metal hardware.",
+    "assembly": "Measure two nominal 6 × 17 × 6 mm bearings. Print two bodies and caps flat in PLA. Seat each bearing freely, turn the raised pilot inward and bolt each stack to a drilled side plate with four M3 screws on 26 × 18 mm centers. Aim for 0.2 mm axial play. Align the shaft centers about 40 mm above the floor for 80 mm tires. Set the pulleys coplanar, check tension by hand and refit the guard.",
+    "test": "With power disconnected, check free rotation under load. Across three wheel changes compare skew, side play, rub and return error against the wood blocks at matched speed. Reject loose races, spreading pockets or cracks even if the first stop is closer.",
+    "limit": "Use the actual bearing and hub drawings to check inner ring clearance. Keep the battery isolated while fitting. Check kit requirements separately. The team must design and build its own bottle pusher.",
+    "parts": {
+      "ev-bearing-body": 2,
+      "ev-bearing-cap": 2
+    },
+    "minutes": 45,
+    "view": [
+      32,
+      34
+    ],
+    "pieces": [
+      [
+        "ev-bearing-body",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          -7
+        ]
+      ],
+      [
+        "ev-bearing-cap",
+        [
+          180,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12.2
+        ],
+        [
+          8,
+          0,
+          9
+        ]
+      ]
+    ],
+    "id": "electric-vehicle-c",
+    "first_print": {
+      "part": "ev-bearing-body",
+      "test": "Check one bearing pocket cold before making the second side."
+    }
+  },
+  {
+    "events": {
+      "scrambler-b": "scr-arc"
+    },
+    "name": "Set and lock the front steering angle",
+    "conventional": "Pivot a flat wood plate under the deck. Fit two aligned bearing blocks and lock the arm against a screw stop. Check the axle line after tightening.",
+    "hybrid": "Use the printed shoulder bushing in a measured 6 mm plate with hand-built shaft supports. The pivot lets the plate turn during setup. A separate clamp locks it for a run.",
+    "intensive": "Print a steering truck, two split shaft caps and one pivot bushing. Clamp one fixed 6 mm steel shaft in the saddles. Give each front wheel its own bearing and positive retention.",
+    "assembly": "Use PETG or PLA for a first fit. Seat four M3 screws in the recessed bed face. Insert the bushing from the tower side. Put the flat web against the deck. Use an M5 through-bolt at the 285 mm deck station and a washer-backed M4 clamp 45 mm forward. Fit the 6 mm shaft and caps with locking nuts on the M3 screws. Check independent wheel rotation.",
+    "test": "For the guide’s 1.23° right turn, swing the arm tip about 0.97 mm right from straight and lock it. Reset three times. Compare dummy-loaded tip position at midfield and the stop against the wood plate. Reject slip or wheel rub. Verify whole-cart clearance at low speed before attempting a can route.",
+    "limit": "Keep the mandated wood backstop and wooden dowels. Check egg height and the complete ready-to-run envelope. Keep the automatic brake on the cart. A printed steering upgrade alone does not establish kit compliance.",
+    "parts": {
+      "scr-steering-truck": 1,
+      "scr-shaft-cap": 2,
+      "scr-pivot-bush": 1
+    },
+    "minutes": 50,
+    "view": [
+      62,
+      34
+    ],
+    "pieces": [
+      [
+        "scr-steering-truck",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -6
+        ]
+      ],
+      [
+        "scr-shaft-cap",
+        [
+          180,
+          0,
+          0
+        ],
+        [
+          0,
+          37,
+          26.25
+        ],
+        [
+          0,
+          5,
+          18
+        ]
+      ],
+      [
+        "scr-shaft-cap",
+        [
+          180,
+          0,
+          0
+        ],
+        [
+          0,
+          -37,
+          26.25
+        ],
+        [
+          0,
+          -5,
+          18
+        ]
+      ],
+      [
+        "scr-pivot-bush",
+        [
+          180,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8.4
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    ],
+    "id": "scrambler-b",
+    "first_print": {
+      "part": "scr-pivot-bush",
+      "test": "Check the pivot fit in a scrap plate before printing a truck."
+    }
+  },
+  {
+    "events": {
+      "boomilever-b": "boom-fit",
+      "boomilever-c": "boom-fit"
+    },
+    "name": "Locate the two wooden pads before joining the frame",
+    "conventional": "Mark a square board from the bolt centerline. Tape two scrap stops along a common depth line. Measure both pad edges from center.",
+    "hybrid": "Use the printed windows on a full-size paper layout. Align the four edge sights with the center and depth lines. Use the inner pair for B or the outer pair for C.",
+    "intensive": "For repeated builds print an extra locator to check the first after cooling, then customize one to your measured pad sizes. A second copy will not reveal shared shrinkage. Verify with calipers.",
+    "assembly": "Print one PLA locator. Place two 10 × 12 mm practice pads in the 10.4 × 12.4 mm windows and register both against corresponding edges. For B center the pair at ±19 mm and a depth of 175 or 135 mm below the bolt. For C use ±56 mm and a depth of 125 or 82 mm. Transfer the positions to removable stops.",
+    "test": "Lay out each pair three times by both methods. Record the greatest error in contact depth and lateral position. Keep the locator only if it reduces that error or saves time at equal accuracy. Confirm actual contact edges under supervision on the bare practice wall.",
+    "limit": "Workshop use only. Remove the locator and stops before loading. The competition structure permits wood and adhesive only. Leave all fixtures at home.",
+    "parts": {
+      "boom-pad-locator": 1
+    },
+    "minutes": 15,
+    "view": [
+      -18,
+      56
+    ],
+    "id": "boomilever",
+    "first_print": {
+      "part": "boom-pad-locator",
+      "test": "Use scrap stops first. Keep one locator for both divisions if layouts drift."
+    }
+  },
+  {
+    "events": {
+      "elastic-launched-glider-b": "elg-structure"
+    },
+    "name": "Match the wing tips and find the balance point",
+    "conventional": "Trace one card pattern twice and balance on two identical rounded blocks fixed to a board.",
+    "hybrid": "Print the reversible pattern. Keep the two blocks if their tops match within 0.2 mm.",
+    "intensive": "Use the pattern with the one-piece stand. The connected feet hold the contact spacing constant as you move the wing.",
+    "assembly": "Print one of each in PLA. Trace two mirrored 36 mm tips on 1.2 mm spanwise-grain balsa. Check 54 and 38 mm chords and mark the rear fifth through the slot. Remove the pattern before cutting. Join to the 202 mm center panel using the guide’s dihedral setup. Mark 18 mm behind its leading edge on both sides and center those marks on the stand.",
+    "test": "Reset three times and record the balance point from the nose. Start near 134 mm. Reverse the stand and investigate a shift above 1 mm or either support denting the wood.",
+    "limit": "Both prints stay on the bench. Check final mass strictly between 3.5 and 10.0 g, blunt nose and lidless box fit. Wear Category B protection.",
+    "parts": {
+      "wing-tip-pattern": 1,
+      "flight-balance-stand": 1
+    },
+    "minutes": 25,
+    "view": [
+      27,
+      36
+    ],
+    "id": "elastic-launched-glider-b",
+    "first_print": {
+      "part": "wing-tip-pattern",
+      "test": "Trace and flip one pattern. Balance on matched scrap blocks."
+    }
+  },
+  {
+    "events": {
+      "wright-stuff-c": "wsc-airframe"
+    },
+    "name": "Repeat the rib curve and align both posts",
+    "conventional": "Plot the rib with a ruler and flexible strip. Hold the posts against a square on a full-size side drawing.",
+    "hybrid": "Trace all ribs with one printed master and retain the drawing for post placement.",
+    "intensive": "Add a slotted gauge matched to the measured post width. Keep the printed mass off the airplane.",
+    "assembly": "Print one PLA template and one comb. Mark the 100 mm chord, aligning the crest notch 40 mm from the leading edge. Trace the curved edge for each rib, allowing for the stock thickness. Check one pair before making the set. With posts dry-fitted at 109 and 189 mm from the nose, offer the comb from the side. Allow 0.2–0.4 mm total slot play. Remove before bonding.",
+    "test": "Compare three independent dry setups. Check 3.5 mm crest height, 80 mm post pitch and the front-to-rear wing height difference after covering. Reject any gauge that bows the posts. Record setup time and worst mismatch.",
+    "limit": "Leave both tools at home. Check the finished airplane in its lidless box and weigh with propeller but without rubber for the 8.0 g minimum.",
+    "parts": {
+      "wing-rib-template": 1,
+      "wing-post-comb": 1
+    },
+    "minutes": 20,
+    "view": [
+      22,
+      42
+    ],
+    "id": "wright-stuff-c",
+    "first_print": {
+      "part": "wing-rib-template",
+      "test": "Reuse one rib master and locate the posts on paper."
+    }
+  },
+  {
+    "events": {
+      "ping-pong-parachute-b": "ppp-carrier",
+      "ping-pong-parachute-c": "ppp-carrier"
+    },
+    "name": "Fold the cradle and match eight lines",
+    "conventional": "Score a card blank along ruler marks. Measure each working line on a board with two pencil lines.",
+    "hybrid": "Use a single forming block for matching card folds and keep the pencil marks for the suspension.",
+    "intensive": "Use the block and two combs to stage eight parallel strands. Inspect every line before removing it.",
+    "assembly": "Print one PLA former and two combs. Center the block between the long sides of 62 × 64 mm card. Align the notches with the open end. Fold 8 mm sides and an aft stop. Remove the block. Clamp combs facing each other on a board with front edges 280 mm apart within 1 mm. Mark the eight working lengths at those faces. Leave tails for tape.",
+    "test": "Check the free lines in opposite pairs within 3 mm. With the actual ball and folded canopy in the free card cradle over a padded tray, repeat five slow unpressurized tilts. Record the release angle and each snag. Change one fold and repeat.",
+    "limit": "These are shop tools. Keep them off the carrier and payload. Use tape only for bottle attachments and ball connections. Follow the supervisor’s inspection and recovery instructions. Never catch the carrier.",
+    "parts": {
+      "chute-card-former": 1,
+      "chute-line-comb": 2
+    },
+    "minutes": 25,
+    "view": [
+      28,
+      48
+    ],
+    "id": "ping-pong-parachute",
+    "first_print": {
+      "part": "chute-card-former",
+      "test": "Match lines to pencil marks on a board. Skip the combs if lengths agree."
+    }
+  },
+  {
+    "events": {
+      "hovercraft-b": "hover-bays",
+      "hovercraft-c": "hover-bays"
+    },
+    "name": "Retain two wrapped rolls with removable bridges",
+    "conventional": "Bond light card rails to a bare practice deck. Add a removable strap anchored to the deck.",
+    "hybrid": "Print one tray to test fit and keep the lighter strap if it holds through a stop.",
+    "intensive": "Use two identical trays and keepers in opposite diagonal bays. The illustration shows one set. Compare added mass and changeover time against the card setup.",
+    "assembly": "Print two PLA trays and two bars. Check 28 × 96 mm pockets and 24 mm headroom. With adult help, measure the four pilot holes and finish each for an M3 × 0.5 hand tap. Cut at least 8 mm of usable thread. Check four M3 × 10 mm screws with heads wider than 5 mm. Each passes through a 3.2 mm keeper into a boss. Bond tray bases to the deck at opposite 75 mm offsets, 114 and 222 mm from the nose, long axes fore and aft.",
+    "test": "Use intact practice rolls. With power disconnected, check three load changes, lift each bar gently and simulate cushioned stops by hand. Reject loose hardware or shifting trays. Recheck guarded, supervised lift before timed trials.",
+    "limit": "Leave supplied wrappers intact. Keep tape and adhesive off the cargo. Preserve guard and shutoff access and recheck the 40 cm operating envelope. These parts are prototypes for student redesign.",
+    "parts": {
+      "hover-roll-tray": 2,
+      "hover-roll-keeper": 2
+    },
+    "minutes": 35,
+    "view": [
+      52,
+      40
+    ],
+    "pieces": [
+      [
+        "hover-roll-tray",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -6
+        ]
+      ],
+      [
+        "hover-roll-keeper",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          25.6
+        ],
+        [
+          0,
+          0,
+          17
+        ]
+      ]
+    ],
+    "id": "hovercraft",
+    "first_print": {
+      "part": "hover-roll-tray",
+      "test": "Test one roll with a removable strap. Compare against card rails."
+    }
+  },
+  {
+    "events": {
+      "mission-possible-c": "mpc-levers"
+    },
+    "name": "Transfer a measured stroke through three lever classes",
+    "conventional": "Lay out the pivot and contact stations on three wood strips. Use shoulder screws on a vertical board and provide travel stops.",
+    "hybrid": "Use the printed plate and bearing with a 4 mm wood arm. Check the arm thickness at the pivot before setting shoulder length.",
+    "intensive": "Make three modules from the three PLA parts. The illustration shows one. Swap one arm at a time to separate flex from bearing friction.",
+    "assembly": "For each module fix a plate to a 6 mm panel with stops above the pivot. Fit a lever over its center, insert the bush stem first and secure through the panel with an M3 × 22 mm bolt, washer and locknut. Allow 0.3–0.7 mm axial play. Stack pivot centers 60 mm apart vertically with horizontal offsets 0, −105 and −100 mm. Point the long ends right. Mark effort and load distances from each pivot. Use +65 to −35, +70 to +30 and +25 to +65 mm respectively. Fit lightweight rounded contact pads between aligned stations.",
+    "test": "Raise the first effort by 14 mm. Look for about 7.5, 3.2 and 8.4 mm at successive outputs before losses. Check five resets under the actual timer release load. Require the full measured release stroke each time. Adjust contact gaps before lengthening an arm.",
+    "limit": "Keep all lever movements consecutive and visible. Include the handoffs on the action list. Use Category C protection and keep hands outside moving parts. The isolated module alone earns no credit.",
+    "parts": {
+      "mission-stop-plate": 3,
+      "mission-lever-arm": 3,
+      "mission-pivot-bush": 3
+    },
+    "minutes": 55,
+    "view": [
+      -21,
+      53
+    ],
+    "pieces": [
+      [
+        "mission-stop-plate",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -14
+        ]
+      ],
+      [
+        "mission-lever-arm",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3.2
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        "mission-pivot-bush",
+        [
+          180,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9.8
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ]
+    ],
+    "id": "mission-possible-c",
+    "first_print": {
+      "part": "mission-pivot-bush",
+      "test": "Test a single bearing in a wood arm. Use dowel stops."
+    }
+  },
+  {
+    "events": {
+      "engineering-cad-c": "cadc-index-round"
+    },
+    "name": "Section one station by hand",
+    "parts": {
+      "station-base": 1,
+      "station-pin": 1,
+      "station-pad": 1
+    },
+    "minutes": 12,
+    "conventional": "Use one drilled board, a layered pad and a capped dowel.",
+    "hybrid": "Print the pin and pad only. Check the recess with the dowel first.",
+    "intensive": "Print the three pieces as a cutaway exercise. The base is cropped and both bores have 0.4 mm diametral play.",
+    "assembly": "Set the 48 × 40 mm base flat. Align the pad over its bore. Lower the pin shoulder into the seat without force. Measure from the same reference face throughout.",
+    "test": "Predict the shoulder and tip heights. Check for 18 and 4 mm respectively above the board. Try three insertions, turn the pad and check for binding.",
+    "limit": "Practice only. For digital scoring use the full base, nominal bores and assigned densities. Printed mass does not reproduce the CAD key.",
+    "pieces": [
+      [
+        "station-base",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -8
+        ]
+      ],
+      [
+        "station-pad",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        "station-pin",
+        [
+          180,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          23
+        ],
+        [
+          0,
+          0,
+          26
+        ]
+      ]
+    ],
+    "view": [
+      24,
+      34
+    ],
+    "id": "engineering-cad-c",
+    "first_print": {
+      "part": "station-pin",
+      "test": "Check the shoulder in a layered scrap pad before printing the base."
+    }
+  },
+  {
+    "events": {
+      "junkyard-challenge-c": "jcc-coin-rehearsal"
+    },
+    "name": "Find the first misroute under a sorting window",
+    "parts": {
+      "sort-tray": 2,
+      "sort-bridge": 3,
+      "sorter-windows": 1
+    },
+    "minutes": 20,
+    "conventional": "Fold two trays and set the card deck on equal scrap blocks.",
+    "hybrid": "Use printed trays under a hand-cut deck. Check removal without shaking the rail.",
+    "intensive": "Fit the earlier two-window coupon on three saddles and align two bins beneath it. Fold a card catch tray for the exit.",
+    "assembly": "On a 200 × 80 mm practice board fix the saddle centers at 4, 77 and 150 mm from the inlet. Set the 154 mm window coupon across them. Place the two 72 mm bins side by side under the openings with the 42 mm sides along the travel direction. Slide the bins out sideways. Raise the whole board slightly to test feed.",
+    "test": "Use the same shuffled batch. Compare catches, routing errors and removal time. Reject a tray that mixes outputs or moves the deck.",
+    "limit": "Home trial only. Rehearse the actual on-site build from permitted stock. Both bins sit between the supports with their 72 mm length across the deck.",
+    "pieces": [
+      [
+        "sort-bridge",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -5
+        ]
+      ],
+      [
+        "sort-bridge",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          77,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -5
+        ]
+      ],
+      [
+        "sort-bridge",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -5
+        ]
+      ],
+      [
+        "sort-tray",
+        [
+          0,
+          0,
+          90
+        ],
+        [
+          40.5,
+          0,
+          0
+        ],
+        [
+          0,
+          -43,
+          0
+        ]
+      ],
+      [
+        "sort-tray",
+        [
+          0,
+          0,
+          90
+        ],
+        [
+          113.5,
+          0,
+          0
+        ],
+        [
+          0,
+          43,
+          0
+        ]
+      ],
+      [
+        "sorter-windows",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -20.375,
+          24
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    ],
+    "view": [
+      24,
+      34
+    ],
+    "id": "junkyard-challenge-c",
+    "first_print": {
+      "part": "sorter-windows",
+      "test": "Rest the deck on scrap blocks over folded paper bins."
+    }
+  },
+  {
+    "events": {
+      "protein-modeling-c": "model-audit"
+    },
+    "name": "Repeat a viewing position after transport",
+    "parts": {
+      "bench-card": 2,
+      "bench-card-foot": 2
+    },
+    "minutes": 10,
+    "conventional": "Mark two sight lines with folded card.",
+    "hybrid": "Fit handwritten cards to the printed feet.",
+    "intensive": "Use two slotted feet and marked inserts to repeat both viewpoints.",
+    "assembly": "Set each V upward. Slide the 0.9 mm insert into a 1.2 mm slot, nominally 7 mm deep. Mark two viewing positions on paper. Keep all supports separate from the classroom model.",
+    "test": "Ask a second reader to identify the orientation after three resets. Log missed labels and setup time. Reject a marker that hides any part of the model.",
+    "limit": "Practice furniture only. Remove it before the handoff. Carry the separate half-sheet legend with the model.",
+    "pieces": [
+      [
+        "bench-card-foot",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -3
+        ]
+      ],
+      [
+        "bench-card",
+        [
+          90,
+          0,
+          0
+        ],
+        [
+          0,
+          0.45,
+          18
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    ],
+    "view": [
+      24,
+      34
+    ],
+    "id": "protein-modeling-c",
+    "preview_id": "bench-card",
+    "first_print": {
+      "part": "bench-card-foot",
+      "test": "Try a tent card first. Reuse one foot with handwritten labels if needed."
+    }
+  },
+  {
+    "events": {
+      "protein-builders-b": "pbb-handoff"
+    },
+    "name": "Check orientation without touching the model",
+    "parts": {
+      "bench-card": 2,
+      "bench-card-foot": 2,
+      "tie-stop": 1
+    },
+    "minutes": 10,
+    "conventional": "Mark two sight lines with folded card.",
+    "hybrid": "Fit handwritten cards to the printed feet.",
+    "intensive": "Use two slotted feet and marked inserts to repeat both viewpoints. Set a ruler against the printed stop for the independent spacing check.",
+    "assembly": "Set each V upward. Slide the 0.9 mm insert into a 1.2 mm slot, nominally 7 mm deep. Mark two viewing positions on paper. Keep all supports separate from the classroom model. Verify the ruler zero before comparing the first and last marks.",
+    "test": "Ask a second reader to identify the orientation after three resets. Log missed labels and setup time. Reject a marker that hides any part of the model.",
+    "limit": "Practice furniture only. Remove it before the handoff. Rehearse with the event ruler alone.",
+    "pieces": [
+      [
+        "bench-card-foot",
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -3
+        ]
+      ],
+      [
+        "bench-card",
+        [
+          90,
+          0,
+          0
+        ],
+        [
+          0,
+          0.45,
+          18
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    ],
+    "view": [
+      24,
+      34
+    ],
+    "id": "protein-builders-b",
+    "preview_id": "bench-card",
+    "first_print": {
+      "part": "bench-card-foot",
+      "test": "Try a tent card first. Move one foot between the two pencil marks."
+    }
+  }
+]

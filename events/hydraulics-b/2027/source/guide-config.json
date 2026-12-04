@@ -1,0 +1,32 @@
+{
+  "name": "Hydraulics B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "hydraulics-study.json",
+      "Study guide",
+      "Model fluid pressure, gas behavior, buoyancy and syringe circuits."
+    ],
+    [
+      "build",
+      "hydraulics-build.json",
+      "Build guide",
+      "Build, calibrate and rehearse a selective hydraulic battery pusher."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/hyd-study-cover.svg",
+    "build": "source/figures/hyd-build-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Where did the pressure and stroke go?",
+    "build": "Can your pusher pass one battery without moving it?"
+  },
+  "cover_purposes": {
+    "study": "Use measured quantities, force diagrams and a timed written rehearsal.",
+    "build": "Separate reach from sweep, then test both on unfamiliar layouts."
+  },
+  "compact_print_sources": true
+}

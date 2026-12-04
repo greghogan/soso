@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="214" viewBox="0 0 740 214" font-family="DejaVu Sans,sans-serif">
+<title>Butter inversion</title>
+<rect x="0" y="0" width="740" height="214" rx="15" fill="#ecf4ef" stroke="none"/>
+<rect x="25" y="18" width="209" height="145" rx="9" fill="#d6e8e4" stroke="#718f92"/>
+<text x="129" y="193" text-anchor="middle" font-size="20" font-weight="700" fill="#102f38">Cream</text>
+<rect x="266" y="18" width="209" height="145" rx="9" fill="#d6e8e4" stroke="#718f92"/>
+<text x="370" y="193" text-anchor="middle" font-size="20" font-weight="700" fill="#102f38">Churning</text>
+<rect x="507" y="18" width="209" height="145" rx="9" fill="#f4d99a" stroke="#718f92"/>
+<text x="611" y="193" text-anchor="middle" font-size="20" font-weight="700" fill="#102f38">Worked butter</text>
+<circle cx="65" cy="54" r="15" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="65" cy="54" r="10" fill="#f3d69c" stroke="none" stroke-width="1"/>
+<circle cx="113" cy="82" r="15" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="113" cy="82" r="10" fill="#f3d69c" stroke="none" stroke-width="1"/>
+<circle cx="163" cy="54" r="15" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="163" cy="54" r="10" fill="#f3d69c" stroke="none" stroke-width="1"/>
+<circle cx="68" cy="125" r="15" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="68" cy="125" r="10" fill="#f3d69c" stroke="none" stroke-width="1"/>
+<circle cx="171" cy="116" r="15" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="171" cy="116" r="10" fill="#f3d69c" stroke="none" stroke-width="1"/>
+<path d="M290 114Q288 83 318 74Q334 47 362 67Q380 48 413 66Q446 68 450 106Q427 140 383 130Q350 150 332 128Q304 137 290 114Z" fill="#d59e55" stroke="#102f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="314" cy="99" r="8" fill="#f3d999" stroke="#855936" stroke-width="1"/>
+<circle cx="350" cy="83" r="13" fill="#f3d999" stroke="#855936" stroke-width="1"/>
+<circle cx="394" cy="90" r="9" fill="#f3d999" stroke="#855936" stroke-width="1"/>
+<circle cx="419" cy="113" r="10" fill="#f3d999" stroke="#855936" stroke-width="1"/>
+<circle cx="364" cy="117" r="11" fill="#f3d999" stroke="#855936" stroke-width="1"/>
+<circle cx="554" cy="61" r="11" fill="#e5eeea" stroke="#176463" stroke-width="2"/>
+<circle cx="607" cy="100" r="11" fill="#e5eeea" stroke="#176463" stroke-width="2"/>
+<circle cx="651" cy="63" r="11" fill="#e5eeea" stroke="#176463" stroke-width="2"/>
+<circle cx="552" cy="127" r="11" fill="#e5eeea" stroke="#176463" stroke-width="2"/>
+<circle cx="669" cy="123" r="11" fill="#e5eeea" stroke="#176463" stroke-width="2"/>
+</svg>

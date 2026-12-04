@@ -1,0 +1,220 @@
+{
+  "sources": [
+    {
+      "id": "proxima",
+      "title": "Proxima Centauri astrometry",
+      "url": "https://simbad.cds.unistra.fr/simbad/sim-basic?Ident=Proxima+Centauri",
+      "author": "Gaia EDR3, via SIMBAD",
+      "locator": "Gaia source 5853498713190525696",
+      "note": "Catalog parallax and formal random uncertainty."
+    },
+    {
+      "id": "v1-research",
+      "title": "Modern observations of Hubble’s first-discovered Cepheid in M31",
+      "url": "https://arxiv.org/abs/1111.0262",
+      "author": "Templeton et al. (2011)",
+      "locator": "Figure 1 and §§2–3",
+      "note": "Cousins R measurements, observer offsets, and the independently fitted period and time of maximum."
+    },
+    {
+      "id": "m31-halo",
+      "title": "Four unusual views of the Andromeda Galaxy",
+      "url": "https://esahubble.org/news/heic1112/",
+      "author": "ESA/Hubble (2011)",
+      "locator": "Disk, stream and halo fields",
+      "note": "Hubble ACS fields reveal contrasting stellar densities and background galaxies."
+    },
+    {
+      "id": "rules",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C6, §§1–4",
+      "note": "Equipment, competition scope, and named targets."
+    },
+    {
+      "id": "clarifications",
+      "title": "2027 official rule clarification",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Astronomy – Div C, 28 October 2026",
+      "note": "The clarification prohibits use of all AI tools during competition."
+    },
+    {
+      "id": "practice",
+      "title": "2026 national astronomy practice test",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/%5BPractice%202026%5D_Astronomy_C_Test.pdf",
+      "author": "Science Olympiad Astronomy A-Team",
+      "locator": "Sections A–D",
+      "note": "Older task formats for graph interpretation, FITS image analysis, objects and quantitative reasoning."
+    },
+    {
+      "id": "practice-key",
+      "title": "2026 national astronomy practice key",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/%5BPractice%202026%5D_Astronomy_C_Key.pdf",
+      "author": "Science Olympiad Astronomy A-Team",
+      "locator": "General notes and sections A–D",
+      "note": "Worked reasoning and conventions for interpreting real images."
+    },
+    {
+      "id": "radiation",
+      "title": "Radiation and spectra",
+      "url": "https://openstax.org/books/astronomy-2e/pages/5-introduction",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "Chapter 5, §§5.2–5.6",
+      "note": "Thermal spectra, lines, light generation and Doppler shifts."
+    },
+    {
+      "id": "stars",
+      "title": "Analyzing starlight",
+      "url": "https://openstax.org/books/astronomy-2e/pages/17-introduction",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "Chapter 17",
+      "note": "Luminosity, colors, spectral classes and diagnostics."
+    },
+    {
+      "id": "hr",
+      "title": "The H–R Diagram",
+      "url": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "§18.4",
+      "note": "The main sequence, giants and white dwarfs."
+    },
+    {
+      "id": "evolution",
+      "title": "Evolution of stars from birth to death",
+      "url": "https://openstax.org/books/astronomy-2e/pages/22-introduction",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "Chapter 22",
+      "note": "Main-sequence lifetimes, shell burning, giants and late stages."
+    },
+    {
+      "id": "remnants",
+      "title": "The death of stars",
+      "url": "https://openstax.org/books/astronomy-2e/pages/23-introduction",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "Chapter 23",
+      "note": "Core collapse, white dwarfs, neutron stars, and thermonuclear events."
+    },
+    {
+      "id": "distance",
+      "title": "Celestial distances",
+      "url": "https://openstax.org/books/astronomy-2e/pages/19-introduction",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "Chapter 19",
+      "note": "Parallax, photometric distances, Cepheids and RR Lyrae."
+    },
+    {
+      "id": "ladder",
+      "title": "The extragalactic distance scale",
+      "url": "https://openstax.org/books/astronomy-2e/pages/26-4-the-extragalactic-distance-scale",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "§26.4",
+      "note": "Independent anchors, variables, Tully–Fisher and supernovae."
+    },
+    {
+      "id": "orbits",
+      "title": "Newton’s universal law of gravitation",
+      "url": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "§3.3",
+      "note": "Newtonian explanation of the orbit laws and mass inference."
+    },
+    {
+      "id": "galaxies",
+      "title": "The discovery of galaxies",
+      "url": "https://openstax.org/books/astronomy-2e/pages/26-introduction",
+      "author": "OpenStax Astronomy 2e",
+      "locator": "Chapter 26",
+      "note": "Galaxy classification, distance indicators and expansion."
+    },
+    {
+      "id": "fits",
+      "title": "FITS Standard",
+      "url": "https://fits.gsfc.nasa.gov/fits_standard.html",
+      "author": "NASA Goddard",
+      "locator": "FITS version 4.0",
+      "note": "Header metadata, data arrays, and the world coordinate system."
+    },
+    {
+      "id": "terzan",
+      "title": "The multi-age stellar populations of Terzan 5 as revealed by JWST",
+      "url": "https://doi.org/10.1051/0004-6361/202659349",
+      "author": "Zullo et al. (2026)",
+      "locator": "A&A 709, A212, §§3–6 and Figures 3, 5 and 8–11",
+      "note": "Photometry, proper-motion cuts, extinction and model-dependent population ages."
+    },
+    {
+      "id": "v1",
+      "title": "Light curve of Cepheid variable star V1",
+      "url": "https://esahubble.org/images/opo1115e/",
+      "author": "NASA, ESA, STScI and AAVSO (2011)",
+      "locator": "Light curve and observing notes",
+      "note": "Time-series brightness of a classical Cepheid in Andromeda."
+    },
+    {
+      "id": "m31-rotation",
+      "title": "H I kinematics and dynamics of Messier 31",
+      "url": "https://arxiv.org/abs/0909.3846",
+      "author": "Chemin, Carignan and Foster (2009)",
+      "locator": "§§5.1–5.4, Figure 10 and Table 5",
+      "note": "Tilted-ring radio measurements of Andromeda rotation."
+    },
+    {
+      "id": "m82-pulse",
+      "title": "An ultraluminous X-ray source powered by an accreting neutron star",
+      "url": "https://arxiv.org/abs/1410.3590",
+      "author": "Bachetti et al. (2014)",
+      "locator": "NuSTAR discovery and Chandra localization",
+      "note": "Approximately 1.37 s pulses in M82 X-2 and their 2.5-day orbital modulation."
+    },
+    {
+      "id": "m82-map",
+      "title": "M82 X-2: a small star with a big punch",
+      "url": "https://www.chandra.harvard.edu/photo/2014/m82nu/index.html",
+      "author": "Chandra X-ray Center (2014)",
+      "locator": "Observatory comparison",
+      "note": "How timing and spatial resolution together identify the pulsating source."
+    },
+    {
+      "id": "ngc4536",
+      "title": "The Carnegie-Chicago Hubble Program IV",
+      "url": "https://arxiv.org/abs/1806.02900",
+      "author": "Hatt et al. (2018)",
+      "locator": "Table 3",
+      "note": "NGC 4536 TRGB F814W magnitudes, extinction and distance uncertainties."
+    },
+    {
+      "id": "gw",
+      "title": "GW170817: observation of gravitational waves from a binary neutron star inspiral",
+      "url": "https://www.ligo.caltech.edu/page/press-release-gw170817",
+      "author": "LIGO, Virgo and partners (2017)",
+      "locator": "Detection and electromagnetic follow-up",
+      "note": "Inspiral, short gamma-ray burst and independent host localization."
+    },
+    {
+      "id": "echo",
+      "title": "Hubble observes a light echo from SN 2014J",
+      "url": "https://esahubble.org/images/opo1742a/",
+      "author": "NASA, ESA and STScI",
+      "locator": "Image sequence and observation dates",
+      "note": "Changing appearance of the dust-scattered echo in M82."
+    },
+    {
+      "id": "antennae",
+      "title": "Antennae Galaxies",
+      "url": "https://science.nasa.gov/asset/hubble/antennae-galaxies/",
+      "author": "NASA, ESA and Hubble Heritage Team",
+      "locator": "Image and field description",
+      "note": "The central Hubble field and wide-field tidal tails show different scales."
+    },
+    {
+      "id": "prior",
+      "title": "2026 Division C Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "C6, §3",
+      "note": "Prior season’s event scope and roster."
+    }
+  ]
+}

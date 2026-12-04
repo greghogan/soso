@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="250" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<path d="M246 57 V178 Q246 203 272 203 H535 Q561 203 561 178 V57" fill="none" stroke="#20363b" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246 57 V178 Q246 203 272 203 H535 Q561 203 561 178 V57" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246 147 V178 Q246 203 272 203 H535 Q561 203 561 178 V103" fill="none" stroke="#096875" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="263" y1="103" x2="390" y2="103" stroke="#a8babd" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="271" y1="147" x2="390" y2="147" stroke="#a8babd" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="386" y1="108" x2="386" y2="142" stroke="#20363b" stroke-width="2" />
+<line x1="380" y1="108" x2="392" y2="108" stroke="#20363b" stroke-width="2" />
+<line x1="380" y1="142" x2="392" y2="142" stroke="#20363b" stroke-width="2" />
+<text x="404" y="130" font-size="21" font-weight="700" text-anchor="start" fill="#20363b">7.0 cm</text>
+<text x="245" y="37" font-size="24" font-weight="700" text-anchor="middle" fill="#20363b">Gas chamber</text>
+<text x="560" y="37" font-size="24" font-weight="700" text-anchor="middle" fill="#20363b">Open leg</text>
+<text x="400" y="240" font-size="20" font-weight="400" text-anchor="middle" fill="#20363b">Water surface is lower on the higher-pressure side.</text>
+</svg>

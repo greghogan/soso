@@ -1,0 +1,710 @@
+{
+  "parts": {
+    "axle-v-block": {
+      "g": 3.73,
+      "seconds": 1152,
+      "copies": 2,
+      "dimensions_mm": [
+        28.0,
+        14.0,
+        16.0
+      ]
+    },
+    "bench-card": {
+      "g": 1.11,
+      "seconds": 556,
+      "copies": 2,
+      "dimensions_mm": [
+        38.0,
+        30.0,
+        0.9
+      ]
+    },
+    "bench-card-foot": {
+      "g": 4.01,
+      "seconds": 1186,
+      "copies": 2,
+      "dimensions_mm": [
+        42.0,
+        32.0,
+        10.0
+      ]
+    },
+    "boom-pad-locator": {
+      "g": 8.77,
+      "seconds": 3348,
+      "copies": 1,
+      "dimensions_mm": [
+        142.0,
+        26.0,
+        3.0
+      ]
+    },
+    "boomilever-seat-spacer": {
+      "g": 5.01,
+      "seconds": 1981,
+      "copies": 1,
+      "dimensions_mm": [
+        34.0,
+        32.0,
+        7.0
+      ]
+    },
+    "bore-ladder": {
+      "g": 3.84,
+      "seconds": 1661,
+      "copies": 1,
+      "dimensions_mm": [
+        60.0,
+        18.0,
+        5.0
+      ]
+    },
+    "canopy-corner-template": {
+      "g": 8.73,
+      "seconds": 3383,
+      "copies": 1,
+      "dimensions_mm": [
+        105.0,
+        105.0,
+        2.4
+      ]
+    },
+    "chute-card-former": {
+      "g": 7.27,
+      "seconds": 2091,
+      "copies": 1,
+      "dimensions_mm": [
+        46.0,
+        56.0,
+        8.0
+      ]
+    },
+    "chute-line-comb": {
+      "g": 4.57,
+      "seconds": 1764,
+      "copies": 2,
+      "dimensions_mm": [
+        72.0,
+        24.0,
+        3.0
+      ]
+    },
+    "coaster-entry": {
+      "g": 10.06,
+      "seconds": 3550,
+      "copies": 1,
+      "dimensions_mm": [
+        36.0,
+        46.0,
+        28.44
+      ]
+    },
+    "coaster-exit": {
+      "g": 6.04,
+      "seconds": 2620,
+      "copies": 1,
+      "dimensions_mm": [
+        32.0,
+        46.0,
+        21.0
+      ]
+    },
+    "coaster-joint-saddle": {
+      "g": 11.46,
+      "seconds": 4259,
+      "copies": 1,
+      "dimensions_mm": [
+        80.0,
+        47.3,
+        6.4
+      ]
+    },
+    "coaster-return": {
+      "g": 26.19,
+      "seconds": 8031,
+      "copies": 1,
+      "dimensions_mm": [
+        66.0,
+        132.0,
+        27.0
+      ]
+    },
+    "coaster-track-coupon": {
+      "g": 12.59,
+      "seconds": 4446,
+      "copies": 2,
+      "dimensions_mm": [
+        70.0,
+        42.0,
+        20.0
+      ]
+    },
+    "coin-throat": {
+      "g": 2.49,
+      "seconds": 842,
+      "copies": 1,
+      "dimensions_mm": [
+        34.5,
+        30.0,
+        4.0
+      ]
+    },
+    "cross-pin": {
+      "g": 1.68,
+      "seconds": 1047,
+      "copies": 1,
+      "dimensions_mm": [
+        12.0,
+        12.0,
+        24.0
+      ]
+    },
+    "ev-bearing-body": {
+      "g": 6.22,
+      "seconds": 2314,
+      "copies": 2,
+      "dimensions_mm": [
+        38.0,
+        30.0,
+        9.2
+      ]
+    },
+    "ev-bearing-cap": {
+      "g": 2.82,
+      "seconds": 1178,
+      "copies": 2,
+      "dimensions_mm": [
+        38.0,
+        30.0,
+        4.0
+      ]
+    },
+    "flight-balance-stand": {
+      "g": 10.88,
+      "seconds": 6010,
+      "copies": 1,
+      "dimensions_mm": [
+        78.0,
+        58.0,
+        46.0
+      ]
+    },
+    "glider-tip-jig": {
+      "g": 6.16,
+      "seconds": 1830,
+      "copies": 2,
+      "dimensions_mm": [
+        52.238,
+        34.0,
+        15.125
+      ]
+    },
+    "hover-roll-keeper": {
+      "g": 1.34,
+      "seconds": 521,
+      "copies": 2,
+      "dimensions_mm": [
+        49.0,
+        10.0,
+        3.2
+      ]
+    },
+    "hover-roll-tray": {
+      "g": 12.24,
+      "seconds": 5369,
+      "copies": 2,
+      "dimensions_mm": [
+        49.0,
+        99.2,
+        25.6
+      ]
+    },
+    "hover-shutter-gauge": {
+      "g": 5.23,
+      "seconds": 2152,
+      "copies": 1,
+      "dimensions_mm": [
+        73.0,
+        36.0,
+        3.2
+      ]
+    },
+    "hyd-barrel-cap": {
+      "g": 4.14,
+      "seconds": 1530,
+      "copies": 2,
+      "dimensions_mm": [
+        54.0,
+        32.0,
+        4.0
+      ]
+    },
+    "hyd-barrel-saddle": {
+      "g": 10.59,
+      "seconds": 3273,
+      "copies": 2,
+      "dimensions_mm": [
+        54.0,
+        32.0,
+        12.8
+      ]
+    },
+    "hyd-carriage": {
+      "g": 7.67,
+      "seconds": 3087,
+      "copies": 1,
+      "dimensions_mm": [
+        34.0,
+        22.0,
+        16.0
+      ]
+    },
+    "hyd-end-block": {
+      "g": 7.09,
+      "seconds": 2519,
+      "copies": 2,
+      "dimensions_mm": [
+        36.0,
+        23.0,
+        14.0
+      ]
+    },
+    "hyd-finger": {
+      "g": 3.49,
+      "seconds": 1166,
+      "copies": 1,
+      "dimensions_mm": [
+        19.0,
+        76.6,
+        6.0
+      ]
+    },
+    "hyd-rail-gauge": {
+      "g": 5.73,
+      "seconds": 1995,
+      "copies": 1,
+      "dimensions_mm": [
+        34.0,
+        38.0,
+        8.0
+      ]
+    },
+    "mission-lever-arm": {
+      "g": 5.03,
+      "seconds": 2067,
+      "copies": 3,
+      "dimensions_mm": [
+        130.0,
+        12.0,
+        4.0
+      ]
+    },
+    "mission-pivot-bush": {
+      "g": 0.51,
+      "seconds": 319,
+      "copies": 3,
+      "dimensions_mm": [
+        14.0,
+        14.0,
+        6.6
+      ]
+    },
+    "mission-stop-plate": {
+      "g": 5.37,
+      "seconds": 2294,
+      "copies": 3,
+      "dimensions_mm": [
+        48.0,
+        52.0,
+        8.2
+      ]
+    },
+    "model-square": {
+      "g": 1.4,
+      "seconds": 475,
+      "copies": 1,
+      "dimensions_mm": [
+        28.0,
+        28.0,
+        4.0
+      ]
+    },
+    "scr-pivot-bush": {
+      "g": 0.98,
+      "seconds": 564,
+      "copies": 1,
+      "dimensions_mm": [
+        17.0,
+        17.0,
+        8.6
+      ]
+    },
+    "scr-shaft-cap": {
+      "g": 2.71,
+      "seconds": 1040,
+      "copies": 2,
+      "dimensions_mm": [
+        30.0,
+        16.0,
+        8.0
+      ]
+    },
+    "scr-steering-truck": {
+      "g": 20.79,
+      "seconds": 7568,
+      "copies": 1,
+      "dimensions_mm": [
+        69.0,
+        90.0,
+        18.0
+      ]
+    },
+    "scrambler-axle-square": {
+      "g": 10.47,
+      "seconds": 3411,
+      "copies": 1,
+      "dimensions_mm": [
+        82.8,
+        118.0,
+        8.0
+      ]
+    },
+    "sort-bridge": {
+      "g": 5.03,
+      "seconds": 2775,
+      "copies": 3,
+      "dimensions_mm": [
+        6.0,
+        52.0,
+        27.0
+      ]
+    },
+    "sort-tray": {
+      "g": 8.94,
+      "seconds": 3561,
+      "copies": 2,
+      "dimensions_mm": [
+        72.0,
+        42.0,
+        15.0
+      ]
+    },
+    "sorter-windows": {
+      "g": 10.11,
+      "seconds": 3649,
+      "copies": 1,
+      "dimensions_mm": [
+        154.0,
+        40.75,
+        3.0
+      ]
+    },
+    "spacing-comb": {
+      "g": 4.72,
+      "seconds": 1751,
+      "copies": 1,
+      "dimensions_mm": [
+        116.0,
+        15.0,
+        3.0
+      ]
+    },
+    "station-base": {
+      "g": 8.7,
+      "seconds": 2778,
+      "copies": 1,
+      "dimensions_mm": [
+        48.0,
+        40.0,
+        8.0
+      ]
+    },
+    "station-pad": {
+      "g": 6.74,
+      "seconds": 2095,
+      "copies": 1,
+      "dimensions_mm": [
+        36.0,
+        28.0,
+        12.0
+      ]
+    },
+    "station-pin": {
+      "g": 1.52,
+      "seconds": 881,
+      "copies": 1,
+      "dimensions_mm": [
+        14.0,
+        14.0,
+        19.0
+      ]
+    },
+    "thermo-cup-locator": {
+      "g": 7.97,
+      "seconds": 4208,
+      "copies": 1,
+      "dimensions_mm": [
+        78.0,
+        78.0,
+        18.0
+      ]
+    },
+    "thermo-hem-form": {
+      "g": 8.94,
+      "seconds": 3072,
+      "copies": 1,
+      "dimensions_mm": [
+        110.0,
+        22.0,
+        7.4
+      ]
+    },
+    "thermo-slope-block": {
+      "g": 5.67,
+      "seconds": 1513,
+      "copies": 2,
+      "dimensions_mm": [
+        41.438,
+        57.882,
+        10.0
+      ]
+    },
+    "thermo-stop-template": {
+      "g": 2.63,
+      "seconds": 1300,
+      "copies": 1,
+      "dimensions_mm": [
+        52.678,
+        60.828,
+        1.6
+      ]
+    },
+    "thermo-throat-square": {
+      "g": 6.9,
+      "seconds": 2907,
+      "copies": 1,
+      "dimensions_mm": [
+        90.0,
+        90.0,
+        2.0
+      ]
+    },
+    "tie-stop": {
+      "g": 3.19,
+      "seconds": 1199,
+      "copies": 1,
+      "dimensions_mm": [
+        26.0,
+        32.0,
+        7.0
+      ]
+    },
+    "water-ballast-tray": {
+      "g": 1.25,
+      "seconds": 564,
+      "copies": 1,
+      "dimensions_mm": [
+        22.4,
+        22.4,
+        8.2
+      ]
+    },
+    "water-float-body": {
+      "g": 3.87,
+      "seconds": 1324,
+      "copies": 1,
+      "dimensions_mm": [
+        26.0,
+        26.0,
+        20.6
+      ]
+    },
+    "water-float-cap": {
+      "g": 1.99,
+      "seconds": 837,
+      "copies": 1,
+      "dimensions_mm": [
+        26.0,
+        26.0,
+        6.4
+      ]
+    },
+    "water-stem-coupon": {
+      "g": 6.29,
+      "seconds": 2522,
+      "copies": 1,
+      "dimensions_mm": [
+        42.0,
+        20.0,
+        12.0
+      ]
+    },
+    "water-stem-jig": {
+      "g": 7.77,
+      "seconds": 3788,
+      "copies": 1,
+      "dimensions_mm": [
+        31.4,
+        31.4,
+        21.0
+      ]
+    },
+    "wing-post-comb": {
+      "g": 4.01,
+      "seconds": 1366,
+      "copies": 1,
+      "dimensions_mm": [
+        98.0,
+        18.0,
+        3.2
+      ]
+    },
+    "wing-rib-template": {
+      "g": 3.63,
+      "seconds": 1314,
+      "copies": 1,
+      "dimensions_mm": [
+        100.0,
+        20.5,
+        2.4
+      ]
+    },
+    "wing-tip-pattern": {
+      "g": 2.84,
+      "seconds": 1059,
+      "copies": 1,
+      "dimensions_mm": [
+        36.0,
+        54.0,
+        2.4
+      ]
+    },
+    "wright-tip-block": {
+      "g": 7.16,
+      "seconds": 2983,
+      "copies": 2,
+      "dimensions_mm": [
+        36.0,
+        100.0,
+        18.0
+      ]
+    }
+  },
+  "inputs": {
+    "pla.ini": "b6c9432696c8eb9d6071dbb50cdc76d4188423dde64ba7a1c2bcd76482ed98cd",
+    "mesh_policy.py": "112dc86d86ddffa925d28b1f69b6628eedf9a63e4f1339ebf64c6e5a40cda854",
+    "product-keys.json": "03a877e1ac1815817132c53b15395a0127d723652ed2ccf3b0670673fac15d90",
+    "incremental.py": "41042368e9d9f5f56a7d237693e2b95a9d2a52b39b6fe48b9da328c5b45269f8",
+    "comparison.py": "8119e02f044617a4f90c10ac91f0a5c7bd3871e27b62d5da08cf52f6d11e65ba",
+    "rebuild.py": "d2946cd318a847d7bc226ff5bd742a4bb9fb7ef6562961367b24a3b165bff837",
+    "bills.json": "167ce64ab09b3e3803695fdec4b4de67e824e678e3076f7e4070c75a8c3ad8a4",
+    "seasons.json": "e97972224dc3b5e37cbf894cac93db059a115e59f565a0681ea7e5e5559083c3",
+    "models/workshop_geometry/interfaces.json": "f8a98696e8b708e3d68a23584ec42d17b71d91326c172bea16b8cb8ce872bc60",
+    "models/workshop_geometry/__init__.py": "4d48f545d58bf504f8fb27034d359bcb92ea58c48680744cc8999360d3f0d88a",
+    "solids/inventory.json": "af0d08028a16b4e98ac659e320a8d6045a656c53da289a30e2cb578fa13b8b63",
+    "slicing.json": "a1fd4390e0dbcb473fb9f09abcabe8138648c8f79c2836f1cb6bfd492a9e25a6",
+    "plans.json": "0fc7445a2ded0654134943449c21231b9eaa21b71fcfa29dbfb3051e5ad5a39f",
+    "lessons.json": "18824e3377216262cdebe1d652aaf7e36ed95665670a2dbeddb781fa2ac1ffb2",
+    "generate.py": "2ea78afcf0105094ba3623419451cd3af91d2f39ba44c1015c212e7c22090522",
+    "preview.py": "f0e1fb891529342aaf19a7ebc392c95dd685ca16da611ebc5a0d1e2b3c0e4f0c",
+    "slice.py": "d7d2efe8e7e0ca9e1b5f4d0d13fc20c648c10943f2b3ebf6244cdf963f0aabb1",
+    "assemblies/expand.py": "c185a34f3acb2dfd47b02e8871053552d51ed69f2d1e3c169d17e054d47bda3d",
+    "assemblies/fit.py": "43e12707ee891ecf803c803f5da657129cd73d896945024aa326040852148868",
+    "assemblies/bench-card-fit.png": "5c1b23ee4fd545dcb28b8bea87c50e7579eb3c29d6e921e94ced39ad4af5b167",
+    "assemblies/bench-card-open.png": "55f141d6a352e67c1e7947955fc2216af78df2dd7979a59769816fb92ffedfa2",
+    "assemblies/electric-vehicle-c-fit.png": "22bc8245cc841e7e6fd76b308cfc40cd3d09e5454f25df96199c1c1911002a70",
+    "assemblies/electric-vehicle-c-open.png": "e856d41d50ca04eaef48ed505f520587d0f2a58304906fba635881f19d3a471c",
+    "assemblies/electric-vehicle-c.step": "c2670414fe51f6ade1d16b2bca929e55cb9e92615830c507554de8e9c8aa8dd6",
+    "assemblies/engineering-cad-c-fit.png": "3b103c31565697664df71109a34abbb7b518f9fd17abb02c02c1dfd1ac648b5e",
+    "assemblies/engineering-cad-c-open.png": "d73eca0eb164ff2d70ddce7a4011fb2e215537adb3faa2232315620f25b2801d",
+    "assemblies/engineering-cad-c.step": "a7ab28daec1b80ec427bf921dfc1f787a8dda5df15b3aa5efb07e686c4dbf802",
+    "assemblies/hovercraft-fit.png": "2423a00cd64323eb8c7be89785863b1116790aeb600184fbfdc0ce1d392bdcea",
+    "assemblies/hovercraft-open.png": "eb7c79456263edaa9bbff3e0041055236092b5d3e1a9eca1700a7d4646d8b9ab",
+    "assemblies/hovercraft.step": "c397becdab51f46aef1062acadb309a57d6c1f944ece2fec887a3cbe0c7540fe",
+    "assemblies/hydraulics-fit.png": "97960b19a0573385882e716aa900663e0f58d48e9ff315a8280fa61b082869d8",
+    "assemblies/hydraulics-open.png": "faf5706d75483baf321773adb2d1a373d33851cf9523fa45dccd0ae32a29452f",
+    "assemblies/hydraulics.step": "dc50cdca698aff94a1f4b3a02c845fc5d5ae2689eeceb2ccdefd83cc9147fe26",
+    "assemblies/junkyard-challenge-c-fit.png": "acf856732ad30b21b7f13da45bd91f2f3dd67222f12d46e35412ac8a872ef59a",
+    "assemblies/junkyard-challenge-c-open.png": "75584f58f56c952097b32658c4bafc61cbea23be8a273e8abb7ddcd9298e7ada",
+    "assemblies/junkyard-challenge-c.step": "54d898483a18ba1376b64c9957d8e5c5e7817700ad0a845f6ab1ce97bbd1524c",
+    "assemblies/mission-possible-c-fit.png": "538e9f7af309ff6f6c4c9b8133ccc4fdfd878f8bbb0a84a5c350b20a4d0343e2",
+    "assemblies/mission-possible-c-open.png": "47e103786a088267dff8b359e7ac6a87b9f428c0a5c560802080ea500d1a8fa1",
+    "assemblies/mission-possible-c.step": "17a557f60793e39b1fd20544abb08c3ac4322e22618f110ceaf21530dca94929",
+    "assemblies/pin-fit.step": "d4f5f2ac11fcc7adc2185fa5eb290b4c86414c2463afec434d2fb306e207ae90",
+    "assemblies/protein-builders-b.step": "836876077359b5c97630d4532da6f5a559e9a07f2eacb2189df2f178c1d5d499",
+    "assemblies/protein-modeling-c.step": "1bb0acb01fac4ec2b1c1890f61b39d8640dbe38d858178e87c68debfaa4d09c3",
+    "assemblies/roller-coaster-b-fit.png": "2d87115ab06933949b91d43008891929663cb6786ccc5332c0567deff58f12c5",
+    "assemblies/roller-coaster-b-open.png": "82f7c71ba1cb5d8ab19a4563ea9cb4993f348ac04c0982036b8fc72d8cd1ac91",
+    "assemblies/roller-coaster-b.step": "99e79ba2ce9bfd4c8624bfbee78ab3a9bd2c649fa39ded676996c1416288bc06",
+    "assemblies/scrambler-b-fit.png": "ea3e407aa835fa273bda2e4922c5fcf25b23e4458f3dc67b5c2d92760cf7dc8a",
+    "assemblies/scrambler-b-open.png": "2fa4e6541b56698fc2c161e0e965c02b1cd7196ffb57b6fb73a478acb365c1df",
+    "assemblies/scrambler-b.step": "882f45aa58c109a54c5b5031550679b5a94e179c05449607697d66624887f611",
+    "assemblies/thermodynamics-fit.png": "fa763f974ed27e37b56207e51e760fb907c2bb88861df238b4b609ecf6e61e78",
+    "assemblies/thermodynamics-open.png": "d13b61900c73b5f9eaa676e94bb094ee2665934d37b096f54543eadc408b71a2",
+    "assemblies/thermodynamics.step": "35c05842a890ea74eccbf7105c5e8ba8ae968ab769e575debb501e324a28dc7a",
+    "assemblies/track-joint.step": "56b9b5c83896fce54e1a87801aa9e65a53b3c23b52ccaaf7260cc6434aaff37b",
+    "assemblies/water-quality-fit.png": "a8676607388a3a1726a3a778905f7e07bc5762dd691bb4161e1202a9a63788b4",
+    "assemblies/water-quality-open.png": "c483894601add4c0115114f73d16c52be180fb7a6b2035f0a03968c341098851",
+    "assemblies/water-quality.step": "2b22c45f5253bcb963333c8f35aba726e57fd56d4d9a10d53653b73c5b57cd46",
+    "previews/axle-v-block.png": "8a7cbf758143594843050a4c7f9cb306e99ed4f30969bd9699bcaa09a2830eb1",
+    "previews/bench-card-foot.png": "58cf5ee145cff84f48898f1166c2f846e8e3defde1d3d2da57881bf24c044f3d",
+    "previews/bench-card.png": "f3852ee31d4ea4eec34be109f0e38924d11751cf7a018c1b0776fec942a10433",
+    "previews/boom-pad-locator.png": "50fccef79de2e2a66d7848ce92a4c45996dead6ff99327ce422877e719f46ab9",
+    "previews/boomilever-seat-spacer.png": "d3924d6e9894c58fb74bb9a1129ba92899d3778f7b50fdbe3dd30ddd31e66375",
+    "previews/bore-ladder.png": "14262f03a915678242886ed09dd7e79268d4bc537e85802f3fdc9eec1e7f1138",
+    "previews/canopy-corner-template.png": "d2842c12a4299c78c24747a070abac27e059040b43c5766d8057b25778160296",
+    "previews/chute-card-former.png": "9c4a6575ddf7e7031187e25a9d9eaa9f9795eb8780b726aa6eb1d523bade9aa2",
+    "previews/chute-line-comb.png": "101bead3516762ed4455ad03cb3eeccfa37190e4b1afc2f00bfc4c2cb6d16244",
+    "previews/coaster-entry.png": "a9b404104f66058770fac9774cf98f2e52c0dfcbe8577838c53d30bb8c96dbe9",
+    "previews/coaster-exit.png": "48d69be1d528951a0355d6cc1c6907a86ce165a48f0b63a94dd7e7739350b34c",
+    "previews/coaster-joint-saddle.png": "c5396f765b5723139954b8fa2a9942d28247e882b38f1ab4103cc394e5a0092b",
+    "previews/coaster-return.png": "392b517c001dac99e6ad31c925bb1e41239822a2c84244154522df3f3ffa1f77",
+    "previews/coaster-track-coupon.png": "70796fb626998db1fa2814e3bb2422e99a9421e99c46150a759e76efc85102bd",
+    "previews/coin-throat.png": "96d06678225932ba2eb04a95b3800768a426522dd832e233bf04342296307beb",
+    "previews/cross-pin.png": "723f7acdcf5d2f4d678584d08a7d4b783b5df19a9a5e8d9d82d7928e146bad6e",
+    "previews/ev-bearing-body.png": "2b6ce37ec7efb0363ed5b88c44da8c1195c58482a4e1179be7625cd2168cc904",
+    "previews/ev-bearing-cap.png": "0be322c06cec7757a6952024ba44e001da75921953747b7921bf4cfd8ab614af",
+    "previews/flight-balance-stand.png": "cc2ab6f65026b26966ad86e9aa7b11f329a3d7b24a5006d0681f99f04a1702ba",
+    "previews/glider-tip-jig.png": "5bc6a8fe49dd061aa7610298a9f578b1adfd97acd790b4054ee9576c411862e1",
+    "previews/hover-roll-keeper.png": "3fd724be39f07dd2a1e2d59443ab6c2713756243752e979f807b6b90e78256d7",
+    "previews/hover-roll-tray.png": "94941359cdbddcebf4175e5238c12cae884be3bc13ad7657df57ba0730b8ae04",
+    "previews/hover-shutter-gauge.png": "6c8e0b7a88390caa8cf7830b9a335dde4639477692226ebc2b5cc78c5c18409a",
+    "previews/hyd-barrel-cap.png": "8bca126574d8d9ac82a35ba7007302c97cc71923cd062ac8a741d76f5de2440e",
+    "previews/hyd-barrel-saddle.png": "df15a5aa3c24749b024474dc21b5c5aafd1508ea6929481af8cde8c2722cd357",
+    "previews/hyd-carriage.png": "d31f2305a6da42958182e1e6bccf9cb9048ade237f18d83b943f33a66d54d654",
+    "previews/hyd-end-block.png": "485f4c1c775a179f7324099e7bb430ad3e6b38ba28f269ef7c27af4febfd3ab5",
+    "previews/hyd-finger.png": "d1f0e1ac0ea81ba15fc760da79f2d34a6ffb961c794b85fd5118cf1f4be1cbef",
+    "previews/hyd-rail-gauge.png": "95ec84f98edb9355608cdfa806b4e547d16bc70cea6f57596033482d1de028f3",
+    "previews/mission-lever-arm.png": "c58e03c7f6ed33d06f6b3c57bb9a7e7d303e3f24fcf7ac901cf867c9df41dd40",
+    "previews/mission-pivot-bush.png": "309a530a304dd0448b711c7fb7c0d3515adc73cc144b30fa633d1eb96855413c",
+    "previews/mission-stop-plate.png": "c7a05c375eaf858653395872aaf372f21b21e6824446cc85456d1838f612185c",
+    "previews/model-square.png": "bb11c6c9613d0e728badf62a0246b6997035cb6c30699569868aba9575897977",
+    "previews/scr-pivot-bush.png": "069d92f5fc61a63277703ec30e5758a387205c67781b9b32cafe2697ee1db519",
+    "previews/scr-shaft-cap.png": "ea96fdc0f29a78dd88e6944f9c1ee9edd4a143121d9c5e46a065f563ca111cb0",
+    "previews/scr-steering-truck.png": "1883332b06e4d9649c1dee5ec63b27c541ec4d828075527e6ec7eb410e4dcd70",
+    "previews/scrambler-axle-square.png": "e9e5e99ef57955e8e7f3a7974c22193109fc4b030ffb12278ad7843cd289f1a0",
+    "previews/sort-bridge.png": "f2475d3148e46cd483b01acef75e58442b1b43c52aeab211b478828a488c1c09",
+    "previews/sort-tray.png": "3031b5d6e66609899101be7e6219dd6959813b03788832b08b7c388da8bfa4b9",
+    "previews/sorter-windows.png": "d6bba03c1f753a0ed1d1c578a7d960a08aba63158b47ab9fa95987bd768bc4e7",
+    "previews/spacing-comb.png": "29211c9cdd8336c2334bbe92a7e0efe684d9f940938f1e700264220b617ddae3",
+    "previews/station-base.png": "0293c4e457c50b561b9183388c018cecafb6a284d79332047d1ef9b3d2702313",
+    "previews/station-pad.png": "fc8921f4d8fed5b3103e07be841ac428ccfc41061d2ddc049edaa7dbcabc2c27",
+    "previews/station-pin.png": "15ba45eb2da0af89109b16210995f8f0ea99dee25750be4fbdff9500c9d635bf",
+    "previews/thermo-cup-locator.png": "71e584b5207c28deca477f197ca61189e70dbb064420b298626c134a43a040c3",
+    "previews/thermo-hem-form.png": "04dc1367d6a78c0e54e79dac815bda65c9e5e36fc3f8352bc57358831a2f989a",
+    "previews/thermo-slope-block.png": "30eb2c3d8feb440642915421346b165c78537e142dc1dd91e36df9da1e1cf5a5",
+    "previews/thermo-stop-template.png": "512ecc4f69f9cbe6e9885ffedffcf2e5de51774c0381fb198a590161ab1f05e9",
+    "previews/thermo-throat-square.png": "8f0efcd0fb6944c48036c3ff546fa3774dc03320b4cfa87d73a56b530718dc2c",
+    "previews/tie-stop.png": "bf31feb4d44445707cc591ebfc24a723d91c9b3bbb5926f47b6f5cb58e8ff32d",
+    "previews/water-ballast-tray.png": "71f89892d38b71a887160b3e9d3d033d4b99bc881bd6366b64ec05249dbda4a2",
+    "previews/water-float-body.png": "de283d288bbc73a3a3f742990d1eb3d890aef96da77785ee0fb41b6c807ad344",
+    "previews/water-float-cap.png": "dbbd7e156c55f894f40281162c9f15c79ff506e96e6676de6eae092fdb2af98e",
+    "previews/water-stem-coupon.png": "d2770ec88c7ee7d6e8e55343330a4fdb14834652ce710d177507c53ad527a0f4",
+    "previews/water-stem-jig.png": "340fe6a2267b49039c6084a5d4d2b455d827f881b0b7457f0429d15ae4803b55",
+    "previews/wing-post-comb.png": "7fbd15643647ce8e42e2e0dd67b5b9d0624b14f57014141242747cb82cbe75d3",
+    "previews/wing-rib-template.png": "3c5b7ca6c9729f2b56d7fcbde62d5716870aa616da2027ce93dd067667436afd",
+    "previews/wing-tip-pattern.png": "be7c35a7521cec5d957f11d62f5e2b93bf71ab47859f9ccfcf5a57dc993976c1",
+    "previews/wright-tip-block.png": "6d75b5bad66479984b6ed49f66370af9c4881893c0b2f3938ca281c245c34dd7"
+  }
+}

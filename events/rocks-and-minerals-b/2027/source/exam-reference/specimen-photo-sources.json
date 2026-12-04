@@ -1,0 +1,1531 @@
+{
+  "alabaster": [
+    {
+      "source_id": "rm-sheet-photo-alabaster",
+      "visible_clue": "Massive, fine-grained gypsum; color alone does not distinguish it from pale carbonates."
+    },
+    {
+      "source_id": "rm-sheet-photo-alabaster-even-grained",
+      "visible_clue": "This massive pale gypsum is more even-colored than the mottled front sample. No obvious fibers or large clear blades are visible; supplied hardness helps distinguish gypsum alabaster from calcitic material."
+    }
+  ],
+  "amphibolite": [
+    {
+      "source_id": "rm-sheet-photo-amphibolite",
+      "visible_clue": "The dark green-black specimen shows small, visible grains rather than a glassy surface."
+    },
+    {
+      "source_id": "rm-sheet-photo-amphibolite-perpendicular",
+      "visible_clue": "Pale flecks stand out in the dark, granular rock. The photographer identifies the view as perpendicular to foliation; distinct parallel stripes are not required in every view of amphibolite."
+    }
+  ],
+  "andesite": [
+    {
+      "source_id": "rm-sheet-photo-andesite",
+      "visible_clue": "Scattered dark crystals sit in a much finer groundmass."
+    },
+    {
+      "source_id": "rm-sheet-photo-andesite-olivine-pyroxene",
+      "visible_clue": "Paler crystals interrupt the fine green-gray groundmass below the rusty upper surface. Compare the darker, more even specimen on the front. The catalog identifies olivine and pyroxene; this image alone does not establish which grains are which."
+    }
+  ],
+  "beryl": [
+    {
+      "source_id": "rm-sheet-photo-beryl",
+      "visible_clue": "Pale, opaque prisms show that beryl need not look like a transparent gem."
+    },
+    {
+      "source_id": "rm-sheet-photo-beryl-schorl-erongo",
+      "visible_clue": "The upright pale blue prism at left is aquamarine. The short black crystal below center is schorl, a tourmaline. Both can occur on the same specimen; the shared host is not an ID test."
+    },
+    {
+      "source_id": "rm-sheet-photo-beryl-aquamarine",
+      "visible_clue": "This isolated pale blue-green prism shows broad faces and transmits some light. Compare the opaque front specimen. Blue color alone does not identify beryl."
+    },
+    {
+      "source_id": "rm-sheet-photo-beryl-xuebaoding-plate",
+      "visible_clue": "A tabular (plate-like) beryl from Xuebaoding is 40 mm wide. Compare its broad face and narrow upper rim with the much longer prism on this sheet. The authors' symbols label crystal faces, not break directions.",
+      "crop_px": [
+        815,
+        2,
+        1484,
+        612
+      ]
+    },
+    {
+      "source_id": "rm-sheet-photo-beryl-thomas-range-red",
+      "visible_clue": "A near-end view of a rare red beryl crystal (9 mm wide). Trace the six-sided growth outline; the mount overlaps the lower point. This is not a cut section or a cleavage surface. Six sides alone do not identify beryl."
+    },
+    {
+      "source_id": "rm-sheet-photo-beryl-wah-wah-matrix",
+      "visible_clue": "Red beryl crystals sit in a pale host from the Ruby Violet claims in Utah. In this view, side faces and partly exposed crystals are easier to see than a complete six-sided outline. Compare the nearby end-on photograph."
+    }
+  ],
+  "diatomite": [
+    {
+      "source_id": "rm-sheet-photo-diatomite",
+      "visible_clue": "Pale, fine-textured hand specimen; individual diatoms are not visible here."
+    },
+    {
+      "source_id": "rm-sheet-photo-diatom-sem",
+      "visible_clue": "The rounded and elongated perforated shapes are silica frustules from a separate sediment sample. They show the kind of microfossil that can accumulate into diatomite; this is not microscopy of the pictured hand specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-diatomite-sisquoc",
+      "visible_clue": "Thin nearly parallel layers cross the broken edge of this pale diatomite. The front example is less visibly layered. The diatom shells are too small to resolve in either view, and color does not separate this rock from chalk."
+    }
+  ],
+  "diorite": [
+    {
+      "source_id": "rm-sheet-photo-diorite",
+      "visible_clue": "Light and dark grains are individually visible across the surface."
+    },
+    {
+      "source_id": "rm-sheet-photo-diorite-porphyry",
+      "visible_clue": "Some dark and pale crystals stand out from smaller grains. This two-size example contrasts with the more even-grained front. Texture alone does not establish intermediate composition."
+    }
+  ],
+  "dolomite": [
+    {
+      "source_id": "rm-sheet-photo-dolomite",
+      "visible_clue": "Clustered tan crystals have slightly curved faces; do not infer an acid reaction from the image."
+    },
+    {
+      "source_id": "rm-sheet-photo-dolomite-rhombs",
+      "visible_clue": "Trace the edges of the separated pale rhombohedra scattered over the darker dolostone. Many carbonates form rhombs; the shape alone does not separate dolomite from calcite."
+    }
+  ],
+  "galena": [
+    {
+      "source_id": "rm-sheet-photo-galena",
+      "visible_clue": "Look for lead-gray metallic faces and blocky, stepped breaks."
+    },
+    {
+      "source_id": "rm-sheet-photo-galena-cubic",
+      "visible_clue": "Look at the right-angled steps on the broken face: those repeated surfaces are better cleavage evidence than the outside cube alone."
+    }
+  ],
+  "obsidian": [
+    {
+      "source_id": "rm-sheet-photo-obsidian",
+      "visible_clue": "Glossy, curved fracture surfaces show conchoidal breaks. Edges can be sharp.",
+      "appearance_frequency": {
+        "label": "common",
+        "source_url": "https://geodil.dperkins.org/h/413.html"
+      }
+    },
+    {
+      "source_id": "rm-sheet-photo-obsidian-brown",
+      "visible_clue": "This specimen is brown, but the glassy curved break is still visible. Black color is not required.",
+      "appearance_frequency": {
+        "label": "uncommon",
+        "source_url": "https://geodil.dperkins.org/h/413.html"
+      }
+    },
+    {
+      "source_id": "rm-sheet-photo-obsidian-snowflakes",
+      "visible_clue": "White, feathery clusters interrupt the black natural glass. The photographer identifies the blue reflections as scanner light, not a blue mineral in the rock."
+    }
+  ],
+  "pegmatite": [
+    {
+      "source_id": "rm-sheet-photo-pegmatite",
+      "visible_clue": "Large pale crystal areas and dark blades show the coarse texture; tantalite is not required for pegmatite."
+    },
+    {
+      "source_id": "rm-sheet-photo-pegmatite-garnet-mica",
+      "visible_clue": "Some crystal faces take up much of this hand specimen; look for the large mica book beside pale feldspar and quartz. Garnet is present here but is not required to call the texture pegmatitic."
+    }
+  ],
+  "phyllite": [
+    {
+      "source_id": "rm-sheet-photo-phyllite",
+      "visible_clue": "Look for fine, slightly wavy foliation and sheen rather than coarse mica flakes."
+    },
+    {
+      "source_id": "rm-sheet-photo-phyllite-folds",
+      "visible_clue": "Light catches the uneven, fine-grained foliation. This surface looks irregular rather than uniformly flat; compare it with the layered front specimen and the visibly coarse mica flakes in schist."
+    }
+  ],
+  "selenite": [
+    {
+      "source_id": "rm-sheet-photo-selenite",
+      "visible_clue": "A translucent cleavage fragment of gypsum, not a whole crystal."
+    },
+    {
+      "source_id": "rm-sheet-photo-selenite-vic",
+      "visible_clue": "Clear, blade-like gypsum crystals project from the host rock. Compare the intact crystal faces here with the separate pale piece on the front."
+    }
+  ],
+  "serpentinite": [
+    {
+      "source_id": "rm-sheet-photo-serpentinite",
+      "visible_clue": "The dark green edge contrasts with the mottled gray-green face. Observe only."
+    },
+    {
+      "source_id": "rm-sheet-photo-serpentinite-hand",
+      "visible_clue": "This unpolished specimen is a relatively even muted green. Compare the mottled surface on the front and the bright veins in the polished view. A photograph cannot establish whether a specimen is safe to handle."
+    },
+    {
+      "source_id": "rm-sheet-photo-serpentinite-veined",
+      "visible_clue": "Pale veins cross the dark polished surface and some are offset. This decorative rock is sold as green marble, but it is serpentinite, not carbonate marble. The photo does not establish the vein mineral."
+    },
+    {
+      "source_id": "rm-sheet-photo-serpentinite-ontario-rind",
+      "visible_clue": "The pale band along the lower edge is a weathering rind. The pale curve at upper right is a saw mark on the cut face, not a vein. This volcanic example is not representative of every serpentinite. Observe only."
+    }
+  ],
+  "sulfur": [
+    {
+      "source_id": "rm-sheet-photo-sulfur",
+      "visible_clue": "Yellow sulfur coats a contrasting host; identify the yellow portion, not the entire rock."
+    },
+    {
+      "source_id": "rm-sheet-photo-sulfur-crystals",
+      "visible_clue": "The yellow sulfur forms distinct translucent crystals on the dark host. Compare the yellow crust on the front; without color, note the defined flat faces and use supplied mineral evidence."
+    }
+  ],
+  "syenite": [
+    {
+      "source_id": "rm-sheet-photo-syenite",
+      "visible_clue": "Light feldspar and contrasting dark grains are visible. Check mineral composition to distinguish it from granite."
+    },
+    {
+      "source_id": "rm-sheet-photo-syenite-pale-feldspar",
+      "visible_clue": "The pale majority is potassium feldspar, with dark hornblende flecks. In this 10 cm Arkansas specimen, minor quartz is difficult to pick out; use supplied composition to separate syenite from granite."
+    }
+  ],
+  "tuff": [
+    {
+      "source_id": "rm-sheet-photo-tuff",
+      "visible_clue": "Finer material surrounds scattered larger fragments; the color alone is not diagnostic."
+    },
+    {
+      "source_id": "rm-sheet-photo-tuff-welded",
+      "visible_clue": "This welded tuff looks comparatively dense and fine-grained. Look at the small streaks and fragments rather than requiring large clasts. The collection identifies welding; the photograph alone does not measure it."
+    },
+    {
+      "source_id": "rm-sheet-photo-tuff-peperino",
+      "visible_clue": "This 8 cm Peperino tuff looks speckled, with larger dark fragments in a finer pale matrix. Compare the more even pink examples. A coarse fragment need not be an individual mineral crystal."
+    }
+  ],
+  "corundum": [
+    {
+      "source_id": "rm-sheet-photo-corundum",
+      "visible_clue": "This dark brown crystal has broad prism faces. Corundum does not have to look gemmy."
+    },
+    {
+      "source_id": "rm-sheet-photo-corundum-matrix",
+      "visible_clue": "The pink prism is corundum, not the pale host. Compare its shape with the brown specimen on the front."
+    }
+  ],
+  "calcite": [
+    {
+      "source_id": "rm-sheet-photo-calcite-notched-cleavage",
+      "visible_clue": "A corner is missing at upper left of the 4 cm piece. The catalog identifies the smooth planes at the notch as cleavage. Follow where they meet; do not read exact angles from the photo."
+    },
+    {
+      "source_id": "rm-sheet-photo-calcite-stepped-growth",
+      "visible_clue": "The raised ridges and steps converge toward the tip of this 6.9 cm dogtooth. The source identifies them as calcite growth. A stepped surface does not necessarily mean cleavage."
+    },
+    {
+      "source_id": "rm-sheet-photo-calcite-dogtooth",
+      "visible_clue": "This pointed dogtooth is a growth form. Compare it with the oblique cleavage faces on the core sheet."
+    },
+    {
+      "source_id": "rm-sheet-photo-calcite-cave",
+      "visible_clue": "Pale blades fan out from the narrow point where this 14.5 cm calcite formation attached to a cave ceiling. This is growth shape; compare the oblique cleavage elsewhere on the sheet."
+    }
+  ],
+  "halite": [
+    {
+      "source_id": "rm-sheet-photo-halite-si-1156679",
+      "visible_clue": "The large transparent crystal has three square-looking faces that meet at right angles. Do not use the blue backdrop to judge the mineral’s color."
+    },
+    {
+      "source_id": "rm-sheet-photo-halite-si-1109789",
+      "visible_clue": "Several cloudy, blocky crystals grow together. Follow the straight edges and near-right-angle corners on individual crystals."
+    },
+    {
+      "source_id": "rm-sheet-photo-halite-vic",
+      "visible_clue": "Several clear cubes overlap, so the outline looks stepped. Trace the square faces and right-angle edges of individual cubes."
+    }
+  ],
+  "anthracite": [
+    {
+      "source_id": "rm-sheet-photo-anthracite",
+      "visible_clue": "This sample has glossy black surfaces and curved breaks. Luster is a clue, not sufficient to establish coal rank."
+    },
+    {
+      "source_id": "rm-sheet-photo-anthracite-fractured",
+      "visible_clue": "The broad broken face catches light in a patch while the lower edge looks nearly black. Compare the brighter small face on the front. Gloss is a useful clue, but a photograph does not establish coal rank."
+    }
+  ],
+  "bituminous": [
+    {
+      "source_id": "rm-sheet-photo-bituminous",
+      "visible_clue": "Compare the dull black surface and faint layers with glossy anthracite. Bituminous coal can have both dull and shiny bands."
+    },
+    {
+      "source_id": "rm-sheet-photo-bituminous-bands",
+      "visible_clue": "Compare the shiny bands and dull bands across the side with the less obviously banded lead. Black color alone does not distinguish coal rank."
+    }
+  ],
+  "lignite": [
+    {
+      "source_id": "rm-sheet-photo-lignite",
+      "visible_clue": "Notice the dull, brownish-black layered pieces. This sample is dark; do not rule out lignite simply because it is nearly black."
+    },
+    {
+      "source_id": "rm-sheet-photo-lignite-usgs",
+      "visible_clue": "Look along the long ridges and splintery edges for a wood-like texture. The front example is darker and more slab-like. Neither a brown nor a black color alone fixes the coal rank."
+    }
+  ],
+  "pyrite": [
+    {
+      "source_id": "rm-sheet-photo-pyrite-quartz",
+      "visible_clue": "The striated brass-colored cube is pyrite; the pale projecting crystal is quartz. The whole specimen is 6.2 cm long."
+    },
+    {
+      "source_id": "rm-sheet-photo-pyrite-pentagonal",
+      "visible_clue": "Count five edges on the large upper face: it is part of a pyritohedral growth form. Compare the striated cubes on the rest of this sheet. Pyrite does not have to grow as a cube."
+    },
+    {
+      "source_id": "rm-sheet-photo-pyrite-massive",
+      "visible_clue": "This brassy specimen lacks a clear outer cube. Compare the more regular growth forms on this sheet; supplied streak and hardness help distinguish pyrite from gold."
+    }
+  ],
+  "sphalerite": [
+    {
+      "source_id": "rm-sheet-photo-sphalerite_4",
+      "visible_clue": "A dark, granular example without obvious individual crystals. Small bright reflections do not by themselves establish metallic luster."
+    },
+    {
+      "source_id": "rm-sheet-photo-sphalerite-resin",
+      "visible_clue": "The shiny brown faces and warmer edges illustrate resinous luster. Compare the dark granular lead. On a station, use supplied streak and density as corroboration."
+    }
+  ],
+  "malachite": [
+    {
+      "source_id": "rm-sheet-photo-malachite-rough-green",
+      "visible_clue": "Rounded green lobes and smaller crusts are part of the exterior. Compare the smooth polished slice in the supplement, which exposes bands inside the mineral.",
+      "lead": true
+    },
+    {
+      "source_id": "rm-sheet-photo-malachite-vic",
+      "visible_clue": "Green malachite retains the angular shape of the azurite it replaced. A mineral replacement that keeps the original shape is called a pseudomorph."
+    },
+    {
+      "source_id": "rm-sheet-photo-malachite-smithsonian",
+      "visible_clue": "A polished cut exposes alternating light and dark green bands. The bands are internal growth patterns, not the shape of the rough surface.",
+      "appearance_frequency": {
+        "label": "common",
+        "source_url": "https://www.handbookofmineralogy.org/pdfs/malachite.pdf"
+      }
+    },
+    {
+      "source_id": "rm-sheet-photo-malachite-mixed-ore",
+      "visible_clue": "The green patches are malachite. The orange-brown and dark purple areas include other minerals. Practise identifying the textural region a station asks about, not the entire specimen by its brightest color."
+    }
+  ],
+  "fluorapatite": [
+    {
+      "source_id": "rm-sheet-photo-fluorapatite-prism",
+      "visible_clue": "Trace the six sides of the largest pale violet crystal’s end face. The crystal is about 1.3 cm across. The outline remains visible in black-and-white print.",
+      "lead": true
+    },
+    {
+      "source_id": "rm-sheet-photo-fluorapatite-vic",
+      "visible_clue": "Look for the short, violet-gray prism at the top. The paler material is associated orthoclase. Color alone does not identify fluorapatite."
+    },
+    {
+      "source_id": "rm-sheet-photo-fluorapatite-green",
+      "visible_clue": "Find the chunky, translucent green prisms. Their faces and ends offer a second habit view. Violet and green can both occur in fluorapatite."
+    }
+  ],
+  "talc": [
+    {
+      "source_id": "rm-sheet-photo-talc-2343",
+      "visible_clue": "In this pale greenish-white specimen, flat surfaces have a pearly sheen. Softness is the stronger clue, but it cannot be judged from a photograph."
+    },
+    {
+      "source_id": "rm-sheet-photo-talc-vic",
+      "visible_clue": "This darker green talc has a broad, reflective face. The color differs from the pale specimen; both can show a pearly sheen."
+    }
+  ],
+  "azurite": [
+    {
+      "source_id": "rm-sheet-photo-azurite-geodil-441",
+      "visible_clue": "The dark blue patches on the rusty rock are azurite. Do not confuse them with the much brighter blue background."
+    },
+    {
+      "source_id": "rm-sheet-photo-azurite-malachite-contrast",
+      "visible_clue": "The deepest blue material is azurite; the lighter green-turquoise patches are malachite, and the orange coating is limonite. Compare the dark blue patches without the green contrast on the front."
+    },
+    {
+      "source_id": "rm-sheet-photo-azurite-prisms",
+      "visible_clue": "Two long azurite crystals have sharp faces and nearly black-looking blue surfaces. Look for the edges of the prisms rather than expecting a bright blue coating like the other specimens."
+    }
+  ],
+  "kyanite": [
+    {
+      "source_id": "rm-sheet-photo-kyanite-geodil-384",
+      "visible_clue": "The long, flat blue-green blade crossing the pale quartz is kyanite. Its blade shape is easier to recognize than its variable color."
+    },
+    {
+      "source_id": "rm-sheet-photo-kyanite-schist-blades",
+      "visible_clue": "Several dark, nearly parallel blades cross this mica-rich specimen. Look for their elongated outline against the many small mica reflections, and use supplied properties rather than blue color alone."
+    }
+  ],
+  "lepidolite": [
+    {
+      "source_id": "rm-sheet-photo-lepidolite-geodil-1854",
+      "visible_clue": "Fine flakes give the pink-lilac mass a subtle sparkle. Individual sheets are hard to distinguish in this specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-lepidolite-pale",
+      "visible_clue": "This pale mica aggregate is unlike the lilac front example. Some broad flat flakes catch the light. Do not use the tint alone to distinguish lithium mica from other light micas."
+    }
+  ],
+  "barite": [
+    {
+      "source_id": "rm-sheet-photo-barite-geodil-572",
+      "visible_clue": "Overlapping cream-colored plates stand out from the cluster. Barite’s unusual heft for a pale mineral is not visible in a photo."
+    },
+    {
+      "source_id": "rm-sheet-photo-barite-roses",
+      "visible_clue": "Closely spaced plates radiate into rounded rosettes. Compare the open cream plates on the front. A supplied heft or density observation helps separate barite from visually similar pale minerals."
+    }
+  ],
+  "bauxite": [
+    {
+      "source_id": "rm-sheet-photo-bauxite-geodil-156",
+      "visible_clue": "Rounded, pea-like grains called pisoliths dot the lighter matrix. A few are cut across, revealing darker centers."
+    },
+    {
+      "source_id": "rm-sheet-photo-bauxite-pisolith-zones",
+      "visible_clue": "Several rounded grains show darker cores and lighter rings in section. Compare the less obvious zoning on the front. A pisolitic texture is useful evidence but not unique to bauxite."
+    }
+  ],
+  "magnesite": [
+    {
+      "source_id": "rm-sheet-photo-magnesite-geodil-887",
+      "visible_clue": "This cream-colored mass has no obvious large crystals. The scratches on its upper face are marks from past tests, not natural crystal lines.",
+      "appearance_frequency": {
+        "label": "common",
+        "source_url": "https://geodil.dperkins.org/h/887.html"
+      }
+    },
+    {
+      "source_id": "rm-sheet-photo-magnesite-massive-gabbs",
+      "visible_clue": "The 9 cm white massive specimen lacks the large flat faces of the front example. Color is not enough to distinguish it from other pale carbonates; use supplied composition or reaction evidence."
+    }
+  ],
+  "stibnite": [
+    {
+      "source_id": "rm-sheet-photo-stibnite-geodil-1144",
+      "visible_clue": "Silvery, needle-like crystals fan out from several points in the darker mass. Compare their shape with the blocky breaks of galena."
+    },
+    {
+      "source_id": "rm-sheet-photo-stibnite-blades",
+      "visible_clue": "The long lead-gray blades cluster in roughly parallel directions. Compare the much less distinct metallic surfaces in the front image."
+    },
+    {
+      "source_id": "rm-sheet-photo-stibnite-in-quartz",
+      "visible_clue": "Silvery dark needles fan outward through pale quartz. Some reach about 4 cm in this sample. Compare the more parallel blades elsewhere on the sheet; not all stibnite forms a clear fan."
+    }
+  ],
+  "tremolite": [
+    {
+      "source_id": "rm-sheet-photo-tremolite-geodil-1705",
+      "visible_clue": "Look for the pale crystals intergrown in this rough aggregate. Do not use a photograph to decide whether tremolite is safe to handle; observe only."
+    },
+    {
+      "source_id": "rm-sheet-photo-tremolite-pale-elongated",
+      "visible_clue": "Separate pale elongated pieces show parallel structures rather than a compact aggregate. This is an observation photo only: potentially fibrous tremolite should not be handled, scratched, or broken."
+    }
+  ],
+  "arkose": [
+    {
+      "source_id": "rm-sheet-photo-arkose-geodil-473",
+      "visible_clue": "Look for pale sand-sized grains with darker streaks. This feldspar-rich sandstone also contains dark biotite; arkose is not always pink."
+    },
+    {
+      "source_id": "rm-sheet-photo-arkose-red-grains",
+      "visible_clue": "This warm-colored sandstone includes pale feldspar grains and glassy quartz in an iron-stained cement. Compare the paler front specimen. Pink color is not a substitute for identifying the feldspar."
+    }
+  ],
+  "shale": [
+    {
+      "source_id": "rm-sheet-photo-shale-geodil-478",
+      "visible_clue": "This sand-bearing shale is more massive than typical shale, which splits into thin layers. Fine grain is visible here; thin splitting is not."
+    },
+    {
+      "source_id": "rm-sheet-photo-shale-fissile",
+      "visible_clue": "Look along the lower edge for thin, stepped ledges. These show the tendency to split in sheets; the broad flat face by itself is not enough to distinguish shale from slate."
+    },
+    {
+      "source_id": "rm-sheet-photo-shale-dug",
+      "visible_clue": "The lower edge splits into thin, nearly parallel sheets. Distinguish these from the irregular cracks across the broad top face. Fissility at the edge is a stronger shale clue than dark color alone."
+    }
+  ],
+  "orthoclase-microcline": [
+    {
+      "source_id": "rm-sheet-photo-orthoclase-geodil-1016",
+      "visible_clue": "Tan orthoclase. Look for the broad, blocky faces and the offset outlines of the intergrown crystal pair. This Carlsbad twin is cataloged as orthoclase; twinning visible in a hand sample does not by itself separate orthoclase and microcline."
+    },
+    {
+      "source_id": "rm-sheet-photo-microcline-geodil-2914",
+      "visible_clue": "This cataloged microcline has broad pink-brown blocky faces and is not green amazonite. The vivid blue is the background. Color and outline overlap orthoclase; the photograph does not show a diagnostic microscope twin pattern."
+    },
+    {
+      "source_id": "rm-sheet-photo-feldspar-cleavage",
+      "visible_clue": "Two flat cleavage planes meet near a right angle. The rough end is a fracture surface. This is a potassium-feldspar teaching specimen; it is not identified as either orthoclase or microcline specifically."
+    }
+  ],
+  "celestite-celestine": [
+    {
+      "source_id": "rm-sheet-photo-celestite-vug-geodil-598",
+      "visible_clue": "The pale blue, flat-faced crystals at center and right are celestite lining a cavity in dolostone. The smaller gray crystals are associated calcite. Blue is a clue, not enough to distinguish celestite from every lookalike."
+    },
+    {
+      "source_id": "rm-sheet-photo-celestite-pale-geodil-601",
+      "visible_clue": "These detached translucent celestite pieces show barely any blue. Compare the pale color and flat surfaces with the cavity-grown crystals. Use reported heft, hardness and cleavage to test a match."
+    }
+  ],
+  "greywacke": [
+    {
+      "source_id": "rm-sheet-photo-greywacke-auckland-ge15819",
+      "visible_clue": "The broad gray face shows fine mottling and some tan weathering. Inspect grain size and the dark material between grains with a hand lens; gray color and fracture alone do not separate it from other dark rocks."
+    },
+    {
+      "source_id": "rm-sheet-photo-greywacke-rygel",
+      "visible_clue": "A thin section of a different lithic wacke. Between the larger grains and rock fragments is abundant finer material. That matrix is harder to pick out in the hand specimen on the front."
+    },
+    {
+      "source_id": "rm-sheet-photo-greywacke-rensselaer",
+      "visible_clue": "Scattered pale grains stand out in the dark, fine-grained matrix of this 9 cm Rensselaer Grit hand specimen. Compare the weathered hand sample and the thin section. The photo alone does not identify individual minerals."
+    }
+  ],
+  "goethite-limonite": [
+    {
+      "source_id": "rm-sheet-photo-limonite-auckland-ge335",
+      "visible_clue": "The museum catalogs this dark brown specimen as limonite. The close-up shows tightly grouped rounded knobs (botryoidal habit), with a few rusty patches. Similar shapes can occur in other iron minerals; compare streak when available."
+    },
+    {
+      "source_id": "rm-sheet-photo-goethite-pseudomorph",
+      "visible_clue": "The source identifies the dark, box-like crystals as goethite that replaced pyrite while preserving its shape. Compare the rounded limonite on the front. A cube alone does not identify pyrite."
+    }
+  ],
+  "rhyolite": [
+    {
+      "source_id": "rm-sheet-photo-rhyolite-auckland-ge15685",
+      "visible_clue": "The pale rounded or concentric structures contrast with the finer, darker material around them. The collection describes this specimen as spherulitic and flow-banded; this close view emphasizes the rounded structures, not a diagnostic stripe pattern."
+    },
+    {
+      "source_id": "rm-sheet-photo-rhyolite-porphyry",
+      "visible_clue": "Tiny pale quartz phenocrysts are set in the much finer red-brown groundmass. Compare with the even-textured front example. Pale crystals in a finer rock are not enough on their own to separate rhyolite from andesite."
+    }
+  ],
+  "pumice": [
+    {
+      "source_id": "rm-sheet-photo-pumiceous-obsidian-auckland-ge15722",
+      "visible_clue": "The museum calls this glassy pumiceous obsidian. The shiny curved walls around some cavities show that a rock can be both glassy and vesicular. Compare the visible cavities with the much foamier pumice on the front; this is a texture comparison, not the primary pumice sample."
+    },
+    {
+      "source_id": "rm-sheet-photo-pumice-vesicles",
+      "visible_clue": "Large open cavities and many smaller pores interrupt this pale glassy piece. Focus on the thin walls around the holes. Pore size can overlap with scoria; compare the overall texture and any supplied density."
+    }
+  ],
+  "chalk": [
+    {
+      "source_id": "rm-sheet-photo-chalk-geodil-488",
+      "visible_clue": "The Dover specimen has a pale, fine-looking face. Use supplied carbonate evidence, not the pale color, to separate chalk from diatomite. The blue collection marker spans 1.5 cm."
+    },
+    {
+      "source_id": "rm-sheet-photo-chalk-selma",
+      "visible_clue": "The broken surface of this 10 cm Selma Chalk specimen is pale and finely textured, with uneven recesses. Compare the squarer Dover piece. Individual microfossils and carbonate chemistry are not visible at this scale."
+    },
+    {
+      "source_id": "rm-sheet-photo-chalk-chalons-coccolith",
+      "visible_clue": "In this electron micrograph of Châlons chalk, arrows mark tiny calcite plates called coccoliths. The bar is 20 µm. These plates are too small to pick out in the hand specimens.",
+      "crop_px": [
+        356,
+        119,
+        1230,
+        829
+      ]
+    }
+  ],
+  "coquina": [
+    {
+      "source_id": "rm-sheet-photo-coquina-geodil-487",
+      "visible_clue": "In this 2 cm field of view, broken curved shells touch and overlap across nearly the whole face. Look for the fragment framework, not just a fossil in a finer matrix."
+    }
+  ],
+  "fossil-limestone": [
+    {
+      "source_id": "rm-sheet-photo-fossil-limestone-geodil-294",
+      "visible_clue": "The pinkish areas contain numerous crinoid pieces. Compare this crinoid-rich face with the isolated larger fossil in the other specimen; both have recognizable skeletal material."
+    }
+  ],
+  "oolitic-limestone": [
+    {
+      "source_id": "rm-sheet-photo-oolitic-geodil-693",
+      "visible_clue": "This polished, iron-stained sample shows a dense field of roughly rounded grains. The diagnostic clue is the small coated grains, not the red color. Concentric coats may require a magnified view."
+    },
+    {
+      "source_id": "rm-sheet-photo-ooids-thin-section",
+      "visible_clue": "Look for nested rings around the centers of several rounded grains. Use the 1 mm scale. This thin section is a separate specimen; the hand sample on the front shows the grains, not their internal rings."
+    },
+    {
+      "source_id": "rm-sheet-photo-oolite-surface",
+      "visible_clue": "The rounded ooids stand out on the rock surface. The scale bar is 1.5 mm; the bigger, irregular fragments are not the same rounded grains. This is a close-up of a rock surface, not a thin section."
+    }
+  ],
+  "peridotite": [
+    {
+      "source_id": "rm-sheet-photo-peridotite-geodil-204",
+      "visible_clue": "This yellow-green granular dunite is an olivine-rich peridotite. The greenish grains are not a complete test; rely on the supplied mineral composition to separate it from other green rocks."
+    },
+    {
+      "source_id": "rm-sheet-photo-peridotite-dun-mountain",
+      "visible_clue": "The pale, rough outer rind wraps around the darker granular interior. Its yellow-orange color is weathering on this 4.9 cm sample, not the color of the olivine inside."
+    },
+    {
+      "source_id": "rm-sheet-photo-peridotite-baja",
+      "visible_clue": "Green olivine-rich grains and scattered dark grains are apparent at close range. Contrast with the broader front view. This photo does not establish which pyroxenes are present or their proportions."
+    }
+  ],
+  "quartz-sandstone": [
+    {
+      "source_id": "rm-sheet-photo-quartz-sandstone-geodil-476",
+      "visible_clue": "The Coconino sample has a fine sandy texture on the broad face. The catalog identifies nearly all quartz; minor hematite between grains colors the rock. Warm color alone does not identify the grains."
+    },
+    {
+      "source_id": "rm-sheet-photo-sandstone-quartz",
+      "visible_clue": "The Hinckley quartz arenite has a broad irregular face and subtler grain contrast than the squared Coconino sample on the front. Zoom in or use a hand lens to examine grains; tan color alone does not establish composition."
+    },
+    {
+      "source_id": "rm-sheet-photo-quartz-arenite-polarized",
+      "visible_clue": "Thin section, not a broken hand surface. Rounded grains keep distinct outlines. Blue epoxy in the top view marks pore space, not the original rock color. Both panels show the same sample."
+    },
+    {
+      "source_id": "rm-sheet-photo-quartz-sandstone-glauconitic",
+      "visible_clue": "Dark green glauconite grains speckle this Wisconsin quartz sandstone. Quartz makes up most of the rock. Compare the sand-sized grains with the tan specimens on the main sheet. Field of view about 6.9 cm."
+    }
+  ],
+  "chert-flint": [
+    {
+      "source_id": "rm-sheet-photo-chert-flint-geodil-291",
+      "visible_clue": "This pale Boone Chert has curved fracture surfaces and a dense-looking interior. It is the chert example for this combined sheet, not the dark flint appearance."
+    },
+    {
+      "source_id": "rm-sheet-photo-chert-flint-stjohn-zaleski-2",
+      "visible_clue": "This dark flint has curved fracture surfaces that can resemble obsidian. Look for a dense, fine-grained interior and use supplied formation evidence to distinguish the two."
+    }
+  ],
+  "travertine": [
+    {
+      "source_id": "rm-sheet-photo-travertine-geodil-489",
+      "visible_clue": "Small pits break up the cream face of this Tivoli travertine. Pores are a texture clue; supplied carbonate composition and precipitation context help separate it from other porous rocks."
+    },
+    {
+      "source_id": "rm-sheet-photo-travertine-banded",
+      "visible_clue": "Trace the alternating pale and tan layers across the broken face. They are much clearer than in the porous front specimen. The layers reflect carbonate precipitation, not proof that the sample came from a particular spring."
+    }
+  ],
+  "mica-schist": [
+    {
+      "source_id": "rm-sheet-photo-mica-schist-geodil-331",
+      "visible_clue": "Bright flakes and dark streaks align in bands across the face. The catalog reports muscovite, biotite and quartz. The photo shows fabric, not a chemical identification of each grain."
+    },
+    {
+      "source_id": "rm-sheet-photo-mica-schist-folded",
+      "visible_clue": "Wavy foliation is clearer along the lower edge than on the upper face. This 10 cm specimen has mica identified under a microscope; do not mistake every visible dark line for one large mica flake."
+    }
+  ],
+  "banded-iron-formation": [
+    {
+      "source_id": "rm-sheet-photo-banded-iron-formation-nmnh76079",
+      "visible_clue": "Trace multiple bands through each bend. Color helps, but the alternating layers remain apparent in grayscale. The cut face shows folded iron formation; a bend alone is not diagnostic."
+    },
+    {
+      "source_id": "rm-sheet-photo-bif-fine",
+      "visible_clue": "In this lower-contrast hand specimen, follow the thin iron-rich and jasper bands at the lower edge. The pale crosscutting trace is not a layer. Look for repeated compositional bands, not necessarily tight folds."
+    }
+  ],
+  "dolostone": [
+    {
+      "source_id": "rm-sheet-photo-dolostone-ohio",
+      "visible_clue": "This gray Ohio specimen has a mottled broken face. The rock label comes from the source; appearance alone does not separate dolostone from limestone. Compare supplied mineral or reaction evidence."
+    },
+    {
+      "source_id": "rm-sheet-photo-millersville",
+      "visible_clue": "Look at the pale, sugary-looking dolostone along the lower edge. The prominent dark crystals are sphalerite, not dolomite."
+    },
+    {
+      "source_id": "rm-sheet-photo-dolostone-sucrosic",
+      "visible_clue": "Close view of a rough face. Tiny sparkling crystals give the gray rock a sugary texture; irregular pits interrupt it. This texture suggests a candidate, not a chemical test.",
+      "crop_px": [
+        1203,
+        1024,
+        1932,
+        1536
+      ]
+    }
+  ],
+  "talc-schist-soapstone": [
+    {
+      "source_id": "rm-sheet-photo-talc-schist-soapstone-edge",
+      "visible_clue": "The edge shows closely spaced, wavy layers and a pale sheen. This is the foliated talc-schist appearance; massive soapstone will not always show these layers."
+    },
+    {
+      "source_id": "rm-sheet-photo-talc-schist-stjohn-steatite",
+      "visible_clue": "This massive soapstone shows no obvious foliation, unlike the front specimen. Talc-rich rocks are soft; use a supplied scratch test or feel rather than requiring layers."
+    }
+  ],
+  "tuff-breccia": [
+    {
+      "source_id": "rm-sheet-photo-tuff-breccia-insubria",
+      "visible_clue": "Dark angular fragments stand out against finer tan material in this museum hand specimen. Angular clasts alone do not tell you whether a breccia is volcanic; compare the field example on the back."
+    },
+    {
+      "source_id": "rm-sheet-photo-tuff-breccia-iceland",
+      "visible_clue": "Field close-up: trace the outlines of coarse basalt fragments in the finer tuff around them. The clustered round holes are sampling marks, not bubbles. The study supplies the rock type and field context.",
+      "crop_px": [
+        604,
+        0,
+        1164,
+        387
+      ]
+    }
+  ],
+  "muscovite": [
+    {
+      "source_id": "rm-sheet-photo-muscovite-geodil-7",
+      "visible_clue": "Pale pinkish sheets with peeled edges and stacked books illustrate one perfect basal cleavage. Pale shades vary; compare the shape with biotite."
+    },
+    {
+      "source_id": "rm-sheet-photo-muscovite-aggregate",
+      "visible_clue": "Many small reflective leaves point in different directions across this 6 cm aggregate. Compare the large, separated sheets on the front; muscovite does not have to look pink."
+    }
+  ],
+  "biotite": [
+    {
+      "source_id": "rm-sheet-photo-biotite-geodil-6",
+      "visible_clue": "Dark mica plates overlap. The thin edges and broad flat faces show the same sheet cleavage as muscovite; a six-sided outline does not identify the mineral by itself."
+    },
+    {
+      "source_id": "rm-sheet-photo-biotite-flakes",
+      "visible_clue": "Thin flakes transmit more light at some edges; thicker parts remain very dark. The broad, repeated flat faces are the basal split. Compare the thicker stacked plates on the front."
+    }
+  ],
+  "aragonite": [
+    {
+      "source_id": "rm-sheet-photo-aragonite-geodil-725",
+      "visible_clue": "This squat brown cluster appears roughly six-sided because its orthorhombic crystals are twinned. Not all aragonite appears this way; compare twinning and form with calcite."
+    },
+    {
+      "source_id": "rm-sheet-photo-aragonite-twin",
+      "visible_clue": "Look down the ends of the amber prisms. Twinning makes the outlines look six-sided even though aragonite is orthorhombic. Compare the less distinct dark lead specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-aragonite-radiating",
+      "visible_clue": "The broken pale end shows fibers radiating from a center. This rounded nodule looks unlike the twin clusters on the other two views. Use supplied evidence to distinguish aragonite from calcite."
+    }
+  ],
+  "copper": [
+    {
+      "source_id": "rm-sheet-photo-copper-geodil-839",
+      "visible_clue": "Irregular branching metal has orange copper-colored highlights and darker patches. Natural copper tarnishes; do not require a uniformly bright surface."
+    },
+    {
+      "source_id": "rm-sheet-photo-copper-tarnish-calcite",
+      "visible_clue": "Dark brown tarnished copper lies among white calcite and small green alteration patches. Compare the more metallic branching form on the front; do not require fresh copper color."
+    }
+  ],
+  "silver": [
+    {
+      "source_id": "rm-sheet-photo-silver-geodil-852",
+      "visible_clue": "Dark, intertwined wires sit on a light host. Silver can tarnish gray or black, and can occur in other forms. The fine wire shape is helpful evidence for this specimen, not a requirement."
+    },
+    {
+      "source_id": "rm-sheet-photo-silver-leaf",
+      "visible_clue": "The thin branching-looking sheet above the dark bornite is native silver. It was prepared to expose the leaf; do not treat its free-standing position as a natural growth habit."
+    }
+  ],
+  "graphite": [
+    {
+      "source_id": "rm-sheet-photo-graphite-geodil-913",
+      "visible_clue": "A massive dark piece shows a weak metallic sheen and closely packed fine plates. Pair this appearance with a supplied streak or hardness observation when distinguishing lookalikes."
+    },
+    {
+      "source_id": "rm-sheet-photo-graphite-flakes-in-marble",
+      "visible_clue": "Look for scattered silvery gray flakes, not the white calcite or brown phlogopite around them. This is a graphite-rich marble, not a solid graphite sample. Compare the strongly platy graphite on the front."
+    }
+  ],
+  "rhodonite": [
+    {
+      "source_id": "rm-sheet-photo-rhodonite-geodil-1629",
+      "visible_clue": "Salmon-pink blocky faces on mixed material; compare mineral properties with pink carbonate rhodochrosite rather than relying on color. The entire rock is not uniformly rhodonite."
+    },
+    {
+      "source_id": "rm-sheet-photo-rhodonite-granular",
+      "visible_clue": "Many small pink faces line cavities in this 7 cm rhodonite-bearing sample. Compare the larger blocky pink crystals on the front. Quartz is also present; color is a useful starting clue, not a full identification."
+    },
+    {
+      "source_id": "rm-sheet-photo-rhodonite-veins",
+      "visible_clue": "The cut faces expose pink massive rhodonite traversed by thin black manganese-oxide veins. The rough outsides are much darker. Compare the well-defined growth faces on the front."
+    }
+  ],
+  "tourmaline": [
+    {
+      "source_id": "rm-sheet-photo-tourmaline-geodil-1848",
+      "visible_clue": "Black schorl shows strong lengthwise grooves. The uneven ends here do not show a clear cross-section. Compare the end view on the back."
+    },
+    {
+      "source_id": "rm-sheet-photo-tourmaline-geodil-1013",
+      "visible_clue": "The pink prism shows similar lengthwise grooves. Color varies, and beryl can also have grooves; use the end shape when visible and check supplied properties."
+    },
+    {
+      "source_id": "rm-sheet-photo-tourmaline-queen-end",
+      "visible_clue": "Trace the rounded triangular outline on this cut termination slice. This is a growth-shape clue, not a cleavage face. Some tourmaline shows six prism faces, so six sides do not establish beryl."
+    }
+  ],
+  "gypsum": [
+    {
+      "source_id": "rm-sheet-photo-gypsum-geodil-623",
+      "visible_clue": "A pale gypsum layer fills a crack in red sandstone. The layered hand specimen shows a deposit, rather than a single clear selenite crystal. Compare the supplied hardness to calcite."
+    },
+    {
+      "source_id": "rm-sheet-photo-gypsum-satin-spar",
+      "visible_clue": "The satin-spar gypsum rods show a bright band of reflected light across the fibers. The lower panel is an electron micrograph of a cut edge, not a hand specimen."
+    }
+  ],
+  "topaz": [
+    {
+      "source_id": "rm-sheet-photo-topaz-geodil-2530",
+      "visible_clue": "Pale transparent to cream pieces, not the familiar golden or blue gemstone appearance. Use supplied hardness and cleavage to separate topaz from quartz."
+    },
+    {
+      "source_id": "rm-sheet-photo-topaz-prism",
+      "visible_clue": "This specimen has a long glossy body and a broad faceted end, unlike the broken pale pieces on the front. Do not identify topaz from warm color or a flat face alone; check supplied hardness and cleavage."
+    }
+  ],
+  "kaolinite": [
+    {
+      "source_id": "rm-sheet-photo-kaolinite-geodil-2356",
+      "visible_clue": "The pale mass has an earthy, dull-looking surface. Clay-sized particles cannot be identified by eye here; use supplied composition or other properties."
+    },
+    {
+      "source_id": "rm-sheet-photo-kaolinite-earthy",
+      "visible_clue": "The broken surface looks fine and earthy, unlike the smoother white front sample. Supplied hardness and mineral context distinguish kaolinite from other pale, soft material."
+    }
+  ],
+  "staurolite": [
+    {
+      "source_id": "rm-sheet-photo-staurolite-geodil-261",
+      "visible_clue": "Upper left: crossed twin. Center: end of one prism. Upper right: two crystals joined at an angle. All are staurolite from the same locality; not every crystal forms a cross."
+    },
+    {
+      "source_id": "rm-sheet-photo-staurolite-in-schist",
+      "visible_clue": "Find the brown rectangular outlines against the mica-rich host. These are much less obvious than the loose cross twins on the front. A visible cross is not required to identify staurolite."
+    },
+    {
+      "source_id": "rm-sheet-photo-staurolite-cross-in-matrix",
+      "visible_clue": "The dark staurolite on the lower right forms a cross in the pale mica-rich rock. The smaller intergrowth at left has a different outline. Cross twins help but are not present on all staurolite specimens."
+    }
+  ],
+  "augite": [
+    {
+      "source_id": "rm-sheet-photo-augite-prisms",
+      "visible_clue": "These individual augite crystals show short, blocky outlines. Crystal growth faces are not measured cleavage planes. Use supplied near-right-angle cleavage to distinguish augite from hornblende."
+    },
+    {
+      "source_id": "rm-sheet-photo-augite-weathered",
+      "visible_clue": "Short, blocky dark augite grains show brown weathered surfaces and bright reflections on smoother faces. This view shows habit and weathering, not a measured cleavage angle."
+    },
+    {
+      "source_id": "rm-sheet-photo-augite-geodil-1620",
+      "visible_clue": "This pyroxene shows dark green areas interrupted by lighter zones. This view does not establish the cleavage angle; use supplied cleavage evidence to distinguish augite from hornblende."
+    },
+    {
+      "source_id": "rm-sheet-photo-augite-goose-creek-blades",
+      "visible_clue": "Long augite blades stand out from pale rock in this Goose Creek specimen. The study describes diopside replacing parts of the blades. A long shape by itself does not prove hornblende; this historic photo does not show the cleavage angle.",
+      "crop_px": [
+        318,
+        700,
+        1770,
+        2600
+      ]
+    }
+  ],
+  "bornite": [
+    {
+      "source_id": "rm-sheet-photo-bornite-geodil-1142",
+      "visible_clue": "Dark grains contrast with the pale host; faint blue shows on a few areas. Bright rainbow tarnish is not required. Use the supplied evidence to identify bornite. The bright blue around the specimen is the backdrop."
+    },
+    {
+      "source_id": "rm-sheet-photo-bornite-pyrite-geodil-1146",
+      "visible_clue": "Across this Butte specimen, darker brown bornite sits between brighter brass pyrite patches. Look for hints of small cubic faces in the bright band. The rock is about 12 cm across."
+    },
+    {
+      "source_id": "rm-sheet-photo-bornite-tarnished",
+      "visible_clue": "Compare the patchy blue-green tarnish to the mostly dark front specimen. The brassy yellow patch at lower right is chalcopyrite. Tarnish is not a reliable mineral identification by itself."
+    },
+    {
+      "source_id": "rm-sheet-photo-bornite-neon",
+      "visible_clue": "Blue, gold and purple highlights show tarnish on the dark ore. Compare the subtler colors elsewhere on this sheet. Tarnish does not distinguish bornite from chalcopyrite; in grayscale this surface can look nearly plain."
+    },
+    {
+      "source_id": "rm-sheet-photo-bornite-chalcopyrite-ansah-1a",
+      "visible_clue": "On this polished microscope view, brown bornite (Bn) at lower left borders lighter brassy chalcopyrite (Ccp). Chr is chlorite. Compare the two labeled patches, not the color of the whole specimen.",
+      "crop_px": [
+        27,
+        27,
+        1217,
+        773
+      ]
+    }
+  ],
+  "dioptase": [
+    {
+      "source_id": "rm-sheet-photo-dioptase-geodil-2170",
+      "visible_clue": "Look for small blue-green patches and clustered crystals on the pale host, especially at lower left. The green color alone does not separate dioptase from other copper minerals."
+    },
+    {
+      "source_id": "rm-sheet-photo-dioptase-crystals",
+      "visible_clue": "Large glassy green crystals cover this unusually well-crystallized example. Follow the flat prism faces; compare the smaller patches on the front. Green alone is not diagnostic."
+    }
+  ],
+  "pyromorphite": [
+    {
+      "source_id": "rm-sheet-photo-pyromorphite-barrels",
+      "visible_clue": "Find the green clusters of short, flat-ended barrel crystals. The longest reach about 5 mm in this specimen. Not all pyromorphite shows obvious barrels, and related minerals can have similar shapes.",
+      "lead": true
+    },
+    {
+      "source_id": "rm-sheet-photo-pyromorphite-geodil-661",
+      "visible_clue": "Olive-brown aggregates carry short crystals in this specimen. Use supplied phosphate chemistry to distinguish it from minerals with similar crystal form; do not identify it by green color."
+    },
+    {
+      "source_id": "rm-sheet-photo-pyromorphite-green",
+      "visible_clue": "The green rounded clusters occur on a pale host. Compare the browner Idaho example: color overlaps with other lead minerals, so use supplied chemistry when needed."
+    }
+  ],
+  "vanadinite": [
+    {
+      "source_id": "rm-sheet-photo-vanadinite-geodil-1847",
+      "visible_clue": "Fine orange crust coats parts of a darker host. Individual six-sided crystal outlines are hard to see here; use supplied vanadate chemistry rather than judging the orange color."
+    },
+    {
+      "source_id": "rm-sheet-photo-vanadinite-contrast",
+      "visible_clue": "Look for the six-sided end faces of the short, thick crystals. Compare the finer crust on the front. Shape is more useful than the red-orange color alone."
+    }
+  ],
+  "wollastonite": [
+    {
+      "source_id": "rm-sheet-photo-wollastonite-geodil-1634",
+      "visible_clue": "Pale, elongated bladelike areas show at the upper right. Color is weak evidence; use the supplied properties and the collection’s skarn or metamorphic setting as context."
+    },
+    {
+      "source_id": "rm-sheet-photo-wollastonite-host",
+      "visible_clue": "White wollastonite surrounds darker grains in this Willsboro hand specimen. The source identifies red grossular and green diopside; in grayscale, use the bright matrix rather than the color of the spots."
+    },
+    {
+      "source_id": "rm-sheet-photo-wollastonite-needles",
+      "visible_clue": "A close-up shows pale needles radiating in patches. The field of view is only 8 mm, so the habit may be much less obvious on an intact hand sample."
+    }
+  ],
+  "spodumene": [
+    {
+      "source_id": "rm-sheet-photo-spodumene-geodil-1621",
+      "visible_clue": "A pale, elongated specimen with several lengthwise flat surfaces. These visible surfaces alone do not establish cleavage angles or a named gem variety."
+    },
+    {
+      "source_id": "rm-sheet-photo-kunzite-rough",
+      "visible_clue": "Follow the long, parallel faces of this coarse, uncut spodumene. The sample is distinctly platy-looking along its length; the front is paler and shorter. Use supplied cleavage and composition, not shade."
+    }
+  ],
+  "grossular": [
+    {
+      "source_id": "rm-sheet-photo-grossular-geodil-1029",
+      "visible_clue": "Flat faces meet at sharp edges on this green garnet. Color and shape do not establish composition; use supplied calcium-rich garnet chemistry."
+    },
+    {
+      "source_id": "rm-sheet-photo-grossular-deep-green",
+      "visible_clue": "A dark, glassy green crystal sits on a rough host. This gem-quality tsavorite is the unusually vivid end of the range; compare the paler, less translucent front."
+    },
+    {
+      "source_id": "rm-sheet-photo-grossular-red-orange",
+      "visible_clue": "Orange-red grossular illustrates the wider species range. It is not the green form on the 2027 identification list."
+    }
+  ],
+  "almandine": [
+    {
+      "source_id": "rm-sheet-photo-almandine-geodil-1023",
+      "visible_clue": "Look at the dark wine-red crystal projecting from the gray mica schist, not the host. Blue behind the rock is the backdrop."
+    },
+    {
+      "source_id": "rm-sheet-photo-almandine-small-in-schist",
+      "visible_clue": "The dark red garnets here are small and dispersed through mica schist. Compare the prominent crystal on the front; an almandine crystal may look almost black in this lighting."
+    }
+  ],
+  "actinolite": [
+    {
+      "source_id": "rm-sheet-photo-actinolite-geodil-1706",
+      "visible_clue": "Green material forms overlapping elongated blades across this specimen. Use the supplied cleavage or composition to separate it from similar minerals; the angles are not clear here."
+    },
+    {
+      "source_id": "rm-sheet-photo-actinolite-olive",
+      "visible_clue": "The dark olive crystals are markedly glassier and more sharply bounded than the aggregate on the front. Fine lines run lengthwise. The catalog reports identification by the University of Arizona."
+    }
+  ],
+  "rutile": [
+    {
+      "source_id": "rm-sheet-photo-rutile-geodil-1568",
+      "visible_clue": "Dark reddish-brown grains contrast with the pale host. The individual grains are small in this view; use supplied titanium oxide chemistry rather than host color."
+    },
+    {
+      "source_id": "rm-sheet-photo-rutile-lavinsky",
+      "visible_clue": "Follow the parallel ridges along this exposed glossy prism. This well-formed example is less common than small grains. Use supplied titanium oxide composition or hardness to check a lookalike."
+    },
+    {
+      "source_id": "rm-sheet-photo-rutile-elbow-twin",
+      "visible_clue": "Follow the bend where two dark rutile crystals meet. This 3.5 cm elbow twin sits on pale quartz. Contrast its growth shape with the straight prism; the bend or dark color alone does not establish identity."
+    },
+    {
+      "source_id": "rm-sheet-photo-rutile-needles",
+      "visible_clue": "Only the slender golden needles inside the quartz are rutile. Compare these inclusions with the exposed prism and dark grains on the main Rutile sheet. The quartz host is not evidence for the needle composition."
+    }
+  ],
+  "siderite": [
+    {
+      "source_id": "rm-sheet-photo-siderite-geodil-808",
+      "visible_clue": "This fine-grained specimen shows brown areas and small flat surfaces. The photo does not establish cleavage or mineral identity by itself; use supplied iron-carbonate chemistry."
+    },
+    {
+      "source_id": "rm-sheet-photo-siderite-vic-3656",
+      "visible_clue": "Compare the defined, slant-sided rhombohedra with the fine-grained front specimen. Other carbonates can have similar forms; use a supplied iron-carbonate clue."
+    }
+  ],
+  "zincite": [
+    {
+      "source_id": "rm-sheet-photo-zincite-geodil-1556",
+      "visible_clue": "Red-orange zincite is dispersed among darker franklinite grains. Compare the materials in color; in gray print, use the supplied zinc-oxide composition rather than shade alone."
+    },
+    {
+      "source_id": "rm-sheet-photo-zincite-natural",
+      "visible_clue": "The red crystalline strip on pale calcite is zincite. Contrast this concentrated strip with the scattered red material on the front. The color alone cannot distinguish natural zincite from manufactured zinc oxide crystals."
+    }
+  ],
+  "albite": [
+    {
+      "source_id": "rm-sheet-photo-albite-geodil-2923",
+      "visible_clue": "Pale blocky albite crystal faces surround patches of darker associated material. Look at the pale mineral; the image alone does not establish twinning or sodium-rich composition."
+    },
+    {
+      "source_id": "rm-sheet-photo-albite-crystal-aggregate",
+      "visible_clue": "This pale cluster shows closely spaced flat-faced crystals with little dark host exposed. Twinning striations are not reliably visible here, and shape alone does not establish sodium-rich feldspar."
+    },
+    {
+      "source_id": "rm-sheet-photo-plagioclase-striations",
+      "visible_clue": "Tilt a cleavage face to catch the light; look for fine parallel lines like these. They support plagioclase, not a specific member. The photographer identified this specimen as probable albite.",
+      "crop_px": [
+        2410,
+        575,
+        3580,
+        2090
+      ]
+    }
+  ],
+  "olivine": [
+    {
+      "source_id": "rm-sheet-photo-olivine-geodil-528",
+      "visible_clue": "Yellow-green grains cluster together in darker basalt. The label applies to those grains, not to the whole rock. Color does not establish the grains’ exact composition."
+    },
+    {
+      "source_id": "rm-sheet-photo-olivine-peridot-grains",
+      "visible_clue": "These separate, translucent olive-green peridot grains are not a cluster in basalt like the front view. Peridot is a variety of olivine; use the supplied properties as well as color."
+    }
+  ],
+  "labradorite": [
+    {
+      "source_id": "rm-sheet-photo-labradorite-geodil-939",
+      "visible_clue": "A polished surface displays blue-green flash. The flash depends on viewing angle; unpolished or differently oriented labradorite may look gray. Ignore the blue backdrop."
+    },
+    {
+      "source_id": "rm-sheet-photo-labradorite-angle",
+      "visible_clue": "The same specimen flashes more brightly in the left view than the right. A subdued face does not rule out labradorite. Compare the extent and brightness of the flash; the source does not give measured angles.",
+      "crop_px": [
+        345,
+        480,
+        3110,
+        1670
+      ]
+    }
+  ],
+  "pyrolusite": [
+    {
+      "source_id": "rm-sheet-photo-usgs-pyrolusite",
+      "visible_clue": "The dark specimen shows fine fibrous texture on parts of the broken surface. A branching black stain on another rock does not establish pyrolusite; use supplied composition or a test."
+    },
+    {
+      "source_id": "rm-sheet-photo-pyrolusite-blades",
+      "visible_clue": "Metallic gray blades diverge in fans, unlike the dark compact-looking ore on the front. Not all pyrolusite shows distinct blades, and a black manganese oxide coating is not automatically pyrolusite."
+    }
+  ],
+  "ulexite": [
+    {
+      "source_id": "rm-sheet-photo-estonia-ulexite",
+      "visible_clue": "Look for many fine, roughly parallel fibers in this pale specimen. To see the image-transfer property, use the linked UCL demonstration; a photo of this face cannot establish it."
+    },
+    {
+      "source_id": "rm-sheet-photo-ulexite-ucl-polished",
+      "visible_clue": "Letter shapes from the paper appear on the upper polished face. Parallel fibers guide that image along their length. A raw white specimen may not show the effect."
+    }
+  ],
+  "willemite": [
+    {
+      "source_id": "rm-sheet-photo-willemite-mccranie",
+      "visible_clue": "Same Franklin specimen: daylight at left, supplied UV view at right. In this specimen the green areas are consistent with willemite and the red with calcite. Fluorescence color alone does not identify an unknown mineral."
+    },
+    {
+      "source_id": "rm-sheet-photo-willemite-daylight-pale",
+      "visible_clue": "Under ordinary light the pale portion is willemite and the dark mineral is franklinite in this identified 11 cm specimen. Compare the UV view; pale daylight color alone does not identify willemite."
+    },
+    {
+      "source_id": "rm-sheet-photo-willemite-daylight-green",
+      "visible_clue": "The yellow-green part is willemite, the darker corner is franklinite, and whitish quartz is also present. This photo is not a fluorescence demonstration. Compare with the paler willemite in the other daylight view."
+    }
+  ],
+  "agate-chalcedony": [
+    {
+      "source_id": "rm-sheet-photo-agate-chalcedony-stjohn",
+      "visible_clue": "On the polished face, bands trace the outline of the nodule. This is a strong agate clue, not a requirement for every chalcedony specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-agate-chalcedony-geodil-779",
+      "visible_clue": "Translucent blue-gray material appears around patches of tan host. Look at the pale material and not the bright blue backdrop; the broad chalcedony category is not limited to conspicuously banded forms."
+    },
+    {
+      "source_id": "rm-sheet-photo-chalcedony-botryoidal",
+      "visible_clue": "The rounded gray-white chalcedony coats darker schist. Compare the uncut, grape-like surface with the concentric bands on the cut agate. The clear support is not part of the rock."
+    }
+  ],
+  "aventurine": [
+    {
+      "source_id": "rm-sheet-photo-aventurine-geodil-2517",
+      "visible_clue": "Look for green material with scattered glints. Reflections vary with angle; if glints are not visible in a station photo, use other supplied properties."
+    },
+    {
+      "source_id": "rm-sheet-photo-aventurine-forms",
+      "visible_clue": "The rough piece at top, tumbled piece at lower left and polished cabochon at lower right are all aventurine. Polishing changes the apparent shade and sheen; not every light spot is a reflective inclusion."
+    }
+  ],
+  "citrine": [
+    {
+      "source_id": "rm-sheet-photo-citrine-geodil-310",
+      "visible_clue": "Use the yellow to orange-brown color together with the supplied quartz properties. Hue alone does not establish how the color formed."
+    },
+    {
+      "source_id": "rm-sheet-photo-citrine-pale",
+      "visible_clue": "A transparent pale golden point rises from this cluster. Compare the deeper orange color on the front. The photographer describes this specimen as unheated; color alone cannot establish treatment."
+    }
+  ],
+  "jasper": [
+    {
+      "source_id": "rm-sheet-photo-jasper-geodil-2520",
+      "visible_clue": "Compare the opaque colored material with translucent agate. The pattern alone does not establish composition."
+    },
+    {
+      "source_id": "rm-sheet-photo-jasper-fracture",
+      "visible_clue": "Compare the continuous opaque red material, pale veins, and curved broken surfaces with the mottled lead. The curved breaks tell more than the color alone."
+    }
+  ],
+  "opal": [
+    {
+      "source_id": "rm-sheet-photo-opal-geodil-780",
+      "visible_clue": "Look for the seam along the lower edge rather than the tan host. Colored flashes depend on angle, and not all opal shows them."
+    },
+    {
+      "source_id": "rm-sheet-photo-opal-stjohn-nevada",
+      "visible_clue": "The pale, waxy-looking body shows no rainbow flashes in this view. Common opal need not show play-of-color; use supplied physical or composition clues."
+    },
+    {
+      "source_id": "rm-sheet-photo-opal-gemselect-angle-a",
+      "lossless": true,
+      "visible_clue": "View A. Bright green flashes near the lower center of this 5.22 ct polished Ethiopian opal. The white patch to its right is a surface reflection."
+    },
+    {
+      "source_id": "rm-sheet-photo-opal-gemselect-angle-b",
+      "lossless": true,
+      "visible_clue": "View B. The same opal has turned. The lower green flash fades while orange-red remains toward the left. The white reflection moves upward. Rotate a specimen before judging whether it shows play-of-color."
+    },
+    {
+      "source_id": "rm-sheet-photo-opal-color",
+      "visible_clue": "Bright blue, green and orange flashes run through this rough precious opal. They show play-of-color in this orientation; grayscale cannot reproduce that cue. Common opal need not show any flashing colors."
+    }
+  ],
+  "rose-quartz": [
+    {
+      "source_id": "rm-sheet-photo-rose-quartz-geodil-2521",
+      "visible_clue": "This view illustrates a pale pink example; in grayscale use texture and supplied quartz properties instead of expecting the tint to remain visible."
+    },
+    {
+      "source_id": "rm-sheet-photo-rose-crystal",
+      "visible_clue": "The pink tip in this unusual specimen is natural crystal growth on a white quartz core. Most rose quartz is massive like the front example; well-formed crystal faces are not required."
+    }
+  ],
+  "smoky-quartz": [
+    {
+      "source_id": "rm-sheet-photo-smoky-quartz-geodil-2518",
+      "visible_clue": "Compare the smoky color with clear quartz, and use supplied hardness and fracture to support the identification."
+    },
+    {
+      "source_id": "rm-sheet-photo-smoky-rutile-main",
+      "visible_clue": "The polished face transmits brown-gray light and reveals thin rutile needles. The needles are inclusions, not required in smoky quartz. Compare the rough, cloudy-looking sample on the front."
+    }
+  ],
+  "tigers-eye": [
+    {
+      "source_id": "rm-sheet-photo-tigers-eye-geodil-2519",
+      "visible_clue": "Look for aligned silky bands. A still photo shows one angle, not the movement of the bright band as the specimen turns."
+    },
+    {
+      "source_id": "rm-sheet-photo-tigers-eye-rough",
+      "visible_clue": "Follow the closely spaced golden and brown fibers across this rough sample, about 5 cm across. Turning a specimen in light can move the bright band; this fixed view captures only one lighting angle."
+    },
+    {
+      "source_id": "rm-sheet-photo-tigers-eye-light-comparison",
+      "visible_clue": "Same polished stone, same view; only the light direction changes. Find the dark forked mark near the right edge. The bright band moves from below it (left) to above it (right). This moving reflection is chatoyancy, not a change in the material."
+    }
+  ],
+  "hornblende": [
+    {
+      "source_id": "rm-sheet-photo-hornblende-geodil-1709",
+      "visible_clue": "The dark specimen has elongated surfaces, but the cleavage angle is not measurable here. Use supplied angles: roughly 56° and 124° for hornblende versus nearly 90° for augite."
+    },
+    {
+      "source_id": "rm-sheet-photo-hornblende-thin",
+      "visible_clue": "Under a microscope, the large pale hornblende grain shows several crossing traces. Do not measure a cleavage angle from an arbitrary section or count every crack as cleavage. At a station use the supplied 56° and 124° geometry."
+    },
+    {
+      "source_id": "rm-sheet-photo-hornblende-on-host",
+      "visible_clue": "Dark hornblende patches contrast with pale host in this 30 mm sample. Use the host to find the dark mineral, but do not assign the cleavage angle from this view."
+    },
+    {
+      "source_id": "rm-sheet-photo-hornblende-loose",
+      "visible_clue": "These separate pieces show dark, irregular cross sections and lengthwise surface features. Compare the same mineral in pale host elsewhere on the sheet. An arbitrary cross section does not measure cleavage."
+    },
+    {
+      "source_id": "rm-sheet-photo-amphibole-cleavage",
+      "visible_clue": "Two families of dark traces cross at oblique angles in the pale amphibole grain. Compare the approximately 60° and 120° amphibole cleavage directions with near-right-angle pyroxene. This micrograph shows amphibole, not confirmed hornblende."
+    }
+  ],
+  "rhodochrosite": [
+    {
+      "source_id": "rm-sheet-photo-rhodochrosite-geodil-794",
+      "visible_clue": "The pink material is rhodochrosite; the associated white material is dolomite. Use phase-specific observations before interpreting a mixed specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-rhodochrosite-oxidized-rhombs",
+      "visible_clue": "The catalog identifies the salmon tint as a surface oxidation film on rhodochrosite. The pale quartz is a separate phase. Use the slanted crystal faces and supplied properties; not all rhodochrosite is vivid pink."
+    },
+    {
+      "source_id": "rm-sheet-photo-rhodochrosite-banded",
+      "visible_clue": "Curving growth bands of lighter and darker pink cross the section. They are not cleavage traces. Compare the distinct pink crystal faces in the other photos and use supplied composition to distinguish rhodonite."
+    }
+  ],
+  "gold": [
+    {
+      "source_id": "rm-sheet-photo-gold-geodil-521",
+      "visible_clue": "Notice the irregular metallic grains and wires rather than expecting one standard crystal shape. Supplied malleability or density can help distinguish gold from pyrite."
+    },
+    {
+      "source_id": "rm-sheet-photo-gold-smithsonian",
+      "visible_clue": "This irregular metallic nugget contrasts with small grains in the front specimen. Use supplied density or malleability to distinguish gold from pyrite; shine alone is not enough."
+    }
+  ],
+  "turquoise": [
+    {
+      "source_id": "rm-sheet-photo-turquoise-geodil-2384",
+      "visible_clue": "The blue-green material is the target. Compare with chrysocolla; hue alone is insufficient. Use supplied composition or hardness."
+    },
+    {
+      "source_id": "rm-sheet-photo-turquoise-sparse-host",
+      "visible_clue": "Only small blue-green patches on this 10 cm rock are turquoise. Compare the larger colored area on the front. Other copper minerals may be similarly blue-green; use their supplied properties."
+    }
+  ],
+  "apophyllite": [
+    {
+      "source_id": "rm-sheet-photo-apophyllite-isolated",
+      "visible_clue": "The large translucent crystal shows broad, flat faces against a dark host. Compare the loose block and the smaller crystals on the back. Color and shape leave the exact apophyllite-group species open.",
+      "lead": true
+    },
+    {
+      "source_id": "rm-sheet-photo-apophyllite-geodil-2259",
+      "visible_clue": "Compare the larger pale crystal on the left with the smaller surrounding crystals. Use supplied properties to identify the group; this view does not resolve the exact species."
+    },
+    {
+      "source_id": "rm-sheet-photo-apophyllite-blocky",
+      "visible_clue": "This detached crystal shows broad flat faces and a subdued green band. Compare the elongated crystal on its matrix. A blocky shape does not make it a cubic mineral."
+    }
+  ],
+  "chrysocolla": [
+    {
+      "source_id": "rm-sheet-photo-chrysocolla-geodil-2377",
+      "visible_clue": "Identify the blue-green material, not any brown host. Compare with turquoise using supplied properties rather than matching hues."
+    },
+    {
+      "source_id": "rm-sheet-photo-chrysocolla-rounded",
+      "visible_clue": "This dark blue example forms a rounded, rippled mass, unlike the thin patchy material on the front. The surface shape is visible even where the color is hard to distinguish in a black-and-white copy."
+    },
+    {
+      "source_id": "rm-sheet-photo-chrysocolla-on-malachite",
+      "visible_clue": "Blue chrysocolla lines the cavity beside green malachite, as identified by the source. In grayscale, use the location of the smooth cavity coating rather than trying to tell the minerals apart by shade."
+    }
+  ],
+  "epidote": [
+    {
+      "source_id": "rm-sheet-photo-epidote-geodil-1025",
+      "visible_clue": "Look at the dark radiating crystals, not the paler associated quartz. Use supplied properties if the color prints very dark."
+    },
+    {
+      "source_id": "rm-sheet-photo-epidote-vein",
+      "visible_clue": "A new rock face exposes a green epidote-filled fracture beside the hammer. Compare this vein surface with the distinct crystals on the front. The hammer is for scale, not a proposed test."
+    }
+  ],
+  "prehnite": [
+    {
+      "source_id": "rm-sheet-photo-prehnite-geodil-2258",
+      "visible_clue": "Rounded pale-green clusters occupy the middle of this sample, surrounded by rough pale material. As with other green minerals, confirm with supplied hardness and composition."
+    },
+    {
+      "source_id": "rm-sheet-photo-prehnite-in-matrix",
+      "visible_clue": "Several small muted-green prehnite patches sit on rust-colored host. Compare the much larger-looking green mass on the front. Check the image scale before treating apparent crystal size as a clue."
+    }
+  ],
+  "sodalite": [
+    {
+      "source_id": "rm-sheet-photo-sodalite-geodil-2371",
+      "visible_clue": "Compare the blue material with other blue minerals; color alone does not establish a specimen’s composition."
+    },
+    {
+      "source_id": "rm-sheet-photo-sodalite-blue-in-syenite",
+      "visible_clue": "Trace the conspicuous dark blue sodalite between pale feldspar patches. The whole 8 cm rock is sodalite-bearing syenite; the blue mineral is not the entire rock."
+    }
+  ],
+  "stilbite": [
+    {
+      "source_id": "rm-sheet-photo-stilbite-geodil-67",
+      "visible_clue": "Look for groups of blades gathered into sheaves; this shape is a useful clue but is not visible in every specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-stilbite-sheaves",
+      "visible_clue": "Several pale brown groups radiate into fans along the walls of a cavity. Compare the side view of a sheaf with the tighter group on the front. Color and crystal group shape are supporting clues."
+    }
+  ],
+  "zircon": [
+    {
+      "source_id": "rm-sheet-photo-zircon-millan-tranomaro",
+      "visible_clue": "Follow the straight edges to the sloping end of this loose 41 × 22 mm zircon. Rutile can also form prisms. If supplied, the formula distinguishes zircon (ZrSiO₄) from rutile (TiO₂)."
+    },
+    {
+      "source_id": "rm-sheet-photo-zircon-geodil-2385",
+      "visible_clue": "This is natural zircon, zirconium silicate, not cubic zirconia. Look for brown glassy material, then use supplied composition or other tests; the image does not show a clean isolated crystal."
+    },
+    {
+      "source_id": "rm-sheet-photo-zircon-parent",
+      "visible_clue": "Find the large crystal projecting from the matrix near the center. Its flat faces converge toward a pointed end. The photograph also contains other minerals, so do not identify the whole specimen by color."
+    }
+  ],
+  "satin-spar": [
+    {
+      "source_id": "rm-sheet-photo-satin-spar-stjohn",
+      "visible_clue": "Look for the many parallel fibers in this pale gypsum. Compare the fibrous texture with the clear sheets of selenite."
+    },
+    {
+      "source_id": "rm-sheet-photo-satin-spar-mixed",
+      "visible_clue": "In this 4.5 cm gypsum sample, the upper band has visible parallel fibers, unlike the more homogeneous lower part. The catalog notes the unusual color; the internal texture is the better clue."
+    }
+  ],
+  "milky-quartz": [
+    {
+      "source_id": "rm-sheet-photo-milky-quartz-stjohn",
+      "visible_clue": "Cloudy white areas make this specimen less transparent than clear rock crystal. Use supplied hardness and fracture rather than white color alone."
+    },
+    {
+      "source_id": "rm-sheet-photo-milky-quartz-cluster",
+      "visible_clue": "Cloudiness persists even in this roughly 7 cm cluster of well-formed quartz points. Compare the differently shaped material on the front. White alone does not identify quartz."
+    }
+  ],
+  "diamond": [
+    {
+      "source_id": "rm-sheet-photo-diamond-stjohn",
+      "visible_clue": "These are rough crystals, not cut gems. Compare the block-like cubes with octahedra, which have eight triangular faces."
+    },
+    {
+      "source_id": "rm-sheet-photo-diamond-rounded",
+      "visible_clue": "This brown rough diamond has a rounded outline and bright reflective surfaces. It contrasts with the more angular cubes and octahedra on the front. A rounded brown crystal alone is not evidence of diamond."
+    }
+  ],
+  "hematite": [
+    {
+      "source_id": "rm-sheet-photo-hematite-earthy-black-hills",
+      "visible_clue": "This dull, earthy red specimen contrasts with the dark metallic front. Body color varies; a supplied reddish-brown streak is better evidence than surface color."
+    }
+  ],
+  "magnetite": [
+    {
+      "source_id": "rm-sheet-photo-magnetite-weathered-magnet-cove",
+      "visible_clue": "This dark, partly weathered magnetite has less distinct faces than the crystals on the front. A supplied black streak and strong attraction to a magnet help when the outline is unclear."
+    }
+  ],
+  "fluorite": [
+    {
+      "source_id": "rm-sheet-photo-fluorite-grown-octahedron",
+      "visible_clue": "The pale octahedron is fluorite. Follow its triangular growth faces to the much longer quartz host crystal. The octahedral outline alone does not tell how it formed."
+    },
+    {
+      "source_id": "rm-sheet-photo-fluorite-cleavage",
+      "visible_clue": "The roughly 6.5 cm fragment has triangular faces from breakage, with small steps and irregular edges visible. Its general outline resembles the grown crystal."
+    },
+    {
+      "source_id": "rm-sheet-photo-fluorite-rounded",
+      "visible_clue": "Several rounded lobes make this an uncommon habit for fluorite. The photograph does not show cubic growth or octahedral cleavage; compare those examples on the property sheet and supplement, and use supplied hardness and cleavage."
+    }
+  ],
+  "basalt": [
+    {
+      "source_id": "rm-sheet-photo-basalt-vesicular",
+      "visible_clue": "Rounded holes are mostly gas-bubble cavities in this fine-grained basalt. Compare the more compact example; holes alone do not settle basalt versus scoria."
+    },
+    {
+      "source_id": "rm-sheet-photo-basalt-phenocrysts",
+      "visible_clue": "Pale yellow-green olivine crystals stand out from the dark, fine-grained groundmass of this 4 cm sample. Compare the round gas cavities in the vesicular sample beside it."
+    }
+  ],
+  "gneiss": [
+    {
+      "source_id": "rm-sheet-photo-augen-gneiss",
+      "visible_clue": "The biggest feldspar eye is left of center. The dark grains inside it are biotite. Compare the banded specimen: the light and dark minerals need not form straight stripes."
+    }
+  ],
+  "rock-crystal": [
+    {
+      "source_id": "rm-sheet-photo-rock-crystal-prism",
+      "visible_clue": "The pointed termination meets the long, flat faces of a clear quartz prism. These are growth faces, not cleavage planes. Compare the irregular break in the lead photo."
+    }
+  ],
+  "slate": [
+    {
+      "source_id": "rm-sheet-photo-slate-red",
+      "visible_clue": "A hand specimen of red slate. Trace the closely spaced planar surfaces along its edge. Compare the gray outcrop on the back and the wavy sheen typical of phyllite.",
+      "lead": true
+    }
+  ],
+  "conglomerate": [
+    {
+      "source_id": "rm-sheet-photo-conglomerate-sand",
+      "visible_clue": "Some rounded pale quartz pebbles sit among much finer grains. Compare the less clearly separated clasts in the lead. Assess rounding on several clast boundaries."
+    }
+  ],
+  "scoria": [
+    {
+      "source_id": "rm-sheet-photo-scoria-idaho",
+      "visible_clue": "This broken surface shows abundant open cavities with thick, dark walls. Compare the darker specimen on the front and the thinner walls typical of pumice. Color alone does not settle the identification."
+    }
+  ],
+  "granite": [
+    {
+      "source_id": "rm-sheet-photo-granite-pink",
+      "visible_clue": "Look for interlocking pale-pink feldspar, glassy gray quartz and dark grains in this close view. Compare the less pink granite on the front. Color varies; grain texture and mineral proportions matter."
+    }
+  ],
+  "gabbro": [
+    {
+      "source_id": "rm-sheet-photo-gabbro-layered",
+      "visible_clue": "In this field view from the Duluth Gabbro, pale plagioclase-rich bands alternate with darker bands. Compare the more uniform hand-sized gabbro on the front. The bands are not sedimentary bedding."
+    },
+    {
+      "source_id": "rm-sheet-photo-gabbro-duluth-hand",
+      "visible_clue": "Pale plagioclase and darker minerals are visible together in this 9 cm Duluth specimen. Unlike the field view, it is not visibly banded. Compare grain size and composition with fine-grained basalt."
+    }
+  ],
+  "marble": [
+    {
+      "source_id": "rm-sheet-photo-marble-pink-calcitic",
+      "visible_clue": "Pink color contrasts with the white calcitic marble on the front. Both have a granular crystalline texture. Compare the pink quartzite sheet; supplied carbonate evidence separates this sample from quartzite more reliably than color."
+    }
+  ],
+  "quartzite": [
+    {
+      "source_id": "rm-sheet-photo-quartzite-ajibik-flickr-8281142933",
+      "visible_clue": "Pale Ajibik Quartzite, 4.5 cm across. Its sparkling face looks granular, unlike the iron-stained example. A granular appearance alone does not separate quartzite from sandstone; examine grain contacts on the actual specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-quartzite-hematite-pink",
+      "visible_clue": "The red-brown surface is iron-stained, but the collection identifies this rock as nearly all quartz. Compare it with pink marble by supplied properties and grain contacts, not by color."
+    },
+    {
+      "source_id": "rm-sheet-photo-quartzite-echo-lake-geodil-513",
+      "visible_clue": "Echo Lake quartzite, field about 3 cm wide. The rust-colored spots looked like garnets to the collector; a thin section revealed iron-oxide staining instead. The cause of the green color is unresolved. Compare the grain texture here with the pale and pink hand samples."
+    },
+    {
+      "source_id": "rm-sheet-photo-quartzite-interlocking",
+      "visible_clue": "Thin section in polarized light, not a broken hand surface. The irregular quartz grain edges interlock. The bright and dark crystals are an optical effect, not the color of the rock."
+    }
+  ],
+  "amazonite": [
+    {
+      "source_id": "rm-sheet-photo-amazonite-crystals",
+      "visible_clue": "Blue-green blocky crystals are gathered directly on the specimen, not cut into a display piece. Compare the strongly flat faces of the single crystal on the front. Color is not enough to separate amazonite from other green minerals."
+    }
+  ],
+  "amethyst": [
+    {
+      "source_id": "rm-sheet-photo-amethyst-on-milky",
+      "visible_clue": "Deeper purple patches occur toward some tips while other parts are clearer. Compare the broader pale lilac group on the front. Purple zones are not visible in every specimen."
+    },
+    {
+      "source_id": "rm-sheet-photo-amethyst-geode",
+      "visible_clue": "Small purple crystals line the interior of an opened cavity. Compare the isolated groups in the other photos. The outer rind and hollow interior show where these crystals grew."
+    }
+  ],
+  "breccia": [
+    {
+      "source_id": "rm-sheet-photo-breccia-amargosa",
+      "visible_clue": "The angular clasts are smaller and more closely spaced than on the front. Look for sharp corners and grains of several sizes rather than relying on the reddish color to identify breccia."
+    }
+  ],
+  "chalcopyrite": [
+    {
+      "source_id": "rm-sheet-photo-chalcopyrite-fresh-cable",
+      "visible_clue": "On this fresh Cable Mine break, the brassy areas are chalcopyrite and the silvery areas are pyrrhotite. Ignore the white glare. The specimen is about 4.9 cm wide."
+    },
+    {
+      "source_id": "rm-sheet-photo-chalcopyrite-artificial-tarnish",
+      "visible_clue": "Artificial tarnish creates blues and purples on this published chalcopyrite specimen. Compare the brassy example. A rainbow surface alone cannot separate treated chalcopyrite from bornite; use supplied property or composition evidence."
+    }
+  ],
+  "garnet-schist": [
+    {
+      "source_id": "rm-sheet-photo-garnet-schist-alaska",
+      "lead": true,
+      "visible_clue": "The large garnet protrudes at lower left. Its rounded, raised outline stands out against the finer mica-rich matrix, even in grayscale. Another garnet is exposed near the upper right."
+    },
+    {
+      "source_id": "rm-sheet-photo-garnet-schist-side",
+      "lead": true,
+      "visible_clue": "The outlined arrows point to garnets; the outlined line follows one wavy layer of mica-rich foliation. Check an edge as well as the broad face.",
+      "crop_px": [
+        6,
+        343,
+        456,
+        564
+      ]
+    }
+  ]
+}

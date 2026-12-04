@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loop contact lab · Roller Coaster B</title>
+<link rel="stylesheet" href="../navigation.css">
+<script src="loop.js" defer></script>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; color: #102d3d; font: 1rem/1.55 system-ui,sans-serif; font-variant-numeric: tabular-nums }
+main, .model-header { max-width: 68rem; margin: auto; padding: 1rem clamp(1rem,3vw,2rem) }
+h1 { font: 500 clamp(2rem,4vw,3rem)/1.09 Georgia,serif; letter-spacing: -.025em; margin: .2em 0 }
+h2 { margin: 0 0 .75rem; font-size: 1.1rem }
+p { margin: .5em 0 1em }
+.lead { font: 1.16rem/1.5 Georgia,serif; max-width: 72ch }
+a { color: #006d70; text-underline-offset: .2em }
+[hidden] { display: none !important }
+.lab { display: grid; grid-template-columns: minmax(17rem, 2fr) minmax(0,3fr); gap: 1.4rem; padding: 1.2rem 0; border-block: 2px solid #102d3d }
+.panel { padding: 1rem; background: #eff6f5 }
+.panel svg, figure svg { display: block; width: 100%; margin: auto }
+.panel svg { max-width: 19rem }
+figure { margin: 0 }
+figure svg { max-width: 34rem }
+label { display: flex; flex-wrap: wrap; justify-content: space-between; font-weight: 650; gap: .3em }
+output { color: #006d70 }
+input { width: 100%; display: block; height: 1.8rem; accent-color: #006d70; margin: .15rem 0 .6rem }
+button { cursor: pointer; border: 1px solid #006d70; color: #006366; background: white; font: inherit; font-weight: 600; min-height: 44px; padding: .4rem .65rem; border-radius: 3px }
+button:hover { background: #d9eeeb }
+:focus-visible { outline: 3px solid #975914; outline-offset: 3px }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap }
+figcaption, .panel p, footer { font-size: .9rem; color: #415c66 }
+#feedback { border-left: .25rem solid #006d70; padding-left: .85rem; margin-bottom: 0 }
+#feedback.short { border-color: #9b5916 }
+details { padding-block: 1rem; max-width: 78ch }
+summary { cursor: pointer; font-weight: 700 }
+footer { border-top: 1px solid #a8bec2; padding-block: .8rem }
+@media(max-width: 46rem) {
+  .lab { grid-template-columns: 1fr; gap: .75rem }
+  .panel svg { max-width: 15rem }
+}
+@media(max-width: 24rem) {
+  #profile svg { font-size: 14px }
+  .panel svg { max-width: 18rem }
+}
+@media print { .actions, input { display: none } .lab { grid-template-columns: 2fr 3fr; break-inside: avoid } }
+</style>
+</head>
+<body>
+<header class="model-header"></header>
+<main>
+<h1>Will the ball stay on the loop?</h1>
+<p class="lead">Start with a solid 16&nbsp;mm ball on a smooth channel. Predict what happens if you switch to two contacts 10&nbsp;mm apart and keep the release height at 200&nbsp;mm.</p>
+<noscript><p>This lab needs JavaScript. The <a href="../build-guide.html#two-rail-loop">worked comparison</a> also works offline without scripting.</p></noscript>
+<div class="lab" id="lab" hidden>
+  <section class="panel">
+    <h2>At the bottom of the loop</h2>
+    <label for="spacing">Contact spacing <output id="spacing-value" for="spacing"></output></label>
+    <input id="spacing" type="range" min="0" max="12" step="0.5" value="0">
+    <div id="section"></div>
+    <p id="geometry"></p>
+    <label for="release">Release height <output id="release-value" for="release"></output></label>
+    <input id="release" type="range" min="130" max="250" step="1" value="200">
+    <div class="actions">
+      <button type="button" id="pair">10 mm apart</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+  </section>
+  <section>
+    <h2>From the bottom to the top</h2>
+    <figure>
+      <div id="profile"></div>
+      <figcaption>The bars measure ball-center height in millimeters from the bottom of its path. The solid arc ends where contact runs out or the ball reaches the top.</figcaption>
+    </figure>
+    <p id="feedback" role="status"></p>
+  </section>
+</div>
+<p><strong>Try another release.</strong> Set the spacing to 12&nbsp;mm. Find the lowest whole millimeter that keeps the ball in contact through the top. Which part of the cross-section tells you why the height changed?</p>
+<details>
+  <summary>How do spin and speed set the threshold?</summary>
+  <p>The dashed line in the cross-section measures the rolling radius, from the center to the midpoint of the contacts. Widening the spacing shortens this radius. At the same forward speed the ball must spin faster, so more release energy goes into rotation. The center also travels on a slightly larger circle.</p>
+  <p>The ball starts from rest. As it climbs, energy shifts back from motion to height. At the top, gravity alone supplies the inward acceleration at the threshold. Below that release height, the inward component of gravity eventually exceeds what the circular path requires. The track would have to pull on the ball, so the model stops there.</p>
+  <p>Assume a uniform solid sphere rolling without slip or losses on a circular loop. The contact midpoint follows a circle of radius 80&nbsp;mm. Real seams, slipping and sideways motion can move the point of separation. Measure contact and a clean exit separately on your build.</p>
+</details>
+<footer>Compare the <a href="../build-guide.html#two-rail-loop">two-rail calculation</a> with the <a href="../build-guide.html#loop">scoring height measurement</a>. The release height is a model input. Use the measured loop height in the <a href="run-score.html">scoring lab</a>.<br>
+Model based on <a href="https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/16.33.html">UC Santa Barbara’s Loop-the-Loop demonstration</a>.</footer>
+</main>
+</body>
+</html>

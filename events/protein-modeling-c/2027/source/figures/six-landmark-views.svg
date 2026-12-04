@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 245" fill="#172e39"><style>text{font-family:DejaVu Sans,sans-serif;font-size:21px;font-weight:600}.heading{font-size:22px;font-weight:700}</style><rect x="1" y="1" width="788" height="243" rx="11" fill="#f3f6f6"/>
+<text x="62" y="46" class="heading">Front · x and z</text>
+<path d="M50,195H262" stroke="#8a9bab" stroke-width="1"/>
+<polyline points="62,176 144,176 144,176 144,94 62,94 62,94" fill="none" stroke="#12677c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="62" cy="176" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="42" y="199">A</text>
+<circle cx="144" cy="176" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="156" y="198">B/C</text>
+<circle cx="144" cy="94" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="156" y="84">D</text>
+<circle cx="62" cy="94" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="49" y="80">E/F</text>
+<text x="293" y="46" class="heading">Side · y and z</text>
+<path d="M281,195H493" stroke="#8a9bab" stroke-width="1"/>
+<polyline points="293,176 293,176 375,176 375,94 375,94 457,94" fill="none" stroke="#12677c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="293" cy="176" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="259" y="199">A/B</text>
+<circle cx="375" cy="176" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="388" y="199">C</text>
+<circle cx="375" cy="94" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="354" y="79">D/E</text>
+<circle cx="457" cy="94" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="469" y="82">F</text>
+<text x="553" y="46" class="heading">Oblique view</text>
+<path d="M541,209H753" stroke="#8a9bab" stroke-width="1"/>
+<polyline points="553,190 635,190 684.2,167.04 684.2,85.04 602.2,85.04 651.4,62.08" fill="none" stroke="#12677c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="553" cy="190" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="533" y="210">A</text>
+<circle cx="635" cy="190" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="636" y="217">B</text>
+<circle cx="684.2" cy="167.04" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="693.2" y="184.04">C</text>
+<circle cx="684.2" cy="85.04" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="695.2" y="93.04">D</text>
+<circle cx="602.2" cy="85.04" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="575.2" y="74.04">E</text>
+<circle cx="651.4" cy="62.08" r="5" fill="white" stroke="#172e39" stroke-width="2"/>
+<text x="663.4" y="66.08">F</text>
+</svg>

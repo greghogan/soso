@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="225" viewBox="0 0 840 225" aria-labelledby="title desc" role="img">
+<title id="title">Homophonic bands and partial word</title><desc id="desc">The TURN crib fills one and three, so the next word has an H in the middle with bands two and four still unknown.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#4b666e"/></marker></defs>
+<rect x="0" y="0" width="840" height="225" rx="10" fill="#fff" stroke="none"/>
+<text x="24" y="36" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="23" fill="#173b49" text-anchor="start">Two known starts narrow the next word</text>
+<rect x="25" y="55" width="187" height="101" rx="10" fill="#e9f1ee" stroke="#afc3bd"/>
+<text x="41" y="83" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="17" fill="#173b49" text-anchor="start">Band 1 · 01–25</text>
+<text x="41" y="127" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="16" fill="#173b49" text-anchor="start">Start</text>
+<text x="170" y="129" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="28" fill="#166f73" text-anchor="middle">L</text>
+<rect x="225" y="55" width="187" height="101" rx="10" fill="#e9f1ee" stroke="#afc3bd"/>
+<text x="241" y="83" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="17" fill="#173b49" text-anchor="start">Band 2 · 26–50</text>
+<text x="241" y="127" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="16" fill="#173b49" text-anchor="start">Start</text>
+<text x="370" y="129" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="28" fill="#8c4729" text-anchor="middle">?</text>
+<rect x="425" y="55" width="187" height="101" rx="10" fill="#e9f1ee" stroke="#afc3bd"/>
+<text x="441" y="83" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="17" fill="#173b49" text-anchor="start">Band 3 · 51–75</text>
+<text x="441" y="127" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="16" fill="#173b49" text-anchor="start">Start</text>
+<text x="570" y="129" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="28" fill="#166f73" text-anchor="middle">N</text>
+<rect x="625" y="55" width="187" height="101" rx="10" fill="#e9f1ee" stroke="#afc3bd"/>
+<text x="641" y="83" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="17" fill="#173b49" text-anchor="start">Band 4 · 76–00</text>
+<text x="641" y="127" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="16" fill="#173b49" text-anchor="start">Start</text>
+<text x="770" y="129" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="28" fill="#8c4729" text-anchor="middle">?</text>
+<text x="25" y="192" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="17" fill="#173b49" text-anchor="start">Next word</text>
+<text x="154" y="192" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="22" fill="#173b49" text-anchor="start">40 71 88</text>
+<text x="334" y="192" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="23" fill="#173b49" text-anchor="start">→</text>
+<text x="388" y="192" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="23" fill="#173b49" text-anchor="start">_ H _</text>
+<text x="525" y="192" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="17" fill="#173b49" text-anchor="start">Test THE across bands 2, 3 and 4.</text>
+</svg>

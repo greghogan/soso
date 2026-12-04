@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 235" width="720" height="235" role="img"><title>Wall, magnet shuttle and washer handoff</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="20" y="23" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Shuttle and magnet</text>
+<rect x="38" y="77" width="262" height="44" rx="4" fill="#f3f7f7" stroke="#176c6c" stroke-width="1.8"/>
+<rect x="185" y="81" width="122" height="37" rx="3" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<rect x="266" y="85" width="41" height="28" rx="2" fill="#176c6c" stroke="#176c6c" stroke-width="1.8"/>
+<text x="185" y="151" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Pull the shuttle away</text>
+<line x1="244" y1="164" x2="86" y2="164" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="309" y="46" width="12" height="157" rx="0" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<text x="327" y="63" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Fixed thin wall</text>
+<circle cx="335" cy="100" r="15" fill="#a1b2b5" stroke="#173341" stroke-width="2"/>
+<circle cx="335" cy="100" r="5" fill="white" stroke="#173341" stroke-width="2"/>
+<line x1="336" y1="121" x2="336" y2="166" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M319 173V204H379V173" stroke="#176c6c" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="338" y1="173" x2="420" y2="164" stroke="#a45522" stroke-width="2"/>
+<circle cx="392" cy="167" r="5" fill="#173341" stroke="none" stroke-width="2"/>
+<line x1="422" y1="165" x2="478" y2="133" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="493" y="112" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Washer releases</text>
+<text x="493" y="136" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">the next latch</text>
+<text x="329" y="227" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Retained catch</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-labelledby="title desc">
+<title id="title">Wicking setup and measurement origin</title>
+<desc id="desc">Front view shows the waterline, the highest continuous wet edge, and the measured distance between them. Side view shows the dry support and the same immersion depth.</desc>
+<rect width="680" height="280" rx="8" fill="#fbfaf5"/>
+<path d="M355 35V242" stroke="#c5cecb" stroke-width="1"/>
+<g fill="#b9dadd" stroke="#24566d" stroke-width="1.8">
+  <path d="M64 187V217H306V187"/>
+  <path d="M412 187V217H612V187"/>
+</g>
+<path d="M90 49H251M447 49H578" fill="none" stroke="#53483e" stroke-width="5" stroke-linecap="round"/>
+<path d="M165 49h29v17h-29ZM490 49h22v17h-22Z" fill="#596768"/>
+<path d="M164 66H195V203H164Z M497 66h8v137h-8Z" fill="#f0e3c8" stroke="#695e4a" stroke-width="1.4"/>
+<path d="M164 137l5-3 7 3 9-2 10 2v66h-31Z M497 150h8v53h-8Z" fill="#85b9c7"/>
+<path d="M65 187h240m108 0h198" stroke="#17688b" stroke-width="2" stroke-dasharray="5 4"/>
+<g stroke="#23363d" fill="none" stroke-width="1.5">
+  <path d="M156 136h-25m25 51h-25m6-51v51m-5-44 5-7 5 7m-10 37 5 7 5-7"/>
+  <path d="M200 136h13l12-13m-31 64h24l12-10m-35 26h17m-14-16h14m-4 0v16"/>
+  <path d="M516 202h12l14 29m-42-183h32l11 12"/>
+</g>
+<g fill="#172f38" font-family="DejaVu Sans, sans-serif" font-size="15">
+  <text x="62" y="30" font-size="18" font-weight="700">Front view · Read the height</text>
+  <text x="408" y="30" font-size="18" font-weight="700">Side view · Set the strip</text>
+  <text x="232" y="122">Wet edge</text>
+  <text x="237" y="175">Waterline · 0 mm</text>
+  <text x="82" y="163" text-anchor="middle">Height</text>
+  <text x="232" y="204">5 mm dip</text>
+  <text x="547" y="65">Clip</text>
+  <text x="546" y="240">Wet end</text>
+  <text x="70" y="250">Measure from the waterline.</text>
+  <text x="408" y="267">Keep clear of the tray wall.</text>
+</g>
+</svg>

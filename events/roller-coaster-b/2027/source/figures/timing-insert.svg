@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 522" width="920" height="522" role="img" aria-labelledby="title desc">
+<title id="title">Three inserts between one pair of sockets</title>
+<desc id="desc">Three plan views show a straight control, a folded lane with smooth turns, and a tangential feed near the rim of a funnel. A separate side view shows the funnel outlet over the catch trough. Fold the wall tabs outside the rolling floor.</desc>
+<style>
+text{font-family:DejaVu Sans,sans-serif;font-size:18px;fill:#102d3d}
+.heading{font-size:22px;font-weight:bold}
+.edge{stroke:#102d3d;stroke-width:25;fill:none}
+.floor{stroke:#fff;stroke-width:19;fill:none}
+.socket{fill:#edd39f;stroke:#694311;stroke-width:2.3}
+.rule{stroke:#a4beba;stroke-width:1.5}
+.flow{stroke:#006d70;stroke-width:3;stroke-linecap:round;fill:none}
+</style>
+<rect width="920" height="522" fill="#fff"/>
+<rect x="4" y="45" width="912" height="235" fill="#eff6f5"/>
+<path class="rule" d="M307 45V280M611 45V280M4 299H916M461 317V497"/>
+<text x="12" y="30" class="heading">A  Straight control</text>
+<text x="317" y="30" class="heading">B  Folded lane</text>
+<text x="624" y="30" class="heading">C  Visible funnel</text>
+<path class="edge" d="M34 162H275 M338 162H359C394 162 390 91 430 91C480 91 457 218 506 218S534 162 560 162H579"/>
+<path class="floor" d="M34 162H275 M338 162H359C394 162 390 91 430 91C480 91 457 218 506 218S534 162 560 162H579"/>
+<g class="flow"><path d="M98 162H206M195 156L207 162L195 168M403 106Q414 89 430 91M421 84L430 91L421 97"/></g>
+<text x="20" y="121">Inlet</text><text x="284" y="121" text-anchor="end">Outlet</text>
+<path d="M34 132V144M273 132V144" stroke="#102d3d" stroke-width="2"/>
+<path d="M760 147H883V177H760Z" stroke="#102d3d" stroke-width="2" stroke-dasharray="7 4" fill="#fff"/>
+<circle cx="762" cy="162" r="80" stroke="#102d3d" stroke-width="3" fill="#d2eae5"/>
+<path d="M760 147H842V177H760" stroke="#456768" stroke-width="2" stroke-dasharray="7 5" fill="none"/>
+<circle cx="762" cy="162" r="17" fill="#fff" stroke="#102d3d" stroke-width="3"/>
+<path d="M638 162H661C695 162 652 96 714 96H748" class="edge"/>
+<path d="M638 162H661C695 162 652 96 714 96H748" class="floor"/>
+<path class="flow" d="M709 96H748C819 96 843 193 780 211C705 235 690 129 756 126Q782 126 789 144M778 141L789 144L791 133"/>
+<path class="socket" d="M22 145h26v34H22zM260 145h26v34h-26zM326 145h26v34h-26zM564 145h26v34h-26zM630 145h26v34h-26zM868 145h26v34h-26z"/>
+<text x="154" y="266" text-anchor="middle">Time the direct route.</text>
+<text x="458" y="266" text-anchor="middle">Inspect every seam.</text>
+<text x="762" y="266" text-anchor="middle">Vary the entry speed.</text>
+<text x="14" y="333" class="heading">Cut tabs in the wall flange</text>
+<path d="M17 357H405V399H17Z" stroke="#102d3d" fill="#d2eae5" stroke-width="2"/>
+<text x="211" y="385" text-anchor="middle">Wall laid flat</text>
+<path d="M17 399H405V439H350L344 399L338 439H283L277 399L271 439H216L210 399L204 439H149L143 399L137 439H82L76 399L70 439H17Z" stroke="#102d3d" stroke-width="2" fill="#edd39f" stroke-linejoin="round"/>
+<path d="M17 399H405" stroke="white" stroke-width="3" stroke-dasharray="6 7"/>
+<text x="17" y="473">Fold the tabs under the curve.</text>
+<text x="17" y="500">Keep the rolling floor in one piece.</text>
+<text x="484" y="333" class="heading">Check the drop from the side</text>
+<path d="M490 369L628 416V430M676 430V416L814 369" fill="none" stroke="#102d3d" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="652" cy="430" r="13" fill="#edd39f" stroke="#102d3d" stroke-width="2"/>
+<path d="M652 449V472M644 464L652 472L660 464" class="flow"/>
+<path d="M582 440V481L887 502" fill="none" stroke="#102d3d" stroke-width="5"/>
+<text x="697" y="445">Allow room</text>
+<text x="697" y="469">for bounce.</text>
+<text x="485" y="356">Rim</text>
+</svg>

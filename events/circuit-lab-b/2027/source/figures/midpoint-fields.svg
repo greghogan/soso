@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 252" role="img" aria-labelledby="title desc">
+  <title id="title">Electric field at the midpoint between two source charges</title>
+  <desc id="desc">Equal positive charges produce equal opposite fields and a zero total at M. Reversing the right charge makes both fields point right and doubles the field magnitude.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0l10 5-10 5z" fill="#204f53"/>
+    </marker>
+    <g id="midpoint">
+      <path d="M109 72h197" stroke="#879997" stroke-width="2" stroke-dasharray="5 5"/>
+      <circle cx="88" cy="72" r="20" fill="#fde6cc" stroke="#925025" stroke-width="2"/>
+      <circle cx="209" cy="72" r="4" fill="#293f3e"/>
+      <text x="88" y="80" text-anchor="middle" font-size="23" font-weight="bold">+</text>
+      <text x="209" y="57" text-anchor="middle">M</text>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="858" height="250" rx="12" fill="#fbfdfb" stroke="#bbc9c3"/>
+  <path d="M430 19v215" stroke="#bbc9c3"/>
+  <g fill="#172f2c" font-family="DejaVu Sans,sans-serif" font-size="17">
+    <text x="24" y="30" font-size="20" font-weight="bold">Same sign · equal magnitudes</text>
+    <use href="#midpoint"/>
+    <circle cx="330" cy="72" r="20" fill="#fde6cc" stroke="#925025" stroke-width="2"/>
+    <text x="330" y="80" text-anchor="middle" font-size="23" font-weight="bold">+</text>
+    <g stroke="#204f53" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M209 114h78"/><path d="M209 147h-78"/>
+    </g>
+    <text x="27" y="120">From left</text>
+    <text x="27" y="153">From right</text>
+    <text x="27" y="197" font-weight="bold">Combined</text>
+    <text x="203" y="197">0</text>
+    <g transform="translate(442)">
+      <text x="13" y="30" font-size="20" font-weight="bold">Opposite signs · equal magnitudes</text>
+      <use href="#midpoint"/>
+      <circle cx="330" cy="72" r="20" fill="#dce9f6" stroke="#355571" stroke-width="2"/>
+      <text x="330" y="80" text-anchor="middle" font-size="23" font-weight="bold">−</text>
+      <g stroke="#204f53" stroke-width="3" marker-end="url(#arrow)">
+        <path d="M209 114h78"/><path d="M209 147h78"/><path d="M209 191h156"/>
+      </g>
+      <text x="13" y="120">From left</text>
+      <text x="13" y="153">From right</text>
+      <text x="13" y="197" font-weight="bold">Combined</text>
+    </g>
+    <text x="24" y="233" font-size="15">Each small arrow starts at the same observation point. The rows separate the arrows for reading.</text>
+  </g>
+</svg>

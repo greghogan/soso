@@ -1,0 +1,133 @@
+{
+  "thermodynamics": {
+    "hybrid": {
+      "thermo-throat-square": 1,
+      "thermo-slope-block": 2
+    },
+    "hybrid_supplies": "Carrier, four card faces, marked metal seat and straightedge",
+    "conventional_supplies": "Mark the center on a flat stable metal plate. Practice placing the cup by eye. For positive stops, use slotted angles on prepunched metal and check the bolt heads and nuts clear the seat and table.",
+    "assembly": "Print the cold tools in PLA. Drop the 78 mm ring through the 78.6 mm opening. Set each pad face at half the largest cup diameter measured 18 mm up plus 2 mm. For four faces use centered 90 and 260 mm edges spaced 147 mm apart, with tabs outside. The slope is 54.7° above horizontal. For the metal build try prepunched angle stock, slotted braces and M3 bolts with locking nuts sized to the measured stack. Lock the panels and check tool clearance."
+  },
+  "water-quality": {
+    "hybrid": {
+      "water-ballast-tray": 1
+    },
+    "hybrid_supplies": "Straight-sided container and lid, stainless washers and fixing material",
+    "conventional_supplies": "Start with a weighted straight straw or a watertight screw-cap body. Use crossed cards to hold the plugged tube upright. Mark the scale only after the ballast is fixed.",
+    "assembly": "Measure the bare parts and both plugs. Center stainless washers in the tray, fix them and seat the tray on the floor. Test the 7 mm tube in the 7.3 mm bore. Set it flush with the inner boss, plug both ends and seal the joint. Invert the cap and seal its full rim. Use compatible waterproof adhesive under adult supervision. Allow full cure. Include the sealant when planning a trial total near 13.4 g."
+  },
+  "hydraulics": {
+    "hybrid": {
+      "hyd-end-block": 2
+    },
+    "hybrid_supplies": "Two rods, rigid end bridges, carriage, gauge and two M4 fasteners",
+    "conventional_supplies": "Bore two hardwood guides together. Fit a rounded wooden finger and use plywood cheeks to capture each actuator flange. Verify the rods stay parallel before connecting water lines.",
+    "assembly": "Through-bolt each end block to a rigid end bridge with one M4 fastener. Fit the carriage before capturing both rods. Bolt the finger to its outward face with two M3 × 30 screws, washers and locknuts. Aim for a 7 mm gap with rail centers 87 mm high. Pass a smooth 4 mm pin through the carriage and 4.5 mm lever slot. Allow free sliding between washers. Bolt each saddle and keeper to a separate swiveling actuator bracket through the two 3.4 mm bores."
+  },
+  "roller-coaster-b": {
+    "hybrid": {
+      "coaster-return": 1
+    },
+    "hybrid_supplies": "Shelf, two card straights and smooth liner as needed",
+    "conventional_supplies": "Cut a card floor between radii 32 and 54 mm. Tape separate wall tabs underneath and support the two ends and crown. Watch for a sag on the way out.",
+    "assembly": "Use PLA on one flat shelf, with seven M3 screws through the external ears and slots. Set the right shelf top 122 mm above the base. The floors at B, crown and C should read 131, 128 and 125 mm before lining. Start with the 36 mm inlet and 32 mm outlet loose. Align the 22 mm trough, eliminate any uphill lip and tighten without bowing. The mirrored left shelf top is 91 mm."
+  },
+  "electric-vehicle-c": {
+    "hybrid": {
+      "ev-bearing-body": 2
+    },
+    "hybrid_supplies": "Two bearings, two side plates and hand-cut retainers",
+    "conventional_supplies": "Drill two hardwood bearing blocks together. Mark an edge so they return to the same orientation. Compare loaded rolling resistance after a wheel change.",
+    "assembly": "Measure two nominal 6 × 17 × 6 mm bearings. Print two bodies and caps flat in PLA. Seat each bearing freely, turn the raised pilot inward and bolt each stack to a drilled side plate with four M3 screws on 26 × 18 mm centers. Aim for 0.2 mm axial play. Align the shaft centers about 40 mm above the floor for 80 mm tires. Set the pulleys coplanar, check tension by hand and refit the guard."
+  },
+  "scrambler-b": {
+    "hybrid": {
+      "scr-pivot-bush": 1
+    },
+    "hybrid_supplies": "Plate, shaft supports, pivot and fasteners",
+    "conventional_supplies": "Pivot a flat wood plate under the deck. Fit two aligned bearing blocks and lock the arm against a screw stop. Check the axle line after tightening.",
+    "assembly": "Use PETG or PLA for a first fit. Seat four M3 screws in the recessed bed face. Insert the bushing from the tower side. Put the flat web against the deck. Use an M5 through-bolt at the 285 mm deck station and a washer-backed M4 clamp 45 mm forward. Fit the 6 mm shaft and caps with locking nuts on the M3 screws. Check independent wheel rotation."
+  },
+  "boomilever": {
+    "hybrid": {
+      "boom-pad-locator": 1
+    },
+    "hybrid_supplies": "Full-size paper layout and two practice pads",
+    "conventional_supplies": "Mark a square board from the bolt centerline. Tape two scrap stops along a common depth line. Measure both pad edges from center.",
+    "assembly": "Print one PLA locator. Place two 10 × 12 mm practice pads in the 10.4 × 12.4 mm windows and register both against corresponding edges. For B center the pair at ±19 mm and a depth of 175 or 135 mm below the bolt. For C use ±56 mm and a depth of 125 or 82 mm. Transfer the positions to removable stops."
+  },
+  "elastic-launched-glider-b": {
+    "hybrid": {
+      "wing-tip-pattern": 1
+    },
+    "hybrid_supplies": "Balsa stock, drawing and two matched blocks",
+    "conventional_supplies": "Trace one card pattern twice and balance on two identical rounded blocks fixed to a board.",
+    "assembly": "Print one of each in PLA. Trace two mirrored 36 mm tips on 1.2 mm spanwise-grain balsa. Check 54 and 38 mm chords and mark the rear fifth through the slot. Remove the pattern before cutting. Join to the 202 mm center panel using the guide’s dihedral setup. Mark 18 mm behind its leading edge on both sides and center those marks on the stand."
+  },
+  "wright-stuff-c": {
+    "hybrid": {
+      "wing-rib-template": 1
+    },
+    "hybrid_supplies": "Rib stock and full-size post placement drawing",
+    "conventional_supplies": "Plot the rib with a ruler and flexible strip. Hold the posts against a square on a full-size side drawing.",
+    "assembly": "Print one PLA template and one comb. Mark the 100 mm chord, aligning the crest notch 40 mm from the leading edge. Trace the curved edge for each rib, allowing for the stock thickness. Check one pair before making the set. With posts dry-fitted at 109 and 189 mm from the nose, offer the comb from the side. Allow 0.2–0.4 mm total slot play. Remove before bonding."
+  },
+  "ping-pong-parachute": {
+    "hybrid": {
+      "chute-card-former": 1
+    },
+    "hybrid_supplies": "Card, suspension line and layout marks",
+    "conventional_supplies": "Score a card blank along ruler marks. Measure each working line on a board with two pencil lines.",
+    "assembly": "Print one PLA former and two combs. Center the block between the long sides of 62 × 64 mm card. Align the notches with the open end. Fold 8 mm sides and an aft stop. Remove the block. Clamp combs facing each other on a board with front edges 280 mm apart within 1 mm. Mark the eight working lengths at those faces. Leave tails for tape."
+  },
+  "hovercraft": {
+    "hybrid": {
+      "hover-roll-tray": 1
+    },
+    "hybrid_supplies": "Sample roll and retaining strap for one fit check",
+    "conventional_supplies": "Bond light card rails to a bare practice deck. Add a removable strap anchored to the deck.",
+    "assembly": "Print two PLA trays and two bars. Check 28 × 96 mm pockets and 24 mm headroom. With adult help, measure the four pilot holes and finish each for an M3 × 0.5 hand tap. Cut at least 8 mm of usable thread. Check four M3 × 10 mm screws with heads wider than 5 mm. Each passes through a 3.2 mm keeper into a boss. Bond tray bases to the deck at opposite 75 mm offsets, 114 and 222 mm from the nose, long axes fore and aft."
+  },
+  "mission-possible-c": {
+    "hybrid": {
+      "mission-stop-plate": 1,
+      "mission-pivot-bush": 1
+    },
+    "hybrid_supplies": "One panel, wood arm, pivot hardware and shims for one trial module",
+    "conventional_supplies": "Lay out the pivot and contact stations on three wood strips. Use shoulder screws on a vertical board and provide travel stops.",
+    "assembly": "For each module fix a plate to a 6 mm panel with stops above the pivot. Fit a lever over its center, insert the bush stem first and secure through the panel with an M3 × 22 mm bolt, washer and locknut. Allow 0.3–0.7 mm axial play. Stack pivot centers 60 mm apart vertically with horizontal offsets 0, −105 and −100 mm. Point the long ends right. Mark effort and load distances from each pivot. Use +65 to −35, +70 to +30 and +25 to +65 mm respectively. Fit lightweight rounded contact pads between aligned stations."
+  },
+  "engineering-cad-c": {
+    "hybrid": {
+      "station-pin": 1,
+      "station-pad": 1
+    },
+    "hybrid_supplies": "Hand-made base and test dowel",
+    "conventional_supplies": "Use one drilled board, a layered pad and a capped dowel.",
+    "assembly": "Set the 48 × 40 mm base flat. Align the pad over its bore. Lower the pin shoulder into the seat without force. Measure from the same reference face throughout."
+  },
+  "junkyard-challenge-c": {
+    "hybrid": {
+      "sort-tray": 2
+    },
+    "hybrid_supplies": "Practice board, hand-cut deck and rail",
+    "conventional_supplies": "Fold two trays and set the card deck on equal scrap blocks.",
+    "assembly": "On a 200 × 80 mm practice board fix the saddle centers at 4, 77 and 150 mm from the inlet. Set the 154 mm window coupon across them. Place the two 72 mm bins side by side under the openings with the 42 mm sides along the travel direction. Slide the bins out sideways. Raise the whole board slightly to test feed."
+  },
+  "protein-modeling-c": {
+    "hybrid": {
+      "bench-card-foot": 2
+    },
+    "hybrid_supplies": "Two handwritten cards",
+    "conventional_supplies": "Mark two sight lines with folded card.",
+    "assembly": "Set each V upward. Slide the 0.9 mm insert into a 1.2 mm slot, nominally 7 mm deep. Mark two viewing positions on paper. Keep all supports separate from the classroom model."
+  },
+  "protein-builders-b": {
+    "hybrid": {
+      "bench-card-foot": 2
+    },
+    "hybrid_supplies": "Two handwritten cards and model ties",
+    "conventional_supplies": "Mark two sight lines with folded card.",
+    "assembly": "Set each V upward. Slide the 0.9 mm insert into a 1.2 mm slot, nominally 7 mm deep. Mark two viewing positions on paper. Keep all supports separate from the classroom model. Verify the ruler zero before comparing the first and last marks."
+  }
+}

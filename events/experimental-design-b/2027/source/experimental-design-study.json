@@ -1,0 +1,746 @@
+[
+  {
+    "id": "ed-brief",
+    "chapter": "Plan and run a fair test",
+    "title": "The 20-minute handoff",
+    "deck": "Practice the change of focus, not a hard stop for measurements.",
+    "panels": [
+      [
+        "What the tournament supplies",
+        "Up to three students work on a supervisor-assigned question with supplied materials, entirely on site. There are approximately 50 minutes. The first 20 minutes emphasize design and data collection using Part I; Part II arrives after 20 minutes. You may continue collecting data or updating Part I while completing Part II. The organizers supply the current single-sided report; do not bring these practice sheets in as a reference."
+      ],
+      [
+        "Returning from 2026",
+        "The report remains single-sided so teammates can separate pages, as in 2026. The 2027 rules and checklist remove the two-material minimum and its score penalty. The cover of the posted student report still carries the old penalty line. Use the current rules and checklist for scoring, and the report for recording your work."
+      ],
+      [
+        "Bring and use correctly",
+        "Bring writing utensils and Category C splash goggles: indirect vents or no vents, with a Z87 or Z87+ marking. A D3 marking is optional. Ordinary glasses and direct-vent shop goggles do not qualify. One team timepiece, one ruler or other linear measuring device, and one Class II calculator are allowed; use each only for its intended purpose, not as a test material."
+      ],
+      [
+        "Worked example: three jobs, one result",
+        "In minutes 0–4, everyone reads the prompt; a lead phrases the question, a tester checks materials and safety, and a recorder drafts the units and table. In minutes 4–8, the tester pilots while the lead writes reproducible steps and the recorder notes what changed. In minutes 8–20, one person runs the trials, another reads measurements, and a third repeats values aloud and logs them. At minute 20, read back the levels tested, response units, planned summary and any unusual trial. Split the single-sided pages: one person graphs and calculates, another writes the claim and cites evidence, and a third checks the tables or finishes trials. If a late trial changes the summary, tell both writers. Reserve cleanup time. This is a suggested rhythm, not an official script."
+      ],
+      [
+        "If there are two of you",
+        "One runs the setup while the other measures and writes, switching roles only if the switch does not change the procedure. After the handoff, divide graph/statistics and analysis, then cross-check the numbers. Never fill in data that were not collected."
+      ]
+    ],
+    "question": "At minute 20 you have two usable levels and the third level still lacks trials. What should the team do?",
+    "answer": "Begin Part II when it arrives; keep collecting the missing trials if the setup still works and time permits. Mark incomplete data honestly. One teammate can organize the graph while the others finish measurements. The handoff is not a command to stop observing.",
+    "sources": [
+      "E01",
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E10",
+      "E-2026"
+    ]
+  },
+  {
+    "id": "ed-question",
+    "chapter": "Plan and run a fair test",
+    "title": "Turn a prompt into a measurable question",
+    "deck": "An open question anchors the variables and prevents off-topic drift.",
+    "panels": [
+      [
+        "From topic to relationship",
+        "Write a question that asks how one deliberate change affects one measurable response. Name the material/system, the levels you can run, and the observation you can actually measure with supplied materials. A yes/no question loses useful detail. Do not silently replace the assigned topic with a more convenient one."
+      ],
+      [
+        "Worked example: paper bridges",
+        "Suppose the practice task is about the load on a flat paper bridge. Ask how the number of identical coins (2, 4, or 6) in a lightweight cup affects the steady downward displacement, in millimeters, of the bridge midpoint. Use a low, stable setup. Measure relative to the cup-only baseline on each fresh strip. This is a practice prompt; no kit or task is guaranteed."
+      ],
+      [
+        "Make a prediction with a because",
+        "Predict the direction before seeing data: more identical coins will tend to increase sag before the bridge buckles, because a larger downward load bends an otherwise similar strip more. Record exceptions rather than changing the hypothesis after the fact."
+      ]
+    ],
+    "question": "Why is “Which bridge is best?” a weak question if the assignment is about load and bending?",
+    "answer": "“Best” names no measurement and could lead you to change bridge materials instead of load. State the assigned relationship, the load levels and the response definition, such as midpoint displacement in millimeters.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "ed-variables",
+    "chapter": "Plan and run a fair test",
+    "title": "Decide what changes and what stays fixed",
+    "deck": "A variable name is not yet an operating instruction.",
+    "panels": [
+      [
+        "Operational definitions",
+        "The independent variable is set deliberately: count out 2, 4, or 6 coins of the same denomination. The dependent variable is the reading: subtract the midpoint height at the fixed reading time from that strip’s cup-only midpoint height. Read a vertical ruler to the nearest marked millimeter using the same viewing position. Use the same delay, such as a count of five after hands release, if the timing is kept consistent."
+      ],
+      [
+        "Controls that matter",
+        "Use the same paper type, strip dimensions, support spacing, cup, midpoint placement, and reading method. These are conditions to hold fixed, not extra quantities to vary. If a variable is not controlled, report it as a limitation rather than calling it constant on paper."
+      ],
+      [
+        "Fresh samples and fair order",
+        "Cut extra identical strips so each run starts with an unbent strip. One bridge loaded repeatedly can retain a crease; then a late load may look different because of damage. Interleave the loads in repeated blocks, changing the sequence across blocks, so paper variation or gradual setup drift does not always favor the same level."
+      ]
+    ],
+    "question": "A team places six coins at the edge but places two coins at the center. Why can’t their results isolate the effect of load?",
+    "answer": "Count and position change together. Off-center loading changes how the strip and supports carry the force, so those trials cannot tell which change caused the result. Keep the loading point fixed, or redesign a separate experiment about position.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "figure": {
+      "file": "assets/diagrams/ed-setup.svg",
+      "caption": "Side and top views show the same setup; a fixed span and centered load matter to both reproducibility and interpretation.",
+      "alt": "Two labeled views of a paper strip supported on two blocks with a cup at the center and a ruler near the strip.",
+      "print_width_pt": 390,
+      "width_pt": 390,
+      "height_pt": 143,
+      "after_panel": 0
+    }
+  },
+  {
+    "id": "ed-procedure",
+    "chapter": "Plan and run a fair test",
+    "title": "Make the setup reproducible",
+    "deck": "List the materials you used, the steps in order, and the points where a partner might guess wrong.",
+    "panels": [
+      [
+        "Inventory and diagram",
+        "For this practice run: 13 strips (each 15 cm × 4 cm, from the same sheet type), two stable blocks, one light cup, six coins of the same denomination, marking tape, one ruler and one timepiece. List what you actually use. Label a side view for height readings and a top view for the cup and centerline."
+      ],
+      [
+        "Worked example: trial sequence",
+        [
+          "Mark the 10 cm gap and midpoint of the supports. Center a fresh strip and the empty cup. At eye level record the center height from the fixed ruler to the nearest millimeter.",
+          "Place the assigned coins in the cup without pressing down. Start timing after the last coin is in; use the timepiece only to measure the five-second wait. Read the loaded height at the same point and precision.",
+          "Record both heights and calculate empty-cup height minus loaded height. If the bridge slips or fails, stop safely and note the trial without inventing a value.",
+          "Unload and check block positions. Run each level four times on fresh strips, varying the order in each three-run block."
+        ]
+      ],
+      [
+        "Pilot before committing",
+        "Use a spare strip to see whether the lightest load produces a readable change and the largest load remains in a safe, measurable range. If the pilot changes the procedure, do not mix pilot results with the final trial set. Keep the setup low and hold nothing underneath a loaded bridge."
+      ]
+    ],
+    "question": "What is more useful than “measure carefully” in a report?",
+    "answer": "Spell out the reading point, baseline, direction, tool, resolution, viewing position and timing. A teammate who did not run the setup should be able to reproduce the measurement.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  },
+  {
+    "id": "ed-replication",
+    "chapter": "Plan and run a fair test",
+    "title": "Repeat the right thing",
+    "print_page_start": true,
+    "deck": "Two-minute planning decision: nine timed drops, two ways to spend them.",
+    "panels": [
+      [
+        "What are you trying to predict?",
+        "You want to compare drop times for three designs: short, medium, and long blades. You have time for nine drops. Blade length is set when you build the helicopter, so the helicopter is the experimental unit."
+      ],
+      [
+        "Plan A: repeat the drop",
+        "Make one helicopter per blade length and release each three times."
+      ],
+      [
+        "Plan B: repeat the build",
+        "Make three helicopters per blade length and release each once."
+      ]
+    ],
+    "question": "Which plan gives better evidence about a newly built copy? What can the other plan tell you? If three teammates build the helicopters, how would you keep builder differences from favoring a particular blade length?",
+    "answer": "Choose B for a new copy: three separately made helicopters per length expose differences from cuts and folds. A measures variation across releases of the same three helicopters; it cannot tell you how much copies of one design differ. In B, have each teammate make one of each length. Use the same paper, template except for blade length, release height, and timing cues. Mix the drop order and record blade length, copy ID, and time. With more time, make several drops per copy and compare copy means by length; keep the individual readings. If you can build only one per length, limit the conclusion to those particular helicopters.",
+    "sources": [
+      "E-NIST-UNIT",
+      "E-JPL-PAPER"
+    ]
+  },
+  {
+    "id": "ed-observations",
+    "chapter": "Record and display the evidence",
+    "title": "Keep observations beside the numbers",
+    "deck": "A procedural note explains a number without quietly changing it.",
+    "panels": [
+      [
+        "Before, during and after",
+        "Record setup observations, relevant actions during testing, and what the outcome looked like. “The strip rested flat,” “the cup moved toward the edge,” and “the strip kept a crease after unloading” describe observations. “The load was too heavy” is an interpretation to test, not a substitute for those notes."
+      ],
+      [
+        "Raw data are the audit trail",
+        "Record units and a reading for each completed trial; label invalid or missing trials rather than replacing them with zero. For a derived response, preserve the raw baseline and loaded readings in your own record and show a sample subtraction with units. If you repeat a compromised trial, keep the original note and label the replacement."
+      ]
+    ],
+    "question": "Your partner says the reading was “probably 5 mm” after the ruler fell. What goes in the data record?",
+    "answer": "Mark that observation missing or invalid and record the cause. If possible, repeat under the fixed procedure. Zero and “5 mm” would both pretend you have a numeric result you did not measure.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  },
+  {
+    "id": "ed-tables",
+    "chapter": "Record and display the evidence",
+    "title": "Separate trial data from graph data",
+    "deck": "A future reader should recover the source of every plotted value.",
+    "panels": [
+      [
+        "Raw readings from four practice runs",
+        "These numbers are invented. At four coins, runs 1–4 had these empty-cup → loaded height pairs: 46 → 40 mm, 46 → 39 mm, 45 → 38 mm and 47 → 39 mm. Run 2 sag is 46 mm minus 39 mm, or 7 mm. The table shows the four calculated sags, and the raw heights remain in the trial record."
+      ],
+      [
+        "What to condense",
+        "Keep individual trials in the raw table, then make a separate table containing only quantities you actually graph. If graphing mean displacement against coin count, the condensed data are (2, 3 mm), (4, 7 mm), and (6, 11 mm). Show one sample calculation for each derived quantity and one for each statistic you report."
+      ],
+      [
+        "When a count differs",
+        "If one level has fewer valid runs, display its sample size separately from the graph-only table and explain why. Never compare raw sums across different numbers of trials as if they were means."
+      ]
+    ],
+    "question": "The graph shows only level means. Where should a coach look for an unusually large trial, and how should the mean be traceable?",
+    "answer": "Look in the raw trial rows and attached notes. The condensed table should report the mean actually plotted, and your stated sample calculation and grouping should let the coach trace it back to that level’s trials.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "table": {
+      "headers": [
+        "Load (coins)",
+        "Run 1 sag (mm)",
+        "Run 2 sag (mm)",
+        "Run 3 sag (mm)",
+        "Run 4 sag (mm)"
+      ],
+      "rows": [
+        [
+          "2",
+          "2",
+          "3",
+          "3",
+          "4"
+        ],
+        [
+          "4",
+          "6",
+          "7",
+          "7",
+          "8"
+        ],
+        [
+          "6",
+          "10",
+          "11",
+          "11",
+          "12"
+        ]
+      ],
+      "compact": true
+    }
+  },
+  {
+    "id": "ed-graph",
+    "chapter": "Record and display the evidence",
+    "title": "Choose a graph that fits the change",
+    "deck": "A title, numerical scale and units protect the interpretation.",
+    "panels": [
+      [
+        "Match the independent variable",
+        "Put the deliberately varied quantity on the horizontal axis and the measured response on the vertical axis. Numeric load levels belong at distances consistent with their values. A dot plot at each load can expose repeats; a plot of level means can emphasize the trend. If the levels are material categories, separate category positions are better than a line implying an order or interpolation."
+      ],
+      [
+        "Worked example: plotted means",
+        "Label the graph “Paper bridge sag versus coin load,” put coin count horizontally and mean sag (mm) vertically, and mark the three means. The rise across the tested levels is visible; it does not prove the same relationship continues to a much higher load. Do not assign arbitrary equal spaces to unequally spaced numeric levels."
+      ]
+    ],
+    "question": "A team tests 2, 4 and 8 coins but puts the marks at equally spaced positions labeled 2, 4 and 8. What can the graph exaggerate?",
+    "answer": "A slope interpretation becomes misleading because the move from 4 to 8 coins is twice the load change from 2 to 4. Use a true numeric scale so that equal distances represent equal changes.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "figure": {
+      "file": "assets/diagrams/ed-graph.svg",
+      "caption": "Three plotted means support an increase over these tested levels. Connecting them would not establish the response at untested loads.",
+      "alt": "Scatter-style plot of mean sag: 3 mm at 2 coins, 7 mm at 4 coins, and 11 mm at 6 coins.",
+      "print_width_pt": 390,
+      "width_pt": 390,
+      "height_pt": 143,
+      "after_panel": 0
+    }
+  },
+  {
+    "id": "ed-center",
+    "chapter": "Analyze without overstating",
+    "title": "Show a typical result for each level",
+    "deck": "Use statistics of one group, not a mixture of treatments.",
+    "panels": [
+      [
+        "Three descriptions of center",
+        "For four-coin practice data 6, 7, 7, and 8 mm, the mean is 7 mm: sum 28 mm and divide by 4. The median is the average of the two middle sorted values, 7 and 7 mm. The mode is 7 mm because it occurs most often. A mode can be tied or not informative; do not invent one. With an odd count, the median is the single middle observation. The report supplies three central-tendency fields. If no observation repeats, record that there is no mode and show why."
+      ],
+      [
+        "When mean and median disagree",
+        "A later practice run with 6, 7, 7, and 17 mm has mean 9.25 mm but median 7 mm. The high result pulls the mean. An unusual result requires checking the original notes and conditions; it is not automatically an error or a license to discard it. Show which values you used."
+      ]
+    ],
+    "question": "A teammate averages the 2-, 4-, and 6-coin level means before comparing them. What is lost?",
+    "answer": "The average across different loads hides the response to the independent variable. Summarize each load from its own trials, then compare the summaries and the spread. The overall average does not answer how sag changes with load.",
+    "sources": [
+      "E02",
+      "E03",
+      "E07"
+    ]
+  },
+  {
+    "id": "ed-variation",
+    "chapter": "Analyze without overstating",
+    "title": "Show how much trials disagree",
+    "deck": "A mean without spread can hide repeatability or overlapping outcomes.",
+    "panels": [
+      [
+        "Two useful summaries",
+        "For 6, 7, 7, and 8 mm, range is 8 minus 6 = 2 mm. Mean absolute deviation from the mean is (1 + 0 + 0 + 1) mm divided by 4 = 0.5 mm. Both describe spread in the response units. Show one worked calculation for each statistic from one level, then apply the method consistently. The current report provides two variation entries at all levels and two additional entries at State/National."
+      ],
+      [
+        "State/National extension: two additional examples",
+        "The posted form marks two additional variation statistics for State/National. Useful practice choices are interquartile range (IQR) and sample standard deviation, not extra copies of the range. With the median-of-halves convention, Q1 = 6.5 mm and Q3 = 7.5 mm, so IQR = 1.0 mm. State the quartile convention because calculators can differ with small datasets."
+      ],
+      [
+        "Worked example: sample standard deviation",
+        "Subtract the mean from each response, square the differences, sum, divide by n minus 1, and take the square root. Here the sum is 2 square millimeters; divide by 3 and take the square root to get about 0.82 mm. A larger spread is not necessarily a larger mean. Standard deviation is undefined for a single observation in this sample convention."
+      ]
+    ],
+    "question": "Which looks more repeatable: 5, 10, 15 mm or 9, 10, 11 mm? What do their means tell you?",
+    "answer": "Both means are 10 mm, but the first range is 10 mm and the second only 2 mm. The second is more tightly clustered in this small sample. Neither result alone shows accuracy relative to an independently known value.",
+    "sources": [
+      "E02",
+      "E03",
+      "E08",
+      "E09"
+    ]
+  },
+  {
+    "id": "ed-errors",
+    "chapter": "Analyze without overstating",
+    "title": "Name the error and predict its effect",
+    "deck": "“Human error” does not explain why your results differ.",
+    "panels": [
+      [
+        "Use specific mechanisms",
+        "Random variation might come from small changes in reading position: apparent height can vary in either direction between trials. A systematic problem might be a tilted setup that puts every loaded reading below the true height, if it does not similarly affect the baseline; then reported displacement would tend to be too large. A procedural problem might be letting the cup shift only in the high-load group, making that group systematically different beyond the added load."
+      ],
+      [
+        "Trace the consequence",
+        "Describe the observation, the affected reading and expected direction or type of effect. If you cannot infer the direction, say why and what check would establish it. An offset that is identical in both baseline and loaded readings cancels in the subtraction, so “the ruler was wrong” is not enough. Two specific mechanisms with distinguishable consequences are more useful than the same problem twice."
+      ]
+    ],
+    "question": "At every load, the same ruler zero offset affects both the baseline and loaded reading equally. Must reported sag be too large?",
+    "answer": "No. Subtracting the two readings removes a common additive offset. A change in ruler placement between readings, a scale error, or a tilt that differs under load would not necessarily cancel.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  },
+  {
+    "id": "ed-cer",
+    "chapter": "Analyze without overstating",
+    "title": "Build three different evidence statements",
+    "deck": "Trend, unusual points and variation answer different questions.",
+    "panels": [
+      [
+        "Worked example: trend CER",
+        "Claim: sag increased over the tested load levels. Evidence: mean sag rose from 3 mm at two coins to 7 mm at four and 11 mm at six. Reasoning: the added identical coins increased downward load while the spans and strips were matched, consistent with more bending over this range. The mechanism links the numbers to the question; simply repeating the claim is not reasoning."
+      ],
+      [
+        "Look for a standout result",
+        "In the four-coin group 6, 7, 7, 17 mm, 17 mm stands apart from the 6–7 mm cluster. An observation such as a visible support slip would make a procedural explanation plausible; without such evidence, state uncertainty and seek a repeat. If data do not show a clear outlier, say so and cite the pattern instead of inventing one."
+      ],
+      [
+        "Worked example: why a flag can change",
+        "Try this optional 1.5 × IQR check on a separate group of five sag readings: 6, 7, 8, 9, 14 mm. Mark 14 mm on a dot plot and compare it with the cluster. Include the median, 8, in both halves: Q1 = 7, Q3 = 9 and IQR = 2 mm. The fences lie 3 mm beyond the quartiles, at 4 and 12 mm. The 14 mm run is flagged. Exclude the median instead: Q1 = 6.5, Q3 = 11.5, IQR = 5 mm, and the fences are −1 and 19 mm. Now no run is flagged. Name your method and use it consistently within each load group. Keep all five readings. Investigate the 14 mm run without claiming it was an error."
+      ],
+      [
+        "State/National extension: argue about spread",
+        "In the original dataset, each group spans 2 mm. This supports a claim of similar observed range in these trials, not equal variability in every future run. If a group spreads out more, compare the same statistic with units and discuss why the measurement or setup might vary at that load."
+      ]
+    ],
+    "question": "A report’s evidence says only “a big increase” and its reasoning says “the graph showed this.” How would you repair it?",
+    "answer": "Give the measured summaries with units and level labels as evidence. Then connect the deliberate load change to bending and explain why controlled setup makes the comparison meaningful, while limiting the claim to the tested ranges and samples.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  },
+  {
+    "id": "ed-conclude",
+    "chapter": "Analyze without overstating",
+    "title": "Finish the argument; do not just restate the graph",
+    "deck": "A useful conclusion connects the prediction, evidence, and next decision.",
+    "panels": [
+      [
+        "Return to the original hypothesis",
+        "Restate the actual pre-data prediction. Say whether the results support or fail to support it under the tested conditions. For example, the 3, 7, and 11 mm means support increased sag from 2 to 6 coins for the tested strip geometry. Do not declare the hypothesis proven or rewrite it to make it fit."
+      ],
+      [
+        "Three different ways to go further",
+        "An improvement changes this method to reduce an identified error, such as marking a fixed ruler viewing point. A practical application uses the finding in a plausible setting, such as choosing a sturdier bridge design where sag matters. A follow-up experiment asks a new question, such as how span affects sag at a fixed load. State why an improvement would help; State/National teams should also practice the follow-up."
+      ]
+    ],
+    "question": "Is “do more trials” always the right improvement if the cup is consistently off center?",
+    "answer": "Extra trials may estimate repeatability but would repeat the biased geometry. First mark and verify the loading position, then do enough trials to characterize remaining variation.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  },
+  {
+    "id": "ed-practice-plan",
+    "chapter": "Rehearse and critique",
+    "title": "Practice a fresh Part I: a rolling object and a ramp",
+    "deck": "Use only a tabletop or floor-level setup with a protected clear landing path.",
+    "panels": [
+      [
+        "Practice prompt",
+        "Design a test of how ramp rise affects the horizontal distance a small rolling object travels from the end of the ramp until it stops. Example kit: cardboard ramp, books or blocks, small rolling object, masking tape, and ruler. No need for speed, large heights or launching off a table. Secure the ramp low to the floor; make sure the object rolls away from people. Change the kit or stop if the setup is unstable."
+      ],
+      [
+        "Before you look at a worked solution",
+        "Plan three distinguishable rises the kit can support, the same release location relative to the ramp, a consistent release without a push, a marked reference line at the ramp exit, and a stopping-point definition. Write the question and hypothesis, draw two useful views, and plan repeated trials, recording all units. If you actually run it, use real readings."
+      ],
+      [
+        "What to watch for",
+        "Changing rise with the same ramp changes its angle; do not claim to vary height independently of angle in that setup. The measured distance is from the ramp exit, not total path along the incline. Changing the floor surface changes friction and would confound the comparison."
+      ]
+    ],
+    "question": "How would you revise a procedure that says “push the object gently and measure where it goes”?",
+    "answer": "Release from rest behind the same mark without pushing, define the endpoint precisely and specify ruler placement, units and precision. Use several independent releases at each rise, keep the surface and object fixed, and repeat a compromised trial transparently.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "worksheet": {
+      "kind": "worksheet",
+      "id": "ed-design-draft",
+      "title": "Practice planner: design and first checks",
+      "purpose": "Use this original sheet at practice, not at the tournament. Draw the setup on a separate blank page if you need more room.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Plan the test",
+          "fields": [
+            {
+              "label": "Open measurement question and predicted direction with a mechanism",
+              "lines": 2
+            },
+            {
+              "label": "Independent variable, levels and how to set them",
+              "lines": 2
+            },
+            {
+              "label": "Response, baseline/endpoint, instrument, units and reading method",
+              "lines": 2
+            },
+            {
+              "label": "Three fixed conditions that matter and how you will hold each one",
+              "lines": 3
+            },
+            {
+              "label": "Counted materials, safe setup, repetitions and trial order",
+              "lines": 2
+            },
+            {
+              "label": "What will you measure in a pilot? What would make you restart?",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 2
+    }
+  },
+  {
+    "id": "ed-practice-critique",
+    "chapter": "Rehearse and critique",
+    "title": "Practice Part II: evaluate the ramp report",
+    "deck": "Use these invented results only as a reasoning exercise.",
+    "panels": [
+      [
+        "Practice results",
+        "A teammate supplies three run distances for each rise: 3 cm → 29, 31, 30 cm; 6 cm → 48, 49, 50 cm; 9 cm → 58, 60, 92 cm. They note that somebody nudged the object at the start of the 92 cm run. Work out the means, median and range by level before reading the feedback."
+      ],
+      [
+        "Critique the report",
+        "The draft says “every tall ramp sends all objects farther, because our largest number is 92.” Identify what the data show without claiming a universal rule. State what the unusual reading suggests and whether it should be labeled/repeated rather than silently dropped. State an improvement, then propose one new test distinct from it."
+      ],
+      [
+        "Coach check, not official scoring",
+        "Check whether the outcome answers the assigned question, the raw numbers and units are traceable, the graph is scaled, and each claim cites explicit evidence with a mechanism or reason. For official points, level-specific requirements and tie-breaking, use the current Division B checklist linked in Sources."
+      ]
+    ],
+    "question": "What is the 9 cm group’s mean and median, and why might both be worth reporting?",
+    "answer": "The mean is (58 + 60 + 92) / 3 = 70 cm; the median is 60 cm and the range is 34 cm. The recorded nudge is a procedural reason the 92 cm result may not be comparable. Preserve it in the raw record, explain the consequence, and repeat with a no-push release. If you summarize valid runs separately, label the decision and sample size. For context, the 3 cm group means 30 cm and the 6 cm group 49 cm; 58 and 60 cm are both higher than those groups’ recorded values, but the experiment does not establish a universal rule.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "worksheet": {
+      "kind": "worksheet",
+      "id": "ed-evidence-draft",
+      "title": "Practice evidence organizer",
+      "purpose": "Use real measurements for a physical rehearsal; label supplied desk-practice data as hypothetical. Before starting, copy or print a second sheet for up to 12 trials. Keep trial IDs unique across sheets and summarize the whole set once.",
+      "sections": [
+        {
+          "kind": "table",
+          "title": "One line for each measured trial",
+          "columns": [
+            "Level and units",
+            "Trial ID",
+            "Raw reading(s) with units",
+            "Procedure/observation notes"
+          ],
+          "widths": [
+            0.2,
+            0.14,
+            0.26,
+            0.4
+          ],
+          "rows": 6,
+          "row_height_pt": 34
+        },
+        {
+          "kind": "fields",
+          "title": "Decide what the evidence means",
+          "fields": [
+            {
+              "label": "Which result will you graph, and how is it calculated?",
+              "lines": 2
+            },
+            {
+              "label": "Trend claim, numerical evidence with units, and reason",
+              "lines": 3
+            },
+            {
+              "label": "Standout observation or spread, and explanation/next check",
+              "lines": 3
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 2
+    },
+    "model": {
+      "path": "interactives/practice.html#analysis-heading",
+      "label": "Compare the full ramp group with its no-nudge subset in the offline lab."
+    }
+  },
+  {
+    "id": "ed-review",
+    "chapter": "Rehearse and critique",
+    "title": "Run a pre-submit quality check",
+    "deck": "Protect the integrity of the report as time runs down.",
+    "panels": [
+      [
+        "Read across the report",
+        "Does the same variable relationship appear in the question, graph and conclusion? Have someone who did not draw the graph trace one plotted value to its summary and raw table row, then check that the written claim cites the same number and unit. Name two distinct errors and their effects. Do not discard an unexplained result."
+      ],
+      [
+        "Finish safely and honestly",
+        "Return both report parts and all materials; clean as directed. Missing, illegible or inappropriate responses earn zero for the item. An unsafe participant is removed and disqualified. Score multipliers: 0.95 for missed cleanup; up to 0.75 for off-topic work, at supervisor discretion; 0.25 for no on-site data or fabricated data."
+      ],
+      [
+        "Official tiebreak order",
+        "Analysis of claim, evidence and reasoning; then procedure and diagrams, variables, data table, and graph. For example, two Regional teams earn 90 points each. A gets 12 on the graph and 8 on claim/evidence/reasoning (section K); B gets 9 and 11. All other sections match. B wins the tie because K is compared first. The current checklist totals 106 points at Regional and 118 at State/National before any multipliers."
+      ]
+    ],
+    "question": "The last trial failed just before time. What can you still submit?",
+    "answer": "Submit the valid measurements, clearly flag the failed trial and state why it is missing. Explain how that restricts comparison before proposing a better next run. Return the materials and both report parts as instructed.",
+    "sources": [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  },
+  {
+    "id": "ed-wick-design",
+    "chapter": "Timed transfer practice",
+    "title": "How far can water travel up a strip in 30 seconds?",
+    "deck": "Part I · Plan a measurement and set its readable range.",
+    "panels": [
+      [
+        "Assigned relationship and available kit",
+        "Compare how water-contact time affects how far the wet edge rises in one kind of paper. An example kit has a shallow tray of room-temperature water, ten matching 60 mm × 15 mm paper strips, two blocks, a clip and tape. Use the ruler and timer only to measure. Start with a low, stable setup and fix the paper so it hangs vertically and does not touch the tray wall."
+      ],
+      [
+        "Write the plan before collecting trials",
+        "Decide how you will start and stop timing at 5, 15 and 30 seconds. Mark a line 5 mm from the end and dip to that line each time. Measure upward from the line to the highest continuous wet edge at the target time, with the paper still in position. Use a fresh strip for each independent trial. Interleave the three times, record strip ID and time, and keep water depth, paper type, orientation and measurement procedure consistent."
+      ],
+      [
+        "Worked example · a readback at the handoff",
+        "Predict a greater rise after longer contact over the tested interval because adhesion to the fibers and cohesion within the water help it travel through connected pores. An uneven front can make the exact edge hard to place. Agree on the continuous front and demonstrate a read at eye level. Pilot the longest time to check that the strip and ruler can capture the entire front. Record any limit as well as the trial value. For a real rehearsal collect your own measurements."
+      ]
+    ],
+    "figure": {
+      "file": "assets/diagrams/ed-wick-setup.svg",
+      "width_pt": 444,
+      "print_width_pt": 444,
+      "height_pt": 190,
+      "after_panel": 1,
+      "caption": "The front view places the zero at the waterline mark. The side view checks the fixed dip and the contact with the water. The measured height is the gap above the waterline.",
+      "alt": "An upright paper strip is clipped over a tray. A double arrow shows the distance from the marked waterline to the top of the continuous wet front. The side view shows the five-millimeter dip."
+    },
+    "question": "At the handoff, a teammate proposes using one strip to obtain the 5-, 15- and 30-second readings twice each. Can those six readings represent six independent trials? What design would let you compare new strips?",
+    "answer": "Readings repeated on one strip share its fiber structure and wetting history. Multiple readings describe that strip’s trajectory or measurement agreement. Assign several fresh strips to each duration, get one planned endpoint per strip, interleave the durations, and preserve each strip ID. If you instead test multiple time points on each of several strips, compare within-strip changes without claiming that the readings from a single strip are independent.",
+    "sources": [
+      "E01",
+      "E03",
+      "E-NIST-UNIT",
+      "E-USGS-WICK"
+    ],
+    "print_page_start": true,
+    "model": {
+      "path": "interactives/practice.html#wick-heading",
+      "label": "Use the offline timer to release the Part II practice records at the handoff."
+    }
+  },
+  {
+    "id": "ed-wick-analysis",
+    "chapter": "Timed transfer practice",
+    "title": "What can you report when the wet edge passes the scale?",
+    "deck": "Part II · Graph measured summaries and keep the bounded trial visible in the record.",
+    "panels": [
+      [
+        "Training records for the handoff",
+        "These invented readings are for an analysis rehearsal. During strip C3’s 30-second trial, a support hid the ruler marks above 24 mm. The wet edge was visible above that mark, but its exact height was unreadable. The recorder wrote “above 24 mm.” Keep that lower bound and the note in the raw table. It records an exceedance without supplying an exact value."
+      ],
+      [
+        "Questions",
+        [
+          "Summarize the exact readings by duration and report the number of readings in each group. Make a condensed table for a graph with actual spacing of the times. What would go wrong if you used 24 mm as the third exact reading?",
+          "Give separate claims for the trend and the unusual recording condition. For State/National, compare variation with the differing sample sizes in mind. Name two measurement errors and explain how each changes the results.",
+          "Return to the original directional prediction. Give one change to improve the measurement, one practical use for the result, and a separate follow-up if practicing State/National."
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "The exact group means are 10, 17 and 25 mm with three, three and two readings. The medians are 10, 17 and 25 mm. No value repeats within any group. The exact ranges are 2, 4 and 2 mm. Plot the three means at 5, 15 and 30 s and state that the last mean uses two exact readings. Keep C3 as above 24 mm in the raw table. Treating 24 mm as exact would turn a lower bound into an invented reading.",
+          "The exact means rise across tested durations, which supports the directional prediction for this paper and setup. The third 30-second run is a scale-limit observation. Its actual height and its distance from the other runs are unknown. At 15 s the mean absolute deviation is (2 + 0 + 2) mm ÷ 3, about 1.33 mm. The sample standard deviation is 2 mm, and the IQR is 2 mm when the median is included in each half. The two exact readings at 30 s give only a partial spread. A viewing angle can move the apparent front in either direction. Reading after the target time can allow more wicking and overstate the height.",
+          "The exact means support increased rise across the tested times for this paper. A longer readable scale and a trial near the 30 s limit would reduce range failures. Height after a standard contact time could compare how quickly a paper product initially picks up a spill. A new experiment could compare paper grades at a fixed time. It would need independent strips and fixed dimensions, dip and orientation."
+        ]
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Time (s)",
+        "Strip 1 (mm)",
+        "Strip 2 (mm)",
+        "Strip 3 (mm)"
+      ],
+      "rows": [
+        [
+          "5",
+          "9",
+          "11",
+          "10"
+        ],
+        [
+          "15",
+          "15",
+          "17",
+          "19"
+        ],
+        [
+          "30",
+          "24",
+          "26",
+          "Above 24"
+        ]
+      ]
+    },
+    "question": "A teammate wants to repeat C3 after the handoff. What should the recorder and graph writer carry forward if the new trial is valid?",
+    "answer": "Keep C3 and its lower-bound note in the original record. Log a fresh trial ID, the same exposure time, the longer readable range and the measured height. Update the exact-reading summary and sample size using the documented rule, and tell the graph and report writers which values changed. The old lower bound remains part of the evidence.",
+    "worksheet": {
+      "id": "ed-wick-handoff",
+      "title": "Wicking practice · handoff and analysis log",
+      "purpose": "Use this as a training sheet for the timed transfer case. Record the procedure and exact sample sizes, then draw the chosen graph on separate paper.",
+      "paragraph_gap_pt": 2,
+      "sections": [
+        {
+          "title": "Before the handoff",
+          "kind": "fields",
+          "fields": [
+            {
+              "label": "Given time levels, response definition and longest readable height (mm)",
+              "lines": 1
+            },
+            {
+              "label": "Fixed conditions and repeat plan",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "title": "After the handoff",
+          "kind": "table",
+          "columns": [
+            "Time (s)",
+            "Exact n",
+            "Mean (mm)",
+            "Range (mm)",
+            "Exceedance or note"
+          ],
+          "widths": [
+            0.16,
+            0.14,
+            0.17,
+            0.17,
+            0.36
+          ],
+          "rows": 3,
+          "row_height_pt": 23
+        },
+        {
+          "title": "Claims and revision",
+          "kind": "fields",
+          "fields": [
+            {
+              "label": "Trend evidence and scope",
+              "lines": 2
+            },
+            {
+              "label": "C3’s measurement bound and its limit",
+              "lines": 2
+            },
+            {
+              "label": "One improvement and its expected effect",
+              "lines": 2
+            }
+          ]
+        }
+      ]
+    },
+    "print_page_start": true,
+    "sources": [
+      "E02",
+      "E03",
+      "E08",
+      "E09",
+      "E-USGS-WICK",
+      "E-CER"
+    ]
+  }
+]

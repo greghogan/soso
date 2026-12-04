@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 342" role="img" aria-labelledby="title">
+  <title id="title">Binary solid solution with an isothermal tie line</title>
+  <style>
+    text {font-family: 'DejaVu Sans', sans-serif; fill:#172e3c; font-size:19px}
+    .axis {fill:none; stroke:#263e4b; stroke-width:2.5}
+    .grid {fill:none; stroke:#b2c2c8; stroke-width:1; stroke-dasharray:5 5}
+    .guide {fill:none; stroke:#365d68; stroke-width:1.6; stroke-dasharray:5 4}
+    .line {fill:none; stroke:#153e4d; stroke-width:3; stroke-linejoin:round}
+    .field {font-weight:700}
+    .small {font-size:16px}
+    .path {fill:none; stroke:#116d70; stroke-width:3.5; stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#116d70"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+<path d="M90 274C143 228 204 159 240 135C354 61 470 38 590 26C539 58 490 104 440 135C321 216 203 261 90 274Z" fill="#deedef"/>
+<path d="M90 274C143 228 204 159 240 135C354 61 470 38 590 26" class="line"/>
+<path d="M90 274C203 261 321 216 440 135C490 104 539 58 590 26" class="line"/>
+<path d="M82 16V274H617" class="axis"/>
+<text x="20" y="152" transform="rotate(-90 20 152)" text-anchor="middle">Temperature</text>
+<text x="172" y="57" class="field">Liquid</text>
+<text x="444" y="226" class="field">Solid solution</text>
+<text x="367" y="119" class="field" text-anchor="middle">Liquid + solid</text>
+<text x="414" y="51" class="small" transform="rotate(-11 414 51)">Liquidus</text>
+<text x="159" y="245" class="small" transform="rotate(-14 159 245)">Solidus</text>
+<path d="M82 135H590M240 145V274M315 148V274M440 145V274" class="grid"/>
+<path d="M240 135H440" class="path"/>
+<circle cx="240" cy="135" r="6" fill="white" stroke="#153e4d" stroke-width="2.5"/>
+<circle cx="440" cy="135" r="6" fill="white" stroke="#153e4d" stroke-width="2.5"/>
+<circle cx="315" cy="135" r="7" fill="#153e4d" stroke="white" stroke-width="1.5"/>
+<text x="282" y="166" text-anchor="middle" class="small">Liquid end</text>
+<text x="315" y="194" text-anchor="middle" class="small">Bulk</text>
+<text x="446" y="159" class="small">Solid end</text>
+<text x="94" y="125" class="small">Fixed T</text>
+<g text-anchor="middle">
+  <text x="90" y="298">0</text><text x="240" y="298">30</text><text x="315" y="298">45</text>
+  <text x="440" y="298">70</text><text x="590" y="298">100</text>
+  <text x="340" y="326">Component B (%)</text>
+</g>
+</svg>

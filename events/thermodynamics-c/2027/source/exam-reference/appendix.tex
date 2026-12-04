@@ -1,0 +1,40 @@
+\newpage
+\head{7 · Enthalpy, entropy and linked steps}{State/National adds entropy and enthalpy. Use these equations only when their assumptions hold.}
+\begin{cols}
+\sect{Enthalpy as a state function}
+\eq{H=U+pV,\qquad \Delta H=\Delta U+\Delta(pV)}
+\term{At constant pressure}{For a closed system with only pressure--volume work, and mechanical equilibrium at the boundary, \(Q_p=\Delta H\). At constant volume with no other work, \(Q_V=\Delta U\), not necessarily \(\Delta H\).}
+\term{What uses the heat?}{At constant pressure a warmed gas can store internal energy and expand against the surroundings. For an ideal gas with a fixed amount, \(\Delta H-\Delta U=nR\Delta T\).}
+\sect{Worked: heat a gas at constant pressure}
+Heat \(1.00\) mol of an ideal gas from \(300\) K to \(330\) K. It absorbs \(624\) J at constant pressure. Only boundary work occurs.
+\eq{\begin{aligned}
+W &= nR\Delta T \simeq 249\,\mathrm J,\\
+\Delta U &= Q-W \simeq375\,\mathrm J,\\
+\Delta H &=\Delta U+nR\Delta T=624\,\mathrm J.
+\end{aligned}}
+\term{Compare another path}{Between states at the same two temperatures and fixed amount, an ideal gas has the same \(\Delta U\) and \(\Delta H\), even when \(Q\) and \(W\) differ. A rigid closed vessel yields \(W=0\), and the pressure changes instead of volume.}
+\trap{Do not put the system's absolute initial pressure into \(p\Delta V\) if the boundary pressure changes along the path.}
+\sect{Saturation-property table}
+\term{Use one pressure row}{At saturation, read the specific enthalpies \(h_f\) for liquid and \(h_g\) for vapor at the same pressure and temperature. With only pressure--volume work, vaporization at that pressure requires \(Q_p=m(h_g-h_f)\). For condensation, subtract in the opposite order. For an equilibrium heating path, account separately for any sensible heating needed to reach saturation.}
+\nextcol
+\sect{Entropy changes and their signs}
+\term{State function}{\(\Delta S\) depends on endpoint states. For a reversible isothermal transfer, \(\Delta S=Q_{\rm rev}/T\). For a reservoir, use its constant absolute \(T\) and the heat it gains or loses.}
+\term{Adiabatic is not always isentropic}{No heat crosses the boundary in either a reversible adiabatic change or an insulated irreversible process. Only the reversible adiabatic case has no entropy production.}
+\sect{Worked: the direction of heat flow}
+A fixed \(600\) J passes from a \(360\) K reservoir to a \(300\) K reservoir. Ignore other interactions.
+\eq{\begin{aligned}
+\Delta S_{\rm hot}&=-600/360=-1.67\,\mathrm{J/K},\\
+\Delta S_{\rm cold}&=+600/300=+2.00\,\mathrm{J/K},\\
+\Delta S_{\rm total}&=+0.33\,\mathrm{J/K}.
+\end{aligned}}
+\term{Why add?}{These two reservoirs are the system being counted. The isolated combination has positive entropy production. Reversing just the heat transfer would change the total sign and cannot happen spontaneously.}
+\term{Unit check}{\(H\) and \(U\) are in J; \(S\) is in J/K. Phase-change entropy for a reversible transition at fixed \(T\) is \(mL/T\), signed for the heat into the chosen material.}
+\trap{For changing temperature or irreversible heat transfer, don't divide the actual \(Q\) by a single convenient system temperature. Use a specified reversible path or supplied data.}
+\sect{Two-reservoir engine check}
+For a full cycle, the working gas returns to its original entropy. With \(Q_h,Q_c\) positive heat magnitudes from and to the hot and cold reservoirs:
+\eq{\Delta S_{\mathrm{total}}=-\frac{Q_h}{T_h}+\frac{Q_c}{T_c}\ge 0.}
+\term{Use with energy balance}{The work is \(Q_h-Q_c\). A balance in joules can pass while the reservoir entropy change is negative. Use Kelvin in the entropy test.}
+\sect{Source trail}
+Supplied 2027 Division C rules, C57--C59. Concepts: OpenStax \href{https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy}{Entropy} and \href{https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy}{Enthalpy}. Worked numbers are original.
+\end{cols}
+

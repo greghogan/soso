@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" font-family="DejaVu Sans" role="img" aria-labelledby="title">
+<title id="title">Axial section with the peritoneal lining and mesentery</title>
+<rect width="920" height="370" fill="#fbfdfb"/>
+<text x="361" y="29" font-size="23" fill="#17343c" font-weight="700">Anterior</text>
+<text x="359" y="349" font-size="23" fill="#17343c" font-weight="700">Posterior</text>
+<path d="M143 146Q150 53 398 46Q646 44 671 145Q687 244 567 298Q403 342 226 298Q120 253 143 146Z"
+      fill="#ecede8" stroke="#4e615e" stroke-width="4"/>
+<path d="M168 151Q178 71 398 63Q618 64 645 156Q657 218 598 243Q516 261 453 244
+         Q428 234 415 210L407 194L390 198L405 223Q430 256 382 259Q298 267 239 244Q155 227 168 151Z"
+      fill="#eef8f6" stroke="#26727a" stroke-width="4"/>
+<path d="M413 200Q411 168 394 153L354 153Q365 181 389 206L411 238"
+      fill="#d7ebe7" stroke="#26727a" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="371" cy="132" rx="46" ry="30" fill="#f1d6c5" stroke="#26727a" stroke-width="4"/>
+<ellipse cx="371" cy="132" rx="26" ry="15" fill="#fff7ec" stroke="#935341" stroke-width="3"/>
+<path d="M446 267Q472 251 506 258Q539 250 573 254Q604 255 602 271Q570 285 530 281Q478 290 449 282Z"
+      fill="#e9ccb5" stroke="#935341" stroke-width="3"/>
+<rect x="360" y="281" width="78" height="32" rx="12" fill="#d6d5ca" stroke="#596461" stroke-width="3"/>
+<g font-size="21" fill="#17343c">
+<text x="38" y="83">Abdominal wall</text><path d="M171 88L214 80" fill="none" stroke="#17343c" stroke-width="2"/>
+<text x="37" y="267">Lining at wall</text><path d="M163 257L199 223" fill="none" stroke="#17343c" stroke-width="2"/>
+<text x="709" y="104">Bowel loop</text><path d="M701 111H493L416 125" fill="none" stroke="#17343c" stroke-width="2"/>
+<text x="709" y="179">Mesentery</text><path d="M700 186H476L406 188" fill="none" stroke="#17343c" stroke-width="2"/>
+<text x="709" y="261">Pancreas</text><path d="M700 267H607" fill="none" stroke="#17343c" stroke-width="2"/>
+<text x="521" y="332" font-size="17">Behind the peritoneal lining</text>
+</g>
+</svg>

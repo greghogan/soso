@@ -1,0 +1,41 @@
+:root{color-scheme:light;--ink:#142c3b;--teal:#006765;--rust:#8e3a2a;--line:#cddad9;--paper:#f4f8f7;font:1rem/1.5 system-ui,sans-serif;color:var(--ink);background:#fff}
+*{box-sizing:border-box}
+body{margin:0}
+header,main{max-width:74rem;margin:auto;padding:clamp(.9rem,3vw,1.8rem)}
+nav{display:flex;flex-wrap:wrap;gap:.65rem 1rem}
+a{color:var(--teal);text-underline-offset:.15em}
+h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.06;margin:.35rem 0 .5rem}
+h2{font-size:1.15rem;margin:0}
+main>p{max-width:66ch;margin:.65rem 0 .75rem}
+.lab{display:grid;grid-template-columns:minmax(13rem,16rem) minmax(0,1fr);gap:1.25rem;align-items:start}
+fieldset,.traces,details{min-inline-size:0;margin:0;border:1px solid var(--line);border-radius:.55rem;padding:.9rem}
+fieldset{background:var(--paper)}
+legend,summary{font-weight:650}
+label{display:block;margin:.7rem 0 .25rem;font-weight:600}
+output{display:block;font-variant-numeric:tabular-nums;font-weight:400}
+input,select,button{font:inherit;width:100%;color:var(--ink);max-width:100%;min-height:2.75rem}
+button,select{padding:.35rem;border:1px solid var(--line);border-radius:.3rem;background:white}
+button{margin-top:.8rem;cursor:pointer}
+input[type=range]{margin:0;accent-color:var(--teal);cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+#timeline{display:block;width:100%;height:auto;margin:.4rem 0 0}
+#timeline text{font:16px system-ui,sans-serif;fill:var(--ink)}
+#timeline .gridline{stroke:var(--line)}
+#timeline .aperture{fill:#f6e7ce}
+#timeline .edge{stroke:var(--rust);stroke-width:2;stroke-dasharray:5 4}
+#timeline .wave{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;fill:none}
+#timeline .main-wave{stroke:var(--teal)}
+#timeline .uncertain{stroke:var(--rust);stroke-width:3;stroke-dasharray:5 4}
+.key{font-size:.88rem;margin:.2rem 0 .65rem}
+#result{background:var(--paper);border-left:4px solid var(--teal);padding:.6rem .75rem;margin:0;min-height:3.8rem}
+details{margin-top:1rem}
+summary{cursor:pointer}
+table{width:100%;border-collapse:collapse;margin-top:.4rem;text-align:left}
+th,td{border-bottom:1px solid var(--line);padding:.45rem;vertical-align:top}
+@media(max-width:46rem){
+  .lab{grid-template-columns:1fr}
+  fieldset{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.48fr);gap:.35rem .75rem;align-items:center}
+  fieldset label,fieldset button{margin:0}
+  fieldset label[for=edge],fieldset select,fieldset button{grid-column:1/-1}
+}
+@media(max-width:27rem){fieldset,.traces,details{padding:.65rem}#timeline text{font-size:24px}}

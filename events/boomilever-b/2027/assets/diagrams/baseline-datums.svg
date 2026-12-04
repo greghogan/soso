@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" role="img" aria-labelledby="title desc">
+  <title id="title">Reference datums for a first Boomilever fit</title>
+  <desc id="desc">Side and plan views mark the bolt plane, wall bearing, loading-block seat, and chain centerline. The dimensions are starting targets for a practice mockup.</desc>
+  <rect x="1" y="1" width="798" height="390" rx="12" fill="#fcfdfa" stroke="#cddad3"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#16372f">
+    <text x="28" y="34" font-size="19" font-weight="bold">Side view</text>
+    <path d="M137 58v180" stroke="#344941" stroke-width="7"/>
+    <path d="M91 84h630" stroke="#7a887e" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M133 84h36" stroke="#292f2a" stroke-width="8"/>
+    <path d="M170 83L655 74 M140 216L655 74" fill="none" stroke="#916546" stroke-width="7"/>
+    <path d="M644 72h26v-16h-26z" fill="#e5ddbf" stroke="#485a4d" stroke-width="1.5"/>
+    <path d="M657 72v137" stroke="#344941" stroke-width="2.5" stroke-dasharray="4 4"/>
+    <circle cx="142" cy="215" r="6" fill="#217062"/>
+    <text x="178" y="103" font-size="15">Bolt centerline plane</text>
+    <text x="123" y="208" text-anchor="end" font-size="15">Bearing center</text>
+    <text x="123" y="228" text-anchor="end" font-size="15">175 mm below</text>
+    <text x="774" y="52" text-anchor="end" font-size="15">Block bottom 8 mm above bolt plane</text>
+    <path d="M138 237h519m-519 -7v14m519 -14v14" stroke="#344941" stroke-width="1.4"/>
+    <text x="398" y="261" text-anchor="middle" font-size="16">425 mm from wall face to chain centerline</text>
+    <path d="M27 276h746" stroke="#d5ddd5"/>
+    <text x="28" y="304" font-size="19" font-weight="bold">Plan view at seat</text>
+    <rect x="371" y="306" width="60" height="60" fill="#e5ddbf" stroke="#485a4d" stroke-width="1.5"/>
+    <path d="M327 336h144" stroke="#75867d" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M335 313h95m-95 46h95" stroke="#916546" stroke-width="5"/>
+    <circle cx="401" cy="336" r="5" fill="#217062"/>
+    <path d="M324 313v46m-5 -46h10m-10 46h10" stroke="#344941" stroke-width="1.4"/>
+    <text x="314" y="341" text-anchor="end" font-size="15">38 mm rail centers</text>
+    <text x="477" y="320" font-size="15">50 mm square loading block</text>
+    <text x="477" y="358" font-size="15">Chain between rails</text>
+    <text x="29" y="380" font-size="14">Practice targets for a full-size sketch</text>
+  </g>
+</svg>

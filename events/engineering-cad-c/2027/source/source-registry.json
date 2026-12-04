@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "id": "CAD-RULES",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "Engineering CAD C, C32, §§1–4"
+    },
+    {
+      "id": "CAD-FAQ",
+      "title": "Engineering CAD C national clarification",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "November 30, 2026 response on AI tools"
+    },
+    {
+      "id": "CAD-STUDENT",
+      "title": "Engineering CAD student guide",
+      "url": "https://docs.google.com/document/d/1U2XgVUjmnkY52nBmyOppyfbgicmpZh1Qk6EnK_JTIqg/edit",
+      "author": "Onshape Education",
+      "locator": "2026 season, assignment collaboration and submission"
+    },
+    {
+      "id": "CAD-PRACTICE",
+      "title": "Engineering CAD practice exam models",
+      "url": "https://docs.google.com/document/d/1DddxBfQeDsZ8cxDuizz2MyxexYa1FJwVZ7n7qhSytu8/edit",
+      "author": "Onshape Education",
+      "locator": "2026 edition, starter and answer documents for 17 fixtures"
+    },
+    {
+      "id": "CAD-DRAWINGS",
+      "title": "Engineering Working Drawings Basics",
+      "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Engineering%2BWorking%2BDrawing%2BBasics.pdf",
+      "author": "Ala Hijazi",
+      "locator": "Projection conventions, section views, dimensioning"
+    },
+    {
+      "id": "CAD-CONSTRAINTS",
+      "title": "Working with Sketch Constraints",
+      "url": "https://cad.onshape.com/help/Content/Sketch/working_with_constraints.htm",
+      "author": "Onshape",
+      "locator": "Constraints and sketch status"
+    },
+    {
+      "id": "CAD-EXTRUDE",
+      "title": "Extrude",
+      "url": "https://cad.onshape.com/help/Content/PartStudio/extrude.htm",
+      "author": "Onshape",
+      "locator": "Solid operations, end conditions and merge scope"
+    },
+    {
+      "id": "CAD-HOLE",
+      "title": "Hole",
+      "url": "https://cad.onshape.com/help/Content/PartStudio/hole.htm",
+      "author": "Onshape",
+      "locator": "Simple and counterbored holes"
+    },
+    {
+      "id": "CAD-MATE",
+      "title": "Fastened Mate",
+      "url": "https://cad.onshape.com/help/Content/Assembly/fastened_mate.htm",
+      "author": "Onshape",
+      "locator": "Connector direction, offsets and degrees of freedom"
+    },
+    {
+      "id": "CAD-MASS",
+      "title": "Mass Properties Tool",
+      "url": "https://cad.onshape.com/help/Content/View/mass_properties_tool.htm",
+      "author": "Onshape",
+      "locator": "Selection, material, center and precision"
+    },
+    {
+      "id": "CAD-DENSITY",
+      "title": "Customizing Part Material",
+      "url": "https://cad.onshape.com/help/Content/PartStudio/customizing_part_materials.htm",
+      "author": "Onshape",
+      "locator": "Assigning material and entering density"
+    },
+    {
+      "id": "CAD-IMPORT",
+      "title": "Importing Files",
+      "url": "https://cad.onshape.com/help/Content/Document/importing_files.htm",
+      "author": "Onshape",
+      "locator": "STEP and translation options"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timed design and analysis practice | Experimental Design B</title>
+  <link rel="stylesheet" href="practice.css">
+  <script defer src="practice.js"></script>
+</head>
+<body>
+  <header class="model-header"></header>
+  <main id="main">
+    <p class="eyebrow">Experimental Design B · Practice lab</p>
+    <h1>Can your team defend the result?</h1>
+    <p class="intro">Rehearse the 20-minute handoff, then practice interpreting a data table. Work on paper before you reveal the feedback. This is an independent activity, not an official report form or scorer.</p>
+
+    <section aria-labelledby="timer-heading">
+      <h2 id="timer-heading">Rehearse the handoff</h2>
+      <p>Set a separate timer if you prefer. Use regulation pacing for a full rehearsal, or choose a five-minute walkthrough to practice the handoff. The walkthrough times are not competition rules.</p>
+      <div class="timing" id="clock-controls" hidden>
+        <label for="duration">Practice length</label>
+        <select id="duration">
+          <option value="full">50 minutes: handoff at 20</option>
+          <option value="quick">5 minutes: handoff at 2</option>
+        </select>
+        <div class="controls"><button type="button" id="clock-toggle">Start</button><button type="button" id="clock-reset">Reset</button></div>
+        <div class="clock" id="clock-display" role="timer" aria-live="off">50:00</div>
+        <p id="phase" role="status" aria-live="polite">Ready. Choose a practice length, then start.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>First window:</strong> Read the prompt together. Assign a test lead, a measurement lead, and a recorder. Specify controls and collect trials with units and observations.</li>
+        <li><strong>At the handoff:</strong> Begin Part II. Read back the levels, units, summary to plot, and any unusual trial. Split the single-sided pages: assign graph and calculations, claim and evidence, and checking or remaining trials. Tell both writers if a late trial changes their numbers.</li>
+        <li><strong>Before time expires:</strong> Have someone who did not draw the graph trace one plotted value to its summary and raw table row. Check that the claim cites the same value and unit. Submit both parts and return materials as instructed in a tournament.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="wick-heading">
+      <h2 id="wick-heading">Paper wicking · timed transfer case</h2>
+      <p>Start the timer above to rehearse the handoff. For untimed practice, open Part II when your design is written.</p>
+      <h3>Part I · Decide what you will measure</h3>
+      <p>Design a test of how long water has been touching a strip and how far the continuous wet edge rises. The kit contains ten matching 60 mm × 15 mm strips, room-temperature water, a shallow tray, a clip, two blocks, and tape. Use a ruler and timer only to measure.</p>
+      <ol>
+        <li>Choose three timings, a common immersion depth, and a precise start and reading method.</li>
+        <li>Decide which setup and measurement details your front and side views need to show.</li>
+        <li>Plan fresh strips, a readback at the handoff, and a pilot that checks your measurement range.</li>
+      </ol>
+      <p id="wick-waiting" class="handoff-wait" hidden>Part II opens at the timer handoff. Keep working on the procedure and the trial record.</p>
+      <details id="wick-part-two">
+        <summary id="wick-part-two-summary">Part II · Analyze the training records</summary>
+        <div class="transfer-body">
+          <p>These invented observations are for practice. During the third strip’s 30-second trial, a support hid the ruler marks above 24 mm. The wet edge was visible above that mark, but its exact height was unreadable. If you run the experiment, record your own observations.</p>
+          <table id="wick-results">
+            <caption>Wet edge above the waterline</caption>
+            <thead><tr><th scope="col">Time (s)</th><th scope="col">Strip 1 (mm)</th><th scope="col">Strip 2 (mm)</th><th scope="col">Strip 3 (mm)</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5</th><td>9</td><td>11</td><td>10</td></tr>
+              <tr><th scope="row">15</th><td>15</td><td>17</td><td>19</td></tr>
+              <tr><th scope="row">30</th><td>24</td><td>26</td><td>Above 24</td></tr>
+            </tbody>
+          </table>
+          <ol>
+            <li>Make the graph table from the exact readings. Record the number used at each time.</li>
+            <li>Explain what the 30-second bound establishes and what you would write about the spread.</li>
+            <li>Propose a repeat and describe what the graph writer and the recorder must each update.</li>
+          </ol>
+          <details id="wick-feedback"><summary>Check your report</summary>
+            <p>The exact means are 10, 17 and 25 mm, using three, three and two readings. The exact ranges are 2, 4 and 2 mm. The last range describes only the two exact readings. “Above 24” gives a lower bound. The true reading could fall inside or outside the span of the two exact results.</p>
+            <p>Retain the bounded entry and its observation note. Widen the readable range and repeat with a fresh strip, a new ID and the same fixed conditions. If eligible under the analysis plan, include the new exact reading in the updated summary and share the revision with both writers.</p>
+          </details>
+        </div>
+      </details>
+    </section>
+
+    <section aria-labelledby="design-heading">
+      <h2 id="design-heading">Design a new fair test</h2>
+      <p>Practice kit: a sheet of paper, a short ruler, a stack of paper clips, two identical pencils, and tape. Design a safe low tabletop test of how the number of folds in a paper beam affects how many identical clips it supports before a specified deflection. You don’t need to perform the test to critique the design. If you do run it, work low over a tray and use actual observations.</p>
+      <ol>
+        <li>Write the question, three distinct fold levels, a response definition, and a prediction with a reason.</li>
+        <li>State what will stay fixed, how a teammate will recognize the stopping condition, and how you will record it if no stop is reached.</li>
+        <li>Draw two different views that reveal the things a teammate might set up incorrectly.</li>
+      </ol>
+      <details><summary>Reveal one defensible plan</summary>
+        <p>Use fresh same-sized strips, with a reproducible fold pattern for each level. Mark a fixed gap and lay the pencils so they cannot roll. Start each run with a newly prepared strip. Position clips in the same central region using a defined placement procedure. With the bridge unloaded, mark the midpoint height; add clips one at a time until midpoint sag reaches the chosen mark or the beam fails. Record the last count below the deflection mark, keep the threshold or failure observation separate, and do not equate “we ran out of clips” with failure. The question compares specific folding designs, not fold count independent of all geometry: folding changes shape. Draw the support and measurement from the side, and the fold and loading position from above. Repeat as supplies/time safely permit.</p>
+      </details>
+    </section>
+
+    <section aria-labelledby="analysis-heading">
+      <h2 id="analysis-heading">Critique another team’s evidence</h2>
+      <p>These are invented training data for a different practice prompt: a rolling object is released down a ramp and its distance from the exit to its stopping point is measured. Never substitute them for data from a tournament or a real test.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Fictional rolling distance by ramp rise</caption>
+          <thead><tr><th scope="col">Rise (cm)</th><th scope="col">Run 1 (cm)</th><th scope="col">Run 2 (cm)</th><th scope="col">Run 3 (cm)</th><th scope="col">What the recorder saw</th></tr></thead>
+          <tbody><tr><th scope="row">3</th><td>29</td><td>31</td><td>30</td><td>All releases as planned.</td></tr>
+            <tr><th scope="row">6</th><td>48</td><td>49</td><td>50</td><td>All releases as planned.</td></tr>
+            <tr><th scope="row">9</th><td>58</td><td>60</td><td>92</td><td>Run 3 began with a nudge.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="stats-controls" class="compare" hidden>
+        <h3>Check your calculations</h3>
+        <label for="rise">Which rise?</label>
+        <select id="rise"><option value="3">3 cm</option><option value="6">6 cm</option><option value="9">9 cm</option></select>
+        <label class="filter"><input type="checkbox" id="comparable"> At 9 cm, summarize only the two no-nudge runs</label>
+        <button type="button" id="reveal-stats">Check selected group</button>
+        <p id="stats" role="status" aria-live="polite">Compute the mean, median and range before checking.</p>
+      </div>
+      <ol>
+        <li>What statistics change when you summarize the no-nudge runs separately? Where must the 92 cm entry still appear?</li>
+        <li>A teammate says, “The farthest run proves all objects travel farther from a higher ramp.” Draft a more defensible claim, cite actual values, and give a reason.</li>
+        <li>Name an improvement for this test, then propose a new experimental question rather than another phrasing of the same improvement.</li>
+      </ol>
+      <details><summary>Reveal reasoning and no-script calculation checks</summary>
+        <p>The means, medians and ranges are 30, 30, and 2 cm at a 3 cm rise; and 49, 49, and 2 cm at a 6 cm rise. At 9 cm the three values give a 70 cm mean, 60 cm median, and 34 cm range. For the two no-nudge runs, the mean and median are 59 cm and the range is 2 cm. That is a different sample size. Keep the 92 cm run in the original record, with the note and an explicit reason if it is excluded from the comparable summary. Repeat a no-nudge trial if possible.</p>
+        <p>A cautious claim: the distances were higher at greater rises in these trials for this object and setup, even when comparing only the no-nudge data; the no-nudge groups’ means are 30, 49 and 59 cm. A greater rise can increase gravitational energy available to the roll; the ramp angle changes with rise in this setup too, and friction or different objects could change the pattern. This is not a universal rule.</p>
+        <p>Improve the release by using a fixed stop to lift away without contacting the object. A different study could compare surfaces while holding the rise fixed.</p>
+      </details>
+    </section>
+    <p><a href="https://www.soinc.org/scoresheets">Official Division B forms and checklist</a></p>
+  </main>
+  <footer>Independent practice. Not affiliated with or endorsed by Science Olympiad.</footer>
+</body>
+</html>

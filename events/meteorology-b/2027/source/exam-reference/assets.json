@@ -1,0 +1,64 @@
+{
+  "included": [
+    {
+      "id": "met-census-boundaries",
+      "file": "cb_2024_us_state_20m.zip",
+      "sha256": "37337db59415f010c594fba96a48aa6e950e633dc0e555cc7b1ce8edd794c673",
+      "url": "https://www2.census.gov/geo/tiger/GENZ2024/kml/cb_2024_us_state_20m.zip",
+      "source_page": "https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html",
+      "creator": "U.S. Census Bureau",
+      "license": "US federal government work; public domain",
+      "changes": "Reprojected and relabeled data into 50-state map with Alaska and Hawaii insets."
+    },
+    {
+      "id": "met-nws-iowa-front",
+      "file": "surface-analysis_21z.png",
+      "sha256": "27ea0183611e44921ac50aa85c4f6b47ed5a8cb6e29a72a7637883e742d6d564",
+      "url": "https://www.weather.gov/images/lot/pastevents/2023/03_31/surface-analysis_21z.png",
+      "source_page": "https://www.weather.gov/dvn/summary_03312023",
+      "creator": "NOAA/NWS Chicago, hosted in NOAA/NWS Quad Cities case report",
+      "license": "US federal government work; public domain",
+      "changes": "Placed at page width; no pixels altered. Figure 11."
+    }
+  ],
+  "excluded": [
+    {
+      "file": "KeotaWellmanEF4.png",
+      "sha256": "af4ebcd7df18571200bb0f3f250afbc9ef8a7a17c46a8aa9de7efcbbe4da0ab9",
+      "url": "https://www.weather.gov/images/dvn/Past_Events/2023/0331/KeotaWellmanEF4.png",
+      "reason": "Basemap production credits not explicit; do not redistribute without further verification."
+    }
+  ],
+  "sources": [
+    {
+      "id": "met-nhc-helene-report",
+      "url": "https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf",
+      "title": "NOAA/NHC Tropical Cyclone Report: Hurricane Helene, Table 1",
+      "note": "Best track observations retained as factual selected rows. No report graphics or brand marks are reproduced. Original downloaded locally for verification only."
+    },
+    {
+      "id": "met-ilx-newton-20260621",
+      "url": "https://www.weather.gov/ilx/june212026_storms",
+      "title": "NWS Lincoln: June 21, 2026 severe storms; Newton KVWX radar and preliminary reports",
+      "note": "Observation facts only; basemap not reproduced."
+    },
+    {
+      "id": "met-kvwx-newton-level2",
+      "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2026/06/21/KVWX/KVWX20260621_210838_V06",
+      "title": "NOAA/NWS: KVWX Level II volume, June 21, 2026 at 21:08:38 UTC",
+      "note": "Raw input for the Newton plate. Reflectivity and correlation coefficient come from sweep 0 and base velocity from sweep 1, both at the nominal 0.5 degree tilt. The original bytes are pinned in the external assets manifest."
+    },
+    {
+      "id": "met-newton-city-centroid",
+      "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2395228",
+      "title": "USGS GNIS: City of Newton, Illinois (feature 2395228)",
+      "note": "City centroid used for the locator dot; no map tile or background copied."
+    },
+    {
+      "id": "met-ilx-sounding-20260622",
+      "url": "https://www.weather.gov/images/ilx/2026-06-21%20Tor%20and%20FF/ILXSounding.png",
+      "title": "NOAA/SPC: ILX observed sounding, 2026-06-22 00 UTC",
+      "note": "Numerical subset of parcel table transcribed from source graphic; no graphic reproduced."
+    }
+  ]
+}

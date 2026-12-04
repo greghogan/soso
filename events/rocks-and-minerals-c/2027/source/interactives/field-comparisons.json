@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Polarized light",
+    "photos": ["rm-c-thin-garnet-ppl", "rm-c-thin-garnet-xpl"],
+    "descriptions": [
+      "A broad gray grain lies among narrow brown and cream flakes.",
+      "The same outline encloses a black grain surrounded by streaks of blue, orange and gray."
+    ],
+    "question": "Find the same central garnet in both views. Which view shows the surrounding grains in interference colors under crossed polarizers?",
+    "answer": "B",
+    "reason": "In B, the garnet looks black beside brightly colored grains. In plane light in A, the same outline encloses a gray grain. Check that the grain transmits plane light and stays dark as you rotate the stage under crossed polarizers before inferring isotropy."
+  },
+  {
+    "title": "Twinning patterns",
+    "photos": ["rm-c-thin-microcline-xpl", "rm-c-thin-plagioclase-xpl"],
+    "descriptions": [
+      "Pale and dark stripes form a patchwork of small rectangles in the central grain.",
+      "Bands of gray and black run in one direction across a grain."
+    ],
+    "question": "Under crossed polarizers, which feldspar shows two sets of bands crossing inside a single grain?",
+    "answer": "A",
+    "reason": "Follow the intersecting bands through the central grain of microcline in A. In B, a single family of parallel stripes crosses the plagioclase. Other minerals can also show bands. Check relief and cleavage in plane light."
+  }
+]

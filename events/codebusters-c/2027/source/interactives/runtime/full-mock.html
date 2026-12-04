@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codebusters C • Full practice test</title>
+<link rel="stylesheet" href="full-mock.css">
+<script defer src="mock-profiles.js"></script>
+<script defer src="english-substitution.js"></script>
+<script defer src="classical-warmups.js"></script>
+<script defer src="baconian.js"></script>
+<script defer src="baconian-24.js"></script>
+<script defer src="checkerboard.js"></script>
+<script defer src="porta.js"></script>
+<script defer src="nihilist.js"></script>
+<script defer src="nihilist-fixtures.js"></script>
+<script defer src="cryptarithms.js"></script>
+<script defer src="xenocrypt.js"></script>
+<script defer src="complete-columnar.js"></script>
+<script defer src="fractionated-morse.js"></script>
+<script defer src="fractionated-morse-fixtures.js"></script>
+<script defer src="homophonic-mock.js"></script>
+<script defer src="porta-state.js"></script>
+<script defer src="nihilist-state.js"></script>
+<script defer src="regional-mock.js"></script>
+<script defer src="mock-reference-data.js"></script>
+<script defer src="ciphers-c.js"></script>
+<script defer src="mock-c.js"></script>
+<script defer src="full-mock.js"></script>
+</head>
+<body data-division="C">
+<main>
+  <div class="controls">
+    <nav aria-label="Codebusters practice"><a href="../study-guide.html">Study guide</a></nav>
+    <h1>Codebusters C practice test</h1>
+    <p>Make a 50-minute team test to print. Reopen the questions and coach key with the same test code.</p>
+    <form id="make">
+      <label>Test format
+        <select id="tier"><option value="regional">Regional · 25 questions</option><option value="state">State/National · 30 questions</option></select>
+      </label>
+      <button type="submit">Generate test</button>
+    </form>
+    <form id="reopen">
+      <label>Test code
+        <input type="text" id="code" maxlength="33" autocapitalize="none" autocomplete="off" spellcheck="false" required placeholder="r2027c1-review">
+      </label>
+      <button type="submit">Open saved test</button>
+    </form>
+    <p id="status" role="status">Original practice questions, not an official exam. Repeated practice tests can share questions.</p>
+    <div id="actions" hidden>
+      <div class="views" role="group" aria-label="Test view">
+        <button data-view="student" aria-pressed="true">Student test</button>
+        <button data-view="resources" aria-pressed="false">Reference tables</button>
+        <button id="key" aria-pressed="false">Coach key</button>
+      </div>
+      <p id="key-warning" hidden>
+        The coach key contains every answer.
+        <button id="reveal" type="button">Show answers</button>
+        <button id="cancel" type="button">Cancel</button>
+      </p>
+      <button type="button" id="print">Print student test</button>
+    </div>
+  </div>
+  <section id="document" aria-labelledby="packet-heading" hidden></section>
+</main>
+</body>
+</html>

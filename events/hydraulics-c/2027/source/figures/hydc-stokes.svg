@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 287" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="287" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<rect x="37" y="49" width="369" height="221" fill="#d9eaed" stroke="#20363b" stroke-width="2" rx="0" />
+<rect x="471" y="49" width="280" height="221" fill="#d9eaed" stroke="#20363b" stroke-width="2" rx="0" />
+<ellipse cx="210" cy="160" rx="28" ry="28" fill="#d9b595" stroke="#20363b" stroke-width="2"/>
+<line x1="194" y1="160" x2="194" y2="127" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="227" y1="160" x2="227" y2="111" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="210" y1="160" x2="210" y2="242" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="292" y1="159" x2="292" y2="206" stroke="#465b62" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="59" y="34" font-size="24" font-weight="700" text-anchor="start" fill="#20363b">Forces at terminal speed</text>
+<text x="178" y="127" font-size="19" font-weight="400" text-anchor="end" fill="#20363b">Buoyancy</text>
+<text x="241" y="113" font-size="19" font-weight="400" text-anchor="start" fill="#20363b">Drag</text>
+<text x="225" y="251" font-size="20" font-weight="400" text-anchor="start" fill="#20363b">Weight</text>
+<text x="306" y="194" font-size="18" font-weight="400" text-anchor="start" fill="#20363b">Motion</text>
+<ellipse cx="649" cy="211" rx="33" ry="33" fill="#d9b595" stroke="#20363b" stroke-width="2"/>
+<text x="489" y="34" font-size="24" font-weight="700" text-anchor="start" fill="#20363b">Chamber effects</text>
+<text x="490" y="116" font-size="20" font-weight="400" text-anchor="start" fill="#20363b">Side wall</text>
+<line x1="570" y1="123" x2="739" y2="129" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="492" y="164" font-size="20" font-weight="400" text-anchor="start" fill="#20363b">End of fall</text>
+<line x1="579" y1="168" x2="620" y2="257" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+</svg>

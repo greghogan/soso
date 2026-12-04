@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOSO | Codebusters practice tests</title>
+<style>
+  :root { color-scheme: light; --ink:#142733; --muted:#51616a; --accent:#175568; --line:#c4d0d4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f4f8f9; color:var(--ink); font: 16px/1.55 system-ui,sans-serif; }
+  main { max-width:56rem; margin:auto; padding:1.4rem clamp(1rem,4vw,2.5rem) 3rem; }
+  h1,h2 { font-family:Georgia,serif; margin:.3rem 0; line-height:1.15; }
+  h1 { font-size:clamp(2rem,6vw,3.3rem); }
+  .series { font-size:.88rem; color:var(--muted); }
+  form,.actions { display:flex; align-items:end; flex-wrap:wrap; gap:.6rem 1rem; }
+  label { display:grid; gap:.25rem; font-weight:650; }
+  select,button,input { border:1px solid #768e97; border-radius:.4rem; padding:.5rem .7rem; background:white; color:inherit; font:inherit; min-height:2.7rem; }
+  input { width:min(15rem,100%); }
+  button { font-weight:650; cursor:pointer; }
+  button.primary { background:var(--accent); color:white; }
+  button:disabled { opacity:.52; cursor:default; }
+  :focus-visible { outline:3px solid #bf5315; outline-offset:3px; }
+  #status { min-height:1.55em; margin:.5rem 0; }
+  #output { border-top:1px solid var(--line); padding-top:1rem; }
+  .actions { margin:.8rem 0; }
+  #timer-tools { padding:.7rem 0 1rem; }
+  #timer-tools input { width:min(100%,28rem); }
+  #timer-tools label { width:min(100%,28rem); }
+  #timer { font-variant-numeric:tabular-nums; font-weight:700; }
+  .question { background:white; border:1px solid var(--line); border-radius:.5rem; margin:.8rem 0; padding:.75rem 1rem; }
+  .question h3 { margin:.05rem 0 .5rem; }
+  .cipher,.solution { font:600 1rem/1.7 ui-monospace,"DejaVu Sans Mono",Consolas,monospace; font-variant-ligatures:none; overflow-wrap:anywhere; white-space:pre-wrap; }
+  .hint,.series { color:var(--muted); }
+  .work { border-bottom:1px solid var(--line); margin:1rem 0 .15rem; min-height:2.1rem; }
+  [hidden] { display:none !important; }
+  @page { size:letter; margin:.55in; }
+  @media print {
+    body, .question { background:white; color:black; }
+    main { padding:0; max-width:none; }
+    .controls,.model-header,.actions,#timer-tools,#status, h1 { display:none !important; }
+    #output { border:0; padding:0; }
+    .question { break-inside:avoid; margin:.15in 0; border-color:#888; padding:.10in .15in; }
+    .hint,.series { color:black; }
+    .work { min-height:.57in; }
+    .key-view .question { margin:.08in 0; border:0; border-top:1px solid #999; border-radius:0; padding:.04in 0; }
+    .key-view .question h3,.key-view .question p { margin:.04in 0; }
+    .key-view .question, .key-view .solution { font-size:10.5pt; }
+
+  }
+</style>
+<script defer src="mock-profiles.js"></script>
+<script defer src="english-substitution.js"></script>
+<script defer src="classical-warmups.js"></script>
+<script defer src="baconian.js"></script>
+<script defer src="baconian-24.js"></script>
+<script defer src="checkerboard.js"></script>
+<script defer src="porta.js"></script>
+<script defer src="nihilist.js"></script>
+<script defer src="nihilist-fixtures.js"></script>
+<script defer src="cryptarithms.js"></script>
+<script defer src="xenocrypt.js"></script>
+<script defer src="complete-columnar.js"></script>
+<script defer src="fractionated-morse.js"></script>
+<script defer src="fractionated-morse-fixtures.js"></script>
+<script defer src="homophonic-mock.js"></script>
+<script defer src="porta-state.js"></script>
+<script defer src="nihilist-state.js"></script>
+<script defer src="regional-mock.js"></script>
+<script defer src="practice-tests.js"></script>
+</head>
+<body>
+<main>
+<header>
+    <nav class="controls" aria-label="Codebusters practice"><a href="../study-guide.html">Study guide</a> · <a href="full-mock.html">Full practice test</a></nav>
+  <h1>Generate a practice test</h1>
+  <p class="controls">Generate a five-question packet, drill one cipher, or rehearse the timed opener. These original problems are for practice, not an official tournament test.</p>
+</header>
+<div class="controls">
+  <form id="config">
+    <label>Practice mode <select id="mode"><option value="mixed">Mixed mini-test</option><option value="timed">Timed Aristocrat</option>
+      <optgroup label="All levels">
+        <option value="aristocrat">Aristocrat</option>
+        <option value="patristocrat">Patristocrat</option>
+        <option value="xenocrypt">Spanish Xenocrypt</option>
+        <option value="caesar">Caesar</option>
+        <option value="atbash">Atbash</option>
+        <option value="baconian">Baconian</option>
+        <option value="fractionated-morse">Fractionated Morse</option>
+        <option value="complete-columnar">Complete Columnar</option>
+        <option value="porta-key">Porta · Given key</option>
+        <option value="nihilist-keys">Nihilist · Given keys</option>
+        <option value="checkerboard-keys">Checkerboard · Given square key</option>
+        <option value="homophonic">Homophonic</option>
+        <option value="cryptarithm">Cryptarithm</option>
+      </optgroup>
+      <optgroup label="State and National">
+        <option value="porta-crib">Porta · Recover key</option>
+        <option value="nihilist-crib">Nihilist · Recover keys</option>
+        <option value="checkerboard-crib">Checkerboard · Recover keys</option>
+        <option value="homophonic-key-letters">Homophonic · Unplaced key letters</option>
+      </optgroup></select></label>
+    <label>Packet code <input id="seed" maxlength="32" autocomplete="off" spellcheck="false"></label>
+    <button class="primary" type="submit">Generate</button>
+    <button id="new-code" type="button">New random packet</button>
+  </form>
+  <p>Reuse a packet code and mode to give everyone the same questions.</p>
+</div>
+<p id="status" role="status"></p>
+<article id="output" hidden>
+  <h2 id="view-title">Practice test</h2>
+  <p id="packet-id" class="series"></p>
+  <p id="paper-note" class="series">Print single-sided so teammates can split the pages. Write answers on the question pages.</p>
+  <div class="actions">
+    <button id="start" type="button" class="primary" hidden>Start the clock</button>
+    <button id="print" type="button">Print current view</button>
+    <button id="toggle-key" type="button">Show answer key</button>
+  </div>
+  <div id="timer-tools" hidden>
+    <p>Elapsed: <span id="timer">0:00</span></p>
+    <form id="answer-form">
+      <label>Your decoded message <input id="answer" autocomplete="off" spellcheck="false"></label>
+      <button type="submit" class="primary">Check answer</button>
+    </form>
+  </div>
+  <div id="questions"></div>
+</article>
+<noscript>Enable JavaScript to generate a packet. This tool runs offline.</noscript>
+</main>
+</body>
+</html>

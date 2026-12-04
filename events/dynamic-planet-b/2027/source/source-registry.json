@@ -1,0 +1,214 @@
+{
+  "sources": [
+    {
+      "id": "R27",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Dynamic Planet B, B20–B21, §§1–4"
+    },
+    {
+      "id": "R26",
+      "title": "2026 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "locator": "Dynamic Planet B, B19–B20, §§1–3"
+    },
+    {
+      "id": "R23",
+      "title": "2023 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/2022-09/Science_Olympiad_Div_B_2023_Rules_Manual_Web.pdf",
+      "locator": "Dynamic Planet B, B19, §§1–3"
+    },
+    {
+      "id": "P01",
+      "title": "Beachwood Invitational Dynamic Planet test and scoring key",
+      "author": "Beachwood High School Invitational, 2023",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/2023%20Beachwood%20DP.pdf",
+      "locator": "Questions 51–61; the key is separately available from the national event page"
+    },
+    {
+      "id": "P02",
+      "title": "Dynamic Planet B test and key",
+      "author": "University of Michigan Science Olympiad Invitational, 2023",
+      "url": "https://drive.google.com/drive/folders/1l1fS91RHFEd9LSBIVSI0khLywoRzFEKH",
+      "locator": "Sections 1–3, including channel photos, stream orders, short answers, calculations and tiebreaks"
+    },
+    {
+      "id": "S01",
+      "title": "Water Cycle",
+      "author": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/water-cycle",
+      "locator": "Water pools, fluxes, infiltration, recharge and runoff"
+    },
+    {
+      "id": "S02",
+      "title": "Water Budgets: Foundations for Effective Water-Resources and Environmental Management",
+      "author": "Healy, Winter, LaBaugh and Franke, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/circ/2007/1308/",
+      "locator": "Circular 1308, water-budget terms and conceptual models"
+    },
+    {
+      "id": "S03",
+      "title": "Lake Effect Snow",
+      "author": "NOAA National Environmental Satellite, Data, and Information Service",
+      "url": "https://www.nesdis.noaa.gov/our-environment/ice-snow/lake-effect-snow",
+      "locator": "Surface–air moisture and energy transfer; downwind snow bands"
+    },
+    {
+      "id": "S04",
+      "title": "US Topo Cartographic Specifications — Map Symbol Guide",
+      "author": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-map-symbol-guide",
+      "locator": "Contour intervals, index contours and map symbology"
+    },
+    {
+      "id": "S05",
+      "title": "Resistance to Flow in Alluvial Channels",
+      "author": "Simons and Richardson, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/pp422J",
+      "locator": "Professional Paper 422-J, pp. J4–J12 and figs. 5–15"
+    },
+    {
+      "id": "S06",
+      "title": "Upper Mississippi River System Hydrogeomorphic Change Conceptual Model and Hierarchical Classification",
+      "author": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/ofr20241051/full",
+      "locator": "Processes, sediment transport, deposition and channel change"
+    },
+    {
+      "id": "S07",
+      "title": "Waters Divided: A History of Alluvial Fan Research and a View of Its Future",
+      "author": "John D. Stock, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/70279833",
+      "locator": "Fan channel geometry and bed material across the fan surface"
+    },
+    {
+      "id": "S08",
+      "title": "Discharge Measurements at Gaging Stations",
+      "author": "Turnipseed and Sauer, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/tm/tm3-a8/tm3a8.pdf",
+      "locator": "Techniques and Methods 3–A8, the velocity–area midsection method"
+    },
+    {
+      "id": "S09",
+      "title": "Guidelines for Determining Flood Flow Frequency — Bulletin 17C",
+      "author": "England and colleagues, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/tm/04/b05/tm4b5.pdf",
+      "locator": "Annual exceedance, data quality and fitted peak-flow frequency"
+    },
+    {
+      "id": "S10",
+      "title": "Ground Water and Surface Water: A Single Resource",
+      "author": "Winter, Harvey, Franke and Alley, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/circ/circ1139/",
+      "locator": "Circular 1139, interactions, stream and lake exchange, karst and coastal settings"
+    },
+    {
+      "id": "S11",
+      "title": "Regional Groundwater Budgets for the Virginia Coastal Plain Aquifer System",
+      "author": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/ofr20261002/full",
+      "locator": "Pumping, storage, coastal flow and saltwater intrusion"
+    },
+    {
+      "id": "S12",
+      "title": "Field Techniques for Estimating Water Fluxes Between Surface Water and Ground Water",
+      "author": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/tm/04d02/pdf/TM4-D2-chap3.pdf",
+      "locator": "Techniques and Methods 4–D2, ch. 3, quantitative and qualitative karst tracing"
+    },
+    {
+      "id": "S13",
+      "title": "Deep Creek Lake 2019 Summary of Findings",
+      "author": "Maryland Department of Natural Resources",
+      "url": "https://eyesonthebay.dnr.maryland.gov/dcl/documents/zebramussel__Mar2020final.pdf#page=38",
+      "locator": "Appendix C, pp. 34–35, fall and summer samples taken in 2018; local limnology"
+    },
+    {
+      "id": "S14",
+      "title": "A Limnological Study of 43 Selected Maine Lakes",
+      "author": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/wri/1980/0069/report.pdf",
+      "locator": "Lake origins and measured limnology"
+    },
+    {
+      "id": "S15",
+      "title": "Classification and Types of Wetlands",
+      "author": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/wetlands/classification-and-types-wetlands",
+      "locator": "Marshes, swamps, bogs and fens"
+    },
+    {
+      "id": "S16",
+      "title": "Sedimentologic synthesis",
+      "author": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/of/1984/0264/report.pdf",
+      "locator": "Open-File Report 84–264, facies, cross-stratification and paleocurrent patterns"
+    },
+    {
+      "id": "S17",
+      "title": "Land Subsidence in the United States",
+      "author": "Galloway, Jones and Ingebritsen, editors, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/cir1182",
+      "locator": "Circular 1182, aquifer-system compaction and illustrative case studies"
+    },
+    {
+      "id": "S18",
+      "title": "The Quality of Our Nation’s Waters — Nutrients in the Nation’s Streams and Groundwater",
+      "author": "U.S. Geological Survey",
+      "url": "https://water.usgs.gov/nawqa/nutrients/pubs/circ1350/faq.html",
+      "locator": "Circular 1350, nutrient transport and effects"
+    },
+    {
+      "id": "S19",
+      "title": "Dynamic Surface Water Extent",
+      "author": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-level-3-dynamic-surface-water-extent-science-product",
+      "locator": "Landsat product, classifications and source limitations"
+    },
+    {
+      "id": "D01",
+      "title": "The National Map: Elevation Contours",
+      "author": "U.S. Geological Survey",
+      "url": "https://carto.nationalmap.gov/arcgis/rest/services/contours/MapServer",
+      "locator": "Large-scale contours, layers 25–26; Meadow Mountain vicinity, Maryland; selected and redrawn November 30, 2026"
+    },
+    {
+      "id": "D02",
+      "title": "The National Map: National Hydrography Dataset",
+      "author": "U.S. Geological Survey",
+      "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6",
+      "locator": "Layer 6 flowlines near Meadow Mountain, Maryland; selected and redrawn November 30, 2026"
+    },
+    {
+      "id": "D03",
+      "title": "Peachtree Creek at Atlanta, Georgia",
+      "author": "U.S. Geological Survey",
+      "url": "https://waterdata.usgs.gov/monitoring-location/USGS-02336300/",
+      "locator": "Station 02336300, approved instantaneous discharge (00060), September 26–29, 2024, EDT"
+    },
+    {
+      "id": "D04",
+      "title": "Deep Creek Lake Water & Habitat Quality Data, 2009–2024",
+      "author": "Maryland Department of Natural Resources",
+      "url": "https://www.eyesonthebay.dnr.maryland.gov/dcl/DeepCreekLakeReport_2009to2024.cfm",
+      "locator": "Water-temperature and dissolved-oxygen profiles, stations DPR0021 and DPR0056, August 7 and October 25, 2018"
+    },
+    {
+      "id": "D05",
+      "title": "Water-Level Trends and Groundwater Withdrawals in the Coastal Plain of Maryland, 2019",
+      "author": "Staley, Andreasen and Marchand, Maryland Geological Survey",
+      "url": "https://mgs.md.gov/reports/OFR_20-02-01.pdf#page=24",
+      "locator": "Open-File Report 20-02-01, Lower Patapsco and Patuxent well-head measurements"
+    },
+    {
+      "id": "D06",
+      "title": "Bedform Distributions and Dynamics in a Large, Channelized River",
+      "author": "Elliott, Jacobson, Call and Roberts, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/70250964",
+      "locator": "Measured bedforms on the Lower Missouri River; smaller dunes superimposed on larger bedforms"
+    }
+  ]
+}

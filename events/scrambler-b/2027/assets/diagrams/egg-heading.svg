@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 172" role="img" aria-labelledby="title desc">
+<title id="title">A right turn measured at two points</title>
+<desc id="desc">The forward offset d, rear radius r and tip radius R make a right triangle. The chassis is tangent at the rear axle. The egg-tip tangent points farther right, by the angle between r and R.</desc>
+<g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#102d3d">
+  <path fill="#eff6f5" d="M160 42 H246 L160 148Z"/>
+  <path d="M160 42 H246 L160 148Z" stroke="#102d3d" stroke-width="2.5" fill="none"/>
+  <path d="M160 56H174V42 M238 52L248 60L256 50" stroke="#102d3d" stroke-width="2" fill="none"/>
+  <path d="M246 42H397" stroke="#102d3d" stroke-width="2.6" stroke-dasharray="9 5"/>
+  <path d="M409 42L393 35V49Z" fill="#102d3d"/>
+  <path d="M246 42L339 117.45" stroke="#006d70" stroke-width="4"/>
+  <path d="M349 125.57L341 109L331 122Z" fill="#006d70"/>
+  <path d="M160 112A36 36 0 0 1 182.7 120 M282 42A36 36 0 0 1 274 64.7" fill="none" stroke="#915316" stroke-width="4"/>
+  <circle cx="160" cy="42" r="5" fill="#102d3d"/>
+  <circle cx="160" cy="148" r="5" fill="#102d3d"/>
+  <circle cx="246" cy="42" r="5" fill="#006d70"/>
+  <text x="147" y="48" text-anchor="end">Rear axle</text>
+  <text x="147" y="154" text-anchor="end">Turn center</text>
+  <text x="269" y="25" text-anchor="middle" font-weight="bold">Egg tip</text>
+  <text x="198" y="32" text-anchor="middle" font-style="italic">d</text>
+  <text x="141" y="94" font-style="italic">r</text>
+  <text x="214" y="108" font-style="italic">R</text>
+  <text x="316" y="72">Chassis</text>
+  <text x="314" y="150" text-anchor="middle" font-weight="bold" fill="#006d70">Tip tangent</text>
+  <path d="M448 9V163" stroke="#81969b" stroke-width="1.8"/>
+  <text x="475" y="31" font-size="19" font-weight="bold">Plan view · turn to the right</text>
+  <text x="475" y="66">The rear radius meets the chassis</text>
+  <text x="475" y="90">at a right angle. The tip radius tilts</text>
+  <text x="475" y="114">forward. Its tangent tilts by the</text>
+  <text x="475" y="138">same angle toward the turn.</text>
+</g>
+</svg>

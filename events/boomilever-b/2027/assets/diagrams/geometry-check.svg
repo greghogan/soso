@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="title desc">
+<title id="title">Two views, different checks</title><desc id="desc">An original diagram distinguishing reach, block height with the full empty assembly hanging and face contact; not a template.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#213c45"/></marker><linearGradient id="dark" x2="1" y2="1"><stop stop-color="#102630"/><stop offset="1" stop-color="#244b52"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#f9d79b"/><stop offset="1" stop-color="#926539"/></linearGradient></defs>
+
+<g font-family="DejaVu Sans,sans-serif" font-size="21" fill="#203a41"><rect x="7" y="8" width="435" height="359" rx="12" fill="#f0f5f4" stroke="#abc0bc"/><text x="24" y="38" font-weight="700">View along the side</text><rect x="457" y="8" width="435" height="359" rx="12" fill="#f0f5f4" stroke="#abc0bc"/><text x="474" y="38" font-weight="700">Look straight at the wall</text>
+<path d="M89 78V305" stroke="#355259" stroke-width="12"/><path d="M90 135H397" stroke="#839e9e" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M99 135L346 101L99 238" fill="none" stroke="#378176" stroke-width="10" stroke-linejoin="round"/><circle cx="100" cy="135" r="9" fill="#d29a57"/>
+<rect x="319" y="81" width="54" height="22" fill="#d29a57" stroke="#633e25"/><path d="M346 104V196" stroke="#213c45" stroke-width="2" stroke-dasharray="4 5"/><path d="M346 195L320 211H372Z M320 211L331 233H361L372 211" fill="#e6efed" stroke="#213c45" stroke-width="2"/><path d="M346 234V253" stroke="#839e9e" stroke-width="2" stroke-dasharray="4 5"/><path d="M106 258H339" stroke="#213c45" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="116" y="290">Measure reach to chain axis</text><text x="111" y="159" font-size="18">Bolt plane</text><text x="162" y="75" font-size="18">Block bottom above plane</text><text x="132" y="242" font-size="18">Empty bucket hanging</text>
+<rect x="524" y="79" width="304" height="203" fill="#fff" stroke="#b3c1c3"/><path d="M615 81V282M737 81V282" stroke="#2d766f" stroke-width="3" stroke-dasharray="6 5"/><path d="M525 190H828M525 236H828" stroke="#51666b" stroke-width="3"/>
+<path d="M676 85V281" stroke="#839e9e" stroke-dasharray="4 5"/><circle cx="676" cy="111" r="9" fill="#d29a57"/>
+<circle cx="648" cy="166" r="9" fill="#397b73"/><circle cx="704" cy="166" r="9" fill="#397b73"/>
+<text x="541" y="185" font-size="18">15 cm</text><text x="541" y="230" font-size="18">20 cm</text><text x="500" y="316">Both contacts stay inside the</text><text x="500" y="342">side marks and above the target.</text></g>
+
+</svg>

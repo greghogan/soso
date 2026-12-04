@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 986" width="720" height="986" role="img"><title>An indoor rubber-powered balsa model flying in a gym</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<defs><linearGradient id="room" x2=".85" y2="1"><stop stop-color="#111f31"/><stop offset="1" stop-color="#245761"/></linearGradient><linearGradient id="film" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4ece1" stop-opacity=".78"/><stop offset="1" stop-color="#7ea8a4" stop-opacity=".93"/></linearGradient></defs>
+<rect width="720" height="986" fill="url(#room)"/>
+<path d="M0 536L720 362V986H0Z" fill="#193a46"/>
+<path d="M0 498L721 326M0 528L721 356M0 595L721 421M0 676L721 495M0 757L721 575" stroke="#66939c" stroke-width="3" opacity=".31"/>
+<path d="M58 448L194 413L219 444L81 478Z M293 391L411 360L435 387L317 418Z M525 331L651 300L680 328L553 358Z" fill="#98b6b4" opacity=".6"/>
+<path d="M-20 946L735 764M-20 911L735 729M-20 869L735 688" stroke="#56848f" stroke-width="2" opacity=".38"/>
+<path d="M-10 993L301 776L613 695M310 987L509 825L730 767" stroke="#769d9c" stroke-width="3" opacity=".4" fill="none"/>
+<path d="M77 748c65 47 168 39 230 3 28-17 33-40 14-54" stroke="#91b9ad" stroke-width="2" stroke-dasharray="8 7" opacity=".45" fill="none"/>
+<path d="M212 596L570 699L566 712L214 607Z" fill="#bf9c66" stroke="#725a41" stroke-width="3"/>
+<path d="M426 653L571 689L572 696L426 663Z" fill="#a98958" stroke="#604d38" stroke-width="3"/>
+<path d="M459 671L493 621L533 638L541 689Z" fill="url(#film)" stroke="#b79b66" stroke-width="4"/>
+<path d="M484 681L540 640L648 665L634 689L611 706L514 716Z" fill="url(#film)" stroke="#b79b66" stroke-width="4"/>
+<path d="M516 707L628 675M544 648L579 706M582 656L617 696" stroke="#b79b66" stroke-width="3" opacity=".9" fill="none"/>
+<path d="M226 604L230 581M323 631L331 600" stroke="#cdb078" stroke-width="7"/>
+<path d="M146 661L235 558L381 479L422 490L481 537L342 637L198 708Z" fill="url(#film)" stroke="#ceb381" stroke-width="5"/>
+<path d="M147 662L246 612L412 511L479 538M234 558L292 604M185 616L240 671M282 532L343 636M330 505L392 601M381 481L439 566" stroke="#c4aa76" stroke-width="3" opacity=".91" fill="none"/>
+<path d="M138 668L189 711L206 710L164 660Z" fill="#ac8c5f" opacity=".65"/>
+<path d="M218 600Q308 628 415 656Q303 637 218 606" fill="none" stroke="#987242" stroke-width="2"/>
+<path d="M200 597Q154 556 148 516Q157 493 182 531Q213 575 212 601M205 606Q253 638 269 674Q260 698 233 664Q211 637 199 605" fill="#bda468" stroke="#e2c68e" stroke-width="3"/>
+<ellipse cx="206" cy="602" rx="11" ry="8" transform="rotate(22 206 602)" fill="#d8b57c" stroke="#74593b" stroke-width="3"/>
+</svg>

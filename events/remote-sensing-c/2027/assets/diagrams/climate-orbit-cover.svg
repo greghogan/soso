@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" font-family="DejaVu Sans, sans-serif">
+<defs>
+  <radialGradient id="sky" cx="60%" cy="46%" r="84%">
+    <stop stop-color="#25475d"/><stop offset="1" stop-color="#0b2036"/>
+  </radialGradient>
+  <linearGradient id="world" x2="0" y2="1">
+    <stop stop-color="#379caa"/><stop offset=".48" stop-color="#24718a"/><stop offset="1" stop-color="#1c486c"/>
+  </linearGradient>
+  <clipPath id="earth"><circle cx="486" cy="360" r="234"/></clipPath>
+  <marker id="sunArrow" orient="auto" markerWidth="10" markerHeight="10" refX="7" refY="4">
+    <path d="M0 0 L8 4 L0 8 Z" fill="#ffd485"/>
+  </marker>
+  <marker id="irArrow" orient="auto" markerWidth="10" markerHeight="10" refX="7" refY="4">
+    <path d="M0 0 L8 4 L0 8 Z" fill="#f3957d"/>
+  </marker>
+</defs>
+<rect width="960" height="650" rx="30" fill="url(#sky)"/>
+<circle cx="486" cy="360" r="250" fill="none" stroke="#a5e8e7" stroke-opacity=".38" stroke-width="3"/>
+<circle cx="486" cy="360" r="243" fill="none" stroke="#a5e8e7" stroke-opacity=".62" stroke-width="4"/>
+<g clip-path="url(#earth)">
+  <circle cx="486" cy="360" r="234" fill="url(#world)"/>
+  <g fill="#81a879" stroke="#b3c994" stroke-width="2">
+    <path d="M231 173 Q276 150 308 161 L338 151 390 174 405 195 453 199 413 228 407 262 366 277 348 301 312 302 297 335 272 334 270 298 238 277Z"/>
+    <path d="M332 324 L365 346 394 349 421 363 417 391 447 427 425 478 406 507 381 538 365 506 371 470 354 426 344 382 325 354Z"/>
+    <path d="M453 140 L478 127 511 137 544 155 530 193 497 217 473 202 479 166Z"/>
+    <path d="M582 156 L642 147 674 184 734 199 767 260 712 269 683 291 640 267 612 275 628 321 611 336 600 374 571 425 543 434 531 393 528 348 502 335 514 293 542 271 549 237 570 210Z"/>
+    <path d="M645 465 L670 436 710 443 735 473 728 502 680 512 652 497Z"/>
+    <path d="M264 565 Q386 543 459 566 Q521 584 614 561 L687 549 708 617 258 618Z" fill="#dce6de"/>
+  </g>
+  <g fill="none" stroke="#e0eeec" stroke-width="1.5" opacity=".47">
+    <ellipse cx="486" cy="360" rx="149" ry="236"/><ellipse cx="486" cy="360" rx="62" ry="236"/>
+    <path d="M252 360h468 M265 290q220 77 442 0 M265 431q220 -77 442 0 M303 219q181 79 366 0 M303 501q181 -79 366 0"/>
+  </g>
+  <g fill="none" stroke="#e5f5eb" stroke-linecap="round" opacity=".58" stroke-width="5">
+    <path d="M256 324Q289 299 330 309T395 302 M457 282q41 -17 78 4 M567 487q43 -31 96 -15 M392 454q27 -25 75 -20t55 -18"/>
+    <path d="M547 221q29 -10 44 -2 M290 258q21 -17 52 -10 M400 237q20 -7 28 -4 M570 357q30 8 75 -7"/>
+  </g>
+  <path d="M510 125 L492 594" fill="none" stroke="#f5f9e5" stroke-width="2.6" stroke-dasharray="6 9" opacity=".67"/>
+</g>
+<g fill="none" stroke="#ffd485" stroke-width="5.2" marker-end="url(#sunArrow)">
+  <path d="M65 239L231 289"/><path d="M67 272L221 319"/>
+</g>
+<path d="M671 260Q769 214 830 150" fill="none" stroke="#f3957d" stroke-width="6" marker-end="url(#irArrow)"/>
+<g transform="translate(515 83) rotate(15)">
+  <rect x="-68" y="-9" width="44" height="18" rx="2" fill="#8ac2e8"/>
+  <rect x="24" y="-9" width="44" height="18" rx="2" fill="#8ac2e8"/>
+  <path d="M-62 -9v18m12 -18v18m12 -18v18m72 -18v18m12 -18v18m12 -18v18" stroke="#24678f" stroke-width="2"/>
+  <rect x="-16" y="-16" width="32" height="32" rx="4" fill="#fdd58e" stroke="#eff7f3" stroke-width="2"/>
+  <path d="M-28 0h12m32 0h12" stroke="#e4decc" stroke-width="4"/>
+</g>
+<path d="M517 113 L565 185 L484 186 Z" fill="#eefee9" fill-opacity=".23" stroke="#eaf9e0" stroke-dasharray="4 6" stroke-width="2"/>
+<g fill="#eef5f4" font-size="20" font-weight="bold">
+  <text x="45" y="205">Incoming solar</text>
+  <text x="674" y="106">Outgoing infrared</text>
+  <text x="586" y="83">Sensor footprint</text>
+</g>
+</svg>

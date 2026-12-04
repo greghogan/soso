@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Guide Rail top and front views</title>
+<text x="18" y="24" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">TOP · XY</text>
+<text x="18" y="216" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">FRONT · XZ</text>
+<rect x="100" y="91.35294117647058" width="350.0" height="92.64705882352942" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="172.05882352941177" y="117.08823529411764" width="205.8823529411765" height="41.1764705882353" fill="#f8e9d5" stroke="#945421" stroke-width="2"/>
+<circle cx="141.1764705882353" cy="137.6764705882353" r="15.441176470588236" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M120.73529411764707 137.6764705882353L161.61764705882354 137.6764705882353" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M141.1764705882353 117.23529411764707L141.1764705882353 158.11764705882354" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="100" y="257.2352941176471" width="350.0" height="61.76470588235294" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M172.05882352941177 257.2352941176471L172.05882352941177 282.97058823529414" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M377.94117647058823 257.2352941176471L377.94117647058823 282.97058823529414" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M172.05882352941177 282.97058823529414L377.94117647058823 282.97058823529414" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M125.73529411764706 298.4117647058824L125.73529411764706 257.2352941176471" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M156.61764705882354 298.4117647058824L156.61764705882354 257.2352941176471" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M125.73529411764706 298.4117647058824L156.61764705882354 298.4117647058824" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M100 336L450.0 336" stroke="#536773" stroke-width="1.7"/>
+<path d="M100 331L100 341" stroke="#536773" stroke-width="1.7"/>
+<path d="M450.0 331L450.0 341" stroke="#536773" stroke-width="1.7"/>
+<text x="275.0" y="357" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">68</text>
+<path d="M100 184L70 184" stroke="#126365" stroke-width="1.7"/>
+<path d="M100 184L100 196" stroke="#126365" stroke-width="1.7"/>
+<text x="90" y="177" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="normal" text-anchor="end">0</text>
+<text x="498" y="69" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">Overall X × Y × Z</text>
+<text x="498" y="99" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="normal" text-anchor="start">68 × 18 × 12 mm</text>
+<text x="498" y="143" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">40 × 8 pocket</text>
+<text x="498" y="169" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Pocket depth 5</text>
+<text x="498" y="195" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Ø6 depth 8</text>
+</svg>

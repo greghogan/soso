@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594" height="315" viewBox="0 0 594 315" role="img">
+  <title>Deck plan with a magnified clearance check between the lift fan and coin tray</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L8 4L0 8Z" fill="#102d3d"/>
+    </marker>
+  </defs>
+  <rect width="594" height="315" fill="#eff6f5"/>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#102d3d">
+    <text x="22" y="24" font-size="15" font-weight="bold">Nose</text>
+    <text x="308" y="24" font-size="15" font-weight="bold">Stern</text>
+    <g transform="translate(23 36)" stroke="#102d3d" stroke-width="1.4">
+      <rect width="340" height="260" fill="#d8e8e8"/>
+      <path d="M0 130H340" stroke="#006d70" stroke-dasharray="5 4"/>
+      <circle cx="12" cy="130" r="4" fill="#e5b859"/>
+      <g fill="#f4d390">
+        <rect x="66" y="41" width="96" height="28"/><rect x="174" y="41" width="96" height="28"/>
+        <rect x="66" y="191" width="96" height="28"/><rect x="174" y="191" width="96" height="28"/>
+        <rect x="76" y="102.5" width="28" height="55"/>
+      </g>
+      <rect x="128" y="90" width="80" height="80" fill="#abc9cc"/>
+      <circle cx="168" cy="130" r="36" fill="#006d70"/>
+      <rect x="210.5" y="97.5" width="49" height="65" fill="#fafdfd"/>
+      <rect x="280" y="90" width="30" height="80" fill="#486c81"/>
+      <path d="M316 130H334" marker-end="url(#arr)"/>
+      <g stroke="none" text-anchor="middle">
+        <text x="44" y="124">Dowel</text>
+        <text x="90" y="96">Half roll</text><text x="295" y="84">Thrust</text>
+        <text x="168" y="135" fill="white" font-weight="bold">Lift</text>
+        <text x="235" y="124">Loose</text><text x="235" y="140">coins</text>
+        <text x="168" y="24" font-weight="bold">340 × 260 mm deck</text>
+        <text x="114" y="60">Full roll</text><text x="222" y="60">Full roll</text>
+        <text x="114" y="210">Full roll</text><text x="222" y="210">Full roll</text>
+        <text x="170" y="244">Bay centers 75 mm either side of centerline</text>
+      </g>
+    </g>
+    <text x="384" y="24" font-size="15" font-weight="bold">Distance from nose</text>
+    <text x="384" y="50">Dowel 12 mm</text>
+    <text x="384" y="71">Full rolls 114 and 222 mm</text>
+    <text x="384" y="92">Lift center 168 mm</text>
+    <text x="384" y="113">Thrust near 295 mm</text>
+    <text x="384" y="149" font-size="15" font-weight="bold">Check the gap</text>
+    <g stroke="#102d3d" stroke-width="1.4">
+      <path d="M384 183H458V231H384" fill="#abc9cc"/>
+      <path d="M575 183H500V231H575" fill="#fff"/>
+      <path d="M458 208H500" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    </g>
+    <text x="479" y="177" text-anchor="middle" font-weight="bold">2.5 mm</text>
+    <text x="393" y="203">Frame</text><text x="393" y="220">208 mm</text>
+    <text x="509" y="203">Tray</text><text x="509" y="220">210.5 mm</text>
+    <text x="384" y="257">Space for the tray wall</text>
+    <text x="384" y="276">and clearance combined.</text>
+    <text x="384" y="297" font-style="italic">Gap enlarged for clarity.</text>
+  </g>
+</svg>

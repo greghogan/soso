@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 271" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="271" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<rect x="92" y="83" width="202" height="66" fill="#d9eaed" stroke="#20363b" stroke-width="3" rx="4" />
+<rect x="518" y="65" width="205" height="102" fill="#d9eaed" stroke="#20363b" stroke-width="3" rx="4" />
+<line x1="174" y1="85" x2="174" y2="147" stroke="#20363b" stroke-width="7" />
+<line x1="649" y1="67" x2="649" y2="165" stroke="#20363b" stroke-width="7" />
+<line x1="65" y1="116" x2="174" y2="116" stroke="#20363b" stroke-width="5" />
+<line x1="649" y1="116" x2="760" y2="116" stroke="#20363b" stroke-width="5" />
+<path d="M294 116 C386 116 350 188 410 188 C468 188 434 116 518 116" fill="none" stroke="#096875" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="85" y1="58" x2="157" y2="58" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="664" y1="43" x2="697" y2="43" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="189" y="220" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Driver · 12 mm bore</text>
+<text x="614" y="219" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Follower · 18 mm bore</text>
+<text x="190" y="250" font-size="22" font-weight="400" text-anchor="middle" fill="#20363b">36 mm at 6.0 N</text>
+<text x="615" y="250" font-size="22" font-weight="400" text-anchor="middle" fill="#20363b">16 mm at about 14 N</text>
+</svg>

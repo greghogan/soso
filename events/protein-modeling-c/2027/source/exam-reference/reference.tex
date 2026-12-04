@@ -1,0 +1,88 @@
+\RequirePackage{fix-cm}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.56in,top=.50in,bottom=.61in,footskip=22pt]{geometry}
+\usepackage{amsmath,array,tabularx,multicol}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Protein Modeling C}{2027}{2}{protein-modeling-c}
+\hypersetup{pdftitle={Protein Modeling C 2027: Exam reference}}
+\setlength{\parskip}{4pt}
+\setlength{\columnsep}{22pt}
+\raggedcolumns
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.19}
+\newcommand{\entry}[2]{\par\textbf{#1}\enspace #2\par}
+\begin{document}
+\raggedright\fontsize{10.8}{13.7}\selectfont
+\examheading{1 · From sequence to structure}{Read the level of organization before interpreting a visual feature.}
+\begin{multicols}{2}
+\examsection{Identify what is organized}
+\entry{Primary}{Sequence of amino acid residues, conventionally read N terminus to C terminus. A peptide bond links one residue's carbonyl carbon to the next residue's backbone nitrogen.}
+\entry{Secondary}{Local backbone patterns. In a typical alpha helix, the carbonyl of residue \(i\) accepts a backbone hydrogen bond from the N--H of residue \(i+4\). Beta strands are held in sheets by backbone hydrogen bonds; compare arrow directions for parallel vs. antiparallel.}
+\entry{Tertiary}{Three-dimensional arrangement of one polypeptide. Strand neighbors may be far apart in sequence.}
+\entry{\href{https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/biological-assemblies}{Quaternary}}{Arrangement of multiple polypeptide chains. A bound ion or nonprotein group is not an added protein subunit.}
+\examsection{\href{https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/dealing-with-coordinates}{Pick the representation}}
+\begin{tabularx}{\linewidth}{@{}p{.29\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{View}&\textbf{Good for}\\\hline
+Cartoon & Fold and relative orientation of helices and strands.\\
+Backbone trace & Chain order, connectivity and gaps.\\
+Sticks/atoms & Atom identities, side-chain geometry, ligand contacts and measurements.\\
+Surface & Accessible regions and overall shape; confirm its coloring and definition.\\\hline
+\end{tabularx}
+\entry{First check}{Identify the entry, chain and residue label. In a projection, apparent proximity and intersecting lines may be artifacts of the viewing angle.}
+\entry{Invisible segment}{Rotate before concluding it is absent. A real sequence position can lack coordinates if it is not resolved in the structure.}
+\examsection{Interpret a change in folding}
+\entry{Denaturation}{A protein can lose secondary or tertiary organization while keeping the same sequence. Measure separate structural signals to establish which levels changed.}
+\entry{\href{https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure}{Free energy}}{Nonpolar burial can change the arrangement of surrounding water. Folding constrains the chain itself. Temperature, pH and solvent affect the balance.}
+\columnbreak
+\examsection{Side-chain tendencies}
+\entry{Commonly nonpolar}{Ala A, Val V, Leu L, Ile I, Met M, Pro P, Phe F and Trp W. Nonpolar groups often pack inside soluble proteins, but interface and membrane environments differ.}
+\entry{Often polar, uncharged}{Ser S, Thr T, Asn N, Gln Q, Tyr Y and Cys C. Tyr is aromatic with a polar hydroxyl; Cys can form a covalent disulfide bond.}
+\entry{Commonly negative near neutral pH}{Asp D and Glu E. Their protonation can change with pH and surroundings.}
+\entry{Commonly positive near neutral pH}{Lys K and Arg R. Histidine H can change protonation over a comparatively accessible pH range.}
+\entry{Gly G and Pro P}{Gly's side chain is H, allowing many backbone conformations. Pro's side chain joins its backbone N, limiting conformations and eliminating the backbone N--H donor at an internal proline.}
+\examsection{Check the proposed interaction}
+\entry{Hydrogen bond}{Find a donor carrying H and an acceptor; inspect atom identities, distance and geometry, not just nearby residue labels.}
+\entry{Salt bridge}{Find opposite charges and a plausible geometry. Protonation and the local environment matter.}
+\entry{Hydrophobic association}{Reducing exposure of nonpolar area to water can favor folding. This is not a new covalent bond.}
+\entry{Disulfide}{A covalent link between cysteine side chains. Close backbone positions alone do not identify it.}
+\entry{Evidence limit}{A static structure suggests possible contacts. Measure affinity or kinetic rates separately.}
+\examsection{Influenza and the immune response}
+\entry{Virus}{Influenza is an enveloped RNA virus with hemagglutinin and neuraminidase on its surface. At State/National, connect hemagglutinin recognition of sialic-acid-containing receptors with the attachment step. Successful infection also requires later steps.}
+\entry{Immunity}{Innate defenses act early. Plasma cells make antibodies that recognize specific antigens. Some T cells recognize infected cells. Evidence of antibody binding alone does not establish protection.}
+\end{multicols}
+\clearpage
+\examheading{2 · Coordinates, assembly and model checks}{Match chain, residue and atom; then choose the measurement.}
+\begin{multicols}{2}
+\examsection{One straight-line distance}
+\[
+d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}
+\]
+\entry{C\(\alpha\)}{The alpha carbon is a backbone landmark. A C\(\alpha\)-to-C\(\alpha\) distance need not be the closest distance between side chains.}
+\entry{Ångström}{\(1\,\text{Å}=0.1\,\mathrm{nm}=10^{-10}\,\mathrm m\). Do not mix coordinate units with model units.}
+\entry{Separation in sequence}{For positions 4 and 66 on the same consecutively numbered chain: 62 steps, 61 intervening residues. In a deposit with gaps or insertion codes, count from the sequence rather than subtracting labels blindly.}
+\entry{Example: 1UBQ}{Phe 4 and Thr 66 have differences −3.560, −0.674 and +2.694 Å. Distance is about 4.52 Å. At 2 mm per Å the corresponding model span is about 9.0 mm.}
+\entry{Read the precision}{Resolution describes the experiment. Individual atom positions can have different support. Check occupancy, alternate positions and missing atoms before measuring.}
+\examsection{Which chain count?}
+\entry{Asymmetric unit}{The portion of a crystal structure that generates the crystal by symmetry.}
+\entry{Biological assembly}{Molecules believed to function together. An assembly can use part of the deposited unit, all of it, or additional symmetry copies.}
+\entry{Read both numbers}{A tetramer of two alpha and two beta chains has four protein-chain copies, two types. The asymmetric-unit view need not show four.}
+\examsection{Match coordinate records}
+\entry{Identity}{Write the entry, model, chain, residue label and atom name for both endpoints. If atoms have alternate positions, record the chosen conformer.}
+\entry{Aligned states}{Rigid rotation and translation preserve true distances. Compare the same atom pairs before concluding that two conformations differ.}
+\columnbreak
+\examsection{Compare a physical model}
+\entry{Scale}{Model span = structural span \(\times\) scale. Signed error = actual − intended. Relative error magnitude = absolute error divided by intended span.}
+\entry{Same endpoints}{Compare straight landmark spacing across the model; do not use a curved backbone length for the same question.}
+\entry{Orientation}{Trace from N to C. Check two perpendicular views and a landmark away from the common plane before accepting handedness. A mirror image can preserve every pairwise distance.}
+\entry{Paper barrel}{Alternating strand directions around a closed ring with odd strand count leaves at least one same-direction join. It is a constraint on that diagram, not a claim about every barrel.}
+\examsection{Read a data comparison}
+\entry{Evidence versus inference}{Write what was observed, what relationship supports the conclusion, and one plausible alternative. Keep a drawing's schematic simplifications separate from omissions in the underlying coordinates.}
+\entry{Structure and function}{Compare the same chain and region in the same representation. Look for a matched control or independent measurement before attributing a functional change to one contact.}
+\entry{Contrast}{More exposed surface in one selected view may reflect orientation, representation or assembly selection. Match those settings before describing a difference.}
+\entry{Affinity}{For one-site equilibrium binding, \(K_{\mathrm d}\) equals the free ligand concentration at half occupancy. Under matched conditions, lower \(K_{\mathrm d}\) means tighter binding.}
+\entry{Coordinate sources}{\href{https://doi.org/10.2210/pdb1UBQ/pdb}{Vijay-Kumar, Bugg and Cook, 1UBQ}. See \href{https://pdb101.rcsb.org/motm/01}{RCSB PDB-101 Myoglobin} for heme and protein-chain context.}
+\examsection{2027 written-exam materials}
+Each participant may use one duplex Letter sheet. The device is for supervisor-provided JUDE and the Jmol Quick Reference Sheet. The \href{https://www.soinc.org/book/export/html/222}{official clarifications} disallow calculators and other offline device resources.
+\end{multicols}
+\end{document}

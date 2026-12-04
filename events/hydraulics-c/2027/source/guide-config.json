@@ -1,0 +1,61 @@
+{
+  "name": "Hydraulics C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "hydraulics-study.json",
+      "Study guide",
+      "Choose and test fluid models from pressure readings, flow rates and settling measurements."
+    ],
+    [
+      "build",
+      "hydraulics-build.json",
+      "Build guide",
+      "Build a selective syringe pusher and measure its reach, sweep and response."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/hydc-study-cover.svg",
+    "build": "../../hydraulics-b/2027/source/figures/hyd-build-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Where does the pressure go?",
+    "build": "Can your pusher pass one battery without moving it?"
+  },
+  "cover_purposes": {
+    "study": "Compare pressure taps, model a flow restriction and interpret a measured fall.",
+    "build": "Separate reach from sweep, then test both on unfamiliar layouts."
+  },
+  "compact_print_sources": true,
+  "models": [
+    {
+      "path": "interactives/tube-losses.html",
+      "title": "Tube loss comparison",
+      "description": "Change the constraint from equal flow to equal pressure. Check the predicted flow regime before trusting the model."
+    }
+  ],
+  "introduction": "Choose the right fluid model for the written test, then apply force, travel and flow tradeoffs to a battery pusher.",
+  "interactive_descriptions": {
+    "study": "The offline tube activity compares flow and pressure under different constraints.",
+    "build": "The offline tube activity compares modeled flow losses before you test the device."
+  },
+  "source_imports": [
+    {
+      "file": "events/hydraulics-b/2027/source/source-registry.json",
+      "ids": [
+        "HY-TRIAL",
+        "HY-VA",
+        "HY-VA-SCORE",
+        "HY-STATIC",
+        "HY-GAS",
+        "HY-FLOW",
+        "HY-WATER",
+        "HY-POLICY",
+        "HY-PURGE",
+        "HY-CELL"
+      ]
+    }
+  ]
+}

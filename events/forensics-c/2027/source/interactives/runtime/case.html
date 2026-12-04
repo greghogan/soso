@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chromatogram comparison bench · Forensics C</title>
+  <link rel="stylesheet" href="case.css">
+  <script defer src="case.js"></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Guide"><a href="../study-guide.html#forc-chromatography">Study guide</a></nav>
+  <h1>Chromatogram comparison bench</h1>
+  <p>Two references can fit the same plate. Measure the questioned bands and test the candidate set on a second solvent system.</p>
+  <div class="controls">
+    <label>Plate <select id="plate"><option value="0">Plate 1 · solvent A</option><option value="1">Plate 2 · solvent B</option></select></label>
+    <label>Matching tolerance <select id="tolerance"><option value="0">0 mm</option><option selected value="1">1 mm</option><option value="2">2 mm</option></select></label>
+  </div>
+  <div class="comparison">
+    <figure>
+      <svg viewBox="0 0 385 256" role="img" aria-labelledby="plate-title plate-desc">
+        <title id="plate-title">Four modeled TLC lanes</title>
+        <desc id="plate-desc">Bands in the questioned and three reference lanes. The adjacent table lists their distances.</desc>
+        <g id="plot"></g>
+      </svg>
+      <figcaption>Each scene or reference band belongs to its lane. The dashed line marks the solvent front.</figcaption>
+    </figure>
+    <div>
+      <table>
+        <caption>Spot centers from the origin</caption>
+        <thead><tr><th scope="col">Lane</th><th scope="col">Lower, mm</th><th scope="col">Upper, mm</th></tr></thead>
+        <tbody id="measurements"></tbody>
+      </table>
+      <p id="front"></p>
+      <form id="answer">
+        <label><span>Questioned lower R<sub>f</sub></span> <input type="number" step="any" id="lower" min="0" max="1" required></label>
+        <label><span>Questioned upper R<sub>f</sub></span> <input type="number" step="any" id="upper" min="0" max="1" required></label>
+        <button>Check factors</button>
+        <button type="button" id="reset-case">Reset</button>
+        <p id="feedback" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <details>
+    <summary>Check the candidate set</summary>
+    <p id="candidate" aria-live="polite"></p>
+    <p id="both" aria-live="polite"></p>
+    <p>Compatibility requires both bands to agree within the selected absolute distance. Each plate uses that rule separately. Identical spots can still represent different chemicals.</p>
+  </details>
+</main>
+</body>
+</html>

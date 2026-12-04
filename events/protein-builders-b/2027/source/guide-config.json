@@ -1,0 +1,51 @@
+{
+  "name": "Protein Builders B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "protein-study.json",
+      "Study guide",
+      "Read backbone patterns, explain side-chain chemistry and reason from measured molecular structures."
+    ],
+    [
+      "build",
+      "protein-build.json",
+      "Build guide",
+      "Space and fold a model, label plausible contacts and rehearse its table assessment."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/study-cover.svg",
+    "build": "assets/diagrams/build-cover.svg"
+  },
+  "image_led_covers": [
+    "study",
+    "build"
+  ],
+  "cover_questions": {
+    "study": "What changes when two residues move closer?",
+    "build": "Can a judge read your fold from the table?"
+  },
+  "cover_purposes": {
+    "study": "Connect sequence, geometry and chemistry to a defensible prediction.",
+    "build": "Build two contexts from three-letter codes and explain the model in writing."
+  },
+  "compact_print_sources": true,
+  "print_sources_in_columns": true,
+  "models": [
+    {
+      "title": "Protein fold rehearsal",
+      "path": "interactives/fold-practice.html",
+      "description": "Compare two contexts, check placement and contacts, and rehearse the 30-minute build and 20-minute written stages."
+    }
+  ],
+  "interactive_rules_reference": "2027 Division B manual, B67–B68, §§2–4",
+  "interactive_rules_checked": "30 November 2026",
+  "introduction": "Build from a supplied sequence, compare folds, and trace written predictions back to the chemistry.",
+  "interactive_descriptions": {
+    "study": "The offline fold rehearsal gives two original sequences and a contact and spacing check.",
+    "build": "The offline rehearsal includes the two practice cases, a staged timer and an answer key."
+  }
+}

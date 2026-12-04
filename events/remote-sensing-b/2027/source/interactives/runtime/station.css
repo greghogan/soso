@@ -1,0 +1,63 @@
+:root{color-scheme:light;--ink:#102d3d;--accent:#006d70;--sea:#eff6f5;--rule:#b5cdcc;accent-color:var(--accent)}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
+main{max-width:78rem;margin:auto;padding:1.5rem clamp(1rem,4vw,2.5rem) 4rem}
+a{color:var(--accent);text-underline-offset:.16em}
+:focus-visible{outline:3px solid #ad5a00;outline-offset:3px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em;margin:0 0 .6em}
+h1{font-size:clamp(2rem,4.6vw,3.45rem);margin-bottom:.3em}
+h2{font-size:1.4rem}
+h3{margin-top:1rem}
+p{font:1.14rem/1.5 Georgia,serif;margin:.4rem 0 1rem;max-width:75ch}
+.eyebrow{color:var(--accent);font:700 .8rem/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .7rem}
+.bands{white-space:nowrap}
+figure{margin:0}
+.workbench{padding-top:1.2rem;margin-top:1.5rem;border-top:2px solid var(--ink)}
+.enhanced .workbench{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,3vw,3rem)}
+.date-key{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}
+button{min-height:2.75rem;padding:.45rem .3rem;background:white;border:1px solid var(--rule);border-radius:.2rem;color:var(--accent);font:650 .93rem/1.25 system-ui,sans-serif;cursor:pointer}
+button:hover,summary:hover{background:var(--sea)}
+button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}
+label,.pair figcaption{font-size:.88rem;font-weight:650;display:block;margin-top:.75rem}
+label[for=boundary]{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem}
+label span,.pair figcaption span{font-weight:450}
+#boundary{display:block;width:100%;height:1.8rem;margin:.1rem 0 .45rem;cursor:ew-resize}
+.views,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;position:relative}
+.image img{display:block;width:100%;height:auto}
+.image figcaption,.attribution{font-size:.9rem}
+.attribution{border-top:1px solid var(--rule);padding-top:.75rem;margin:1rem 0 2rem;color:#455e67}
+.original-views{margin-top:.3rem}
+.seam,.marker,.map-key,.frame{display:none}
+.views.overlay{display:block;aspect-ratio:1;background:#203734}
+.overlay .image{position:absolute;inset:0;pointer-events:none}
+.overlay .before{z-index:1;clip-path:inset(0 calc(100% - var(--december,50%)) 0 0)}
+.overlay figcaption{display:none}
+.overlay .image a{visibility:hidden}
+.overlay .image img{visibility:visible}
+.overlay .seam{position:absolute;z-index:2;left:var(--december,50%);top:0;bottom:0;border-left:2px solid white;display:block;filter:drop-shadow(0 0 3px #071b16)}
+.overlay .frame{display:block;position:absolute;z-index:3;left:var(--x);top:var(--y);width:var(--span);height:var(--span);border:3px solid #ffe294;box-shadow:0 0 0 1px #102d3d,inset 0 0 0 1px #102d3d}
+.overlay .marker{position:absolute;z-index:4;transform:translate(-50%,-50%);width:1.8rem;height:1.8rem;border:2px solid #142925;border-radius:50%;background:#fff;color:#142925;text-align:center;font-weight:750;line-height:1.55rem}
+.overlay.marked .marker{display:block}
+.overlay .map-key{position:absolute;display:flex;flex-direction:column;z-index:4;left:4%;bottom:3%;width:12.7%;padding:.2rem 0;background:#fff;color:#152924;text-align:center;line-height:1.35;font-size:clamp(.62rem,1.8vw,.8rem);font-weight:700}
+.map-key span:last-child{border-bottom:2px solid currentColor}
+.marker-a{left:30%;top:53%}.marker-b{left:68%;top:27%}.marker-c{left:89%;top:5.5%}
+/* Keep the small reservoir visible. The pointer ends at the west edge of C. */
+.overlay .marker-c{transform:translate(calc(-100% - 7px),-50%)}
+.marker-c::after{position:absolute;left:100%;top:50%;transform:translateY(-50%);content:"";border:6px solid transparent;border-left:9px solid #fff}
+.detail{aspect-ratio:1;overflow:hidden;margin-top:.4rem}
+.detail img{display:block;width:var(--enlargement);max-width:none;height:auto;transform:translate(calc(-1 * var(--x)),calc(-1 * var(--y)))}
+#extent{font:.85rem/1.4 system-ui,sans-serif;color:#455e67;margin:.55rem 0}
+details{background:var(--sea);border-left:3px solid var(--accent);max-width:50rem}
+details p{padding:.5rem 1rem 1rem;margin:0}
+summary{padding:.7rem 1rem;color:var(--accent);font-weight:650;cursor:pointer}
+@media(max-width:56rem){
+  main{max-width:43rem}
+  .enhanced .workbench{grid-template-columns:1fr}
+}
+@media(max-width:32rem){
+  .views:not(.overlay){grid-template-columns:1fr}
+  button{font-size:.83rem}
+  .pair{gap:.5rem}
+  .pair figcaption span{display:block}
+  .overlay .marker{width:1.4rem;height:1.4rem;font-size:.8rem;line-height:1.1rem}
+}

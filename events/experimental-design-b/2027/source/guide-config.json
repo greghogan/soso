@@ -1,0 +1,33 @@
+{
+  "name": "Experimental Design B",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "experimental-design-study.json",
+      "Study guide",
+      "Design a fair test, collect honest data, and make a claim you can defend."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/ed-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Could another team reproduce your result?"
+  },
+  "cover_purposes": {
+    "study": "Plan quickly, measure consistently, and show exactly what your evidence can support."
+  },
+  "introduction": "A strong experiment tells one coherent story from the question through the measurements to the conclusion.",
+  "models": [
+    {
+      "path": "interactives/practice.html",
+      "title": "Timed design and analysis practice",
+      "description": "Open the wicking records at the timed handoff. Then compare a lower bound and an unusual ramp result."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "The offline timer releases the wicking records at the 20-minute handoff. A shorter practice setting uses the same sequence."
+  },
+  "compact_print_sources": true
+}

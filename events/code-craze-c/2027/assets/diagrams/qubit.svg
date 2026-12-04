@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="242" viewBox="0 0 720 242" role="img"><title>One and two Hadamard gate measurement circuits</title>
+<text x="23" y="29" text-anchor="start" fill="#193947" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700">PREPARE THE SAME INPUT TWICE</text>
+<text x="28" y="96" text-anchor="start" fill="#193947" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="400">Input |0⟩</text>
+<path d="M128 90L480 90" fill="none" stroke="#315d65" stroke-width="2.5"/>
+<rect x="170" y="66" width="48" height="48" rx="5" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<text x="194" y="97" text-anchor="middle" fill="#0d686a" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700">H</text>
+<rect x="395" y="66" width="88" height="48" rx="5" fill="#f0f5f5" stroke="#193947" stroke-width="2"/>
+<text x="439" y="96" text-anchor="middle" fill="#193947" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400">Measure</text>
+<text x="512" y="84" text-anchor="start" fill="#193947" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="400">P(0) = ½</text>
+<text x="512" y="113" text-anchor="start" fill="#193947" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="400">P(1) = ½</text>
+<text x="28" y="201" text-anchor="start" fill="#193947" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="400">Input |0⟩</text>
+<path d="M128 195L480 195" fill="none" stroke="#315d65" stroke-width="2.5"/>
+<rect x="170" y="171" width="48" height="48" rx="5" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<text x="194" y="202" text-anchor="middle" fill="#0d686a" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700">H</text>
+<rect x="280" y="171" width="48" height="48" rx="5" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<text x="304" y="202" text-anchor="middle" fill="#8d4d20" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700">H</text>
+<rect x="395" y="171" width="88" height="48" rx="5" fill="#f0f5f5" stroke="#193947" stroke-width="2"/>
+<text x="439" y="201" text-anchor="middle" fill="#193947" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400">Measure</text>
+<text x="512" y="189" text-anchor="start" fill="#193947" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="400">P(0) = 1</text>
+<text x="512" y="218" text-anchor="start" fill="#193947" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="400">P(1) = 0</text>
+</svg>

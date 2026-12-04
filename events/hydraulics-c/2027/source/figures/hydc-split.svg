@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 262" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="262" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<path d="M60 103H310Q355 103 390 81L492 40H744V80H500L399 125Q365 144 340 145Q383 145 414 163L499 202H744V245H491L388 204Q348 182 306 182H60Z" fill="#d9eaed" stroke="#20363b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="141" x2="285" y2="141" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="497" y1="61" x2="729" y2="61" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="500" y1="222" x2="729" y2="222" stroke="#20363b" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="60" y="73" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Inflow · 15.1 mL/s</text>
+<text x="519" y="27" font-size="20" font-weight="700" text-anchor="start" fill="#20363b">Outflow · 5.0 mL/s</text>
+<text x="519" y="182" font-size="20" font-weight="700" text-anchor="start" fill="#20363b">Outflow · 10.1 mL/s</text>
+<text x="60" y="221" font-size="21" font-weight="400" text-anchor="start" fill="#20363b">8.0 mm bore</text>
+<text x="606" y="106" font-size="19" font-weight="400" text-anchor="middle" fill="#20363b">4.0 mm bore</text>
+<text x="606" y="152" font-size="19" font-weight="400" text-anchor="middle" fill="#20363b">5.0 mm bore</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="219" viewBox="0 0 740 219" font-family="DejaVu Sans,sans-serif">
+<title>Height repeat</title>
+<rect x="0" y="0" width="740" height="219" rx="15" fill="#ecf4ef" stroke="none"/>
+<text x="50" y="30" text-anchor="start" font-size="20" font-weight="700" fill="#102f38">Qualifying height (mm)</text>
+<path d="M136.0 56V169" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136.0" y="193" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">90</text>
+<path d="M179.5 56V169" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="179.5" y="193" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">95</text>
+<path d="M223.0 56V169" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223.0" y="193" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">100</text>
+<path d="M266.5 56V169" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="266.5" y="193" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">105</text>
+<path d="M310.0 56V169" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310.0" y="193" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">110</text>
+<path d="M353.5 56V169" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="353.5" y="193" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">115</text>
+<path d="M397.0 56V169" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="397.0" y="193" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">120</text>
+<text x="117" y="94" text-anchor="end" font-size="18" font-weight="700" fill="#102f38">Control</text>
+<circle cx="170.8" cy="89" r="8" fill="#176463" stroke="#102f38" stroke-width="1.2"/>
+<circle cx="231.7" cy="89" r="8" fill="#176463" stroke="#102f38" stroke-width="1.2"/>
+<circle cx="188.2" cy="89" r="8" fill="#176463" stroke="#102f38" stroke-width="1.2"/>
+<text x="117" y="153" text-anchor="end" font-size="18" font-weight="700" fill="#102f38">Changed</text>
+<circle cx="310.0" cy="148" r="8" fill="#9e452d" stroke="#102f38" stroke-width="1.2"/>
+<circle cx="249.1" cy="148" r="8" fill="#9e452d" stroke="#102f38" stroke-width="1.2"/>
+<rect x="445" y="122" width="259" height="43" rx="7" fill="#fff8e9" stroke="#97664d"/>
+<text x="460" y="149" text-anchor="start" font-size="17" font-weight="700" fill="#9e452d">1 collapse before 5 s</text>
+</svg>

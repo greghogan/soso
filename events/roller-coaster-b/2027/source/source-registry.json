@@ -1,0 +1,98 @@
+{
+  "sources": [
+    {
+      "id": "R1",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Roller Coaster B, B46–B48, §§1–6"
+    },
+    {
+      "id": "R2",
+      "title": "Roller Coaster B event resources",
+      "url": "https://www.soinc.org/roller-coaster-b",
+      "locator": "Competition overview and links"
+    },
+    {
+      "id": "R3",
+      "title": "Official event scoresheets",
+      "url": "https://www.soinc.org/scoresheets",
+      "locator": "2027 Roller Coaster B workbook v1.0.0 and October 20 team checklist"
+    },
+    {
+      "id": "R4",
+      "title": "Roller Coaster B: official 2023 National Tournament photograph",
+      "url": "https://www.soinc.org/sites/default/files/22e33d55cc950a1b08a1155cc09619b6.jpeg",
+      "locator": "Observe the visible structure, not a timing result"
+    },
+    {
+      "id": "R5",
+      "title": "Science Olympiad Building and Tools Policy",
+      "url": "https://www.soinc.org/building-and-tools-policy",
+      "locator": "Student design and construction"
+    },
+    {
+      "id": "R6",
+      "title": "Build a Paper Roller Coaster",
+      "url": "https://inl.gov/content/uploads/2023/04/Build-a-Paper-Roller-Coaster-Lesson-Plan.pdf",
+      "locator": "Idaho National Laboratory, p. 2"
+    },
+    {
+      "id": "R7",
+      "title": "PLA and PETG material guidance",
+      "url": "https://help.prusa3d.com/article/pla_2062",
+      "locator": "Prusa Knowledge Base"
+    },
+    {
+      "id": "R8",
+      "title": "Modeling with 3D printing in mind",
+      "url": "https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135",
+      "locator": "Prusa Knowledge Base, fits and tolerances"
+    },
+    {
+      "id": "R9",
+      "title": "Science Olympiad general FAQs",
+      "url": "https://www.soinc.org/book/export/html/224",
+      "locator": "Student design of 3D printed parts"
+    },
+    {
+      "id": "FAQ",
+      "title": "Official Division B rules FAQs",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Roller Coaster B"
+    },
+    {
+      "id": "PHOTO",
+      "title": "Roller Coaster B: official testing photograph",
+      "url": "https://www.soinc.org/sites/default/files/2I0A1721.jpg",
+      "locator": "Organizer’s view of the test apparatus"
+    },
+    {
+      "id": "UCSB",
+      "title": "Loop the Loop",
+      "author": "University of California, Santa Barbara",
+      "url": "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/16.33.html",
+      "locator": "Rolling ball on two contacts"
+    },
+    {
+      "id": "video-current",
+      "title": "2027 Roller Coaster Event Guide",
+      "author": "Science Olympiad TV with Ceann Cha",
+      "url": "https://www.youtube.com/watch?v=BxP_JN9NyH4&t=24s",
+      "locator": "0:24 pencil release, 1:24 access to timing tracks, 3:24 loop crossing, 4:24 and 5:12 lift demonstrations"
+    },
+    {
+      "id": "video-card",
+      "title": "2024 Competitive STEM Paper Roller Coaster",
+      "author": "Andrew Gatt",
+      "url": "https://www.youtube.com/watch?v=nUEFooGNxTs&t=5s",
+      "locator": "0:05–0:30 deck and channel transfers, 2024 Division B prototype"
+    },
+    {
+      "id": "rolling-openstax",
+      "title": "University Physics Volume 1, Rolling Motion",
+      "author": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "locator": "§11.1, energy and rotation without slipping"
+    }
+  ]
+}

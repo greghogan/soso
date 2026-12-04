@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.DS_Store
+/.venv/
+/build/
+/.soso-build.lock/
+
+# Local inputs and working state, not publication sources.
+/assets/
+/private-resources/
+
+# Local environment variables.
+.env
+/.env.*
+!.env.example
+
+# Approved generated products are stored by checksum in the asset cache.
+/shared/print-lab/solids/*.step
+/shared/print-lab/solids/*.stl
+/shared/print-lab/assemblies/*.step
+/shared/print-lab/assemblies/*.png
+/shared/print-lab/previews/*.png
+/events/engineering-cad-c/2027/assets/fixtures/**/*.step

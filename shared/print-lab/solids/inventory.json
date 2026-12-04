@@ -1,0 +1,828 @@
+{
+  "axle-v-block": {
+    "size_mm": [
+      28.0,
+      14.0,
+      16.0
+    ],
+    "volume_mm3": 5726.41,
+    "triangles": 24,
+    "sha256": {
+      "py": "ddd6234daff9fb5f6a64488a7906a634be7d2ea3627e1a06359f84806596d7b0",
+      "step": "722310436e39344518431c24dbaf0f38a87e71de701fc8877369300dd5c7813d",
+      "stl": "a60ee0f6062d1bd8cdf9a8ccc522b27fc7c4f86939c2f086478f1c4e7aa4482e"
+    }
+  },
+  "bench-card": {
+    "size_mm": [
+      38.0,
+      30.0,
+      0.9
+    ],
+    "volume_mm3": 998.23,
+    "triangles": 24,
+    "sha256": {
+      "py": "205bfecdfd148f38abfb5be8967ee6e474cb9059b5a47f074ff0a327ac14e18b",
+      "step": "8208f17b568f2dfd2419c7979f3a5b3a554d4e5378138d37830e7e42a3fd0837",
+      "stl": "59fb5aff25c7c315afab9a035b05c87801f3eeca0fdf3d293f4c9534eb1d38e6"
+    }
+  },
+  "bench-card-foot": {
+    "size_mm": [
+      42.0,
+      32.0,
+      10.0
+    ],
+    "volume_mm3": 3468.48,
+    "triangles": 92,
+    "sha256": {
+      "py": "fa6159113f8533229856b2e658fcd274f0433e37445da837e6832ecd97abe2e3",
+      "step": "4266f18768daa7d8048b7da9abc1fe7b76c198fad14ed085a9a401a9ccd6c114",
+      "stl": "305698260c74512a12e3f22402ef8d6a88c4f760ea11a9c09f62381d4060a463"
+    }
+  },
+  "boom-pad-locator": {
+    "size_mm": [
+      142.0,
+      26.0,
+      3.0
+    ],
+    "volume_mm3": 9234.79,
+    "triangles": 7256,
+    "sha256": {
+      "py": "018063797694382a6a7a4997f480a48af53a8899ae7e2d6f4ea1eb4b2f203999",
+      "step": "9f9392808676e95ce245d7f26870c412f7cdf124fd6ae401a412f6f522b5f1b0",
+      "stl": "e11d54b226acadd703f611f1598152d4f2dd4746a29c9ce54beb03c9fb8da71d"
+    }
+  },
+  "boomilever-seat-spacer": {
+    "size_mm": [
+      34.0,
+      32.0,
+      7.0
+    ],
+    "volume_mm3": 6217.75,
+    "triangles": 4584,
+    "sha256": {
+      "py": "11d9270dc8d3835cdc39b8d31c424b01c484dc563b40a2a049c37eba7b071200",
+      "step": "65da2051709030120abf03436bfd299a41676b0aee79bc5a08889b5724db6a6a",
+      "stl": "b41c229d871fd08ce015780879f89fbefb4b9f24acf64008ab57ffea2f6776ac"
+    }
+  },
+  "bore-ladder": {
+    "size_mm": [
+      60.0,
+      18.0,
+      5.0
+    ],
+    "volume_mm3": 4277.09,
+    "triangles": 2048,
+    "sha256": {
+      "py": "0d7f9945c65a0b0bad12931693b892bfdfcbb9bd0e6069546aa33396fc7c2d6a",
+      "step": "dd88a3ebd69f3fda72719b029e70dfcf2637d2e22b9123002bf77b1114c81a53",
+      "stl": "feab69e2f110c8ed3a68335e505c42e4dfbb21d801d056645052df032effe444"
+    }
+  },
+  "canopy-corner-template": {
+    "size_mm": [
+      105.0,
+      105.0,
+      2.4
+    ],
+    "volume_mm3": 8413.45,
+    "triangles": 536,
+    "sha256": {
+      "py": "6b9c8cb4b9839459ed68ac1a2c7f55535e8d5fcf7a14822015ca64e49643e636",
+      "step": "2ec8bca5870e68707ee7a5a859bc25bbfdef598fd5f63f3f2f0a5f5c6c0f0974",
+      "stl": "8871badcd95c6a480fb121b7057086ddb0f6beaf7d709221c7b5ce31b3893972"
+    }
+  },
+  "chute-card-former": {
+    "size_mm": [
+      46.0,
+      56.0,
+      8.0
+    ],
+    "volume_mm3": 8700.34,
+    "triangles": 1080,
+    "sha256": {
+      "py": "d01334558d7da21385ce1260bcffe1a85f93a13722f771308b2b416055383722",
+      "step": "05e904b26e2b74008d6fe30d98dacbb85a794684a02b38651a9f30eb31517f6a",
+      "stl": "04ad59a4f84b8ab9ea4a46d6c9d679d073a5e2fd148fdc3486b3f4f545341c5f"
+    }
+  },
+  "chute-line-comb": {
+    "size_mm": [
+      72.0,
+      24.0,
+      3.0
+    ],
+    "volume_mm3": 4627.83,
+    "triangles": 1732,
+    "sha256": {
+      "py": "2a22db1853d303870bec9af5605227f24c6ce14058b27f25b2040751834fc6f9",
+      "step": "bceac4520d0c398ab054ebb4c7a05939594bb10888117cfc571fba100229403b",
+      "stl": "1de880851ab7e118a6d05ea16d1632c1aec0efaa087171c7375dd21ba1280d23"
+    }
+  },
+  "coaster-entry": {
+    "size_mm": [
+      36.0,
+      46.0,
+      28.44
+    ],
+    "volume_mm3": 13296.14,
+    "triangles": 1076,
+    "sha256": {
+      "py": "1532b8801a831e094a06e2247a0be6a524c1a9e685ce6892249b5f7078d901e9",
+      "step": "e1727e279dc1a2d3d2f5a09ada045fe5a8e67a3299723ce45ac72c2bbd0a50eb",
+      "stl": "729db2492b95cd5eceb3d3ed9656cfde55bcee8281508eacd7e9882cca1e5b9d"
+    }
+  },
+  "coaster-exit": {
+    "size_mm": [
+      32.0,
+      46.0,
+      21.0
+    ],
+    "volume_mm3": 5210.33,
+    "triangles": 1100,
+    "sha256": {
+      "py": "b0a2fa0722f9a5c62bef10d3109c9e044aff17de1457533e5fd063d595342342",
+      "step": "8e54e3dd51283c638d74b4790e7744549cef044812dcccf9cfba236c35df48a3",
+      "stl": "ceb37ba72224cf609ac012536a2d0558b18af285d59798ed5a501a879ccf7ee4"
+    }
+  },
+  "coaster-joint-saddle": {
+    "size_mm": [
+      80.0,
+      47.3,
+      6.4
+    ],
+    "volume_mm3": 13323.72,
+    "triangles": 4092,
+    "sha256": {
+      "py": "1c2c1b28ddbbe29b03edffaaf6ff30a81b1d4607ef3624e0a3d13acfd8747b76",
+      "step": "3a467950936ed5baa399bf464ac61323be7167b17f245f49e806ccfad4599d60",
+      "stl": "c476ee283c0a09f0477d58764c35785a808b32640bd67d745d356fb4ca1fd718"
+    }
+  },
+  "coaster-return": {
+    "size_mm": [
+      66.0,
+      132.0,
+      27.0
+    ],
+    "volume_mm3": 31609.63,
+    "triangles": 7636,
+    "sha256": {
+      "py": "92c3399dff8621d04439558f2048dd47d1d7fd4a37ca6fb56035691d2e773ebc",
+      "step": "2eb3b045fb1e12ca0dbd0705a7b87458dfcc8d741a0ef588c95c8aba6211071b",
+      "stl": "cda42f3c15855e3f7df8cdb80e59b497ab8581e9432b25b68b66c93dbd9c1cbf"
+    }
+  },
+  "coaster-track-coupon": {
+    "size_mm": [
+      70.0,
+      42.0,
+      20.0
+    ],
+    "volume_mm3": 10826.05,
+    "triangles": 1084,
+    "sha256": {
+      "py": "991499f45cb66fc066e0dcdd9aec2a66a199ca9237eef8abff9e6ce923d6a150",
+      "step": "ec4be365678005f7315f728ff3ecec38dbf09238824851452c8dd73303967384",
+      "stl": "fa75620279a6bf1eb68e42530327aee45d87ad5c15abf299bfc6b66d0bc4cd4e"
+    }
+  },
+  "coin-throat": {
+    "size_mm": [
+      34.5,
+      30.0,
+      4.0
+    ],
+    "volume_mm3": 2614.8,
+    "triangles": 48,
+    "sha256": {
+      "py": "dda6c34121ba3af50626c89f5a7910ee4601e0a2102f38e26010c2a5730f0b84",
+      "step": "af5e07c975c75fd34775aa9b51ab9f2d0107ee9e0c28d5a03100506d541fabc7",
+      "stl": "cec74b28b6750f23f4074296e3cd1bf8f5ffdb6898b673713696a7c2e0b2de79"
+    }
+  },
+  "cross-pin": {
+    "size_mm": [
+      12.0,
+      12.0,
+      24.0
+    ],
+    "volume_mm3": 1457.7,
+    "triangles": 1004,
+    "sha256": {
+      "py": "c929d9e75e742e15a0e98a5b6c4dd0133ab0e265b1003b68e5f978e3da99eb3d",
+      "step": "64fcc5e4c4ca0a76ba5ba611233642c20c70a4de4f6fccb789c7f4b4bfda2a02",
+      "stl": "d945a8647ab9de44c2af4504b7dc02a4ce823c0f76d78b5fd98ed3a5f37bf7c6"
+    }
+  },
+  "ev-bearing-body": {
+    "size_mm": [
+      38.0,
+      30.0,
+      9.2
+    ],
+    "volume_mm3": 8024.61,
+    "triangles": 3568,
+    "sha256": {
+      "py": "e9dbc659bab38236a42c2ce0a895015a9efba87c4dcf7090939c4ac80f7cde5c",
+      "step": "5ff8edb231c0898e6fc47652d8362ab938e85edbb0b838d2165190611f1a5b5d",
+      "stl": "ee6d8da0f2fd4a616379ea4cc7129878b3e96013b9865e58d11471a8866fabbe"
+    }
+  },
+  "ev-bearing-cap": {
+    "size_mm": [
+      38.0,
+      30.0,
+      4.0
+    ],
+    "volume_mm3": 2851.8,
+    "triangles": 3072,
+    "sha256": {
+      "py": "aa1dfbc8abbd70b1037496480273e6c1c9a54ae75c86f89d052d8b66c329670e",
+      "step": "3424a8d101ac61ad85dad45eb496d5fe87e85ce0f1ecb109a40449ba8f5320bd",
+      "stl": "a8f8f7198708d149139937056973c251b944e54181107cb54f9b2056a24b5738"
+    }
+  },
+  "flight-balance-stand": {
+    "size_mm": [
+      78.0,
+      58.0,
+      46.0
+    ],
+    "volume_mm3": 8941.31,
+    "triangles": 1536,
+    "sha256": {
+      "py": "38d6d6984c45ccde9323527186d4e83be6095d20f1ea5a3580acf380f0a4e6d8",
+      "step": "457e8b448722814aa00b3c4003f2e6a95aff61fe6342d6b9eedd8a6ef6fa2f2c",
+      "stl": "3bcb11854381ec6c04966676f9831faef19f4ba2c739db54881c4b50799fe87d"
+    }
+  },
+  "glider-tip-jig": {
+    "size_mm": [
+      52.238,
+      34.0,
+      15.125
+    ],
+    "volume_mm3": 7727.14,
+    "triangles": 604,
+    "sha256": {
+      "py": "0ebd61631916920fd5a4ec53c27723ed3bbcd2be7069a7a7de0ab0d83e5bae5c",
+      "step": "9cfdf31878a84cffc936b0c0ecc3ac0de1c5fc35710c050738a73eb7b26cd9a4",
+      "stl": "6009a0516ecd9c2ae0e4d939da7b01ce88d895e3c720f769b4d2cec5b1006634"
+    }
+  },
+  "hover-roll-keeper": {
+    "size_mm": [
+      49.0,
+      10.0,
+      3.2
+    ],
+    "volume_mm3": 1162.55,
+    "triangles": 2048,
+    "sha256": {
+      "py": "ba9983c3c030572fc1ab0cc3d5ff6a26c45561319d39ca00447333f745da0a4e",
+      "step": "4ce86b409915bf0e01f17418686a636ced42ecf4b56d39bc4ef6d0708908e3d6",
+      "stl": "107697793f97f39257fb6f08bb9e7944721bb63e67804e75ecab8a9b40ceb59b"
+    }
+  },
+  "hover-roll-tray": {
+    "size_mm": [
+      49.0,
+      99.2,
+      25.6
+    ],
+    "volume_mm3": 9809.56,
+    "triangles": 6298,
+    "sha256": {
+      "py": "9fc551eb1d05b573787d0becf21177178159a16d47bd29f3ce1dd63b7f50c80e",
+      "step": "6cb2c5b3949d35392d62adf6e0e1f030a8b6677ba198a703fa2f66f520a67c40",
+      "stl": "5ac865ef7f2075348021435968556d47017973e37d7a621e27934809fab30581"
+    }
+  },
+  "hover-shutter-gauge": {
+    "size_mm": [
+      73.0,
+      36.0,
+      3.2
+    ],
+    "volume_mm3": 4859.96,
+    "triangles": 10652,
+    "sha256": {
+      "py": "6938a23be12a8c9d1627d5af149d184178cdcf75dae5012996d2f74e94d58b53",
+      "step": "0ead010d6550656b8ea13e409c49e2bccf714a89e167b33d3667a856247c6739",
+      "stl": "f71ccd1300623db4e4b9dedbbe06c02de6ecabe7a99e4feafa27711c472b7d01"
+    }
+  },
+  "hyd-barrel-cap": {
+    "size_mm": [
+      54.0,
+      32.0,
+      4.0
+    ],
+    "volume_mm3": 4970.47,
+    "triangles": 1804,
+    "sha256": {
+      "py": "89dbc3fbc266d3146fb730d8f1098a8a5214d0b832f6a0365b34d1d5c270b75e",
+      "step": "eb770eb9fc69a0a5f6aa18e46f6b28b3cd19d2eb0d238e4b1e03d489b3e2ba0c",
+      "stl": "220b4be4194594f8d19ccce4f05b670e3a35a20c88a9054f32107ef98cac3188"
+    }
+  },
+  "hyd-barrel-saddle": {
+    "size_mm": [
+      54.0,
+      32.0,
+      12.8
+    ],
+    "volume_mm3": 15958.33,
+    "triangles": 2442,
+    "sha256": {
+      "py": "fe21c96780a0eba54cc923fc4bb411c85c3238f6c480a3553d2041c3da978b45",
+      "step": "8bb73bb48f2cf2a464f0917642035e7589d447af330001428862f406a1e1b8ce",
+      "stl": "30970659e8e161838f3c9111807fc21bc68a26b20ce52c7da1cc6728ab25dcac"
+    }
+  },
+  "hyd-carriage": {
+    "size_mm": [
+      34.0,
+      22.0,
+      16.0
+    ],
+    "volume_mm3": 10252.8,
+    "triangles": 2948,
+    "sha256": {
+      "py": "37515fa393daa104c11859347f23efa8d56059219d2d06fb40765be8e8e1fe89",
+      "step": "e0d6586e96035d65f9ff5f09831b8aa53265f31a1e0c05f9b48c150f01f9fa18",
+      "stl": "c1cf2704fbfa415e326e202c2e8ea92a5f4549bbb0366db96fe9823de67f6168"
+    }
+  },
+  "hyd-end-block": {
+    "size_mm": [
+      36.0,
+      23.0,
+      14.0
+    ],
+    "volume_mm3": 10324.98,
+    "triangles": 1932,
+    "sha256": {
+      "py": "9e82a0687f339af5fb513d210002ae417d35e72569ae10e73f75b2f2ee11e1f2",
+      "step": "85578e628272d79d1778357121fc53316bb009ed552e5fc83507aa11ad1a2fbe",
+      "stl": "3a03c1ab2015a0501a0d3067ae96cb546562f49a9a630db19127584420ab3b02"
+    }
+  },
+  "hyd-finger": {
+    "size_mm": [
+      19.0,
+      76.6,
+      6.0
+    ],
+    "volume_mm3": 4202.98,
+    "triangles": 26748,
+    "sha256": {
+      "py": "0dc0bb836863145fb951bfdbec5824fb03aaac409556b69c98933925fefb4f5a",
+      "step": "d3c6eb9ddf1e6be1a47a29a3ce347c92032418ab173996c971c8615594214579",
+      "stl": "2a4f4a88d30321169b6f8d68525c01f7f5e8706bfc562c9e93394f1f594fd119"
+    }
+  },
+  "hyd-rail-gauge": {
+    "size_mm": [
+      34.0,
+      38.0,
+      8.0
+    ],
+    "volume_mm3": 7923.72,
+    "triangles": 2076,
+    "sha256": {
+      "py": "e832d2ffa742bb231425f6145ce3bcdfbf606f2a9b9a6524443710fa40d0eabb",
+      "step": "2ddaa2b9ccfa0dd527a15f8fb65bff0635057a8bd32c8bf78dca3f850b316be3",
+      "stl": "1c16bcf0bd101aec4bca746832c077aa0186e6870aed1ff3601682f9e75fb5a5"
+    }
+  },
+  "mission-lever-arm": {
+    "size_mm": [
+      130.0,
+      12.0,
+      4.0
+    ],
+    "volume_mm3": 4951.29,
+    "triangles": 5104,
+    "sha256": {
+      "py": "ce82c2816b8813a9925b22b0fedf2ea36e97fa7fa26e48dd2a16dd1c94c6170f",
+      "step": "8ffbacf74470442b07b95bfd1d2caaaa873edf1c48cf2001d83cd3fa4c51253d",
+      "stl": "ec637d4b042504874db354a2cb6922c70a4a539121654416ade5b21b91f350b1"
+    }
+  },
+  "mission-pivot-bush": {
+    "size_mm": [
+      14.0,
+      14.0,
+      6.6
+    ],
+    "volume_mm3": 421.41,
+    "triangles": 1512,
+    "sha256": {
+      "py": "a21fd81e175247f5337b0506abbf66a3f7b80ccc4d73cff9d8e111b4010c7b0c",
+      "step": "abef9a0516e77264da401d224de5cc054116cee517a4c603406f184dc64108b8",
+      "stl": "bb8f2a85414e24c6a26c2410a59a71738b3fdaec06191b750037c621e9d3eb52"
+    }
+  },
+  "mission-stop-plate": {
+    "size_mm": [
+      48.0,
+      52.0,
+      8.2
+    ],
+    "volume_mm3": 5706.77,
+    "triangles": 5376,
+    "sha256": {
+      "py": "c021ce56790d2a2c6bb47b5fd1e8875a14c929712892fd9d802e5ae19ee3b552",
+      "step": "ab317678427aa0f772225573f38a321b700599ce2929de0a1594fa74e14ade15",
+      "stl": "169c63a999aadb33692c0248ea1647c866350a6b928edc08eddbdd4630a764c3"
+    }
+  },
+  "model-square": {
+    "size_mm": [
+      28.0,
+      28.0,
+      4.0
+    ],
+    "volume_mm3": 1536.0,
+    "triangles": 20,
+    "sha256": {
+      "py": "c4a3153919a32c90570d0b108d5fb65a5707e7caeb4b1ad0fb1f3ff37e711789",
+      "step": "7adbedd487576a29470ea32db9bdcd589653032172e7ee4ff6088f1f9eec80b8",
+      "stl": "b5472a0d09964ecf6f040766f1aea068979a519fc760f3d6d01e00008e8577cf"
+    }
+  },
+  "scr-pivot-bush": {
+    "size_mm": [
+      17.0,
+      17.0,
+      8.6
+    ],
+    "volume_mm3": 845.53,
+    "triangles": 1512,
+    "sha256": {
+      "py": "d0cfcb059d0bad380777081e185e4529688d149cce328d3483405e675e0dcb2b",
+      "step": "8e6774272e98ad0e5c1c6eafcea22250e477616695dba34b2a6f6e5033b63c63",
+      "stl": "763521888d0218d46a6f665c8564a1c8f8db81aa6b621581e17d6706b18b9a6c"
+    }
+  },
+  "scr-shaft-cap": {
+    "size_mm": [
+      30.0,
+      16.0,
+      8.0
+    ],
+    "volume_mm3": 3449.17,
+    "triangles": 1784,
+    "sha256": {
+      "py": "9a7dc6ff81e17c68a59d661f0954bcaeb9cf02526f68a48f8e65e320d1f9c81d",
+      "step": "e953fd8bbeca65fd4ec402b0186785aa2b08358b685105868964cd15f164adfd",
+      "stl": "b989e85a1c94367a27528f3f2c67c42b57b71062007c3d64b03ec39b8939d6db"
+    }
+  },
+  "scr-steering-truck": {
+    "size_mm": [
+      69.0,
+      90.0,
+      18.0
+    ],
+    "volume_mm3": 31382.49,
+    "triangles": 7172,
+    "sha256": {
+      "py": "55cc9b18a30e6311d45fffd7b6aeee111c221a5c5f1f50e51d45c73653dcadbe",
+      "step": "468ebbb77f1b63932610a2300ebc7b13bb03890bea2016bb05c4206c4eec3941",
+      "stl": "9ff4ae537588107659e6d07dd48378886f4c867652befab1753728acbedd1bb6"
+    }
+  },
+  "scrambler-axle-square": {
+    "size_mm": [
+      82.8,
+      118.0,
+      8.0
+    ],
+    "volume_mm3": 8626.1,
+    "triangles": 1104,
+    "sha256": {
+      "py": "f945632b29303eaf55e556f67b613a0950eac77e785af5882eeea84452ad2ced",
+      "step": "7d4407c72a02b2327ac0ae59a550dbf87c13a704c6180776b2a21fd8efcd8180",
+      "stl": "ae44a90ed027e97b2bffadb940843c00d93592c0ec7fcf7d0440d195cc9e91ec"
+    }
+  },
+  "sort-bridge": {
+    "size_mm": [
+      6.0,
+      52.0,
+      27.0
+    ],
+    "volume_mm3": 4500.0,
+    "triangles": 84,
+    "sha256": {
+      "py": "b2462190fdb1d31516df556df8d6dc75be6aadcb37c08eeeab1ea9d0281dc262",
+      "step": "e7697f919cf72f4240e93be8945f464f4b16a89881fa578549cf8d29ed9c2c40",
+      "stl": "4c780bbc523fd081fb98cce15a394dfcda2211ad174cf7cadb7a4209fe46aab8"
+    }
+  },
+  "sort-tray": {
+    "size_mm": [
+      72.0,
+      42.0,
+      15.0
+    ],
+    "volume_mm3": 7324.99,
+    "triangles": 28,
+    "sha256": {
+      "py": "48095e5c3892cde5a5b9033c919db802fed608c8381c896aa24a17d34820c860",
+      "step": "022f7acec016959eb2364f87546cf044d30b6e116ccccf95765f0cd34a1659cf",
+      "stl": "3e63713b07e07fe6352a39bb22a45f8cabf50497174cbb207c11012541905998"
+    }
+  },
+  "sorter-windows": {
+    "size_mm": [
+      154.0,
+      40.75,
+      3.0
+    ],
+    "volume_mm3": 10554.0,
+    "triangles": 56,
+    "sha256": {
+      "py": "5c6cb585b31daaabd8abe61aa6e97353ad9afb8cce77e7862e6dc14a6a1d3e1a",
+      "step": "1b0fb0a9ce97518c0c28dbf5213a30a214d1835e1e54a17e01d93874afb3fd5f",
+      "stl": "70ad957a1e5f8c5f07096179df9ea5601abc56a92b784534a74a85a3d592c91e"
+    }
+  },
+  "spacing-comb": {
+    "size_mm": [
+      116.0,
+      15.0,
+      3.0
+    ],
+    "volume_mm3": 5139.0,
+    "triangles": 48,
+    "sha256": {
+      "py": "d5ed7d6a85dd288d9293e95d228b2617492d4da3d475e18c0f4906a2db619a01",
+      "step": "c5c0a1f2d9bd3a60be6d34346d54faef62a7c5cd359fc58a931ab9be7db99d11",
+      "stl": "cd8257853d4755b6dbdbd767af12e996051d412bf7daeaabe17bef3ed209350d"
+    }
+  },
+  "station-base": {
+    "size_mm": [
+      48.0,
+      40.0,
+      8.0
+    ],
+    "volume_mm3": 14916.66,
+    "triangles": 520,
+    "sha256": {
+      "py": "ca633e04f0bbb88cc6123b823530698a8d988a4eb046d547a84bbfbef4c3f97b",
+      "step": "f4819e69b7b1b6b208b0faafc88a9fe497633cd72d7002b918e05297049173de",
+      "stl": "9575bb3b3d9ac7cc98a4ae5212bf8abeafee9ccb2b3a99832350b3e9feb4ce2e"
+    }
+  },
+  "station-pad": {
+    "size_mm": [
+      36.0,
+      28.0,
+      12.0
+    ],
+    "volume_mm3": 11139.7,
+    "triangles": 1024,
+    "sha256": {
+      "py": "809cbbd4eebebc4b15f5c8511c53bcb01f3347f485b173f89e1955e64db7955d",
+      "step": "a20b1aca0ce0db3a47491e39a10a0ab52d4d2d3eed8490490c7bc0af7f0937a7",
+      "stl": "5ef291f74b2768447dffa05dfb67f717acfa83825603f116f7a9dc3c6fb07188"
+    }
+  },
+  "station-pin": {
+    "size_mm": [
+      14.0,
+      14.0,
+      19.0
+    ],
+    "volume_mm3": 1473.41,
+    "triangles": 1004,
+    "sha256": {
+      "py": "6a367a4f4d7272c8266a6fb1f602e65295e71ef2747b3473d2731a0ddac6653c",
+      "step": "0c1dfc092cc0440671803e540541fd1a2dce391f7ba17b58f243079fd7551980",
+      "stl": "9ac6649fc79097839c4158fc80b4d2ccd3b2a8476577caa23c39af2bfd028710"
+    }
+  },
+  "thermo-cup-locator": {
+    "size_mm": [
+      78.0,
+      78.0,
+      18.0
+    ],
+    "volume_mm3": 6512.96,
+    "triangles": 21168,
+    "sha256": {
+      "py": "8526e46f2401761ea5c2bf6db72eee06899b039f1fee11226594e8a27f8065aa",
+      "step": "3ff1d952ad7938fe9b38fe02339f4a373479dd10c9314d1963ed1fbfc2339d9f",
+      "stl": "67ab0c7eb00f2bdb0dc1ea022c52bf33b25f5ebcc9a9a92cd9ef8a2562a97588"
+    }
+  },
+  "thermo-hem-form": {
+    "size_mm": [
+      110.0,
+      22.0,
+      7.4
+    ],
+    "volume_mm3": 8787.7,
+    "triangles": 1696,
+    "sha256": {
+      "py": "f6977fa23ee5b4bae37c6afa4bd58261607bdfdaea0f5b03f23def3146636690",
+      "step": "a72515b42a8d3a6f52a625a27fd8b96dcb86a9f3645d5eb8b505f7d853670e5f",
+      "stl": "b8a82a5233a1c76c8ca0bcabeceb731a252bc9501043d6a7e1481941a2ddfad5"
+    }
+  },
+  "thermo-slope-block": {
+    "size_mm": [
+      41.438,
+      57.882,
+      10.0
+    ],
+    "volume_mm3": 5104.24,
+    "triangles": 540,
+    "sha256": {
+      "py": "32951f0feafe0c84f6128626f2e2a85b9da1891fc1a53703b098ffe3ab4de90f",
+      "step": "7585c7388034706bcb7991eed7e8e11b231139cf64e862d70e2bb2d9bd2d14bf",
+      "stl": "177d6efd4b963fce8c3c4db1fdf010a08028eb649bb0c16bf2e26b5cd5a60951"
+    }
+  },
+  "thermo-stop-template": {
+    "size_mm": [
+      52.678,
+      60.828,
+      1.6
+    ],
+    "volume_mm3": 2084.13,
+    "triangles": 2828,
+    "sha256": {
+      "py": "5222226dafc208ce3a0648ac85dd65357f93a1f4fdda304a28e14e7ca0a2dcec",
+      "step": "43a31744b96454d53f2a4e911b485c338e99667b0211f5bcd5aa78ab1fb13bc3",
+      "stl": "2c362fb36dd28571de094b550e0a8f92358f7ad53c32dff5b17591962db57978"
+    }
+  },
+  "thermo-throat-square": {
+    "size_mm": [
+      90.0,
+      90.0,
+      2.0
+    ],
+    "volume_mm3": 5827.25,
+    "triangles": 3128,
+    "sha256": {
+      "py": "e8ad356d4bf314a09f92bbb48088576ed22fd93ca13d20a4e8222eb20c4c4457",
+      "step": "3fb473e6f864c844cddb12396dce25b0a6dce727a3e83caeb1008799c6bb881a",
+      "stl": "b04608fe6850c46b3d89d75b7a6adfa2187a894c7a8917fcb5fb4234ce79cb75"
+    }
+  },
+  "tie-stop": {
+    "size_mm": [
+      26.0,
+      32.0,
+      7.0
+    ],
+    "volume_mm3": 3248.0,
+    "triangles": 52,
+    "sha256": {
+      "py": "31ccfdb7b099a395617c1e2b6d208c9efa2237d1e4913b8aff5266ba765a47c6",
+      "step": "0bdf6b069c6acde1f72061b3d9aca07f8b5ef1784e0448c12fa6a62a148773c3",
+      "stl": "43b5c32fd461ab6a75ed9f7a51770c212f36488ed257b471b9f528252125dcc1"
+    }
+  },
+  "water-ballast-tray": {
+    "size_mm": [
+      22.4,
+      22.4,
+      8.2
+    ],
+    "volume_mm3": 1005.17,
+    "triangles": 2012,
+    "sha256": {
+      "py": "abeed630236f3ab7e342a82ee519ca1bf73296d228aaf0cb79a1a11d45f486be",
+      "step": "5493cdb107ce53119ff82295127c18376f9fa8fbee77df1c34d7f1d6ae6a3ac7",
+      "stl": "e217ae3611126db8a7cbb2e0bc95feb9be8ddc882b2b9b51fcb94983367ef786"
+    }
+  },
+  "water-float-body": {
+    "size_mm": [
+      26.0,
+      26.0,
+      20.6
+    ],
+    "volume_mm3": 3179.79,
+    "triangles": 1004,
+    "sha256": {
+      "py": "e1ff9e7f861ec3d010976dc4119f37e029a9bdc44cbeffeb3ee095629e754357",
+      "step": "b9f0dc01842fc33fd2f16c547b065836475e5f1bb9b3615c9b10995656dabfb7",
+      "stl": "f76926f10fbf43b602c2a34a063e7a63a2977f93feaab98536c486e610019ab5"
+    }
+  },
+  "water-float-cap": {
+    "size_mm": [
+      26.0,
+      26.0,
+      6.4
+    ],
+    "volume_mm3": 1804.71,
+    "triangles": 2520,
+    "sha256": {
+      "py": "8ad3796cfec240a63b3145a8805b13feace61922d7f22cbee938d38cac67618e",
+      "step": "29ad7236d868e4cc7ca4a7738d9cab0aa1c066a2198e6a0f51520c31bdd6a150",
+      "stl": "66f9a35933d9ad9075574dc582faaa6bd874ed8836244010566f7ca6f4483446"
+    }
+  },
+  "water-stem-coupon": {
+    "size_mm": [
+      42.0,
+      20.0,
+      12.0
+    ],
+    "volume_mm3": 8516.22,
+    "triangles": 5072,
+    "sha256": {
+      "py": "e3f35c85a556f34a780785f857fe66a23a12c69cad5eefff0ac3a8597ae63cc3",
+      "step": "8c198944a3e1f25b2e4ffffd5c112156f971b450569d94980082d6e29ce975d8",
+      "stl": "2233ce9253d52f98803194f33eabf2e7e34a5624557c65c303279888b9ca6b92"
+    }
+  },
+  "water-stem-jig": {
+    "size_mm": [
+      31.4,
+      31.4,
+      21.0
+    ],
+    "volume_mm3": 9168.38,
+    "triangles": 3114,
+    "sha256": {
+      "py": "e25d87a1bed72801bc58bf4cb540c93a3bbdadd69b6d31d0027d95d284bcffb8",
+      "step": "6d08bd008c3cf70983ee736ca116f076c9d4689dcb5629271336cde50b8ec5ac",
+      "stl": "91ff56d1b6fda16b7af57883fcd0d1156006eb52ce58bbe44083740c97045145"
+    }
+  },
+  "wing-post-comb": {
+    "size_mm": [
+      98.0,
+      18.0,
+      3.2
+    ],
+    "volume_mm3": 3941.02,
+    "triangles": 1096,
+    "sha256": {
+      "py": "9d1a61a78cd7d9c5185947e65515a554eaaa20bdff3e0e0a3870a7d728c4bc4c",
+      "step": "d10f32d06300d0228a09454c343d563abdcf8d1b5abaf06adba46b074643822c",
+      "stl": "b8cfdaff9e8d6a122f4a7d06a7a4b493993c70cf8440b43ea00baa9f66fce230"
+    }
+  },
+  "wing-rib-template": {
+    "size_mm": [
+      100.0,
+      20.5,
+      2.4
+    ],
+    "volume_mm3": 3281.1,
+    "triangles": 792,
+    "sha256": {
+      "py": "d61e8f19d48bee9ad9472033104b70489a0fbf449c7760d7a1709d70d94e7dfc",
+      "step": "f312c1cd24eda213d8140196e5bf60882909a2654e6aff41b848a7f1af5e2060",
+      "stl": "0aaf725071683e96769fa40e64cc1467944f39a12fe47455564e68bb5a075b0a"
+    }
+  },
+  "wing-tip-pattern": {
+    "size_mm": [
+      36.0,
+      54.0,
+      2.4
+    ],
+    "volume_mm3": 2554.91,
+    "triangles": 564,
+    "sha256": {
+      "py": "d417c240a2a6d92616bf0e54f631cb68b736335a37109df05ceb1a17d2e73278",
+      "step": "4a36671d039a34a1f5ce55f140912c1cc9371e81d78bfb7484609e65f7e4416a",
+      "stl": "55211189d35c27625b7b00af0dc98f449b7e0e55ef1f28fe2f52eb94e7b5dd4d"
+    }
+  },
+  "wright-tip-block": {
+    "size_mm": [
+      36.0,
+      100.0,
+      18.0
+    ],
+    "volume_mm3": 5719.4,
+    "triangles": 576,
+    "sha256": {
+      "py": "f10cee0c61dd2196323a96676bba38eaba9b83ffb184ad7a87d6ac11b1e2060c",
+      "step": "6d25d46803e46331656cb169639bd58d69b2f676a122b3dfcf833bbfe59b2a65",
+      "stl": "c9e0e352e614bdbce7ac3df572fb15319d1d5d9bab2c967338a9716eab9d9b7f"
+    }
+  }
+}

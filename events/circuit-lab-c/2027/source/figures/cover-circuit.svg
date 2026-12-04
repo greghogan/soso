@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img">
+  <title>Signal transitions through two paths and into an edge-triggered sampler</title>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#486372" opacity=".36"/></pattern>
+  </defs>
+  <rect width="780" height="400" rx="24" fill="#122d3b"/>
+  <rect width="780" height="400" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 132h67v-39h55v39h55v-39h55v39h42" stroke="#80d6c5"/>
+    <path d="M55 204h127v-39h104v39h43" stroke="#eac16f"/>
+    <path d="M55 276h179v-39h76v39h19" stroke="#f0f3f0" stroke-dasharray="7 8"/>
+    <path d="M330 132h96m-97 72h58m-58 72h58v-48h39" stroke="#7399a4"/>
+    <path d="M426 107h119v101H426z" stroke="#80d6c5"/>
+    <path d="M426 226h119v78H426z" stroke="#eac16f"/>
+    <path d="M426 164l14 10-14 10m0 69 14 10-14 10M545 137h49v91h41M545 253h45v66h131" stroke="#80d6c5"/>
+    <path d="M634 227h29v-45h25v45h33M622 320h15v-40h52v40h32" stroke="#eac16f"/>
+  </g>
+  <g fill="#e9f0f0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="bold">
+    <text x="443" y="143">D</text><text x="513" y="143">Q</text><text x="443" y="252">D</text><text x="513" y="252">Q</text>
+  </g>
+  <g fill="#eac16f"><circle cx="388" cy="204" r="6"/><circle cx="594" cy="137" r="6"/></g>
+</svg>

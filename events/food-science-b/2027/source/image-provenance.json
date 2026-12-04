@@ -1,0 +1,15 @@
+{
+  "generated_illustrations": [
+    {
+      "path": "assets/illustrations/explore-frozen.jxl",
+      "sha256": "a6ca74c26f9d1ac9534208d7362bd4d1fd70babc608e3bc30e47cbeac94888d3",
+      "created": "2026-12-11",
+      "generator": "OpenAI image generation",
+      "reference_inputs": [],
+      "prompt": "Create one landscape 3:2 full bleed illustration for a high-end science textbook, no text or marks. A food science visualization of a microscopic section THROUGH churned vanilla ice cream filling the entire frame, cut like a polished scientific cross section. Show three visually distinct components suspended in the continuous thick ivory liquid matrix. Several smooth large ROUND AIR VOIDS like empty round cavities with shaded inner walls. Many angular semi-transparent pale glacial blue solid faceted ice crystals of varied shapes smaller than these voids. Numerous TINY golden round globules of milk fat scattered in little clustered chains along the air cavity walls. Use a few large cavities and numerous tiny globules. Spatially believable edges and strong depth. Scientific mechanism illustration with simplified exaggerated phase colors, no snowflake icons, no visible spoon or bowl. Elegant precise painted natural history realism, luminous directional light, atmospheric depth, subtly textured true materials, refined limited palette of deep petrol shadow, teal and warm ochre sun, crystal clear structural edges, meticulous focal detail. Compose a unified specific scene all the way to the edges. No letters, captions, charts, border, frame, arrows, humans, numbers, logo or watermark.",
+      "modifications": "Lossless JPEG XL master. Matched decoded RGB bytes against the generated PNG. Numbered links are separate print and web overlays.",
+      "use": "Conceptual section. Colors and relative sizes distinguish the components.",
+      "visual_review": "2026-12-11. Examined the full source at 1536 × 1024. Use the schematic for reasoning about relationships only."
+    }
+  ]
+}

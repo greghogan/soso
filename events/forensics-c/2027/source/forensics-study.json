@@ -1,0 +1,1542 @@
+{
+  "lessons": [
+    {
+      "id": "forc-format",
+      "chapter": "How the evidence stations fit",
+      "title": "Build a case across five sections",
+      "deck": "The analysis is the largest scoring category and breaks ties.",
+      "panels": [
+        [
+          "2027 setup",
+          "Forensics C keeps a roughly 50-minute case for up to two participants. Each may bring one duplex US Letter reference without affixed labels, optionally laminated or in a tape-sealed sheet protector, and a Class III calculator. The separate October 28 clarification allows partners to bring different material. Writing utensils are permitted."
+        ],
+        [
+          "Bench preparation",
+          "Pack equipment from the current Division C list on C73, including suitable cylinders, spot plates or tubes and the permitted implements you will use. The supervisor supplies the required wet reagents, flame-test heat source, waste container, hot bath, water and chromatography materials. Extra apparatus, density methods and other reagents can depend on the case. Use the provided protocol, Category C goggles, apron or coat, coverings from neck through wrists and toes, loose pants and tied hair where required. Follow the host’s glove and cleanup instructions."
+        ],
+        [
+          "What changes with level",
+          "Regional can present 3–8 solid identities and 5–9 polymer, fiber or hair samples. State uses 6–10 and 6–12, and National 10–14 and 10–18. The chromatographic types increase from one at Regional to one or two at State and one to three at National. Mass spectra accompany the table at all levels. Physical topics range from 1–2, to 1–3, to 3–5. The report is required at every level."
+        ],
+        [
+          "Changes from the last rulebook",
+          "The 2027 text explicitly allows writing utensils. The October clarification confirms different sources of lookup material for partners. Division C uses individual solids without mixtures, a seven-fiber named roster, additional plastics and hair species, and mass spectra alongside chromatography. Keep the Division B mixture and metal tests out of this case."
+        ]
+      ],
+      "question": "On a 100-point practice case, which category can be worth about as much as the full chromatography and physical evidence sections combined? What decides a tie?",
+      "answer": "The analysis is about 30 points. Chromatography and spectroscopy together are about 15 and physical evidence about 15. The analysis score, including reasons for retaining or excluding alternatives, breaks a tie. The percentages are approximate in the national rules.",
+      "sources": [
+        "FC-RULE",
+        "FC-FAQ",
+        "FC-EVENT",
+        "FC-EXPECT"
+      ]
+    },
+    {
+      "id": "forc-bench",
+      "chapter": "How the evidence stations fit",
+      "title": "Keep each observation tied to its sample",
+      "deck": "Aliquots, positive controls and traceability protect the case analysis.",
+      "panels": [
+        [
+          "Use separate portions",
+          "Reserve part of each dry solid. Use different labeled portions for water, a supervisor-directed acid test and a sugar or starch test. A transfer from a previous test can change the next result. Record the sample ID, reagent, timing, appearance before and after and whether enough sample remained."
+        ],
+        [
+          "Interpret a blank and a standard",
+          "A blank uses the same tools, solvent and reagent without the unknown. Its result shows the background to compare against. A known positive confirms the method can produce the expected response. If both unknown and blank bubble, check handling artifacts, trapped air and contamination before assigning carbonate chemistry."
+        ],
+        [
+          "Keep the chain from scene to conclusion",
+          "Distinguish the questioned scene item from reference samples collected for comparison. Avoid carrying a reference into a scene well. Keep photos and readings under their original IDs. If a reference has no verified link to a suspect or location, a strong laboratory similarity still supplies a weak case association."
+        ]
+      ],
+      "question": "Both your Q4 sample and the blank show blue-black color after adding iodine. The known starch standard looks identical. What result can you defend?",
+      "answer": "The test is inconclusive for Q4 because the blank was positive. The result supports checking reagent, plate and transfer contamination and repeating with a clean blank. The positive standard shows the reagent can make the color under the tested conditions.",
+      "sources": [
+        "FC-RULE",
+        "FC-EXPECT",
+        "FC-RSC-STARCH"
+      ]
+    },
+    {
+      "id": "forc-carbonate",
+      "chapter": "Qualitative analysis of the 15 solids",
+      "title": "Separate three carbonate and bicarbonate candidates",
+      "deck": "Acid-released gas identifies a family. Solubility and baseline pH refine the choice.",
+      "panels": [
+        [
+          "Why all three can react",
+          "Carbonate and hydrogen carbonate consume acid and can release CO₂. The carbonate ion accepts a proton to form bicarbonate, then another to form dissolved CO₂ and water. Increasing local CO₂ can produce bubbles. Sodium carbonate, sodium hydrogen carbonate and calcium carbonate can therefore give a similar visible result in the supervisor’s acid test."
+        ],
+        [
+          "Split the family before acid",
+          "Compare the separate water observations. Calcium carbonate is sparingly soluble and typically leaves noticeable solid in this roster. Both sodium salts are soluble in a suitably dilute test. Sodium carbonate usually makes a more alkaline aqueous sample than sodium hydrogen carbonate at matched concentration. Bicarbonate can both donate and accept a proton."
+        ],
+        [
+          "Compare with known controls",
+          "A loosely packed powder can release air in water. An acid test on a new portion and a blank help distinguish that from sustained evolution. Concentration, temperature and indicator limits can blur pH differences. Test a known sodium carbonate and bicarbonate in comparable conditions if supplied."
+        ]
+      ],
+      "question": "Two acid-reacting white powders dissolve in water. Their initial pH readings are about 8.3 and 11.2 at similar loading. Give the likely identities and a limitation.",
+      "answer": "The lower value supports sodium hydrogen carbonate. The higher value supports sodium carbonate. Poorly matched concentrations, contaminated wells or an indicator whose color is saturated can weaken the distinction. Both produce CO₂ in the acid test.",
+      "sources": [
+        "FC-RULE",
+        "FC-OPEN-REACTION",
+        "FC-OPEN-ACID"
+      ]
+    },
+    {
+      "id": "forc-sodium",
+      "chapter": "Qualitative analysis of the 15 solids",
+      "title": "Identify a sodium salt with another observation",
+      "deck": "Sodium’s yellow flame emission groups candidates by cation.",
+      "panels": [
+        [
+          "Emission and contamination",
+          "In the supervised flame test, excitation in the flame followed by light emission reveals elements in different metal salts. The emitting species can be neutral atoms formed in the flame. Sodium produces intense yellow, and small contamination can dominate another ion’s color. A clean supervisor-approved loop and blank help interpret a strong yellow signal. A flame observes cation behavior. It does not identify the anion."
+        ],
+        [
+          "Work through a candidate set",
+          "The sodium candidates are acetate, chloride, carbonate and hydrogen carbonate. Robust acid bubbling and water pH separate the two carbonates. With no gas, compare a near-neutral chloride solution with weakly basic acetate under matched conditions. A supplied orthogonal chloride or acetate observation is stronger when pH is low resolution."
+        ],
+        [
+          "Acetate and concentration",
+          "Acetate is the conjugate base of acetic acid. Its reaction with water accounts for some hydroxide and a weakly alkaline solution. Dilution changes pH. Use reference controls and avoid identifying an unknown by sniffing."
+        ]
+      ],
+      "question": "A solid is water-soluble, nonbubbling on acid addition and strongly yellow in a flame shared with a prior sodium test. What evidence is missing before you pick sodium acetate over sodium chloride?",
+      "answer": "A clean blank or a repeated clean combustion observation must support the sodium assignment. Then compare water pH at similar concentration or use the provided anion-specific evidence. Yellow is common to both sodium salts. No carbonate gas does not distinguish the other pair.",
+      "sources": [
+        "FC-RULE",
+        "FC-OPEN-ACID",
+        "FC-RSC-FLAME"
+      ]
+    },
+    {
+      "id": "forc-metals",
+      "chapter": "Qualitative analysis of the 15 solids",
+      "title": "Use the cation to sort chlorides and calcium salts",
+      "deck": "Lithium, potassium and calcium observations work best beside clean references.",
+      "panels": [
+        [
+          "Compare flame colors",
+          "Lithium often gives crimson, potassium pale lilac and calcium orange-red or brick red. Orange-red can be hard to distinguish from lithium in isolation or from a sodium-contaminated sample. Some supplied setups filter sodium’s yellow to improve observation of potassium. Compare a clean known and a blank in the same setup."
+        ],
+        [
+          "Use the roster and solubility",
+          "A soluble sample consistent with calcium and giving no acid gas points toward calcium nitrate within this roster. Calcium sulfate dissolves only to a limited extent in water, and calcium carbonate characteristically releases CO₂ in the acid test. Sodium, lithium and potassium chlorides dissolve readily and share the chloride ion. A supplied chloride precipitation result will not separate those three cations."
+        ],
+        [
+          "Treat a missing flame cautiously",
+          "A dim observation can reflect poor sample transfer, low concentration or sodium interference. If a result conflicts with more robust information, mark the conflict and keep the candidate set open. A calcium sulfate residue can remain visible even when some calcium entered solution."
+        ]
+      ],
+      "question": "A white powder leaves a residue in water. The instructor’s calcium reference and the powder both give orange-red. No sustained gas appears in a separate acid test. Which candidate is best?",
+      "answer": "Calcium sulfate is the best fit among the listed calcium compounds. Calcium carbonate usually bubbles with acid, and calcium nitrate is more readily soluble under comparable test conditions. If the acid control failed, repeat that comparison before excluding carbonate.",
+      "sources": [
+        "FC-RULE",
+        "FC-RSC-FLAME",
+        "FC-OPEN-REACTION",
+        "FC-GYPSUM"
+      ]
+    },
+    {
+      "id": "forc-carbohydrates",
+      "chapter": "Qualitative analysis of the 15 solids",
+      "title": "Read starch, reducing sugar and sucrose evidence",
+      "deck": "Iodine and Benedict’s solutions report different molecular properties.",
+      "panels": [
+        [
+          "Cornstarch and iodine",
+          "Polyiodide species associate with starch helices, especially amylose, producing a dark blue or blue-black appearance. Cornstarch in cool water often makes a cloudy suspension. If a sample was heated or the reagent is weak, the intensity can shift. Compare the exposed pattern with the known starch control."
+        ],
+        [
+          "Glucose and sucrose",
+          "Under the supervisor’s heating protocol, a reducing sugar such as glucose can reduce Cu(II) to Cu(I) in Benedict’s reagent. A colored cuprous oxide precipitate can progress from green through yellow, orange or brick red depending on conditions. Untreated sucrose is nonreducing under the usual comparison because its two anomeric centers participate in the glycosidic bond. Hydrolysis can release reducing sugars."
+        ],
+        [
+          "A clean split",
+          "A dry unknown that dissolves, remains iodine-negative and gives a supported Benedict’s positive fits glucose among the listed carbohydrates. A fresh nonreducing control and a glucose positive both matter when assigning sucrose from a negative. Keep iodine and Benedict’s in separate portions."
+        ]
+      ],
+      "question": "A supplied test of an untreated clear carbohydrate solution stays blue in Benedict’s reagent. Its glucose control also stays blue. The iodine blank and sample are both normal brown. Can you conclude sucrose?",
+      "answer": "The failed positive control means the Benedict’s test did not distinguish glucose from sucrose. The iodine result weakens the starch explanation with a valid iodine control. Repeat the reducing-sugar comparison under the supervisor’s working conditions before assigning sucrose.",
+      "sources": [
+        "FC-RULE",
+        "FC-RSC-STARCH",
+        "FC-SUGARS"
+      ]
+    },
+    {
+      "id": "forc-remaining",
+      "chapter": "Qualitative analysis of the 15 solids",
+      "title": "Resolve magnesium sulfate, ammonium chloride and boric acid",
+      "deck": "Use solubility, acid–base chemistry and corroborating observations.",
+      "panels": [
+        [
+          "Magnesium sulfate",
+          "Magnesium sulfate is readily soluble in water relative to calcium sulfate. A supplied hydroxide test can yield a white magnesium hydroxide precipitate. A white precipitate alone does not establish magnesium because other cations can form similar solids. Compare solubility, calcium flame evidence and any supervisor-provided sulfate result."
+        ],
+        [
+          "Ammonium chloride",
+          "The ammonium ion is the conjugate acid of ammonia, so solutions are often mildly acidic. A supervisor-provided ammonium test can identify the behavior of a base-exposed sample through an indicator. Read the supplied result without smelling or improvising a gas test. A chloride result identifies the accompanying anion under a suitable method."
+        ],
+        [
+          "Boric acid",
+          "Boric acid behaves as a weak Lewis acid in water by accepting hydroxide from water, yielding a tetrahydroxyborate species and an acidic aqueous response. Its solubility and pH depend on temperature and amount. Weigh acidic pH together with the supplied chloride and ammonium observations. A different acidity by itself is a weak assignment."
+        ]
+      ],
+      "question": "Q5 and Q6 both produce a mildly acidic solution. Q5 gives a valid chloride result and a supplied ammonium indicator response. Q6 lacks both under valid controls. Which listed identities are supported?",
+      "answer": "Q5 is consistent with ammonium chloride. Of the named weakly acidic candidates considered here, Q6 is consistent with boric acid. Check any conflicting solubility or cation evidence before reporting the second identity.",
+      "sources": [
+        "FC-RULE",
+        "FC-OPEN-ACID",
+        "FC-OPEN-REACTION",
+        "FC-BORIC"
+      ]
+    },
+    {
+      "id": "forc-chemistry-key",
+      "chapter": "Qualitative analysis of the 15 solids",
+      "title": "Choose a second test after the first split",
+      "deck": "Group the roster by a positive result, then use an independent property.",
+      "panels": [
+        [
+          "Gas comes first where it is visible",
+          "A valid acid-gas result routes the powder to the carbonate candidates. Compare water solubility and a fresh pH reading. A cloudy suspension alone can instead be calcium sulfate or starch, so respect the blank and the iodine test."
+        ],
+        [
+          "Match test to remaining ambiguity",
+          "Use metal-ion evidence for soluble salts. Compare iodine and warmed Benedict’s with controls for the carbohydrates. The supplied reagent list guarantees some useful tests, while other reagents require the supervisor’s provision. Report the original observations if the available evidence stops at a candidate pair."
+        ],
+        [
+          "Work in a consistent order",
+          "Use the same initial water conditions and record the physical appearance before splitting into separate wells. Reserve an untouched sample for rereading or a second method. The table maps observed response to a test decision, with expected outcomes depending on concentrations and valid controls."
+        ]
+      ],
+      "question": "You have a dissolved, nonbubbling sample. It gives a negative iodine result and a weak yellow flame with a clean reference that was never checked. What two next observations would most sharpen the choice?",
+      "answer": "Repeat flame or observe a clean blank to test contamination. Then choose a compatible independent discriminator, such as water pH and a supplied chloride test if sodium remains a candidate, or a controlled Benedict’s result if the flame weakens and sugars remain plausible.",
+      "sources": [
+        "FC-RULE",
+        "FC-OPEN-ACID",
+        "FC-RSC-STARCH",
+        "FC-SUGARS"
+      ],
+      "table": {
+        "headers": [
+          "Likely group",
+          "Useful initial clue",
+          "Follow-up"
+        ],
+        "rows": [
+          [
+            "Carbonates",
+            "Acid produces gas with working blank",
+            "Water solubility, matched pH"
+          ],
+          [
+            "Chlorides",
+            "Soluble; optional supplied chloride evidence",
+            "Clean cation flame or supplied ammonium observation"
+          ],
+          [
+            "Other Ca salts",
+            "Orange-red against known calcium",
+            "Solubility and no sustained acid gas"
+          ],
+          [
+            "Carbohydrates",
+            "Starch darkens with iodine",
+            "Valid Benedict’s pair for soluble glucose/sucrose"
+          ],
+          [
+            "Acetate, Mg sulfate, boric acid",
+            "No sustained carbonate gas expected",
+            "Use pH with cation and any supplied selective test"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "forc-density",
+      "chapter": "Plastics, fibers and hair",
+      "title": "Bracket polymer density before naming a plastic",
+      "deck": "Float and sink observations delimit a range, even when identities overlap.",
+      "panels": [
+        [
+          "Read a density bracket",
+          "For a solid that fully wets and stays free of trapped air, it sinks in a less dense fluid and floats in a denser fluid. A fragment that sinks in 0.920 g/mL and floats in 0.960 g/mL lies between those values. A floating bead caught at the surface may be supported by surface tension. Observe behavior after wetting as the supervisor directs."
+        ],
+        [
+          "Locate the low-density candidates",
+          "PP, LDPE and HDPE are usually near or below water density. LDPE generally has more branching and less close packing than HDPE. Their grades can overlap near a boundary, and a filler or label can change the apparent density of a fragment. A matched comparison to valid controls narrows the identification."
+        ],
+        [
+          "Handle dense overlaps",
+          "Nonexpanded PS usually sinks in water. PMMA and PC can have similar densities, while PETE and many PVC grades are denser still and can overlap. Transparent appearance alone is ambiguous. Seek a second supplied property such as a reference spectrum, known specimen behavior, or other grade-specific clue. Record additives, bubbles and temperature if relevant."
+        ]
+      ],
+      "question": "A washed fragment sinks in a 1.16 g/mL bath and floats in a 1.22 g/mL bath. A reference for each of PMMA and PC behaves the same. What can you report?",
+      "answer": "The sample falls between 1.16 and 1.22 g/mL under the given assumptions. Both standards remain compatible. A further independent property is required to separate them. Their similar appearance or repeated readings in the same baths will not provide independent identification.",
+      "sources": [
+        "FC-RULE",
+        "FC-RSC-DENSITY",
+        "FC-POLYMER"
+      ]
+    },
+    {
+      "id": "forc-plastics",
+      "chapter": "Plastics, fibers and hair",
+      "title": "Use materials evidence without a plastic burn test",
+      "deck": "The rules allow supplied plastic burn results. Students compare those observations with density.",
+      "panels": [
+        [
+          "Know the eight names",
+          "PETE is polyethylene terephthalate, HDPE and LDPE are high- and low-density polyethylene, PP is polypropylene, nonexpanded PS is polystyrene, PVC is polyvinyl chloride, PMMA is polymethyl methacrylate, and PC is polycarbonate. Expansion adds gas-filled space and changes bulk density. The listed PS is nonexpanded."
+        ],
+        [
+          "Structure informs, observations decide",
+          "Polyethylene packing changes with branching. Polypropylene and polyethylene examples can all float in ordinary water. PMMA and PC can share clarity and density. Changing polymer composition, fillers or contamination alters more than one property at once. Use the provided known controls where available."
+        ],
+        [
+          "The supervisor may supply results",
+          "Participants do not perform plastic burn tests. Read prerecorded results as another comparison with supplied controls, documenting the reported behaviors. If the density says that a specimen could be several candidates and the additional data lack discriminating power, keep those candidates rather than converting a weak clue into certainty."
+        ]
+      ],
+      "question": "An unfoamed fragment sinks in water. Another sample bearing the same recycling symbol floats and contains visible sealed bubbles. Which observation makes you revisit the density comparison?",
+      "answer": "The sealed bubbles can lower apparent bulk density. The specimens may still share a polymer. Confirm that each measured fragment is the intended material, and compare compact portions or another supplied property.",
+      "sources": [
+        "FC-RULE",
+        "FC-RSC-DENSITY",
+        "FC-POLYMER"
+      ],
+      "table": {
+        "headers": [
+          "Usually near or below water",
+          "Usually above water",
+          "Common overlap to check"
+        ],
+        "rows": [
+          [
+            "PP, LDPE, HDPE",
+            "Nonexpanded PS, PMMA, PC, PETE, many PVC grades",
+            "PP versus LDPE, PMMA versus PC, PETE versus PVC"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "forc-fiber-plant",
+      "chapter": "Plastics, fibers and hair",
+      "title": "Compare cotton and linen along the shaft",
+      "deck": "Cellulose fibers can share thermal behavior while offering different shapes.",
+      "panels": [
+        [
+          "Cellulose shape clues",
+          "Cotton often appears as a flattened ribbon with frequent twists or convolutions and a central lumen. Linen comes from flax bast and can show cross-marked nodes and longitudinal features, with twists less typical than in cotton. Side-by-side known fibers help separate actual nodes from mount creases and debris."
+        ],
+        [
+          "Read a long enough field",
+          "Take the scale, illumination and focus into account. A single crop can miss the diagnostic feature or show the lumen more strongly than the edges. Follow an intact stretch along the shaft with more than one focus position. Dye and processing can change appearance without changing the polymer family."
+        ],
+        [
+          "Thermal observations",
+          "Cotton and linen often char and leave a soft ash in a supervised or supplied fiber comparison. That shared response supports a cellulose family. The longitudinal shape discriminates those two better. Use supplied conditions and vocabulary rather than testing fibers outside an approved setup."
+        ]
+      ],
+      "question": "Two pale fibers give a cellulose-like supplied thermal response. Fiber A has multiple ribbon twists. Fiber B has repeated nodal markings and lacks those broad twists in several fields. What is the best assignment?",
+      "answer": "A is compatible with cotton and B with linen. Match several stretches to reference fibers at similar scale. Since the thermal result supports both, do not count it as separate evidence for the A/B assignment.",
+      "sources": [
+        "FC-RULE",
+        "FC-FBI-FIBERS"
+      ]
+    },
+    {
+      "id": "forc-fiber-protein",
+      "chapter": "Plastics, fibers and hair",
+      "title": "Separate wool, silk and synthetic fiber candidates",
+      "deck": "Compare surface scales, shape, recovery and supplied finish characteristics.",
+      "panels": [
+        [
+          "Wool versus silk",
+          "Both are protein fibers. Wool shafts commonly show overlapping surface scales and crimp. Silk filaments are generally smooth in longitudinal views and may show a triangular or rounded-triangular cross section depending on processing. A hair fragment may also show scales, so compare diameter, crimp and the sample’s context."
+        ],
+        [
+          "Nylon, polyester and spandex",
+          "Nylon and polyester can both appear smooth, with cross sections shaped by the spinneret. Appearance and a melt bead may overlap. Spandex is an elastomeric fiber, so marked stretch and recovery in a separated strand can be more informative. Stretch in a woven fabric can arise from construction or blended strands."
+        ],
+        [
+          "Read recorded tests together",
+          "Compare the supplied response, residue and micrograph to known strands under the same lighting. A small smooth strand with only a generic melted bead still fits multiple synthetics. The chart groups narrowing observations. It leaves the final identification to the combination."
+        ]
+      ],
+      "question": "A whole band stretches, but a single isolated pale fiber is smooth and scarcely stretches. Why is that weak evidence for spandex?",
+      "answer": "The band can stretch by knit geometry or through other strands in a blend. Assess the isolated strand’s stretch and recovery and compare its microscopy or supplied test with known fibers. Its smoothness fits several synthetics.",
+      "sources": [
+        "FC-RULE",
+        "FC-FBI-FIBERS"
+      ],
+      "table": {
+        "headers": [
+          "Family",
+          "Members in this event",
+          "Compare first"
+        ],
+        "rows": [
+          [
+            "Plant cellulose",
+            "Cotton, linen",
+            "Ribbon twists versus nodes"
+          ],
+          [
+            "Animal protein",
+            "Wool, silk",
+            "Overlapping scales versus smooth filament"
+          ],
+          [
+            "Synthetic",
+            "Nylon, spandex, polyester",
+            "Recovery and known reference, then supplied behavior"
+          ]
+        ],
+        "compact": true
+      },
+      "figures": [
+        {
+          "file": "../../crime-busters-b/2027/source/photos/wool.jpg",
+          "source_id": "crime-csiro-wool",
+          "caption": "Merino wool. Follow the raised overlapping scale edges along the fiber; magnification differs from the polyester image.",
+          "alt": "An electron micrograph of a long wool shaft with overlapping raised edges.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 245,
+          "height_pt": 150
+        },
+        {
+          "file": "../../crime-busters-b/2027/source/photos/polyester.jpg",
+          "source_id": "crime-csiro-polyester",
+          "caption": "Polyester has a comparatively smooth shaft in this view. The 18 µm scale bar belongs to this image.",
+          "alt": "An electron micrograph of a comparatively smooth straight polyester fiber. Scale bar 18 micrometers.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 260,
+          "height_pt": 132
+        }
+      ]
+    },
+    {
+      "id": "forc-hair-anatomy",
+      "chapter": "Plastics, fibers and hair",
+      "title": "Read the cuticle, cortex, medulla and root",
+      "deck": "Describe each structure before computing a medullary index.",
+      "panels": [
+        [
+          "Anatomy and illumination",
+          "The cuticle is the outer scale layer. The cortex is the main shaft, often with pigment. The medulla is the central region, which can be absent, fragmented, interrupted or continuous. Root shape can differ with growth stage, species or body region. A scale cast preserves a surface pattern; a transmitted-light whole mount can reveal internal regions."
+        ],
+        [
+          "Width at the same place",
+          "Medullary index is medulla width divided by entire shaft width at the same transverse position. A 24 µm medulla in a 72 µm shaft has index 0.33. Measure several comparable positions. Do not treat the dark appearance of an air-filled medulla as a direct measure before checking the boundaries and focus."
+        ],
+        [
+          "Scale families",
+          "Coronal scales resemble stacked crowns, spinous scales project as petal-like points, and imbricate scales overlap as flattened plates. Human shafts commonly have imbricate scales and a narrower or fragmented medulla. Several animals show imbricate scales too. Pair the scale result with medulla, pigment and a known body-region sample."
+        ]
+      ],
+      "question": "A narrow band looks like a medulla from one focus plane. At three adjacent optical positions it becomes irregular and disappears. What observations matter before recording its index?",
+      "answer": "Follow both shaft edges and the band edges through the same physical cross section and focus. Look for a coherent central region in multiple positions. If its width or presence is uncertain, record that limitation and use other structures rather than reporting an exact universal index.",
+      "sources": [
+        "FC-RULE",
+        "FC-FBI-HAIR",
+        "FC-FBI-HUMAN"
+      ],
+      "figures": [
+        {
+          "file": "../../crime-busters-b/2027/source/photos/human-hair.jpg",
+          "source_id": "crime-barnes-human-hair",
+          "caption": "Human hair cuticle in an electron micrograph. This view shows overlapping surface scales. Its 50 µm bar does not measure the interior medulla.",
+          "alt": "A diagonally oriented human hair shaft with overlapping flat surface edges and a 50 micrometer scale bar.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 231,
+          "height_pt": 166
+        }
+      ]
+    },
+    {
+      "id": "forc-hair-roster",
+      "chapter": "Plastics, fibers and hair",
+      "title": "Separate human, cattle, horse, bat and squirrel hair",
+      "deck": "Document the source specimen and compare more than one feature.",
+      "panels": [
+        [
+          "Domestic comparisons",
+          "Cow and horse guard hairs can both have imbricate scales, and root and body-region differences matter. In Ahmed, Ali and Ghallab’s comparison, the sampled cow hairs have a continuous medulla near two thirds of shaft width, while the sampled horse hairs have a narrow medulla below about one third with notched margins. These observations describe their sampled material. A single cropped shaft or diameter may leave both candidates open."
+        ],
+        [
+          "Cuticle edges at the same scale",
+          "Both scanning electron micrographs span 127 µm horizontally. The bat specimen has crown-like rims that stand out from the shaft. The fox squirrel specimen has flatter overlapping margins with wavy outlines. Hair type and shaft region can change the pattern, and the dataset does not identify these hairs as guard hair or underfur. Use the surface pattern with medulla, pigment and known samples."
+        ],
+        [
+          "Unknowns and the scope of an association",
+          "Compare equivalent methods and body regions, when known. A nonhuman hair can support an animal class association and still be compatible with many individuals. Matching an animal’s species establishes a possible trace source, with further evidence needed to tie the trace to when or how it arrived."
+        ]
+      ],
+      "question": "In two whole mounts at matched magnification, X has a smooth medulla occupying about two thirds of shaft width. Y has a narrow, notched medulla occupying about one quarter. Both came from the domestic specimen set discussed here. What cautious conclusion follows? An isolated cuticle image also shows flat wavy margins like the fox squirrel example. What does that observation add on its own?",
+      "answer": "X is more consistent with the illustrated cow and Y with the illustrated horse. Compare root form, pigment and shaft region with the supplied known mounts. The isolated cuticle view supports an imbricate pattern that is compatible with the fox squirrel example. Several animals share this pattern. The surface view gives no medullary index, so compare an intact mount and the supplied knowns before making a taxonomic call.",
+      "sources": [
+        "FC-RULE",
+        "FC-FBI-HAIR",
+        "FC-FBI-HUMAN",
+        "FC-DOMESTIC",
+        "FC-SQUIRREL",
+        "FC-DUNN-SEM"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/domestic-guard-hair.png",
+          "source_id": "forensics-ahmed-domestic-medullas",
+          "caption": "Domestic guard hairs in transmitted light. Read cow C at the upper right and horse D in the middle row at left. The shared scale bar in A is 62.5 µm.",
+          "alt": "Nine labeled guard-hair micrographs. Cow C has a broad continuous medulla. Horse D has a narrower medulla with notched margins.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 304,
+          "height_pt": 350
+        },
+        {
+          "file": "source/figures/bat-cuticle.png",
+          "source_id": "forensics-dunn-bat-cuticle",
+          "caption": "Bat hair. Raised, crown-like edges project beyond the shaft at regular intervals.",
+          "alt": "A narrow horizontal shaft with successive projecting, cone-shaped cuticle edges and a 20 micrometer scale bar.",
+          "after_panel": 1
+        },
+        {
+          "file": "source/figures/fox-squirrel-cuticle.png",
+          "source_id": "forensics-dunn-fox-squirrel-cuticle",
+          "caption": "Fox squirrel hair. Broad, wavy edges lie close to the shaft and overlap like flattened plates.",
+          "alt": "A broad diagonal shaft with flat, wavy overlapping cuticle margins and a 20 micrometer scale bar.",
+          "after_panel": 1
+        }
+      ],
+      "compare_figures": "Bat and fox squirrel cuticle at equal scale"
+    },
+    {
+      "id": "forc-chromatography",
+      "chapter": "Paper, TLC and mass spectra",
+      "title": "Calculate retention factor from one local baseline",
+      "deck": "A spot position is a comparison under a particular solvent and stationary phase.",
+      "panels": [
+        [
+          "Why components separate",
+          "A moving solvent transports dissolved components across a stationary material. In paper chromatography, polar cellulose and water associated with it can interact with the solute. In common normal-phase TLC, polar silica interacts with some molecules more strongly than others. Components separate through different affinities for the stationary and moving phases."
+        ],
+        [
+          "Measure from the origin",
+          "Draw the baseline in pencil, leave it above the solvent and mark the front promptly under the supervised setup. Measure the spot center and solvent front from the same baseline along the same lane. Rf is the ratio of spot travel to front travel and normally lies between zero and one. For a broad band, record how you chose its center."
+        ],
+        [
+          "Worked comparison",
+          "A spot at 36 mm with a solvent front at 60 mm gives Rf = 0.600. A known run on a separate plate at 42 mm with a 70 mm front also gives 0.600. This supports compatibility if solvent, plate and conditions agree. Co-migrating compounds can share a factor."
+        ]
+      ],
+      "question": "Two spots travel 22 mm on one plate and 33 mm on another, with fronts at 55 and 60 mm respectively. Compare their factors and explain why the distance alone could mislead.",
+      "answer": "Their factors are 0.400 and 0.550. The solvent traveled different distances. Compare normalized positions under matched phase and solvent conditions, then check the full pattern and appearance.",
+      "sources": [
+        "FC-RULE",
+        "FC-ACS-CHROM",
+        "FC-TLC"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/chrom-lanes.svg",
+          "caption": "The starting line serves both distance measurements. The sample and reference share a solvent system.",
+          "alt": "Two labeled lanes show the same baseline, a front at 60 millimeters and a spot center at 36 millimeters.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-tlc",
+      "chapter": "Paper, TLC and mass spectra",
+      "title": "Diagnose overloaded, tilted and overlapping lanes",
+      "deck": "A weak run can remove the comparison you need even when it produces visible spots.",
+      "panels": [
+        [
+          "Separate physical artifacts",
+          "A large spot can streak and mask neighboring components. The sample can dissolve directly into the solvent pool if the origin dips below its surface. A tilted solvent front requires a near-lane measurement and can indicate uneven development. Where the front is lost, flag any Rf value as unavailable."
+        ],
+        [
+          "Compare supported bands",
+          "A three-band unknown cannot be uniquely assigned by counting bands. Compare the order, factors, appearance under the same visualization and weak or overlapping bands. One missing streaked band is an inconclusive observation when overlap is plausible. Small unresolved differences can be separated by a supervisor-approved change in solvent or stationary phase."
+        ],
+        [
+          "Why stronger solvent often moves spots farther",
+          "In normal-phase TLC on silica, a stronger eluent can compete with analytes for polar surface interactions and increase migration. A stronger eluent by this definition can compress spots near the front. The target is separation, so a condition with moderate travel and separated bands may be preferable."
+        ]
+      ],
+      "question": "A scene lane ends in one wide smear at Rf 0.52, while two reference spots lie near 0.49 and 0.55. What assignment can you justify?",
+      "answer": "The smear overlaps both positions and can conceal more than one component. Under these conditions it is compatible but nondiscriminating. A smaller load or a supplied second solvent system could resolve the two bands.",
+      "sources": [
+        "FC-RULE",
+        "FC-ACS-CHROM",
+        "FC-TLC"
+      ]
+    },
+    {
+      "id": "forc-mass-spectrum",
+      "chapter": "Paper, TLC and mass spectra",
+      "title": "Read an electron-ionization mass spectrum",
+      "deck": "The base peak is a normalization point. A molecular ion represents an intact ionized molecule.",
+      "panels": [
+        [
+          "What the axes measure",
+          "The horizontal axis shows mass-to-charge ratio m/z. The vertical axis shows relative ion abundance, often scaled to the tallest peak, called the base peak. A molecular radical cation can survive electron ionization, usually with a single positive charge. Other peaks can come from fragments and isotopes. A small molecular-ion peak can still be informative."
+        ],
+        [
+          "Connect fragments and whole molecules",
+          "A peak at m/z 43 can arise in multiple compounds. Compare several diagnostic ions and any credible molecular-ion cluster, preferably against a reference under a similar ionization method. A molecular ion can be absent or weak. The rightmost peak is not automatically the molecular ion because isotopes, contaminants or overlapping components can occur."
+        ],
+        [
+          "Use an observed library contrast",
+          "NIST’s electron-ionization records for 2-butanone and ethyl acetate both show a prominent ion at m/z 43. Their nominal formula masses are 72 and 88 respectively, so a supported molecular ion can distinguish those two examples. The original spectra are linked in the sources. The separate classroom comparison chart uses modeled intensities."
+        ]
+      ],
+      "question": "A chart has its largest peak at m/z 43, and a weak but supported intact ion at m/z 88. Which compound of the two cited references remains compatible, and what evidence would strengthen a real identification?",
+      "answer": "Ethyl acetate remains compatible with a nominal molecular ion at 88. Compare several fragments and abundances from the library at appropriately comparable conditions and check whether a mixture or a different isomer could fit. A single shared fragment is weak evidence.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-BUTANONE",
+        "FC-NIST-ACETATE",
+        "FC-IUPAC-MS"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/mass-contrast.svg",
+          "caption": "Modeled heights illustrate a shared base peak and different intact-ion positions. Use the named NIST library records for actual abundances.",
+          "alt": "Two simplified mass spectra share the tallest peak at 43 and have labeled intact ions at 72 and 88.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-isotopes",
+      "chapter": "Paper, TLC and mass spectra",
+      "title": "Use an isotope pair without confusing it with an identity",
+      "deck": "Chlorine and bromine can change the pattern two mass units above a peak.",
+      "panels": [
+        [
+          "Interpret an ion cluster",
+          "A singly charged ion with one chlorine atom can give a peak pair about two m/z units apart. Common chlorine isotopes produce an approximate 3:1 larger-to-smaller ratio. One bromine atom can give a pair nearer 1:1. A fragment can retain or lose the halogen, so the paired pattern can appear in some peaks and disappear in others."
+        ],
+        [
+          "Worked evidence",
+          "A model cluster at 104 and 106 has relative heights 60 and 19. Their ratio is about 3.2:1, consistent with a singly charged ion containing one chlorine under the simple model. Another candidate with only carbon, hydrogen and oxygen would need an explanation for that strong M+2 contribution."
+        ],
+        [
+          "What changes the inference",
+          "Two similar-size peaks might be unrelated in a mixture. Multiple atoms produce more than a simple pair, and peaks of nearby fragments can overlap an isotope cluster. Look for a consistent parent and fragment pattern and make sure relative intensities come from the same acquisition."
+        ]
+      ],
+      "question": "Two spectra have nearly equal peaks at m/z 122 and 124. Only one also shows a corroborating fragment pair two units apart. Which one gives stronger evidence for an ion containing bromine?",
+      "answer": "The spectrum with the corroborating fragment pair supports the explanation more strongly, if the peaks belong to the same component. Either could include overlapping ions, so verify with the molecular formula and a matched reference.",
+      "sources": [
+        "FC-RULE",
+        "FC-IUPAC-MS",
+        "FC-CIAAW",
+        "FC-CIAAW-BR"
+      ]
+    },
+    {
+      "id": "forc-prints-patterns",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Distinguish eight fingerprint patterns",
+      "deck": "Trace recurring ridges, locate deltas and use the hand to name a loop.",
+      "panels": [
+        [
+          "Arch and loop families",
+          "A plain arch generally sweeps across the finger in a smooth rise. A tented arch has a sharp upthrust, angle or a loop-like form missing a required loop feature. A loop recurs and exits on its entry side, has a delta, and meets the classification test for a ridge count. Radial opens toward the thumb and ulnar toward the little finger. A left-facing loop alone is insufficient without hand and orientation."
+        ],
+        [
+          "Whorl families",
+          "Plain and central pocket loop whorls both have a recurving or circuit-like center and two deltas. For the standard delta-to-delta test, the straight line touches or crosses at least one recurving ridge inside the inner pattern for a plain whorl. For a central pocket loop whorl it misses such a ridge. A double loop includes two distinct loop formations, and an accidental whorl combines patterns as specified by the classification rules or falls outside the other definitions."
+        ],
+        [
+          "Classify before comparing detail",
+          "Count and place deltas on a repeatable portion of the print. A partial rolled or smudged impression can hide a delta or apparent circuit. Report which patterns remain possible and look for recurring detail shared with a known print. A broad pattern is class information."
+        ]
+      ],
+      "question": "A readable pattern includes two deltas and a central recurving ridge. The straight line between the deltas misses the inner recurving ridge. Which two whorl categories does that test distinguish?",
+      "answer": "The described result supports a central pocket loop whorl over a plain whorl, given the complete relevant pattern. In the plain whorl rule the line crosses or touches an inner recurving ridge. Two deltas alone are not enough.",
+      "sources": [
+        "FC-RULE",
+        "FC-FBI-PRINT",
+        "FC-NIJ-PRINT"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/whorl-delta.svg",
+          "caption": "The labeled line crosses an inner ridge in the plain whorl sketch. It passes below the inner pocket in the central pocket sketch.",
+          "alt": "Two schematic whorls with the same pair of delta positions. The straight segment crosses the plain-whorl center and misses the central pocket.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-prints-detail",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Compare ridge details in corresponding areas",
+      "deck": "Pattern class, ridge paths and minutiae answer separate questions.",
+      "panels": [
+        [
+          "Name the local feature",
+          "A ridge can end or split into two at a bifurcation. In a trifurcation it divides into three. A small isolated ridge is an island. A short side branch is a spur. A split whose two branches rejoin creates an enclosure or eye. A double bifurcation uses two splitting points. A delta is a region where three ridge-flow directions meet."
+        ],
+        [
+          "Relate layers to ridge formation",
+          "Friction ridges are the surface relief of the epidermis, supported by structures at the epidermal–dermal interface. They develop before birth. The pattern persists through ordinary surface wear as the outer layer renews. A deep injury that affects the underlying architecture can make a lasting scar."
+        ],
+        [
+          "Preserve correspondence",
+          "Rotate the images to comparable orientations before aligning a core or robust minutia. Compare spatial relationships and trace between features. A defect present in only one print can reflect pressure, motion or poor development. An unexplained clear incompatibility in a corresponding well-recorded region matters more than a missing mark in an obscured one."
+        ]
+      ],
+      "question": "Two prints share a plain arch. In an area clear in both, one ridge continues through a feature that the other shows as a stable split into two. How do you use this?",
+      "answer": "Compare the precise adjacent ridges to confirm correspondence. A real, unexplained ridge difference can oppose a common-source interpretation for that region. The shared arch class remains compatible with many people.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIJ-PRINT",
+        "FC-FBI-PRINT"
+      ]
+    },
+    {
+      "id": "forc-prints-development",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Choose a development method for the surface",
+      "deck": "Porosity and the residue’s chemistry suggest what contrast the method can create.",
+      "panels": [
+        [
+          "Physical contrast on nonporous items",
+          "Dusting powder adheres to suitable residue on a smooth nonporous surface. Cyanoacrylate vapor polymerizes preferentially at residue under controlled lab conditions and typically makes a pale deposit. Subsequent imaging or a compatible dye can improve its contrast. A smooth dark item and a smooth light item may need different visualization."
+        ],
+        [
+          "Chemistry on porous items",
+          "Paper can absorb water-soluble fingerprint residue. Ninhydrin reacts with amino acids and can form a purple product. Iodine vapor can be taken up by some components of the deposit, producing transient brown contrast that needs prompt documentation. Material, age, storage and the lab’s method sequence affect what remains detectable."
+        ],
+        [
+          "A failed result has limited meaning",
+          "A process can fail to reveal a usable pattern because little residue was deposited or the surface or method did not preserve it. Compare a control. Development uses lab-approved equipment or supplied observations in practice, and it does not establish when the print arrived."
+        ]
+      ],
+      "question": "One submitted card is porous paper and one is smooth plastic. Which methods fit the two samples and why?",
+      "answer": "Ninhydrin can target amino acids absorbed into the porous paper. Powder or controlled cyanoacrylate can develop residue at the smooth plastic surface. The specific choice depends on the surface, background and approved sequence.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIJ-PRINT"
+      ]
+    },
+    {
+      "id": "forc-dna-copy",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Connect DNA copying to an STR peak",
+      "deck": "An electropherogram labels fragments by size after targeted amplification.",
+      "panels": [
+        [
+          "What gets copied",
+          "DNA polymerase extends from a primer using complementary bases. In PCR, repeated separation, primer binding and extension amplify the defined region. An STR locus contains a short repeated sequence. At a given locus, alleles with different repeat numbers can give different fragment lengths. Fluorescent signals after separation by size supply peaks."
+        ],
+        [
+          "Read the axes and bounds",
+          "Horizontal position represents fragment size or a derived allele label. Vertical height in relative fluorescence units measures signal. In a standard single-source autosomal sample, one or two distinct alleles are expected per locus, subject to measurement artifacts. Compare called allele labels in the same locus, using the reported ladder and thresholds."
+        ],
+        [
+          "Distinguish thresholds and identity",
+          "A peak of lower amplitude is not automatically an allele. One repeat shorter than a larger peak can be stutter under the method’s validated rules. A true allele can be missed in a low-signal or degraded sample. Mark a conclusion conditional on single-source assumptions and scoring guidance."
+        ]
+      ],
+      "question": "A trace has allele label 12 at one locus and label 12 at another. Does that establish those fragments have the same length or sequence?",
+      "answer": "No. The allele label is interpreted at its own locus with its own repeat and flanking sequences. Compare each scene designation with the corresponding reference locus. Use the size axis and allele ladder if you need actual fragment size.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-DNA"
+      ]
+    },
+    {
+      "id": "forc-dna-compare",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Separate profile compatibility, exclusion and mixtures",
+      "deck": "Account for the observed alleles before claiming who could have contributed.",
+      "panels": [
+        [
+          "Worked single-source comparison",
+          "A complete single-source trace shows L1 = 10, 12 and L2 = 7, 9. Reference A has both pairs. Reference B has L2 = 7, 10. The verified L2 discrepancy excludes B under the stated assumptions. A is compatible at the two loci. Population frequencies, sufficient loci and validated methods would be needed to give an evidential weight."
+        ],
+        [
+          "A mixture can change the comparison",
+          "More than two reliable peaks at an autosomal locus supports multiple contributors, assuming defined artifact checks. Repeatedly absent strong reference alleles can rule out some comparisons under a defined model. At a weak locus, absence can reflect dropout. An apparent extra low peak can be stutter, noise or a true minor signal. Use the supplied interpretation criteria."
+        ],
+        [
+          "Separate contributor and activity",
+          "A strong profile association can address who contributed DNA. A transfer or timing question asks how the material arrived. A shared surface, an object moved later, or ordinary handling can produce a compatible profile without the proposed action."
+        ]
+      ],
+      "question": "For a two-person model, Q shows 11, 12 and 14 at a high-quality locus. A is 11, 14 and B is 12, 12. A known fixed source is 11, 14. Which proposed second source accounts for the remaining allele?",
+      "answer": "B supplies allele 12. A combined with a known 11,14 source leaves the observed 12 unexplained in this simplified model. The result remains conditional on the reliable peaks, contributor count and other loci.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-DNA"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/str-peaks.svg",
+          "caption": "The model main peaks and the small potential stutter peak have different evidential roles. Use validated calling criteria for a real trace.",
+          "alt": "An illustrative electropherogram shows two tall labeled peaks at allele 12 and 15 and a small peak one repeat below 15.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-glass-index",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Compare refractive index at a stated wavelength",
+      "deck": "A glass chip can match a reference range without establishing a unique object.",
+      "panels": [
+        [
+          "Index and when an edge fades",
+          "Light travels slower in glass than in vacuum. The index is the ratio of the vacuum speed to that in the material at a specified wavelength. A glass fragment’s boundary becomes less conspicuous when its refractive index nearly matches the immersion medium at the same conditions. Index changes with wavelength and temperature, and instruments need calibration."
+        ],
+        [
+          "Compare a range, not rounded equality",
+          "A modeled questioned chip is 1.5190 ± 0.0002. Reference A lies near 1.5191 ± 0.0002 and reference B near 1.5237 ± 0.0003 under the same wavelength and temperature. A overlaps and remains compatible. The widely separated measurements for B support discrimination for this exercise. Compare any multiple-chip variation when available."
+        ],
+        [
+          "Add genuinely different information",
+          "Matching thickness, tint or elemental data can narrow sources. A uniquely fitting fracture edge can provide different evidence from a similar refractive index. Accounting for sampling variability matters because multiple windows can be made using similar glass."
+        ],
+        [
+          "Observed dispersion in one standard",
+          "The archived NIST SRM 1822a certificate gives refractive index 1.521629 at 546.2260 nm and 1.519535 at 587.7254 nm for the same soda-lime glass at 22 °C. The difference is 0.002094, far larger than the stated ±0.000016 for either value. This demonstrates why the wavelength belongs with the measurement."
+        ]
+      ],
+      "question": "The scene chip was measured using a green spectral line, while a candidate chip used a sodium yellow line. Is simple numerical equality enough for a comparison?",
+      "answer": "Measure both at the same known wavelength and temperature or apply a justified dispersion comparison that accounts for each setup. Changing wavelength can change the index of the same glass.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-GLASS",
+        "FC-ENFSI-GLASS"
+      ]
+    },
+    {
+      "id": "forc-glass-cracks",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Sequence cracks by their intersections",
+      "deck": "A later radial crack often ends at an existing fracture in the same pane.",
+      "panels": [
+        [
+          "Radial and concentric",
+          "Radial cracks extend outward from the impact area. Concentric cracks can wrap around portions of that area. Restore fragment orientation when possible and distinguish an intersection from a missing piece. Some panes and impact conditions produce complex fractures or destroy the evidence at a junction."
+        ],
+        [
+          "Worked sequence",
+          "A radial crack extending from impact B stops at an intact radial crack from A, with a clear endpoint at the junction. That supports A before B if both features came from the same pane and there is no gap from missing material. Independently read a second intersection if present."
+        ],
+        [
+          "Use a partial order",
+          "If B stops at A and C stops at B, A precedes B and B precedes C. If B and C both stop at A but they never meet, their relative order remains undetermined. Report the constraint the visible joins actually establish."
+        ]
+      ],
+      "question": "One verified crack from B stops at A, and one from C also stops at A. A third observed junction between B and C is missing. What sequence can you report?",
+      "answer": "A precedes both B and C. The visible junctions do not resolve the B/C order. Both A→B→C and A→C→B fit the stated observations.",
+      "sources": [
+        "FC-RULE",
+        "FC-FBI-GLASS",
+        "FC-ENFSI-GLASS"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/glass-sequence.svg",
+          "caption": "The radial assigned to B ends against a continuous radial from A. The two illustrated paths are from the same pane.",
+          "alt": "Two impact points on one pane. A diagonal crack extends from the left impact past a T junction where a crack from the right impact ends.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-entomology",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Estimate insect colonization from developmental stage",
+      "deck": "The species, oldest supported stage and temperature history constrain the interval.",
+      "panels": [
+        [
+          "From stage to time",
+          "Flies can progress from egg to several larval instars, then pupa and adult. Other groups colonize different conditions. Compare the oldest reliable specimen with a developmental dataset for the identified species and stage. Size alone is weak if the species, feeding status or preservation differ."
+        ],
+        [
+          "Worked thermal budget",
+          "For an illustrative species, a stage needs 180 accumulated degree-hours above a 10 °C threshold. At a steady 25 °C in the model’s valid range, heat accrues at 15 degree-hours each hour, giving 12 hours. If the first 6 hours were only 20 °C, they contribute 60, leaving 120 degree-hours, or 8 more hours at 25 °C."
+        ],
+        [
+          "Colonization and time since death",
+          "The output estimates growth since egg deposition or other colonization event under the supplied assumptions. Access can be delayed by enclosure, weather, night or other conditions. Insect mass temperatures can differ from the nearest station. Give a range where inputs are uncertain, and use a supplied model only within its limits."
+        ]
+      ],
+      "question": "A stage needs 96 degree-hours above 12 °C. Conditions were 8 h at 18 °C, followed by 20 °C. Under this model, how many hours at 20 °C reach the stage?",
+      "answer": "The first interval supplies 8 × (18 − 12) = 48 degree-hours. The remaining 48 accrue at 8 per hour, taking 6 more hours, or 14 in total. An access delay would predate colonization.",
+      "sources": [
+        "FC-RULE",
+        "FC-ENTOMOLOGY"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/thermal-clock.svg",
+          "caption": "Heat accumulates only above the stated threshold in the simple model. Each block represents temperature excess times duration.",
+          "alt": "Two labeled rectangular segments of temperature excess above a 10 degree Celsius horizontal threshold.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-spatter",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Separate impact angle, direction and speed evidence",
+      "deck": "Use an ellipse and a measured scale. Speed requires additional calibrated information.",
+      "panels": [
+        [
+          "Measure the main ellipse",
+          "For an interpretable elongated stain, measure the main body’s width and length perpendicular and parallel to its long axis. Exclude external spines and tails. In the simple projection model, sin(impact angle) is width divided by length. The angle is measured above the struck surface, so a circle fits near 90° and narrower ellipses give smaller angles."
+        ],
+        [
+          "Direction and convergence",
+          "A clear pointed or tapered end can support a horizontal projection direction on a suitable surface. Roughness, impact and transfers can distort tails. Align the long axes of several good stains to estimate a surface area of convergence. Height or three-dimensional origin requires extra geometry and assumptions."
+        ],
+        [
+          "Why velocity cannot come from size alone",
+          "Drop size, liquid properties, surface, flight and impact geometry affect the size and shape. When a question supplies a calibrated relationship and conditions, apply it within that dataset. Given only an uncalibrated photo and the shape ratio, the angle can be estimated while speed remains unresolved."
+        ]
+      ],
+      "question": "A stain’s main ellipse is 6.0 mm wide and 12.0 mm long, with a tail to the east on the image. Estimate the angle and identify a limit on a velocity claim.",
+      "answer": "arcsin(0.500) = 30°. A clear undistorted tail can support a direction toward the east in this image. An angle and a stain length by themselves cannot establish impact velocity without a suitable calibration and conditions.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-BPA"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/stain-angle.svg",
+          "caption": "Use the ellipse body for width and length. The simplified projection estimates angle with respect to the struck surface.",
+          "alt": "An ellipse with a small external tail, labeled body width and length lines, and a separate side-view angle sketch.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-seeds-pollen",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Compare pollen apertures and seed surfaces at matched scale",
+      "deck": "A grain may support a plant type or shared setting. Geography requires additional evidence.",
+      "panels": [
+        [
+          "Pollen and the microscope",
+          "Pollen can differ in outline, size, aperture number and form, wall ornament and symmetry. A polar view can show a different number of visible apertures than a side view. A slit-like aperture is a colpus and a rounder one a pore. Compare the same orientation and technique. Hydration, coating and optics can change apparent shape."
+        ],
+        [
+          "Seeds and source region",
+          "A seed comparison can use outline, surface texture, an attachment scar, appendages and measured dimensions. Multiple taxa can share a pattern. A plant’s observed range is generally broader than one collection location, and garden plantings, clothing transfer and dispersal can carry material across locations."
+        ],
+        [
+          "Worked mixed assemblage",
+          "Two scene grains fit a common windborne type present across all candidate sites. A second spiny form occurs in the reference from one greenhouse but could be present elsewhere. The common type adds little discrimination. The second type supports an association under the limited references, with background collection needed before a geographic claim."
+        ]
+      ],
+      "question": "A scene grain has three clearly visible apertures in polar view. A reference has only one visible aperture in side view. Does that show differing aperture counts?",
+      "answer": "No. Compare images with the same orientation or a focus series that exposes all apertures. The single visible side aperture may be only part of the same three-aperture form.",
+      "sources": [
+        "FC-RULE",
+        "FC-POLLEN"
+      ]
+    },
+    {
+      "id": "forc-tracks-soil",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Separate tread design, wear and the soil matrix",
+      "deck": "Compare scale, repeat, wear position and independent soil properties.",
+      "panels": [
+        [
+          "Impressions work at multiple scales",
+          "Use the size scale and orient heel, toe or direction of rotation. Compare the repeating outsole or tire pattern first. Then compare localized wear, tears or cuts in corresponding positions. Substrates can distort widths and hide details. If a scene track is partial, agreement only covers visible regions."
+        ],
+        [
+          "Soil comparisons use multiple properties",
+          "Particle size distribution, mineral grains, organic particles, color under comparable lighting, and an optional supplied chemical property can discriminate sources. Wetness alone can darken an otherwise similar soil. Trace transfer can sample only the fine fraction, so compare like fractions and independent control locations."
+        ],
+        [
+          "Worked exclusion",
+          "Two shoes share the same visible tread family. Only A shows a heel cut corresponding to a clearly recorded scene cut, while the available B outsole is undamaged there. This is stronger than family agreement alone. If the cut’s position shifts after aligning real scale or it appears in mud from a pebble, revisit the association."
+        ]
+      ],
+      "question": "Two soils are both dark and fine-textured. One contains distinctive angular quartz and red mineral fragments under microscopy, while the other has primarily rounded carbonates. Which observation carries more discrimination?",
+      "answer": "The contrasted grain composition and shape are more discriminating than similar darkness, given comparable fractions and representative sampling. Compare wetness and local variability before associating a specific site.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-SHOES",
+        "FC-SOIL"
+      ]
+    },
+    {
+      "id": "forc-blood-type",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Read ABO from artificial agglutination results",
+      "deck": "Positive anti-A and anti-B reactions indicate which antigens are represented.",
+      "panels": [
+        [
+          "Antigens and visible clumps",
+          "Anti-A reacts with cells bearing A antigen. Anti-B reacts with B antigen. Under a valid classroom artificial typing system, interpret clumping by the supervisor’s protocol. Clumps in both wells support AB, only anti-A supports A, only anti-B supports B, and neither supports O when controls work."
+        ],
+        [
+          "Confirm ambiguous reactions",
+          "Check that the specimen and reagent wells are separate, the supplied positive and negative controls respond as expected, and readings fall within the indicated window. Drying, cross-transfer or ambiguous texture can mimic a positive. Report the actual well observations before inferring type."
+        ],
+        [
+          "Place ABO in the case",
+          "Many people share each blood type, so ABO can be useful for exclusion under a simple stated model but rarely identifies an individual. ABO type and species comparison are distinct tasks. Use the artificial typing system or supplied slides."
+        ]
+      ],
+      "question": "A scene gives anti-A absent and anti-B present. A positive control for each reagent confirms both work. Which profiles are supported or excluded in a single-source ABO model?",
+      "answer": "The pattern is B, compatible with a B reference. A, AB and O are inconsistent in the specified clean single-source model. Additional evidence is required to distinguish multiple B references.",
+      "sources": [
+        "FC-RULE",
+        "FC-OPEN-BLOOD"
+      ],
+      "table": {
+        "headers": [
+          "Anti-A",
+          "Anti-B",
+          "ABO interpretation"
+        ],
+        "rows": [
+          [
+            "Positive",
+            "Negative",
+            "A"
+          ],
+          [
+            "Negative",
+            "Positive",
+            "B"
+          ],
+          [
+            "Positive",
+            "Positive",
+            "AB"
+          ],
+          [
+            "Negative",
+            "Negative",
+            "O if controls pass"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "forc-blood-smear",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Compare erythrocyte shape and nuclei across slides",
+      "deck": "Compare the same physical field size across human, avian and reptile/amphibian slides.",
+      "panels": [
+        [
+          "Follow the dominant cell population",
+          "Mature human red cells usually look round face-on and show a pale center without a nucleus. Many other mammals share this general pattern. The duck has dark, elongated nuclei in most of its oval red cells. Its larger arrowed leukocyte has a more complex shape and belongs to a different cell population."
+        ],
+        [
+          "Compare calibrated outlines",
+          "Each crop represents about 28 × 20 µm and uses the source’s 10 µm bar. The duck and frog used Wright–Giemsa, the tortoise a modified Wright–Giemsa stain and the human panel Giemsa and Wright. Compare shape, scale and the nucleus across fields. Stain and specimen preparation can change colors."
+        ],
+        [
+          "Worked example",
+          "The full arrowed frog cell spans a little under one and a half scale bars across its long axis, about 14 µm. The duck has similarly nucleated, oval red cells. Some frog, reptile and bird measurements overlap, so check several intact cells against the available references before classifying an unknown."
+        ]
+      ],
+      "question": "Field X contains mostly round red cells with pale centers and one dark round cell. Field Y contains mostly red cells with elongated dark nuclei. What is supported by these two observations? What measurements would help decide whether Y is avian or reptile/amphibian?",
+      "answer": "X is consistent with mammalian blood. The dark cell may be a leukocyte, and the pattern alone cannot confirm human origin. Y is consistent with nucleated nonmammalian red cells. Measure the long and short axes and record nucleus shape for several intact cells. Compare the distributions with known slides at the same scale, retaining uncertainty if they overlap.",
+      "sources": [
+        "FC-RULE",
+        "FC-OPEN-BLOOD",
+        "FC-BLOOD-MORPH",
+        "forensics-blood-human",
+        "forensics-blood-duck",
+        "forensics-blood-tortoise",
+        "forensics-blood-frog"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/stained-blood-atlas.png",
+          "source_id": "forensics-stained-blood-atlas",
+          "caption": "All four fields show the same area. Compare the pale centers in the human panel with the dark nuclei in the duck, tortoise and frog panels. The arrow in the duck marks a white cell. The arrow in the frog marks a mature red cell.",
+          "alt": "Four equal-scale stained blood views. Human control red cells are round with pale centers, duck red cells have elongated dark nuclei, tortoise red cells have round nuclei within oval cells, and a frog red cell shows a visible central nucleus.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 385,
+          "height_pt": 354
+        }
+      ]
+    },
+    {
+      "id": "forc-toolmarks",
+      "chapter": "Physical evidence and what it can establish",
+      "title": "Compare class features before reading striations",
+      "deck": "A similar group pattern gives a candidate. Local repeated detail can strengthen a comparison.",
+      "panels": [
+        [
+          "Different types of marks",
+          "Bullet surfaces can carry land and groove impressions and fine striations. Cartridge cases may carry firing-pin or breech-face impressions and other surface marks. Compare images of the same evidence type, position and orientation. A feature’s appearance depends on imaging, illumination, surface deformation and sampling."
+        ],
+        [
+          "Worked comparison with supplied profiles",
+          "Two recorded bullet profiles have the same broad class features. The first pair also shares an aligned sequence of alternating peaks and troughs in two interpretable areas. The second pair appears similar only in a short damaged area. The first observation gives stronger support, assuming the same scale and orientation."
+        ],
+        [
+          "Keep an inconclusive result available",
+          "Distorted or poorly recorded marks can limit the comparison. Different sources can share broad features, and evaluating evidential strength requires validated methods. A compatible comparison does not by itself establish time, ownership or who handled the item. Work with supplied images or profiles."
+        ]
+      ],
+      "question": "An unknown and reference share the same number and width of land impressions. The usable striation regions show no clear correspondence because one image is blurred. What should you record?",
+      "answer": "Record the compatible class features and an inconclusive fine-detail comparison. Request comparable clear views if supplied. Matching number and width alone cannot identify a source.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-MARKS"
+      ]
+    },
+    {
+      "id": "forc-analysis",
+      "chapter": "Write an analysis that survives an alternative",
+      "title": "Distinguish a material match from the way it arrived",
+      "deck": "Use positive compatibility, reliable conflicts and uncertain or redundant observations.",
+      "panels": [
+        [
+          "Build rows from evidence",
+          "Record scene ID, observation, matching reference, how it favors or weakens each account, and limits. A concordant solids comparison may associate a shared supply. A second same-property test improves repeatability. An independent observation such as a measured location or a documented printed pattern can distinguish accounts that share the supply."
+        ],
+        [
+          "Assign or hold an exclusion",
+          "An intact reference feature missing from a high-quality scene impression can be a reliable inconsistency when the corresponding region is visible and conditions allow it. Absence in a cropped or saturated recording carries less weight. Use compatible, incompatible and inconclusive in the specific supplied comparisons."
+        ],
+        [
+          "Make a report of competing accounts",
+          "Start with the most supported account and cite the finding that best distinguishes it. Explain at least one strongest alternative and the evidence that weakens it. Include uncontested shared evidence and distinguish estimates under stated assumptions from direct observations. In this event the analysis is about 30% and its score breaks a tie."
+        ]
+      ],
+      "question": "Scene ink matches references A and B. Scene soil matches A by both visual color and a second photograph under the same lighting. A separate scene impression clearly matches a localized defect on B. Which observations are most discriminating?",
+      "answer": "The ink does not distinguish A and B. Two color views of the same soil are dependent; they do not establish a strong association without a distinct measure. The localized corresponding impression detail supports B more directly if the defect and sample link are reliable. Explain the shared ink in the report.",
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-SHOES",
+        "FC-NIST-DNA"
+      ]
+    },
+    {
+      "id": "forc-negative-evidence",
+      "chapter": "Write an analysis that survives an alternative",
+      "title": "When does a missing band exclude a reference?",
+      "deck": "A negative result carries weight only where the test could reveal the reference feature.",
+      "panels": [
+        [
+          "A missing observation is conditional",
+          "Two dyes expected for a reference may share a location at the limit of a plate’s separation. A broken tread image can omit the very area where a distinctive notch should be visible. A weak reference trace can make low-amplitude DNA presence harder to assess. Ask whether a clean control and the sampled region establish that the feature could have been seen."
+        ],
+        [
+          "Worked comparison with the same nominal absence",
+          "On plate 1, a credible comparison lane has an expected upper band. The questioned lane streaks into the origin and lacks a usable front. The upper band was not resolved. On plate 2, the questioned lane separates two sharp bands. Its upper band is 12 mm below the reference upper band with 1 mm established tolerance and matched solvent, front and loading. Plate 2 supplies the cleaner conflict."
+        ],
+        [
+          "Keep the conclusion narrow",
+          "A clean comparison can oppose one supplied material candidate. Corroborate an exclusion before inferring a different source or a suspect’s absence. In the case report, distinguish the material conclusion and what the trace’s location tells you about contact."
+        ]
+      ],
+      "question": "A photograph fails to show the heel part of a scene impression. A suspect’s shoe has a prominent heel notch. Does the image exclude the shoe?",
+      "answer": "The notch could fall outside the recorded area. State that the heel comparison is unavailable. Use the clear shared region for any supported comparisons and look for a second image or a cast showing the heel.",
+      "sources": [
+        "FC-RULE",
+        "FC-TLC",
+        "FC-NIST-SHOES"
+      ]
+    },
+    {
+      "id": "forc-case-brief",
+      "chapter": "The missing greenhouse ledger",
+      "title": "Case file · the greenhouse ledger",
+      "deck": "Regional-sized rehearsal · 50 minutes suggested · 100 points.",
+      "panels": [
+        [
+          "At the scene",
+          "A greenhouse propagation ledger vanished from the inner storage bay. Three volunteers had access to the greenhouse’s outer hall. The ledger sleeve stayed behind with a fresh ink line. Two impacts are visible on a cracked storage-panel pane. A shoe impression on the clean inner sill was recorded after the afternoon rinse and before later responders entered. Assume the scene and reference IDs in this packet are accurate."
+        ],
+        [
+          "What the volunteers report",
+          "Avery stocked the outer bay and handled both ink pens, but reports leaving before the later check. Blair says they remained in the hall and helped clean a bench. Casey checked the lock from the corridor, uses a different marker and works near both glass samples in another bay. Avery and Blair used the same bicarbonate tray and have access to both listed solvents. Casey had neither recorded access to that tray nor a matching pen reference."
+        ],
+        [
+          "Use all five sections",
+          "The next pages contain the supplied observations, comparison controls and scores. Budget time for the written analysis and a cleanup check during a real lab. The 20/20/15/15/30 points below follow the approximate national category weights. Every exhibit is original modeled practice. The unknowns represent one substance per vial."
+        ]
+      ],
+      "question": "Suppose the case ink is compatible with both Avery and Blair. What kind of observation could still distinguish their accounts?",
+      "answer": "A well-recorded independent observation confined to the inner bay, such as a corresponding localized tread defect under the stated timeline, can distinguish the two if its reference and scale are valid. Shared ink still records compatibility with both.",
+      "sources": [
+        "FC-RULE"
+      ],
+      "print_page_start": true,
+      "figures": [
+        {
+          "file": "source/figures/case-sill-timeline.svg",
+          "caption": "Reported order of the rinse, photograph and responder entry. The ledger’s disappearance is a separate event.",
+          "alt": "A timeline shows the afternoon rinse first, the sill impression photographed second, and responders entering third.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ],
+      "model": {
+        "path": "interactives/case.html",
+        "label": "Compare ambiguous ink tracks in a separate practice bench."
+      }
+    },
+    {
+      "id": "forc-case-solids",
+      "chapter": "The missing greenhouse ledger",
+      "title": "Part B · name six solid samples",
+      "deck": "20 points · Use the supplied observations and separate controls.",
+      "panels": [
+        [
+          "The bench log",
+          "The acid blank and the water blank were stable. Iodine and Benedict’s controls behaved as expected. The clean calcium and potassium controls are distinguishable under the same lighting. Water tests used separate portions at comparable loading. S1 was lifted from the ledger sleeve. S2 through S6 are practice controls from the supply station with no claimed scene link."
+        ]
+      ],
+      "question": [
+        "4 points. Identify S1 and give two observations that separate it from the other carbonates.",
+        "4 points. Identify S2 and explain how acid and the water result split the calcium candidates.",
+        "6 points. Identify S3 and S4 and name the control that makes their apparent difference interpretable.",
+        "6 points. Identify S5 and S6. Explain why the cation and either solubility or the additional reported test are needed in each comparison."
+      ],
+      "answer": [
+        "S1 is sodium hydrogen carbonate. Dissolution disfavors calcium carbonate and a pH near 8.3 at matched loading disfavors sodium carbonate. The positive gas result places it in that family. Award 2 for identity and 2 for the two distinctions.",
+        "S2 is calcium sulfate. The calcium color narrows the group. A persistent residue disfavors calcium nitrate, and the valid absence of gas disfavors calcium carbonate. Award 2 for identity and 2 for the splits.",
+        "S3 is glucose and S4 is sucrose. The tested glucose positive and sucrose or reagent-negative control show that the positive and negative outcomes can be read under the stated conditions. Award 2 per identity and 2 for control reasoning.",
+        "S5 is potassium chloride. Its potassium flame and soluble chloride agree. S6 is magnesium sulfate, supported by solubility and the supplied magnesium observation. Award 2 for each identity and 1 each for a suitable distinction."
+      ],
+      "sources": [
+        "FC-RULE",
+        "FC-OPEN-REACTION",
+        "FC-OPEN-ACID",
+        "FC-SUGARS"
+      ],
+      "print_page_start": true,
+      "table": {
+        "headers": [
+          "Sample",
+          "Water and acid",
+          "Other supplied observations"
+        ],
+        "rows": [
+          [
+            "S1",
+            "Clear, pH 8.3, sustained acid gas",
+            "Clean yellow sodium-like emission"
+          ],
+          [
+            "S2",
+            "Residue, no sustained acid gas",
+            "Calcium-like orange-red emission"
+          ],
+          [
+            "S3",
+            "Clear, no sustained acid gas",
+            "Iodine unchanged, Benedict’s orange precipitate"
+          ],
+          [
+            "S4",
+            "Clear, no sustained acid gas",
+            "Iodine unchanged, Benedict’s stays blue"
+          ],
+          [
+            "S5",
+            "Clear, no sustained acid gas",
+            "Lilac like K control, verified chloride"
+          ],
+          [
+            "S6",
+            "Clear, no sustained acid gas",
+            "Supplied Mg test matches reference, verified sulfate"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "forc-case-traces",
+      "chapter": "The missing greenhouse ledger",
+      "title": "Part C · five trace comparisons",
+      "deck": "20 points · Preserve candidate pairs where the supplied tests overlap.",
+      "panels": [
+        [
+          "Reference conditions",
+          "The two polymer fragments are fully wet and bubble-free in the supplied baths. Low-density comparison pieces of this particular PP grade float at 0.910 g/mL; LDPE sinks there and floats at 0.935 g/mL; HDPE sinks at 0.935 g/mL. Both PMMA and PC standards fall between 1.16 and 1.22 g/mL."
+        ],
+        [
+          "Where the traces came from",
+          "P1 and P2 are stock references with no scene claim. F1 and F2 are detached practice strands. H1 was collected from the work area’s common reusable mat. The listed features came from the supplied comparison mounts."
+        ]
+      ],
+      "question": [
+        "4 points. Select the best match for P1 from the three supplied low-density reference grades and give its measured bracket.",
+        "4 points. State the remaining candidates for P2 and describe one appropriate follow-up.",
+        "6 points. Assign F1 and F2 to the best listed fibers and name a different guiding feature for each.",
+        "6 points. Compare H1 with the two known domestic guard hairs and explain the limit of placing a volunteer at the scene from that result."
+      ],
+      "answer": [
+        "P1 is compatible with the LDPE control and inconsistent with the two other specified grades. Report the 0.910–0.935 g/mL bracket. Award 2 for the bracket and 2 for its comparison.",
+        "PMMA and PC both remain compatible. A supervisor-supplied optical, spectral or other independent reference comparison could help if it discriminates the actual grades. Award 2 for keeping both and 2 for an appropriate different method.",
+        "F1 is compatible with wool because of scales and crimp. F2 is compatible with linen because of repeated nodes and the lack of broad cotton ribbon convolutions in the matched fields. Award 2 per identity and 1 per guiding feature.",
+        "H1 is more compatible with the supplied cattle guard hair, matching the continuous wide medulla and smooth margin, than the narrow notched horse reference. A shared mat and a recurring material class leave transfer and timing unresolved. Award 2 for preference, 2 for the matched features, 2 for limitations."
+      ],
+      "sources": [
+        "FC-RULE",
+        "FC-RSC-DENSITY",
+        "FC-FBI-FIBERS",
+        "FC-DOMESTIC"
+      ],
+      "print_page_start": true,
+      "table": {
+        "headers": [
+          "Trace",
+          "Supplied observation"
+        ],
+        "rows": [
+          [
+            "P1",
+            "Sinks at 0.910, floats at 0.935 g/mL"
+          ],
+          [
+            "P2",
+            "Sinks at 1.16, floats at 1.22 g/mL"
+          ],
+          [
+            "F1",
+            "Overlapping surface scales and crimp"
+          ],
+          [
+            "F2",
+            "Repeated nodes, few broad ribbon twists, cellulose-like provisioned result"
+          ],
+          [
+            "H1",
+            "Smooth continuous medulla about two thirds of shaft width"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "forc-case-instruments",
+      "chapter": "The missing greenhouse ledger",
+      "title": "Part D · compare ink lanes and an intact ion",
+      "deck": "15 points · The paper has one solvent and a shared 60 mm front.",
+      "panels": [
+        [
+          "Ink from the sleeve",
+          "Use the same marked origin on the scene and reference lanes. Measurements below are spot-center travel distances. Treat a difference of at most 1 mm as indistinguishable in this exercise. All four lanes have the same reported two colors in the listed order."
+        ],
+        [
+          "Separate solvent record",
+          "The modeled solvent trace from a bench wipe has a large fragment at m/z 43 and a supported intact ion at 88. The two candidate controls were measured by the same method. Control E, ethyl acetate, has 43 and intact 88. Control B, 2-butanone, has 43 and intact 72. Both Avery and Blair had access to E."
+        ]
+      ],
+      "question": [
+        "6 points. Compute both scene retention factors, giving the shared denominator and a sensible precision.",
+        "5 points. Name every compatible ink and explain which reference disagrees, including the band responsible.",
+        "4 points. Which solvent control fits? Explain why the m/z 43 peak alone cannot answer the comparison."
+      ],
+      "answer": [
+        "18/60 = 0.30 and 39/60 = 0.65. Award 2 for using the 60 mm front and 2 per factor.",
+        "Avery and Blair each match both bands to within 1 mm. Casey’s upper band is at 44 mm, differing by 5 mm even though the lower band agrees. Award 1 each for Avery and Blair, 1 for identifying Casey’s mismatch, 2 for locating and explaining it.",
+        "Control E fits the supported intact ion at 88. The ion at 43 is common to both reference spectra. Award 2 each for control and explanation."
+      ],
+      "sources": [
+        "FC-RULE",
+        "FC-ACS-CHROM",
+        "FC-NIST-BUTANONE",
+        "FC-NIST-ACETATE"
+      ],
+      "print_page_start": true,
+      "table": {
+        "headers": [
+          "Lane",
+          "Lower spot, mm",
+          "Upper spot, mm"
+        ],
+        "rows": [
+          [
+            "Scene",
+            "18",
+            "39"
+          ],
+          [
+            "Avery",
+            "18",
+            "39"
+          ],
+          [
+            "Blair",
+            "19",
+            "39"
+          ],
+          [
+            "Casey",
+            "18",
+            "44"
+          ]
+        ],
+        "compact": true
+      },
+      "figures": [
+        {
+          "file": "source/figures/case-ink.svg",
+          "caption": "Modeled chromatogram from case Part D. Use the measured distances in the table for calculations.",
+          "alt": "Four lanes with two bands show similar low positions, plus a higher upper spot in Casey’s lane.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-case-physical",
+      "chapter": "The missing greenhouse ledger",
+      "title": "Part E · read the sill impression and pane",
+      "deck": "15 points · The recorded joins and localized tread marks are readable.",
+      "panels": [
+        [
+          "Sill impression",
+          "A scale beside the impression confirms size. The scene, Avery and Blair share the same chevron tread family. A double cut crosses the fourth lateral chevron from the heel in the scene and in Blair’s known shoe. The corresponding part of Avery’s known heel is continuous. Casey’s reference uses a different family and lacks the chevron."
+        ],
+        [
+          "Glass comparison",
+          "The pane photograph shows a radial crack from B ending where it meets an intact continuous radial from A. There is no missing material at that join. The chip index is 1.5190, with uncertainty of ±0.0002 at the recorded wavelength and temperature. The intact nearby panel reference overlaps that interval. Another materially similar pane from the inventory overlaps it too."
+        ]
+      ],
+      "question": [
+        "6 points. Separate the class and local observations in the sill comparison. Which reference is strongest and why?",
+        "5 points. Sequence A and B using the stated join. What observation would undermine an inference from that join?",
+        "4 points. Is the questioned chip compatible with the nearby panel? What stops the index from establishing a unique source?"
+      ],
+      "answer": [
+        "Avery and Blair have a class design compatible with the scene. Only Blair has the corresponding double cut in the readable area. Casey’s pattern differs at the group level. Award 2 for class comparison, 2 for local correspondence and 2 for the supported preference.",
+        "A precedes B since the B radial ends at the existing A radial. A gap, damaged junction or different panes would undermine the comparison. Award 2 for order, 2 for the reason and 1 for a credible limitation.",
+        "The nearby panel’s range overlaps, so it is compatible. Another pane has an overlapping index. A physical fit or another independent property could refine it. Award 2 for compatibility and 2 for the limitation."
+      ],
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-SHOES",
+        "FC-NIST-GLASS",
+        "FC-FBI-GLASS"
+      ],
+      "print_page_start": true,
+      "figures": [
+        {
+          "file": "source/figures/case-treads.svg",
+          "caption": "Sill impression and three supplied reference treads shown at the same scale. The bottom edge is the heel.",
+          "alt": "The Scene and Blair reproduce a two-gap chevron at the fourth lateral row above the heel. Avery is continuous there and Casey has a different pattern.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 420
+        }
+      ]
+    },
+    {
+      "id": "forc-case-report",
+      "chapter": "The missing greenhouse ledger",
+      "title": "Part F · explain who entered the storage bay",
+      "deck": "30 points · Use the five sections to build and criticize an account.",
+      "panels": [
+        [
+          "Report shape",
+          "Write a short claim about who most likely entered the inner bay. Then cite your strongest discriminating observation, treat the compatible shared findings, and discuss why each competing account has less support. Treat the timing record and reference IDs as assumptions of this exercise."
+        ],
+        [
+          "Compare possible transfer",
+          "The ink links a common marker type, and the mat was reused. The glass join gives a sequence for the pane. A material class, a local tread feature and an object sequence answer different questions. Address who entered as a separate claim from who removed the ledger."
+        ]
+      ],
+      "question": [
+        "8 points. Identify the most strongly supported visitor of the inner bay and explain what makes the best trace stronger than class agreement.",
+        "8 points. Assess Avery and Casey separately. Give at least one correctly scoped observation for each.",
+        "8 points. Treat two shared or nondiscriminating findings and explain what the glass sequence does establish.",
+        "6 points. State one supported conclusion, one unresolved issue about the ledger, and one follow-up that would distinguish entry from removal."
+      ],
+      "answer": [
+        "Blair has the strongest support for contact with the inner sill. The matching localized double cut at the scale-confirmed corresponding chevron adds discrimination beyond the class match. Award 2 for the visitor, 4 for the observation and comparison, 2 for conditional scope.",
+        "Avery shares the tread family, ink and tray access, but the corresponding heel lacks the cut. Casey’s ink band and tread family conflict with the observed records. Award 4 for each alternative with a concrete clue and fair scope.",
+        "The bicarbonate residue and ink both fit shared references. Solvent E is another shared access clue and the hair on a reusable mat lacks a strong person or time link. A before B concerns the pane, with no direct identification of a visitor. Award up to 3 for each of two correctly limited findings and 2 for the sequence.",
+        "A strong supplied observation supports Blair’s visit under the recorded assumptions. Removal remains unresolved without direct evidence of handling or movement. A verified access log or custody trail showing when the ledger changed location can help. Award 2 per supported conclusion, unresolved issue and discriminating follow-up."
+      ],
+      "sources": [
+        "FC-RULE",
+        "FC-NIST-SHOES",
+        "FC-NIST-DNA"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "forc-advanced",
+      "chapter": "The missing greenhouse ledger",
+      "title": "State/National transfer · two plausible profiles and a second plate",
+      "deck": "The new observations help distinguish two accounts that fit the first exhibit.",
+      "panels": [
+        [
+          "TLC displays two possibilities",
+          "Unknown T and two references share a spot at 24 mm on plate 1 with a front at 48 mm. Plate 2 uses a different solvent and has a 50 mm front. T travels 28 mm, candidate P 27 mm and Q 35 mm. Assume a ±1 mm relative matching tolerance for each plate."
+        ],
+        [
+          "An independent DNA comparison",
+          "A high-quality locus has reliable Q-scene alleles 12, 14 and 16. A known contributor is 12,14. Candidate P is 14,16 and Q is 12,14. At a different, weak locus one observed scene peak is 9, and P and Q both carry 9. The low signal does not support reliable absence calls at that locus."
+        ],
+        [
+          "Reporting boundary",
+          "The two plates compare materials under different conditions. The STR profile concerns a compatible DNA contribution under the supplied two-person model. Neither alone establishes the action that left the material."
+        ]
+      ],
+      "question": [
+        "Calculate and compare the three factors on plate 2. Which reference remains compatible across both systems?",
+        "Under the specified two-person DNA model, which reference supplies the remaining reliable allele? State why the weak locus does not resolve the choice.",
+        "Write a two-sentence conclusion distinguishing a candidate source from an activity claim."
+      ],
+      "answer": [
+        "The plate-2 factors are 0.56, 0.54 and 0.70. P is within 1 mm of T and Q differs by 7 mm. Both fit plate 1, so P remains compatible across both supplied conditions.",
+        "P accounts for allele 16 with the stated known source. Q plus that source accounts only for 12 and 14. At the weak locus both have allele 9 and absences cannot be evaluated reliably.",
+        "P is more compatible with the tested material and simplified contributor model under the stated criteria. Transfer route and timing still depend on separate observations. For example, compare where the items were normally used and what positions could receive material by secondary contact."
+      ],
+      "sources": [
+        "FC-RULE",
+        "FC-TLC",
+        "FC-NIST-DNA"
+      ],
+      "print_page_start": true
+    }
+  ]
+}

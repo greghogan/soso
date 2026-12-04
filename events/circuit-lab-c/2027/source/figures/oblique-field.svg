@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 218" role="img">
+  <title>Source positions and field components at P</title>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#142c3b" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="8" width="316" height="201" rx="13" fill="#f3f7f7" stroke="#d5e1e1"/>
+    <rect x="334" y="8" width="328" height="201" rx="13" fill="#f3f7f7" stroke="#d5e1e1"/>
+    <text x="20" y="30" font-size="15" font-weight="bold" fill="#006765">A   Charge positions</text>
+    <text x="348" y="30" font-size="15" font-weight="bold" fill="#006765">B   Fields at P</text>
+    <path d="M245 58H191V130" fill="none" stroke="#576673" stroke-width="2.4" stroke-dasharray="5 5"/>
+    <path d="M245 58V166" fill="none" stroke="#576673" stroke-width="2.4" stroke-dasharray="5 5"/>
+    <path d="M206 58H286" fill="none" stroke="#142c3b" stroke-width="2.4" marker-end="url(#head)"/>
+    <path d="M245 58V38" fill="none" stroke="#142c3b" stroke-width="2.4" marker-end="url(#head)"/>
+    <text x="293" y="63" font-size="15" >+x</text>
+    <text x="255" y="47" font-size="15" >+y</text>
+    <circle cx="245" cy="58" r="4" fill="#142c3b" />
+    <text x="257" y="79" font-size="15" >P</text>
+    <circle cx="191" cy="130" r="9" fill="#006765" />
+    <circle cx="245" cy="166" r="9" fill="#8e3a2a" />
+    <text x="102" y="135" font-size="15">+5.00 nC</text>
+    <text x="158" y="188" font-size="15">−4.00 nC</text>
+    <text x="174" y="51" font-size="15">0.300 m</text>
+    <text x="119" y="95" font-size="15">0.400 m</text>
+    <text x="253" y="137" font-size="15">0.600 m</text>
+    <path d="M452 130H509V54" fill="none" stroke="#576673" stroke-width="2.4" stroke-dasharray="5 5"/>
+    <path d="M452 54H509" fill="none" stroke="#576673" stroke-width="2.4" stroke-dasharray="5 5"/>
+    <path d="M452 130L509 54" fill="none" stroke="#006765" stroke-width="2.4" marker-end="url(#head)"/>
+    <path d="M452 130V183" fill="none" stroke="#8e3a2a" stroke-width="2.4" marker-end="url(#head)"/>
+    <path d="M452 130L509 107" fill="none" stroke="#142c3b" stroke-width="2.4" marker-end="url(#head)"/>
+    <circle cx="452" cy="130" r="4" fill="#142c3b" />
+    <text x="433" y="134" font-size="15">P</text>
+    <text x="515" y="59" font-size="15" fill="#006765">E₁</text>
+    <text x="516" y="111" font-size="15">Net E</text>
+    <text x="421" y="181" font-size="15" fill="#8e3a2a">E₂</text>
+  </g>
+</svg>

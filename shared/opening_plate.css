@@ -1,0 +1,29 @@
+/* Show landmarks at their original positions at every reading width. */
+.guide-heading .opening-plate {margin:0;min-width:0}
+.opening-plate .plate-art {position:relative}
+.opening-plate .plate-art img {width:100%;height:auto;display:block;max-height:none}
+.plate-art a.plate-pin {
+  position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;
+  width:1.85rem;height:1.85rem;border:2px solid white;border-radius:50%;
+  background:#071522;color:white;box-shadow:0 0 0 1px #071522;
+  font:700 1rem/1 sans-serif;text-decoration:none;
+}
+.plate-art .plate-pin:is(:hover,:focus-visible) {background:white;color:#071522;outline:3px solid #071522}
+.opening-plate figcaption {font:1rem/1.4 var(--interface,sans-serif);color:var(--ink);text-align:left}
+.opening-plate strong {display:block;font:600 1.13rem/1.2 var(--reading,serif);margin:.75rem 0}
+.opening-plate ol {margin:.4rem 0;padding-left:1.5rem;font-size:.91rem}
+.opening-plate li {margin:.3rem 0}
+.opening-plate li::marker,.opening-plate li a {font-weight:700}
+.opening-plate li a {margin-right:.25rem;text-decoration:underline;text-underline-offset:.14em}
+.opening-plate small {display:block;font-size:.8rem;line-height:1.4}
+.guide-heading .plate-library {min-width:0;margin-top:.75rem}
+.plate-library summary {cursor:pointer;font:600 .92rem/1.4 var(--interface,sans-serif);color:var(--accent,#095e68)}
+@media (min-width:761px) {
+  body[data-guide] .guide-heading>.opening-plate {grid-column:2;grid-row:1/9}
+  body[data-guide] .guide-heading:has(.opening-plate) {grid-template-rows:repeat(7,auto) 1fr}
+  body[data-guide] .guide-heading:has(.opening-plate) :is(.guide-use,.caption) {grid-column:1}
+}
+@media (max-width:760px) {
+  body[data-guide] .guide-heading:has(.opening-plate) {display:block}
+  .guide-heading .opening-plate {margin:1rem 0}
+}

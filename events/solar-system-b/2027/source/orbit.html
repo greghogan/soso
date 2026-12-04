@@ -1,0 +1,39 @@
+<section class="lab orbit" id="orbit-lab" aria-labelledby="orbit-title" hidden>
+  <h4 id="orbit-title">Where does a planet travel farthest in the same time?</h4>
+  <p>Each shaded sector takes one tenth of a period. Predict which arc will be longer, then move the planet in equal time steps. Try a circle by setting the eccentricity to zero.</p>
+  <div class="orbit-controls">
+    <svg viewBox="0 0 400 366" role="img" aria-labelledby="orbit-desc">
+      <title id="orbit-desc">Equal time sectors about a star</title>
+      <defs>
+        <radialGradient id="star-light"><stop stop-color="#fffcdd"/><stop offset="1" stop-color="#fdb254"/></radialGradient>
+        <radialGradient id="planet-light" cx=".3" cy=".3"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#56d2ce"/></radialGradient>
+      </defs>
+      <path d="M42 183H358M200 21V345" stroke="#517382" stroke-dasharray="3 5" />
+      <ellipse id="orbit-path" cx="200" cy="183" rx="157" fill="none" stroke="#a0bbca" stroke-width="1.5"/>
+      <path id="orbit-far" fill="#3488bd" fill-opacity=".55" stroke="#80ccff" stroke-dasharray="5 3" />
+      <path id="orbit-near" fill="#c47d29" fill-opacity=".55" stroke="#ffc674" />
+      <g id="orbit-ticks" fill="#e2f5fc"></g>
+      <path id="orbit-radius" stroke="#fff" stroke-width="1.5" fill="none"/>
+      <circle id="orbit-star" cy="183" r="11" fill="url(#star-light)"/>
+      <circle id="orbit-body" r="8" fill="url(#planet-light)" stroke="#06172b" stroke-width="2"/>
+      <g fill="#fff" font-size="17"><text x="16" y="25" id="far-label">Far arc</text>
+        <text x="384" y="25" text-anchor="end" id="near-label">Near arc</text></g>
+      <g stroke-width="2"><path stroke="#80ccff" stroke-dasharray="5 3" d="M16 33H76"/>
+        <path stroke="#ffc674" d="M324 33H384"/></g>
+    </svg>
+    <div>
+      <label for="orbit-shape">Eccentricity <output id="shape-value"></output></label>
+      <input id="orbit-shape" type="range" min="0" max="0.8" step="0.05" value="0.55">
+      <label for="orbit-time">Time in orbit <output id="time-value"></output></label>
+      <input id="orbit-time" type="range" min="0" max="100" step="1" value="5">
+      <button id="orbit-step" type="button">Advance 5% of a period</button>
+      <dl>
+        <dt>Distance from star</dt><dd id="orbit-distance"></dd>
+        <dt>Speed relative to a circular orbit</dt><dd id="orbit-speed"></dd>
+      </dl>
+      <p class="caption">The semimajor axis <i>a</i> and the star’s mass stay fixed. Each dot marks 5% of the period. The larger gold disk marks the star.</p>
+    </div>
+  </div>
+  <p id="orbit-reading" role="status"></p>
+  <p class="caption">Ideal two-body model viewed from above the orbital plane. Body sizes are exaggerated. The circular comparison has radius <i>a</i>. <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL’s orbital equations</a></p>
+</section>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="252" viewBox="0 0 720 252" role="img"><title>Bridge Fixture station locations and section</title>
+<text x="26" y="19" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">TOP   +Y up   +X right</text>
+<rect x="26" y="32" width="324.57142857142856" height="192" fill="#f1f4f4" stroke="#153448" stroke-width="2"/>
+<text x="26" y="245" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Origin at lower left</text>
+<rect x="46.57142857142856" y="141.71428571428572" width="77.71428571428571" height="68.57142857142857" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="85.42857142857142" cy="176.0" r="22.857142857142854" fill="white" stroke="#153448" stroke-width="2"/>
+<circle cx="85.42857142857142" cy="176.0" r="20.57142857142857" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<circle cx="85.42857142857142" cy="176.0" r="4.571428571428571" fill="white" stroke="#153448" stroke-width="2"/>
+<text x="54.571428571428555" y="182.0" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">D</text>
+<rect x="190.57142857142856" y="137.14285714285714" width="114.28571428571428" height="64.0" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="247.7142857142857" cy="169.14285714285714" r="18.285714285714285" fill="white" stroke="#153448" stroke-width="2"/>
+<circle cx="247.7142857142857" cy="169.14285714285714" r="16.0" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<circle cx="247.7142857142857" cy="169.14285714285714" r="4.571428571428571" fill="white" stroke="#153448" stroke-width="2"/>
+<text x="209.99999999999997" y="175.14285714285714" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">E</text>
+<rect x="60.28571428571429" y="54.857142857142875" width="132.57142857142856" height="54.857142857142854" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="126.57142857142857" cy="82.2857142857143" r="20.57142857142857" fill="white" stroke="#153448" stroke-width="2"/>
+<circle cx="126.57142857142857" cy="82.2857142857143" r="18.285714285714285" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<circle cx="126.57142857142857" cy="82.2857142857143" r="4.571428571428571" fill="white" stroke="#153448" stroke-width="2"/>
+<text x="83.14285714285715" y="88.2857142857143" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">F</text>
+<rect x="249.99999999999997" y="48.000000000000014" width="82.28571428571428" height="73.14285714285714" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="291.1428571428571" cy="84.57142857142858" r="22.857142857142854" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<circle cx="291.1428571428571" cy="84.57142857142858" r="4.571428571428571" fill="white" stroke="#153448" stroke-width="2"/>
+<text x="259.1428571428571" y="90.57142857142858" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">G</text>
+<path d="M381 10L381 242" stroke="#536773" stroke-width="1.7"/>
+<text x="405" y="19" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">SECTION   D   +Z up</text>
+<polygon points="423.53846153846155,147.84615384615387 423.53846153846155,69.23076923076925 462.84615384615387,69.23076923076925 462.84615384615387,86.0769230769231 490.9230769230769,86.0769230769231 490.9230769230769,147.84615384615387" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="402" y="147.84615384615387" width="88.92307692307693" height="56.153846153846146" fill="#f1f4f4" stroke="#153448" stroke-width="2"/>
+<polygon points="614.4615384615385,147.84615384615387 614.4615384615385,69.23076923076925 575.1538461538462,69.23076923076925 575.1538461538462,86.0769230769231 547.0769230769231,86.0769230769231 547.0769230769231,147.84615384615387" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="547.0769230769231" y="147.84615384615387" width="88.92307692307693" height="56.153846153846146" fill="#f1f4f4" stroke="#153448" stroke-width="2"/>
+<rect x="490.9230769230769" y="86.0769230769231" width="56.153846153846146" height="95.46153846153845" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<rect x="468.46153846153845" y="58.00000000000002" width="101.07692307692307" height="28.076923076923073" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<rect x="507.7692307692308" y="58.00000000000002" width="22.46153846153846" height="16.846153846153847" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M519 34L519 215" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M569.5384615384615 86.0769230769231L658 86.0769230769231" stroke="#536773" stroke-width="1.7"/>
+<text x="664" y="91.0769230769231" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Seat</text>
+<path d="M521 181.53846153846155L658 181.53846153846155" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="664" y="186.53846153846155" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Tip</text>
+<text x="405" y="245" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Pin extends into base</text>
+</svg>

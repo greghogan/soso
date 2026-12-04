@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300">
+<rect x="0" y="0" width="700" height="300" fill="white" stroke="none" rx="0"/>
+<text x="60" y="28" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#243754" text-anchor="start" font-weight="700">Seeds in each color and texture class</text>
+<path d="M68 221.0H668" fill="none" stroke="#d8e0dd" stroke-width="1" />
+<text x="58" y="226.0" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#526271" text-anchor="end" font-weight="400">0</text>
+<path d="M68 174.0H668" fill="none" stroke="#d8e0dd" stroke-width="1" />
+<text x="58" y="179.0" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#526271" text-anchor="end" font-weight="400">100</text>
+<path d="M68 127.0H668" fill="none" stroke="#d8e0dd" stroke-width="1" />
+<text x="58" y="132.0" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#526271" text-anchor="end" font-weight="400">200</text>
+<path d="M68 80.0H668" fill="none" stroke="#d8e0dd" stroke-width="1" />
+<text x="58" y="85.0" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#526271" text-anchor="end" font-weight="400">300</text>
+<path d="M68 221H668" fill="none" stroke="#243754" stroke-width="2" />
+<rect x="87" y="72.95000000000002" width="52" height="148.04999999999998" fill="#243754" stroke="#243754" rx="0"/>
+<text x="113" y="65.95000000000002" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">315</text>
+<rect x="142" y="74.00750000000002" width="52" height="146.99249999999998" fill="#e9efec" stroke="#243754" rx="0"/>
+<text x="168" y="67.00750000000002" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">312.75</text>
+<text x="140" y="244" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="middle" font-weight="700">Round</text>
+<text x="140" y="263" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">yellow</text>
+<rect x="241" y="170.24" width="52" height="50.76" fill="#243754" stroke="#243754" rx="0"/>
+<text x="267" y="163.24" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">108</text>
+<rect x="296" y="172.0025" width="52" height="48.997499999999995" fill="#e9efec" stroke="#243754" rx="0"/>
+<text x="322" y="165.0025" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">104.25</text>
+<text x="294" y="244" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="middle" font-weight="700">Round</text>
+<text x="294" y="263" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">green</text>
+<rect x="394" y="173.53" width="52" height="47.47" fill="#243754" stroke="#243754" rx="0"/>
+<text x="420" y="166.53" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">101</text>
+<rect x="449" y="172.0025" width="52" height="48.997499999999995" fill="#e9efec" stroke="#243754" rx="0"/>
+<text x="475" y="165.0025" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">104.25</text>
+<text x="447" y="244" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="middle" font-weight="700">Wrinkled</text>
+<text x="447" y="263" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">yellow</text>
+<rect x="548" y="205.96" width="52" height="15.04" fill="#243754" stroke="#243754" rx="0"/>
+<text x="574" y="198.96" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">32</text>
+<rect x="603" y="204.6675" width="52" height="16.3325" fill="#e9efec" stroke="#243754" rx="0"/>
+<text x="629" y="197.6675" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#243754" text-anchor="middle" font-weight="700">34.75</text>
+<text x="601" y="244" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="middle" font-weight="700">Wrinkled</text>
+<text x="601" y="263" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">green</text>
+<rect x="155" y="280" width="15" height="15" fill="#243754" stroke="#243754" rx="0"/>
+<text x="178" y="293" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">Observed</text>
+<rect x="361" y="280" width="15" height="15" fill="#e9efec" stroke="#243754" rx="0"/>
+<text x="384" y="293" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">Expected (9:3:3:1)</text>
+</svg>

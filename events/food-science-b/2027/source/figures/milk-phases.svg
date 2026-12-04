@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="248" viewBox="0 0 740 248" font-family="DejaVu Sans,sans-serif">
+<title>Milk phases</title>
+<rect x="0" y="0" width="740" height="248" rx="15" fill="#ecf4ef" stroke="none"/>
+<path d="M72 31 H231 L211 214 H91Z" fill="#fffdf1" stroke="#102f38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 106 Q154 97 222 106 L211 214 H91Z" fill="#d6e9e5" stroke="#176463" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="152" cy="143" r="28" fill="none" stroke="#176463" stroke-width="2"/>
+<path d="M175 122L288 91 M280.2 98.8L288 91L277.3 88.3" fill="none" stroke="#176463" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 159L288 190 M277.4 192.8L288 190L280.2 182.2" fill="none" stroke="#176463" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="288" y="21" width="415" height="200" rx="8" fill="#fdfbf2" stroke="#718f92"/>
+<circle cx="337" cy="54" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="361" cy="92" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="318" cy="180" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="408" cy="64" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="528" cy="111" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="473" cy="185" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="635" cy="191" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="598" cy="57" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="655" cy="61" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="680" cy="147" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="587" cy="152" r="4" fill="#102f38" stroke="none" stroke-width="1"/>
+<circle cx="386" cy="137" r="18" fill="#aad2ca" stroke="#176463" stroke-width="2"/>
+<circle cx="381" cy="141" r="4" fill="#176463" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="133" r="4" fill="#176463" stroke="none" stroke-width="1"/>
+<circle cx="576" cy="95" r="18" fill="#aad2ca" stroke="#176463" stroke-width="2"/>
+<circle cx="571" cy="99" r="4" fill="#176463" stroke="none" stroke-width="1"/>
+<circle cx="582" cy="91" r="4" fill="#176463" stroke="none" stroke-width="1"/>
+<circle cx="623" cy="151" r="18" fill="#aad2ca" stroke="#176463" stroke-width="2"/>
+<circle cx="618" cy="155" r="4" fill="#176463" stroke="none" stroke-width="1"/>
+<circle cx="629" cy="147" r="4" fill="#176463" stroke="none" stroke-width="1"/>
+<circle cx="472" cy="96" r="24" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="472" cy="96" r="18" fill="#f3d7a4" stroke="#102f38" stroke-width="1"/>
+<circle cx="652" cy="112" r="24" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="652" cy="112" r="18" fill="#f3d7a4" stroke="#102f38" stroke-width="1"/>
+<circle cx="506" cy="168" r="24" fill="#d59e55" stroke="#102f38" stroke-width="2"/>
+<circle cx="506" cy="168" r="18" fill="#f3d7a4" stroke="#102f38" stroke-width="1"/>
+<text x="152" y="239" text-anchor="middle" font-size="18" font-weight="400" fill="#102f38">Milk sample</text>
+<text x="495" y="243" text-anchor="middle" font-size="18" font-weight="400" fill="#102f38">• Dissolved solute     ○ Micelle     ◎ Fat globule</text>
+</svg>

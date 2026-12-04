@@ -1,0 +1,36 @@
+.phase-lab {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+.phase-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(16rem, 2fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.phase-lab figure {
+  margin: 0;
+  padding: .75rem;
+  background: #fff;
+  border: 1px solid #ccd9d0;
+  border-radius: .45rem;
+}
+.phase-lab svg { display: block; width: 100%; }
+.phase-axes { fill: #253f38; font: 14px system-ui, sans-serif; }
+.phase-axes path { stroke: #bbc9c2; fill: none; }
+#points { fill: #135e50; fill-opacity: .72; }
+.phase-lab fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  padding: .75rem;
+  border: 1px solid #a7bcb0;
+}
+.phase-lab legend { font-weight: 650; }
+.phase-lab label { display: flex; gap: .35rem; align-items: center; min-height: 44px; }
+.phase-lab [role="status"] { font-weight: 650; }
+.phase-lab .phase-credit { font-size: .95rem; }
+@media (max-width: 700px) {
+  .phase-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+}

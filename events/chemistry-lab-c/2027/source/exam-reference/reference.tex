@@ -1,0 +1,133 @@
+\RequirePackage{fix-cm}
+\documentclass[9pt,letterpaper]{extarticle}
+\usepackage[margin=.47in,top=.42in,bottom=.49in,footskip=16pt]{geometry}
+\usepackage{lmodern,amsmath}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Chemistry Lab C}{2027}{4}{chemistry-lab-c}
+\hypersetup{pdftitle={Chemistry Lab C 2027 Exam Reference}}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{12pt}
+\newenvironment{columns}{\noindent\begin{minipage}[t]{.478\textwidth}\raggedright}{\end{minipage}\par}
+\newcommand{\rightcolumn}{\end{minipage}\hfill\begin{minipage}[t]{.478\textwidth}\raggedright}
+\newcommand{\entry}[2]{\par\vspace{2pt}\textbf{#1}\enspace#2\par}
+\newcommand{\side}[3]{\pdfbookmark[0]{#1}{bookmark-\thepage}\examheading{#1}{#2 \enspace\textbullet\enspace #3}}
+\begin{document}
+\fontsize{13.4}{16.8}\selectfont
+
+\side{Gases sheet · Front}{Print 1–2 as one US Letter sheet, long-edge duplex.}{Pressure, amount, gas laws and collection.}
+\begin{columns}
+\examsection{Units and pressure}
+\entry{Temperature}{\(T_{\rm K}=t_{\rm C}+273.15\). Here \(t_{\rm C}\) is the Celsius reading. Use kelvin in ratios.}
+\entry{Pressure}{\(P_{\rm abs}=P_{\rm ambient}+P_{\rm gauge}\). \(1\) atm \(=101.325\) kPa \(=760\) Torr.}
+\entry{Constants}{\(R=8.314\) L kPa/(mol K) or \(0.082057\) L atm/(mol K). Divide mL by 1000 for L.}
+\examsection{Ideal gas and fixed variables}
+\entry{State}{\(PV=nRT\). Between states compare \(PV/(nT)\).}
+\entry{Avogadro}{\(V/n\) constant when \(P,T\) are fixed.}
+\entry{Boyle}{\(PV\) constant when \(n,T\) are fixed. \(P\) against \(1/V\) is linear.}
+\entry{Charles}{\(V/T\) constant when \(n,P\) are fixed.}
+\entry{Gay-Lussac}{\(P/T\) constant when \(n,V\) are fixed.}
+\entry{Compare sample volumes}{At 273.15 K, ideal molar volume is 22.41 L/mol at 1 atm or 22.71 L/mol at 100 kPa.}
+\examsection{Mass and density}
+\entry{Convert}{\(M=mRT/(PV)\), \(d=m/V=PM/(RT)\). Molar mass requires net gas mass. If gas displaces air, include the mass displaced.}
+\entry{Example}{0.361 g in 0.200 L at 101.0 kPa and 296.0 K gives \(M=44.0\) g/mol. A mass match can fit several gases.}
+\rightcolumn
+\examsection{Mixtures and vapor}
+\entry{Dalton}{\(P_{\rm total}=\sum_i P_i\) and \(P_i=x_iP_{\rm total}\) for an ideal mixture. \(x_i=n_i/n_{\rm total}\). Mole ppm equals \(10^6 x_i\).}
+\entry{Water levels}{Equal levels: gas total pressure is ambient. Inside higher: subtract \(\rho gh\). Inside lower: add \(\rho gh\). 10 cm of water is about 0.98 kPa.}
+\entry{\href{https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4}{Water vapor}}{Equilibrated dry partial pressure is \(P_{\rm total}-P_{\rm H_2O}(T)\). Water vapor is about 2.34 kPa at 20~°C, 3.17 kPa at 25~°C. Gas dissolution can lower collected amount.}
+\entry{Example}{At 100.1 kPa, equal levels and 25~°C, use 96.93 kPa for dry gas. 62.0 mL then contains \(2.42\times10^{-3}\) mol.}
+\examsection{Effusion and diffusion}
+\entry{Graham}{\(r_A/r_B=\sqrt{M_B/M_A}\) for molecular effusion under matched conditions. For the same transferred amount, \(r_A/r_B=t_B/t_A\).}
+\entry{Observed travel}{When gases intermingle, collisions, airflow, geometry and detection thresholds affect travel. A color front marks a detection criterion.}
+\examsection{\href{https://uwaterloo.ca/centre-advanced-science-education/news/different-way-do-gas-laws-part-1-pressure-volume}{Pressure residuals}}
+\entry{Dead volume}{For fixed \(n,T\), plot \(1/P\) versus indicated \(V\). Fitting \(y=aV+b\) gives \(V_{\rm dead}=b/a\) if volume offset explains the intercept.}
+\entry{Settling}{After compression let the trace and temperature stabilize; monitor at fixed volume for leak or drift.}
+\end{columns}
+
+\newpage
+\side{Gases sheet · Back}{One duplex sheet per participant.}{Atmospheric evidence, formula writing and mole calculations.}
+\begin{columns}
+\examsection{Atmospheric chemistry}
+\entry{\href{https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/}{Greenhouse gases}}{CO$_2$, CH$_4$ and H$_2$O absorb and emit infrared in bands. An increase can raise the effective altitude of emission in a band. A colder emitting layer initially sends less radiation to space.}
+\entry{Mauna Loa annual means}{\href{https://gml.noaa.gov/ccgg/trends/data.html}{NOAA} reports dry mole fractions. Selected values: 316.91 ppm (1960), 354.45 (1990), 414.21 (2020), 424.61 (2024). These values describe the site series. Global estimates sample a wider network.}
+\entry{\href{https://csl.noaa.gov/assessments/ozone/2022/twentyquestions/}{Stratospheric ozone}}{Ozone absorbs UV. Cold polar clouds facilitate activation of halogens. Sunlight releases radicals that catalytically remove ozone. A thinner column permits more UV-B for similar conditions.}
+\entry{\href{https://ozonewatch.gsfc.nasa.gov/statistics/annual_data.html}{NASA Ozone Watch}}{Ozone-hole area counts Antarctic columns below 220 DU. 1 DU is 0.01 mm at standard reference conditions. A season’s area maximum and column minimum can occur on different dates.}
+\examsection{Quantitative chemistry}
+\entry{Amounts}{\(n=m/M\), \(n=cV\), or \(n=PV/(RT)\). Use coefficient ratios after conversion. Smallest \(n/\nu\) of a reactant limits the extent.}
+\entry{Yield}{\(100\times\) actual/theoretical in matching units. Retained solvent, wrong theoretical amount and contamination can raise observed yield.}
+\entry{Technique}{Eye at the bottom of a concave water meniscus. Same vessel and dry exterior for small mass differences. Record instrument range and raw units.}
+\rightcolumn
+\examsection{Regional ions}
+\entry{Simple charges}{Group 1 \(+1\), Group 2 \(+2\), Al \(+3\). Common monatomic Group 15, 16, 17 anions: \(-3,-2,-1\).}
+\entry{Ammonium and acetate}{NH$_4^+$, CH$_3$COO$^-$.}
+\entry{Bicarbonate and carbonate}{HCO$_3^-$, CO$_3^{2-}$.}
+\entry{Cyanide, hydroxide, nitrate}{CN$^-$, OH$^-$, NO$_3^-$.}
+\entry{Phosphate and sulfate}{PO$_4^{3-}$, SO$_4^{2-}$.}
+\entry{Charge balance}{Al$_2$(SO$_4$)$_3$ uses two Al$^{3+}$ per three sulfate. Fe(NO$_3$)$_2$ is iron(II) nitrate.}
+\examsection{State/National additions}
+\entry{Oxyanions}{Chromate CrO$_4^{2-}$; dichromate Cr$_2$O$_7^{2-}$; permanganate MnO$_4^-$.}
+\entry{Other ions}{Peroxide O$_2^{2-}$; thiocyanate SCN$^-$.}
+\entry{Variable ions}{Cu$^+$, Cu$^{2+}$, Fe$^{2+}$, Fe$^{3+}$; commonly Ag$^+$, Zn$^{2+}$.}
+\entry{Oxygen count within a family}{ClO$^-$ hypochlorite, ClO$_2^-$ chlorite, ClO$_3^-$ chlorate, ClO$_4^-$ perchlorate.}
+\examsection{Competition logistics}
+\entry{Equipment}{Division C list on C73. Class III calculator per participant. Category C goggles, apron or coat, covered skin and tied hair as required.}
+\entry{Score}{Half gases and half kinetics. Preselected questions break ties; elapsed time never scores or breaks ties. Improper cleanup can cost up to 10\%.}
+\entry{Record}{Note reading units, absolute or gauge zero, whether the temperature is steady, and whether gas contact with liquid can affect the amount.}
+\end{columns}
+
+\newpage
+\side{Kinetics sheet · Front}{Print 3–4 as one US Letter sheet, long-edge duplex.}{Measure rates, then infer the differential and integrated laws.}
+\begin{columns}
+\examsection{Rates from signals}
+\entry{Species slopes}{For \(aA\to pP\) at constant volume, \(v=-(1/a)d[A]/dt=(1/p)d[P]/dt\). A secant is an interval average. A tangent is instantaneous.}
+\entry{Gas proxy}{Fixed \(T,V\): \(\Delta n=V\Delta P/(RT)\). Fixed \(T,P\): \(\Delta n=P\Delta V/(RT)\). Use dry partial pressure where applicable. Divide by time, and by solution volume for concentration change.}
+\entry{Observation checks}{Identify blank, time zero, sensor range, lag and baseline. Saturation can make a false plateau. Compare stirring, leak and temperature under matched conditions.}
+\entry{Concentration by absorbance}{At fixed path length and with a valid blank and calibration, absorbance may track the remaining reactant. Subtract product or baseline contributions as appropriate.}
+\examsection{Change one condition}
+\entry{Temperature}{Changes fraction of collisions with enough energy and usually raises \(k\). Allow temperature to stabilize before comparison.}
+\entry{Concentration}{Compute initial concentrations after dilution. Rate response depends on measured order.}
+\entry{Particle size}{Higher exposed area per mass can speed a surface process. Check physical clumping, stirring and wetting.}
+\entry{Catalyst}{Offers a different path, participates and is regenerated. At the same temperature the equilibrium constant is unchanged. Compare slope and final state separately.}
+\rightcolumn
+\examsection{Initial rates · State/National}
+\entry{Form}{\(v=k[A]^m[B]^n\). If only \(A\) changes, \(m=\ln(v_2/v_1)/\ln([A]_2/[A]_1)\). Repeat for \(B\).}
+\entry{Units}{For overall order \(q\), \(k\) has units \(\mathrm M^{1-q}/\mathrm s\) if \(v\) is M/s. Specify time and concentration units.}
+\entry{Example}{Doubling \(A\) quadruples \(v\). Doubling \(B\) leaves it constant in the observed range. Then \(v=k[A]^2\).}
+\examsection{Time forms · State/National}
+\entry{Zero order}{\([A]_t=[A]_0-kt\). Plot \([A]\), slope \(-k\). \(t_{1/2}=[A]_0/(2k)\).}
+\entry{First order}{\(\ln([A]_t/[A]_0)=-kt\). Plot \(\ln[A]\), slope \(-k\). \(t_{1/2}=\ln(2)/k\).}
+\entry{Second order, one reactant}{\(1/[A]_t-1/[A]_0=kt\). Plot \(1/[A]\), slope \(+k\). \(t_{1/2}=1/(k[A]_0)\).}
+\entry{Plot fit residuals}{Compute residuals in original concentration units. Strong deviations at one end can indicate mixing artifacts, baseline or a change in law.}
+\entry{Excess B}{If \(v=k[A][B]\) and \([B]\) stays effectively fixed, \(k_{\rm obs}\approx k[B]_0\). A one-to-one reaction uses at most \([A]_0/[B]_0\) of starting B.}
+\entry{Two equal halvings}{An ordered sequence 0.080, 0.040, 0.020 M at 0, 10, 20 min is consistent with first order. \(k=\ln(2)/10=0.0693\) min\(^{-1}\).}
+\end{columns}
+
+\newpage
+\side{Kinetics sheet · Back}{One duplex sheet per participant.}{Energy slopes, mechanisms, units and controls.}
+\begin{columns}
+\examsection{Arrhenius · State/National}
+\entry{Model}{\(k=Ae^{-E_a/(RT)}\). Plot \(\ln k\) against \(1/T\). Slope is \(-E_a/R\).}
+\entry{Pair of temperatures}{\(E_a=R\ln(k_2/k_1)/(1/T_1-1/T_2)\). Use identical \(k\) units and absolute temperatures. \(R=8.314\) J/(mol K). Divide J/mol by 1000 for kJ/mol.}
+\entry{Slope examples}{\(-6100\) K yields \(50.7\) kJ/mol. For base-10 log, multiply slope by \(-2.303R\).}
+\entry{Watch for trend changes}{Curvature can signal a mechanism change, a transport limit or a temperature error. Two points always define a line.}
+\examsection{Mechanisms · State/National}
+\entry{Sum the steps}{Cancel intermediates and regenerated catalysts. Check the net equation. Only elementary step coefficients give step-law exponents directly.}
+\entry{Slow first}{\(A+B\to I\) slow, \(I+B\to P\) fast. Overall \(A+2B\to P\), predicted \(v=k_1[A][B]\).}
+\entry{Fast equilibrium first}{\(A+B\rightleftharpoons I\), followed by slow \(I+B\to P\). With \([I]\approx K[A][B]\), \(v\approx k_2K[A][B]^2\).}
+\entry{Test}{Doubling B gives a predicted factor of two versus four. Matching order can support a model while leaving other mechanisms possible.}
+\entry{Identify a species by its role}{An intermediate is formed, then consumed. A catalyst starts in the reaction mixture and participates in a cycle that regenerates it. A net product stays in the overall equation.}
+\rightcolumn
+\examsection{Measure and compare}
+\entry{Worked slope}{If 0.0200 M A disappears in 20.0 s for \(2A\to P\), \(v=5.00\times10^{-4}\) M/s. Disappearance is twice \(v\).}
+\entry{Worked proxy}{12.0 mL gas in 15.0 s at 99.0 kPa and 298 K gives \(3.20\times10^{-5}\) mol/s. Divide by 0.0500 L to obtain \(6.39\times10^{-4}\) M/s. Use the relevant coefficient for reaction rate.}
+\entry{Controls}{Match total volume, temperature, mixing, particle mass and apparatus except for the factor under test. Check repeat readings and instrument range.}
+\examsection{Amount and pressure}
+\entry{Ideal gas}{\(PV=nRT\), \(T_{\rm K}=t_{\rm C}+273.15\). \(R=8.314\) L kPa/(mol K). Add the signed gauge reading to ambient pressure.}
+\entry{\href{https://openstax.org/books/chemistry-2e/pages/2-introduction}{Stoichiometry}}{\(n=m/M,\ n=cV\). Smallest \(n/\nu\) limits extent. Percent yield compares actual to theoretical in the same units.}
+\entry{Gas addition}{At fixed headspace and temperature, the pressure contribution of product is \(n_{\rm product}RT/V\), if product stays in its modeled gas phase.}
+\examsection{Source locators}
+\entry{Rules}{\href{https://www.soinc.org/rules-2027}{2027 Division C, C14–C15 and C73}. \href{https://www.soinc.org/book/export/html/222}{October 28 clarification} permits sheets with different material.}
+\entry{Science}{OpenStax Chemistry 2e, \href{https://openstax.org/books/chemistry-2e/pages/9-introduction}{chapters 9} and \href{https://openstax.org/books/chemistry-2e/pages/12-introduction}{12}; \href{https://gml.noaa.gov/ccgg/trends/data.html}{NOAA GML CO$_2$ Trends}; \href{https://ozonewatch.gsfc.nasa.gov/statistics/annual_data.html}{NASA Ozone Watch annual data}.}
+\end{columns}
+\end{document}

@@ -1,0 +1,225 @@
+[
+  {
+    "name": "longest_streak",
+    "signature": "longest_streak(readings, ceiling)",
+    "description": "Return the longest consecutive run of integers at or below ceiling. Return zero for an empty input.",
+    "solution": "def longest_streak(readings, ceiling):\n    current = best = 0\n    for value in readings:\n        if value <= ceiling:\n            current += 1\n            best = max(best, current)\n        else:\n            current = 0\n    return best",
+    "public": [
+      [
+        [
+          [
+            4,
+            2,
+            1,
+            7,
+            4
+          ],
+          4
+        ],
+        3
+      ],
+      [
+        [
+          [
+            2,
+            3,
+            3,
+            8
+          ],
+          3
+        ],
+        3
+      ],
+      [
+        [
+          [
+            6,
+            8
+          ],
+          2
+        ],
+        0
+      ]
+    ],
+    "edge": [
+      [
+        [
+          [],
+          4
+        ],
+        0
+      ],
+      [
+        [
+          [
+            4,
+            4,
+            4
+          ],
+          4
+        ],
+        3
+      ],
+      [
+        [
+          [
+            -4,
+            -2,
+            -3,
+            -2
+          ],
+          -3
+        ],
+        1
+      ],
+      [
+        [
+          [
+            5,
+            2,
+            2,
+            5,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        3
+      ]
+    ]
+  },
+  {
+    "name": "packs_needed",
+    "signature": "packs_needed(quantity, capacity)",
+    "description": "Return the minimum number of packs needed. Quantity is nonnegative and capacity is a positive integer.",
+    "solution": "def packs_needed(quantity, capacity):\n    return (quantity + capacity - 1) // capacity",
+    "public": [
+      [
+        [
+          8,
+          4
+        ],
+        2
+      ],
+      [
+        [
+          9,
+          4
+        ],
+        3
+      ],
+      [
+        [
+          1,
+          10
+        ],
+        1
+      ]
+    ],
+    "edge": [
+      [
+        [
+          0,
+          4
+        ],
+        0
+      ],
+      [
+        [
+          12,
+          4
+        ],
+        3
+      ],
+      [
+        [
+          9007199254740993,
+          1
+        ],
+        9007199254740993
+      ],
+      [
+        [
+          9007199254740993,
+          4
+        ],
+        2251799813685249
+      ]
+    ]
+  },
+  {
+    "name": "count_usable",
+    "signature": "count_usable(values, limit)",
+    "description": "Repair the supplied function. Count every integer from zero through limit, inclusive. Return zero if there are no qualifying values. limit is nonnegative.",
+    "solution": "def count_usable(values, limit):\n    count = 0\n    for value in values:\n        if 0 <= value <= limit:\n            count += 1\n    return count",
+    "public": [
+      [
+        [
+          [
+            2,
+            -1,
+            4,
+            0
+          ],
+          2
+        ],
+        2
+      ],
+      [
+        [
+          [
+            2,
+            2
+          ],
+          2
+        ],
+        2
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        2
+      ]
+    ],
+    "edge": [
+      [
+        [
+          [],
+          1
+        ],
+        0
+      ],
+      [
+        [
+          [
+            5,
+            -2
+          ],
+          3
+        ],
+        0
+      ],
+      [
+        [
+          [
+            -6,
+            7,
+            4,
+            -8,
+            0
+          ],
+          4
+        ],
+        2
+      ]
+    ],
+    "starter": "def count_usable(values, limit):\n    count = 0\n    for value in values:\n        if 0 < value <= limit:\n            count += 1\n        return count"
+  }
+]

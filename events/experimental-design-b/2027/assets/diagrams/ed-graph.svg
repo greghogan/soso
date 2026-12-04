@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 322" role="img" aria-labelledby="title desc">
+  <title id="title">Paper bridge sag increases over tested loads</title>
+  <desc id="desc">Unconnected dots show three millimeters at two coins, seven millimeters at four coins, and eleven millimeters at six coins.</desc>
+  <rect width="850" height="322" rx="12" fill="#f6faf9" stroke="#7b979f" stroke-width="2"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#163349">
+    <text x="425" y="39" text-anchor="middle" font-size="26" font-weight="bold">Paper bridge sag versus coin load</text>
+    <g fill="none" stroke="#b0c6c3" stroke-width="2"><path d="M135 232H755M135 177H755M135 122H755M135 67H755"/></g>
+    <path d="M135 67V232H755" fill="none" stroke="#163349" stroke-width="3"/>
+    <g font-size="19">
+      <text x="112" y="238">0</text><text x="112" y="184">4</text><text x="112" y="129">8</text><text x="100" y="74">12</text>
+      <text x="134" y="258" text-anchor="middle">0</text><text x="289" y="258" text-anchor="middle">2</text><text x="444" y="258" text-anchor="middle">4</text><text x="599" y="258" text-anchor="middle">6</text><text x="754" y="258" text-anchor="middle">8</text>
+      <text x="445" y="292" text-anchor="middle">Applied load (coins)</text><text x="68" y="147" text-anchor="middle" transform="rotate(-90 68 147)">Mean sag (mm)</text>
+    </g>
+    <g fill="#036f71" stroke="#163349" stroke-width="2"><circle cx="289" cy="191" r="8"/><circle cx="444" cy="136" r="8"/><circle cx="599" cy="81" r="8"/></g>
+    <g font-size="18" font-weight="bold"><text x="304" y="185">3 mm</text><text x="459" y="130">7 mm</text><text x="614" y="75">11 mm</text></g>
+  </g>
+</svg>

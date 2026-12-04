@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 253">
+<title>Dimensioned deck, axle stations and front carrier</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<text x="27" y="25" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Deck plan with dimensions in mm</text>
+<path d="M153,43 L153,216" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M552,43 L552,216" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<rect x="80" y="62" width="607" height="123" fill="#f1d5a6" stroke="#1c333f"/>
+<rect x="672" y="93" width="20" height="61" fill="#af7b4d" stroke="#1c333f"/>
+<path d="M153,48 L153,199" fill="none" stroke="#1d6575" stroke-width="3" stroke-linejoin="round" />
+<rect x="123" y="41" width="60" height="13" rx="8" fill="#324552" stroke="none"/>
+<rect x="123" y="193" width="60" height="13" rx="8" fill="#324552" stroke="none"/>
+<path d="M552,48 L552,199" fill="none" stroke="#1d6575" stroke-width="3" stroke-linejoin="round" />
+<rect x="522" y="41" width="60" height="13" rx="8" fill="#324552" stroke="none"/>
+<rect x="522" y="193" width="60" height="13" rx="8" fill="#324552" stroke="none"/>
+<rect x="572" y="103" width="25" height="38" fill="#d5e2e0" stroke="#1d6575"/>
+<path d="M692,106 Q721,92 749,122 Q719,153 692,138Z" fill="#ffefd4" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<path d="M84,216 L152,216" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="116" y="238" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">45</text>
+<path d="M153,216 L551,216" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="353" y="238" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">240 wheelbase</text>
+<path d="M52,48 L52,199" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text transform="rotate(-90 37 130)" x="37" y="130" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">150 wheel track</text>
+<text x="255" y="116" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Straight rear axle</text>
+<path d="M246,110 L158,110" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+<text x="380" y="161" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Front carrier</text>
+<path d="M485,157 L565,134" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+<text x="742" y="44" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Rigid backstop</text>
+<path d="M724,48 L679,91" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+<text x="715" y="165" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
+<path d="M739,157 L749,124" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+
+</svg>

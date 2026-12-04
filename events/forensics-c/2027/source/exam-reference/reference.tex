@@ -1,0 +1,120 @@
+\RequirePackage{fix-cm}
+\documentclass[9pt,letterpaper]{extarticle}
+\usepackage[margin=.44in,top=.42in,bottom=.46in,footskip=16pt]{geometry}
+\usepackage{lmodern,amsmath}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Forensics C}{2027}{4}{forensics-c}
+\hypersetup{pdftitle={Forensics C 2027 Exam Reference}}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{12pt}
+\newenvironment{columns}{\noindent\begin{minipage}[t]{.478\textwidth}\raggedright}{\end{minipage}\par}
+\newcommand{\rightcolumn}{\end{minipage}\hfill\begin{minipage}[t]{.478\textwidth}\raggedright}
+\newcommand{\entry}[2]{\par\vspace{1.1pt}\textbf{#1}\enspace#2\par}
+\newcommand{\side}[3]{\pdfbookmark[0]{#1}{bookmark-\thepage}\examheading{#1}{#2 \enspace\textbullet\enspace #3}}
+\begin{document}
+\fontsize{13.3}{16.5}\selectfont
+\side{Chemistry and traces sheet · Front}{Print 1–2 as one US Letter sheet, long-edge duplex.}{Solids and control observations.}
+\begin{columns}
+\examsection{Acid gas with a valid blank}
+\entry{NaHCO$_3$}{Sodium hydrogen carbonate. Dissolves and is mildly alkaline, about pH~8.3 under ordinary comparable conditions. Acid can release CO$_2$.}
+\entry{Na$_2$CO$_3$}{Sodium carbonate. Dissolves and is more alkaline at comparable loading. Acid can release CO$_2$.}
+\entry{CaCO$_3$}{Calcium carbonate. Poorly water-soluble, gives CO$_2$ with acid. Read initial water solubility before adding acid.}
+\examsection{Other calcium salts}
+\entry{Ca(NO$_3$)$_2$}{Calcium nitrate. Readily water-soluble in the comparison. Orange-red calcium flame, without carbonate gas.}
+\entry{CaSO$_4$}{Calcium sulfate. Limited solubility, calcium-type flame, no sustained carbonate gas.}
+\examsection{Three sugars or starch}
+\entry{\href{https://edu.rsc.org/experiments/detecting-starch-in-food-on-a-microscale/563.article}{Cornstarch}}{Cloudy in cool water. Blue-black with active iodine solution and a clean blank.}
+\entry{Glucose}{Water-soluble. Reducing sugar, can give a colored precipitate in the supervisor’s warmed Benedict’s test.}
+\entry{Sucrose}{Water-soluble. Untreated sucrose usually stays blue with Benedict’s reagent if the controls pass. Hydrolyzed sucrose can give a different result.}
+\rightcolumn
+\examsection{Soluble chlorides}
+\entry{NaCl}{Sodium chloride. Near-neutral aqueous solution under ordinary conditions. Intense yellow sodium flame is a cation clue.}
+\entry{LiCl}{Lithium chloride. Crimson is typical in a clean supervised flame. Compare against calcium and a same-session control.}
+\entry{KCl}{Potassium chloride. Pale lilac, potentially masked by sodium. Compare with the supplied known and blank.}
+\entry{NH$_4$Cl}{Ammonium chloride. Mildly acidic. Use the provided ammonium and chloride observations.}
+\examsection{Other soluble or weakly acidic solids}
+\entry{NaC$_2$H$_3$O$_2$}{Sodium acetate. Usually weakly alkaline in water, with sodium-like emission and no sustained carbonate gas.}
+\entry{MgSO$_4$}{Magnesium sulfate. Soluble compared with CaSO$_4$. A supplied hydroxide result may be white precipitate. Compare with other cation and sulfate data.}
+\entry{H$_3$BO$_3$}{Boric acid. Weak aqueous acid. Interpret acidity under matched loading and compare with supplied ammonium and chloride data.}
+\examsection{Bench controls}
+\entry{Separate portions}{Use distinct labeled portions for water, acid, and each reagent. Record raw color, residue, gas and time.}
+\entry{Blank and positive}{A positive blank or failed known positive makes the associated comparison inconclusive. Sodium contamination can mask another flame color.}
+\end{columns}
+
+\newpage
+\side{Chemistry and traces sheet · Back}{One duplex sheet per participant.}{Plastics, fibers, hair and bench setup.}
+\begin{columns}
+\examsection{Plastic density}
+\entry{Float/sink bracket}{A wetted sample without trapped gas sinks in less dense liquid and floats in denser liquid. Use standards at matched temperature. Consider bubbles, coatings and fillers.}
+\entry{Near or below water}{PP is polypropylene. LDPE and HDPE are low- and high-density polyethylene. They can overlap. Match against the actual provided standards.}
+\entry{Above water}{Nonexpanded PS is polystyrene. Compact samples commonly sink. PETE is polyethylene terephthalate. PVC is polyvinyl chloride. Their ranges may overlap.}
+\entry{Transparent overlap}{PMMA is polymethyl methacrylate. PC is polycarbonate. Their density and appearance can overlap. Use a separate supplied comparison.}
+\entry{Burn test limits}{Plastic burn tests are for supplied observations only. Use the supervisor’s procedure for any permitted fiber test.}
+\examsection{Fiber clues}
+\entry{Cellulose}{Cotton often shows ribbon twists. Linen shows nodes and longitudinal structure. Both can have similar supplied thermal results.}
+\entry{Protein}{Wool often shows crimp and overlapping scales. Silk is generally smoother and can have a triangular cross section.}
+\entry{Synthetic}{Nylon and polyester may share smooth shafts. Spandex can show stretch with recovery in an isolated strand. Fabric stretch can come from the weave or blended material.}
+\rightcolumn
+\examsection{Hair and scale}
+\entry{\href{https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/jan2004/research/2004_01_research01b.htm}{Shaft layers}}{Cuticle outside, cortex with much of the pigment, medulla in the central region. Root shape and pigment are additional evidence.}
+\entry{Medullary index}{Medulla width divided by full shaft width at the same cross section. Repeat at comparable positions.}
+\entry{Human}{Usually imbricate scales. Medulla often narrow, absent or discontinuous. Check the whole mount and its context.}
+\entry{\href{https://doi.org/10.17179/excli2018-1478}{Cow and horse}}{In Ahmed et al. guard hairs, cow gave a broad smooth medulla near two thirds of shaft width. Horse gave a narrower notched medulla below a third. Body region and reference quality matter.}
+\entry{\href{https://www.depts.ttu.edu/nsrl/publications/downloads/SP55.pdf\#page=72}{Bat and squirrel}}{Some bat hairs show coronal cup-like scales. Squirrel coat hairs can vary in banding, central pattern and shaft shape. Compare known samples; visible scale type alone can overlap.}
+\examsection{Setup and scoring}
+\entry{Team equipment}{Use C73 for the permitted kit. Each participant may bring one duplex US Letter sheet and Class III calculator. Different sheets are permitted.}
+\entry{PPE}{Category C goggles, apron or coat, skin coverage neck through wrists and toes, loose pants and tied hair as required. Follow host glove instructions.}
+\entry{Allocation}{Approximate chemistry 20, traces 20, chromatography/spectra 15, physical 15, analysis 30. Analysis breaks ties. Dispose of waste as instructed.}
+\end{columns}
+
+\newpage
+\side{Instruments and case sheet · Front}{Print 3–4 as one US Letter sheet, long-edge duplex.}{Chromatography, spectra, fingerprints, DNA and glass.}
+\begin{columns}
+\examsection{Chromatography}
+\entry{Retention factor}{Use the same origin and lane. \(R_f=\text{spot travel}/\text{front travel}\). Measure spot center. Compare bands, colors and uncertainty in the same solvent and phase.}
+\entry{\href{https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/02\%3A_Chromatography/2.03\%3A_Thin_Layer_Chromatography_(TLC)}{Paper or TLC}}{Keep the sample origin above solvent. Mark the front. Tilt, overload and streaking can remove a useful comparison. In normal-phase TLC, stronger solvent often moves spots farther.}
+\examsection{Mass spectra}
+\entry{Axes}{m/z is mass-to-charge. Normalize relative abundance to the largest peak. Compare several fragments and a supported molecular ion. The base peak can be a fragment.}
+\entry{Shared peak}{2-Butanone and ethyl acetate can both produce m/z 43. Nominal molecular ions are 72 and 88.}
+\entry{Isotope pairs}{For one Cl, roughly 3:1 at two units apart. For one Br, roughly 1:1. Overlap, charge and more than one atom can change the pattern.}
+\examsection{DNA profiles}
+\entry{PCR and STR}{Primers delimit a copied region. Amplified STR fragments separate by size. Compare allele labels within the same locus.}
+\entry{\href{https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8351.pdf}{Interpretation}}{Check the artifact criteria, single-source or mixture assumptions, and whether a weak signal could lose an allele. A compatible contributor does not establish transfer or timing.}
+\rightcolumn
+\examsection{Eight fingerprint patterns}
+\entry{Arches}{Plain: smooth rise. Tented: sharp upthrust, angle or a loop-like pattern with a missing requirement.}
+\entry{Loops}{Ridges recurve to entry side with the required delta and count. Radial opens toward thumb, ulnar toward little finger. Know the hand.}
+\entry{Whorls}{Plain: straight delta-to-delta line touches or crosses inner recurving ridge. Central pocket loop: line misses. Double loop: two loop formations. Accidental: qualifying combination or pattern outside the other definitions.}
+\examsection{Ridges and development}
+\entry{Minutiae}{Ending, bifurcation, trifurcation, island, eye or enclosure, spur and double bifurcation. Align corresponding ridges before claiming a difference.}
+\entry{Methods}{Powder and cyanoacrylate suit many nonporous surfaces. Ninhydrin targets amino acids on porous items. Iodine can give temporary contrast. Compare controls.}
+\examsection{Glass}
+\entry{Index}{Compare values at the same wavelength and temperature and account for uncertainty. Similar glass can overlap.}
+\entry{Sequence}{A later radial often ends at an intact earlier crack in the same pane. Check that a gap or missing glass does not explain the endpoint.}
+\end{columns}
+
+\newpage
+\side{Instruments and case sheet · Back}{One duplex sheet per participant.}{Other physical evidence and written analysis.}
+\begin{columns}
+\examsection{Insects and droplets}
+\entry{\href{https://doi.org/10.1177/0300985816651683}{Thermal time}}{For a simple valid model, add time multiplied by degrees above the threshold for each interval. Use species and stage specific data. Colonization may follow death after a delay.}
+\entry{\href{https://www.nist.gov/standard/2596}{Impact angle}}{Measure the main ellipse without spines or tail. \(\theta=\arcsin(W/L)\) relative to the target. \(W/L=0.5\) gives \(30^\circ\).}
+\entry{Direction and speed}{A reliable taper and long axis can support direction; multiple projected axes can indicate convergence. Impact speed needs added calibrated evidence beyond shape.}
+\examsection{Plant and soil traces}
+\entry{\href{https://pollen.brit.org/collections.html}{Seeds and pollen}}{Compare outline, ornament, size, apertures and preparation. Check whether apparent differences come from polar versus side view or different scales. A common grain often spans settings.}
+\entry{Soil}{Compare like grain fractions, mineral composition, texture, organics and conditions such as wetness. Shared color is a poor individualizing feature.}
+\examsection{Impressions}
+\entry{Footwear and tires}{Orient and scale, compare designed pattern, then localized defects in corresponding regions. Substrate can distort or obscure marks.}
+\rightcolumn
+\examsection{Blood and toolmarks}
+\entry{Artificial ABO}{Anti-A only = A, anti-B only = B, both = AB, neither = O if controls pass. Follow the supplied system and timing. ABO compatibility alone is common.}
+\entry{Blood slides}{Human and most other mammalian mature red cells lack nuclei. Many bird and reptile/amphibian cells are oval and nucleated. Match scale, nucleus and specimens; compare several cells.}
+\entry{\href{https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography}{Recorded striations}}{Compare class pattern, then corresponding repeated detail at the same scale and orientation. Distorted or unclear detail can be inconclusive.}
+\examsection{Build and test the report}
+\entry{Claim}{Which account has the strongest case support under the supplied assumptions? State whether the evidence concerns a material, contact, source, action or timing.}
+\entry{Discrimination}{Name the scene item, the comparison and the observation. A localized aligned feature can be stronger than a shared grade or class. Count related results with their shared limitations.}
+\entry{Alternatives}{For each competing explanation, cite a reliable conflict, shared evidence, or missing information. A weak or obscured observation is not an exclusion.}
+\entry{Limits}{Matching a reference does not by itself explain when or how material arrived. State one additional observation that would distinguish the strongest surviving alternatives.}
+\end{columns}
+\end{document}

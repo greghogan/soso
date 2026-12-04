@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">Short-body salinometer assembly</title>
+  <desc id="desc">A sealed tube passes through a grommet in the lid of a watertight body. Flat washers sit centered at the bottom. A waterline crosses the graduated stem above the body.</desc>
+  <rect width="640" height="320" fill="#fff"/>
+  <g font-family="sans-serif" fill="#163c4a">
+    <text x="30" y="37" font-size="23" font-weight="700">Short body and sealed stem</text>
+    <text x="30" y="62" font-size="15">Cutaway. Dimensions are starting choices.</text>
+    <path d="M162 218 H274 V269 Q274 278 265 278 H171 Q162 278 162 269 Z" fill="#e4edf0" stroke="#526874" stroke-width="2"/>
+    <rect x="162" y="205" width="112" height="13" rx="3" fill="#c2d1d6" stroke="#526874" stroke-width="2"/>
+    <rect x="200" y="202" width="36" height="13" rx="4" fill="#526874"/>
+    <rect x="204" y="81" width="28" height="135" rx="3" fill="#edf7f8" stroke="#526874" stroke-width="2"/>
+    <path d="M205 85 H231 M205 212 H231" stroke="#526874" stroke-width="5"/>
+    <path d="M217 112 H231 M217 127 H231 M217 142 H231 M217 157 H231 M217 172 H231 M217 187 H231" stroke="#526874" stroke-width="2"/>
+    <path d="M147 142 H198 M239 142 H282" stroke="#147d87" stroke-width="2.4" stroke-dasharray="7 4"/>
+    <path d="M180 261 H256 V273 H180 Z M181 266 H255" fill="#b3c1c5" stroke="#526874" stroke-width="2"/>
+    <path d="M145 205 H157 M145 278 H157 M150 205 V278 M162 284 V301 M274 284 V301 M162 292 H274 M183 81 H196 M183 216 H196 M188 81 V216" fill="none" stroke="#687d86" stroke-width="1.4"/>
+    <text x="175" y="155" text-anchor="end" font-size="16">70 mm</text>
+    <text x="142" y="247" text-anchor="end" font-size="16">23 mm</text>
+    <text x="218" y="312" text-anchor="middle" font-size="16">26 mm outside diameter</text>
+    <path d="M234 88 H313 L329 96 M234 121 H307 L329 122 M284 142 H305 L329 150 M240 206 H307 L329 198 M259 267 H307 L329 254" fill="none" stroke="#688088" stroke-width="1.6"/>
+    <text x="337" y="102" font-size="17">Seal both ends of stem</text>
+    <text x="337" y="127" font-size="17">Straight stem, 7 mm outside</text>
+    <text x="337" y="157" font-size="17" fill="#086a72">Read where the surface crosses</text>
+    <text x="337" y="178" font-size="17" fill="#086a72">the straight stem</text>
+    <text x="337" y="203" font-size="17">Grommet or compatible seal</text>
+    <text x="337" y="224" font-size="16">Cap closes on its own seal</text>
+    <text x="337" y="260" font-size="17">Centered washers, fixed low</text>
+  </g>
+</svg>

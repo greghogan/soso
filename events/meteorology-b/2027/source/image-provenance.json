@@ -1,0 +1,15 @@
+{
+  "generated_illustrations": [
+    {
+      "path": "assets/illustrations/explore-storm.jxl",
+      "sha256": "175d95f976f6d0b421982c5b0afb61d76ba1469c416ce6489850f6b8f2eadace",
+      "created": "2026-12-11",
+      "generator": "OpenAI image generation",
+      "reference_inputs": [],
+      "prompt": "Create one landscape 3:2 full bleed illustration for a high-end science textbook, no text or marks. A wide, distant ground-level field view across flat prairie at golden hour of a single mature cumulonimbus cloud. At lower left and center a dark low base with one distinct dense slate-blue shaft of rain falling to the ground at left; on the right, bright cauliflower cloud towers rising in steps to a towering central updraft that flattens into a huge horizontally spreading delicate wispy anvil, its broad flat top fully visible against a deep blue sky with a small gap above. Tiny windblown golden grasses in the lower eighth of frame establish scale. Scientifically realistic, expansive but cloud dominates the frame. No lightning or tornado. Elegant precise painted natural history realism, luminous directional light, atmospheric depth, subtly textured true materials, refined limited palette of deep petrol shadow, teal and warm ochre sun, crystal clear structural edges, meticulous focal detail. Compose a unified specific scene all the way to the edges. No letters, captions, charts, border, frame, arrows, humans, numbers, logo or watermark.",
+      "modifications": "Lossless JPEG XL master. Matched decoded RGB bytes against the generated PNG. Numbered links are separate print and web overlays.",
+      "use": "Conceptual storm. A single view cannot establish rotation or wind speed.",
+      "visual_review": "2026-12-11. Examined the full source at 1536 × 1024. Use the schematic for reasoning about relationships only."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 246" role="img">
+  <title>Working diagrams for the field and node-voltage questions</title>
+  <g fill="#f3f7f7" stroke="#d5e1e1">
+    <rect x="6" y="8" width="320" height="230" rx="13"/>
+    <rect x="342" y="8" width="320" height="230" rx="13"/>
+  </g>
+  <g fill="#006765" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="15">
+    <text x="20" y="30">1   Field at P</text>
+    <text x="356" y="30">2   Voltage at X</text>
+  </g>
+  <g fill="none" stroke="#142c3b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 164H234V62" stroke="#576673" stroke-dasharray="5 5"/>
+    <path d="M234 164H306l-8 -4m8 4-8 4M234 164v52"/>
+    <path d="M377 105h26l5 -6 8 12 8 -12 8 12 8 -12 5 6h66m0 0h40l5 -6 8 12 8 -12 8 12 8 -12 5 6h31"/>
+    <path d="M511 105v49l-6 5 12 8-12 8 12 8-12 8 6 5v17m-9 0h18m-15 5h12m-9 5h6"/>
+  </g>
+  <g fill="#142c3b">
+    <circle cx="234" cy="164" r="4"/><circle cx="511" cy="105" r="4"/>
+    <circle cx="132" cy="164" r="8" fill="#006765"/><circle cx="234" cy="62" r="8" fill="#006765"/>
+    <circle cx="377" cy="105" r="4" fill="#fff" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="624" cy="105" r="4" fill="#fff" stroke="#142c3b" stroke-width="2"/>
+  </g>
+  <g fill="#142c3b" font-family="DejaVu Sans, sans-serif" font-size="15">
+    <text x="105" y="148">+3.0 nC</text><text x="247" y="66">+3.0 nC</text>
+    <text x="155" y="188">0.30 m</text><text x="246" y="119">0.30 m</text>
+    <text x="216" y="155">P</text><text x="267" y="152">East</text>
+    <text x="353" y="133">+6.00 V</text><text x="595" y="133">+2.00 V</text>
+    <text x="397" y="84">1.00 kΩ</text><text x="547" y="84">2.00 kΩ</text>
+    <text x="503" y="88">X</text><text x="526" y="176">3.00 kΩ</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 303" role="img" aria-labelledby="title description">
+  <title id="title">Water table and confined hydraulic head</title>
+  <desc id="description">An unconfined shallow well reaches the water table. Two deep wells reach the same confined aquifer. Head lies above its roof, above the lower ground at the right.</desc>
+  <rect width="680" height="303" rx="6" fill="#fbfaf6"/>
+  <path d="M20 60 Q121 44 225 76 T425 116 Q512 128 660 176V205H20Z" fill="#e8e1cb"/>
+  <path d="M20 125 Q155 110 291 143 T660 181V205H20Z" fill="#b9d8dd"/>
+  <path d="M20 185 Q220 189 414 196 T660 205V232Q480 224 280 220 T20 214Z" fill="#a4a19a" stroke="#605d56" stroke-width="1.4"/>
+  <path d="M20 214 Q220 212 414 223 T660 232V281H20Z" fill="#80b7c4"/>
+  <path d="M20 60 Q121 44 225 76 T425 116 Q512 128 660 176" fill="none" stroke="#293a36" stroke-width="2"/>
+  <path d="M20 125 Q155 110 291 143 T660 181" fill="none" stroke="#176d90" stroke-width="2.5"/>
+  <path d="M273 88L650 137" fill="none" stroke="#693850" stroke-width="2.6" stroke-dasharray="8 6"/>
+  <g fill="none" stroke="#152b34" stroke-width="8">
+    <path d="M151 52V155"/><path d="M328 97V257"/><path d="M594 148V258"/>
+  </g>
+  <g fill="none" stroke="#fbfaf6" stroke-width="4">
+    <path d="M151 51V154"/><path d="M328 95V256"/><path d="M594 116V256"/>
+  </g>
+  <g fill="none" stroke="#176d90" stroke-width="3">
+    <path d="M151 119V153"/><path d="M328 95V254"/><path d="M594 130V253"/>
+    <path d="M584 127Q589 124 594 127T604 127"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="16" fill="#152b34">
+    <text x="38" y="36" font-weight="700">Shallow well</text>
+    <text x="272" y="40" font-weight="700">Artesian well</text>
+    <text x="662" y="62" text-anchor="end" font-weight="700">Flowing artesian well</text>
+    <text x="176" y="116">Unsaturated zone</text>
+    <text x="33" y="148">Water table</text>
+    <text x="33" y="173">Unconfined aquifer</text>
+    <text x="33" y="207" font-weight="650">Confining layer</text>
+    <text x="33" y="259">Confined aquifer</text>
+    <text x="383" y="90" fill="#693850">Confined head</text>
+  </g>
+  <g stroke="#152b34" fill="none" stroke-width="1.2">
+    <path d="M128 33L146 50M328 45V91M594 68V114M449 94L443 110"/>
+    <path d="M143 145H158M143 151H158M320 243H336M320 250H336M586 243H602M586 250H602"/>
+  </g>
+</svg>

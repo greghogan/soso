@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz, trace and coding lab · {{event_name}}</title>
+<link rel="stylesheet" href="practice.css">
+<script defer src="practice-data.js"></script>
+<script defer src="practice.js"></script>
+</head>
+<body>
+<a class="skip" href="#practice">Skip to practice</a>
+<nav aria-label="Guide navigation"><a href="../index.html">Guide home</a><a href="../study-guide.html">Study guide</a><a href="../../study-guide.pdf">Printable guide</a></nav>
+<main id="practice">
+<header class="hero">
+<p class="edition">{{event_name}} · 2027</p>
+<h1>Quiz, trace and coding lab</h1>
+<p>Try a timed round, trace a loop, explore a classifier, or test your Python functions with the local practice files.</p>
+</header>
+<nav class="jump" aria-label="Practice sections"><a href="#quiz">Quiz</a><a href="#trace">Loop trace</a><a href="#classifier">Iris classifier</a><a href="#coding">Python practice</a></nav>
+
+<section class="card" id="quiz" aria-labelledby="quiz-title">
+<h2 id="quiz-title">Rehearse two quiz formats</h2>
+<div class="settings">
+<label>Round <select id="round"><option value="rapid">Quick retrieval · 6 questions</option><option value="deliberate">Code and concepts · 6 questions</option></select></label>
+<label class="checkbox"><input id="untimed" type="checkbox"> Practice without a time limit</label>
+<button id="start" type="button">Start round</button>
+</div>
+<p class="context">The rehearsal gives one point per correct answer. The national rules use timing in the gamified section, and the tournament module determines actual scoring.</p>
+<p class="status" id="status" role="status">Choose a round to begin.</p>
+<p id="remaining" class="clock" hidden></p>
+<form id="quiz-form" hidden>
+<fieldset><legend id="prompt"></legend><pre id="snippet" hidden></pre><div id="options"></div></fieldset>
+<button type="submit">Record response</button>
+<button type="button" class="secondary" id="skip-question">Skip question</button>
+</form>
+<div id="review" hidden></div>
+</section>
+
+<div class="grid">
+<section class="card" id="trace" aria-labelledby="trace-title">
+<h2 id="trace-title">Advance a Python loop one step</h2>
+<p>Negative values are skipped. Predict the total after each input, then compare it with the trace.</p>
+<pre><code>total = 0
+for value in readings:
+    if value &lt; 0:
+        continue
+    total += value</code></pre>
+<label for="sequence">Readings <span class="hint">Use up to 12 comma-separated integers.</span></label>
+<input id="sequence" type="text" value="8, -3, 0, 6" spellcheck="false">
+<div class="actions"><button type="button" id="step">Next reading</button><button class="secondary" type="button" id="reset-trace">Reset trace</button></div>
+<p id="trace-status" role="status"></p>
+<table><thead><tr><th scope="col">Reading</th><th scope="col">Action</th><th scope="col">Total</th></tr></thead><tbody id="trace-rows"></tbody></table>
+</section>
+
+<section class="card" id="classifier" aria-labelledby="classifier-title">
+<h2 id="classifier-title">Change the Iris threshold</h2>
+<p>The model predicts virginica when petal length meets or exceeds the threshold. Compare precision and recall on 20 held-out specimens.</p>
+<label for="threshold">Petal-length threshold <output id="threshold-value" for="threshold">4.8 cm</output></label>
+<input type="range" id="threshold" min="30" max="70" step="1" value="48">
+<div id="iris-plot" aria-hidden="true"></div>
+<table id="classifier-counts">
+<thead><tr><th scope="col">Confusion matrix</th><th scope="col">Actual virginica</th><th scope="col">Actual versicolor</th></tr></thead>
+<tbody><tr><th scope="row">Predicted virginica</th><td id="tp"></td><td id="fp"></td></tr><tr><th scope="row">Predicted versicolor</th><td id="fn"></td><td id="tn"></td></tr></tbody>
+</table>
+<p id="metric-status" role="status"></p>
+<p class="context">R. A. Fisher, <a href="https://doi.org/10.24432/C56C76">Iris dataset via UCI</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Uses petal length from every fifth row of the two species and plots the observed values.</p>
+</section>
+</div>
+
+<section class="card" id="coding" aria-labelledby="coding-title">
+<h2 id="coding-title">Write and test the Python functions</h2>
+<p>Extract the starter bundle. Edit <code>starter.py</code>, then run <code>python3 check_practice.py</code> in the extracted folder. The scorer includes normal and edge cases. Keep the function names, argument order and return values.</p>
+<p><a class="download" href="python-starters.zip" download="code-craze-starters.zip">Download starter and checker</a></p>
+<div id="tasks"></div>
+<details><summary>Open the worked solutions after an attempt</summary>
+<p><a href="python-solutions.zip" download="code-craze-solutions.zip">Download tested Python solutions</a></p></details>
+</section>
+<p class="context">Rehearsal resource · {{rules_reference}} · checked {{rules_checked}}.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,1372 @@
+{
+  "lessons": [
+    {
+      "id": "cbb-format",
+      "chapter": "The competition bench",
+      "title": "Where the points are",
+      "deck": "Work from labeled observations through to an explanation that accounts for every suspect.",
+      "panels": [
+        [
+          "A team of up to two has about 50 minutes",
+          "Each participant may bring writing tools, a Class II calculator and one US Letter sheet printed on both sides. The two competitors may use different sheets. A protector sealed with tape or lamination is allowed. Affixed labels are prohibited."
+        ],
+        [
+          "About half is chemical identification",
+          "About 50% of the score comes from qualitative analysis, 10% from hair, fibers and plastics, 5% from paper chromatography, 10% from other physical evidence, and 25% from case analysis. Follow the actual point values. The score ignores elapsed time. Ties go to analysis, then qualitative analysis, then the polymer and trace section."
+        ],
+        [
+          "Plan a team pass",
+          "Assign chemistry and trace leads after reading the scenario and point breakdown. Start authorized chromatography early enough to mark the solvent front and turn in the strips. Agree on a short handoff for evidence IDs and uncertain reads. Reserve synthesis and immediate cleanup time. The supervisor can apply up to 10% each for unapproved equipment and inadequate cleanup."
+        ]
+      ],
+      "question": "A 100-point packet gives 27 points for analysis. At minute 38 both partners are still identifying a low-value powder. One confirmed comparison and two reasons for excluding suspects remain unwritten. What would you change?",
+      "answer": "Split the work. One partner puts the evidence comparisons, suspect exclusions and conclusions on paper while the other finishes the powder and reports its result. Preserve the time to submit the chromatograms and clean up.",
+      "sources": [
+        "CB-RULE",
+        "CB-FAQ"
+      ],
+      "table": {
+        "headers": [
+          "Level",
+          "Qualitative",
+          "Mixtures",
+          "Trace",
+          "Paper runs",
+          "Physical topics"
+        ],
+        "rows": [
+          [
+            "Regional",
+            "6–15",
+            "0–2 double",
+            "5–7 items",
+            "1 type",
+            "1–2"
+          ],
+          [
+            "State",
+            "10–18",
+            "2–4 double/triple",
+            "7–10 items",
+            "1–2 types",
+            "2–3"
+          ],
+          [
+            "National",
+            "14–20",
+            "2–6 double/triple",
+            "10–15 items",
+            "1–3 types",
+            "2–4"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-bench",
+      "chapter": "The competition bench",
+      "title": "What belongs at the bench",
+      "deck": "Separate the bring list from the equipment and reagents the supervisor provides.",
+      "panels": [
+        [
+          "Pack by function",
+          "The chemistry equipment list on B69 covers a container for the equipment, approved cylinders, beakers and flasks, test tubes and accessories, spot plates, petri dishes, slides and coverslips, droppers, spoons or spatulas, stirring rods, thermometer, metal tongs or tweezers, pH paper or meter, paper towels, pencil, ruler, hand lens, magnets and a conductivity tester powered by a battery of 9 V or less. Consult B69 for the permitted glassware sizes."
+        ],
+        [
+          "Required and discretionary supplies",
+          "The supervisor supplies iodine reagent, 1 M hydrochloric acid, chromatography materials and containers, waste containers and a wash bottle of up to 250 mL distilled water. Microscopes, probes, polymer density liquids or methods, other reagents, and a candle and matches for fiber testing are discretionary. Plan to interpret provided observations when an instrument or test is unavailable."
+        ],
+        [
+          "Protect the evidence and the people",
+          "Wear Category C goggles, an apron or lab coat, and clothing covering skin from neck to wrists and toes. Use loose-fitting pants and tie back hair at shoulder length or longer. Gloves are optional unless the host specifies a type. Use only supervisor-approved tests at the school or tournament bench. Keep unknowns away from your nose and mouth, retain goggles during cleanup, and follow the waste instructions."
+        ]
+      ],
+      "question": "Should you bring a balance to measure the density of an unknown metal? What could make a density comparison possible?",
+      "answer": "A balance is outside the permitted team list. Use the balance if the supervisor supplies and approves it, or calculate density from supplied mass and volume, or report the limits of the permitted tests.",
+      "sources": [
+        "CB-RULE"
+      ]
+    },
+    {
+      "id": "cbb-wells",
+      "chapter": "The competition bench",
+      "title": "One observation per labeled well",
+      "deck": "Control the source of a color, a bubble or a conductivity reading.",
+      "panels": [
+        [
+          "Dry first",
+          "Assign each unknown its own label and describe grain size, color, texture and magnet response as applicable. Keep a reserve of unknown material. Record a result only after checking that the label on the well or tube matches the question."
+        ],
+        [
+          "Independent portions",
+          "Water behavior, an approved acid test, and iodine color belong in separate portions. Acid carried into the water well makes a bicarbonate appear to fizz in water. Carrying the same tool from flour to gypsum can make the gypsum test positive for starch."
+        ],
+        [
+          "Use blanks and comparison materials",
+          "A water blank gives the background for pH and conductivity. Compare iodine in a blank with a known starch control if supplied. Report an actual observation such as ‘blue-black region on a white background’ or ‘grains after stirring,’ then interpret it. Record a missing observation as untested."
+        ]
+      ],
+      "question": "Your clean water blank now reads conductive after you measured salt. The next unknown also conducts weakly. What is the next useful result?",
+      "answer": "Rinse the probe as instructed, run a new water blank and retest a fresh portion. If the blank still reads high, the weak response is unresolved. The high blank could reflect carryover or an instrument problem.",
+      "sources": [
+        "CB-RULE",
+        "CB-STARCH"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/bench-wells.svg",
+          "caption": "A labeled reserve feeds independent observations. The blank checks the tool and background.",
+          "alt": "Diagram of reserve R feeding water, acid, and iodine wells, with separate controls for each.",
+          "full_width": true,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "cbb-solubility",
+      "chapter": "Qualitative analysis",
+      "title": "Dissolving, dispersing and settling",
+      "deck": "Group powders before choosing between lookalikes.",
+      "panels": [
+        [
+          "Three useful observations",
+          "Dissolved particles are below the scale you can see. A suspension contains visible or light-scattering particles that may settle. Swollen granules take up water and may stay as soft particles. A clear top layer after settling can coexist with a solid residue."
+        ],
+        [
+          "Record more than one moment",
+          "Write down the first response to water, the appearance after mixing and any later settling. At a station the amount, temperature and elapsed time affect what you see. A cloud of undissolved particles in a saturated sample can cover up a soluble component."
+        ],
+        [
+          "One observation narrows the field",
+          "A clear, nonbubbling solution still leaves several possibilities. A gritty settled residue suggests sand or another poorly soluble material. Follow up with pH, conductivity, particle evidence or another approved test."
+        ]
+      ],
+      "question": "A mixed powder produces a transparent top layer over gritty grains. A small sample of the top layer conducts well above the water blank. Which features now need explaining?",
+      "answer": "Explain both the gritty residue and the conducting solution. A nearly insoluble solid can account for settled grains. A soluble ionic component could account for the reading. Check the residue against supplied standards and confirm the dissolved component before assigning both names.",
+      "sources": [
+        "CB-RULE",
+        "CB-SOLUTIONS"
+      ]
+    },
+    {
+      "id": "cbb-effervescence",
+      "chapter": "Qualitative analysis",
+      "title": "When the same gas answers different questions",
+      "deck": "Compare water and acid observations before assigning an effervescent solid.",
+      "panels": [
+        [
+          "Acid releases carbon dioxide from carbonate and bicarbonate",
+          "Powdered calcium carbonate generally leaves a water residue and fizzes with an approved acid test. Baking soda dissolves substantially at a small sample size, gives a mildly alkaline solution, and also fizzes in acid. The combining evidence is water behavior plus acid response."
+        ],
+        [
+          "The dry antacid already contains an acid and a base",
+          "Original Alka-Seltzer contains sodium bicarbonate, citric acid and aspirin. When water dissolves its components, bicarbonate can react with citric acid and release carbon dioxide. The permitted solid is the powdered named product, so use the supplied formulation if the label matters."
+        ],
+        [
+          "Check the source of bubbles",
+          "Record onset, persistence and the comparison blank. Trapped air can escape from a porous solid on wetting. An occasional bubble in water is weaker evidence than repeated early effervescence with a known comparison."
+        ]
+      ],
+      "question": "Q leaves white sediment and reacts with the approved acid but stays quiet in water. R mostly clears in water, is mildly basic and also reacts with acid. Identify Q and R among the three named solids.",
+      "answer": "Q fits calcium carbonate. R fits baking soda. A water reaction would support Alka-Seltzer. All three can involve carbon dioxide, so acid fizz alone does not classify them.",
+      "sources": [
+        "CB-RULE",
+        "CB-REACTIONS",
+        "CB-ALKA"
+      ],
+      "table": {
+        "headers": [
+          "Solid",
+          "In water",
+          "With acid on new portion",
+          "Additional cue"
+        ],
+        "rows": [
+          [
+            "Calcium carbonate*",
+            "Settled white solid",
+            "Clear fizz",
+            "Mineral residue in water"
+          ],
+          [
+            "Baking soda*",
+            "Dissolves at small load",
+            "Clear fizz",
+            "Mild alkalinity"
+          ],
+          [
+            "Alka-Seltzer*",
+            "Early sustained fizz",
+            "Acid fizz is not needed",
+            "Built-in acid and bicarbonate"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-clear-solutions",
+      "chapter": "Qualitative analysis",
+      "title": "Salt, sugar and sodium acetate",
+      "deck": "Compare charge carriers and acid–base behavior under the same test conditions.",
+      "panels": [
+        [
+          "Dissolved sodium salts carry charge",
+          "Sodium chloride gives aqueous sodium and chloride ions. Sodium acetate gives sodium and acetate ions. Both solutions typically conduct well above a distilled-water blank. The reading depends on concentration, temperature and electrode setup."
+        ],
+        [
+          "A molecular solute can look identical",
+          "Sugar dissolves as mostly intact neutral molecules. A clean sugar solution may read near the water blank even when it contains plenty of solute. Evaporation or the grain shape before adding water can give supporting information if the station supplies it."
+        ],
+        [
+          "What pH adds",
+          "Chloride from table salt generally leaves fresh water near neutral. Acetate accepts a proton from water and raises pH. A mild alkaline reading also fits bicarbonate, so use the separate acid observation to distinguish those two."
+        ]
+      ],
+      "question": "Three fresh solutions are clear. P conducts and reads pH 8–9 without acid fizz. Q conducts, reads near neutral and also shows no acid fizz. R is near the conductivity of the water blank. Which ranked assignments follow?",
+      "answer": "Among these choices P fits anhydrous sodium acetate, Q table salt and R crystal sugar. A more acidic clear solution would require another branch of the identification key. Check the water blank and concentrations if results are weak.",
+      "sources": [
+        "CB-RULE",
+        "CB-SOLUTIONS",
+        "CB-PH"
+      ]
+    },
+    {
+      "id": "cbb-starch",
+      "chapter": "Qualitative analysis",
+      "title": "What a positive iodine test identifies",
+      "deck": "Recognize the starch signal and understand why it can leave two powders in play.",
+      "panels": [
+        [
+          "What creates the color",
+          "Iodine species associate with helices in starch, producing a dark blue or blue-black complex under typical station conditions. Wheat flour and cornstarch both contain starch. White flour often has cream-colored particles and may clump. Plain cornstarch tends to look fine and uniformly white. Brand, handling and lighting affect those cues."
+        ],
+        [
+          "A separation clue for a known wheat reference",
+          "If the supervisor supplies appropriate observations, wheat flour can leave a cohesive, elastic protein-rich fraction after wet working and washing, while plain cornstarch lacks a gluten network. Compare to the provided known samples. Iodine alone establishes starch and cannot separate the starch sources."
+        ],
+        [
+          "What a loss of reagent color can mean",
+          "Vitamin C can reduce iodine to iodide, fading the reagent rather than producing the starch complex. Compare initial and final color with a blank and verify an acidic solution on a separate portion."
+        ]
+      ],
+      "question": "Both white samples give an immediate dark iodine test. One forms an elastic fraction in the supplied comparison, while the other remains a powdery suspension. What evidence supports the two assignments?",
+      "answer": "Iodine supports starch in both. A cohesive, elastic fraction under matching conditions supports wheat flour. The smooth, powdery suspension and lack of that fraction support plain cornstarch. Use the full comparison rather than degree of darkness.",
+      "sources": [
+        "CB-RULE",
+        "CB-STARCH",
+        "CB-VITC",
+        "CB-GLUTEN"
+      ]
+    },
+    {
+      "id": "cbb-other-solids",
+      "chapter": "Qualitative analysis",
+      "title": "Mineral residues, yeast and gelatin",
+      "deck": "Compare dry texture and wet behavior for solids that can all leave particles.",
+      "panels": [
+        [
+          "Gypsum and sand",
+          "Fine gypsum is calcium sulfate dihydrate, with limited but nonzero water solubility. It can leave white, relatively fine material at the bench. White sand usually settles rapidly as gritty, individually visible quartz-rich grains in this event context. Neither pure gypsum nor quartz has the sustained acid fizz of calcium carbonate."
+        ],
+        [
+          "Yeast and gelatin",
+          "Dry baker’s yeast often appears tan and granular, then hydrates into a suspension. If a supplied microscope shows ovoid cells with buds, that supports yeast. Gas production during fermentation depends on live cells, available food and time. Powdered gelatin absorbs cold water and swells; suitable heating and cooling can dissolve and set it. A cold well need not set immediately."
+        ],
+        [
+          "Vitamin C as its own branch",
+          "Ascorbic acid dissolves and gives an acidic solution. A separate iodine check may show decolorization. A low pH without the iodine comparison leaves the identity less secure."
+        ]
+      ],
+      "question": "Two residues fail to fizz in the approved acid test. One settles fast as sharply visible clear grains. The other is fine and chalky, and its clear top layer conducts weakly above the water blank. Which assigned pair is more defensible?",
+      "answer": "White sand fits the distinct fast-settling grains, and gypsum fits the finer residue plus some dissolved ions. Composition and conductivity can vary. Compare a fresh portion and any supplied reference before using the result in a case.",
+      "sources": [
+        "CB-RULE",
+        "CB-GYPSUM",
+        "CB-YEAST",
+        "CB-GELATIN",
+        "CB-VITC"
+      ]
+    },
+    {
+      "id": "cbb-roster",
+      "chapter": "Qualitative analysis",
+      "title": "The thirteen-solid lookup",
+      "deck": "Use the first contrast to choose a test, then confirm with another observation.",
+      "panels": [
+        [
+          "What the asterisk means",
+          "Only starred solids can enter the marked mixtures. The scenario says which containers hold mixtures and how many solids each contains. This table describes common behavior under matched station conditions. Report departures from a supplied reference."
+        ]
+      ],
+      "question": "Which two starred powders can both leave a white residue in water and show little sustained acid fizz, and what makes their comparison useful?",
+      "answer": "Gypsum and white sand. Examine grain size, settling and appearance. Clear liquid above gypsum can have measurable conduction from its small dissolved fraction. A strongly conductive supernatant in a mixture may instead reflect a soluble salt.",
+      "sources": [
+        "CB-RULE",
+        "CB-SOLUTIONS",
+        "CB-STARCH",
+        "CB-ALKA",
+        "CB-GYPSUM",
+        "CB-VITC",
+        "CB-GELATIN",
+        "CB-YEAST"
+      ],
+      "table": {
+        "headers": [
+          "Official solid",
+          "Useful first contrast",
+          "Confirm or qualify"
+        ],
+        "rows": [
+          [
+            "Anhydrous sodium acetate",
+            "Soluble; conducts",
+            "Mildly basic; little acid fizz"
+          ],
+          [
+            "Yeast",
+            "Usually tan; hydrates",
+            "Budding cells if observed"
+          ],
+          [
+            "Vitamin C",
+            "Soluble; acidic",
+            "Fades iodine color in separate test"
+          ],
+          [
+            "Calcium carbonate*",
+            "White residue in water",
+            "Acid fizz"
+          ],
+          [
+            "Table salt*",
+            "Soluble; conducts",
+            "Near-neutral pH"
+          ],
+          [
+            "Crystal sugar*",
+            "Soluble; little conduction",
+            "Near-neutral; crystalline dry"
+          ],
+          [
+            "Flour*",
+            "Creamy suspension or clumps",
+            "Dark iodine; known flour comparison"
+          ],
+          [
+            "Gypsum*",
+            "Fine residue with some solubility",
+            "Little sustained acid fizz"
+          ],
+          [
+            "Cornstarch*",
+            "Fine white suspension",
+            "Dark iodine; known cornstarch comparison"
+          ],
+          [
+            "Baking soda*",
+            "Soluble; mildly basic",
+            "Acid fizz; quiet in plain water"
+          ],
+          [
+            "Powdered gelatin*",
+            "Swells in cold water",
+            "Sets if prepared and cooled appropriately"
+          ],
+          [
+            "Powdered Alka-Seltzer*",
+            "Fizzes on wetting",
+            "Bicarbonate and built-in acid"
+          ],
+          [
+            "White sand*",
+            "Coarse grains settle",
+            "Gritty; quartz has little acid reaction"
+          ]
+        ],
+        "compact": true
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cbb-mixtures",
+      "chapter": "Qualitative analysis",
+      "title": "Recover more than one signal",
+      "deck": "A named component has to explain a feature that the other candidate cannot explain well.",
+      "panels": [
+        [
+          "Work with the announced component count",
+          "For a double mixture, select two starred materials that together account for the evidence. For a triple, look for a third distinguishable feature. A reaction can hide another property, so compare separate portions or interpret separated fractions when the supervisor permits."
+        ],
+        [
+          "Worked double: soluble salt and starch",
+          "A mixture yields a cloudy slurry, but its clear liquid above settling conducts well and is close to neutral. Separate iodine results darken particles. A near-neutral conducting liquid suggests table salt and the dark region supports a starch component. If the known flour comparison shows a matching elastic fraction, choose flour. Without that comparison, both flour and cornstarch remain possible."
+        ],
+        [
+          "Worked triple: three different anchors",
+          "An announced triple has plain-water bubbles that begin promptly, a coarse acid-inert gritty residue, and a dark iodine result on fine material. Alka-Seltzer explains the first feature, white sand the second, and flour or cornstarch the third. The ratio and brand influence appearance. A flour comparison can resolve the last branch."
+        ]
+      ],
+      "question": "An announced double mostly dissolves, conducts, is mildly basic and fizzes in acid. You propose baking soda plus table salt. Is the second component supported?",
+      "answer": "Baking soda explains all four observations. Table salt still could be present, but the current tests do not independently show it. Seek a supplied observation that can discriminate dissolved chloride from bicarbonate or compare a separated fraction under approved conditions.",
+      "sources": [
+        "CB-RULE",
+        "CB-STARCH",
+        "CB-SOLUTIONS",
+        "CB-ALKA"
+      ]
+    },
+    {
+      "id": "cbb-metals",
+      "chapter": "Qualitative analysis",
+      "title": "Six metal candidates",
+      "deck": "Use strong magnetic attraction, the fresh color and supplied density data to separate candidates.",
+      "panels": [
+        [
+          "Start with magnet and color",
+          "A strong attraction points to the ordinary iron sample among the listed pure metals. Copper often has a reddish face. Oxide or plating can change surface color, so compare another property. Magnesium and aluminum are both relatively light for the same volume."
+        ],
+        [
+          "Density from supplied measurements",
+          "An unknown weighing 5.40 g displaces 2.00 mL. Dividing gives 2.70 g/cm³, close to aluminum. Use enough volume and read at eye level if the supervisor provides a displacement setup. A 0.10 mL uncertainty around 2.00 mL changes the result by about 5%."
+        ],
+        [
+          "The zinc–tin trap",
+          "Zinc and tin differ in density by only about 0.15 g/cm³. At typical classroom precision their intervals can overlap. Supplied reactivity evidence can help: magnesium and zinc commonly release hydrogen in dilute acid, aluminum may react only after its oxide layer is disrupted, iron and tin can respond more slowly, and ordinary copper does not displace hydrogen from dilute nonoxidizing HCl. Treat surface, time and conditions as part of the observation."
+        ]
+      ],
+      "question": "A gray, nonmagnetic sample is 7.2 ± 0.2 g/cm³. Does density settle the choice between zinc and tin?",
+      "answer": "Both typical values fit the interval. A comparison with supplied standards or additional approved measurements can support the assignment. Density excludes candidates far outside the interval, which is useful even when the last pair overlaps.",
+      "sources": [
+        "CB-RULE",
+        "CB-METALS",
+        "CB-REACTIONS"
+      ],
+      "table": {
+        "headers": [
+          "Metal",
+          "Approx. g/cm³",
+          "Use alongside density"
+        ],
+        "rows": [
+          [
+            "Magnesium",
+            "1.74",
+            "Gray-silver; often reactive in acid"
+          ],
+          [
+            "Aluminum",
+            "2.70",
+            "Gray-silver; oxide can delay reaction"
+          ],
+          [
+            "Zinc",
+            "7.14",
+            "Gray; compare supplied reaction with tin"
+          ],
+          [
+            "Tin",
+            "7.29",
+            "Silver-gray; similar density to zinc"
+          ],
+          [
+            "Iron",
+            "7.87",
+            "Strong attraction to magnet"
+          ],
+          [
+            "Copper",
+            "8.96",
+            "Reddish fresh face"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-liquids",
+      "chapter": "Qualitative analysis",
+      "title": "Six liquid candidates and three overlaps",
+      "deck": "A pH screen can tell you which test is worth requesting.",
+      "panels": [
+        [
+          "Acidic candidates",
+          "Lemon juice and vinegar are both acidic and can both react with bicarbonate. Lemon juice may be tinted or cloudy, but a clear sample is still possible. Compare supplied standards or a provided distinguishing test rather than assigning taste or odor. Acidity varies with source and concentration."
+        ],
+        [
+          "Basic and neutral-looking candidates",
+          "Household ammonia at 3% is markedly alkaline. Water, rubbing alcohol and 3% hydrogen peroxide may all be clear. A rubbing alcohol and water blend usually has lower density than water, with the result dependent on its stated concentration and temperature. Stabilized peroxide can be slightly acidic, so pH alone is a weak discriminator."
+        ],
+        [
+          "Interpret a supplied test",
+          "If the station provides a catalase comparison, oxygen bubbling in the sample alongside a quiet water blank supports hydrogen peroxide. Compare the controls under the stated conditions. Keep each liquid separate and use only the supervisor’s approved procedures."
+        ]
+      ],
+      "question": "Two clear fluids both have acidic pH and both react with bicarbonate in a supplied test. Your teammate ranks the lower-pH specimen as vinegar. What would strengthen the comparison?",
+      "answer": "A known sample with matched concentration and an additional approved discriminatory observation would strengthen it. The pH difference can rank acidity under these conditions. It cannot guarantee identity because commercial vinegar and lemon juice can overlap.",
+      "sources": [
+        "CB-RULE",
+        "CB-PH",
+        "CB-PEROXIDE",
+        "CB-IPA"
+      ],
+      "table": {
+        "headers": [
+          "Starting cue",
+          "Candidate(s)",
+          "Useful supplied comparison"
+        ],
+        "rows": [
+          [
+            "Acidic",
+            "Lemon juice, vinegar",
+            "Matched knowns or discriminating data"
+          ],
+          [
+            "Strongly basic",
+            "Household ammonia, 3%",
+            "Known basic standard and case limits"
+          ],
+          [
+            "Clear near water density",
+            "Water, hydrogen peroxide 3%",
+            "Reported catalase with blank"
+          ],
+          [
+            "Clear; measurably lower density",
+            "Rubbing alcohol",
+            "Blend concentration and matched temperature"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-polymer-density",
+      "chapter": "Trace materials",
+      "title": "A float test brackets density",
+      "deck": "Compare the solid to the density of the liquid and read the entire sequence.",
+      "panels": [
+        [
+          "Displaced liquid pushes upward",
+          "For a clean, submerged solid of uniform material, a piece less dense than the liquid rises. A denser piece sinks. The test is a comparison, so label every bath and carry the inequalities through the sequence. A sample that sinks in 1.00 g/cm³ and rises in 1.15 g/cm³ is between those values under the stated conditions."
+        ],
+        [
+          "Seven candidates, several overlaps",
+          "Plain solid PP, LDPE and HDPE usually float in water. Non-expanded PS, PMMA, PETE and PVC generally sink. The supplied density ranges and known samples govern the assignment. The three lighter polymers are difficult to distinguish in plain water, and PETE and PVC can overlap even with multiple baths."
+        ],
+        [
+          "Check the test before the label",
+          "A trapped bubble, surface tension, a hollow chip or foam can make a dense material appear to float. Fillers, pigments and blend composition can change density. Compare supplied standards and treat a nearly suspended sample as a threshold result. Plastic burning is prohibited; the supervisor may provide fire-test observations for interpretation."
+        ]
+      ],
+      "question": "A solid chip sinks at 1.00 g/cm³, rises at 1.15 g/cm³, and is one of the seven plain samples in the table. Which is the strongest fit, and what would make it less secure?",
+      "answer": "Non-expanded PS lies inside that interval, while the representative PMMA, PETE and PVC bands lie above it. Filled materials, a bubble on the chip or a mislabeled liquid could change the observed interval. A supplied PS standard in the same baths adds corroboration.",
+      "sources": [
+        "CB-RULE",
+        "CB-DENSITY",
+        "CB-PLASTICS",
+        "CB-PMMA"
+      ],
+      "table": {
+        "headers": [
+          "Plastic",
+          "Typical density (g/cm³)",
+          "Name"
+        ],
+        "rows": [
+          [
+            "PP",
+            "0.90–0.91",
+            "Polypropylene"
+          ],
+          [
+            "LDPE",
+            "0.91–0.94",
+            "Low-density polyethylene"
+          ],
+          [
+            "HDPE",
+            "0.94–0.97",
+            "High-density polyethylene"
+          ],
+          [
+            "PS",
+            "1.04–1.10",
+            "Non-expanded polystyrene"
+          ],
+          [
+            "PMMA",
+            "1.16–1.20",
+            "Poly(methyl methacrylate)"
+          ],
+          [
+            "PETE",
+            "1.37–1.45",
+            "Polyethylene terephthalate"
+          ],
+          [
+            "PVC",
+            "1.16–1.58",
+            "Poly(vinyl chloride); variable formulation"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-polymer-evidence",
+      "chapter": "Trace materials",
+      "title": "When buoyancy is insufficient",
+      "deck": "Use an overlap to ask for an independent observation.",
+      "panels": [
+        [
+          "Worked ambiguous chip",
+          "A piece sinks in the 1.32 bath and rises at 1.47 g/cm³. PETE and some PVC formulations both fit. Flexibility and color are weak clues because both are manufactured in different forms. A credible material code on the same piece or a supplied reference measurement can be more discriminating."
+        ],
+        [
+          "Observed versus supplied fire results",
+          "The rules prohibit performing a burn test on a plastic. If the packet provides results for an unknown and known examples, compare them with the density evidence. Multiple properties can agree without uniquely identifying a source object."
+        ],
+        [
+          "Tabulate uncertainty",
+          "Write ‘between 1.32 and 1.47 g/cm³; PETE/PVC’ if the evidence leaves both. In a case, carry both options into the suspect comparison instead of using the uncertain plastic as a decisive exclusion."
+        ]
+      ],
+      "question": "Two suspects have clear plastic scraps. One is documented PETE and the other PVC. The scene fragment is bracketed at 1.39–1.43 g/cm³. Can this scene fragment alone break the tie?",
+      "answer": "No. It may be consistent with both. Compare the scene fragment with actual supplied controls or obtain an independent observation. Report that the density evidence remains compatible with both suspects’ materials.",
+      "sources": [
+        "CB-RULE",
+        "CB-DENSITY",
+        "CB-PLASTICS"
+      ]
+    },
+    {
+      "id": "cbb-hair",
+      "chapter": "Trace materials",
+      "title": "Hair from the outside and inside",
+      "deck": "Compare the cuticle, cortex and medulla across several parts of a shaft.",
+      "panels": [
+        [
+          "The structures you can compare",
+          "The cuticle is the outside layer with overlapping scales. The cortex is the bulk of the shaft and contains much of the pigment. The medulla is a central feature that can be continuous, interrupted, fragmentary or absent. A whole mount can show the cortex and medulla; an external image or scale cast can emphasize the cuticle."
+        ],
+        [
+          "Human, dog and cat",
+          "Overlapping flattened (imbricate) scales and a narrow, interrupted or absent medulla often support human hair. A broad continuous medulla supports many animal hairs. Dog hairs often have a broad continuous medulla with vacuoles or irregular structure. Scale form and ladder-like medullas in some cat hairs can help; dog and cat observations can overlap, so compare the supplied known hairs."
+        ],
+        [
+          "Select the right observation",
+          "Estimate medullary index as medulla width divided by whole shaft width at the same position, perpendicular to the shaft. In the published dog and cat examples in the plate the authors report about one-half and two-thirds, respectively. Both can have continuous medullas. These are sample observations. The separate human surface photo shows overlapping scale edges and gives no internal medulla measurement."
+        ]
+      ],
+      "question": "In an unknown, the medulla is continuous and broad. The known dog and known cat mounted for the test have similar widths and scale impressions. What can this evidence support?",
+      "answer": "It can support an animal origin when the full comparison disfavors the known human sample. The given dog and cat features overlap, so a species assignment needs evidence that differs among the supplied samples. One hair morphology comparison also leaves individual source unresolved.",
+      "sources": [
+        "CB-RULE",
+        "CB-HAIR-H",
+        "CB-HAIR-A",
+        "CB-HAIR-STUDY"
+      ],
+      "figures": [
+        {
+          "file": "source/photos/animal-hair-medullas.png",
+          "source_id": "crime-ahmed-animal-medullas",
+          "caption": "Dog H and cat I are the bottom middle and right panels in Ahmed and colleagues, Fig. 3. Compare the dark interior to the transparent shaft edges. The shared bar in A represents 62.5 µm.",
+          "alt": "Nine transmitted-light micrographs. H and I, bottom middle and right, show dog and cat shafts with continuous dark medullas. The reported ratio is greater in the cat example.",
+          "full_width": true,
+          "after_panel": 1,
+          "print_width_pt": 405,
+          "height_pt": 252,
+          "detail": {
+            "crop": [
+              0.329,
+              0.671,
+              1.0,
+              1.0
+            ],
+            "label": "Detail · dog H and cat I"
+          }
+        },
+        {
+          "file": "source/photos/human-hair.jpg",
+          "source_id": "crime-barnes-human-hair",
+          "caption": "Human hair surface under electron microscopy. The 50 µm bar belongs only to this image. The shingle-like edges are the cuticle.",
+          "alt": "A hair shaft runs diagonally with flattened overlapping surface scales. A 50 micrometer scale bar is at the bottom.",
+          "full_width": true,
+          "after_panel": 2,
+          "print_width_pt": 220,
+          "height_pt": 174
+        }
+      ]
+    },
+    {
+      "id": "cbb-fibers",
+      "chapter": "Trace materials",
+      "title": "Fiber class from multiple features",
+      "deck": "Distinguish plant, animal and manufactured examples using form and supplied observations.",
+      "panels": [
+        [
+          "Plant and animal fibers",
+          "Cotton is plant cellulose and often shows a flattened ribbon and twists over a longer view. The high-magnification cotton image shows the local flattened surface and fine longitudinal texture. Wool from an animal is a protein fiber with overlapping scales, shown here at high magnification. Some other animal fibers have smoother surfaces, and some regenerated cellulose fibers resemble plant material in a thermal observation."
+        ],
+        [
+          "Synthetic fibers",
+          "The polyester example has a comparatively smooth, consistent shaft. Manufactured fibers may show striations or engineered cross-sections. Smoothness alone does not identify the polymer. Read the combined microscopy and any provided fiber-test result."
+        ],
+        [
+          "Use burn observations only as permitted",
+          "Under supervised conditions the event may supply a candle and matches for fibers. A supplied example can describe a soft ash from cellulosic material, a char or self-extinguishing response from wool, or a hard melt bead from many synthetics. Blends and treatments can complicate these patterns. The scored division asks for animal, vegetable or synthetic class, rather than named species or fiber products."
+        ]
+      ],
+      "question": "An unknown filament is uniformly smooth and the supervisor's supplied observation reports a hard melt bead. Is it enough to state the filament is polyester?",
+      "answer": "Together the features support synthetic fiber. Other synthetic polymers can also give a similar form and melt bead, so polyester is one possible member of the class. Compare specific known fibers only if the station supplies further diagnostic evidence.",
+      "sources": [
+        "CB-RULE",
+        "CB-FIBERS"
+      ],
+      "compare_figures": "Plant and animal surface textures",
+      "figures": [
+        {
+          "file": "source/photos/cotton.jpg",
+          "source_id": "crime-csiro-cotton",
+          "caption": "Cotton. The close-up shows local longitudinal texture on a flattened cellulose fiber. Scale bar 5 µm.",
+          "alt": "Gray filament with subtle lines along its broad face and a 5 micrometer bar.",
+          "full_width": true,
+          "after_panel": 0,
+          "height_pt": 158
+        },
+        {
+          "file": "source/photos/wool.jpg",
+          "source_id": "crime-csiro-wool",
+          "caption": "Merino wool. Follow an overlapping scale edge across the shaft. Image magnification differs from the others.",
+          "alt": "A vertical wool fiber with pronounced, overlapping, slightly scalloped surface scales.",
+          "full_width": true,
+          "after_panel": 0,
+          "height_pt": 158
+        },
+        {
+          "file": "source/photos/polyester.jpg",
+          "source_id": "crime-csiro-polyester",
+          "caption": "Polyester. Compare the relatively smooth shaft to the other examples. Scale bar 18 µm.",
+          "alt": "A uniformly wide horizontal shaft without prominent overlapping flaps, with an 18 micrometer scale bar.",
+          "full_width": true,
+          "after_panel": 1,
+          "print_width_pt": 300,
+          "height_pt": 145
+        }
+      ]
+    },
+    {
+      "id": "cbb-rf",
+      "chapter": "Paper chromatography",
+      "title": "Measure from the baseline",
+      "deck": "Compare the positions and number of bands on the same solvent system.",
+      "panels": [
+        [
+          "What separates",
+          "Solvent moves up the paper by capillary action. Components distribute differently between the moving solvent and the paper system, so some travel farther than others. A developed band usually represents one component or several with similar travel. A single band cannot prove one pure substance."
+        ],
+        [
+          "Measure the center and the front",
+          "Draw a pencil baseline and start the spots above the solvent. After development, mark the solvent front before it dries. Measure from the original baseline to the center of each resolved band and to the front along its own lane. Use matching units. Each retention factor lies between 0 and 1 and is unitless."
+        ],
+        [
+          "Worked reads",
+          "In the illustrated lane with a front at 64 mm, bands at 16 and 48 mm give 0.25 and 0.75. Another sample with bands at 16, 32 and 48 mm differs by the extra band even if two positions agree. Compare color labels as well as position and retain the strips for the supervisor."
+        ]
+      ],
+      "question": "A spot center is 24 mm from the baseline. The front moved 60 mm in that lane and 64 mm on the other side of the same sheet. Calculate the local factor and explain which front to use.",
+      "answer": "24 ÷ 60 = 0.40. The spot and its local front experienced the same development along that lane. Using the opposite side gives 0.375, which mixes two paths.",
+      "sources": [
+        "CB-RULE",
+        "CB-CHROM"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "R_f=\\frac{\\text{baseline to band center}}{\\text{baseline to solvent front}}",
+          "mathml": "<msub><mi>R</mi><mi>f</mi></msub><mo>=</mo><mfrac><mtext>baseline to band center</mtext><mtext>baseline to solvent front</mtext></mfrac>"
+        }
+      ],
+      "figures": [
+        {
+          "file": "source/figures/chromatogram.svg",
+          "caption": "The chromatogram marks a 64 mm front. U and A each have two bands; B adds a third. The bands carry labels independent of color.",
+          "alt": "Four printed ticks and three separated lanes. U and A have bands at 16 and 48 mm; B at 16, 32 and 48 mm.",
+          "full_width": true,
+          "print_width_pt": 430,
+          "after_panel": 2
+        }
+      ]
+    },
+    {
+      "id": "cbb-chrom-errors",
+      "chapter": "Paper chromatography",
+      "title": "When to repeat a chromatogram",
+      "deck": "Identify which setup error limits the result and what a clean repeat would fix.",
+      "panels": [
+        [
+          "Wet starting spots",
+          "A submerged baseline can wash samples into the solvent reservoir instead of developing separated lanes. Keep the initial solvent below the origin marks. Wet, large or adjacent starting spots can bleed together. Use small spots and adequate separation under supervisor instructions."
+        ],
+        [
+          "Uneven development",
+          "A slight tilt can be handled by measuring each lane’s front if bands are distinct. Severe distortions or an unmarked evaporated front may make the ratio unusable. Label a faint smear as unresolved if it lacks a defensible center."
+        ],
+        [
+          "Compare under like conditions",
+          "Use the same paper, solvent, and development method for the unknown and standards. A matching pattern can support a common ink formulation. Other pens may share that formulation. Extra or missing bands depend on resolution, amount and mixtures."
+        ]
+      ],
+      "question": "The solvent front was never recorded. Two well separated bands resemble a standard in color, but the standard was run on a different paper. What can you turn in and what conclusion is supportable?",
+      "answer": "Submit the labeled developed paper as directed, note the absent front, and describe the two colors without using an invented factor. The runs do not support a strong comparison. If allowed, re-run unknown and standard on the same medium and mark the new front.",
+      "sources": [
+        "CB-RULE",
+        "CB-CHROM"
+      ]
+    },
+    {
+      "id": "cbb-fingerprints",
+      "chapter": "Physical evidence",
+      "title": "Classify the ridge flow first",
+      "deck": "Trace the recurring ridge patterns before using local endings and splits.",
+      "panels": [
+        [
+          "Read the whole core region",
+          "A plain arch flows from one side to the other with an upward rise and usually no delta. A loop has ridges that recurve and generally one delta. Many whorls have a circular or spiral center and two delta regions. Tented arches and unusual whorls call for closer examination with a supplied example."
+        ],
+        [
+          "Position matters",
+          "A delta is a region where ridge streams diverge. An edge fragment may omit the core or one delta, so the visible delta count can understate the complete pattern. Rotate the comparison before comparing the ridges. Give the features you can actually see."
+        ],
+        [
+          "A class can exclude without individualizing",
+          "A clear loop and a clear plain arch are different classes. Two loops can come from different fingers or different people. Local ridge endings, bifurcations, spacing and image quality are relevant to finer comparison. Partial, blurred or distorted evidence may only support a class-level answer."
+        ]
+      ],
+      "question": "A cropped image shows one delta-like feature and only a narrow strip of recurving ridges near the edge. Can you label it as a definite loop?",
+      "answer": "A loop is plausible, but cropping can hide a second delta or a central feature. State what is visible and check whether the test supplies a fuller image. Do not attribute the print to a person from pattern class alone.",
+      "sources": [
+        "CB-RULE",
+        "CB-PRINT"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/fingerprint-classes.svg",
+          "caption": "Ridge flow separates these three common classes. Triangles mark delta regions in the loop and whorl examples.",
+          "alt": "Three schematic fingerprint patterns. The plain arch crosses the field, the loop reverses, and the whorl rings have two marked delta regions.",
+          "full_width": true,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "cbb-dna",
+      "chapter": "Physical evidence",
+      "title": "Compare within each DNA locus",
+      "deck": "Read supplied DNA banding patterns or peaks without treating every visible height as an allele.",
+      "panels": [
+        [
+          "Gels and peak plots",
+          "Compare a band position against the ladder and the same locus label in the known sample. In typical fragment gels smaller pieces travel farther from the wells. Electropherogram peaks are read against the called allele positions for each named locus. Peak heights describe signal and can matter for quality or mixtures; height alone does not name the allele."
+        ],
+        [
+          "A two-locus worked comparison",
+          "Scene calls A 10/12 and B 7/9. One reference has the same four calls; another has A 10/13 and B 7/9. The second differs at A under the single-source assumption. The first is consistent at the loci shown. A short practice profile is only a small set of comparisons."
+        ],
+        [
+          "Missing calls and mixtures",
+          "An unreported locus gives no agreement or exclusion. More than two clear calls at one diploid locus can indicate more than one contributor under the stated assay conditions. Given mixture or low-quality data, use only the interpretation the packet supports."
+        ]
+      ],
+      "question": "The scene has A 10/12 and no readable result at B. Two references have A 10/12, with different profiles at B. Which can you exclude?",
+      "answer": "Neither can be excluded using the reported loci. Both share A, and the unreadable B is uninformative. An intact B result or additional independent evidence could help distinguish them.",
+      "sources": [
+        "CB-RULE",
+        "CB-DNA"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/dna-loci.svg",
+          "caption": "Read each narrow peak by its locus and allele label. The unreadable locus in the lower record cannot distinguish references.",
+          "alt": "Aligned stylized scene and reference peak traces. Locus A calls at 10 and 12 align, while scene locus B has no readable calls.",
+          "full_width": true,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "cbb-impressions",
+      "chapter": "Physical evidence",
+      "title": "Shoe and tire impressions",
+      "deck": "Align the geometry before inferring source, direction or movement.",
+      "panels": [
+        [
+          "Start with class and scale",
+          "Compare the class tread pattern, sizes and relative placement of repeated elements. Make sure the impressions use the same scale and equivalent views. A shoe sole viewed directly can appear mirrored relative to a print. Match corresponding features using the same orientation."
+        ],
+        [
+          "Separate repeated design from acquired wear",
+          "Shared lugs or grooves can indicate a model or class. A cut, asymmetric area of wear or missing lug can add discriminatory evidence if the feature appears at the corresponding position and is captured clearly in both impressions. A partial or soft print can lose those marks."
+        ],
+        [
+          "Use the path when asked",
+          "Several labeled footprints can show heading through toe orientation and the sequence. Drag marks, changes in spacing and turning patterns may provide relative movement clues when the case supplies supporting context. Tire tread alone may be symmetrical. Without sequence or corroboration, a single tread cannot establish travel direction or speed."
+        ]
+      ],
+      "question": "A scene print and two suspect soles share an outer chevron. One sole has a nick, but the relevant part of the scene print was never recorded. What is the right comparison?",
+      "answer": "Both soles fit the shared visible design. The missing region prevents comparing the nick. State the shared class feature and the absent comparison instead of treating the missing impression as an exclusion.",
+      "sources": [
+        "CB-RULE",
+        "CB-FOOTWEAR"
+      ]
+    },
+    {
+      "id": "cbb-soil",
+      "chapter": "Physical evidence",
+      "title": "Use the whole soil profile",
+      "deck": "Compare composition under like preparation and identify which component is most informative.",
+      "panels": [
+        [
+          "Compare comparable samples",
+          "Use the same moisture state and comparable depths and sizes if known. Look at proportions or presence of sand, silt or clay, grain color and shape, mineral fragments, shell or other distinctive constituents and organic matter. One shared color often has little diagnostic value."
+        ],
+        [
+          "Judge overlap",
+          "A coarse quartz-rich sample with shell fragments looks more like a supplied shore profile than a dark fine profile with little sand and no shell. A qualifying match gives an association. Similar profiles can occur at different sites, and a person can carry material from several places."
+        ],
+        [
+          "Handle an apparent absence carefully",
+          "A small, unrepresentative scrape may omit rare fragments. A strong difference in abundant constituents is more informative than one missing speck. Compare the sample size or the detection notes before treating a reported absence as an exclusion."
+        ]
+      ],
+      "question": "A scene sample has coarse quartz and a rare shell chip. A suspect sample has only coarse quartz in a tiny scrape. Can the suspect sample be excluded using the missing shell?",
+      "answer": "The tiny sample may omit a rare component. The shared coarse quartz is consistent but weak. More representative sampling or agreement across several common constituents would make the comparison stronger.",
+      "sources": [
+        "CB-RULE",
+        "CB-SOIL"
+      ]
+    },
+    {
+      "id": "cbb-spatters",
+      "chapter": "Physical evidence",
+      "title": "Direction from an aligned spatter group",
+      "deck": "Analyze elongation and pointed edges in a supplied pattern, then check the surface and neighboring marks.",
+      "panels": [
+        [
+          "Read shape with orientation",
+          "In a simple directional impact stain on a smooth surface, a pointed end or tail can indicate direction of travel along the surface. Near-circular stains have little directional information from shape alone. Use several consistent stains, check the recording orientation, and flag smeared or irregular examples."
+        ],
+        [
+          "Qualify a speed inference",
+          "Smaller drops and more dispersed patterns can occur in faster atomization under comparable conditions. Amount, distance, viscosity, surface texture and mechanism also influence size and shape. One size or shape alone cannot assign speed. Use the qualitative comparison only when the scene gives comparable conditions and corroboration."
+        ],
+        [
+          "Consider alternatives",
+          "An apparent tail on rough material can follow substrate structure or a smear. Backtracking several clear axes can suggest an approximate source region in suitable examples. An inconsistent group may reflect multiple directions or ambiguous formation conditions."
+        ]
+      ],
+      "question": "Three elongated marks on a smooth card point northeast, but a tiny nearly round mark lies farther east. What is the strongest direction statement?",
+      "answer": "The three aligned directional marks support a northeast component of travel in the plane of the card. The small round mark gives little direction. Its size alone does not establish a faster event or a second source.",
+      "sources": [
+        "CB-RULE",
+        "CB-SPATTER"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/spatter-direction.svg",
+          "caption": "Three marks on a smooth training card support the same direction. The small round stain gives little directional information.",
+          "alt": "Neutral blue training stains. Three elongated marks have tips northeast. One small circle has no visible tail.",
+          "full_width": true,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "cbb-weight",
+      "chapter": "Build a case",
+      "title": "Separate identity, association and action",
+      "deck": "Give evidential weight to each step between the bench result and the case conclusion.",
+      "panels": [
+        [
+          "Identity is a bench claim",
+          "‘U3 is consistent with gypsum’ describes the material. ‘That gypsum is consistent with the workshop reference’ compares sources. ‘Kai carried it during the incident’ is a separate activity claim requiring timing and context. Preserve those distinctions in the written answer."
+        ],
+        [
+          "Corroboration and dependence",
+          "Two measurements on one sample can improve its material ID. Three stains from one accidental spill may still be one source link. Give more weight to evidence streams that come from different objects or records and converge on the same activity. Explain ordinary earlier access or secondary transfer when plausible."
+        ],
+        [
+          "Write exclusions with a reason",
+          "An exclusion should name a comparison and what differs. Some suspect explanations are weaker rather than ruled out. State which evidence supports the leading explanation, why the alternatives fit less well, and one legitimate remaining uncertainty."
+        ]
+      ],
+      "question": "A gray fiber resembles a suspect’s jacket. The suspect helped set up the room the day before. A separate timed access record places another suspect at the scene. How should the fiber influence the answer?",
+      "answer": "Identify the fiber comparison and its limited association. Earlier contact gives a competing transfer explanation, so the match does not fix the time of arrival. Compare the time record and other scene-specific evidence before attributing the event.",
+      "sources": [
+        "CB-RULE",
+        "CB-FIBERS",
+        "CB-FOOTWEAR"
+      ]
+    },
+    {
+      "id": "cbb-case-brief",
+      "chapter": "Build a case",
+      "title": "The missing calibration tile",
+      "deck": "Regional practice case · 50 minutes · 100 points",
+      "panels": [
+        [
+          "Incident window 14:20–14:27",
+          "At a community weather exhibit, a numbered ceramic calibration tile disappeared from a wall dock between two documented inventory checks. By the second check the motion sensor had triggered and the dock door was open. Fresh floor impressions crossed from the dock to the service corridor. The event lead collected the evidence below and provided comparable reference samples."
+        ],
+        [
+          "Where to work",
+          "Give chemistry about 22 minutes and the trace, ink and shoe sections about 13 minutes in parallel where practical. Reserve about 10 minutes for writing and 5 minutes for reconciling answers and cleanup. The timed digital case and print lessons use the same fictional records. Record your answers before opening the reasoning."
+        ],
+        [
+          "What the references establish",
+          "Materials in the table are present in the named reference sets. Presence can show compatibility. It does not imply that the person deposited the corresponding trace. The ink swatch for each person and the footwear impressions were recorded separately under matched conditions."
+        ]
+      ],
+      "question": "Before examining the evidence, name two independent ways the packet could tie a suspect to a specific place or time rather than to a material class.",
+      "answer": "The case may tie a suspect to the corridor through corresponding footwear detail and to the event window through an independent timestamped record. Shared material identifications help assess compatibility. They can carry weaker timing or place information.",
+      "sources": [
+        "CB-RULE",
+        "CB-BULL",
+        "CB-BERKELEY",
+        "CB-PEMBROKE"
+      ],
+      "model": {
+        "path": "interactives/field-case.html",
+        "label": "Open the timed case and its answer fields"
+      },
+      "table": {
+        "headers": [
+          "Reference",
+          "Materials and earlier access",
+          "Timed record"
+        ],
+        "rows": [
+          [
+            "Mara",
+            "White sand, calcium carbonate and salt in display trays. Cotton cloth and the same shoe model as Tessa.",
+            "Signed out at 14:18 for a delivery. Next verified at 14:29."
+          ],
+          [
+            "Rio",
+            "Baking soda and gelatin. PETE case, dog and cotton traces recorded during setup.",
+            "Left toward the lobby at 14:19. No corridor record."
+          ],
+          [
+            "Tessa",
+            "Wheat flour and salt for a cloud demo. PS clip, cat hair and synthetic jacket references.",
+            "Service gate log 14:23–14:25. Gate opens into the corridor."
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-case-solids",
+      "chapter": "Build a case",
+      "title": "Chemical evidence U1–U5",
+      "deck": "28 points · Name each solid and record the decisive comparisons.",
+      "panels": [
+        [
+          "One announced double",
+          "U5 is an announced two-component mixture. U1 through U4 are pure. Each row reports fresh-portion results where applicable. A blank establishes background conductivity and pH."
+        ],
+        [
+          "Scoring",
+          "U1–U4: 4 per identity and 1 per clue. U5: 2 per component and 2 per clue."
+        ]
+      ],
+      "question": "Identify U1–U5. Cite a distinguishing clue for each material.",
+      "answer": "U1 is calcium carbonate: mineral residue with acid fizz and no water fizz. U2 is baking soda: soluble and mildly basic with fizz in a separate acid test. U3 is white sand: coarse settling and acid-inert grains. U4 is powdered gelatin: swells when cold and forms a gel after the described treatment. U5 combines table salt and flour. The near-neutral conducting clear liquid supports table salt. The dark iodine particles narrow the vegetable fraction to starch, and the moist elastic residue against the known controls supports wheat flour.",
+      "sources": [
+        "CB-RULE",
+        "CB-STARCH",
+        "CB-SOLUTIONS"
+      ],
+      "table": {
+        "headers": [
+          "ID",
+          "Water / dry observation",
+          "Independent comparison"
+        ],
+        "rows": [
+          [
+            "U1",
+            "White residue, quiet in water",
+            "Fizzes promptly in approved acid"
+          ],
+          [
+            "U2",
+            "Mostly dissolves; pH 8.3; water quiet",
+            "Fizzes promptly in approved acid"
+          ],
+          [
+            "U3",
+            "Gritty clear grains settle",
+            "Little sustained acid fizz"
+          ],
+          [
+            "U4",
+            "Pale granules swell in cold water",
+            "Supervisor’s warmed portion sets on cooling"
+          ],
+          [
+            "U5",
+            "Cloudy slurry. Clear liquid above it conducts and is near neutral.",
+            "Iodine darkens particles. Elastic mass matches wheat flour. Cornstarch control lacks it."
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-case-liquids",
+      "chapter": "Build a case",
+      "title": "Chemical evidence U6–U8",
+      "deck": "22 points · Interpret the supplied controls and the displacement reading.",
+      "panels": [
+        [
+          "Three remaining unknowns",
+          "U6 and U7 are separate liquids. Their appearances are both clear. U8 is an unpowdered metal. For U8, the packet gives readings from the supplied balance and cylinder. Read the case as a set of comparisons rather than assuming every sample must belong to a different suspect."
+        ],
+        [
+          "Scoring",
+          "U6 and U7 get 5 each for the name and 2 each for its distinguishing observation. U8 gets 4 for the name, 2 for the density calculation and units, and 2 for the supporting magnet observation and comparison."
+        ]
+      ],
+      "question": "Identify U6–U8. Give a calculation for U8 and explain the role played by the control for U7.",
+      "answer": "U6 is household ammonia at 3% among the named choices because of its strongly alkaline pH relative to the supplied standards. U7 is 3% hydrogen peroxide: it bubbles in the supplied catalase result while the water blank stays quiet. U8 is iron: 15.74 g ÷ 2.00 mL = 7.87 g/cm³, supported by strong attraction to a magnet.",
+      "sources": [
+        "CB-RULE",
+        "CB-PEROXIDE",
+        "CB-METALS"
+      ],
+      "table": {
+        "headers": [
+          "ID",
+          "Measured or observed",
+          "Reference / control"
+        ],
+        "rows": [
+          [
+            "U6",
+            "pH 11.6",
+            "Only one of the six known liquids is strongly alkaline in this set"
+          ],
+          [
+            "U7",
+            "Appearance nearly like water; sustained bubbles during supplied catalase test",
+            "Water blank remains quiet under the same test"
+          ],
+          [
+            "U8",
+            "15.74 g; 2.00 mL displaced; strong attraction",
+            "Compare all six metal densities and observed magnetism"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-case-trace",
+      "chapter": "Build a case",
+      "title": "Five traces from the dock and corridor",
+      "deck": "10 points · Identify the material or class and give an observable clue.",
+      "panels": [
+        [
+          "Compare only the intended candidates",
+          "The plastic references are solid and bubble-free. Density bath values are given in g/cm³. The hair observations describe usable sections under the same microscope and include the results of comparisons with the known human, dog and cat samples."
+        ],
+        [
+          "Scoring",
+          "Award 1 for each supported identity or class, and 1 for one strong feature or comparison. Match the observation to the evidence ID when you carry it into the verdict."
+        ]
+      ],
+      "question": "Classify X1–X5, then flag one result that says little about which person removed the tile.",
+      "answer": "X1 is non-expanded PS: the baths bracket it above water and below 1.15 g/cm³, and the PS standard agrees. X2 is PETE: the density overlaps some PVC, but the traceable marking on the same flake supports PETE. X3 is synthetic, supported by its uniform shaft and reported melt bead. X4 is cat hair, supported by the matching ladder-like structure and scale view against these known hairs. X5 is dog hair, supported by the matching irregular broad medulla and pigment pattern in this comparison set. The PETE flake near the tray and dog hair on the outer sill could be from earlier setup.",
+      "sources": [
+        "CB-RULE",
+        "CB-DENSITY",
+        "CB-HAIR-A",
+        "CB-FIBERS"
+      ],
+      "table": {
+        "headers": [
+          "ID / site",
+          "Observation"
+        ],
+        "rows": [
+          [
+            "X1 / inner latch",
+            "Sinks at 1.00, rises at 1.15; matches the PS standard in both"
+          ],
+          [
+            "X2 / tray beside dock",
+            "Between 1.35 and 1.46; intact code PETE on the same flake"
+          ],
+          [
+            "X3 / inside dock door",
+            "Even smooth strands; supplied fiber result shows hard melt bead"
+          ],
+          [
+            "X4 / inside latch",
+            "Broad ladder-like medulla; scale view matches known cat more closely than dog"
+          ],
+          [
+            "X5 / outer sill",
+            "Broad irregular medulla and coarse pigment pattern match known dog more closely than cat"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "cbb-case-ink",
+      "chapter": "Build a case",
+      "title": "The note in the dock",
+      "deck": "5 points · Compare the full ink pattern in one development run.",
+      "panels": [
+        [
+          "One ink system",
+          "The exhibit note and three suspect pens developed side by side using the same paper and solvent. Distances are measured above the same baseline. The two scene bands are blue and violet, in that order from the bottom."
+        ],
+        [
+          "Scoring",
+          "Award 1 for each scene factor, 1 for the matching reference and 2 for why the other references differ. Show the denominator or annotate a measured front."
+        ]
+      ],
+      "question": "Compute both scene retention factors and name the strongest reference. Explain the different clue that weakens each other match.",
+      "answer": "Scene Rf values are 18 ÷ 72 = 0.25 and 54 ÷ 72 = 0.75. Tessa’s pen agrees in both band positions and colors. Mara’s ink moves the violet band farther, to 61 ÷ 72 ≈ 0.85. Rio’s ink adds an orange band at 36 ÷ 72 = 0.50. The match supports a similar ink formulation.",
+      "sources": [
+        "CB-RULE",
+        "CB-CHROM"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/case-chromatogram.svg",
+          "caption": "All lanes share a 72 mm front. Read the positions and letters printed beside the bands: B blue, O orange, V violet.",
+          "alt": "Ink lanes. Joint 72 mm front. Scene and Tessa bands at 18 and 54 mm. Mara at 18 and 61. Rio at 18, 36, and 54.",
+          "full_width": true,
+          "print_width_pt": 430,
+          "after_panel": 0
+        }
+      ]
+    },
+    {
+      "id": "cbb-case-impressions",
+      "chapter": "Build a case",
+      "title": "The fresh corridor impression",
+      "deck": "10 points · Separate shoe class, acquired detail and direction.",
+      "panels": [
+        [
+          "One physical-evidence topic",
+          "The marks on the floor appeared between the two inventory checks and the technician marked the corridor direction on the recording. The scene and test impressions are same-scale impressions. The toe faces toward the corridor in the three consecutive scene prints."
+        ],
+        [
+          "Scoring",
+          "2 for the class comparison, 3 for the acquired feature, 2 for how each other sole fits or differs, 2 for the direction and 1 for correctly limiting the speed claim."
+        ]
+      ],
+      "question": "Which impression best fits the scene? Give an observation that distinguishes it from a shared shoe class, and a direction statement that does not invent a speed.",
+      "answer": "Tessa’s aligns best: the short split in the left outer heel lug corresponds in position and shape to the scene mark. Mara has the same chevron class and an intact corresponding lug. Rio’s transverse bars differ from the chevron class. The successive toe-forward impressions point toward the service corridor. The packet offers no reliable speed comparison.",
+      "sources": [
+        "CB-RULE",
+        "CB-FOOTWEAR"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/case-shoes.svg",
+          "caption": "Compare the left outer heel lug, then use the path annotation to report direction.",
+          "alt": "Four aligned test impressions. Scene and Tessa show the same split in the left exterior heel lug, Mara has an intact lug, and Rio has horizontal tread bars.",
+          "full_width": true,
+          "print_width_pt": 430,
+          "after_panel": 0
+        }
+      ]
+    },
+    {
+      "id": "cbb-case-verdict",
+      "chapter": "Build a case",
+      "title": "Write the 25-point case explanation",
+      "deck": "Choose the best-supported account and address both alternatives.",
+      "panels": [
+        [
+          "Claim and distinct links · 16 points",
+          "Name the best-supported person with a qualification if needed (4). Give three different evidence links and explain what each establishes (4 each). Defensible combinations can earn credit when you account for dependencies and limits."
+        ],
+        [
+          "Alternatives and limits · 9 points",
+          "Use a specific compatibility and a conflict or better explanation for each other person (3 each). Finish with a meaningful limit or remaining ordinary-transfer possibility and a reasonable check that would help (3)."
+        ]
+      ],
+      "question": "Write a short explanation covering every scoring element. Account for the jointly compatible evidence rather than listing only the evidence for your selected person.",
+      "answer": "Tessa is best supported. Her reference shares the split in the otherwise shared heel-lug pattern, her ink matches both scene bands, and a separate gate record locates her in the corridor-access window. U5 is consistent with her flour and salt, and the inner-latch PS fits her reference clip. Mara is compatible with U1, U3 and also the shared shoe class, but her corresponding lug is intact and her violet band is higher. Rio is compatible with U2, U4, PETE and dog hair, all readily explained by the supplied earlier setup; his tread class differs and his pen adds an orange band. None of these matches directly shows a tile carried away. Reviewing the dock-facing recording or time-matched inventory access would help test that action.",
+      "sources": [
+        "CB-RULE",
+        "CB-BERKELEY",
+        "CB-FOOTWEAR"
+      ]
+    },
+    {
+      "id": "cbb-transfer",
+      "chapter": "Build a case",
+      "title": "Reopen the comparison when a clue changes",
+      "deck": "State/National transfer · a triple mixture, an unresolved DNA locus and an overlapping material.",
+      "panels": [
+        [
+          "New mix and controls",
+          "In a separate case an announced triple has sustained early water fizz, coarse acid-inert clear grains, and fine starch-positive material. It lacks the elastic fraction seen in the supplied wheat sample and matches the plain cornstarch suspension."
+        ],
+        [
+          "Incomplete profile and plastic bracket",
+          "The scene reads DNA locus A 10/12; locus B is unreadable. Reference 1 has A 10/12, B 7/9. Reference 2 has A 10/12, B 7/8. A separate clear plastic flake has density bracket 1.39–1.43 g/cm³. Available PETE and PVC standards both fall in that bracket."
+        ],
+        [
+          "Which claim would change?",
+          "Suppose a clean repeat reports B 7/9 in this single-source profile. Reference 2 differs at B and can be excluded under that assumption. If the repeat still has no readable B, both references remain compatible. An intact code attached to the actual flake would help separate the plastics. A recycling code found on a nearby scrap would need its own source link first."
+        ],
+        [
+          "A revised evidence claim",
+          "If two candidates still fit, explain why the additional observation was uninformative. Identify one stronger comparison worth making. If one reference differs reliably at a comparable locus, say which assumption makes that difference exclusionary."
+        ]
+      ],
+      "question": "Assign the three mixture components, state which DNA reference can be excluded, and decide whether density can separate the two plastic standards.",
+      "answer": "The mixture fits powdered Alka-Seltzer, white sand and cornstarch. Reference 1 and Reference 2 both fit the readable DNA locus, so neither can be excluded from the supplied results. Density also fits both standards. A useful next comparison would be a reliable result at B or a supplied independent property for the plastic, such as a verified code on the same piece. A resolved bench identity alone would still not establish who placed the trace.",
+      "sources": [
+        "CB-RULE",
+        "CB-STARCH",
+        "CB-ALKA",
+        "CB-DNA",
+        "CB-PLASTICS"
+      ],
+      "table": {
+        "headers": [
+          "Change to the packet",
+          "What the new evidence can resolve"
+        ],
+        "rows": [
+          [
+            "Better DNA call",
+            "Compare the same locus against both knowns."
+          ],
+          [
+            "Better plastic observation",
+            "Check a property that differs within the overlapping density bracket."
+          ],
+          [
+            "Better activity evidence",
+            "Verify how and when the identified material could have reached the scene."
+          ]
+        ],
+        "compact": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="373" viewBox="0 0 840 373" role="img" aria-labelledby="title desc">
+<title id="title">Division C wall-contact regions</title><desc id="desc">The center strip is off limits for wood bearing on the wall face. The optional bonus boundary is 10 cm below the bolt, compared with the 15 cm base boundary.</desc>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#42616c"/></marker>
+<pattern id="striped" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v9" stroke="#a07156" stroke-opacity=".49" stroke-width="2"/></pattern>
+</defs>
+<rect width="840" height="373" rx="12" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#153746">
+<rect x="49" y="73" width="741" height="228" rx="9" fill="#eef5f5" stroke="#a7bec2"/>
+<rect x="330" y="73" width="180" height="226" fill="url(#striped)"/>
+<path d="M330 73v226M510 73v226" stroke="#7d4e33" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="49" y="41" text-anchor="start" fill="#153746" font-size="23" font-weight="700">Wall face viewed from the team’s side</text>
+<text x="230" y="99" text-anchor="middle" fill="#153746" font-size="15" font-weight="700">Allowed side</text>
+<text x="607" y="99" text-anchor="middle" fill="#153746" font-size="15" font-weight="700">Allowed side</text>
+<text x="420" y="100" text-anchor="middle" fill="#153746" font-size="15" font-weight="700">Keep off wall</text>
+<line x1="49" y1="129" x2="790" y2="129" stroke="#42616c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="420" cy="129" r="8" fill="#153746"/>
+<text x="436" y="150" text-anchor="start" fill="#153746" font-size="15">Bolt center</text>
+<line x1="334" y1="164" x2="506" y2="164" stroke="#42616c" stroke-width="1.5" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="420" y="188" text-anchor="middle" fill="#153746" font-size="15" font-weight="700">8 cm between width lines</text>
+<line x1="49" y1="212" x2="790" y2="212" stroke="#42616c" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="71" y="204" text-anchor="start" fill="#153746" font-size="15" font-weight="700">10 cm · bonus boundary</text>
+<line x1="49" y1="273" x2="790" y2="273" stroke="#42616c" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="71" y="265" text-anchor="start" fill="#153746" font-size="15" font-weight="700">15 cm · base boundary</text>
+<rect x="286" y="232" width="16" height="20" fill="#126a72" stroke="#0d4555" stroke-width="1.4"/>
+<rect x="538" y="232" width="16" height="20" fill="#126a72" stroke="#0d4555" stroke-width="1.4"/>
+<text x="420" y="325" text-anchor="middle" fill="#153746" font-size="16">Illustrated base pads sit outside the vertical lines and above the 15 cm line.</text>
+<text x="420" y="350" text-anchor="middle" fill="#153746" font-size="16">For the bonus, use only contacts above the 10 cm line and hold 15 kg.</text>
+</g></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 315" font-family="DejaVu Sans,sans-serif">
+  <title>Thermal samples and the output grid at the same scale</title>
+  <desc>A 100 meter sampling interval spans more than three 30 meter output cells. The park and the pavement occupy adjacent cells labeled 34 and 36 degrees Celsius. The labels belong to the map, not separate measurements of each surface.</desc>
+  <defs>
+    <!-- Both views span 180 m at 2.5 drawing units per meter. -->
+    <g id="plan">
+      <rect width="450" height="150" fill="#e5f0dd"/>
+      <path d="M0 40Q104 44 137 90T221 150" stroke="#fff" stroke-width="15" fill="none"/>
+      <rect x="225" width="225" height="150" fill="#c2ced2"/>
+      <path d="M235 0V150M258 0V150M299 0V150M412 0V150" stroke="#91a2ad" stroke-width="2"/>
+      <path d="M325 0V150M387 0V150" stroke="white" stroke-width="4"/>
+      <path d="M356 0V150" stroke="white" stroke-width="4" stroke-dasharray="15 12"/>
+      <g fill="#74a980" stroke="#275c46" stroke-width="2">
+        <circle cx="58" cy="106" r="24"/><circle cx="27" cy="82" r="20"/>
+        <circle cx="146" cy="24" r="19"/><circle cx="186" cy="52" r="27"/>
+        <circle cx="112" cy="126" r="17"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="960" height="315" fill="#f2f7f6"/>
+  <g fill="#102d3d" font-size="26" font-weight="700">
+    <text x="15" y="35">1   Thermal sampling interval</text>
+    <text x="495" y="35">2   Map grid after resampling</text>
+  </g>
+  <g text-anchor="middle" font-size="23" fill="#102d3d">
+    <g transform="translate(15 53)">
+      <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#plan"/>
+      <rect x="22" y="42" width="106" height="36" rx="4" fill="#fff"/>
+      <text x="75" y="69">Park</text>
+      <rect x="245" y="42" width="159" height="36" rx="4" fill="#fff"/>
+      <text x="324" y="69">Pavement</text>
+      <path d="M100 150V186M350 150V186M100 173H350" stroke="#102d3d" stroke-width="3"/>
+      <circle cx="100" cy="150" r="6"/><circle cx="350" cy="150" r="6"/>
+      <text x="225" y="206" font-weight="700">100 m</text>
+      <text x="225" y="243">Distance between samples</text>
+    </g>
+    <g transform="translate(495 53)">
+      <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#plan"/>
+      <path d="M0 0H450V150H0Z M0 75H450 M75 0V150 M150 0V150 M225 0V150 M300 0V150 M375 0V150" fill="none" stroke="#28454f" stroke-width="2"/>
+      <path d="M150 75H225V150H150Z" fill="#c3ece0"/>
+      <path d="M225 75H300V150H225Z" fill="#ffdfa1"/>
+      <path d="M150 75H300V150H150Z M225 75V150" fill="none" stroke="#102d3d" stroke-width="4"/>
+      <g font-weight="700" font-size="22">
+        <text x="187.5" y="120">34 °C</text>
+        <text x="262.5" y="120">36 °C</text>
+      </g>
+      <path d="M150 153V186 M225 153V186 M150 173H225" fill="none" stroke="#102d3d" stroke-width="3"/>
+      <text x="187.5" y="206" font-weight="700">30 m</text>
+      <text x="225" y="243">Width of one output cell</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "WS-RULES",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C62–C64, §§1–7"
+    },
+    {
+      "id": "WS-FAQ",
+      "title": "National Wright Stuff C clarification",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "November 6 response on six motors per team"
+    },
+    {
+      "id": "WS-CHECK",
+      "title": "2027 Wright Stuff team checklist",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027WrightStuffC_checklist.pdf",
+      "author": "Science Olympiad",
+      "locator": "Check-in, Flight Log and official flight timing"
+    },
+    {
+      "id": "WS-SCORES",
+      "title": "2027 Wright Stuff scoring workbook",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027WrightStuffC_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "Scoring AA9–AI9 and constants"
+    },
+    {
+      "id": "WS-NFFS-BUILD",
+      "title": "Overview of Wright Stuff airplane design and construction",
+      "url": "https://www.freeflight.org/wp-content/uploads/2026/09/Wright-Stuff-Airplane-Overview-2026-27.pdf",
+      "author": "Brian Turnbull and NFFS",
+      "locator": "August 2026, build and joint guidance"
+    },
+    {
+      "id": "WS-NFFS-TRIM",
+      "title": "Airplane flying, a simple approach",
+      "url": "https://www.freeflight.org/wp-content/uploads/2026/09/Airplane-Flying-A-Simple-Approach.pdf",
+      "author": "Dave Drummer and NFFS",
+      "locator": "August 2026, incidence, trim and low-power launches"
+    },
+    {
+      "id": "WS-NFFS-ADVANCED",
+      "title": "Next level Wright Stuff flying",
+      "url": "https://www.freeflight.org/wp-content/uploads/2023/09/FlyMyAirplane8-25-23-1.pdf",
+      "author": "National Free Flight Society",
+      "locator": "Torque, backoff, motor and flight comparisons"
+    },
+    {
+      "id": "WS-NFFS-LOG",
+      "title": "Basic flight data log",
+      "url": "https://www.freeflight.org/wp-content/uploads/2026/09/Basic-Flight-Data-Log-Template-Explained.pdf",
+      "author": "National Free Flight Society",
+      "locator": "Log parameters and repeatable measurement"
+    },
+    {
+      "id": "WS-NFFS-FORCES",
+      "title": "Aircraft forces, moments and stability",
+      "url": "https://www.freeflight.org/wp-content/uploads/2021/09/Aircraft-Forces.pdf",
+      "author": "National Free Flight Society",
+      "locator": "Pitch stability, lift and turning"
+    },
+    {
+      "id": "WS-FLIGHT-VIDEO",
+      "title": "Flight of the historical Super Simple airplane",
+      "url": "https://www.youtube.com/watch?v=bXUgm4LQn1s",
+      "author": "Brian Turnbull",
+      "locator": "0:01, 0:06, 0:18 and 1:48–1:54, airborne phases"
+    },
+    {
+      "id": "WS-BUILD-VIDEO",
+      "title": "Super Simple airplane construction clinic",
+      "url": "https://www.youtube.com/watch?v=Mbxba3g1hMU",
+      "author": "Brian Turnbull",
+      "locator": "3:20, 16:40 and current description dimensions"
+    }
+  ]
+}

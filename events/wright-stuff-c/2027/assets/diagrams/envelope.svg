@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 269" width="720" height="269" role="img"><title>Assembled plane within the inside path of a lidless measurement box</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="25" y="26" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Lidless measurement box</text>
+<rect x="21" y="43" width="464" height="170" rx="2" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<rect x="31" y="51" width="444" height="154" rx="1" fill="white" stroke="#176c6c" stroke-width="1.8"/>
+<rect x="65" y="53" width="15" height="145" rx="3" fill="#e8f3ef" stroke="#176c6c" stroke-width="1.8"/>
+<line x1="76" y1="128" x2="449" y2="128" stroke="#173341" stroke-width="2"/>
+<rect x="144" y="61" width="95" height="135" rx="0" fill="#b4d3cc" stroke="#176c6c" stroke-width="1.8"/>
+<line x1="190" y1="64" x2="190" y2="193" stroke="#176c6c" stroke-width="2"/>
+<rect x="362" y="86" width="66" height="84" rx="1" fill="#e8f3ef" stroke="#176c6c" stroke-width="1.8"/>
+<line x1="386" y1="88" x2="386" y2="167" stroke="#176c6c" stroke-width="2"/>
+<circle cx="141" cy="128" r="5" fill="#173341" stroke="none" stroke-width="2"/>
+<text x="250" y="74" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Wing projection</text>
+<text x="250" y="96" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">286 mm</text>
+<text x="95" y="188" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#173341" text-anchor="start" font-weight="normal">Prop</text>
+<line x1="21" y1="235" x2="485" y2="235" stroke="#173341" stroke-width="2"/>
+<line x1="21" y1="229" x2="21" y2="241" stroke="#173341" stroke-width="2"/>
+<line x1="485" y1="229" x2="485" y2="241" stroke="#173341" stroke-width="2"/>
+<text x="253.0" y="257" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">466 mm exterior length</text>
+<text x="508" y="67" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">316 mm exterior width</text>
+<text x="508" y="102" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">235 mm exterior height</text>
+<text x="508" y="152" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">5 mm panels</text>
+<text x="508" y="185" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Check the narrowest</text>
+<text x="508" y="206" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">opening and lift path.</text>
+</svg>

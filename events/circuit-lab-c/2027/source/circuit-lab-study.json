@@ -1,0 +1,663 @@
+{
+  "lesson_imports": {
+    "shared_circuits": "events/circuit-lab-b/2027/source/circuit-lab-study.json"
+  },
+  "lessons": [
+    {
+      "id": "clc-history",
+      "chapter": "Fields and evidence",
+      "title": "Who changed what we could measure?",
+      "deck": "A named scientist belongs with a particular result, instrument, or model.",
+      "panels": [
+        [
+          "Experiments and models",
+          "A torsion balance lets you infer a force from a twist. A battery sustains a voltage difference while a circuit provides a closed path. A device, a measurement and a law can appear in the same question, so identify which contribution the question asks about."
+        ],
+        [
+          "Worked example · current versus voltage",
+          "For an ohmic resistor at fixed temperature, a graph with I vertical and V horizontal has slope I/V. A line through (2.0 V, 4.0 mA) has a slope of 2.0 mA/V, so its resistance is 500 Ω. That proportionality points to Ohm. Kirchhoff’s laws account for the currents and voltage changes when several such components form a network."
+        ]
+      ],
+      "question": "A spark at one loop produces a detectable spark at a physically separate loop. In a different experiment two charged bodies twist a suspended rod without touching. Which investigator goes with each observation, and what did the first observation indicate?",
+      "answer": "Hertz goes with the separate spark receiver. The response was evidence that an electromagnetic disturbance traveled between the two locations. Coulomb goes with the torsion balance and the distance dependence of electrostatic force.",
+      "sources": [
+        "R01",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Investigator",
+          "Evidence or idea"
+        ],
+        "rows": [
+          [
+            "André-Marie Ampère",
+            "Parallel currents in the same direction attract. Opposite directions repel."
+          ],
+          [
+            "Charles-Augustin de Coulomb",
+            "Torsion-balance measurements of force between charges."
+          ],
+          [
+            "Alessandro Volta",
+            "A pile of unlike metals and moist separators supplies a sustained current in a closed circuit."
+          ],
+          [
+            "Georg Simon Ohm",
+            "At fixed temperature, an ohmic component’s current is proportional to its potential difference."
+          ],
+          [
+            "Gustav Kirchhoff",
+            "Balance current at junctions and voltage change around closed loops."
+          ],
+          [
+            "Heinrich Hertz",
+            "Generate and detect electromagnetic waves with separated spark apparatus."
+          ],
+          [
+            "George Boole",
+            "Express logical relations as algebra. Shannon later applied this algebra to relay and switching circuits."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cl-fields",
+      "include": "shared_circuits",
+      "chapter": "Fields and evidence"
+    },
+    {
+      "id": "clc-oblique-field",
+      "chapter": "Fields and evidence",
+      "title": "Where does the field point off the line?",
+      "deck": "Resolve each source field at P, then apply the sign of the test charge.",
+      "panels": [
+        [
+          "Directions before magnitudes",
+          "Take east as +x and north as +y. The +5.00 nC source is 0.300 m west and 0.400 m south of P. The −4.00 nC source is 0.600 m due south. At P, the positive source contributes northeast and the negative source contributes south. The positive source is 0.500 m from P, so its directional multipliers are 0.600 and 0.800."
+        ],
+        [
+          "Worked example · add one axis at a time",
+          "With k = 8.99 × 10^9 N·m²/C², the positive source gives 180 N/C, with components (+108, +144) N/C. The negative source gives (0, −99.9) N/C, so the net is approximately (+108, +44.0) N/C. Use unrounded components to get 116 N/C, 22.2° north of east."
+        ],
+        [
+          "What a negative test charge changes",
+          "A −2.00 nC test charge feels a force of magnitude 0.233 μN, with both force components reversed. The force is 22.2° south of west. A positive test charge at the same point would accelerate along the field if the electric force were the only force."
+        ]
+      ],
+      "question": "Move the −4.00 nC source to 0.600 m due north of P, leaving the positive source where it was. Find the new field strength and direction at P.",
+      "answer": "The negative source now pulls a positive test charge north, so its field is +99.9 N/C along y. The x-component is still +108 N/C. Use approximately +244 N/C along y and the original x-value to obtain 267 N/C, 66.1° north of east. The y-components now reinforce.",
+      "sources": [
+        "R01",
+        "S-C-FIELD"
+      ],
+      "figure": {
+        "file": "source/figures/oblique-field.svg",
+        "caption": "Panel A locates the charges. Panel B translates both contributions to P and shows their signed components. The net y-component is small because the two y-contributions oppose.",
+        "alt": "The positive charge is southwest of P and the negative charge is directly south. At P the first field points northeast and the second field points down. The vector sum is shallower than the first field.",
+        "after_panel": 0,
+        "width_pt": 468,
+        "print_width_pt": 468
+      }
+    },
+    {
+      "id": "clc-breadboard",
+      "chapter": "At the bench",
+      "title": "Which holes share a node?",
+      "deck": "Transfer the wiring map to a circuit diagram before interpreting measurements.",
+      "panels": [
+        [
+          "Test one breadboard at a time",
+          "With the board disconnected, check adjacent holes in a strip, then opposite sides of the center gap and both ends of each rail. A rail can split halfway. Ask for the supervisor’s wiring diagram if it is available. Check the meter by touching its probes together before relying on continuity."
+        ],
+        [
+          "Worked example · read through the plastic",
+          "A8 through E8 form one node and A9 through E9 form a different node. A component from A8 to D8 is bypassed by the internal strip. Move its D8 end to A9. Connect a second resistor from B9 to A10 to make a series pair across rows 8 and 10, provided row 9 has no third current path."
+        ],
+        [
+          "Scope by level",
+          "At all levels, practice Kirchhoff’s laws as well as equivalent resistance, junction devices and combinational logic. Clocks and memory, bipolar transistors and ideal op-amps are added at State and National tournaments."
+        ]
+      ],
+      "question": "A source connects to rows 8 and 10, and a third resistor is added from C9 to row 10. How does that change the diagram and the current through the two original resistors?",
+      "answer": "C9 shares the hidden row-9 conductor with A9 and B9. The third resistor is in parallel with the original resistor between rows 9 and 10. Current through the upper resistor splits at node 9, so it is the sum of the two lower currents.",
+      "sources": [
+        "R01",
+        "P01",
+        "S01"
+      ],
+      "figure": {
+        "file": "../../circuit-lab-b/2027/source/figures/breadboard-divider.svg",
+        "caption": "Row 9 connects R1 and R2 inside the left bank. The schematic shows the resulting three nodes.",
+        "alt": "Resistor R1 connects A8 to A9, and R2 connects B9 to A10. A9 and B9 share a strip. Rows 8, 9 and 10 become nodes P, M and N.",
+        "after_panel": 1,
+        "width_pt": 465,
+        "print_width_pt": 465
+      }
+    },
+    {
+      "id": "cl-meter",
+      "include": "shared_circuits"
+    },
+    {
+      "id": "cl-meter-loading",
+      "include": "shared_circuits"
+    },
+    {
+      "id": "cl-load",
+      "include": "shared_circuits",
+      "chapter": "DC networks and faults"
+    },
+    {
+      "id": "cl-divider",
+      "include": "shared_circuits",
+      "chapter": "DC networks and faults"
+    },
+    {
+      "id": "cl-bridge",
+      "include": "shared_circuits",
+      "chapter": "DC networks and faults"
+    },
+    {
+      "id": "clc-mesh",
+      "chapter": "DC networks and faults",
+      "title": "When do clockwise currents run counterclockwise?",
+      "deck": "A shared resistor carries an algebraic difference of two mesh currents.",
+      "panels": [
+        [
+          "Assign both loops clockwise",
+          "The left loop rises through an 8.00 V source and crosses a 2.00 kΩ resistor. The right loop descends through a 4.00 V source (positive terminal at the top) and crosses a 2.00 kΩ resistor. The middle 2.00 kΩ resistor connects the loops; the left mesh current points down its branch and the right mesh current points up it."
+        ],
+        [
+          "Worked example · write two loop balances",
+          "Let L and R be the clockwise mesh currents in mA. Left loop: 8 − 2L − 2(L − R) = 0. Right loop: −4 − 2R − 2(R − L) = 0. Dividing through by 2 and rearranging gives 2L − R = 4 and −L + 2R = −2. Elimination gives L = 2.00 mA and R = 0. The shared resistor therefore carries 2.00 mA down."
+        ],
+        [
+          "Check using one node and a second method",
+          "The shared resistor gives +4.00 V at the upper junction relative to the bottom rail. The right branch resistor has +4.00 V at both ends, so no current flows there. The left resistor takes (8.00 V − 4.00 V)/2.00 kΩ = 2.00 mA into the junction, which matches the downward current."
+        ]
+      ],
+      "question": "Change the right source to 7.00 V with the same polarity. What are both mesh currents and the downward current through the shared branch? Interpret the sign of each.",
+      "answer": "The equations are 2L − R = 4 and −L + 2R = −3.5. They give L = +1.50 mA (clockwise), R = −1.00 mA (counterclockwise), and L − R = +2.50 mA down the center. The center node sits at 5.00 V. Each source feeds the junction: (8 − 5)/2 = 1.50 mA and (7 − 5)/2 = 1.00 mA.",
+      "sources": [
+        "R01",
+        "S10"
+      ],
+      "figure": {
+        "file": "source/figures/shared-mesh.svg",
+        "caption": "Dashed arrows specify the assumed clockwise mesh directions. They run in opposite directions through the shared 2.00 kΩ resistor.",
+        "alt": "Three vertical branches share the bottom reference. The left and right positive source terminals connect through 2 kiloohm resistors to a top junction. A 2 kiloohm resistor connects that junction to the bottom reference.",
+        "after_panel": 0,
+        "width_pt": 468,
+        "print_width_pt": 468
+      }
+    },
+    {
+      "id": "clc-three-nodes",
+      "chapter": "DC networks and faults",
+      "title": "Can symmetry simplify a three-node system?",
+      "deck": "Reduce three coupled equations with a physical observation, then verify the result at every node.",
+      "panels": [
+        [
+          "A reflected resistor ladder",
+          "All five resistors are 1.00 kΩ. Connect +12.0 V to A, A to B, B to C, C to +12.0 V and B to ground, using one resistor for each connection. Label A, B and C by their voltages relative to ground."
+        ],
+        [
+          "Worked example · eliminate in a useful order",
+          "In mA, current accounting at A gives 12 − A = A − B, and at C it gives 12 − C = C − B. Thus 2A = 12 + B and 2C = 12 + B, so A = C. At B, (A − B) + (C − B) = B. With A = C this is 2A = 3B. Combining gives B = 6.00 V and A = C = 9.00 V."
+        ],
+        [
+          "Check the accounting",
+          "Each 12.0 V branch provides 3.00 mA. Both currents enter B, then all 6.00 mA leave through its 1.00 kΩ resistor to ground. Writing the end-node equations first exposed the symmetry; it also gives a route when the symmetry breaks."
+        ]
+      ],
+      "question": "Replace the source connected to C with +6.00 V relative to the same ground. Find A, B and C. How can you check that each source is still delivering current?",
+      "answer": "The side equations become 2A = 12 + B and 2C = 6 + B. At B, A + C = 3B. Substituting the side equations gives B = 4.50 V, A = 8.25 V, C = 5.25 V. Both source terminals are above their adjacent node, giving 3.75 mA from the 12 V source and 0.75 mA from the 6 V source, which add to the 4.50 mA through the grounded resistor.",
+      "sources": [
+        "R01",
+        "S10"
+      ]
+    },
+    {
+      "id": "cl-fault",
+      "include": "shared_circuits",
+      "chapter": "DC networks and faults"
+    },
+    {
+      "id": "cl-loaded-divider-diagnosis",
+      "include": "shared_circuits",
+      "chapter": "DC networks and faults"
+    },
+    {
+      "id": "cl-current",
+      "include": "shared_circuits",
+      "chapter": "Power and junctions"
+    },
+    {
+      "id": "cl-charger",
+      "include": "shared_circuits",
+      "chapter": "Power and junctions"
+    },
+    {
+      "id": "cl-junction",
+      "include": "shared_circuits",
+      "chapter": "Power and junctions"
+    },
+    {
+      "id": "cl-led",
+      "include": "shared_circuits",
+      "chapter": "Power and junctions"
+    },
+    {
+      "id": "cl-led-operating-point",
+      "include": "shared_circuits",
+      "chapter": "Power and junctions"
+    },
+    {
+      "id": "cl-travelers",
+      "include": "shared_circuits",
+      "chapter": "Combinational logic"
+    },
+    {
+      "id": "cl-logic",
+      "include": "shared_circuits",
+      "chapter": "Combinational logic"
+    },
+    {
+      "id": "cl-nand",
+      "include": "shared_circuits",
+      "chapter": "Combinational logic"
+    },
+    {
+      "id": "cl-full-adder",
+      "include": "shared_circuits",
+      "chapter": "Combinational logic"
+    },
+    {
+      "id": "clc-binary-column",
+      "chapter": "Combinational logic",
+      "title": "Where does a carry go when several bits are high?",
+      "deck": "Connect the weight of a binary place to the two outputs of a full adder.",
+      "panels": [
+        [
+          "Column sum as two output wires",
+          "A column adds A, B and the incoming carry. With zero or two ones, the sum bit is 0. With one or three ones, it is 1. The carry-out is 1 when at least two inputs are 1. In decimal weights, the result of adding three bits in one column is sum + 2 × carry-out."
+        ],
+        [
+          "Worked example · add 1011 and 0111",
+          "From right to left, the column totals including carries are 2, 3, 2 and 2. Write sum bits 0, 1, 0, 0 in that order and carry 1 from each column. Keep the final carry as a new high-order bit. The answer is 10010: 11 + 7 = 18."
+        ],
+        [
+          "When the carry should stop",
+          "A column with both data bits 0 passes the incoming 1 to the sum output and clears the outgoing carry. A column with exactly one data bit 1 and incoming carry 1 writes sum 0 and passes the carry onward. These two cases distinguish a correct adder from a circuit that simply copies the incoming carry."
+        ]
+      ],
+      "question": "Add 01101 and 01011. Then explain why a correct result can have no new highest-order bit even when several lower columns produce a carry.",
+      "answer": "The result is 11000 (13 + 11 = 24). From right to left the totals are 2, 2, 2, 3 and 1. Only the last column clears the carry. Both of its data bits are 0, so the incoming 1 becomes the highest existing sum bit.",
+      "sources": [
+        "R01",
+        "S03"
+      ]
+    },
+    {
+      "id": "cl-mixed-bench",
+      "include": "shared_circuits",
+      "chapter": "Timed bench practice"
+    },
+    {
+      "id": "clc-design-divider",
+      "chapter": "Timed bench practice",
+      "title": "Which divider meets both voltage specifications?",
+      "deck": "Set the unloaded ratio first. Then size both resistors so the attached load cannot pull the output too far down.",
+      "panels": [
+        [
+          "Two limits, one adjustable value",
+          "An ideal 6.00 V source must give 3.00 V unloaded and at least 2.80 V with a 2.20 kΩ load. The unloaded ratio sets the upper and lower resistors equal to a common value R. Connecting the load adds a second path from the output to ground. Replace the lower leg with the parallel combination of R and the load."
+        ],
+        [
+          "Worked example · solve the design inequality",
+          "Substitute the parallel combination into the divider expression and simplify. In the result below the subscript L denotes the load. Solving for at least 2.80 V from 6.00 V gives R no greater than 314 Ω before rounding."
+        ],
+        [
+          "Select physical parts and measure under load",
+          "A pair of 330 Ω resistors gives roughly 2.79 V loaded, while 270 Ω gives 2.83 V under the same assumptions. In the 270 Ω case the upper resistor carries 11.8 mA and dissipates about 37 mW. On a disconnected board install the two resistors, then use a supervisor-approved low-voltage source. Record the terminal voltage and midpoint before and after attaching the load. Keep meter leads in voltage mode. If the result is close to the limit, check the exact resistor values and source sag before changing the topology."
+        ]
+      ],
+      "question": "A 1.00 kΩ load replaces the 2.20 kΩ load. Select between 120 Ω and 150 Ω matched pairs to retain both voltage targets with nominal values. Estimate the upper resistor’s dissipation when loaded.",
+      "answer": "The new limit is about 143 Ω. With 120 Ω parts the loaded voltage is 6.00 × 1000/2120 = 2.83 V. Upper current is about 26.4 mA, so its power is 0.0837 W. The 150 Ω pair gives about 2.79 V. A ⅛ W part exceeds the nominal upper-resistor dissipation with the 120 Ω pair. Check tolerance and supply variation for any real design close to a limit.",
+      "sources": [
+        "R01",
+        "S01",
+        "S02",
+        "S07",
+        "P-C-GULL"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "V_\\mathrm{loaded}=V_\\mathrm{in}\\frac{R_L}{R+2R_L}",
+          "mathml": "<msub><mi>V</mi><mtext>loaded</mtext></msub><mo>=</mo><msub><mi>V</mi><mtext>in</mtext></msub><mfrac><msub><mi>R</mi><mi>L</mi></msub><mrow><mi>R</mi><mo>+</mo><mn>2</mn><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac>"
+        }
+      ]
+    },
+    {
+      "id": "clc-waveform-thresholds",
+      "chapter": "State/National · Timing and memory",
+      "title": "When has a signal actually changed?",
+      "deck": "Read thresholds for the input and the output from their own traces.",
+      "panels": [
+        [
+          "Period, duty cycle and edge",
+          "The period is the interval between successive equivalent clock edges. Frequency is its reciprocal. For a 40 ns period with 16 ns high, the frequency is 25 MHz and the duty cycle is 40%. On a timing diagram, a rising edge crosses a threshold upward. A sequence may use rising edges only, falling edges only, or a stated combination."
+        ],
+        [
+          "Worked example · delay versus transition time",
+          "The input crosses 50% of its swing at 12 ns. The rising output crosses 10%, 50% and 90% at 16, 19 and 24 ns. The low-to-high propagation delay is 19 − 12 = 7 ns. The 10–90% rise time is 24 − 16 = 8 ns. A falling trace can have different intervals."
+        ],
+        [
+          "From a real data sheet",
+          "For a TI SN74HC74 with a 4.5 V supply, the clock-to-Q propagation delay is 20 ns typical at 25 °C and 44 ns maximum across −40 to +85 °C under the specified test conditions. Use the maximum in a timing budget that must cover that temperature range. The listed output transition time is a separate parameter."
+        ]
+      ],
+      "question": "A falling input crosses 50% at 28 ns. The output crosses 90%, 50% and 10% at 33, 36 and 42 ns. Find the high-to-low propagation delay and the 90–10% fall time.",
+      "answer": "The delay is 36 − 28 = 8 ns between 50% crossings. The output fall time is 42 − 33 = 9 ns over the output’s stated thresholds. The time to first visible motion of the output answers neither definition.",
+      "sources": [
+        "R01",
+        "S-C-74HC74"
+      ],
+      "figure": {
+        "file": "source/figures/timing-thresholds.svg",
+        "caption": "The dashed guide for the input crosses at 12 ns. The output’s dashed guides mark 16, 19 and 24 ns. Horizontal brackets compare the 50% crossings and the output’s 10–90% interval.",
+        "alt": "Input and output rise at different times on a common time axis. A 7 ns arrow spans the two 50 percent crossings, and an 8 ns arrow spans the two outer output crossings.",
+        "after_panel": 0,
+        "width_pt": 468,
+        "print_width_pt": 468
+      }
+    },
+    {
+      "id": "clc-path-glitch",
+      "chapter": "State/National · Timing and memory",
+      "title": "How can an always-high expression dip low?",
+      "deck": "At a reconverging gate, the truth table describes steady values. A timing diagram tracks the actual arrivals.",
+      "panels": [
+        [
+          "A direct copy and its complement",
+          "Feed A through a buffer with 2 ns of delay to one OR input and through an inverter with 7 ns of delay to the other. The OR output has a 1 ns delay. In the exercise, each gate simply shifts every transition by the stated time. Real gates can suppress pulses narrower than a device-dependent duration."
+        ],
+        [
+          "Worked example · follow a falling edge",
+          "A starts high and falls at 10 ns. The buffered copy goes low at 12 ns. The inverted copy stays low until it rises at 17 ns. From 12 to 17 ns both OR inputs are low. After the OR delay, the output is low from 13 to 18 ns, a 5 ns static-1 hazard."
+        ],
+        [
+          "When a race affects stored state",
+          "If different signals control the same storage element, its final state can depend on which arrives first. For an active-high NOR SR latch, S sets Q and R resets Q. S = R = 1 forces both outputs low. If both inputs are released together, which one releases first can determine the stored state. An edge-triggered D flip-flop instead has a specified stable window for its data input."
+        ],
+        [
+          "Which edge can cause the race?",
+          "For an isolated rising A with the same delays, the direct input goes high before the inverted input goes low. There is a period with both inputs high, so this OR gate stays high. A downstream sampler can capture the falling-edge glitch if it samples while the output is low and its timing requirements are met."
+        ]
+      ],
+      "question": "Keep the OR delay at 1 ns and make the direct path 9 ns while the inverted path stays 7 ns. Which input edge creates a glitch now? Give the output low interval for a transition at 10 ns.",
+      "answer": "The rising edge now creates the glitch. The inverted path falls at 17 ns, while the direct input stays low until 19 ns. After the OR delay, the output is low from 18 to 20 ns. For a falling edge, the inverted input goes high before the direct path falls, so the two are never both low.",
+      "sources": [
+        "R01",
+        "S-C-HAZARDS"
+      ],
+      "model": {
+        "path": "interactives/timing.html",
+        "label": "Try the timing lab with two unequal paths and a movable sampling edge."
+      }
+    },
+    {
+      "id": "clc-edge-sampling",
+      "chapter": "State/National · Timing and memory",
+      "title": "Which version of D reaches Q?",
+      "deck": "Budget a stable window around the active edge, then account for clock-to-Q delay.",
+      "panels": [
+        [
+          "State before the first edge",
+          "An enabled latch can follow its input through a whole interval. An edge-triggered flip-flop samples only at its active edge. Initialize Q in the problem statement or with an indicated asynchronous clear. A bar or bubble marks an active-low pin. On the HC74, keep preset inactive while clearing and follow the data sheet for releasing the asynchronous input."
+        ],
+        [
+          "Worked example · a violated interval",
+          "Assume a rising-edge D flip-flop with setup 3 ns, hold 2 ns and clock-to-Q delay 2 ns. Q starts at 0. D rises at 10 ns and falls at 29 ns. Rising clock edges arrive at 15, 30 and 45 ns. D meets the first window (12–17 ns), so Q rises at 17 ns. The fall at 29 ns lands inside the second window (27–32 ns), so no definite result follows for that sample. D meets the third window (42–47 ns) at 0, so Q has the captured 0 by 47 ns in this model."
+        ],
+        [
+          "Flip-flops as state machines",
+          "A T flip-flop holds for T = 0 and toggles for T = 1. A JK flip-flop holds at 00, resets at 01, sets at 10 and toggles at 11. Tie the D input of a D flip-flop to its complementary output and it samples the opposite of its previous state. If the feedback meets timing, two input periods give one Q period."
+        ]
+      ],
+      "question": "Q is initialized to 0 and D is connected to the complementary output. The clock has positive edges at 10, 30, 50 and 70 ns. Clock-to-Q delay is 3 ns, and all feedback timing requirements are met. Give Q’s changes and frequency.",
+      "answer": "Q rises at 13 ns, falls at 33 ns, rises at 53 ns and falls at 73 ns. Q takes 40 ns for a complete cycle, so it is 25 MHz while the clock is 50 MHz.",
+      "sources": [
+        "R01",
+        "S-C-74HC74"
+      ]
+    },
+    {
+      "id": "clc-bjt-bias",
+      "chapter": "State/National · Bipolar transistors",
+      "title": "Is beta useful at this operating point?",
+      "deck": "Try forward-active operation and check the terminal voltages and the collector load.",
+      "panels": [
+        [
+          "Three currents and two junctions",
+          "The base current is usually much smaller than the collector current in forward-active operation. In magnitudes, emitter current equals base plus collector current. An NPN is forward active with its base–emitter junction forward biased and its base–collector junction reverse biased. The PNP voltage inequalities reverse. In a simple saturation estimate, both junctions conduct and the collector load limits the current."
+        ],
+        [
+          "Worked example · two base resistors",
+          "An NPN emitter is at 0 V, the collector goes to +5.00 V through 1.20 kΩ, and the base is driven from +3.30 V. Use a 0.70 V base–emitter drop and active beta 80. With a 100 kΩ base resistor, base current is 26.0 μA and the active trial gives collector current 2.08 mA. The collector is at 2.50 V, above the base’s 0.70 V, consistent with active operation."
+        ],
+        [
+          "Use the load in saturation",
+          "Use 39.0 kΩ at the base instead. The new base current is 66.7 μA and the active trial predicts 5.33 mA, enough to imply a collector voltage below ground. Taking a supplied 0.20 V saturation drop, the load carries (5.00 − 0.20)/1.20 = 4.00 mA. The actual ratio in that model is 60, different from the trial beta of 80."
+        ],
+        [
+          "Use data at its stated test point",
+          "In the onsemi 2N3904 data sheet, the 0.20 V maximum collector–emitter saturation drop at 10 mA collector current is specified with 1.0 mA of base drive at 25 °C. These values describe that test condition. A different load or base current can give a different voltage."
+        ]
+      ],
+      "question": "Return to the 100 kΩ base resistor and replace the collector resistor with 680 Ω. Find the collector voltage and base, collector and emitter currents with the same model assumptions.",
+      "answer": "Base current stays 26.0 μA and the active collector current remains 2.08 mA. The resistor drop is 1.41 V, so the collector sits at 3.59 V, still above the base. Emitter current is 2.11 mA. A lower collector resistance mostly changes collector voltage here; base drive fixes the trial collector current.",
+      "sources": [
+        "R01",
+        "S-C-3904"
+      ],
+      "figure": {
+        "file": "source/figures/bjt-bias.svg",
+        "caption": "Both circuits use separate base and collector paths. The NPN has its emitter on the low side. The PNP has its emitter on the high side.",
+        "alt": "The NPN emitter is on ground with a collector resistor up to 5 volts. The PNP emitter is at 5 volts with a collector resistor down to ground. An independent source and resistor set each base current.",
+        "after_panel": 0,
+        "width_pt": 468,
+        "print_width_pt": 468
+      }
+    },
+    {
+      "id": "clc-pnp-high-side",
+      "chapter": "State/National · Bipolar transistors",
+      "title": "What does active-low drive do to a PNP?",
+      "deck": "The emitter is at the positive rail. Pulling the base down establishes forward bias.",
+      "panels": [
+        [
+          "Read the circuit from the emitter",
+          "The emitter is at +5.00 V; the collector goes to ground through 1.00 kΩ. The base connects through 22.0 kΩ to a driver at either +5.00 V or 0 V. When the driver is high, base and emitter are both near +5 V, so the simple model puts the transistor in cutoff. When the driver goes low, conventional base current leaves the base toward the driver."
+        ],
+        [
+          "Worked example · the low drive",
+          "Use a 0.72 V emitter–base drop, active gain 80 and a 0.20 V emitter–collector saturation drop. The conducting base is at 4.28 V. The base current magnitude is 4.28 V/22.0 kΩ = 0.195 mA. Multiplying by 80 gives a trial collector current about 15.6 mA, beyond the load’s capacity. In the saturation model the collector is at 4.80 V and the load draws 4.80 mA."
+        ],
+        [
+          "Compare which node moves",
+          "For this high-side switch an asserted input is low, while the collector output rises. With the driver high the load resistor pulls the collector toward ground. onsemi’s 2N3906 characteristics also separate DC gain conditions from saturation conditions; use current magnitudes consistently."
+        ]
+      ],
+      "question": "Use 220 kΩ at the base instead and set the driver low. Find the collector voltage and explain whether the collector–base junction supports the active assumption.",
+      "answer": "The base current is 4.28 V/220 kΩ = 19.5 μA. The active trial gives collector current about 1.56 mA and therefore collector voltage 1.56 V. It lies below the PNP base at 4.28 V, consistent with the collector–base junction being reverse biased.",
+      "sources": [
+        "R01",
+        "S-C-3906"
+      ]
+    },
+    {
+      "id": "clc-transistor-logic",
+      "chapter": "State/National · Bipolar transistors",
+      "title": "Which input combination gives a ground path?",
+      "deck": "Treat each transistor as a controlled switch, then check the load on the output node.",
+      "panels": [
+        [
+          "Pull-up plus a switched path",
+          "With a resistor from +5.00 V to output Y, an ideal conducting pull-down switch forces Y to ground. With that path open and no load, Y rises to +5.00 V because the pull-up has no voltage drop. Let a high input close its switch. Two switches in series require A AND B to be high before Y goes low, giving NAND. Parallel switches give NOR because either one can pull low."
+        ],
+        [
+          "Worked example · load changes HIGH",
+          "Use a 10.0 kΩ pull-up and a load of 15.0 kΩ from Y to ground. With all pull-down paths open, the load and pull-up form a divider. Y = (5.00 V)(15.0/25.0) = 3.00 V. A receiving device that requires at least 3.50 V for HIGH cannot rely on this result, even when the Boolean topology is correct."
+        ],
+        [
+          "Device assumptions",
+          "The 2027 clarification emphasizes switch behavior for gate questions. The transistor electrical characteristics covered are those of PNP and NPN BJTs. A real series BJT network also needs suitable base drive relative to each emitter. The ideal switch exercise specifies the path behavior; it does not supply a device-level guarantee."
+        ]
+      ],
+      "question": "A hidden circuit is one of the two networks and an unloaded Y is high for 00 and low for 11. Pick a third input row and predict the result for each circuit. Then find the minimum load resistance that keeps the open-switch output at or above 3.50 V with the 10.0 kΩ pull-up.",
+      "answer": "Choose 01 or 10. NAND stays high because the series path is open; NOR is low because one parallel path conducts. For the load, 5.00 times its share of the divider must be at least 3.50, so 1.50 times the load resistance must be at least 35.0 kΩ. The threshold is 23.3 kΩ before rounding (23⅓ kΩ) in this idealized model.",
+      "sources": [
+        "R01",
+        "R02",
+        "S01"
+      ],
+      "figure": {
+        "file": "source/figures/switch-logic.svg",
+        "caption": "Each normally open switch closes when its own input is high. The left circuit needs both switches to connect Y to ground. In the right circuit either switch can do it.",
+        "alt": "Two panels show a 5 volt pull-up at output Y. The NAND panel places switches A and B in series below Y. The NOR panel places switches A and B in two parallel paths below Y.",
+        "after_panel": 0,
+        "width_pt": 468,
+        "print_width_pt": 468
+      }
+    },
+    {
+      "id": "clc-opamp-feedback",
+      "chapter": "State/National · Operational amplifiers",
+      "title": "When can the two op-amp inputs share a voltage?",
+      "deck": "A feedback path can restore linear operation only while the output can supply the required voltage.",
+      "panels": [
+        [
+          "Check the feedback sign",
+          "In an ideal op-amp, no current flows into either input. A small output rise fed back to the inverting input reduces the differential input, so it opposes the rise. Inside the output limits, the ideal high-gain model makes both input voltages equal. The terminals remain distinct nodes. With no feedback, a positive differential drives the output toward the high rail and a negative one toward the low rail."
+        ],
+        [
+          "Worked example · buffered and amplified readings",
+          "Connect an ideal follower to a divider made from two 10.0 kΩ resistors across 5.00 V. The follower input draws no current and sits at 2.50 V. If the output instead returns through 10.0 kΩ to the inverting node and that node connects through 10.0 kΩ to ground, the noninverting gain is 2.0. The 2.50 V source then requires +5.00 V at the output. On a 0–6.00 V ideal supply the result is in bounds."
+        ],
+        [
+          "Decide from the job",
+          "A comparator tests which voltage is larger. A follower preserves voltage while driving a load from the op-amp output. A linear amplifier changes the voltage by a chosen gain. In real hardware, input range and available output swing depend on the part and on the load; use the stated ideal rail model for these problems."
+        ]
+      ],
+      "question": "With a 0–6.00 V ideal supply, apply +1.80 V to the noninverting input. Connect a 20.0 kΩ feedback resistor and a 10.0 kΩ resistor from the inverting node to ground. Find the output. What if the source rises to 2.20 V?",
+      "answer": "At 1.80 V the inverting node needs one third of the output, so the output is 5.40 V. At 2.20 V, the same calculation demands 6.60 V, which the supply cannot provide. With ideal clipping, output stays at 6.00 V and the inverting input is 2.00 V. The input difference persists in saturation.",
+      "sources": [
+        "R01",
+        "S-C-AMP-COOKBOOK"
+      ]
+    },
+    {
+      "id": "clc-opamp-shift",
+      "chapter": "State/National · Operational amplifiers",
+      "title": "How can an inverting amplifier stay above ground?",
+      "deck": "Choose a reference voltage before choosing the input and feedback resistor ratio.",
+      "panels": [
+        [
+          "The current balance at the inverting input",
+          "Use an ideal 0–5.00 V device, a 2.50 V reference on the noninverting input, a 10.0 kΩ input resistor and a 20.0 kΩ feedback resistor. In its linear range the inverting node is also at 2.50 V. The current arriving through the input resistor has to leave through the feedback resistor because the input draws no current."
+        ],
+        [
+          "Worked example · follow the sign of the current",
+          "At 2.00 V input, the stated current from input toward the node is −0.0500 mA, so feedback current from node toward output is also −0.0500 mA. With a 20.0 kΩ feedback resistor, the output has to be 1.00 V above the reference, giving 3.50 V. Written for any input in range, the output is 2.50 V minus twice the input’s difference from 2.50 V."
+        ],
+        [
+          "Once it clips, calculate the node again",
+          "For a 4.00 V input the linear prediction is −0.50 V, so pin the output at 0 V in the ideal model. The inverting node is then a divider between 4.00 V through 10.0 kΩ and 0 V through 20.0 kΩ, giving 2.67 V. This is above the 2.50 V reference, consistent with the op-amp driving low."
+        ],
+        [
+          "Several inputs, one summing node",
+          "Each additional source contributes its own current through its input resistor. At a grounded reference in linear operation, an input of 1.00 V through 10.0 kΩ and a second input of −0.50 V through 20.0 kΩ give a total 0.0750 mA. With 20.0 kΩ feedback, the output is −1.50 V if allowed by the rails."
+        ]
+      ],
+      "question": "Find the interval of input voltages that keeps the original 2.50 V-reference circuit between its rails. If it is set to 1.00 V, what output does the rail model predict?",
+      "answer": "The linear output is 7.50 V minus twice the input. It reaches 5.00 V at 1.25 V input and 0 V at 3.75 V input. The strictly linear interval is between those input voltages. At 1.00 V the unconstrained prediction is 5.50 V, so the ideal output clips high at 5.00 V.",
+      "sources": [
+        "R01",
+        "S-C-AMP-OFFSET"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "\\frac{V_\\mathrm{in}-V_\\mathrm{ref}}{R_\\mathrm{in}}=\\frac{V_\\mathrm{ref}-V_\\mathrm{out}}{R_f}",
+          "mathml": "<mfrac><mrow><msub><mi>V</mi><mtext>in</mtext></msub><mo>−</mo><msub><mi>V</mi><mtext>ref</mtext></msub></mrow><msub><mi>R</mi><mtext>in</mtext></msub></mfrac><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mtext>ref</mtext></msub><mo>−</mo><msub><mi>V</mi><mtext>out</mtext></msub></mrow><msub><mi>R</mi><mi>f</mi></msub></mfrac>"
+        }
+      ],
+      "figure": {
+        "file": "source/figures/offset-opamp.svg",
+        "caption": "The open circles are external terminals. The solid dot marks the inverting summing junction. The dashed vertical connections specify the supply voltages.",
+        "alt": "Inverting amplifier with 10 kiloohms from the source to the minus node, 20 kiloohms from the output back to that node, and a 2.50 volt reference to the plus input. Rails are 0 and 5 volts.",
+        "after_panel": 0,
+        "width_pt": 468,
+        "print_width_pt": 468
+      }
+    },
+    {
+      "id": "clc-mixed-transfer",
+      "chapter": "Timed written practice",
+      "title": "Four decisions in a 12-minute paper round",
+      "deck": "Try the all-level set first. The extension uses State/National material.",
+      "panels": [
+        [
+          "Time and scoring",
+          "Use 8 minutes for questions 1–3 (10 points) at all levels. At State/National, allow 4 more minutes for question 4 (5 points)."
+        ],
+        [
+          "Questions",
+          [
+            "A +3.0 nC source is 0.30 m west of P and a +3.0 nC source is 0.30 m north of P. Give field strength and direction, plus the force direction for a negative test charge (3 points).",
+            "A 6.00 V source feeds node X through 1.00 kΩ, with 3.00 kΩ from X to ground and 2.00 kΩ from X to a separate 2.00 V source. Find X and identify the direction of current in the 2.00 kΩ link (4 points).",
+            "A selector chooses A at S = 0 and B at S = 1. State two tests that catch an output stuck on B when A and B always differ (3 points).",
+            "A D flip-flop needs 3 ns of setup and 2 ns of hold. Its clock rises at 30 and 50 ns. A comparator sends D high at 28 ns, then low at 40 ns. D stays low, and clock-to-Q delay is 2 ns. Does the first edge give a guaranteed value? What value is guaranteed by 52 ns? Show both timing windows. If a comparator has 2.5 V on its noninverting input and 3.0 V on its inverting input, give its output state (5 points)."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "The fields from west and north point east and south, each about 300 N/C. The combined magnitude is about 4.2 × 10² N/C at 45° south of east. The negative charge feels force northwest. Award one point each for combined magnitude, field direction and force direction.",
+            "In mA, (6 − X)/1 = X/3 + (X − 2)/2. Multiplying by 6 gives 36 − 6X = 2X + 3X − 6, so X = 42/11 = 3.82 V. Since X exceeds 2.00 V, the link carries about 0.91 mA from X toward the 2.00 V source. Award two for the signed equation, one for X and one for link direction.",
+            "Use A = 1 and B = 0. With S = 0 expect 1 and with S = 1 expect 0. An output stuck on B gives 0 both times. The other opposite-bit pair also works. Award one for choosing opposite bits and one for each predicted result.",
+            "The first window is 27–32 ns, and the change at 28 ns violates setup, so the first sample is undetermined. The second window is 47–52 ns and D has held low since 40 ns. Thus Q is low by 52 ns in this model. The inverting input at 3.0 V exceeds the positive input, so the comparator drives low. Award a point for each window, each Q conclusion and the comparator output."
+          ]
+        ]
+      ],
+      "question": "Record a numeric result or a specific observation for each item. Which wrong result would you diagnose first by checking a sign, and which by checking a time window?",
+      "answer": "For the field and the loaded node, check the signs of the components or branch currents. For the flip-flop, test the stated stable interval at each edge.",
+      "figure": {
+        "file": "source/figures/transfer-practice.svg",
+        "caption": "Mark the field contributions at P and the assumed current direction in the link from X to the 2.00 V source.",
+        "alt": "Question 1 places equal positive charges west and north of P. Question 2 shows the 6.00 V and 2.00 V sources joined to node X through 1.00 and 2.00 kiloohms, and 3.00 kiloohms from X to the reference.",
+        "after_panel": 0,
+        "width_pt": 468,
+        "print_width_pt": 468
+      },
+      "sources": [
+        "R01",
+        "S10",
+        "S-C-FIELD",
+        "S-C-74HC74",
+        "S-C-AMP-COOKBOOK"
+      ]
+    }
+  ]
+}

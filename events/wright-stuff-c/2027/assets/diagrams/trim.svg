@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 215" width="720" height="215" role="img"><title>Wing and tail incidence relative to a level motor stick</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="18" y="26" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Use one level motor-stick reference</text>
+<line x1="36" y1="124" x2="682" y2="124" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="74" y1="120" x2="674" y2="120" stroke="#173341" stroke-width="2"/>
+<line x1="103" y1="79" x2="324" y2="93" stroke="#176c6c" stroke-width="2"/>
+<line x1="436" y1="112" x2="629" y2="98" stroke="#176c6c" stroke-width="2"/>
+<line x1="124" y1="81" x2="124" y2="119" stroke="#173341" stroke-width="2"/>
+<line x1="305" y1="92" x2="305" y2="119" stroke="#173341" stroke-width="2"/>
+<line x1="453" y1="112" x2="453" y2="119" stroke="#173341" stroke-width="2"/>
+<line x1="611" y1="99" x2="611" y2="119" stroke="#173341" stroke-width="2"/>
+<circle cx="226" cy="120" r="7" fill="#f5e9d9" stroke="#a45522" stroke-width="2"/>
+<line x1="226" y1="130" x2="226" y2="163" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="192" y="58" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="normal">Wing +1.5°</text>
+<text x="526" y="73" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="normal">Tail −1.0°</text>
+<text x="226" y="183" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="normal">CG near x = 145 mm</text>
+<text x="471" y="176" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Decalage = 2.5°</text>
+<text x="42" y="101" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#173341" text-anchor="middle" font-weight="normal">Nose</text>
+</svg>

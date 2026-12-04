@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+  <title id="title">Three-pass coaster baseline and floor height targets</title>
+  <desc id="desc">The ball runs from Start to the right turn, back to the left turn, then to Finish and the catcher. A second chart shows declining floor heights at the six labeled stations.</desc>
+  <rect width="900" height="480" fill="#fff"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" fill="#18333e">
+    <text x="35" y="34" font-weight="bold" font-size="24">Plan · 760 × 270 mm base</text>
+    <rect x="80" y="56" width="760" height="270" rx="8" fill="#f2f7f6" stroke="#658488" stroke-width="2"/>
+    <path d="M80 191H840" stroke="#9cb6b6" stroke-dasharray="5 7"/>
+    <path d="M104 105H770a43 43 0 0 1 0 86H150a43 43 0 0 0 0 86H735" fill="none" stroke="#24626a" stroke-width="27" stroke-linejoin="round"/>
+    <path d="M104 105H770a43 43 0 0 1 0 86H150a43 43 0 0 0 0 86H735" fill="none" stroke="#f5faf9" stroke-width="21" stroke-linejoin="round"/>
+    <rect x="735" y="256" width="63" height="42" rx="6" fill="#e8c5a2" stroke="#82482f" stroke-width="2"/>
+    <path d="M144 105H290M709 191H568M541 277H660" fill="none" stroke="#123541" stroke-width="2.4"/>
+    <path d="M290 100l10 5-10 5ZM568 186l-10 5 10 5ZM660 272l10 5-10 5Z" fill="#123541"/>
+    <path d="M118 91v28M700 263v28" stroke="#9a392f" stroke-width="4"/>
+    <path d="M101 105H87M80 56V83" fill="none" stroke="#658488" stroke-width="2"/>
+    <text x="114" y="80" font-size="17" font-weight="bold">A · START</text>
+    <text x="750" y="80" font-size="17" font-weight="bold">B</text>
+    <text x="750" y="214" font-size="17" font-weight="bold">C</text>
+    <text x="157" y="163" font-size="17" font-weight="bold">D</text>
+    <text x="157" y="306" font-size="17" font-weight="bold">E</text>
+    <text x="660" y="306" font-size="17" font-weight="bold">F · FINISH</text>
+    <text x="747" y="282" font-size="14" font-weight="bold">Catch</text>
+    <text x="770" y="238" text-anchor="end" font-size="17">Turn radius 43 mm</text>
+    <text x="84" y="349" font-size="17">Measure x from the left end and y from the dashed base centerline.</text>
+    <text x="35" y="397" font-weight="bold" font-size="20">Floor heights (mm)</text>
+    <path d="M410 407 505 416 600 420 695 429 790 432 862 440" stroke="#24626a" stroke-width="3" fill="none"/>
+    <g fill="#fff" stroke="#24626a" stroke-width="3">
+      <circle cx="410" cy="407" r="4"/><circle cx="505" cy="416" r="4"/><circle cx="600" cy="420" r="4"/>
+      <circle cx="695" cy="429" r="4"/><circle cx="790" cy="432" r="4"/><circle cx="862" cy="440" r="4"/>
+    </g>
+    <g text-anchor="middle" font-size="17" font-weight="bold">
+      <text x="410" y="392">A 155</text><text x="505" y="400">B 131</text><text x="600" y="403">C 125</text>
+      <text x="695" y="412">D 100</text><text x="790" y="415">E 94</text><text x="859" y="423">F 71</text>
+    </g>
+    <text x="35" y="427" font-size="17">Set the height at the track surface.</text>
+    <text x="35" y="451" font-size="17">Station spacing in this chart is schematic.</text>
+  </g>
+</svg>
