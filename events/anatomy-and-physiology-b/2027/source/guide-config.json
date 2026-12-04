@@ -1,0 +1,26 @@
+{
+  "name": "Anatomy & Physiology B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "anatomy-study.json",
+      "Study guide",
+      "Interpret breathing traces, digestive tissue and immune responses."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/anatomy-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Why can similar final volumes hide different exhalations?"
+  },
+  "cover_purposes": {
+    "study": "Connect measurements and tissue structure to the job each system performs."
+  },
+  "compact_print_sources": true,
+  "image_led_covers": [
+    "study"
+  ]
+}

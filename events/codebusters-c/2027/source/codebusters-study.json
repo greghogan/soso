@@ -1,0 +1,378 @@
+{
+  "lesson_imports": {
+    "shared": "events/codebusters-b/2027/source/codebusters-study.json"
+  },
+  "lessons": [
+    {
+      "include": "shared",
+      "id": "substitution-ledger",
+      "chapter": "Substitution and keyword recovery"
+    },
+    {
+      "include": "shared",
+      "id": "patristocrat",
+      "chapter": "Substitution and keyword recovery"
+    },
+    {
+      "id": "cbc-keyed-alphabets",
+      "chapter": "Substitution and keyword recovery",
+      "title": "Read the keyword from the right row",
+      "deck": "K1 keys the plaintext row. K2 keys the ciphertext row.",
+      "panels": [
+        [
+          "Complete the substitution",
+          "Use spaces and word patterns to solve the Aristocrat. Then extend the plain–cipher ledger. Write the ordinary alphabet left to right and align its mapped letters below it. Choose the keyed side by the named variant. The side that appears ordinary can be rotated when aligned to the keyed row."
+        ],
+        [
+          "Worked example · K1",
+          "In K1 the keyed row is plaintext. The confirmed mappings produce the first row below when the ordinary ciphertext row starts at M. A left rotation of the two aligned rows leaves the pairs intact. The end of the keyed row should list all unused characters in ordinary order. The prefix WREN supplies four distinct letters.<cipher>WRENABCDFGHIJKLMOPQSTUVXYZ\nMNOPQRSTUVWXYZABCDEFGHIJKL</cipher>"
+        ],
+        [
+          "Try it · K2",
+          "Decode the next Aristocrat, then align its ciphertext letters under A–Z. The deduplicated keyword has six letters.<cipher>IPA FVDEJ ZLDPS QLUY YDIO ONJ TDA KPMLVJ DWH YJGR DO ONJ SDCB HXM.</cipher>"
+        ]
+      ],
+      "question": "In the K2 row, where should you start reading? Recover the keyword and verify the first three ciphertext letters against the first word.",
+      "answer": "The decoded text starts SIX BRAVE QUAIL. The ciphertext row across A–Z is DFGHJKMNPQRSUWXYZVIOLETABC. Rotate to VIOLET, so its tail is ABCDFGHJKMNPQRSUWXYZ, the alphabet without VIOLET. Plain S, I and X align to I, P and A. The keyword answer is VIOLET. A repeated-letter phrase preserves only first occurrences. PAPER TRAIL reduces to PAERTIL, so the row alone cannot recover its spacing or repeated letters. Check the intended phrase against the question’s constraints.",
+      "sources": [
+        "R01",
+        "S08",
+        "P-C-NORTH"
+      ],
+      "figure": {
+        "path": "source/figures/keyword-rows.svg",
+        "alt": "K1 uses a mixed plaintext row and K2 uses a mixed ciphertext row. Matched letters line up vertically.",
+        "caption": "Rows are written in the direction of encryption. Follow the same matched pair in reverse when deciphering.",
+        "after_panel": 0,
+        "print_width_pt": 448,
+        "width_pt": 448
+      }
+    },
+    {
+      "id": "cbc-k3-cycle",
+      "chapter": "Substitution and keyword recovery",
+      "title": "Reconstruct the K3 alphabet from its links",
+      "deck": "A K3 substitution uses one keyed row twice, with a rotation between the copies.",
+      "panels": [
+        [
+          "Read a decoded ledger as a cycle",
+          "When the shift is one place, a map such as F→L tells you that L immediately follows F on the keyed ring. Continue from L to I to N to T to A. A ring has no first position until you name the keyword prefix and its sorted unused tail. Missing links can force you to test more than one ordering."
+        ],
+        [
+          "Worked example · one-step links",
+          "From the FLINT example, the final ordinary run leads to W, X, Y and Z before returning to F. A continuation like A→B→C belongs in the tail. F→L→I→N→T gives a scrambled prefix, and the unused letters follow in order. Check the direction with the decoded opening WAX, which encrypts to XBY.<cipher>FLINTABCDEGHJKMOPQRSUVWXYZ\nLINTABCDEGHJKMOPQRSUVWXYZF</cipher>"
+        ],
+        [
+          "Try it · three-step links",
+          "Use the recovered pairs below. The first line is in ordinary order and the second line is its image under the cipher. Every application of the map advances three positions around the keyed ring. The deduplicated keyword has four letters.<cipher>ABCDEFGHIJKLMNOPQRSTUVWXYZ\nDEFGIJKCLNPQHRASUVWBXYZMOT</cipher>"
+        ]
+      ],
+      "question": "How many applications advance exactly one position on a 26-letter ring? Recover the keyword. What changes if the actual shift is two?",
+      "answer": "Nine applications advance 27 places, equivalent to one. Starting at M, the first nine destinations are H, C, F, J, N, R, V, Y and O, so O follows M. Repeat the method to get MOTHABCDEFGIJKLNPQRSUVWXYZ, which has the sorted unused letters at the end. The answer is MOTH. With a shift of two, repeated links stay within one of two 13-letter cycles. The cycles must be interleaved and checked against the sorted tail and any question constraints.",
+      "sources": [
+        "R01",
+        "S08",
+        "P-C-NORTH"
+      ],
+      "figure": {
+        "path": "source/figures/k3-ring.svg",
+        "alt": "Around the keyed alphabet, encryption advances three positions; nine steps wrap once and advance one position.",
+        "caption": "A one-step movement can be recovered when the shift and 26 are coprime.",
+        "after_panel": 0,
+        "print_width_pt": 448,
+        "width_pt": 448
+      }
+    },
+    {
+      "include": "shared",
+      "id": "spanish-xenocrypt",
+      "chapter": "Substitution and keyword recovery"
+    },
+    {
+      "id": "cbc-spanish-k2",
+      "chapter": "Substitution and keyword recovery",
+      "title": "Distinguish K1 and K2 in a Spanish ledger",
+      "deck": "Use the English keyword on the requested side of the 27-letter alphabet.",
+      "panels": [
+        [
+          "Use Spanish evidence on either side",
+          "An English keyword such as GARDEN can key the Spanish ciphertext row in K2. Ñ belongs in the unused tail before the row is rotated. Substitution preserves repetition, so a familiar Spanish word shape is often a better check than the frequency rank of one symbol. Regionals may use up to two Xenocrypts. State and Nationals use two or three. Read the answer prompt before spending time on a key."
+        ],
+        [
+          "Try it · K2",
+          "The Spanish sentence uses an English keyword in the ciphertext row. Start by testing the repeated two-letter word as LA.<cipher>ÑE PKQE EÑFLS ÑE ÑEOTEVE CF ÑE OEUYFXE R BSOTEVS FÑ XEOEQS CF ÑEW\nCSW WSONVEW.</cipher>"
+        ]
+      ],
+      "question": "Test NIÑA for the second word and record what maps to N and Ñ. Use the ledger to check why the first character of ÑE is unrelated to the plaintext Ñ.",
+      "answer": "ÑE gives cipher Ñ→plain L and E→A. PKQE gives P→N, K→I and Q→Ñ, and confirms E→A. The repeated ÑE is LA, CF is DE, and ÑEW becomes LAS. The sentence is LA NIÑA ALEJÓ LA LÁMPARA DE LA MAQUETA Y COMPARÓ EL TAMAÑO DE LAS DOS SOMBRAS.",
+      "sources": [
+        "R01",
+        "S02",
+        "P-C-NORTH"
+      ]
+    },
+    {
+      "include": "shared",
+      "id": "baconian",
+      "chapter": "Read symbols and sparse clues"
+    },
+    {
+      "include": "shared",
+      "id": "baconian-invert",
+      "chapter": "Read symbols and sparse clues"
+    },
+    {
+      "include": "shared",
+      "id": "fractionated-morse",
+      "chapter": "Read symbols and sparse clues"
+    },
+    {
+      "include": "shared",
+      "id": "homophonic",
+      "chapter": "Read symbols and sparse clues"
+    },
+    {
+      "id": "cbc-homophonic-two-rows",
+      "chapter": "Read symbols and sparse clues",
+      "title": "Recover two missing Homophonic rows",
+      "deck": "A crib can establish only two starting letters. Keep every unresolved pair in its word.",
+      "panels": [
+        [
+          "Count row evidence",
+          "For this cipher, separate the four bands 01–25, 26–50, 51–75 and 76–00. Subtract each band’s first token to get its offset. In the last band read 00 as 100. A plaintext letter minus the offset modulo 25 gives that band’s starting letter. Four distinct starts are required. A Regional crib may confirm only two."
+        ],
+        [
+          "Worked example · TURN",
+          "The beginning is <cipher>09 58 07 51 | 40 71 88</cipher>Pair 09 is eight after 01, so T − 8 gives L. Pair 58 is seven after 51, so U − 7 gives N. Pairs 07 and 51 confirm L and N again. The second word initially reads _H_. If it is THE, 40→T gives row 2 starting at E, and 88→E gives row 4 starting at S. Check the four starts LENS against the whole passage, including THE SMALL WHEEL."
+        ],
+        [
+          "Try it · MOVE",
+          "The first four pairs decode to MOVE. Bars indicate word boundaries.<cipher>16 69 25 60 | 44 63 76 | 07 56 88 23 | 43 82 18 47 66 03 | 26 68\n00 | 42 60 99 18 72 00 | 23 33 76 | 08 34 73 23 26 68 99 30 | 52\n79 09 68 | 80 23 | 40 97 22 43 60 22 | 44 63 76 | 44 56 86 09</cipher>"
+        ]
+      ],
+      "question": "Which starts are determined by MOVE? Test a second-word hypothesis to derive the other two starts. Check the resulting key against at least two more words.",
+      "answer": "16 and 25 are in band 1 and give W. 69 and 60 are in band 3 and give V. The second word is _H_. For THE, 44 is 18 after 26 and T is 18 after A on the merged alphabet. Pair 76 is offset zero, so it gives E directly. WAVE then reads MOVE THE CART SLOWLY AND RECORD THE DISTANCE WHEN IT PASSES THE TAPE. Verify CART and TAPE before accepting those missing starts.",
+      "sources": [
+        "R01",
+        "S04",
+        "P-CB-2027"
+      ],
+      "figure": {
+        "path": "source/figures/homophonic-bands.svg",
+        "alt": "The TURN crib fills bands 1 and 3. The word shape blank H blank suggests a test for bands 2 and 4.",
+        "caption": "Repeated evidence in one band strengthens that start. It leaves other band starts unresolved.",
+        "after_panel": 1,
+        "print_width_pt": 448,
+        "width_pt": 448
+      }
+    },
+    {
+      "id": "cbc-homophonic-unplaced",
+      "chapter": "Read symbols and sparse clues",
+      "title": "Place two supplied Homophonic key letters",
+      "deck": "State and Nationals can provide key letters without telling you their bands.",
+      "panels": [
+        [
+          "Compare hypothetical starts",
+          "The clue S and L says each belongs somewhere in the four-letter keyword. If their positions are unspecified, there are 4 × 3 ordered placements. Instead of copying 12 full messages, decode a few pairs under each proposed start, intersect with word shapes and check any new start across multiple words."
+        ],
+        [
+          "Worked example · SEND",
+          "The first two words use <cipher>01 70 21 69 | 36 73 87</cipher> If the first is SEND, 01 is S with offset zero, and 70 aligns with E. Pair 70 is 19 after 51, so walking backward 19 from E around the 25-letter alphabet gives L. The assignments S and L therefore belong to bands 1 and 3. Trying THE for the next word gives I and T for bands 2 and 4. SILT decodes the rest."
+        ],
+        [
+          "Try it · C and M unplaced",
+          "The two supplied letters are C and M. Both letters occur in the keyword. Bars are word breaks.<cipher>17 69 16 58 | 44 72 91 | 17 69 99 17 | 40 00 09 30 | 66 03 31 53\n78 30 | 58 94 03 | 61 95 11 29 | 88 09 39 61 16 | 44 72 91 | 36 53\n00 16 69 | 89 09 39 80 06 | 39 70 04 | 44 72 91 | 31 56 87 10 69</cipher>"
+        ]
+      ],
+      "question": "Try TEST for the first word. Which bands contain C and M? Derive the remaining two starts from the next word and verify a later phrase.",
+      "answer": "17→T in band 1 gives C; 69→E in band 3 gives M. The next word 44 72 91 decodes as _H_ with those known bands. For THE, 44 places A in band 2 and 91 places P in band 4. CAMP gives TEST THE TENT POLE BEFORE THE WIND BLOWS THE LOOSE CLOTH OFF THE FRAME. The later TENT POLE and LOOSE CLOTH check the new starts in context.",
+      "sources": [
+        "R01",
+        "S04",
+        "S08",
+        "P-CB-2027"
+      ]
+    },
+    {
+      "include": "shared",
+      "id": "complete-columnar",
+      "chapter": "Order, arithmetic and missing keys"
+    },
+    {
+      "id": "cbc-wide-columnar",
+      "chapter": "Order, arithmetic and missing keys",
+      "title": "Complete a wide Columnar rectangle",
+      "deck": "A shorter crib in 10 or 11 columns can leave several viable orders. Read across another row to resolve them.",
+      "panels": [
+        [
+          "Widths and crib length",
+          "For a complete rectangle, the width divides the number of letters. At Regionals use up to nine columns and a crib of at least width minus one. At State and Nationals up to 11 columns are possible, with a crib of at least width minus three for the extended variant. Find all plausible widths before assigning a printed group to a column."
+        ],
+        [
+          "Worked example · ten columns",
+          "The 70-letter ciphertext gives seven-character strips at width 10. It also permits widths 2, 5 and 7 within the rule cap. At one proposed start, the crib BRINGTH matches the top row. The R could come from transmitted strip 4 (RECKELS) or 10 (RBMDDRL). To read BRING THE RULER in the first two rows, the inferred continuation of the second column starts at E, selecting strip 4. Check the whole plan, then read down the recovered strips in their transmitted order.<cipher>EENNE IOIRH BFLMU EASRS ERECK ELSHH AEWFH BLNRB ITGOE TRHLT TCHEE\nLNTWO OTARB MDDRL</cipher>"
+        ],
+        [
+          "Try it · eleven columns",
+          "The crib CAREFULL is unmarked. Test a rectangle and use neighboring rows to fix the three columns outside a successful crib alignment.<cipher>TEIND EBDCA ETUHE GUEYL MRAOY GLINH RIETR ERMES ACFTM ETILD UMAWE\nLLEOU EKPSF HEAAA PTREO HFNHN RBFIT REE</cipher>"
+        ]
+      ],
+      "question": "Which widths can divide the ciphertext at the State/National cap? Give the first two rows of a convincing reconstruction and use them to explain why one alternative fails.",
+      "answer": "The 88 letters allow widths 2, 4, 8 and 11. At width 11, use eight-character strips. The plaintext columns from left to right are transmitted strips 2, 6, 10, 5, 9, 3, 8, 7, 4, 1, 11. The first rows are CAREFULLYTR and ACETHEEDGEB. The two L strips have second-row E and D. Swapping them gives ACETHEDEGEB with the D before E, disrupting TRACE THE EDGE. The passage is CAREFULLY TRACE THE EDGE BEFORE YOU LIFT THE ALUMINIUM FRAME AND THEN MARK WHERE THE PAPER BEGINS TO SLIDE.",
+      "sources": [
+        "R01",
+        "S05",
+        "S08"
+      ],
+      "figure": {
+        "path": "source/figures/column-strips.svg",
+        "alt": "For the 70-letter example, two candidate strips start R. Their second letters are E and B.",
+        "caption": "Keep strip identities attached to the entire column when testing repeated letters.",
+        "after_panel": 1,
+        "print_width_pt": 448,
+        "width_pt": 448
+      }
+    },
+    {
+      "include": "shared",
+      "id": "cryptarithms",
+      "chapter": "Order, arithmetic and missing keys"
+    },
+    {
+      "include": "shared",
+      "id": "porta",
+      "chapter": "Order, arithmetic and missing keys"
+    },
+    {
+      "include": "shared",
+      "id": "nihilist",
+      "chapter": "Order, arithmetic and missing keys"
+    },
+    {
+      "include": "shared",
+      "id": "nihilist-missing-square",
+      "chapter": "Order, arithmetic and missing keys"
+    },
+    {
+      "include": "shared",
+      "id": "checkerboard",
+      "chapter": "Order, arithmetic and missing keys"
+    },
+    {
+      "include": "shared",
+      "id": "timed-opener",
+      "chapter": "Manage the team clock"
+    },
+    {
+      "include": "shared",
+      "id": "last-minute-check",
+      "chapter": "Manage the team clock"
+    },
+    {
+      "id": "cbc-season-team-mock",
+      "chapter": "Manage the team clock",
+      "title": "Match the practice packet to this season",
+      "deck": "Compare question demands from a released Division C packet with a current-rule rehearsal.",
+      "panels": [
+        [
+          "Returning from 2026",
+          "The 2027 list adds Homophonic and requires at least one marked Homophonic question. Checkerboard remains on the list. The Hill problems in last season’s C packets no longer appear on the national list for this season. Teams bring writing utensils and use the supervisor’s tables. Personal notes and calculators are excluded."
+        ],
+        [
+          "Released 2026 Northridge sample",
+          "The organizer’s C release has 28 questions and 8,897 ordinary points. Its timed opener is 250 points. Three Aristocrats request K1, K2 and K3 keywords, worth 326, 345 and 457. Their answers are scored by keyword under the current practice rule. The old packet’s Baconian, Fractionated Morse and Checkerboard are marked. Its Hill problem belongs to 2026. Use the sample to compare effort and point values before planning a current rehearsal."
+        ],
+        [
+          "Practice and debrief",
+          "Use a 25-question Regional or 30-question State/National mock. The packet sizes and point values are practice choices. Print the student pages single-sided, one reference set per teammate and the coach view separately. Record the first accepted opener time and which questions stalled at a handoff. Reopen the same test with its code. Compare coach item IDs before repeating a variant. The supervisor identifies tiebreak questions before grading. On those questions, compare score, then degree of correctness, then number attempted in that order."
+        ]
+      ],
+      "question": "At 7:10 two teammates have a nearly verified opener, while a third can either check one uncertain keyword letter or start a marked question. What should they record to improve their next practice allocation?",
+      "answer": "Record the actual acceptance time and what the third teammate could complete during the same interval. Every second still available in the opener window is worth two points if the answer is accepted. Checking a wrong keyword letter may protect 100 points. The marked question can add ordinary points plus a stepped bonus if it reaches full credit. Compare measured time and reliability for each choice. Preserve time for independent questions when the opener stalls.",
+      "sources": [
+        "R01",
+        "P-C-NORTH",
+        "P-CB-2027",
+        "R-2026-CODEBUSTERS"
+      ],
+      "model": {
+        "path": "interactives/full-mock.html",
+        "label": "Generate the packet and open the coach key."
+      }
+    },
+    {
+      "id": "cbc-score-keyword",
+      "chapter": "Manage the team clock",
+      "title": "Score the requested answer",
+      "deck": "One wrong keyword letter and one wrong plaintext letter have different consequences.",
+      "panels": [
+        [
+          "Ordinary and exact-answer scoring",
+          "On ordinary plaintext the first two errors are free, unless specified otherwise. On an Aristocrat keyword or key phrase and the decoded answer of a cryptarithm, every error deducts 100 points until the score reaches zero. Count the target letters requested on the paper. An otherwise correct Aristocrat transcript cannot substitute for its keyword."
+        ],
+        [
+          "Worked team subtotal",
+          "The scores below total 1,750 ordinary points. The first accepted opener was at 4:15, so 2 × (600 − 255) gives 690. Two marked full-credit answers add 400. The total is 2,840. An earlier rejected attempt does not change those calculations."
+        ]
+      ],
+      "question": "Correct the single keyword error and reduce the marked Fractionated Morse from three errors to two. What changes? What if the opener were accepted at 10:01 instead?",
+      "answer": "The keyword earns 450 instead of 350. Fractionated Morse earns 400 instead of 300 and becomes the third full-credit marked question. Ordinary rises to 1,950. The marked bonus rises to 750. With the original 690 timing points the total is 3,390. If accepted at 10:01, timing is zero while the opener’s ordinary points remain, leaving 2,700.",
+      "sources": [
+        "R01",
+        "R02"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Question",
+          "Possible",
+          "Errors",
+          "Earned"
+        ],
+        "rows": [
+          [
+            "Timed Aristocrat",
+            "225",
+            "2",
+            "225"
+          ],
+          [
+            "K3 keyword",
+            "450",
+            "1",
+            "350"
+          ],
+          [
+            "Cryptarithm",
+            "275",
+            "1",
+            "175"
+          ],
+          [
+            "Marked Homophonic",
+            "275",
+            "2",
+            "275"
+          ],
+          [
+            "Marked Fractionated Morse",
+            "400",
+            "3",
+            "300"
+          ],
+          [
+            "Marked Nihilist",
+            "425",
+            "2",
+            "425"
+          ]
+        ]
+      },
+      "model": {
+        "path": "interactives/full-mock.html",
+        "label": "Generate the packet and open the coach key."
+      }
+    }
+  ]
+}

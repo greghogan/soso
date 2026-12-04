@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phase proportions | Rocks and Minerals C</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="phase-lab.css">
+  <script src="phase-lab.js" defer></script>
+</head>
+<body>
+  <header><a href="../study-guide.html#rocks-c-binary">Rocks and Minerals C study guide</a></header>
+  <main class="phase-lab">
+    <h1>Balance liquid and solid on a tie line</h1>
+    <p>Hold temperature and pressure fixed. The modeled liquid contains 30% B and the solid contains 70% B. Change the bulk composition to find how much of each phase the system needs.</p>
+    <div class="phase-layout">
+      <figure>
+        <img src="../assets/diagrams/binary-solid-solution.svg" alt="A horizontal tie line crosses the liquidus at 30% B and the solidus at 70% B. The study example marks 45% bulk B.">
+        <figcaption>The study guide diagram shows one bulk composition on the same tie line. Its endpoints stay fixed while you adjust the sample.</figcaption>
+      </figure>
+      <section class="phase-controls" aria-labelledby="sample-heading">
+        <h2 id="sample-heading">Set the bulk composition</h2>
+        <label for="bulk">Bulk B <span id="bulk-label">45%</span></label>
+        <input id="bulk" type="range" min="30" max="70" value="45" step="1" aria-describedby="bulk-range">
+        <div id="bulk-range" class="axis-ends"><span>30% B · liquid end</span><span>70% B · solid end</span></div>
+        <div class="phase-bar" aria-hidden="true"><span id="liquid-bar"></span><span id="solid-bar"></span></div>
+        <p class="proportions" id="proportions" aria-live="polite"><span id="liquid-text">62.5% liquid</span><span id="solid-text">37.5% solid</span></p>
+        <p id="balance">0.625 × 30% + 0.375 × 70% = 45% B</p>
+        <button id="reset" type="button">Reset to 45% B</button>
+      </section>
+    </div>
+    <section class="phase-task" aria-labelledby="prediction-heading">
+      <h2 id="prediction-heading">Predict a phase fraction</h2>
+      <p>Suppose the starting sample contains 54% B. Predict the fraction of solid before moving the slider.</p>
+      <form id="prediction" novalidate>
+        <label for="solid-prediction">Solid fraction (%)</label>
+        <input id="solid-prediction" type="number" inputmode="decimal" min="0" max="100" step="any">
+        <button type="submit">Check prediction</button>
+      </form>
+      <p id="feedback" role="status"></p>
+      <details><summary>Why use the opposite arm?</summary><p>The two phase compositions differ by 40 percentage points. A bulk composition of 54% B is 24 points above the liquid end, so the system needs 24 ÷ 40, or 60%, solid. This weights the two compositions to recover 54% B overall.</p></details>
+    </section>
+    <noscript><p>The slider requires JavaScript. Use the study guide diagram and the worked explanation above to solve the same problem on paper.</p></noscript>
+  </main>
+</body>
+</html>

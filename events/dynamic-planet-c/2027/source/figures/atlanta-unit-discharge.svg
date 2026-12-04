@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 337" role="img" aria-labelledby="title desc">
+<title id="title">Area-normalized discharge at two Atlanta gages</title>
+<desc id="desc">Proctor Creek has the earlier and larger crest per square mile. Peachtree Creek rises more slowly and peaks later.</desc>
+<rect width="676" height="337" rx="6" fill="#fbfaf6"/>
+<polyline points="84.00,238.00 652.00,238.00" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="75.00" y="243.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400" >0</text>
+<polyline points="84.00,191.56 652.00,191.56" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="75.00" y="196.56" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400" >100</text>
+<polyline points="84.00,145.11 652.00,145.11" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="75.00" y="150.11" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400" >200</text>
+<polyline points="84.00,98.67 652.00,98.67" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="75.00" y="103.67" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400" >300</text>
+<polyline points="84.00,52.22 652.00,52.22" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="75.00" y="57.22" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400" >400</text>
+<polyline points="84.00,29.00 84.00,238.00" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="84.00" y="260.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400" >18:00</text>
+<text x="84.00" y="280.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="400" >Sep 26</text>
+<polyline points="217.65,29.00 217.65,238.00" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="217.65" y="260.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400" >21:00</text>
+<polyline points="351.29,29.00 351.29,238.00" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="351.29" y="260.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400" >00:00</text>
+<text x="351.29" y="280.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="400" >Sep 27</text>
+<polyline points="484.94,29.00 484.94,238.00" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="484.94" y="260.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400" >03:00</text>
+<polyline points="618.59,29.00 618.59,238.00" fill="none" stroke="#d0d8d8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="618.59" y="260.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400" >06:00</text>
+<polyline points="84.00,29.00 84.00,238.00 652.00,238.00" fill="none" stroke="#152b34" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="22.00" y="134.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="650" transform="rotate(-90 22 134)">Discharge per area (ft³/s per mi²)</text>
+<text x="635.00" y="280.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="400" >2024 · EDT</text>
+<polyline points="84.00,217.93 95.14,219.94 106.27,221.81 117.41,220.91 128.55,218.38 139.69,214.26 150.82,208.82 161.96,200.22 173.10,192.25 184.24,186.70 195.37,182.54 206.51,182.89 217.65,187.05 228.78,191.21 239.92,191.56 251.06,188.78 262.20,181.85 273.33,166.60 284.47,151.00 295.61,139.91 306.75,135.75 317.88,136.45 329.02,143.72 340.16,152.04 351.29,157.24 362.43,155.16 373.57,141.99 384.71,128.13 395.84,111.84 406.98,96.93 418.12,74.75 429.25,62.27 440.39,49.80 451.53,44.60 462.67,46.33 473.80,57.42 484.94,74.75 496.08,103.52 507.22,138.18 518.35,162.79 529.49,169.03 540.63,167.99 551.76,167.99 562.90,171.11 574.04,172.49 585.18,171.11 596.31,169.37 607.45,169.37 618.59,166.60 629.73,158.98 640.86,149.96 652.00,147.19" fill="none" stroke="#824525" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="447.53" y="40.60" width="8" height="8" fill="#824525" stroke="#fbfaf6"/>
+<text x="441.53" y="35.60" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="700" >02:15</text>
+<polyline points="121.00,311.00 158.00,311.00" fill="none" stroke="#824525" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="167.00" y="316.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="400" >Proctor Creek · 13.4 mi²</text>
+<polyline points="84.00,225.80 95.14,224.57 106.27,223.29 117.41,221.84 128.55,220.18 139.69,218.31 150.82,216.44 161.96,214.35 173.10,212.37 184.24,210.71 195.37,209.05 206.51,207.29 217.65,205.47 228.78,203.06 239.92,200.44 251.06,198.83 262.20,197.49 273.33,196.42 284.47,195.57 295.61,194.77 306.75,193.96 317.88,193.05 329.02,191.98 340.16,191.23 351.29,190.00 362.43,188.02 373.57,185.40 384.71,181.82 395.84,178.61 406.98,175.40 418.12,171.12 429.25,166.84 440.39,163.09 451.53,158.27 462.67,155.60 473.80,153.46 484.94,150.25 496.08,145.97 507.22,142.22 518.35,139.55 529.49,137.94 540.63,136.34 551.76,135.27 562.90,134.73 574.04,134.20 585.18,133.13 596.31,131.52 607.45,130.99 618.59,131.52 629.73,133.13 640.86,134.73 652.00,136.34" fill="none" stroke="#17688b" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="607.45" cy="130.99" r="4.3" fill="#17688b" stroke="#fbfaf6"/>
+<text x="597.45" y="121.99" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="700" >05:45</text>
+<polyline points="374.00,311.00 411.00,311.00" fill="none" stroke="#17688b" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420.00" y="316.00" fill="#152b34" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="400" >Peachtree Creek · 86.8 mi²</text>
+</svg>

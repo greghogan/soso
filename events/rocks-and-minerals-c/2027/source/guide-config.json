@@ -1,0 +1,75 @@
+{
+  "name": "Rocks and Minerals C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "rocks-and-minerals-study.json",
+      "Study guide",
+      "Identify specimens and infer mineral, melt and rock histories from evidence."
+    ]
+  ],
+  "covers": {
+    "study": "../../rocks-and-minerals-b/2027/assets/diagrams/rock-cover.svg"
+  },
+  "cover_questions": {
+    "study": "What does a crystal preserve from the rock’s history?"
+  },
+  "cover_purposes": {
+    "study": "Connect hand specimens, phase diagrams and rock textures to geologic processes."
+  },
+  "introduction": "Estimate how much solid a melt contains, trace a path across a facies diagram, and compare evidence from hand specimens and thin sections.",
+  "compact_print_sources": true,
+  "image_led_covers": [
+    "study"
+  ],
+  "interactive_assets": [
+    "assets/diagrams/binary-solid-solution.svg"
+  ],
+  "interactive_descriptions": {
+    "study": "Adjust bulk composition on a tie line, then check your own prediction of the solid fraction."
+  },
+  "models": [
+    {
+      "path": "interactives/phase-lab.html",
+      "title": "Phase proportions on a tie line",
+      "description": "Change the bulk composition and predict how much liquid or solid remains."
+    }
+  ],
+  "source_imports": [
+    {
+      "file": "events/rocks-and-minerals-b/2027/source/source-registry.json",
+      "ids": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S-BORNITE-FRACTURE",
+        "S-BORNITE-TARNISH",
+        "S-MD-MARBLE",
+        "S-MD-QUARTZITE",
+        "S-DOLOMITE-REACTION",
+        "S-ROSS-SEA-SANDSTONE",
+        "S-SANDSTONE-FRACTURE",
+        "S-BGS-INDEX-ZONES"
+      ]
+    }
+  ]
+}

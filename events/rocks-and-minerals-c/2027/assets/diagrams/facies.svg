@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 368" role="img" aria-labelledby="title">
+  <title id="title">Schematic pressure and temperature facies regions</title>
+  <style>
+    text {font-family: 'DejaVu Sans', sans-serif; fill:#172e3c; font-size:19px}
+    .axis {fill:none; stroke:#263e4b; stroke-width:2.5}
+    .grid {fill:none; stroke:#b2c2c8; stroke-width:1; stroke-dasharray:5 5}
+    .guide {fill:none; stroke:#365d68; stroke-width:1.6; stroke-dasharray:5 4}
+    .line {fill:none; stroke:#153e4d; stroke-width:3; stroke-linejoin:round}
+    .field {font-weight:700}
+    .small {font-size:16px}
+    .path {fill:none; stroke:#116d70; stroke-width:3.5; stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#116d70"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+<path d="M88 274H252l-10-56-61-4-93 7Z" fill="#efeadd"/>
+<path d="M242 218L335 193L384 224L359 273H252Z" fill="#e6eee6"/>
+<path d="M335 193L334 151L367 83L490 111L514 207L461 241L384 224Z" fill="#e3eef2"/>
+<path d="M88 221L181 214L242 218L335 193L334 151L367 83L290 25H88Z" fill="#eeeaf3"/>
+<path d="M290 25H663V58L490 111L367 83Z" fill="#dbe6ed"/>
+<path d="M490 111L663 58V274H551L514 207Z" fill="#f4e9db"/>
+<path d="M359 273L384 224L461 241L514 207L551 274Z" fill="#f4eddf"/>
+<path d="M88 221L181 214L242 218L252 274M242 218L335 193L334 151L367 83L290 25M367 83L490 111L663 58M490 111L514 207L551 274M514 207L461 241L384 224L335 193M384 224L359 273" fill="none" stroke="#60737b" stroke-width="1.9"/>
+<path d="M88 25V274H673" class="axis"/>
+<text x="26" y="151" transform="rotate(-90 26 151)" text-anchor="middle">Pressure (GPa)</text>
+<text x="377" y="361" text-anchor="middle">Temperature (°C)</text>
+<g class="small" text-anchor="end"><text x="76" y="279">0</text><text x="76" y="171">0.9</text><text x="76" y="31">2.1</text></g>
+<path class="grid" d="M89 167H663"/>
+<path class="axis" d="M83 167H90M242 270V279M464 270V279"/>
+<g class="small" text-anchor="middle"><text x="242" y="305">370</text><text x="464" y="305">640</text></g>
+<text x="113" y="251" class="field small">Zeolite</text>
+<text x="259" y="235" class="field small">Greenschist</text>
+<text x="121" y="137" class="field small">Blueschist</text>
+<text x="391" y="45" class="field small">Eclogite</text>
+<text x="366" y="146" class="field small">Amphibolite</text>
+<text x="550" y="144" class="field small">Granulite</text>
+<text x="408" y="249" class="field small">Hornfels</text>
+<path d="M147 230Q207 138 318 46" class="path" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M294 261H533" class="path" stroke-dasharray="2 6" marker-end="url(#arrow)"/>
+<circle cx="242" cy="167" r="6" fill="#172e3c" stroke="white" stroke-width="2"/>
+<circle cx="464" cy="167" r="6" fill="#172e3c" stroke="white" stroke-width="2"/>
+<path d="M171 323h29" class="path" stroke-dasharray="7 6"/><text x="207" y="328" class="small">Cold subduction</text>
+<path d="M456 323h27" class="path" stroke-dasharray="2 6"/><text x="490" y="328" class="small">Heating at low pressure</text>
+</svg>

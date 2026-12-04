@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 174" role="img">
+  <title>Two observations support different conclusions</title>
+  <rect x="1" y="1" width="798" height="172" rx="12" fill="#edf4f5"/>
+  <path d="M400 15 V159" stroke="#7f989e" stroke-width="2"/>
+  <g fill="#183340" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+    <g font-size="20" font-weight="bold">
+      <text x="200" y="45">Antibody attaches to antigen</text>
+      <text x="600" y="45">Fewer infections than in a control</text>
+    </g>
+    <g fill="none" stroke="#12677c" stroke-width="4" stroke-linecap="round">
+      <path d="M200 65v28m-6-7 6 7 6-7"/>
+      <path d="M600 65v28m-6-7 6 7 6-7"/>
+    </g>
+    <g font-size="22" font-weight="bold">
+      <text x="200" y="127">Supports recognition</text>
+      <text x="600" y="127">Supports protection</text>
+    </g>
+    <g font-size="16">
+      <text x="200" y="151">under the conditions tested</text>
+      <text x="600" y="151">for the outcome measured</text>
+    </g>
+  </g>
+</svg>

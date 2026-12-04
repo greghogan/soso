@@ -1,0 +1,730 @@
+{
+  "lesson_imports": {
+    "shared": "events/experimental-design-b/2027/source/experimental-design-study.json"
+  },
+  "lessons": [
+    {
+      "id": "ed-brief",
+      "chapter": "Plan and run a fair test",
+      "title": "The 20-minute handoff",
+      "deck": "Design and conduct an experiment on site, then carry the measurements into the report.",
+      "panels": [
+        [
+          "What arrives when",
+          "The supervisor gives the assigned prompt, matching materials and Part I at the start. Part II arrives after 20 minutes. Teams may continue collecting data through the 50-minute event. The supervisor supplies single-sided report sheets so teammates can separate pages. Keep the response variable, units and trial IDs consistent across those pages. Return both form parts and every supplied item."
+        ],
+        [
+          "Bring and use correctly",
+          "Up to three competitors bring Category C goggles and writing utensils. A team may also bring one timepiece, one linear measuring device and one stand-alone Class III calculator. Use these devices for their intended functions. For example, hold a ruler to read distance without using it as the support. The assigned materials are unknown until the event starts."
+        ],
+        [
+          "What changed from 2026",
+          "The 2026 rule set a two-supplied-material minimum and a penalty for using fewer. The 2027 rules and checklist omit that requirement and multiplier. The 20-minute handoff and single-sided report continue. Use the latest Division C files in the national scoresheet index. The legacy items on the event page are dated for the previous season."
+        ],
+        [
+          "Three jobs, one record",
+          "A first student checks the scope and writes the operational definitions. A second sets up and pilots. A third prepares a raw table and logs observation notes. At the handoff, assign graph and calculations, CER and conclusion, and any remaining trials. If two students compete, combine scope and record work and share the station measurements. Before separating pages, read back one actual trial ID and its units."
+        ]
+      ],
+      "question": "Part II arrives before your last repeat. What can progress immediately, and what must wait for the new measurement?",
+      "answer": "Continue measuring and label the pending trial. Other teammates can set axes and units, prepare the statistics layout and write the error mechanism. Recompute any affected group statistic after the new trial and check that the graph and CER cite the same completed data.",
+      "sources": [
+        "E01",
+        "E02",
+        "E04",
+        "E06",
+        "E10",
+        "E-2026"
+      ]
+    },
+    {
+      "id": "ed-question",
+      "include": "shared",
+      "print_page_start": false
+    },
+    {
+      "id": "ed-variables",
+      "chapter": "Plan and run a fair test",
+      "title": "Separate manipulated levels, controls and constants",
+      "deck": "A variable is operational when another team can set or measure it from your instructions.",
+      "panels": [
+        [
+          "The manipulated and measured quantities",
+          "The independent variable is set deliberately. List the tested values with units and how you set them. Four well-spaced levels can reveal a changing slope and address the four-point levels row. State how the dependent variable is read, including a start reference, a stop criterion and a recording unit. An equation for a derived response does not replace recording the raw observations."
+        ],
+        [
+          "Three deliberate controls and one constant",
+          "Choose controls that could alter the response and that a team can hold fixed. In a free-length beam test, use the same tip load, strip width and wait time. The local acceleration due to gravity is a separate constant for this bench test. Using the same named material is too vague if sheets differ markedly in thickness or cut orientation. State what you actually held fixed."
+        ],
+        [
+          "The standard of comparison",
+          "Pick a meaningful local baseline and state why. A control condition may be the standard setting, a zero treatment that remains physically comparable, or the smallest usable level. Report the baseline condition and its observed response when data are available. If a zero setting changes how the experiment works, compare with a practical reference level."
+        ]
+      ],
+      "question": "A team changes ramp face material and incline together, then calls the shortest ramp its control. What changes would make the comparison interpretable?",
+      "answer": "Choose one manipulated quantity, such as face material. Fix angle, distance and release method. Use one reproducible standard surface under the same geometry, report its response and explain why it is the comparison. Identify a separate constant relevant to the setup.",
+      "sources": [
+        "E01",
+        "E02",
+        "E03",
+        "EDC-SCORING"
+      ]
+    },
+    {
+      "id": "ed-procedure",
+      "include": "shared"
+    },
+    {
+      "id": "ed-replication",
+      "include": "shared",
+      "print_page_start": false
+    },
+    {
+      "id": "edc-blocking",
+      "chapter": "Plan and run a fair test",
+      "title": "Keep time or stock from masquerading as treatment",
+      "deck": "One repeat per level within a block can separate the tested change from shared conditions.",
+      "panels": [
+        [
+          "A confounded order",
+          "If the clamps loosen as the session progresses and every long strip is tested last, changing length and changing grip both track time. Repeating each level four times in order still confounds them. Shuffle all assignments if the same environment lasts. If predictable groups such as sheet identity or operator cannot be avoided, treat each group as a block."
+        ],
+        [
+          "Worked example with four strips in one block",
+          "Cut four neighboring strips of equal width from the same cardstock region. Assign one strip to each free length and randomize the order. Repeat with new strips in each block. This compares lengths within broadly similar stock or time windows and replicates across blocks. Keep a block and trial column in the raw table. It is an enrichment strategy for some prompts, not a separate rubric requirement."
+        ],
+        [
+          "The design decision",
+          "Use the controls and pilot to remove fixable problems first. A block can absorb variation across stocks or operators. It cannot compensate for a visibly failed clamp or a biased reading convention. Repeating a reading on one strip also does not turn it into multiple independently prepared strips."
+        ]
+      ],
+      "question": "Two rolls of tape differ in stiffness and only eight lengths can be tested. How should four treatment levels be distributed across the rolls?",
+      "answer": "Use one fresh sample from each roll at each treatment level. Vary order within each roll. That leaves two independently prepared samples per level, and every treatment has a fair representation of both stock conditions.",
+      "sources": [
+        "E-NIST-UNIT",
+        "EDC-BLOCK"
+      ]
+    },
+    {
+      "id": "ed-observations",
+      "include": "shared"
+    },
+    {
+      "id": "ed-tables",
+      "include": "shared"
+    },
+    {
+      "id": "ed-graph",
+      "include": "shared"
+    },
+    {
+      "id": "edc-precision",
+      "chapter": "Record and display the evidence",
+      "title": "Record precision before you calculate",
+      "deck": "The display should show which digits came from the instrument and which came from arithmetic.",
+      "panels": [
+        [
+          "Raw data and same-unit subtraction",
+          "Record what an instrument resolves, including meaningful trailing zeros. Record a height from a ruler with 1 mm resolution as 92 mm rather than 92.000 mm. Subtract the two heights to obtain a drop at the same place precision. If the result is zero at that resolution, report 0 mm and say what that does and does not establish about small changes."
+        ],
+        [
+          "A worked calculation and a display choice",
+          "An unloaded height of 92 mm and a loaded height of 89 mm give a drop of 3 mm. Four measured drops of 2, 3, 3 and 2 mm sum to 10 mm. Dividing by four gives the group mean 2.5 mm. The decimal summarizes four whole-millimeter readings. It does not establish that any single reading was resolved to 0.1 mm. In the report, keep that distinction visible and use consistent rounding that reflects the measurement and the intended comparison."
+        ],
+        [
+          "Multiplication, division and units",
+          "A computed drop rate can inherit the limits of both drop and time. For 23 mm in 4.2 s, keep 23/4.2 = 5.476… while working and report about 5.5 mm/s for a two-significant-digit result. Counted trials and defined conversion factors are exact in these calculations. Round once at the end. Preserve the entered raw values in the raw table."
+        ]
+      ],
+      "question": "One ruler measurement is 8.4 cm and a second is 8.13 cm from a different instrument. What precision can you give for the difference using the ordinary arithmetic place rule?",
+      "answer": "Calculate 8.40 − 8.13 = 0.27 cm before rounding. The coarser input is resolved to tenths of a centimeter, so report 0.3 cm under that rule. If a validated instrument uncertainty is available, explain that uncertainty rather than treating the last digit as the sole error source.",
+      "sources": [
+        "E02",
+        "E03",
+        "EDC-SI"
+      ]
+    },
+    {
+      "id": "ed-center",
+      "chapter": "Statistics and the report argument",
+      "title": "Summarize the response within each level",
+      "deck": "Show one worked calculation of each statistic using a declared level and its units.",
+      "panels": [
+        [
+          "Three descriptions of the center",
+          "The arithmetic mean adds the responses and divides by the number of trials. The median is the center of sorted values, averaging the middle two when the sample size is even. The mode describes the most frequent measured value at the declared precision. With no repeated values, state that there is no useful unique mode. Changing rounding after seeing the data can manufacture a mode."
+        ],
+        [
+          "Worked example at 60 mm",
+          "The four tip drops are 7, 8, 8 and 9 mm. The mean is (7 + 8 + 8 + 9)/4 = 8 mm. The median is (8 + 8)/2 = 8 mm. The mode is 8 mm because it occurs twice. In a different group of 32, 34, 35 and 50 mm, the mean is 37.75 mm and the median is 34.5 mm before reporting precision. The largest value pulls the mean above the median."
+        ],
+        [
+          "Use the form and keep scope explicit",
+          "The posted form has three central-tendency spaces. The checklist increases the central-tendency point cap at State and Nationals. Pick appropriate summaries for the actual data, state the full set or the lack of a meaningful mode, and show working. Keep each statistic within an independent-variable level. Pooling across levels can make deliberate between-level differences look like unexplained scatter."
+        ]
+      ],
+      "question": "A teammate adds all 16 drops and reports a single mean as the primary comparison. What report evidence is lost?",
+      "answer": "The overall mean no longer tells a reader how the response changes from one setting to the next. Group the trials by free length, give the count and chosen summary for each, and use the plot for the between-level claim.",
+      "sources": [
+        "E02",
+        "E03",
+        "E07"
+      ]
+    },
+    {
+      "id": "ed-variation",
+      "chapter": "Statistics and the report argument",
+      "title": "Compare spread without confusing it with the mean",
+      "deck": "One unusual result can increase the spread even while the central trend remains visible.",
+      "panels": [
+        [
+          "Two short summaries and their blind spots",
+          "Range is maximum minus minimum. Label its endpoints to show where the spread occurs. Sample standard deviation describes dispersion about the mean using a divisor of n − 1 for a sample of independent units. It is in the measurement unit. Variance is its square and carries squared units. Neither summary identifies the physical cause."
+        ],
+        [
+          "Worked example at 60 mm",
+          "For 7, 8, 8 and 9 mm, the range is 9 − 7 = 2 mm. The deviations from 8 mm are −1, 0, 0 and 1 mm. The squared deviations sum to 2 mm². Sample variance is 2/3 mm² and sample standard deviation is about 0.82 mm. Keep the intermediate numbers in the calculation and round the reported statistics consistently."
+        ],
+        [
+          "Two additional State and National variation slots",
+          "The report marks two extra variation slots at these levels. Two possible choices are the interquartile range and mean absolute deviation from the mean. With 7, 8, 8 and 9 mm split into two pairs, lower quartile = 7.5 mm and upper quartile = 8.5 mm, so IQR = 1.0 mm. Here mean absolute deviation is (1 + 0 + 0 + 1)/4 = 0.50 mm. Name your quartile convention. Small samples make quartile-based flags unstable."
+        ]
+      ],
+      "question": "At level A the observations are 5, 6, 6 and 7 mm. At level B they are 5, 6, 6 and 13 mm. Which differences matter for reporting precision and outlier reasoning?",
+      "answer": "A ranges over 2 mm and B over 8 mm. Both medians are 6 mm, while B’s mean is 7.5 mm. B’s maximum drives the spread. Check the observation log and retain the original trial before interpreting whether the point reflects an instrument failure or real variability.",
+      "sources": [
+        "E02",
+        "E03",
+        "E08",
+        "E09"
+      ]
+    },
+    {
+      "id": "ed-errors",
+      "include": "shared",
+      "chapter": "Statistics and the report argument"
+    },
+    {
+      "id": "ed-cer",
+      "chapter": "Statistics and the report argument",
+      "title": "Write separate trend, outlier and variation arguments",
+      "deck": "Each CER uses different evidence and should answer a different question about the same data.",
+      "panels": [
+        [
+          "Trend CER",
+          "Claim a pattern only over the levels tested. For the beam trial, the group mean drop increases with free length. Use at least two concrete values such as 2.5 mm at 40 mm and about 38 mm at 100 mm. A longer span can bend more under the same tip load. The four lengths and a documented clamp movement limit the inference about the exact functional form."
+        ],
+        [
+          "Outlier CER",
+          "At 100 mm, one 50 mm drop stands apart from the other three drops of 32, 34 and 35 mm. The trial log records clamp slip. Grip movement can add downward displacement beyond the strip bending. Show the raw point and note. A separate sensitivity calculation can compare conclusions with and without the documented failure, and a new independent trial can check it."
+        ],
+        [
+          "Variation CER · State and Nationals",
+          "Name the least or most variable group using a consistent spread measure. For 60 mm range is 2 mm and sample standard deviation is 0.82 mm. For 100 mm the range is 18 mm and the standard deviation is about 8.3 mm. Compare the means separately. A slip can explain some of the increase, while long spans could also be more sensitive to clamp position or stiffening differences. The raw data and next control test distinguish these possibilities."
+        ]
+      ],
+      "question": "A team writes that the 100 mm result is an outlier because that group varies most. Which two comparisons would repair the reasoning?",
+      "answer": "For the outlier, compare the particular 50 mm result with the three measurements at its own level and use the slip note. For variation, compare a spread measurement of the 100 mm group with the spread of another group. One comparison identifies a suspicious point. The other evaluates within-level variability.",
+      "sources": [
+        "E02",
+        "E03",
+        "E-CER",
+        "EDC-BEAM"
+      ]
+    },
+    {
+      "id": "ed-conclude",
+      "chapter": "Statistics and the report argument",
+      "title": "End with a decision about the prediction",
+      "deck": "Give each claim a datum and a reason, then separate improvement from application and follow-up.",
+      "panels": [
+        [
+          "Finish the argument",
+          "Restate the original directional prediction and say whether the observed pattern supports it under the conditions tested. Name the operating range, apparatus and evidence that set that scope. A match between prediction and data does not establish that every proposed mechanism is true. For an unexpected result, identify the failed prediction directly and show the data that make it fail."
+        ],
+        [
+          "Improvement with a mechanism",
+          "The clamp moved at 100 mm. Mark both strip and support so movement can be observed, strengthen the grip, repeat with a fresh strip and compare ranges. The expected benefit is less fixture-induced displacement and fewer anomalous runs. More trials can improve a summary but would not repair a systematic slip."
+        ],
+        [
+          "Useful application and a new experiment",
+          "A practical application could be setting the unsupported length of a classroom cardstock shelf to limit sag under a small load. Match the application to the material and load range. A follow-up tests a new relationship, such as strip width versus drop at fixed length, and predicts a direction. A follow-up differs from repeating the original test with a better clamp."
+        ]
+      ],
+      "question": "Classify “repeat with a grip marker,” “set an overhang limit for the same material,” and “compare strip width at the same overhang.”",
+      "answer": "Grip marker is an improvement to the same experiment. Setting an overhang limit is an application within a comparable setup. Comparing strip width is a new testable relationship for a follow-up experiment.",
+      "sources": [
+        "E02",
+        "E03",
+        "E-CER"
+      ]
+    },
+    {
+      "id": "edc-abstract",
+      "chapter": "Statistics and the report argument",
+      "title": "Write an abstract that reports one complete experiment",
+      "deck": "State and Nationals only · combine design, result, practical use and the most important limitation.",
+      "panels": [
+        [
+          "What belongs in the brief summary",
+          "Identify the problem and hypothesis, and name a plausible practical application. Describe the essential procedure with the changed levels and repeated-measure scheme. Give one amount of change and its direction. Finish with a concrete error mechanism and a linked improvement. An abstract stands alone without the raw table and keeps the scope of the conclusion."
+        ],
+        [
+          "Worked abstract for the modeled trial",
+          "We tested whether increasing the unsupported length of a cardstock strip increased tip drop under the same small load. We expected more drop at longer lengths. At each of four lengths from 40 to 100 mm we measured unloaded and loaded tip heights on four fresh strips and subtracted the pair. Mean drop rose from 2.5 mm to about 38 mm. The result could help set a suitable unsupported span for a lightly loaded display tray made from the same stock. One 100 mm run included clamp slip that could exaggerate the drop. Marking the fixed line and rerunning with a firm grip would test that source of error."
+        ],
+        [
+          "Check for consistency",
+          "Keep the same denominator, units and valid trials as in the body. If a sensitivity comparison omits a documented failure, name the omission in both places. Put a successful or failed prediction in the abstract as it appears in the conclusion, with enough numerical context to stand alone."
+        ]
+      ],
+      "question": "An abstract lists materials, says the hypothesis worked and ends with “human error.” Which replacements would help a reader reconstruct the result?",
+      "answer": "Include the tested levels, measured response and repeat scheme instead of the full inventory. Give a numerical trend and its scope. Replace the generic error with the observed clamp movement, its expected effect and the improvement that addresses it.",
+      "sources": [
+        "E02",
+        "E03",
+        "EDC-SCORING"
+      ],
+      "worksheet": {
+        "id": "edc-abstract-draft",
+        "title": "State/National abstract draft",
+        "purpose": "Write a self-contained abstract from a completed practice report. Keep quantities and uncertainty consistent with your tables.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Experiment and use",
+            "fields": [
+              {
+                "label": "Question, directional prediction and practical application",
+                "lines": 3
+              },
+              {
+                "label": "Method with levels, repeats and response",
+                "lines": 3
+              }
+            ]
+          },
+          {
+            "kind": "fields",
+            "title": "Evidence and limits",
+            "fields": [
+              {
+                "label": "Numerical trend and what it supports",
+                "lines": 3
+              },
+              {
+                "label": "Two error or improvement details and their effects",
+                "lines": 3
+              }
+            ]
+          }
+        ],
+        "paragraph_gap_pt": 2
+      }
+    },
+    {
+      "id": "edc-beam-plan",
+      "chapter": "A timed cantilever investigation",
+      "title": "Design a test of free length and tip drop",
+      "deck": "Part I rehearsal · use the planning worksheet before opening the analysis records.",
+      "panels": [
+        [
+          "Assigned relationship and kit",
+          "Investigate how the free length of a clamped cardstock strip affects its downward tip displacement under a fixed load. Training supplies are a rigid raised board with a fixed edge, a small binder clip for the clamp, 20 same-sheet cardstock strips cut to the same width, and one small paper-clip bundle for the tip. A ruler measures length and height, and a timepiece sets the dwell. Neither device becomes a support."
+        ],
+        [
+          "Operational definitions",
+          "Free length is the distance along the unloaded strip from the board edge to the marked point at its tip. Set 40, 60, 80 or 100 mm. Tip drop is unloaded tip height minus loaded tip height in millimeters. Measure both heights from the same bench reference plane, at the tip mark, with a vertical ruler viewed at eye level. Keep the ruler clear of the beam. Read loaded height 5 seconds after securing the load."
+        ],
+        [
+          "A local baseline",
+          "Use the smallest free length that permits the complete setup, 40 mm, as the standard of comparison. Its mean drop will supply the baseline response. A zero free length puts the tip at the support and changes the test geometry. For a short pilot at 100 mm, check that the beam has room to bend and that the clamp stays at the same edge line. Use a fresh strip for each scored run."
+        ],
+        [
+          "Construction sequence",
+          "1. Mark the fixed edge and select a fresh strip. Set the assigned free length, center the clamp and confirm the tip mark. 2. Read the unloaded height to the nearest 1 mm at the tip mark. 3. Attach the same load at the mark without pushing the strip. Wait 5 seconds and read loaded height at eye level. 4. Record both heights, the level, trial ID and any relevant event such as rotation, brushing or slip. 5. Remove the load, retire the strip and repeat with a fresh one until each level has four runs. Interleave levels rather than using every long strip last."
+        ],
+        [
+          "Check the mechanism",
+          "An ideal uniform beam with a fixed end and a small point load at the free tip has deflection proportional to the cube of free length if load and stiffness are fixed. This predicts increasing drop and potentially steeper changes at long lengths. The paper test includes support compliance, changing geometry and settling. An increasing trend alone cannot establish the cubic exponent."
+        ],
+        [
+          "A 20-minute rehearsal schedule",
+          "Spend the first three minutes agreeing on the relationship, checking materials and assigning roles. Use the next three minutes to pilot the extremes and confirm a measurable drop without slip. Then run the four levels in interleaved blocks and log readings as they are made. Four repeats per level is this rehearsal’s target. If the setup needs more time, get one usable run at each level and finish repeats after the handoff rather than skipping a level without notice."
+        ],
+        [
+          "Read one complete row back to the team",
+          "Before separating report pages, name the free length and trial ID, then read both heights and the units. Confirm that another teammate can find the same row and reproduce the subtraction. If a pilot changed the setup, mark its record as a pilot and start the final series under the revised method."
+        ]
+      ],
+      "question": "The clamp rotates slightly during the first pilot at 100 mm. Which feature must the team correct before timing any trial, and why does a vertical ruler not solve it?",
+      "answer": "Improve the fixture so its grip and edge stay fixed. Rotation changes free length and adds tip motion not due to the strip bending. A precisely aligned ruler can accurately record the resulting drop without distinguishing its causes.",
+      "sources": [
+        "E01",
+        "E02",
+        "E03",
+        "EDC-BEAM"
+      ],
+      "print_page_start": true,
+      "figure": {
+        "file": "assets/diagrams/ed-c-beam-setup.svg",
+        "width_pt": 464,
+        "print_width_pt": 458,
+        "caption": "Side and top views use the board edge as the fixed line. Use the same tip mark for the load location and both height readings.",
+        "alt": "A side view shows the fixed edge and two tip heights. A top view aligns the load mark with the strip centerline.",
+        "after_panel": 1
+      },
+      "worksheet": {
+        "id": "edc-practice-part-one",
+        "title": "Cantilever rehearsal · Part I",
+        "purpose": "Use this page during design. Keep the Part II records covered until the handoff. Sketch the side and top views on the back or a separate practice page.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "State the test",
+            "fields": [
+              {
+                "label": "Question with both variables and a directional hypothesis with rationale",
+                "lines": 3
+              },
+              {
+                "label": "Independent variable, four levels and how each is set",
+                "lines": 2
+              },
+              {
+                "label": "Measured response, units and when each reading is taken",
+                "lines": 2
+              }
+            ]
+          },
+          {
+            "kind": "fields",
+            "title": "Control and repeat",
+            "fields": [
+              {
+                "label": "Three deliberately controlled features and a separate constant",
+                "lines": 2
+              },
+              {
+                "label": "Standard of comparison and why it fits the assigned task",
+                "lines": 2
+              },
+              {
+                "label": "Material counts, order, fresh-strip rule and pilot decision",
+                "lines": 2
+              }
+            ]
+          }
+        ],
+        "paragraph_gap_pt": 2
+      }
+    },
+    {
+      "id": "edc-beam-records",
+      "chapter": "A timed cantilever investigation",
+      "title": "Open the trial record at the handoff",
+      "deck": "Part II rehearsal · the rows are modeled practice records.",
+      "panels": [
+        [
+          "What the report must preserve",
+          "Each row has a separate strip. Before loading, the clamp sat on the marked fixed line. Placement was stable in the first 15 trials. In trial 100-4 the clamp shifted while the load was held, and the tip moved visibly down. Keep its original row and record that observation near the result. The final column is computed from the two measured heights."
+        ],
+        [
+          "Sample derivation",
+          "For 60-2, subtract loaded height 83 mm from unloaded height 91 mm to get 8 mm. That derived drop belongs with the raw readings in the trial record. Make a separate condensed table with only the lengths and the plotted statistics. If you plot means, label the response as mean drop and state the group sizes."
+        ]
+      ],
+      "question": "Which part of the record would let you check whether the unusually large drop came from one height or the subtraction?",
+      "answer": "The trial ID links the observation note to both original height readings. Subtract the two again to check arithmetic and compare each height with similar trials. The loaded reading changed much more than the unloaded height, consistent with an event during loading.",
+      "sources": [
+        "E01",
+        "E02",
+        "E03",
+        "E08"
+      ],
+      "print_page_start": true,
+      "table": {
+        "headers": [
+          "Free length (mm)",
+          "Trial",
+          "Before (mm)",
+          "With load (mm)",
+          "Drop (mm)"
+        ],
+        "rows": [
+          [
+            "40",
+            "40-1",
+            "92",
+            "90",
+            "2"
+          ],
+          [
+            "40",
+            "40-2",
+            "93",
+            "90",
+            "3"
+          ],
+          [
+            "40",
+            "40-3",
+            "92",
+            "89",
+            "3"
+          ],
+          [
+            "40",
+            "40-4",
+            "92",
+            "90",
+            "2"
+          ],
+          [
+            "60",
+            "60-1",
+            "90",
+            "83",
+            "7"
+          ],
+          [
+            "60",
+            "60-2",
+            "91",
+            "83",
+            "8"
+          ],
+          [
+            "60",
+            "60-3",
+            "89",
+            "81",
+            "8"
+          ],
+          [
+            "60",
+            "60-4",
+            "90",
+            "81",
+            "9"
+          ],
+          [
+            "80",
+            "80-1",
+            "86",
+            "69",
+            "17"
+          ],
+          [
+            "80",
+            "80-2",
+            "85",
+            "67",
+            "18"
+          ],
+          [
+            "80",
+            "80-3",
+            "86",
+            "68",
+            "18"
+          ],
+          [
+            "80",
+            "80-4",
+            "85",
+            "66",
+            "19"
+          ],
+          [
+            "100",
+            "100-1",
+            "80",
+            "48",
+            "32"
+          ],
+          [
+            "100",
+            "100-2",
+            "81",
+            "47",
+            "34"
+          ],
+          [
+            "100",
+            "100-3",
+            "80",
+            "45",
+            "35"
+          ],
+          [
+            "100",
+            "100-4",
+            "80",
+            "30",
+            "50"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "edc-beam-analysis",
+      "chapter": "A timed cantilever investigation",
+      "title": "Defend the trend and test the effect of a slip",
+      "deck": "Evaluate the report before reading the answer explanations.",
+      "panels": [
+        [
+          "Two displays answer different questions",
+          "Draw the four-level graph first. A display of grouped means answers how typical drop changes across lengths. A plot of every measured response exposes within-level spread. The worked figure shows both. Mark the documented slip and identify the mean bars so they cannot be mistaken for error bars."
+        ],
+        [
+          "Questions",
+          [
+            "Write the reference condition and its mean drop. For the condensed table, compute the mean at each length and name the appropriate axis units. (6)",
+            "At 100 mm, calculate mean and range from all four trials. Then compute the mean omitting 100-4 as a documented sensitivity check. State which pattern survives. (5)",
+            "Write a CER explaining the unusually large observation. Then explain how to follow up on the mechanism without replacing the recorded value. (5)",
+            "State/National only. Compare variation at 60 and 100 mm using a consistent pair of summaries. Distinguish the evidence from the proposed explanation. (4)"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "Use 40 mm, the shortest usable geometry, with mean drop 2.5 mm (2). The means at 40, 60, 80 and 100 mm are 2.5, 8, 18 and about 38 mm (3). Use mm for free length and mm for tip drop (1).",
+            "At 100 mm, mean = (32 + 34 + 35 + 50)/4 = 37.75 mm and range = 50 − 32 = 18 mm (2). With the slip trial omitted, mean = 101/3 ≈ 33.7 mm (1). In both analyses drop increases across tested lengths and 100 mm remains above 80 mm (2).",
+            "Identify 100-4 and its 50 mm result (1), compare with 32–35 mm at the same level (1), and connect the logged grip movement to added displacement (1). Keep both readings and the observation (1). Reinforce and mark the grip, then collect a new separately labeled replicate (1).",
+            "At 60 mm range = 2 mm and sample standard deviation ≈ 0.82 mm. At 100 mm range = 18 mm and sample standard deviation ≈ 8.3 mm (2). That supports greater spread at 100 mm (1). Clamp slip is a plausible contributor, which should be checked with a verified fixture and further trials (1)."
+          ]
+        ]
+      ],
+      "question": "Does the observed increase prove the beam follows the ideal cube law? Give one prediction the model makes that can be checked with new lengths.",
+      "answer": "It supports a directional increase. For a rigid clamp, constant load and similar material geometry within small deflection, doubling free length should make tip deflection about eight times larger. Use several measured lengths and check predicted ratios or residuals before claiming that model fits.",
+      "sources": [
+        "E02",
+        "E03",
+        "E08",
+        "E-CER",
+        "EDC-BEAM"
+      ],
+      "print_page_start": true,
+      "figure": {
+        "file": "assets/diagrams/ed-c-beam-graph.svg",
+        "width_pt": 464,
+        "print_width_pt": 458,
+        "caption": "Each open circle is one trial. The diamond marks the slipped fixture trial. Horizontal bars show the means of all four recorded runs at each length.",
+        "alt": "Grouped trial points and mean bars rise from 40 to 100 mm. The slip point is visibly high at 100 mm.",
+        "after_panel": 0
+      },
+      "worksheet": {
+        "id": "edc-practice-part-two",
+        "title": "Cantilever rehearsal · Part II",
+        "purpose": "Use the trial record after the handoff. Draw your graph separately. Keep the slipped trial in the raw record.",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "Condensed graph data",
+            "columns": [
+              "Free length (mm)",
+              "n",
+              "Mean drop (mm)",
+              "Note"
+            ],
+            "widths": [
+              0.23,
+              0.1,
+              0.29,
+              0.38
+            ],
+            "rows": 4,
+            "row_height_pt": 24
+          },
+          {
+            "kind": "fields",
+            "title": "State your reasoning",
+            "fields": [
+              {
+                "label": "One worked statistic at a declared level with units",
+                "lines": 3
+              },
+              {
+                "label": "Trend claim and quantified evidence",
+                "lines": 2
+              },
+              {
+                "label": "Documented anomaly and sensitivity comparison",
+                "lines": 2
+              },
+              {
+                "label": "A specific improvement and what should change",
+                "lines": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "edc-transfer",
+      "chapter": "A timed cantilever investigation",
+      "title": "Plan a new experiment when repeats share a source of error",
+      "deck": "Transfer practice · distinguish a blocked comparison from repeated readings on a single setup.",
+      "panels": [
+        [
+          "New prompt and constraints",
+          "Test how ramp surface changes the distance a sliding block travels on a common horizontal landing area. Three surface types and four blocks are supplied. Two blocks have visibly rough feet and two smooth feet. The same ramp, release mark and landing surface are available. Stop distance is measured from the foot of the ramp to the resting front edge."
+        ],
+        [
+          "Questions",
+          [
+            "State the manipulation, response and a physically reasonable standard of comparison. Which quantities stay fixed?",
+            "Decide whether to put one surface on each block or test every surface with each block. Name the experimental units and describe what your plan controls.",
+            "Under the best plan, one block unexpectedly stops short on every surface. How would you report that pattern, and what experiment might distinguish a block effect from a handling effect?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "Manipulate the ramp surface and measure distance from the line at the foot of the ramp to the same point on the stopped block. Use the standard untreated ramp surface under the same geometry if supplied. Hold the release mark, angle and landing surface fixed.",
+            "Run each surface with each block and vary the order. Treatments are applied to block–surface runs, with block as a repeated comparison group. The four blocks are the independent units for generalizing beyond those blocks. Label both block and surface. One surface per block would confound the treatment with object differences.",
+            "Keep the readings and report that one block stops short across all surfaces. Compare its foot texture and release behavior against the other blocks under the same procedure. A repeat with another operator and comparable blocks can test whether the pattern tracks the block or handling."
+          ]
+        ]
+      ],
+      "question": "A teammate pushes every block as it is released. Why does testing all surfaces within the same block fail to remove this error?",
+      "answer": "An uncontrolled push changes initial motion and can differ by run or surface. Blocking addresses a shared source such as block construction, not the uncontrolled procedure. Use a gate that releases without adding a push.",
+      "sources": [
+        "E-NIST-UNIT",
+        "EDC-BLOCK",
+        "E03"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "ed-review",
+      "chapter": "A timed cantilever investigation",
+      "title": "Check that every report page describes the same trial",
+      "deck": "At submission, reconcile labels, units, sample size and claims across teammates’ pages.",
+      "panels": [
+        [
+          "Cross-check the scoring groups",
+          "Part I can earn 60 points for the problem, hypothesis, variables, standard of comparison, materials, procedure and diagrams, qualitative observations and data tables. Part II can earn 57 through Regionals or 80 at States and Nationals for the graph, statistics, errors, CER, conclusion and applications. The State/National total includes the abstract. Combined raw maxima are 117 and 140 points."
+        ],
+        [
+          "Resolve the overlaps",
+          "Match graph points to the condensed table. Match every derived value to a raw trial or declared group. Cite actual numbers with units in the main claim. Verify the sample size and the meaning of any excluded or bounded value. A report with strong calculations still needs an operational procedure and relevant qualitative observations."
+        ],
+        [
+          "Tiebreaks and team integrity",
+          "The national tiebreak order is CER, procedure and setup diagrams, variables, data table, then graph. Safety violations can disqualify. Failing cleanup gives a 0.95 multiplier. The rules also specify score reductions for work outside the assigned topic or missing or falsified on-site data. Return materials and both report parts."
+        ]
+      ],
+      "question": "The paper graph shows n = 3 at a level while the raw table has four rows. What should a scorer be able to learn from the report?",
+      "answer": "Read whether an independently recorded failure led to a declared sensitivity comparison, whether a value was bounded rather than measured exactly, or whether there is a reporting mistake. Preserve all four rows and make the exact rule explicit in the condensed table, graph and written claim.",
+      "sources": [
+        "E01",
+        "E02",
+        "E03"
+      ]
+    }
+  ]
+}

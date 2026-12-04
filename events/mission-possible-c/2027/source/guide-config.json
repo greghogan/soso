@@ -1,0 +1,39 @@
+{
+  "name": "Mission Possible C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "build",
+      "mission-possible-build.json",
+      "Build guide",
+      "Build a serial machine from the quarter gate to the gum tray."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/mission-cover.svg"
+  },
+  "image_led_covers": [
+    "build"
+  ],
+  "cover_questions": {
+    "build": "Can every action hand off to the next?"
+  },
+  "cover_purposes": {
+    "build": "Build the quarter gate, time the water and land the gum on a clear tray."
+  },
+  "introduction": "Build a serial mission, calibrate a contained water timer, and rehearse inspection and scoring.",
+  "models": [
+    {
+      "path": "interactives/rehearsal.html",
+      "title": "Operation score and water timer",
+      "description": "Check the official scoring fields and choose a calibrated threshold for the water timer."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Check the official scoring fields and choose a calibrated threshold for the water timer."
+  },
+  "interactive_rules_reference": "2027 Division C rules, C41–C45, official clarifications, checklist and workbook",
+  "interactive_rules_checked": "30 November 2026",
+  "compact_print_sources": true
+}

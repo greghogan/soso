@@ -1,0 +1,450 @@
+\RequirePackage{fix-cm}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.50in,top=0.46in,bottom=0.66in,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,array,tabularx,enumitem,graphicx}
+@@STYLE@@
+\hypersetup{hidelinks,pdftitle={Remote Sensing B 2027: Exam reference}}
+\input{@@NOTICE@@}
+\examsetup{Remote Sensing B}{2027}{@@PAGES@@}{remote-sensing-b}
+\examindexfooter
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{15pt}
+\setlist[itemize]{leftmargin=12pt,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.19}
+\renewcommand{\examsectionfont}{\fontsize{12}{14}\selectfont}
+\let\sect\examsection
+\newcommand{\term}[2]{\textbf{#1}\enspace #2\par}
+\newcommand{\eq}[1]{\par\(\displaystyle #1\)\par}
+\newenvironment{cols}{\begin{minipage}[t]{0.477\linewidth}\raggedright}{\end{minipage}}
+\newcommand{\nextcol}{\end{minipage}\hfill\begin{minipage}[t]{0.477\linewidth}\raggedright}
+\newcommand{\atlasimage}[4]{%
+  \noindent\makebox[\linewidth][c]{\includegraphics[width=\linewidth,height=#1,keepaspectratio]{#2}}\par
+  \textbf{#3}\par #4\par
+}
+\newcommand{\atlascredit}[3]{{\fontsize{8.4}{10.5}\selectfont\href{#1}{#2} · #3\par}}
+\newcommand{\atlasinset}[3]{%
+  \noindent\begin{minipage}[c]{.26\linewidth}\centering
+    \includegraphics[width=\linewidth,height=125pt,keepaspectratio]{#1}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{.71\linewidth}\raggedright\textbf{#2}\par #3\end{minipage}\par
+}
+\begin{document}
+\fontsize{12}{15}\selectfont
+\examheading{1 · Find a signal or task}{}
+{\fontsize{10}{13}\selectfont
+\textbf{Concepts} Radar p.\,2 · 
+Scale, pixels and datum p.\,4 ·
+Choose a sensor p.\,3 ·
+Change and uncertainty p.\,5.\par
+@@INDEX@@}
+\smallskip
+\fontsize{11}{14}\selectfont
+\begin{cols}
+\sect{Four quantities not to confuse}
+\term{Wavelength, $\lambda$}{Distance between crests. Shorter wavelength means higher frequency in the same medium.}
+\term{Frequency, $\nu$}{Cycles per second (hertz). The wave speed \(v=\lambda\nu\); use \(c\) for vacuum.}
+\term{Irradiance}{Incoming power per area; \(\mathrm{W/m^2}\). Falls with the inverse square of distance from the same point source in clear space.}
+\term{Radiance}{Power in a given direction per projected area and solid angle; \(\mathrm{W/(m^2\,sr)}\). This is directional, unlike irradiance. A spectral quantity also specifies a wavelength interval.}
+
+\sect{Order of spectral regions}
+Short to long wavelength: \textbf{gamma rays $\to$ X-rays $\to$ ultraviolet $\to$ visible $\to$ infrared $\to$ radio}. Microwaves are part of radio. Frequency runs in the reverse direction. Within infrared, NIR then SWIR then TIR progress toward longer wavelengths; use sensor band metadata.
+
+\sect{What happens along the path?}
+\term{Reflection}{Energy is redirected at a surface; the amount seen depends on where the sensor looks.}
+\term{Refraction}{At oblique incidence the ray bends when its speed changes across a boundary. Toward the normal when entering higher index (Snell).}
+\term{Absorption}{Energy is transferred into the material.}
+\term{Scattering}{Light redirected into other directions by molecules, particles, or structures.}
+\term{Polarization}{Orientation of the electric field. Glare and radar responses can depend on polarization.}
+
+\nextcol
+\sect{Quantitative physics: convert first}
+\eq{c=\lambda\nu\quad c\simeq3.00\times10^8\,\mathrm{m/s}}
+\eq{1\,\mu\mathrm m=10^{-6}\,\mathrm m}
+\term{Check}{At \(0.50\,\mu\mathrm m\), \(\nu\approx6.0\times10^{14}\,\mathrm{Hz}\).}
+\eq{\lambda_{\mathrm{max}}=\frac{b}{T},\qquad b\simeq2{,}900\,\mu\mathrm{m\,K}}
+\term{Check}{At \(290\,\mathrm K\), peak wavelength is about \(10\,\mu\mathrm m\). Warmer ideal emitter: shorter peak wavelength. Use absolute temperature in kelvin.}
+The third quantitative physics relation, radar-altimeter range, is on p.\,2. Snell, inverse square, Stefan--Boltzmann, and Kepler are qualitative.
+
+\sect{Passive signals}
+\term{Reflected solar}{Common for UV, visible, NIR and SWIR land imaging. No usable sunlight at night for a conventional true-color view.}
+\term{Emitted thermal}{Thermal IR can work at night. Clouds can block the surface view. For blackbodies, higher absolute temperature gives much higher emitted power per area (Stefan--Boltzmann).}
+\term{Temperature product}{Emissivity, atmospheric effects, and retrieval assumptions matter. Surface or cloud-top temperature is not automatically air temperature.}
+
+\sect{Quick distinction}
+Reflectance is the reflected fraction for a specified band and geometry. Albedo summarizes reflection across directions for a stated spectral region. A bright display channel is neither a direct albedo measurement nor a temperature.
+\end{cols}
+
+\newpage
+\fontsize{10}{13}\selectfont
+\examheading{2 · Radar, range and elevation}{}
+\begin{cols}
+\sect{Backscatter is a return}
+Active radar supplies its own microwave pulse. Backscatter is the part directed toward the radar. Synthetic aperture radar (SAR) combines successive echoes to act like a larger antenna along the track; darkness is not a barrier and most clouds do not block the view.
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\textbf{Pattern}&\textbf{Possible reason}\\\hline
+Dark patch & Weak return, e.g., calm water, smooth road, or radar shadow.\\
+Bright area & Strong return from roughness, moisture or favorable geometry.\\
+Bright corner & Possible multiple bounce between wall and ground.\\
+Grainy texture & Possible speckle from interfering echoes; not necessarily fine land-cover patterns.\\
+\end{tabularx}
+\par Use look direction, incidence angle, polarization, wavelength, terrain and a comparison date.
+
+\sect{Flood interpretation}
+If a low-lying patch near a river grows darker after a storm, open water is plausible. Check topography, a comparable pre-event radar view, optical data if clear, and water records. Rough or vegetated flooded areas can look different.
+\par\smallskip
+{\setlength{\unitlength}{1pt}%
+\begin{picture}(230,48)
+  \put(13,36){\scriptsize Radar look}
+  \put(65,38){\vector(3,-1){60}}
+  \color{SOSOExamAccent}
+  \qbezier(12,12)(29,12)(47,12)
+  \qbezier(47,12)(70,12)(92,12)
+  \qbezier(92,12)(109,21)(125,32)
+  \qbezier(125,32)(136,22)(146,12)
+  \qbezier(146,12)(183,12)(220,12)
+  \put(30,14){\line(1,0){30}}
+  \put(151,14){\line(1,0){33}}
+  \color{black}
+  \put(20,0){\scriptsize Smooth water}
+  \put(146,0){\scriptsize Behind ridge}
+\end{picture}}\par
+Both can look dark: smooth water redirects the pulse away; the ridge blocks illumination in its shadow.
+
+\nextcol
+\sect{Altimetry: round trip versus one way}
+\eq{R=\frac{c\,\Delta t}{2}}
+\term{Example}{\(\Delta t=0.0040\) s gives \(R\simeq600\) km. Use seconds and a consistent speed unit.}
+\term{Height estimate}{Subtract corrected range from known orbital altitude only for suitable near-nadir geometry and a shared vertical reference. Range is sensor-to-target distance, not elevation.}
+
+\sect{Interferometric SAR (InSAR)}
+\begin{itemize}
+\item Compare phases from matched radar views. Color cycles show relative phase patterns; interpret the key and reference.
+\item Change is along the radar line of sight. Motion toward or away can have vertical and horizontal components.
+\item Atmospheric effects, topography, orbit geometry and loss of coherence can change or obscure patterns.
+\item Check another viewing direction, a benchmark, or repeated observations before claiming vertical subsidence or uplift.
+\end{itemize}
+
+\sect{Elevation product versus instrument}
+\term{Digital elevation model (DEM)}{Grid of elevations, not a detector. Check vertical datum, units, date, pixel size and whether values refer to the terrain or a measured surface.}
+\term{SRTM}{Shuttle radar observations yielded a historical elevation product. Do not mistake heights for a new event image or confuse backscatter with DEM pixels.}
+\end{cols}
+
+\newpage
+\examheading{3 · Orbits, resolution and missions}{}
+\begin{cols}
+\sect{Orbit choices}
+\term{Low Earth orbit}{Nearby, moving view; common for detailed land observations.}
+\term{Medium Earth orbit}{Higher than LEO; often used for navigation, not a synonym for polar.}
+\term{High Earth orbit}{The circular geosynchronous altitude (about 35,786 km above the equator) is a common boundary between medium and high Earth orbits.}
+\term{Polar / nonpolar}{Inclination controls how close the track goes to the poles; coverage also depends on view width.}
+\term{Geosynchronous}{Period equals a sidereal day; not necessarily fixed in the sky.}
+\term{Geostationary}{Circular, equatorial and prograde geosynchronous orbit; repeated fixed-area viewing, poor polar geometry.}
+\term{Kepler}{Larger orbital semimajor axis means longer period around the same central body.}
+\term{Sun-synchronous}{Similar local solar time on matching passes; not necessarily clear or daily at each point.}
+
+\sect{Four notions of resolution}
+\term{Spatial}{Separate nearby objects; a pixel may mix surfaces.}
+\term{Temporal}{Observation frequency; usable clear views may be less frequent.}
+\term{Spectral}{Distinguish wavelength ranges.}
+\term{Radiometric}{Here: sensitivity and signal-to-noise. Is the contrast large enough to detect? Upscaling does not improve the original measurement.}
+
+\nextcol
+\sect{Permitted image/data sources}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.31\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{Archive}&\textbf{Typical evidence}\\\hline
+Landsat 5--9 & 5 TM; 7 ETM+; 8/9 OLI. Multispectral land and water. Landsat 6 never reached orbit.\\
+Sentinel-1A/1B & SAR backscatter or InSAR. Day/night and most cloud conditions.\\
+Sentinel-2A/2B & MSI optical bands: vegetation, soils and waters.\\
+Terra MODIS & Wide-area, frequent observations.\\
+Terra ASTER & Detailed visible/IR or stereo-derived terrain.\\
+SRTM & Radar-derived historical elevation.\\
+ECOSTRESS & Thermal instrument aboard the ISS; land-surface and plant-water studies.\\
+GOES & Geostationary weather observations; evolving clouds and fires.\\
+\end{tabularx}
+\par
+\sect{Read the instrument label}
+A scanner samples the swath. An imager maps the signal across the scene. A multispectral imager senses several wavelength bands. A radiometer measures radiant energy quantitatively. A radar altimeter times pulses. A DEM is a product, not a sensor.
+\end{cols}
+
+\newpage
+\examheading{4 · Map, scales and terrain}{}
+\begin{cols}
+\sect{Margin check}
+\begin{itemize}
+\item Where, when, which platform and instrument?
+\item North arrow, map scale, projection or grid?
+\item Pixel size, units, band assignments and legend?
+\item Acquisition date versus publish date; nodata versus low values?
+\item Reference or datum for any elevation or altitude?
+\end{itemize}
+
+\sect{Which display is it?}
+\term{Natural color}{Visible bands mapped to approximate eyesight; Landsat 8/9 commonly RGB 4, 3, 2.}
+\term{False color}{Alternative bands or channel mapping. Landsat 8/9 RGB 5, 4, 3 often shows strong NIR vegetation as red. A red-plus-SWIR composite is a different mapping from that NIR example and not a temperature product.}
+\term{Grayscale}{Check band and stretch: dark may mean low signal or a special masked value.}
+\term{Thermal / radar}{Colors show values such as temperature or backscatter, not intrinsic surface colors.}
+\term{Elevation / contours}{Check height units, palette and contour interval. Hillshade shades slopes by illumination instead of directly encoding elevation.}
+\term{Classified map}{Color represents a discrete category. Read its legend and uncertainty.}
+
+\nextcol
+\hyperlink{atlas-measure}{Worked map, p.\,@@MEASURE_PAGE@@} · \hyperlink{atlas-measured-contours}{Published topo map, p.\,@@MEASURED_CONTOURS_PAGE@@}.\par
+\sect{Length, area, perimeter}
+\eq{d_{\rm ground}=n\,d_{\rm map}\quad\text{at map scale }1:n}
+\term{Example}{\(4\,\mathrm{cm}\) at 1:25,000 represents \(1\,\mathrm{km}\). Use a graphic scale bar after a proportional resize of the map and bar.}
+\term{Perimeter}{Trace the boundary in segments and sum lengths.}
+\eq{A\approx N\,p_xp_y\quad\text{for }N\text{ complete grid cells}}
+Here \(p_x\) and \(p_y\) are the ground width and height of one cell.\par
+\term{Example}{Eight 30 m square cells cover \(7{,}200\,\mathrm{m^2}\). Count native grid cells, not dots in a resized print or PNG. Handle partial cells separately; degrees are not ground lengths.}
+
+\sect{Height and slope}
+\term{Elevation}{Land-surface height relative to a vertical datum.}
+\term{Altitude}{Height above a stated reference; distinguish height above ground from height above a datum.}
+\term{Relief}{Maximum elevation minus minimum across a place.}
+\eq{\text{grade (\%)}=100\frac{\Delta h}{\text{horizontal run}}}
+\term{Example}{50 m rise over 500 m horizontal run gives 10\%, not 10 degrees.}
+\term{Contours}{Close lines mean steeper terrain for the same interval and scale. A stream crossing commonly makes a V pointing upstream; check labeled elevations.}
+\par\smallskip
+{\setlength{\unitlength}{1pt}%
+\begin{picture}(230,65)
+  \color{SOSOExamAccent}
+  \qbezier(12,42)(55,42)(101,56)\qbezier(101,56)(146,42)(192,42)
+  \qbezier(12,26)(55,26)(101,40)\qbezier(101,40)(146,26)(192,26)
+  \qbezier(12,10)(55,10)(101,24)\qbezier(101,24)(146,10)(192,10)
+  \put(195,40){\scriptsize 140 m}
+  \put(195,24){\scriptsize 130 m}
+  \put(195,8){\scriptsize 120 m}
+  \color{black}
+  \put(101,62){\vector(0,-1){59}}
+  \put(105,0){\scriptsize Flow}
+\end{picture}}
+\end{cols}
+
+\newpage
+\examheading{5 · Interpret change and uncertainty}{}
+\begin{cols}
+\sect{A defensible before/after comparison}
+\begin{enumerate}[leftmargin=14pt,itemsep=3pt,topsep=3pt]
+\item Confirm place, orientation, date, alignment and scale.
+\item Match sensors, bands, calibration, geometry and stretch when possible.
+\item Check cloud, shadow, haze, tide, season, time and nodata.
+\item Describe a visible or measured difference first.
+\item Offer a mechanism, a competing explanation and a way to test them.
+\end{enumerate}
+
+\sect{Surface and atmosphere}
+\term{Haze}{Aerosol scattering and absorption alter optical signals. Compare quality flags and a clear view.}
+\term{Vegetation}{Often strong NIR response compared with red. Check light, date and crop cycle before claiming health or loss.}
+\term{Water}{Often dark in NIR/SWIR. In visible views, sediment, depth, glint and bottom reflectance may change its color.}
+\term{Built surfaces}{Street patterns and loss of vegetation can support an urban change claim. Warmth alone does not indicate development or population.}
+\term{Albedo versus heat}{Temperature depends on energy balance, moisture, time and emissivity. A high reflected fraction need not imply a warm surface.}
+
+\nextcol
+\hyperlink{atlas-drainage}{Drainage key, p.\,@@DRAINAGE_PAGE@@}; \hyperlink{atlas-landslide}{optical/thermal landslides, p.\,@@LANDSLIDE_PAGE@@}.\par
+\sect{Geohazards and Earth processes}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.28\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{Process}&\textbf{Check before claiming it}\\\hline
+Flooding & New water-like extent in low connected terrain; verify against before view and stage records.\\
+Wildfire & Separate hot active fires from older burn scars, shadows or clouds.\\
+Volcano & Hotspot/plume evidence differs from InSAR deformation. False color is not a temperature scale.\\
+Landslide & Newly bare terrain and changed slope shape; compare dates and elevation.\\
+Glacier & Terminus retreat is not ice flow direction. Track ice features across comparable dates.\\
+Fluvial change & Compare channels, bends, bars and stream networks at comparable water levels.\\
+\end{tabularx}
+\par
+\sect{Human and ecological consequences}
+New fragmentation can suggest habitat loss even if average greenness is similar. A damaged-looking feature is a mapping lead, not a count of people affected. A repeat view or a field report can separate temporary disturbance from enduring change.
+\end{cols}
+
+\newpage
+\examheading{6 · Classes, change products and station checks}{}
+\begin{cols}
+\sect{Classification}
+\term{Supervised}{Labeled examples guide the rule. Validate with independent samples, not just training points.}
+\term{Unsupervised}{Group similar observations first; interpret and label the groups afterward.}
+\term{Mixed pixel}{A grid cell contains multiple surfaces. A single class does not name them all.}
+\term{Land cover vs. use}{Physical cover (crops, canopy, water or pavement) does not prove use, ownership or condition.}
+\term{Apparent change}{Check class definitions, pixel alignment, season and uncertainty before interpreting a boundary shift.}
+
+\sect{NLCD: three different change products}
+\term{Multiyear Change Index}{A code names a theme, not an order or count. Legacy 2016 code 2 means water was involved at least once, not that it changed twice. A priority theme can hide other changes. See the \hyperlink{atlas-change-index}{Annual Collection 1.0 index on p.\,15}.}
+\term{Annual Land Cover Change}{The year's raster compares the prior year with that year. In this product, 9590 means emergent herbaceous wetlands (95) became woody wetlands (90). A single class code such as 95 means unchanged.}
+\term{Change Count}{A value of 3 reports three mapped changes over the product period, not a type or direction.}
+\term{At a station}{Match the product, dates and legend before interpreting the value.}
+
+\nextcol
+\sect{Choose evidence by question}
+\term{Cloud or rapidly changing weather?}{Frequent GOES views; identify indirect proxies.}
+\term{Flood under clouds?}{Sentinel-1 SAR; check look direction and terrain.}
+\term{Vegetation or surface extent?}{Landsat or Sentinel-2 multispectral views; compare date, response and scale.}
+\term{Surface temperature?}{Use a suitable thermal product such as ECOSTRESS, not RGB hue.}
+\term{Elevation?}{Use a suitable DEM with datum and units.}
+\term{Motion?}{Matched features for horizontal displacement; carefully interpreted radar phase for line-of-sight change.}
+
+\sect{Before turning in a station}
+\begin{itemize}
+\item Answer what was asked; distinguish evidence from inference.
+\item Show converted units and the denominator for an estimate.
+\item State what the figures do \emph{not} establish.
+\end{itemize}
+
+\sect{Scope and sources}
+Prepared for the 2027 Division B Observable Earth rules, B39--40. This is a retrieval aid, not the rulebook. Check the \href{https://www.soinc.org/remote-sensing-b}{official event and rules}. Background: \href{https://www.usgs.gov/landsat-missions/landsat-satellite-missions}{USGS Landsat}, \href{https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=NLCD_Land_Cover_Change_Index_L48.xml}{Legacy Change Index metadata}, \href{https://www.usgs.gov/centers/eros/science/annual-nlcd-land-cover-change-index-0}{USGS Annual Land Cover Change}, \href{https://www.mrlc.gov/data/type/land-cover-change-count}{MRLC Change Count}, \href{https://science.nasa.gov/mission/nisar/get-to-know-sar/}{NASA radar fundamentals}, and \href{https://www.nesdis.noaa.gov/our-satellites/currently-flying/goes-east-west/advanced-baseline-imager-abi}{NOAA ABI}.
+\end{cols}
+@@ATLAS@@
+
+\clearpage
+\hypertarget{atlas-drainage}{}
+\pdfbookmark[0]{Drainage and river bends}{bookmark-atlas-drainage}
+\examheading{@@DRAINAGE_PAGE@@ · Drainage patterns and river bends}{Recognize the network first; infer process from shape, terrain and repeated observations.}
+\fontsize{11}{14}\selectfont
+\sect{Four drainage patterns: follow connected channels}
+\begin{cols}
+\textbf{Dendritic · branching like a tree}\par
+{\setlength{\unitlength}{1pt}\begin{picture}(245,75)
+\color{SOSOExamAccent}\thicklines
+\put(120,65){\vector(0,-1){60}}
+\put(72,62){\line(1,-1){48}}\put(36,58){\line(1,-1){28}}
+\put(64,30){\line(1,0){40}}\put(150,63){\line(-1,-1){30}}
+\put(184,47){\line(-2,-1){64}}\put(170,65){\line(0,-1){25}}
+\end{picture}}\par
+Irregular branches join at varied angles; often develops where the substrate offers broadly similar resistance.
+\par\smallskip
+\textbf{Rectangular · repeated sharp bends}\par
+{\setlength{\unitlength}{1pt}\begin{picture}(245,75)
+\color{SOSOExamAccent}\thicklines
+\put(55,65){\line(0,-1){20}}\put(55,45){\line(1,0){60}}
+\put(115,45){\line(0,-1){30}}\put(115,15){\vector(1,0){85}}
+\put(150,65){\line(0,-1){35}}\put(150,30){\line(-1,0){35}}
+\put(25,25){\line(1,0){65}}\put(90,25){\line(0,1){20}}
+\end{picture}}\par
+Near-right-angle bends occur within channels as well as at junctions; fractures or joints may guide the network.
+\nextcol
+\textbf{Trellis · long parallel valleys}\par
+{\setlength{\unitlength}{1pt}\begin{picture}(245,75)
+\color{SOSOExamAccent}\thicklines
+\put(45,65){\line(0,-1){50}}\put(115,65){\line(0,-1){50}}
+\put(185,65){\line(0,-1){50}}\put(45,15){\vector(1,0){165}}
+\multiput(25,35)(70,0){3}{\line(1,0){20}}
+\multiput(45,55)(70,0){3}{\line(1,0){20}}
+\end{picture}}\par
+Short tributaries meet long, roughly parallel channels at near-right angles; alternating resistant ridges and valleys can produce this pattern.
+\par\smallskip
+\textbf{Radial · outward from a central high}\par
+{\setlength{\unitlength}{1pt}\begin{picture}(245,75)
+\color{SOSOExamAccent}\thicklines
+\put(120,38){\circle*{5}}\put(120,38){\vector(0,1){32}}
+\put(120,38){\vector(0,-1){32}}\put(120,38){\vector(1,0){70}}
+\put(120,38){\vector(-1,0){70}}\put(120,38){\vector(2,1){55}}
+\put(120,38){\vector(-2,1){55}}\put(120,38){\vector(2,-1){55}}
+\put(120,38){\vector(-2,-1){55}}
+\end{picture}}\par
+Streams descend away from a hill, dome or volcanic cone. Inward drainage instead suggests a basin; verify elevations and flow direction.
+\end{cols}
+\sect{Inside versus outside of a river bend · plan view}
+\noindent\makebox[\linewidth][c]{{\setlength{\unitlength}{1pt}\begin{picture}(500,155)
+\color{SOSOExamAccent}\linethickness{1.3pt}
+\qbezier(60,135)(300,135)(300,80)\qbezier(300,80)(300,25)(60,25)
+\qbezier(60,95)(240,95)(240,80)\qbezier(240,80)(240,65)(60,65)
+\put(90,115){\vector(1,0){70}}\put(270,92){\vector(0,-1){24}}
+\put(160,45){\vector(-1,0){70}}
+\color{black}\thinlines
+\put(62,143){\makebox(0,0)[l]{\small Flow downstream}}
+\put(55,80){\makebox(0,0)[l]{\small Inner bank: point bar}}
+\put(185,80){\vector(1,0){52}}
+\put(315,80){\line(1,0){20}}
+\put(340,85){\makebox(0,0)[l]{\small Outer bank: cut bank}}
+\put(340,69){\makebox(0,0)[l]{\small Erosion and bank retreat}}
+\put(55,7){\makebox(0,0)[l]{\small Deposition commonly builds the inner bank; erosion enlarges the outer bend.}}
+\end{picture}}}\par
+\textbf{Interpret change:} Match the banks against fixed landmarks in two aligned dates. An outer bank that moves outward, together with an inner sediment bar, supports channel migration. A cutoff may leave an abandoned loop or oxbow; one image alone does not date it. Water level changes can expose bars without moving the channel.\par
+\textbf{Satellite view:} Compare the \hyperlink{atlas-river-cutoff}{two-date Landsat cutoff on p.\,@@RIVER_CUTOFF_PAGE@@}; trace the shortcut and the old loop before interpreting bank color.\par
+{\fontsize{8.4}{10.5}\selectfont Original schematic keys. Process references: \href{https://www.nrcs.usda.gov/sites/default/files/2022-09/SSM-ch2.pdf}{USDA Soil Survey Manual, ch. 2}; \href{https://www.usgs.gov/educational-resources/find-feature-meander}{USGS: Meander}.}
+
+\clearpage
+\hypertarget{atlas-measure}{}
+\pdfbookmark[0]{Worked map measurements}{bookmark-atlas-measure}
+\examheading{@@MEASURE_PAGE@@ · Work a scaled contour map}{Distance, perimeter, area, elevation and slope from one original practice map.}
+\fontsize{11}{14}\selectfont
+\textbf{Read first:} Every grid square represents $100\,\mathrm m\times100\,\mathrm m$ on the ground. Contour interval: 20 m. Heights are above the stated sea-level datum. North is up; the heavy outline is a mapped parcel, not a contour.\par
+\noindent\makebox[\linewidth][c]{{\setlength{\unitlength}{1pt}\begin{picture}(450,280)
+\color{gray}\linethickness{.3pt}
+\multiput(40,25)(60,0){6}{\line(0,1){240}}
+\color{SOSOExamAccent}\linethickness{.6pt}
+\multiput(40,25)(0,60){5}{\line(1,0){300}}
+\color{black}
+\put(347,25){\makebox(0,0)[l]{\small 100 m}}
+\put(347,85){\makebox(0,0)[l]{\small 120 m}}
+\put(347,145){\makebox(0,0)[l]{\small 140 m}}
+\put(347,205){\makebox(0,0)[l]{\small 160 m}}
+\put(347,265){\makebox(0,0)[l]{\small 180 m}}
+\linethickness{1.8pt}
+\put(100,205){\line(1,0){180}}\qbezier(280,205)(250,235)(220,265)
+\put(220,265){\line(-1,0){120}}\put(100,265){\line(0,-1){60}}
+\put(133,232){\makebox(0,0)[l]{\small Parcel}}
+\put(100,85){\circle*{5}}\put(87,95){\makebox(0,0){\textbf A}}
+\put(280,85){\circle*{5}}\put(290,74){\makebox(0,0){\textbf B}}
+\put(280,205){\circle*{5}}\put(290,215){\makebox(0,0){\textbf C}}
+\thinlines\put(280,91){\vector(0,1){107}}
+\put(100,85){\vector(1,0){174}}
+\put(190,70){\makebox(0,0){\small A to B}}
+\put(15,180){\vector(0,1){55}}\put(15,247){\makebox(0,0){\textbf N}}
+\put(40,7){\line(1,0){60}}\put(40,3){\line(0,1){8}}\put(100,3){\line(0,1){8}}
+\put(110,7){\makebox(0,0)[l]{\small 100 m scale bar}}
+\end{picture}}}\par
+\begin{cols}
+\sect{Read heights; measure horizontal run}
+\term{Distance A to B}{Three grid widths: $3\times100=300$ m. A graphic scale remains usable if resized with its map.}
+\term{Elevation at C}{160 m above the datum. B is at 120 m, so B to C rises 40 m.}
+\term{Slope B to C}{Run is two grid widths, or 200 m. Grade $=100(40/200)=20\%$. This is not an angle of $20^\circ$.}
+\term{Altitude check}{An aircraft at 360 m above the same datum is 200 m above the ground at C: $360-160$.}
+\nextcol
+\sect{Count area; trace perimeter}
+\term{Parcel area}{Two full squares plus half a square: $2.5\times100^2=25{,}000\ \mathrm{m^2}$, or 2.5 hectares. Do not count three full cells.}
+\term{Parcel perimeter}{Bottom 300 m; top 200 m; left side 100 m. Measure the diagonal with the scale bar: about 141 m. Total $\approx741$ m.}
+\term{Diagonal check}{Its horizontal and vertical spans are each 100 m; $\sqrt{100^2+100^2}\approx141$ m, not 200 m.}
+\term{Relief of the whole map}{Highest minus lowest: $180-100=80$ m. Relief is not absolute elevation.}
+\end{cols}
+\par\smallskip\textbf{Transfer to real imagery:} Use orthorectified plan views and the supplied scale. Do not measure ground area directly on an oblique perspective. If a mapped boundary is uncertain, report an estimate or range rather than extra decimal places.
+
+\clearpage
+\hypertarget{atlas-landslide}{}
+\pdfbookmark[0]{Optical and thermal landslide evidence}{bookmark-atlas-landslide}
+\examheading{@@LANDSLIDE_PAGE@@ · Combine optical and thermal landslide evidence}{Match the same patch and acquisition conditions; neither display alone identifies a landslide.}
+\fontsize{11}{14}\selectfont
+\sect{What each view contributes}
+\begin{cols}
+\textbf{Optical or reflected-light view}\par
+\begin{itemize}
+\item Locate a newly exposed patch, disrupted vegetation, a source scarp and a downslope deposit or toe.
+\item Use a pre-event image to test whether the scar and runout are new.
+\item Follow terrain and connectivity: a road, quarry, harvest block or bare rock can also be bright or vegetation-poor.
+\end{itemize}
+\nextcol
+\textbf{Thermal infrared view}\par
+\begin{itemize}
+\item Read a calibrated temperature product and its units, not an arbitrary RGB composite.
+\item Exposed material may heat or cool differently from vegetated surroundings; moisture and thermal inertia affect that contrast.
+\item Thermal radiance also depends on emissivity and the atmosphere. A temperature difference is supporting evidence, not a landslide label.
+\end{itemize}
+\end{cols}
+\sect{Paired evidence · a worked hypothetical interpretation}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.28\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{What is supplied}&\textbf{What it supports / what to check}\\\hline
+Aligned optical dates show a new bare scar connected to a lobate deposit below. & Shape, position and vegetation disruption support a candidate slope failure. Check whether construction or excavation explains the same pattern.\\[5pt]
+A same-day daytime thermal product shows the scar warmer than a nearby forest. & The surface differs thermally, consistent with changed cover or moisture. This does not prove motion: sun-facing slope, dry soil or different emissivity can produce warmth.\\[5pt]
+A DEM difference shows loss near the scar and gain in the connected deposit. & The paired elevation changes strengthen a mass-movement interpretation if alignment, datum and uncertainties are controlled.\\[5pt]
+A second thermal acquisition no longer shows a warm scar. & This does not erase the landslide evidence. Time of day, weather, moisture and seasonal changes can alter the thermal contrast.\\
+\end{tabularx}
+\sect{An answer you can adapt}
+``The optical change outlines a possible source and downslope deposit. The thermal contrast is consistent with a changed surface, but is not diagnostic of a landslide. I would compare slope and elevation changes, acquisition time, moisture and nearby unaffected terrain before assigning the cause.''\par
+\begin{cols}
+\sect{Match before comparing}
+Check footprint, geolocation, pixel size, date and local time; mask cloud and shadow. Compare similar slope aspects and elevations. A small scar may occupy only part of a larger thermal pixel.
+\nextcol
+\sect{No universal hot-or-cold rule}
+Dry exposed ground can become warmer by day; wet debris or evaporating surfaces may be cooler. The sign can change at night. Test the stated conditions rather than memorizing ``landslide = hot.''
+\end{cols}
+\par\medskip
+\textbf{Use the real plates:} The \hyperlink{atlas-terrain}{terrain plate} shows ASTER perspective evidence for a deposit; the \hyperlink{atlas-heat-weather}{heat/weather plate} shows how to read a thermal product. They are different places. The \hyperlink{atlas-glacier-heat}{Bukadaban East plate (p.\,@@GLACIER_HEAT_PAGE@@)} shows a real thermal observation at a glacier detachment site; use the \href{https://www.nature.com/articles/s43247-025-03125-z/figures/1}{Landsat 9 locator (Fig. 1b)} for optical context, not as a matched temperature acquisition.\par
+{\fontsize{8.4}{10.5}\selectfont Task basis: \href{https://www.soinc.org/sites/default/files/uploaded_files/Remote_Sensing_B.pdf}{Science Olympiad Division B sample activities (2026)}. Thermal physics: \href{https://emissivity.jpl.nasa.gov/}{NASA/JPL emissivity reference}. This is an original hypothetical case, not a measured event.}
+
+\end{document}

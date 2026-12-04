@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title desc">
+<title id="title">A gravity coaster taking shape</title>
+<desc id="desc">An isometric concept sketch of a ball at the start of three descending open track lanes, with a removable middle section and a catch tray after the finish.</desc>
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#dce9e8"/></pattern>
+ <radialGradient id="ball" cx=".32" cy=".25" r=".75"><stop stop-color="#ffdda2"/><stop offset=".52" stop-color="#d57a32"/><stop offset="1" stop-color="#8c3e27"/></radialGradient>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f7fbfa"/><stop offset="1" stop-color="#ebf3f1"/></linearGradient>
+</defs>
+<rect x="16" y="16" width="868" height="688" rx="28" fill="url(#paper)" stroke="#9bb5b2" stroke-width="2"/>
+<rect x="28" y="82" width="844" height="570" fill="url(#grid)" opacity=".64"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#193845">
+ <text x="52" y="68" font-size="27" font-weight="bold" letter-spacing="3">THE GRAVITY WORKSHOP</text>
+ <g stroke="#193845" stroke-width="3" stroke-linejoin="round">
+  <path d="M95 462L595 358L801 527L300 656Z" fill="#d6e1d9"/>
+  <path d="M95 462L300 656V670L95 477Z" fill="#adb9ad"/>
+  <path d="M300 656L801 527V542L300 670Z" fill="#95aa9e"/>
+  <path d="M128 445L226 426M205 520L403 474M298 609L500 557M413 603L655 541M509 436L667 401" fill="none" stroke="#9aaba3" stroke-width="2"/>
+ </g>
+ <g fill="none" stroke-linecap="square" stroke-linejoin="round">
+  <path d="M167 183V480M300 164V454M460 150V418M581 164V394M630 240V453M522 273V491M362 323V521M253 397V553M375 425V598M560 428V557M690 449V526" stroke="#29434e" stroke-width="14"/>
+  <path d="M171 468L297 173M461 412L578 171M362 515L517 284M374 593L559 432M525 485L628 250" stroke="#829899" stroke-width="6"/>
+  <path d="M170 184L300 164L460 150L547 145Q593 141 614 168L673 240Q691 258 648 276L515 312L351 355Q306 365 307 397Q308 426 377 443L435 447L552 459L712 481" stroke="#526c70" stroke-width="35"/>
+  <path d="M170 169L300 150L460 135L547 130Q593 126 614 154L673 226Q691 244 648 262L515 298L351 341Q306 351 307 383Q308 412 377 429L435 433L552 445L712 467" stroke="#24444d" stroke-width="36"/>
+  <path d="M170 169L300 150L460 135L547 130Q593 126 614 154L673 226Q691 244 648 262L515 298L351 341Q306 351 307 383Q308 412 377 429L435 433L552 445L712 467" stroke="#8cb8b7" stroke-width="24"/>
+  <path d="M170 169L300 150L460 135L547 130Q593 126 614 154L673 226Q691 244 648 262L515 298M351 341Q306 351 307 383Q308 412 377 429L435 433L552 445L712 467" stroke="#cae2dc" stroke-width="11"/>
+  <path d="M515 298L351 341" stroke="#f1bd77" stroke-width="23"/>
+  <path d="M515 298L351 341" stroke="#825129" stroke-width="3" stroke-dasharray="8 6"/>
+ </g>
+ <g stroke="#193845" stroke-width="3" stroke-linejoin="round">
+  <path d="M711 459L766 470L798 452L743 442Z" fill="#b0b9ae"/>
+  <path d="M711 459L766 470L766 489L711 478Z" fill="#93a49a"/>
+  <path d="M766 470L798 452V471L766 489Z" fill="#738e87"/>
+  <path d="M790 455L805 449V468L791 475Z" fill="#e2a356"/>
+  <path d="M187 148L191 172M686 452L684 476" stroke="#8f3824" stroke-width="5"/>
+  <circle cx="173" cy="151" r="15" fill="url(#ball)"/>
+ </g>
+ <g font-size="18" font-weight="bold">
+  <path d="M154 135L123 110H54" fill="none" stroke="#193845" stroke-width="2"/>
+  <text x="56" y="105">START</text>
+  <path d="M477 302L491 242H375" fill="none" stroke="#193845" stroke-width="2"/>
+  <text x="375" y="233">SWAP THE MIDDLE</text>
+  <path d="M691 482L691 575H770" fill="none" stroke="#193845" stroke-width="2"/>
+  <text x="714" y="597">FINISH</text>
+ </g>
+ <text x="53" y="685" font-size="17">Concept sketch · Keep the start and finish fixed.</text>
+</g></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="534" viewBox="0 0 840 534" role="img" aria-labelledby="title desc">
+<title id="title">Bolt saddle and loading seat clearance</title><desc id="desc">A slotted wood saddle drops onto the exposed bolt shaft behind the head. Two frame rails under the loading block leave a central opening for the loading hardware.</desc>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#42616c"/></marker>
+<pattern id="striped" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v9" stroke="#a07156" stroke-opacity=".49" stroke-width="2"/></pattern>
+</defs>
+<rect width="840" height="534" rx="12" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#153746">
+<text x="25" y="38" text-anchor="start" fill="#153746" font-size="23" font-weight="700">Bench-fit the wood saddle and loading seat</text>
+<text x="25" y="78" text-anchor="start" fill="#153746" font-size="18" font-weight="700">Bolt area · side cutaway</text>
+<rect x="98" y="96" width="31" height="176" fill="#45646c"/>
+<rect x="129" y="186" width="230" height="15" fill="#7b9097"/>
+<rect x="129" y="173" width="76" height="39" rx="3" fill="#9bb0b4" stroke="#4c6970" stroke-width="1.5"/>
+<rect x="350" y="164" width="33" height="58" rx="8" fill="#7b9097" stroke="#4c6970" stroke-width="2"/>
+<path d="M304 128H350V185H304Z" fill="#d0a681" stroke="#845540" stroke-width="2"/>
+<path d="M306 128l40 -13 88 -2" fill="none" stroke="#845540" stroke-width="2"/>
+<text x="447" y="118" text-anchor="start" fill="#153746" font-size="16">Bond tension members to the saddle shoulders</text>
+<text x="418" y="196" text-anchor="start" fill="#153746" font-size="16">Head keeps saddle captive</text>
+<text x="148" y="164" text-anchor="start" fill="#153746" font-size="15">Front nut and washer</text>
+<line x1="133" y1="244" x2="346" y2="244" stroke="#42616c" stroke-width="1.5" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="138" y="266" text-anchor="start" fill="#153746" font-size="16" font-weight="700">Nearest head face x = 29–31 mm</text>
+<line x1="25" y1="293" x2="813" y2="293" stroke="#b6c9cb" stroke-width="1.5" />
+<text x="25" y="328" text-anchor="start" fill="#153746" font-size="18" font-weight="700">Wood saddle · front view</text>
+<path d="M83 355H241V470H169V409Q162 388 153 409V470H83Z" fill="#d5ac86" stroke="#875a43" stroke-width="2.5"/>
+<circle cx="161" cy="414" r="17" fill="#708691" opacity=".9"/>
+<line x1="150" y1="479" x2="174" y2="479" stroke="#42616c" stroke-width="1.5" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="161" y="509" text-anchor="middle" fill="#153746" font-size="16" font-weight="700">7–7.5 mm slot</text>
+<text x="344" y="328" text-anchor="start" fill="#153746" font-size="18" font-weight="700">Loading seat · end view</text>
+<rect x="425" y="364" width="218" height="43" fill="#bdd3d5" stroke="#53757e" stroke-width="2"/>
+<rect x="445" y="408" width="21" height="57" fill="#c28758"/>
+<rect x="602" y="408" width="21" height="57" fill="#c28758"/>
+<path d="M534 402v20m0 0c-24 0-24 32 0 32s24-32 0-32z" fill="none" stroke="#536a73" stroke-width="6"/>
+<text x="534" y="352" text-anchor="middle" fill="#153746" font-size="16">50 mm square block</text>
+<line x1="470" y1="476" x2="598" y2="476" stroke="#42616c" stroke-width="1.5" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="534" y="506" text-anchor="middle" fill="#153746" font-size="16" font-weight="700">32 mm clear between rails</text>
+</g></svg>

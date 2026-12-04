@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="820" height="420" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<rect x="90" y="71" width="656" height="254" fill="#fff" stroke="#a8babd" stroke-width="2" rx="0" />
+<line x1="90" y1="71.0" x2="746" y2="71.0" stroke="#a8babd" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="82" y="76.0" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">900</text>
+<line x1="90" y1="137.05263271852726" x2="746" y2="137.05263271852726" stroke="#a8babd" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="82" y="142.05263271852726" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">925</text>
+<line x1="90" y1="201.34365024607712" x2="746" y2="201.34365024607712" stroke="#a8babd" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="82" y="206.34365024607712" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">950</text>
+<line x1="90" y1="263.96458091668444" x2="746" y2="263.96458091668444" stroke="#a8babd" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="82" y="268.96458091668444" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">975</text>
+<line x1="90" y1="325.0" x2="746" y2="325.0" stroke="#a8babd" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="82" y="330.0" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">1000</text>
+<line x1="156.0" y1="325" x2="354.12" y2="71" stroke="#a8babd" stroke-width="1.5" />
+<text x="156.0" y="351" font-size="18" font-weight="400" text-anchor="middle" fill="#20363b">10°</text>
+<line x1="286.0" y1="325" x2="484.12" y2="71" stroke="#a8babd" stroke-width="1.5" />
+<text x="286.0" y="351" font-size="18" font-weight="400" text-anchor="middle" fill="#20363b">15°</text>
+<line x1="416.0" y1="325" x2="614.12" y2="71" stroke="#a8babd" stroke-width="1.5" />
+<text x="416.0" y="351" font-size="18" font-weight="400" text-anchor="middle" fill="#20363b">20°</text>
+<line x1="546.0" y1="325" x2="744.12" y2="71" stroke="#a8babd" stroke-width="1.5" />
+<text x="546.0" y="351" font-size="18" font-weight="400" text-anchor="middle" fill="#20363b">25°</text>
+<path d="M447.40,183.51 L447.69,186.07 L447.98,188.62 L448.28,191.17 L448.57,193.72 L448.87,196.26 L449.16,198.80 L449.46,201.34 L449.75,203.88 L450.05,206.41 L450.35,208.94 L450.64,211.47 L450.94,214.00 L451.24,216.52 L451.53,219.04 L451.83,221.56 L452.13,224.08 L452.43,226.59 L452.73,229.10 L453.03,231.60 L453.33,234.11 L453.63,236.61 L453.93,239.11 L454.23,241.61 L454.53,244.10 L454.84,246.59 L455.14,249.08 L455.44,251.57 L455.74,254.05 L456.05,256.54 L456.35,259.01 L456.65,261.49 L456.96,263.96 L457.26,266.44 L457.57,268.90 L457.87,271.37 L458.18,273.83 L458.48,276.30 L458.79,278.75 L459.10,281.21 L459.40,283.66 L459.71,286.12 L460.02,288.56" fill="none" stroke="#096875" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M492.61,183.51 L491.05,186.07 L489.50,188.62 L487.95,191.17 L486.41,193.72 L484.86,196.26 L483.32,198.80 L481.77,201.34 L480.23,203.88 L478.69,206.41 L477.16,208.94 L475.62,211.47 L474.09,214.00 L472.55,216.52 L471.02,219.04 L469.49,221.56 L467.97,224.08 L466.44,226.59 L464.92,229.10 L463.39,231.60 L461.87,234.11 L460.35,236.61 L458.84,239.11 L457.32,241.61 L455.81,244.10 L454.29,246.59 L452.78,249.08 L451.27,251.57 L449.76,254.05 L448.26,256.54 L446.75,259.01 L445.25,261.49 L443.75,263.96 L442.25,266.44 L440.75,268.90 L439.25,271.37 L437.76,273.83 L436.26,276.30 L434.77,278.75 L433.28,281.21 L431.79,283.66 L430.31,286.12 L428.82,288.56" fill="none" stroke="#b3652d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<ellipse cx="454.74515666615844" cy="245.84955877008045" rx="6" ry="6" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
+<line x1="462.74515666615844" y1="245.84955877008045" x2="560" y2="245.84955877008045" stroke="#20363b" stroke-width="2" />
+<text x="570" y="250.84955877008045" font-size="19" font-weight="700" text-anchor="start" fill="#20363b">LCL ≈ 968 hPa</text>
+<text x="89" y="26" font-size="24" font-weight="700" text-anchor="start" fill="#20363b">Near-surface Skew-T coordinates</text>
+<text x="90" y="55" font-size="17" font-weight="700" text-anchor="start" fill="#20363b">Pressure (hPa)</text>
+<line x1="117" y1="387" x2="158" y2="387" stroke="#096875" stroke-width="4" />
+<text x="168" y="393" font-size="18" font-weight="400" text-anchor="start" fill="#20363b">Surface parcel temperature</text>
+<line x1="452" y1="387" x2="492" y2="387" stroke="#b3652d" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="504" y="393" font-size="18" font-weight="400" text-anchor="start" fill="#20363b">Constant mixing ratio</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="222" viewBox="0 0 700 222">
+<rect x="0" y="0" width="700" height="222" rx="0" fill="#fff" stroke="none"/>
+<text x="62" y="29" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#193645" text-anchor="start">Band positions</text>
+<text x="364" y="29" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#193645" text-anchor="start">Pairwise differences</text>
+<rect x="61" y="42" width="222" height="157" rx="5" fill="#e8eeed" stroke="#193645"/>
+<text x="99" y="70" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#193645" text-anchor="middle">A</text>
+<path d="M79,85L119,85" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M79,108L119,108" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M79,135L119,135" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M79,175L119,175" fill="none" stroke="#193645" stroke-width="5"/>
+<text x="170" y="70" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#193645" text-anchor="middle">B</text>
+<path d="M150,85L190,85" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M150,108L190,108" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M150,135L190,135" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M150,175L190,175" fill="none" stroke="#193645" stroke-width="5"/>
+<text x="241" y="70" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#193645" text-anchor="middle">C</text>
+<path d="M221,92L261,92" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M221,116L261,116" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M221,151L261,151" fill="none" stroke="#193645" stroke-width="5"/>
+<path d="M221,169L261,169" fill="none" stroke="#193645" stroke-width="5"/>
+<rect x="350" y="44" width="64" height="33" rx="0" fill="#e8eeed" stroke="#dee6e3"/>
+<text x="382" y="67" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle"></text>
+<rect x="420" y="44" width="64" height="33" rx="0" fill="#e8eeed" stroke="#dee6e3"/>
+<text x="452" y="67" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">A</text>
+<rect x="490" y="44" width="64" height="33" rx="0" fill="#e8eeed" stroke="#dee6e3"/>
+<text x="522" y="67" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">B</text>
+<rect x="560" y="44" width="64" height="33" rx="0" fill="#e8eeed" stroke="#dee6e3"/>
+<text x="592" y="67" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">C</text>
+<rect x="350" y="80" width="64" height="33" rx="0" fill="#e8eeed" stroke="#dee6e3"/>
+<text x="382" y="103" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">A</text>
+<rect x="420" y="80" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="452" y="103" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">–</text>
+<rect x="490" y="80" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="522" y="103" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">1</text>
+<rect x="560" y="80" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="592" y="103" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">19</text>
+<rect x="350" y="116" width="64" height="33" rx="0" fill="#e8eeed" stroke="#dee6e3"/>
+<text x="382" y="139" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">B</text>
+<rect x="420" y="116" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="452" y="139" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">1</text>
+<rect x="490" y="116" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="522" y="139" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">–</text>
+<rect x="560" y="116" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="592" y="139" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">18</text>
+<rect x="350" y="152" width="64" height="33" rx="0" fill="#e8eeed" stroke="#dee6e3"/>
+<text x="382" y="175" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">C</text>
+<rect x="420" y="152" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="452" y="175" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">19</text>
+<rect x="490" y="152" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="522" y="175" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">18</text>
+<rect x="560" y="152" width="64" height="33" rx="0" fill="#fff" stroke="#dee6e3"/>
+<text x="592" y="175" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#193645" text-anchor="middle">–</text>
+</svg>

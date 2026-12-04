@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 206">
+<title>Captured loop and rear-open hook under tension</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<text x="24" y="25" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Side view during the pull</text>
+<path d="M145,161 H199 V74 Q199,67 193,67 H170 Q164,67 164,74 L162,132 H145 Z" fill="#d5aa76" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<path d="M161,78 Q167,64 183,73 Q189,79 184,86 Q176,91 166,87 Z" fill="#edf0eb" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<path d="M178,76 Q201,74 239,86 L488,114 M179,84 Q205,83 240,92 L488,117" fill="none" stroke="#1d6575" stroke-width="3.3" stroke-linejoin="round" />
+<path d="M435,97 Q417,87 436,82 L752,85 V96 L564,103 H525 V116 H519 L504,111 H491 L490,125 H477 L471,103 Z" fill="#f1d5a6" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<path d="M500,116 H486 Q484,117 483,121" fill="none" stroke="#1d6575" stroke-width="3.6" stroke-linejoin="round" />
+<text x="80" y="53" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Captured loop</text>
+<path d="M151,57 L171,70" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<text x="443" y="65" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Nose</text>
+<path d="M442,69 L436,82" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<text x="633" y="54" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Fuselage</text>
+<path d="M657,59 L657,84" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M432,131 H345" fill="none" stroke="#1c333f" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="388" y="154" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Elastic pull</text>
+<path d="M523,122 L559,153 H671" fill="none" stroke="#1c333f" stroke-width="1.5" stroke-linejoin="round" />
+<text x="673" y="159" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Rear opening</text>
+<text x="174" y="186" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Rigid handle</text>
+
+</svg>

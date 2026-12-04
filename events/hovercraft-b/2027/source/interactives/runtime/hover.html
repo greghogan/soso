@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hovercraft scoring and cushion pressure</title>
+  <meta name="description" content="Check the 2027 Hovercraft distance, time and cargo tradeoffs against practice runs and compare the pressure needed to levitate a payload.">
+  <link rel="stylesheet" href="hover.css">
+  <script defer src="scoring.js"></script>
+  <script defer src="hover.js"></script>
+</head>
+<body data-event="{{event_name}}">
+<main>
+  <h1>Score runs and plan a payload test</h1>
+  <p class="lead">Compare time error, remaining distance and retained nickels before choosing what to change.</p>
+  <section aria-labelledby="score-title">
+    <h2 id="score-title">Score a tournament rehearsal</h2>
+    <p>Use official run outcomes. Leave out launches that fail to cross the starting line within three seconds. Runs stop at two of the same outcome or when competition time expires.</p>
+    <form id="score-form" hidden>
+      <div class="settings">
+        <label>Target time (s) <input type="number" id="target" min="6" step="0.5" value="12" required></label>
+        <label class="check"><input type="checkbox" id="impounded" checked> On-time impound</label>
+        <label class="check"><input type="checkbox" id="safety" checked> Safety inspection passed</label>
+      </div>
+      <div class="run-grid" id="runs"></div>
+      <div class="form-actions"><button type="submit">Calculate scores</button><button type="reset">Reset example</button></div>
+      <output id="score-summary" role="status"></output>
+    </form>
+    <p class="note">{{rules_reference}}. A third run can count after mixed outcomes when the competition clock allows. A run zeroed for interference is complete. Final score takes one whole run. Tie comparisons use the best adjusted time score, the fewest violations in the run with the most construction violations, best adjusted mass score, then second-best total.</p>
+    <p class="note"><a href="https://www.soinc.org/scoresheets">National Hovercraft scoresheet and checklist</a></p>
+  </section>
+  <section aria-labelledby="pressure-title">
+    <h2 id="pressure-title">Estimate the minimum cushion pressure</h2>
+    <p>Use total carried mass and the area inside the skirt contact line. Compare this estimate with the pressure and airflow delivered by the fan at its loaded voltage.</p>
+    <form id="pressure-form" hidden>
+      <div class="settings">
+        <label>Empty craft (kg) <input type="number" id="tare" min="0.01" step="any" value="0.65" required></label>
+        <label>Nickel load (kg) <input type="number" id="cargo" min="0" max="1.05" step="any" value="0.6" required></label>
+        <label>Cushion length (cm) <input type="number" id="length" min="1" max="40" step="any" value="32" required></label>
+        <label>Cushion width (cm) <input type="number" id="width" min="1" max="40" step="any" value="23" required></label>
+      </div>
+      <div class="form-actions"><button type="submit">Estimate pressure</button><button type="reset">Reset dimensions</button></div>
+      <output id="pressure-summary" role="status"></output>
+    </form>
+    <p class="note">The estimate assumes an average pressure over a rectangular contact footprint. Skirt leakage, flow losses across guards and tilting require a bench check with the real craft.</p>
+  </section>
+  <noscript>Enable JavaScript for scoring and pressure calculations. The build guide has worked examples.</noscript>
+</main>
+<template id="run-template">
+  <fieldset class="run">
+    <legend></legend>
+    <label>Supervisor’s outcome
+      <select data-field="outcome">
+        <option value="none">No run entered</option>
+        <option value="complete">Complete</option>
+        <option value="incomplete">Incomplete</option>
+        <option value="interference">Complete, zero for interference</option>
+      </select>
+    </label>
+    <div class="pair">
+      <label data-group="seconds">Run time (s) <input type="number" data-field="seconds" min="0.01" step="any"></label>
+      <label data-group="remaining">Short of finish (cm) <input type="number" data-field="remaining" min="0" max="185.5" step="any"></label>
+      <label data-group="cargo">Retained rolls <input type="number" data-field="rolls" min="0" max="4.5" step="0.5" value="0"></label>
+      <label data-group="cargo">Retained loose nickels <input type="number" data-field="coins" min="0" max="20" step="1" value="0"></label>
+      <label data-group="violations">Construction violations <input type="number" data-field="construction" min="0" step="1" value="0"></label>
+      <label data-group="violations">Competition violations <input type="number" data-field="competition" min="0" step="1" value="0"></label>
+    </div>
+    <label class="check" data-group="ramp"><input type="checkbox" data-field="ramp"> Used the ramp</label>
+    <p class="run-score" data-result></p>
+  </fieldset>
+</template>
+</body>
+</html>

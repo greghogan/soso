@@ -1,0 +1,1292 @@
+{
+  "lessons": [
+    {
+      "id": "fsb-format",
+      "chapter": "The 2027 competition",
+      "title": "How the notebook, bench and exam fit",
+      "deck": "Dairy bench work and chemistry replace the older salinometer format.",
+      "panels": [
+        [
+          "Before the tournament",
+          "Make three or more single-variable experiments for each of the three dairy tasks. Put the completed official forms together, with dated observations and photos of your own work. Only the first three entries for each task score. The supervisor impounds the notebook and returns it at the end."
+        ],
+        [
+          "At the tournament",
+          "Two students have about 50 minutes for the written dairy test and one or more lab tasks. The supervisor chooses one at a Regional or Invitational, one or two at State and two or three at Nationals."
+        ],
+        [
+          "Supplies and timing",
+          "Each participant may use one US Letter sheet, both sides, with lamination or a tape-sealed protector and without affixed annotations or labels. Partners may use different sheets. The team may bring two Class III calculators. Check the Division B list on B69, then pack the required pint and gallon bags, 500–600 mL lidded container and about 30 cm square cheesecloth. The FAQ allows a fastener such as a rubber band."
+        ],
+        [
+          "Bench conditions",
+          "Use Category C goggles, apron or lab coat, loose pants and coverage from neck to wrists and toes. Tie back shoulder-length or longer hair. Gloves are optional unless the host specifies otherwise. Use food-safe ingredients supplied by the supervisor, keep the milk and external salt bath separate, and do not eat work prepared at the test bench."
+        ]
+      ],
+      "question": "You prepared four ice cream, two curd and four butter experiments. How many entries can count, and which additional trial can raise your notebook maximum?",
+      "answer": "The first three ice cream, two curd and first three butter entries are eligible, for at most 16 points. Add a third complete curd experiment to reach the nine eligible entries and 18-point ceiling.",
+      "sources": [
+        "FS-RULE",
+        "FS-FAQ",
+        "FS-FORM"
+      ]
+    },
+    {
+      "id": "fsb-score",
+      "chapter": "The 2027 competition",
+      "title": "Read the score in its original units",
+      "deck": "Height converts to points. Two mass ratios and the written exam have caps.",
+      "panels": [
+        [
+          "The raw lab observations",
+          "Ice cream earns 0.1 point per millimeter of rounded supervised height after the shape stands five seconds. For curd and butter, calculate the ratio of the measured product mass to the supervisor’s corresponding product mass, then multiply by ten and cap each lab at ten. The curd instructions refer to percentage, but the scoring equation specifies the mass comparison."
+        ],
+        [
+          "The complete score",
+          "Complete notebook entries are worth up to two each, with a ceiling of 18. A 90% exam earns 45 of 50. Subtract the cleanup penalty as applied by the supervisor, up to 10% of total possible score. Preselected exam questions break ties. The printed rules give no maximum height; use the assigned penalty rather than assuming a universal cleanup point amount."
+        ],
+        [
+          "Worked score",
+          "Nine complete entries, 125 mm rounded height, curd mass 2.4 g against 2.5 g, and 90% written give 18 + 12.5 + 9.6 + 45 = 85.1 before deductions. A butter result of 27.0 g versus 25.0 g gives 10 rather than 10.8, because that task is capped."
+        ]
+      ],
+      "question": "A State tournament runs curd and butter. Your results are 18.0 g against 20.0 g and 52.0 g against 50.0 g. The notebook earns 16, the exam is 82%, and a 2-point deduction was assessed. Find the total.",
+      "answer": "Curd is 9.0. The butter ratio gives 10.4 before its cap, so it earns 10. The written score is 41. The total is 16 + 9 + 10 + 41 − 2 = 74.0.",
+      "sources": [
+        "FS-RULE"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "S_{\\text{final}}=S_{\\text{notebook}}+S_{\\text{lab}}+S_{\\text{exam}}-P",
+          "mathml": "<msub><mi>S</mi><mtext>final</mtext></msub><mo>=</mo><msub><mi>S</mi><mtext>notebook</mtext></msub><mo>+</mo><msub><mi>S</mi><mtext>lab</mtext></msub><mo>+</mo><msub><mi>S</mi><mtext>exam</mtext></msub><mo>−</mo><mi>P</mi>"
+        }
+      ]
+    },
+    {
+      "id": "fsb-phases",
+      "chapter": "Milk from molecules to products",
+      "title": "One milk sample, three arrangements",
+      "deck": "Relate what dissolves, what disperses and what separates.",
+      "panels": [
+        [
+          "A continuous water phase",
+          "Dissolved lactose, salts and soluble whey proteins remain in the watery phase. Caseins are largely associated in dispersed micelles with calcium phosphate. Fat sits mainly in globules with an interfacial membrane. Milk looks uniformly white at room scale while still containing several structures."
+        ],
+        [
+          "Three separation paths",
+          "In acid curd, micelles associate into a wet solid network and liquid whey drains. In churning, fat globules collide and form fat-rich grains as buttermilk separates. In freezing, water crystallizes and the remaining liquid concentrates dissolved sugars and salts."
+        ],
+        [
+          "Worked prediction",
+          "After treating milk with lactase, the liquid still contains protein micelles and fat globules. Lactase changes dissolved lactose into simpler sugars. It has no reason to transfer the proteins or fat to a distinct phase."
+        ]
+      ],
+      "question": "A process removes most globules by centrifugation. Which of the three arrangements changes most? Predict which two milk components can still be present in the liquid.",
+      "answer": "Fat-rich globules are enriched in the cream stream. Lactose stays dissolved and casein micelles can remain dispersed in the skim stream. Removing fat alone does not remove lactose or milk protein.",
+      "sources": [
+        "FS-GOFF",
+        "FS-PROTEINS",
+        "FS-LACTOSE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/milk-phases.svg",
+          "caption": "Milk at the bench scale and the particle scale. The inset separates dissolved lactose, dispersed micelles and globules.",
+          "alt": "Milk sample with a magnified field showing dot-shaped dissolved solutes, patterned casein micelles and globules with a membrane.",
+          "full_width": true,
+          "after_panel": 0,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "fsb-sugars",
+      "chapter": "Milk from molecules to products",
+      "title": "Lactose, sucrose and starch",
+      "deck": "Recognize glycosidic bonds and follow their consequences on the bench.",
+      "panels": [
+        [
+          "One unit, two units, or a chain",
+          "Glucose, galactose and fructose are monosaccharides. Lactose links galactose and glucose, and sucrose links glucose and fructose. Starch consists of many glucose units in mostly linear amylose and branched amylopectin. Native lactose accounts for much of milk’s carbohydrate, while starch may be added as a thickener in formulated products."
+        ],
+        [
+          "Hydrolysis changes particle count",
+          "Lactase catalyzes hydrolysis of one lactose into glucose and galactose. One dissolved lactose molecule becomes two sugar molecules, so the same starting lactose concentration can yield more dissolved particles. This can increase sweetness and shift freezing behavior. Some commercial products remove part of the lactose by filtration too."
+        ],
+        [
+          "Worked particle estimate",
+          "Using 4.6 g of lactose per 100 g of milk as an illustrative composition, 4.6 g divided by a molar mass of about 342 g/mol gives about 0.0135 mol of lactose. Complete hydrolysis yields about 0.0135 mol each of glucose and galactose. It approximately doubles the number of sugar particles from that lactose. The rest of the milk matrix also contributes dissolved particles."
+        ],
+        [
+          "Heat and concentration",
+          "Starch granules can absorb water and thicken when heated in water, and that mechanism differs from acid casein aggregation. More concentrated soluble sugar can raise viscosity while lowering the initial freezing point. Carbohydrate categories tell you more than the presence of sweetness."
+        ]
+      ],
+      "question": "Two plain dairy mixes contain equal lactose before processing. One is fully hydrolyzed with lactase and retains both products. At the same water mass, which has more sugar particles, and what does that predict for the initial freezing point?",
+      "answer": "The hydrolyzed mix contains two sugar particles per original lactose molecule instead of one. More particles per kilogram of water lower its initial freezing point in the dilute model. The exact temperature in real milk depends on the whole formulation.",
+      "sources": [
+        "FS-LACTOSE",
+        "FS-BIOMOLECULES",
+        "FS-ICE",
+        "FS-GOFF"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/molecule-map.svg",
+          "caption": "The glycosidic bonds are shown schematically. Lactase acts on lactose. Sucrose and starch have other arrangements.",
+          "alt": "Galactose and glucose joined as lactose, glucose and fructose joined as sucrose, and a branching chain of glucose units in starch.",
+          "full_width": true,
+          "after_panel": 0,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "fsb-lipids",
+      "chapter": "Milk from molecules to products",
+      "title": "Three fatty acids on a glycerol backbone",
+      "deck": "Connect ester bonds, chain shape and melting behavior.",
+      "panels": [
+        [
+          "Triacylglycerol formation",
+          "Each hydroxyl group on glycerol can form an ester with a fatty acid carboxyl group. In the simple esterification representation, the alcohol and acid form an ester link and water. A triacylglycerol has three ester links. Hydrolysis breaks them in the opposite overall direction. Actual biological synthesis uses enzymes and activated intermediates."
+        ],
+        [
+          "Count carbon–carbon double bonds",
+          "A saturated fatty acid has no carbon–carbon double bonds. A mono- or polyunsaturated acid has one or more. Cis double bonds usually bend the chain and reduce efficient packing relative to comparable straight chains. Chain length and mixture composition also change melting. Milk fat melts over a range because it contains many different triacylglycerols."
+        ],
+        [
+          "Essential meaning",
+          "Linoleic acid and alpha-linolenic acid are essential fatty acids in human nutrition. The body needs a dietary source. That does not imply milk fat is the most concentrated source. Read actual fat composition and recognize that all fats contribute energy."
+        ]
+      ],
+      "question": "Two batches contain the same fat mass. The second has more long, straight saturated chains. Given the same cooling history, why might more of its fat be solid at the churning temperature?",
+      "answer": "Straight chains can often pack more efficiently. A mixture with more of those molecules can have a higher fraction of solid fat at that temperature. Actual butter behavior also depends on history and the full mixture, so weigh the product and compare temperatures.",
+      "sources": [
+        "FS-GOFF",
+        "FS-BUTTER",
+        "FS-BIOMOLECULES",
+        "FS-ESTERS",
+        "FS-OMEGA"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/fat-bonds.svg",
+          "caption": "An ester link joins the glycerol and fatty-acid parts. A cis double bond changes the shape of one of the tails.",
+          "alt": "A three-tailed triacylglycerol with one kinked tail; a labeled magnification marks the carbon–oxygen ester linkage.",
+          "full_width": true,
+          "after_panel": 1,
+          "print_width_pt": 420
+        }
+      ],
+      "table": {
+        "headers": [
+          "Example chain",
+          "Carbon count: double bonds",
+          "Packing comparisons"
+        ],
+        "rows": [
+          [
+            "Stearic",
+            "18:0",
+            "Saturated, straight chain"
+          ],
+          [
+            "Oleic",
+            "18:1",
+            "One cis double bond in oleic acid"
+          ],
+          [
+            "Linoleic",
+            "18:2",
+            "Two cis double bonds; essential"
+          ],
+          [
+            "Alpha-linolenic",
+            "18:3",
+            "Three cis double bonds; essential"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "fsb-protein",
+      "chapter": "Milk from molecules to products",
+      "title": "Casein micelles and whey proteins",
+      "deck": "Follow the structure that changes when pH drops.",
+      "panels": [
+        [
+          "From amino acids to milk proteins",
+          "Peptide bonds link amino acids into a polypeptide. Side chains and interactions affect folding and behavior. Milk proteins supply the essential amino acids humans need from food. Caseins are the largest family of proteins in cow’s milk. They cluster in micelles with calcium phosphate. Whey proteins, including beta-lactoglobulin and alpha-lactalbumin, largely stay in the liquid in simple acid coagulation."
+        ],
+        [
+          "Approach the isoelectric region",
+          "Near pH 4.6, casein has low net charge, and repulsion between particles weakens. Acidification also shifts colloidal calcium phosphate into solution. Micelles aggregate, then liquid drains through the network. pH denotes hydrogen ion activity. A one-unit decrease corresponds to about ten times the hydrogen ion activity."
+        ],
+        [
+          "Three routes to a gel",
+          "Direct food acid lowers pH. Starter fermentation produces acid over time. Rennet cuts surface kappa-casein, lowering steric stabilization without requiring a pH of 4.6. Heating can unfold some whey proteins and encourage interactions with casein, changing the amount retained and the gel texture."
+        ]
+      ],
+      "question": "A warmed milk yields more wet curd than an otherwise identical cooler sample. What extra observation would help separate more retained water from more retained solids?",
+      "answer": "Compare drained mass at the same drainage time and quantify dry matter or moisture if facilities permit. Extra wet curd could reflect water retention. Heat can also change whey protein incorporation, which deserves an independent solids comparison.",
+      "sources": [
+        "FS-PROTEINS",
+        "FS-CULTURE",
+        "FS-RULE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/curd-formation.svg",
+          "caption": "Casein particles form a network near the isoelectric region, then liquid whey drains through the cloth.",
+          "alt": "Three frames show dispersed micelles with negative charge symbols, a curd network with weakened repulsion, and cheesecloth with curd above draining whey.",
+          "full_width": true,
+          "after_panel": 1,
+          "print_width_pt": 438
+        }
+      ]
+    },
+    {
+      "id": "fsb-heat",
+      "chapter": "Milk from molecules to products",
+      "title": "Heating changes proteins, water and sugar",
+      "deck": "Diagnose what changed from the product, temperature and time.",
+      "panels": [
+        [
+          "Protein and milk skin",
+          "Heating can disrupt a protein’s folded structure while its peptide chain survives. At the exposed surface, evaporation concentrates dissolved and dispersed solids. Proteins and fat can form a skin at the air–milk boundary. A skin alone does not establish that the bulk milk curdled."
+        ],
+        [
+          "Browning routes",
+          "The Maillard reaction joins reducing sugars and amino groups and proceeds through multiple products. Lactose is a reducing sugar, so dairy systems can show this chemistry during sufficiently intense heating or extended storage. Caramelization is a different set of reactions of sugars under heat."
+        ],
+        [
+          "Look at the parts of the system",
+          "Foam involves air bubbles and interfacial stabilization. Separation after acid treatment involves casein aggregation and whey drainage. A browned pan film can combine concentrated protein, sugars and the higher temperature at the wall."
+        ]
+      ],
+      "question": "A sweet milk mixture browns after heating and an acidified sample at room temperature forms pale curd. Explain why these appearances alone give different mechanism hypotheses.",
+      "answer": "Browning in a sugar–protein mix supports Maillard chemistry, possibly with other heat reactions under the specific conditions. Pale curd at lower pH is consistent with casein aggregation. Color and texture are observations, so changes to temperature, pH or ingredients help distinguish reactions.",
+      "sources": [
+        "FS-PROTEINS",
+        "FS-DAIRY-PHYSICS",
+        "FS-MAILLARD"
+      ]
+    },
+    {
+      "id": "fsb-emulsions",
+      "chapter": "Milk from molecules to products",
+      "title": "From fat globules to butter grains",
+      "deck": "Track which phase is continuous through cream, whipped cream and butter.",
+      "panels": [
+        [
+          "Oil in water",
+          "In milk and cream, fat globules sit in a continuous water-rich phase. A naturally present milk fat globule membrane covers each globule. Homogenization breaks large globules into smaller ones, increasing total interface. Milk proteins help stabilize the new surface, and smaller globules rise more slowly."
+        ],
+        [
+          "Agitation changes the interface",
+          "Whipping introduces air cells. Partly crystalline fat globules can link at those interfaces. Continued churning disrupts globule membranes, encourages collisions and aggregation, then yields discrete butter grains in liquid buttermilk. After the grains are worked, butter has a continuous fat phase with dispersed water droplets."
+        ],
+        [
+          "Why temperature matters",
+          "Churning works with both solid and liquid fat present. Excessively warm cream can give soft or greasy fat. A very cold cream can have too much solid fat and take longer to join. The event calls for about 13 °C. Solids fraction also reflects the earlier cooling history."
+        ]
+      ],
+      "question": "Two jars both reach the same initial temperature. One was cooled slowly overnight and one rapidly before the task. Why track thermal history even at the same thermometer reading?",
+      "answer": "The fat crystals can differ in amount and size because crystallization takes time. Physically different globules can churn differently. Control holding duration or report it to avoid mistaking a thermal-history effect for the variable in the experiment.",
+      "sources": [
+        "FS-BUTTER",
+        "FS-GOFF",
+        "FS-RULE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/butter-inversion.svg",
+          "caption": "Cream is oil in water. Churning yields grains and buttermilk. Worked butter is water in fat.",
+          "alt": "Three stages show dispersed fat droplets, linked grains with separation, and a continuous fat region with dispersed water droplets.",
+          "full_width": true,
+          "after_panel": 1,
+          "print_width_pt": 440
+        }
+      ]
+    },
+    {
+      "id": "fsb-freeze",
+      "chapter": "Freezing, shape and measured evidence",
+      "title": "The salt outside and the sugar inside",
+      "deck": "Both change freezing equilibrium, with opposite effects on reaching the event’s target texture.",
+      "panels": [
+        [
+          "The outer bath",
+          "Dissolved sodium chloride lowers the freezing point of the water around the ice. Melting ice absorbs energy while the bath and mix exchange heat. Wet brine makes broader contact than a few isolated ice cubes. Keeping the inner seal tight lets the bath take heat without changing the sample’s salt concentration."
+        ],
+        [
+          "The inner mix",
+          "Sugar and lactose lower the mix’s initial freezing point. When mostly pure ice forms, the liquid left between crystals contains a higher solute concentration. Some liquid remains below 0 °C. Adding sweetener can soften the mix at a given temperature, even if the bath remains just as cold."
+        ],
+        [
+          "Estimate a dilute depression",
+          "Use the ideal expression with effective particle factor i, the freezing constant of water 1.86 °C kg/mol, and m in mol/kg water. For 0.25 mol of a nonionizing sugar per kilogram of water, depression is about 0.47 °C. At the same dilute molality, completely dissociated sodium chloride would give roughly double that. Real saturated brine and dairy mixes depart from this ideal estimate."
+        ]
+      ],
+      "question": "The inner mix with more sugar stays slushy. The bath temperature matches the control. Propose a mechanism and one controlled comparison.",
+      "answer": "The higher sugar mix can form less ice at the same temperature. Compare measured product temperatures, using the same bath, base, bag geometry, agitation and shaping. Then record the five-second pass and measured height separately.",
+      "sources": [
+        "FS-ICE",
+        "FS-FREEZE",
+        "FS-RULE",
+        "FS-OPENSTAX"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 2,
+          "tex": "\\Delta T_{\\mathrm{f}}=iK_{\\mathrm{f}}m",
+          "mathml": "<msub><mrow><mo>Δ</mo><mi>T</mi></mrow><mi>f</mi></msub><mo>=</mo><mi>i</mi><msub><mi>K</mi><mi>f</mi></msub><mi>m</mi>"
+        }
+      ],
+      "figures": [
+        {
+          "file": "source/figures/bag-heat.svg",
+          "caption": "Heat leaves the dairy mix through the inner bag, then enters the ice–brine slurry. The two masses stay separate.",
+          "alt": "Section through nested sealed bags. Arrows point from inner dairy liquid to the surrounding ice and brine.",
+          "full_width": true,
+          "after_panel": 0,
+          "print_width_pt": 455
+        }
+      ]
+    },
+    {
+      "id": "fsb-crystals",
+      "chapter": "Freezing, shape and measured evidence",
+      "title": "How a frozen mound holds its shape",
+      "deck": "Separate ice fraction, crystal size, air fraction and drainage.",
+      "panels": [
+        [
+          "What the freezing curve predicts",
+          "A colder sample can contain more ice. Rapid cooling and agitation often encourage many small crystals, and holding the mixture against the cold bag renews the heat-transfer surface. Slow warming and refreezing can grow larger crystals. The freezing curve itself predicts the proportion of water frozen under equilibrium assumptions, not crystal sizes."
+        ],
+        [
+          "Structure supports height",
+          "Ice and the remaining viscous liquid support load along with air bubbles and, in some mixes, partially coalesced fat. Hold ambient temperature and the time between removing and measuring fixed where possible. Shape changes base area and center of mass, so standardize shaping when mix composition is the independent variable."
+        ],
+        [
+          "Worked density comparison",
+          "Equal 100 mL volumes of liquid mix and frozen product weigh 108 g and 81 g after taring the container. Approximate volume increase is 100 × (108 − 81)/81 ≈ 33%. In the tournament the supervisor measures height. This separate overrun calculation can explain a trial result, but neither volume nor overrun alone determines a five-second pass."
+        ]
+      ],
+      "question": "Mix A and B have equal overrun. A collapses sooner under identical shape and temperature. Give a plausible structural difference and one measurement that would test it.",
+      "answer": "Different ice fraction or fat network structure could change resistance to slump. Measure starting frozen temperatures and height as a function of time, or compare mass remaining over a standardized drainage setup. Equal overrun limits the air-volume explanation without excluding a difference in bubble size or distribution.",
+      "sources": [
+        "FS-ICE",
+        "FS-FREEZE",
+        "FS-MUN",
+        "FS-MUSE"
+      ]
+    },
+    {
+      "id": "fsb-observed",
+      "chapter": "Freezing, shape and measured evidence",
+      "title": "Two measured soft ice creams",
+      "deck": "Use matched measurements to decide whether overrun explains a meltdown difference.",
+      "panels": [
+        [
+          "Observed experiment",
+          "Mun and colleagues compared Jersey- and Holstein-milk soft ice creams. Each 40 g test portion drained through a 5 mm mesh at 25 °C. Table 4 reports the first drop, mass retained at 45 minutes and overrun. Entries are mean ± SD, where SD describes the spread of observations. Residual mass is a different outcome from event mound height."
+        ],
+        [
+          "Work the contrasts",
+          "Differences from the reported means are 5.60 minutes to first drop and 80.87 percentage points in residual mass after 45 minutes. The overrun means differ by only 1.18 percentage points and the paper reports no significant difference in overrun. The starting mixes also differed in composition."
+        ],
+        [
+          "Design the transfer",
+          "To investigate whether fat caused the observed behavior, compare mixes with different fat levels while holding the other ingredients and preparation as comparable as practical. Give each trial the same initial mass, start temperature and measurement interval. A measured industrial result creates a specific hypothesis to test with the event’s bag method."
+        ]
+      ],
+      "question": "A teammate concludes that higher overrun caused the Jersey product to retain more mass. Use two reported observations to critique the claim, then name a control a new trial should use.",
+      "answer": "Jersey had the much greater retained mass and the slightly lower reported mean overrun. The overrun means were statistically similar by the study’s test. Match formulation except for the variable being tested and hold the freezing and drainage conditions fixed. The comparison supports a difference between these products without isolating an ingredient.",
+      "sources": [
+        "FS-MUN",
+        "FS-MUSE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/melt-observed.svg",
+          "caption": "Mass retained after 45 minutes, measured at 25 °C. Means with one SD from Mun et al. (2026), Table 4. The Holstein error bar stops at zero.",
+          "alt": "Jersey retained about 92 percent and Holstein about 11 percent. The Holstein spread is larger.",
+          "full_width": true,
+          "after_panel": 0,
+          "print_width_pt": 446
+        }
+      ],
+      "table": {
+        "headers": [
+          "Milk",
+          "First drop (min)",
+          "Mass left at 45 min",
+          "Overrun"
+        ],
+        "rows": [
+          [
+            "Jersey",
+            "8.77 ± 2.09",
+            "91.96 ± 0.85%",
+            "33.55 ± 3.54%"
+          ],
+          [
+            "Holstein",
+            "3.17 ± 0.01",
+            "11.09 ± 12.32%",
+            "34.73 ± 3.63%"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "fsb-identities",
+      "chapter": "Dairy labels, nutrition and preservation",
+      "title": "What the product name specifies",
+      "deck": "Separate a product standard, a nutrient claim and a competition measurement.",
+      "panels": [
+        [
+          "Read standards in context",
+          "The U.S. standard for packaged milk under 21 CFR 131.110 specifies at least 3.25% milkfat and 8.25% milk solids other than fat. Heavy cream has at least 36% milkfat, and half-and-half falls from 10.5% to under 18%. The butter definition specifies at least 80% milkfat by weight. The general plain ice cream standard specifies at least 10% milkfat, with provisions for flavors and solids."
+        ],
+        [
+          "Claims answer narrower questions",
+          "A fat-free claim generally means under 0.5 g fat per reference amount and labeled serving, subject to the rule’s conditions. A reduced-fat claim generally requires at least 25% less fat than an appropriate reference food. In plain fluid milk, a 2% fat label describes a mass fraction, while percentage reduction compares two products."
+        ],
+        [
+          "Bench endpoint versus identity",
+          "The event calls the frozen mound ice cream and weighs drained butter as the product. The event tests do not by themselves establish commercial identity, product composition or percent milkfat. A calculated butter mass cannot be renamed laboratory-pure fat without a composition measurement."
+        ]
+      ],
+      "question": "A 2% milk is compared with a matched 3.25% milk. Calculate the percentage reduction in fat by mass fraction. Does 2% mean the reduction is 2%?",
+      "answer": "The relative reduction is 100 × (3.25 − 2.00)/3.25 ≈ 38.5%. The difference is 1.25 percentage points and the new fat mass fraction is 2%. A label claim also depends on the appropriate reference and rule conditions.",
+      "sources": [
+        "FS-MILK",
+        "FS-CREAM",
+        "FS-HALF",
+        "FS-BUTTER-US",
+        "FS-ICE-US",
+        "FS-CLAIMS",
+        "FS-RULE"
+      ]
+    },
+    {
+      "id": "fsb-labels",
+      "chapter": "Dairy labels, nutrition and preservation",
+      "title": "Read two labels on the same basis",
+      "deck": "Compare quantity per serving, ingredient order, Daily Value and food source.",
+      "panels": [
+        [
+          "Use one denominator first",
+          "Nutrition Facts lists quantities by serving. Multiply by servings eaten or convert both to the same volume or mass. Ingredient lists are generally in descending order by weight, subject to regulatory exceptions. Total sugars include naturally occurring and added sugars. Added sugars are shown as part of total sugars."
+        ],
+        [
+          "A modeled label pair",
+          "Two products have the numbers below. The oat beverage is a fictional fortified example. Many plant beverages differ in protein, fat profile, calcium, vitamin D and added sugar. A label for one brand does not characterize the category. Plain lactose-free dairy can still list sugar from lactose hydrolysis products."
+        ],
+        [
+          "What a claim tells you",
+          "A calcium-fortified plant beverage can match or exceed one dairy product’s calcium in a given quantity while supplying less protein. Compare which nutrients are naturally present and which are added from the ingredient list when available."
+        ]
+      ],
+      "question": "On an equal 240 mL basis, by how much does the modeled oat beverage exceed the dairy milk’s calcium, and by how much does it fall short on protein?",
+      "answer": "Two oat servings give 240 mL, 350 mg calcium and 2 g protein. Compared with dairy milk at the same volume, it supplies 50 mg more calcium and 6 g less protein. The answer depends on the stated fictional products.",
+      "sources": [
+        "FS-FDA-LABEL",
+        "FS-LABEL-ORDER",
+        "FS-FDA-PLANT"
+      ],
+      "table": {
+        "headers": [
+          "Illustrative product",
+          "Serving",
+          "Protein",
+          "Calcium",
+          "Added sugar"
+        ],
+        "rows": [
+          [
+            "Plain dairy milk",
+            "240 mL",
+            "8 g",
+            "300 mg",
+            "0 g"
+          ],
+          [
+            "Fortified oat beverage",
+            "120 mL",
+            "1 g",
+            "175 mg",
+            "3 g"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "fsb-nutrients",
+      "chapter": "Dairy labels, nutrition and preservation",
+      "title": "A Daily Value and an adolescent RDA",
+      "deck": "Distinguish a labeling reference from an age-specific intake target.",
+      "panels": [
+        [
+          "Calcium and vitamin D",
+          "For ages 9–18, the U.S. calcium RDA is 1,300 mg per day and the vitamin D RDA is 15 µg (600 IU) per day. Calcium contributes to bones and teeth and also supports functions such as muscle contraction. Vitamin D helps calcium absorption and adequate mineralization. Severe deficiency during growth can lead to rickets. Low calcium intake over time can compromise bone accumulation."
+        ],
+        [
+          "What else to check",
+          "Dairy can contribute protein, phosphorus, riboflavin and vitamin B12. Phosphorus supports bone mineral and cellular energy transfer. Its RDA is 1,250 mg for ages 9–18. B12 supports normal red blood cell formation and nerve function. U.S. packaged-food labels typically list vitamin D, calcium, iron and potassium even when other micronutrients are absent from the panel. Check the product’s fortification."
+        ],
+        [
+          "Same amount, different percent",
+          "For ordinary U.S. labels for ages 4 and up, the Daily Value for vitamin D is 20 µg. A serving with 3 µg contributes 15% DV. It supplies 20% of the 15 µg adolescent RDA. The calcium DV is 1,300 mg, coincidentally matching the 9–18 RDA."
+        ]
+      ],
+      "question": "A drink provides 260 mg calcium and 2.5 µg vitamin D. Calculate percentage of the adolescent RDA for each and the vitamin D percentage using the FDA label’s DV.",
+      "answer": "Calcium is 20% of 1,300 mg. Vitamin D is about 16.7% of 15 µg for ages 9–18 and 12.5% using the 20 µg FDA Daily Value. A label may round its printed percentage under the applicable rules.",
+      "sources": [
+        "FS-ODS-CAL",
+        "FS-ODS-D",
+        "FS-ODS-P",
+        "FS-ODS-B12",
+        "FS-FDA-LABEL",
+        "FS-FDA-DV"
+      ]
+    },
+    {
+      "id": "fsb-allergy",
+      "chapter": "Dairy labels, nutrition and preservation",
+      "title": "Lactose intolerance and milk allergy",
+      "deck": "Follow the relevant molecule from the label to its biological effect.",
+      "panels": [
+        [
+          "Lactase versus the immune response",
+          "Lactase acts in the small intestine. When too little lactose is digested, it can reach the large intestine, where microbial metabolism and fluid movement can contribute to symptoms. Milk allergy involves immune reactions to milk proteins, such as caseins or whey proteins. The two mechanisms differ even if some symptoms overlap."
+        ],
+        [
+          "Lactose-free dairy",
+          "Hydrolysis or separation can lower lactose without removing milk protein. A carton can say lactose-free and still require milk allergen declaration. Whey, caseinate and other milk-derived ingredients are relevant to the protein question. Low-fat and fat-free dairy still typically contain the major milk proteins."
+        ],
+        [
+          "Plant substitutes",
+          "A plant beverage may avoid milk as a formulated ingredient and still contain other allergens, such as soy or tree nuts. Read the specific ingredient and allergen declarations and the manufacturer’s facilities information if relevant to an exercise. The FDA naming guidance for plant-based milk alternatives is a draft, so distinguish it from regulations."
+        ]
+      ],
+      "question": "A set of labels shows lactose-free cow’s milk, an oat drink with added calcium, and a low-fat cow’s milk. Which label clue alone is insufficient to exclude milk protein?",
+      "answer": "All three short front-label claims are insufficient as a stand-alone check. The two dairy products still contain milk proteins in ordinary formulations. For the oat drink, use the ingredient and allergen statements to establish the actual product.",
+      "sources": [
+        "FS-NIDDK",
+        "FS-FDA-ALLERGY",
+        "FS-FDA-PLANT",
+        "FS-LACTOSE"
+      ]
+    },
+    {
+      "id": "fsb-preserve",
+      "chapter": "Dairy labels, nutrition and preservation",
+      "title": "Heat treatment, refrigeration and packaging",
+      "deck": "Identify what part of the preservation system a change protects.",
+      "panels": [
+        [
+          "Pasteurization",
+          "Pasteurization uses a validated time–temperature treatment to reduce pathogens. Common U.S. schedules for ordinary milk include 63 °C for 30 minutes and 72 °C for 15 seconds. Higher-fat, sweetened or other specific products can have different requirements. These are regulated process comparisons, not directions for treating raw milk at the bench."
+        ],
+        [
+          "Cold storage and shelf stability",
+          "Refrigeration slows many changes but does not make a contaminated product sterile. Ultra-high-temperature treatment paired with suitable aseptic packaging can make unopened product shelf-stable according to its label. After opening, new contamination can enter. Dehydration lowers available water, while reconstitution restores a water-rich product."
+        ],
+        [
+          "Separate other processes",
+          "Homogenization changes globule size. Fat separation changes composition. Neither is a substitute for pasteurization. Culturing lowers pH and changes texture and flavor under controlled manufacturing conditions. Heat treatment after culturing can reduce live organisms."
+        ]
+      ],
+      "question": "A sample has tiny dispersed fat droplets and holds them evenly for days. Can those observations prove that the milk was pasteurized or that its package is shelf-stable?",
+      "answer": "No. They support physical homogenization or a stable emulsion. Pasteurization requires process evidence. Shelf stability also depends on the product’s validated treatment, packaging, storage conditions and whether the package is open.",
+      "sources": [
+        "FS-PMO",
+        "FS-FDA-METHOD",
+        "FS-GOFF",
+        "FS-CULTURE"
+      ]
+    },
+    {
+      "id": "fsb-culture",
+      "chapter": "Dairy labels, nutrition and preservation",
+      "title": "Starter culture, live culture and probiotic",
+      "deck": "Connect microbial acidification to changes in protein and flavor.",
+      "panels": [
+        [
+          "The acid pathway",
+          "During yogurt manufacture, approved starter cultures convert some lactose to lactic acid. The lower pH changes casein micelle interactions and forms a gel. The event’s food-acid bench gives a faster illustration of the pH mechanism. Culture, flavor and product history differ between the processes."
+        ],
+        [
+          "Choose the precise claim",
+          "A starter performs a technological function. A product may contain live cultures at sale, or it may be heat-treated after culturing. A probiotic claim concerns living organisms and evidence of a health benefit associated with defined organisms and conditions. A fermentation label alone does not establish the benefit."
+        ],
+        [
+          "Organic production and product chemistry",
+          "Organic claims describe production, handling and certification under the USDA program. The ‘organic’ multi-ingredient category generally requires at least 95% organic ingredients, excluding water and salt. The claim does not measure past wet-curd yield, fat fraction or whether a product was heat-treated after culturing."
+        ]
+      ],
+      "question": "Two products contain the same calcium per serving. A is certified organic and heat-treated after culturing. B lists named live cultures. Can the nutrition number, certification or culture list alone establish probiotic benefit?",
+      "answer": "No. Calcium documents a nutrient. Organic certification applies to production and handling. A list may identify the organisms but a probiotic benefit needs relevant evidence for those organisms and conditions, including viability.",
+      "sources": [
+        "FS-CULTURE",
+        "FS-NCCIH",
+        "FS-USDA"
+      ]
+    },
+    {
+      "id": "fsb-ice-bench",
+      "chapter": "The dairy bench",
+      "title": "Ice cream that stands five seconds",
+      "deck": "Measure a repeatable endpoint across the cold-bath decisions.",
+      "panels": [
+        [
+          "Keep the two liquids apart",
+          "Under §3.b.i use up to 125 mL of provided milk product, up to 15 mL sugar and optionally up to 1.2 mL vanilla. The outside bag is half full of ice with up to 90 mL salt. Start with matched milk temperature and bath load for your trials. Seal the smaller bag first, then seal the outer bag."
+        ],
+        [
+          "Track preparation and reveal",
+          "Shake the sealed bags as directed. The printed procedure notes about 5–10 minutes before removing the product. Arrange the timing with the supervisor, inspect the outside bag for leaks, and keep the product on the allowed surface. You can hand shape it. Count the full five seconds before the official height is measured."
+        ],
+        [
+          "Measure both potential sources of height",
+          "A narrow, tall mound can lose stability. A very wide mound can stand easily but give up height. Test shaping separately from formulation. Compare a stable measured height across repeat batches while using consistent time out of the bath. Record an early collapse separately from a low but valid height."
+        ]
+      ],
+      "question": "Two practice batches reach the same internal temperature. One stacks to 128 mm but slumps by three seconds. Another stays at 106 mm through five seconds. Which has a defensible competition-style score?",
+      "answer": "The first shape lacks a valid five-second height under the stated conditions. The second has a qualifying rounded height of 106 mm, worth 10.6 points. A controlled follow-up could test the base footprint without changing the mix.",
+      "sources": [
+        "FS-RULE",
+        "FS-ICE",
+        "FS-FREEZE"
+      ],
+      "worksheet": {
+        "kind": "worksheet",
+        "id": "fsb-ice-log",
+        "title": "Ice cream height and stability",
+        "purpose": "Use a separate log for each independent variable. Record a collapsed shape separately.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Conditions held constant",
+            "fields": [
+              {
+                "label": "Milk type, amount and starting temperature",
+                "lines": 1
+              },
+              {
+                "label": "Ice and salt amounts, agitation and shaping method",
+                "lines": 2
+              },
+              {
+                "label": "Variable and levels",
+                "lines": 1
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Repeated trials",
+            "columns": [
+              "Trial and level",
+              "Shake (min)",
+              "Temp. (°C)",
+              "5 s pass?",
+              "Height (mm)"
+            ],
+            "widths": [
+              0.24,
+              0.18,
+              0.18,
+              0.18,
+              0.22
+            ],
+            "rows": 5,
+            "row_height": 28
+          },
+          {
+            "kind": "fields",
+            "title": "Analysis",
+            "fields": [
+              {
+                "label": "Best comparison supported",
+                "lines": 2
+              },
+              {
+                "label": "Next trial and one setup check",
+                "lines": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fsb-curd-bench",
+      "chapter": "The dairy bench",
+      "title": "Curd mass after a controlled drain",
+      "deck": "Use tare, timed separation and actual observations to compare yields.",
+      "panels": [
+        [
+          "Follow the event scale",
+          "Measure 120 mL of supplied milk and weigh the milk. The milk should be near room temperature. Choose the dose and delivery method for the supplied acid and record both. Gently swirl or stir for 30 seconds, and rest about five minutes. Fasten the cheesecloth over a receiving beaker. The FAQ allows a fastener such as a rubber band."
+        ],
+        [
+          "Drain on the same clock",
+          "Drain for 15 minutes. Set the drain timer when the mixture starts going through the cloth using a consistent convention. Follow the supervisor’s weighing protocol, including whether curds may stay in the original drained vessel. Subtract the empty container mass. Loss to the original vessel or wet un-tared cloth biases the comparison."
+        ],
+        [
+          "Compare yield and score separately",
+          "If milk mass is 123.0 g and net curd is 13.8 g, wet curd yield is 11.2% of starting milk mass. If the supervisor’s mass is 15.0 g, the score is 9.2 points. Both numbers are useful, but use the supervisor mass for the competition score. Wet curd includes retained liquid."
+        ]
+      ],
+      "question": "One team measures 14.6 g after 15 minutes. Another measures 18.1 g after five minutes with the same milk. Name a plausible confound and one way to improve the comparison.",
+      "answer": "Early weighing can leave more entrained whey in the second sample. Match drain start and duration, cloth setup and tare. If the two wet masses still differ, additional moisture or composition measurements can test the mechanism.",
+      "sources": [
+        "FS-RULE",
+        "FS-FAQ",
+        "FS-PROTEINS"
+      ],
+      "worksheet": {
+        "kind": "worksheet",
+        "id": "fsb-curd-log",
+        "title": "Curd separation and yield",
+        "purpose": "Record the net product mass and wet yield separately from the supervisor comparison.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Conditions held constant",
+            "fields": [
+              {
+                "label": "Milk source, starting mass and temperature",
+                "lines": 1
+              },
+              {
+                "label": "Acid, vessel, agitation, rest, and cloth setup",
+                "lines": 2
+              },
+              {
+                "label": "Variable and levels",
+                "lines": 1
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Repeated trials",
+            "columns": [
+              "Trial and level",
+              "Milk (g)",
+              "Curd (g)",
+              "Yield (%)",
+              "Cloth / whey notes"
+            ],
+            "widths": [
+              0.23,
+              0.16,
+              0.16,
+              0.16,
+              0.29
+            ],
+            "rows": 5,
+            "row_height": 28
+          },
+          {
+            "kind": "fields",
+            "title": "Analysis",
+            "fields": [
+              {
+                "label": "A comparison that supports the conclusion",
+                "lines": 2
+              },
+              {
+                "label": "One possible retained-liquid or transfer effect",
+                "lines": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fsb-butter-bench",
+      "chapter": "The dairy bench",
+      "title": "Butter grains before the final scale reading",
+      "deck": "Distinguish incomplete churning from retained liquid.",
+      "panels": [
+        [
+          "Start at the same benchmark",
+          "The task gives 150 mL heavy cream. Weigh the cream and record its starting temperature near 13 °C. Use the 500–600 mL lidded plastic container and make sure the lid is seated before shaking. Headspace and shaking motion affect the collision and foam process."
+        ],
+        [
+          "Identify the process endpoint",
+          "Whipped appearance can come before butter grains. Continue as directed until distinct solid particles and separated liquid appear. Drain the liquid portion per the instructions and weigh the butter. Evaluate whether very small grains remain in the buttermilk or stick to the container."
+        ],
+        [
+          "Read mass carefully",
+          "A larger drained mass can mean better fat recovery, more retained liquid, or both. The event score is based on the measured butter mass compared with the supervisor’s measured butter mass. For mechanism tests compare drain conditions, whey or buttermilk appearance, and the same attachment and transfer method."
+        ]
+      ],
+      "question": "You see dense white foam at four minutes and visible yellowish grains in a liquid at seven minutes. Which observation corresponds more directly to the event endpoint?",
+      "answer": "The latter shows the required distinct particle separation. Foam alone means air has been incorporated and does not show that the fat-rich grains have separated from buttermilk.",
+      "sources": [
+        "FS-RULE",
+        "FS-BUTTER"
+      ],
+      "worksheet": {
+        "kind": "worksheet",
+        "id": "fsb-butter-log",
+        "title": "Butter churning and recovery",
+        "purpose": "Record the separation time as well as the product mass. Use the same drainage procedure.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Conditions held constant",
+            "fields": [
+              {
+                "label": "Cream lot, milkfat, holding time and temperature",
+                "lines": 1
+              },
+              {
+                "label": "Container, motion pattern, drain and tare setup",
+                "lines": 2
+              },
+              {
+                "label": "Variable and levels",
+                "lines": 1
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Repeated trials",
+            "columns": [
+              "Trial and level",
+              "Start (°C)",
+              "Separate (min)",
+              "Butter (g)",
+              "Liquid / grain notes"
+            ],
+            "widths": [
+              0.22,
+              0.16,
+              0.2,
+              0.16,
+              0.26
+            ],
+            "rows": 5,
+            "row_height": 28,
+            "row_height_pt": 25
+          },
+          {
+            "kind": "fields",
+            "title": "Analysis",
+            "fields": [
+              {
+                "label": "Best explanation with evidence",
+                "lines": 2
+              },
+              {
+                "label": "How the next trial will isolate one variable",
+                "lines": 2
+              }
+            ]
+          }
+        ],
+        "paragraph_gap_pt": 2.5
+      }
+    },
+    {
+      "id": "fsb-measure",
+      "chapter": "The dairy bench",
+      "title": "Net mass, ratios and false precision",
+      "deck": "Carry the same unit and measurement resolution into the result.",
+      "panels": [
+        [
+          "Weigh by difference",
+          "Record the mass of the empty receiving container and its loaded mass, or tare it first. Do not count a filter or drain vessel as product. A scale displaying tenths of a gram does not establish a hundredth of a gram. Write the units beside every reading."
+        ],
+        [
+          "Check an upper bound",
+          "Heavy cream with a package fat declaration of 36% by mass and a 148 g starting mass would contain about 53.3 g milkfat before losses, if that fraction is accurate for the sample. A drained butter mass above 53.3 g need not violate mass conservation because butter may contain water and other solids. Butter mass and milkfat mass are different quantities."
+        ],
+        [
+          "Comparison ratios",
+          "Divide grams by grams for yield or relative score. For a volume denominator, the resulting units are grams per milliliter. The two are only numerically similar when the density happens to be near one."
+        ]
+      ],
+      "question": "A team writes 21.37 g of curd from a balance that reads to 0.1 g. Gross is 48.6 g and tare is 27.2 g. What result should go into the comparison?",
+      "answer": "The displayed subtraction is 21.4 g. Record the gross and tare measurements and use 21.4 g. The display does not justify the extra hundredths. Also report the actual drainage interval.",
+      "sources": [
+        "FS-RULE",
+        "FS-BUTTER",
+        "FS-MILK"
+      ]
+    },
+    {
+      "id": "fsb-notebook",
+      "chapter": "Nine notebook experiments",
+      "title": "From a controlled question to an impounded entry",
+      "deck": "Make each of the first three forms per task complete and traceable.",
+      "panels": [
+        [
+          "Specify the comparison",
+          "Identify product, independent variable and its values, and a measured dependent variable. Specify what stays constant. A controlled condition such as 13 °C and a control batch at a defined comparison setting serve different purposes."
+        ],
+        [
+          "Share controls without losing traceability",
+          "The official Nov 2 answer permits a standard batch as a common control. Record its ID, recipe, time, conditions and measurements beside each comparison. Compare to a fresh control when the ingredients or storage make the old batch unsuitable. Replicate if time and material allow."
+        ],
+        [
+          "Use the official form",
+          "The form asks for team, members and date, then product, variable, controls, results, analysis and a photo of the product or experiment. Write units and actual readings. Include uncertainty, what changed, and a one-sentence conclusion. A photograph of a labeled measurement setup helps explain which sample was recorded."
+        ],
+        [
+          "Pack for scoring",
+          "Group entries by task and put the strongest first three for each task in the order you intend them graded. The FAQ accepts a three-ring binder, notebook or stapled papers. Submit for impound. Keep your equipment and exam reference separate."
+        ]
+      ],
+      "question": "Entry A changes both the amount of sugar and the shake time. Entry B repeats the same control batch and changes only sugar amount. Which supports a cleaner inference, and what record must accompany the shared control?",
+      "answer": "Entry B isolates the sugar comparison. Record the control’s ID, conditions, date, measured results and relevant photos so its comparison is interpretable. If the standard batch changed through storage or handling, use a matched fresh control.",
+      "sources": [
+        "FS-RULE",
+        "FS-FAQ",
+        "FS-FORM"
+      ],
+      "model": {
+        "path": "interactives/bench.html",
+        "label": "Rehearse the lab timing and compare scores"
+      }
+    },
+    {
+      "id": "fsb-ice-plans",
+      "chapter": "Nine notebook experiments",
+      "title": "Three experiments for the cold bath",
+      "deck": "Choose one independent variable per form and keep the endpoint the same.",
+      "panels": [
+        [
+          "A repeatable control",
+          "Use the same milk lot and amount, initial temperatures, bags, ice load, mixing method and shaping as appropriate to the assigned variable. Set a baseline within the rule amounts. Compare at least two levels of the assigned variable for that experiment. Log whether the mound stands for five seconds and record the height of qualifying mounds."
+        ],
+        [
+          "Measure conditions that drift",
+          "Brine warms with time. Prepare fresh equal ice loads for comparisons or document a defensible shared control. Compare shake order across repetitions so the second batch is not always exposed to a warmer room or a tired shaker."
+        ]
+      ],
+      "question": "For the external salt study, the low-salt batch was shaken gently and the high-salt batch was shaken vigorously. What does the evidence support?",
+      "answer": "The result compares two coupled changes. Repeat with agitation held constant and the salt amount alone changed. Compare the cold-bath conditions and stable height to evaluate the proposed mechanism.",
+      "sources": [
+        "FS-RULE",
+        "FS-FAQ",
+        "FS-FORM",
+        "FS-ICE"
+      ],
+      "table": {
+        "headers": [
+          "Independent variable",
+          "Example levels for practice",
+          "Hold constant"
+        ],
+        "rows": [
+          [
+            "Sugar addition",
+            "5, 10, 15 mL",
+            "Base, outer bath, shake time and shape"
+          ],
+          [
+            "Outside salt volume",
+            "30, 60, 90 mL",
+            "Inner mix, initial ice and shake motion"
+          ],
+          [
+            "Agitation time",
+            "5, 7.5, 10 min",
+            "Same rates, load, temperature and shape"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "fsb-curd-plans",
+      "chapter": "Nine notebook experiments",
+      "title": "Three ways to compare acid curds",
+      "deck": "Separate acid dose, ingredient type and milk temperature.",
+      "panels": [
+        [
+          "Use safe school ingredients",
+          "Use pasteurized milk and food acids under adult supervision. Define acid dose with the same dropper or an allowed calibrated measuring method. Record the ingredient and starting milk mass. Use the rule timing and cloth procedure as the comparison baseline unless the one planned practice variable explicitly changes a condition."
+        ],
+        [
+          "Interpret equal-volume acid labels",
+          "Lemon juice and vinegar can have different acid type and acidity even at equal volumes. Testing acid source is a valid ingredient comparison, and it cannot isolate molecular identity or pH without additional controls. In a dose experiment use one product and one lot."
+        ]
+      ],
+      "question": "At higher acid dose, a batch yields heavier curds but also cloudy whey. What should the photo and results record before you infer improved protein recovery?",
+      "answer": "Record the milk mass, drain time, net wet mass, whey clarity and collect a dated photo of the labeled sample and liquid. Greater mass may reflect retained liquid. Additional solids and protein measurements would be needed for a recovery claim.",
+      "sources": [
+        "FS-RULE",
+        "FS-FAQ",
+        "FS-FORM",
+        "FS-PROTEINS"
+      ],
+      "table": {
+        "headers": [
+          "Independent variable",
+          "Example comparison",
+          "Hold constant"
+        ],
+        "rows": [
+          [
+            "Dose of one food acid",
+            "Three recorded volumes from the same lot",
+            "Milk, acid identity, temperature, drain"
+          ],
+          [
+            "Acid source",
+            "Supplied vinegar versus lemon juice at equal measured dose",
+            "Milk and timing, record acidity"
+          ],
+          [
+            "Start temperature",
+            "Two teacher-approved near-room settings",
+            "Milk, one acid dose, cloth and drain"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "fsb-butter-plans",
+      "chapter": "Nine notebook experiments",
+      "title": "Three ways to compare churning",
+      "deck": "Record the time to distinct grains and the same drained endpoint.",
+      "panels": [
+        [
+          "A defined baseline",
+          "Use 150 mL cream from one lot, a permitted container and about 13 °C as the repeatable benchmark. Record the same weighing, drain and stopping conventions. A practice comparison can vary one parameter intentionally. Changing container capacity changes headspace and may also change wall geometry, so treat this plan as comparing two container setups. Return to the tournament procedure during the timed rehearsal."
+        ],
+        [
+          "Keep the measurement fair",
+          "Count strokes with a metronome or partner during supervised practice if desired. At a tournament follow the allowed-equipment list and approved sources of timing. Randomize trial order where possible and keep the rest and starting conditions fixed."
+        ]
+      ],
+      "question": "The faster shake trial is also warmer than its control. Why might the observed shorter separation time be ambiguous?",
+      "answer": "Temperature changes solid-fat fraction and could alter churning itself. Match the starting temperature and prior holding time when comparing shake rate. Record separation time and product mass because the easiest separation may not yield the largest standardized mass.",
+      "sources": [
+        "FS-RULE",
+        "FS-FAQ",
+        "FS-FORM",
+        "FS-BUTTER"
+      ],
+      "table": {
+        "headers": [
+          "Independent variable",
+          "Example comparison",
+          "Hold constant"
+        ],
+        "rows": [
+          [
+            "Starting temperature",
+            "Cooler trial versus the 13 °C control",
+            "Cream lot, holding protocol, container and motion"
+          ],
+          [
+            "Shake rate",
+            "Two sustainable rates, counted per minute",
+            "Temperature, starting amount, container"
+          ],
+          [
+            "Container capacity",
+            "500 versus 600 mL permitted vessels of the same shape family",
+            "Same 150 mL, temperature and motion"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "fsb-variability",
+      "chapter": "Nine notebook experiments",
+      "title": "Choose an experiment that survives repetition",
+      "deck": "Report spread and unsuccessful trials as evidence for the next decision.",
+      "panels": [
+        [
+          "A modeled height data set",
+          "Control values were 94, 101 and 96 mm. A changed treatment gave 110 and 103 mm, plus one collapse before five seconds. These numbers are practice data. In the notebook document all qualifying measurements, invalid outcomes and decisions for your own trials."
+        ],
+        [
+          "Do not average away reliability",
+          "The control has a mean of 97 mm across three valid trials. The changed treatment averages 106.5 mm among two valid observations, but passed only twice. Writing its conditional mean without the collapse hides an important result. Compare both height and pass fraction."
+        ],
+        [
+          "Make a next-test decision",
+          "A team seeking a dependable tournament score could keep the control or retest near the altered settings with better stabilization. A changed treatment only becomes a clearer improvement when its pass consistency and height hold up on repeated batches."
+        ]
+      ],
+      "question": "What happens if the two valid heights for the changed treatment are averaged and the failed attempt is omitted from the record?",
+      "answer": "The reported mean becomes 106.5 mm, but a reader cannot see that one in three attempts collapsed. Record the replaced or failed trial and explain why it does or does not enter the height average. Report both performance metrics.",
+      "sources": [
+        "FS-RULE",
+        "FS-FORM"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/height-repeat.svg",
+          "caption": "Practice data show the conditional height and the failed trial as separate outcomes.",
+          "alt": "Control has three valid heights between 94 and 101 millimeters. Changed condition has heights 103 and 110 and one collapse.",
+          "full_width": true,
+          "after_panel": 0,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "fsb-practice-label",
+      "chapter": "Competition practice",
+      "title": "Station 1 · Read the product claim",
+      "deck": "8 points · Interpret a per-serving label and identify the relevant regulation.",
+      "panels": [
+        [
+          "Supplied packet",
+          "A lactose-free, reduced-fat milk label shows a 240 mL serving, 5 g fat, 8 g protein, 12 g total sugars, 0 g added sugars, 260 mg calcium and 3 µg vitamin D. A matched reference milk lists 8 g fat per 240 mL. The ingredients include lactase, vitamin A and vitamin D."
+        ],
+        [
+          "Score by decision",
+          "Give 2 for the relative fat calculation, 2 for the calcium percentage, 2 for the difference between total and added sugars, and 2 for connecting lactose-free to the relevant allergen."
+        ]
+      ],
+      "question": "Find the relative fat reduction and the adolescent calcium RDA percentage. Explain how 12 g total sugar and zero added sugar can coexist and whether the carton supplies evidence of milk protein.",
+      "answer": "The fat reduction is 100 × (8 − 5)/8 = 37.5%. Calcium is 260/1300 = 20% of the adolescent RDA. Naturally occurring lactose or the sugars made from it can contribute to total sugar without an ingredient adding sugar. The cow’s milk ingredient and protein amount show the lactose-free label does not exclude milk protein.",
+      "sources": [
+        "FS-LABEL-ORDER",
+        "FS-CLAIMS",
+        "FS-FDA-LABEL",
+        "FS-ODS-CAL",
+        "FS-FDA-ALLERGY"
+      ]
+    },
+    {
+      "id": "fsb-practice-process",
+      "chapter": "Competition practice",
+      "title": "Station 2 · Trace the continuous phase",
+      "deck": "8 points · Compare heat, acid and mechanical processing.",
+      "panels": [
+        [
+          "Three samples",
+          "A is cream before shaking. B is worked butter made from well-drained grains. C is the liquid collected under the cheesecloth after acidifying cow’s milk near pH 4.6. All were prepared under the stated procedure. A fourth demonstration heats milk and observes a thin skin."
+        ],
+        [
+          "Score by mechanism",
+          "Give 2 for each continuous phase in A and B, 2 for identifying a dissolved component of C, and 2 for a defensible mechanism for the surface film."
+        ]
+      ],
+      "question": "Name the continuous phase in A and B, give a likely sugar in C, and explain why the heated skin does not give the same information as the acid curd.",
+      "answer": "Cream is oil in a water-rich continuous phase. Worked butter has fat as the continuous phase. Lactose is soluble and can be present in the drained whey. Surface evaporation and heat concentrate milk components into a skin; low pH produces an aggregated casein network, with different evidence and conditions.",
+      "sources": [
+        "FS-PROTEINS",
+        "FS-LACTOSE",
+        "FS-BUTTER",
+        "FS-DAIRY-PHYSICS"
+      ]
+    },
+    {
+      "id": "fsb-practice-freeze",
+      "chapter": "Competition practice",
+      "title": "Station 3 · Solve a cold-bath problem",
+      "deck": "9 points · Separate a dilute estimate from what the product actually did.",
+      "panels": [
+        [
+          "Supplied model",
+          "Two dilute test solutions each contain 0.20 mol solute per kilogram of water. Solution P contains sucrose with i = 1. Solution Q contains sodium chloride with ideal i = 2. Use the water freezing constant 1.86 °C kg/mol. Two dairy practice bags prepared separately produce 115 mm at five seconds and 128 mm that collapses by four seconds."
+        ],
+        [
+          "Score by decision",
+          "Give 2 for each depression, 2 for using the five-second rule, 1 for computing score and 2 for one limitation of applying the solution model to real dairy."
+        ]
+      ],
+      "question": "Calculate both freezing point depressions. Identify the valid height and points. Explain why solution Q does not directly predict the milk temperature.",
+      "answer": "The predicted depressions are 0.372 °C and 0.744 °C. Only 115 mm lasted five seconds, so it earns 11.5 points. Q describes a dilute external test solution. The dairy bag has different solutes and heat transfer takes time. Actual concentrated brine also departs from ideal dissociation.",
+      "sources": [
+        "FS-RULE",
+        "FS-ICE",
+        "FS-OPENSTAX"
+      ]
+    },
+    {
+      "id": "fsb-practice-case",
+      "chapter": "Competition practice",
+      "title": "Station 4 · Tare, yield and score",
+      "deck": "9 points · Carry the same observations into two different ratios.",
+      "panels": [
+        [
+          "Supplied results",
+          "The weighed milk was 123.5 g. The dry empty collection cup was 24.4 g. Cup plus drained curd was 42.8 g. The supervisor’s drained curd mass was 19.0 g. The supplied measurements are modeled for practice."
+        ],
+        [
+          "Score by result",
+          "Give 2 for tare subtraction, 2 for wet yield, 2 for the competition score, and 3 for checking the measurement conditions before comparing a repeat."
+        ]
+      ],
+      "question": "Determine net product mass, wet yield and event score. A second run uses a wet cloth and drains for five minutes less. What is the limit of that comparison?",
+      "answer": "Net mass is 18.4 g. Wet yield is 18.4/123.5 ≈ 14.9%. Relative event score is 10 × 18.4/19.0 ≈ 9.68. Cloth moisture and shorter drainage can raise the wet mass or change transfer losses. Use matched drainage conditions and tared collection to compare the repeats.",
+      "sources": [
+        "FS-RULE",
+        "FS-PROTEINS"
+      ]
+    },
+    {
+      "id": "fsb-practice-notebook",
+      "chapter": "Competition practice",
+      "title": "Station 5 · Repair the experimental comparison",
+      "deck": "8 points · Choose one variable and improve the evidence.",
+      "panels": [
+        [
+          "Supplied record",
+          "A team reports 112 mm in a mound made from 125 mL whole milk shaken for 10 minutes and 97 mm from 100 mL half-and-half shaken for 6 minutes. They say whole milk caused the gain. There was one trial per condition, and only the taller product was photographed."
+        ],
+        [
+          "Score by design",
+          "Give 2 for naming the confounded factors, 2 for an improved design, 2 for matching the endpoint with repeated evidence and 2 for what should be documented."
+        ]
+      ],
+      "question": "Write a defensible two-condition experiment that could test whether milk product type affects stable height.",
+      "answer": "Use equal amounts of whole milk and half-and-half as the two levels, with matched starting temperature, bath, shake time and shaping. Repeat and test the same five-second endpoint. Record product lot and composition if known, every height and failed attempt, setup conditions, and dated photos assigned to their trials. The existing results compare coupled changes.",
+      "sources": [
+        "FS-RULE",
+        "FS-FORM",
+        "FS-FAQ",
+        "FS-ICE"
+      ]
+    },
+    {
+      "id": "fsb-practice-finish",
+      "chapter": "Competition practice",
+      "title": "Station 6 · Combine scores under time pressure",
+      "deck": "8 points · Apply the rule to three tasks and state one next decision.",
+      "panels": [
+        [
+          "Nationals practice case",
+          "The notebook earns 16.5. A declared 119.6 mm mound stands for five seconds and officials round the height to a whole millimeter. The curd and supervisor masses are 12.4 and 13.0 g. Butter and supervisor masses are 55.5 and 53.0 g. The written score is 82%, and the assessed cleanup deduction is 1.5 points."
+        ],
+        [
+          "Score by stage",
+          "Give 1 each for the ice and written points, 2 each for the curd and butter terms, and 2 for the complete total."
+        ]
+      ],
+      "question": "Compute the score. Then identify a comparison that could improve the butter experiment even if the bench score was already at its cap.",
+      "answer": "Ice rounds to 120 mm for 12.0. Curd is about 9.54. Butter earns 10 after the cap, and the exam earns 41. With the notebook and cleanup values, the sum is about 87.54. Butter practice can still improve repeatability, separate more quickly, or use matched draining and a solids comparison to check whether the high mass includes retained liquid.",
+      "sources": [
+        "FS-RULE",
+        "FS-BUTTER"
+      ]
+    }
+  ]
+}

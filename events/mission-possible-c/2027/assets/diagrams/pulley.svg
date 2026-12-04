@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" role="img"><title>Three branches supporting a moving pulley assembly</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<rect x="36" y="37" width="459" height="10" rx="0" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<text x="253" y="25" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="middle" font-weight="bold">Fixed upper structure</text>
+<circle cx="159" cy="76" r="20" fill="#e8f3ef" stroke="#176c6c" stroke-width="2"/>
+<circle cx="274" cy="76" r="20" fill="#e8f3ef" stroke="#176c6c" stroke-width="2"/>
+<path d="M140 188V76A19 19 0 0 1 178 76V179 A38 38 0 0 0 254 179V76 A20 20 0 0 1 294 76V149" stroke="#176c6c" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="216" cy="180" r="36" fill="#e8f3ef" stroke="#176c6c" stroke-width="2"/>
+<rect x="130" y="213" width="143" height="19" rx="2" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<line x1="141" y1="188" x2="141" y2="213" stroke="#173341" stroke-width="2"/>
+<line x1="216" y1="181" x2="216" y2="213" stroke="#173341" stroke-width="2"/>
+<rect x="275" y="149" width="38" height="30" rx="1" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<path d="M274 118V205H316V118" stroke="#475c64" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="140" y1="137" x2="140" y2="115" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="178" y1="137" x2="178" y2="115" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="254" y1="137" x2="254" y2="115" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="119" y="250" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Moving block</text>
+<text x="239" y="250" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">125 mm rise</text>
+<text x="359" y="165" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">375 mm input stroke</text>
+<line x1="326" y1="170" x2="326" y2="208" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="66" y="142" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#173341" text-anchor="start" font-weight="normal">Tie end</text>
+<line x1="112" y1="145" x2="137" y2="184" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

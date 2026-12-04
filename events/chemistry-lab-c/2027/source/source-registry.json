@@ -1,0 +1,120 @@
+{
+  "sources": [
+    {
+      "id": "CL-RULE",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "C14–C15, C73"
+    },
+    {
+      "id": "CL-FAQ",
+      "title": "Chemistry Lab C official clarification",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "October 28, 2026, reference sheets"
+    },
+    {
+      "id": "CL-EVENT",
+      "title": "2027 Chemistry Lab event page",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/chemistry-lab-c-0",
+      "locator": "National event resources"
+    },
+    {
+      "id": "CL-EXPECT",
+      "title": "Core Lab Expectations for Chemistry Events",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/ChemistryExpeC.pdf",
+      "locator": "Measurement and laboratory handling"
+    },
+    {
+      "id": "CL-OPEN-GENERAL",
+      "title": "Chemistry 2e: Atoms, Molecules and Ions",
+      "author": "Flowers et al., OpenStax",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-introduction",
+      "locator": "Chapters 1–4, including formula, unit and yield conventions"
+    },
+    {
+      "id": "CL-OPEN-GAS",
+      "title": "Chemistry 2e: Gases",
+      "author": "Flowers et al., OpenStax",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-introduction",
+      "locator": "Chapter 9, gas behavior and measurements"
+    },
+    {
+      "id": "CL-OPEN-RATE",
+      "title": "Chemistry 2e: Kinetics",
+      "author": "Flowers et al., OpenStax",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-introduction",
+      "locator": "Chapter 12, reaction rates and models"
+    },
+    {
+      "id": "CL-EIX-NITROGEN",
+      "title": "A different way to do gas laws, Part 1: Pressure–volume relationship",
+      "author": "John Eix, Chem 13 News, University of Waterloo",
+      "url": "https://uwaterloo.ca/centre-advanced-science-education/news/different-way-do-gas-laws-part-1-pressure-volume",
+      "publication_date": "September 2015",
+      "locator": "Fig. 3, student nitrogen readings from 60 to 30 mL",
+      "note": "Eleven compression and expansion pairs, the measured ambient pressure and gauge volume. The study guide recalculates absolute pressures, products and fits from the individual readings."
+    },
+    {
+      "id": "CL-WATER",
+      "title": "Water phase-change data",
+      "author": "NIST Chemistry WebBook, SRD 69",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4",
+      "locator": "Antoine vapor-pressure parameters"
+    },
+    {
+      "id": "CL-NOAA",
+      "title": "Trends in Atmospheric Carbon Dioxide",
+      "author": "NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography",
+      "url": "https://gml.noaa.gov/ccgg/trends/data.html",
+      "locator": "Annual mean Mauna Loa measurements, selected years"
+    },
+    {
+      "id": "CL-IPCC",
+      "title": "Earth’s Energy Budget, Climate Feedbacks and Climate Sensitivity",
+      "author": "IPCC Sixth Assessment Report Working Group I",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "locator": "Chapter 7, energy budget and greenhouse forcing"
+    },
+    {
+      "id": "CL-OZONE",
+      "title": "Antarctic Ozone Hole Annual Data",
+      "author": "NASA Ozone Watch",
+      "url": "https://ozonewatch.gsfc.nasa.gov/statistics/annual_data.html",
+      "locator": "Annual extrema, 2023 and 2024"
+    },
+    {
+      "id": "CL-WMO",
+      "title": "Twenty Questions and Answers About the Ozone Layer",
+      "author": "WMO and UNEP, NOAA Chemical Sciences Laboratory",
+      "url": "https://csl.noaa.gov/assessments/ozone/2022/twentyquestions/",
+      "locator": "2022 Scientific Assessment, ozone loss, polar clouds, and UV"
+    },
+    {
+      "id": "CL-HUTCHINSON",
+      "title": "A guided inquiry experiment for the measurement of activation energies in the biophysical chemistry laboratory",
+      "author": "Hutchinson, Bretz, Mettee and Smiley",
+      "url": "https://doi.org/10.1002/bmb.2005.494033022425",
+      "locator": "Figure 2 and Table II; Biochemistry and Molecular Biology Education 33, 123–127 (2005)"
+    },
+    {
+      "id": "CL-GULL-KEY",
+      "title": "GullSO Invitational, Chemistry Lab C answer key",
+      "author": "GullSO Invitational",
+      "url": "https://drive.google.com/file/d/1edoLsb9GPDnQ4bb9t8QROOmvJTCD44JZ/view",
+      "locator": "2025–26 invitational, p. 3, kinetics scoring",
+      "note": "Prior-season example of separate credit for a relationship, substitution and result."
+    },
+    {
+      "id": "CL-HAWK-KEY",
+      "title": "Hawk & Hornet, Chemistry Lab answer key",
+      "author": "Hawk & Hornet Invitational",
+      "url": "https://drive.google.com/file/d/1s7mmistIbgAGqJWDC5GR1NaS-L2u8hYh/view",
+      "locator": "2025–26 invitational, pp. 5–6, kinetics lab",
+      "note": "Prior-season practice that connects measured data to a rate law and the units of its constant."
+    }
+  ]
+}

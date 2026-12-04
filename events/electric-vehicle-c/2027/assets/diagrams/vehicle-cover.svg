@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 988" width="720" height="988" role="img"><title>A belt-drive electric vehicle approaching a bottle</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<defs><linearGradient id="sky" x2="0.85" y2="1"><stop stop-color="#102430"/><stop offset="1" stop-color="#26565b"/></linearGradient><linearGradient id="deck" x2="0.75" y2="1"><stop stop-color="#e7c992"/><stop offset="1" stop-color="#a76e42"/></linearGradient><linearGradient id="floor" x2="0.9" y2="1"><stop stop-color="#477779"/><stop offset="1" stop-color="#1d3a44"/></linearGradient><linearGradient id="glass" x2="1" y2="0.1"><stop stop-color="#63a0a6" stop-opacity=".6"/><stop offset=".45" stop-color="#dff4eb" stop-opacity=".87"/><stop offset="1" stop-color="#3f7881" stop-opacity=".75"/></linearGradient></defs>
+<rect width="720" height="988" fill="url(#sky)"/>
+<path d="M0 592L720 375V988H0Z" fill="url(#floor)"/>
+<path d="M-30 915L710 646M-30 729L733 450M-30 795L733 516M-30 980L733 701" stroke="#8db4b5" opacity=".25" stroke-width="2"/>
+<path d="M346 988L-68 731M664 988L50 626M788 823L244 499M796 620L465 440" stroke="#8db4b5" opacity=".18" stroke-width="2"/>
+<path d="M533 988L720 832V894L603 988Z" fill="#d1ad6c" opacity=".84"/>
+<path d="M79 808L365 892L657 758L504 671L164 710Z" fill="#10242e" opacity=".64"/>
+<g transform="rotate(-14 152 686)">
+<ellipse cx="162" cy="681" rx="30" ry="47" fill="#18282e"/>
+<ellipse cx="152" cy="686" rx="30" ry="47" fill="#263840" stroke="#789296" stroke-width="3"/>
+<ellipse cx="152" cy="686" rx="16.200000000000003" ry="25.380000000000003" fill="#91aaa8" stroke="#384c51" stroke-width="4"/>
+<ellipse cx="152" cy="686" rx="6.0" ry="9.4" fill="#425659"/>
+</g>
+<g transform="rotate(-14 357 611)">
+<ellipse cx="367" cy="606" rx="30" ry="47" fill="#18282e"/>
+<ellipse cx="357" cy="611" rx="30" ry="47" fill="#263840" stroke="#789296" stroke-width="3"/>
+<ellipse cx="357" cy="611" rx="16.200000000000003" ry="25.380000000000003" fill="#91aaa8" stroke="#384c51" stroke-width="4"/>
+<ellipse cx="357" cy="611" rx="6.0" ry="9.4" fill="#425659"/>
+</g>
+<path d="M104 695L378 594L543 671L268 778L104 710Z" fill="#6b4837" stroke="#4c382d" stroke-width="3"/>
+<path d="M104 695L378 594L543 671L268 763Z" fill="url(#deck)" stroke="#4b3931" stroke-width="3"/>
+<path d="M104 704L268 774L543 680M104 710L268 781L543 686" stroke="#c28d54" opacity=".8" stroke-width="2"/>
+<path d="M117 716L90 717L103 707" fill="#c5dad6" stroke="#233b40" stroke-width="2"/>
+<polygon points="184,661 275,625 327,648 234,687 184,673" fill="#203940" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<path d="M184 660l88 -34q10 4 12 10l-88 35q-8 -4 -12 -11z" stroke="#51625e" fill="#697e7f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196 665l88 -34q10 4 12 10l-88 35q-8 -4 -12 -11z" stroke="#51625e" fill="#697e7f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 670l88 -34q10 4 12 10l-88 35q-8 -4 -12 -11z" stroke="#51625e" fill="#697e7f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 675l88 -34q10 4 12 10l-88 35q-8 -4 -12 -11z" stroke="#51625e" fill="#697e7f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="291,627 355,604 411,630 347,655" fill="#267266" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="304" cy="626" r="3" fill="#e7ba77" stroke="none" stroke-width="2"/>
+<circle cx="352" cy="610" r="3" fill="#e7ba77" stroke="none" stroke-width="2"/>
+<circle cx="402" cy="630" r="3" fill="#e7ba77" stroke="none" stroke-width="2"/>
+<circle cx="350" cy="650" r="3" fill="#e7ba77" stroke="none" stroke-width="2"/>
+<polygon points="341,625 358,619 381,630 364,637" fill="#1b3640" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<path d="M261 638Q263 608 291 612L324 627" stroke="#813a2b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253 649Q281 627 314 640L341 646" stroke="#17252b" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214 710L258 695Q277 696 282 711Q286 724 270 731L226 746Z" fill="#9aa8a1" stroke="#425a58" stroke-width="3"/>
+<ellipse cx="220" cy="728" rx="16" ry="19" transform="rotate(-20 220 728)" fill="#384d4d" stroke="#829694" stroke-width="3"/>
+<polygon points="429,642 563,623 596,648 598,665 568,669 547,655 481,676 525,705 575,692 589,699 592,716 517,736 454,703" fill="#375752" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="430,637 559,614 593,639 597,649 568,653 546,640 477,662 523,692 575,678 589,685 589,699 516,719 452,687" fill="#92beb0" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<path d="M558 623L579 642M523 706L580 688" stroke="#cddeca" stroke-width="3" stroke-linecap="round"/>
+<g transform="rotate(-14 312 758)">
+<ellipse cx="322" cy="753" rx="35" ry="52" fill="#18282e"/>
+<ellipse cx="312" cy="758" rx="35" ry="52" fill="#263840" stroke="#789296" stroke-width="3"/>
+<ellipse cx="312" cy="758" rx="18.900000000000002" ry="28.080000000000002" fill="#91aaa8" stroke="#384c51" stroke-width="4"/>
+<ellipse cx="312" cy="758" rx="7.0" ry="10.4" fill="#425659"/>
+</g>
+<g transform="rotate(-14 521 687)">
+<ellipse cx="531" cy="682" rx="35" ry="52" fill="#18282e"/>
+<ellipse cx="521" cy="687" rx="35" ry="52" fill="#263840" stroke="#789296" stroke-width="3"/>
+<ellipse cx="521" cy="687" rx="18.900000000000002" ry="28.080000000000002" fill="#91aaa8" stroke="#384c51" stroke-width="4"/>
+<ellipse cx="521" cy="687" rx="7.0" ry="10.4" fill="#425659"/>
+</g>
+<g transform="translate(16 34)">
+<path d="M556 678c4 21 96 23 101-7l-9-89c-2-19-24-29-31-41l-1-22-35 1v20c-10 16-30 22-31 47z" fill="url(#glass)" stroke="#d1e2ce" stroke-width="3"/>
+<path d="M567 662q26 13 75 2m-78-29q34 14 76-1m-78-26q37 13 76-3m-79-19q36 13 78-1" fill="none" stroke="#d8eddf" stroke-width="2" opacity=".8"/>
+<path d="M571 589l6 66m54-80l8 81" fill="none" stroke="#e9fff5" stroke-width="3" opacity=".5"/>
+<path d="M579 522l38-1-2-16-37 1z" fill="#d3e5d9" stroke="#6a918d" stroke-width="2"/>
+<path d="M567 670q31 15 72-3" fill="none" stroke="#45685f" opacity=".5" stroke-width="6"/>
+</g>
+</svg>

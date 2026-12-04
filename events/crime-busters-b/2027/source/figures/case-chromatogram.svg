@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="267" viewBox="0 0 740 267" font-family="DejaVu Sans, sans-serif">
+<title>Case chromatogram</title>
+<rect x="0" y="0" width="740" height="267" rx="11" fill="#edf3f1" stroke="none"/>
+<rect x="53" y="21" width="629" height="200" rx="4" fill="#fffef8" stroke="#7d9296"/>
+<path d="M53 202H682" fill="none" stroke="#192f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 47H682" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="693" y="52" font-size="14" fill="#192f38" text-anchor="start" font-weight="400">Front</text>
+<text x="691" y="207" font-size="13" fill="#192f38" text-anchor="start" font-weight="400">Origin</text>
+<text x="45" y="207.0" font-size="15" fill="#192f38" text-anchor="end" font-weight="700">0</text>
+<path d="M53 202.0h14" fill="none" stroke="#7d9296" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="168.25" font-size="15" fill="#192f38" text-anchor="end" font-weight="700">18</text>
+<path d="M53 163.25h14" fill="none" stroke="#7d9296" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="129.5" font-size="15" fill="#192f38" text-anchor="end" font-weight="700">36</text>
+<path d="M53 124.5h14" fill="none" stroke="#7d9296" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="90.75" font-size="15" fill="#192f38" text-anchor="end" font-weight="700">54</text>
+<path d="M53 85.75h14" fill="none" stroke="#7d9296" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="52.0" font-size="15" fill="#192f38" text-anchor="end" font-weight="700">72</text>
+<path d="M53 47.0h14" fill="none" stroke="#7d9296" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M144.75 49V202" fill="none" stroke="#b8cbc6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144.75" y="248" font-size="18" fill="#192f38" text-anchor="middle" font-weight="700">Scene</text>
+<rect x="124.75" y="159.25" width="40" height="8" rx="4" fill="#4684aa" stroke="none"/>
+<text x="174.75" y="168.25" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">B 18</text>
+<rect x="124.75" y="81.75" width="40" height="8" rx="4" fill="#8566a0" stroke="none"/>
+<text x="174.75" y="90.75" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">V 54</text>
+<path d="M298.25 49V202" fill="none" stroke="#b8cbc6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="298.25" y="248" font-size="18" fill="#192f38" text-anchor="middle" font-weight="700">Mara</text>
+<rect x="278.25" y="159.25" width="40" height="8" rx="4" fill="#4684aa" stroke="none"/>
+<text x="328.25" y="168.25" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">B 18</text>
+<rect x="278.25" y="66.68055555555554" width="40" height="8" rx="4" fill="#8566a0" stroke="none"/>
+<text x="328.25" y="75.68055555555554" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">V 61</text>
+<path d="M451.75 49V202" fill="none" stroke="#b8cbc6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451.75" y="248" font-size="18" fill="#192f38" text-anchor="middle" font-weight="700">Rio</text>
+<rect x="431.75" y="159.25" width="40" height="8" rx="4" fill="#4684aa" stroke="none"/>
+<text x="481.75" y="168.25" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">B 18</text>
+<rect x="431.75" y="120.5" width="40" height="8" rx="4" fill="#d87b43" stroke="none"/>
+<text x="481.75" y="129.5" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">O 36</text>
+<rect x="431.75" y="81.75" width="40" height="8" rx="4" fill="#8566a0" stroke="none"/>
+<text x="481.75" y="90.75" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">V 54</text>
+<path d="M605.25 49V202" fill="none" stroke="#b8cbc6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="605.25" y="248" font-size="18" fill="#192f38" text-anchor="middle" font-weight="700">Tessa</text>
+<rect x="585.25" y="159.25" width="40" height="8" rx="4" fill="#4684aa" stroke="none"/>
+<text x="635.25" y="168.25" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">B 18</text>
+<rect x="585.25" y="81.75" width="40" height="8" rx="4" fill="#8566a0" stroke="none"/>
+<text x="635.25" y="90.75" font-size="15" fill="#192f38" text-anchor="start" font-weight="400">V 54</text>
+</svg>

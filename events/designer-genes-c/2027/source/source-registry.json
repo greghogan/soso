@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "id": "GEN-RULE-C",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "C20–C21"
+    },
+    {
+      "id": "GEN-FITCH",
+      "title": "Distinguishing Homologous from Analogous Proteins",
+      "author": "Walter M. Fitch",
+      "url": "https://doi.org/10.2307/2412448"
+    },
+    {
+      "id": "GEN-REPLICATION",
+      "title": "DNA replication origins",
+      "author": "Alan C. Leonard and Marcel Méchali",
+      "url": "https://doi.org/10.1101/cshperspect.a010116"
+    },
+    {
+      "id": "GEN-Y2H",
+      "title": "A novel genetic system to detect protein–protein interactions",
+      "author": "Stanley Fields and Ok-kyu Song",
+      "url": "https://doi.org/10.1038/340245a0"
+    },
+    {
+      "id": "GEN-SEQ",
+      "title": "DNA Sequencing Fact Sheet",
+      "author": "National Human Genome Research Institute",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"
+    },
+    {
+      "id": "GEN-CHIP",
+      "title": "An introduction to the ENCODE ChIP-seq guidelines",
+      "author": "ENCODE Consortium",
+      "url": "https://www.encodeproject.org/chip-seq/transcription_factor/"
+    },
+    {
+      "id": "GEN-HIC",
+      "title": "Comprehensive mapping of long-range interactions reveals folding principles of the human genome",
+      "author": "Erez Lieberman-Aiden and colleagues",
+      "url": "https://doi.org/10.1126/science.1181369"
+    },
+    {
+      "id": "GEN-SCRNA",
+      "title": "mRNA-Seq whole-transcriptome analysis of a single cell",
+      "author": "Fuchou Tang and colleagues",
+      "url": "https://doi.org/10.1038/nmeth.1315"
+    },
+    {
+      "id": "GEN-JUNC",
+      "title": "The Breakthrough in Immunology: V(D)J Recombination",
+      "author": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/prizes/medicine/1987/press-release/"
+    }
+  ]
+}

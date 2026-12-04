@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mission Possible rehearsal · {{event_name}}</title>
+  <meta name="description" content="Score a Mission Possible practice run, then plan a measurable water timer threshold.">
+  <link rel="stylesheet" href="rehearsal.css">
+  <script defer src="mission.js"></script>
+  <script defer src="rehearsal.js"></script>
+</head>
+<body>
+<main>
+  <h1>Time the chain and score the run</h1>
+  <section aria-labelledby="timer-title">
+    <h2 id="timer-title">Set the water timer threshold</h2>
+    <p>Use a measured flow and phase durations. Leave enough time after the receiver trips for the gum to land and settle.</p>
+    <form id="timer" hidden>
+      <div class="fields">
+        <label>Tournament <select id="level">
+          <option value="regional">Regional / Invitational</option>
+          <option value="state">State</option>
+          <option value="national">National</option>
+        </select></label>
+        <label>Target Operation Time (s) <input id="target" type="number" min="60" max="60" step="1" value="60" required></label>
+        <label>Before the timer (s) <input id="before" type="number" min="0" step="any" value="6" required></label>
+        <label>After the timer (s) <input id="after" type="number" min="0" step="any" value="5" required></label>
+        <label>Finish margin (s) <input id="buffer" type="number" min="0" step="any" value="1" required></label>
+        <label>Measured flow (mL/s) <input id="flow" type="number" min=".01" step="any" value="3" required></label>
+      </div>
+      <div class="actions"><button type="submit">Calculate threshold</button><button type="reset">Reset timer example</button></div>
+      <output id="timer-result" role="status"></output>
+    </form>
+  </section>
+  <section aria-labelledby="score-title">
+    <h2 id="score-title">Score an official-style run</h2>
+    <p>Use the tournament and target above. Enter the actual credited actions and the supervisor’s calls. The tracker uses the order already checked against your Action Sequence List.</p>
+    <form id="score" hidden>
+      <fieldset>
+        <legend>Inspection and setup</legend>
+        <div class="fields">
+          <label>Run classification <select id="status"><option value="scored">Scored run</option><option value="participation">Participation only</option><option value="disqualified">Disqualified</option></select></label>
+          <label>Setup duration (min) <input id="setup" type="number" min="0" step="any" value="24" required></label>
+          <label>Width (cm) <input id="width" type="number" min=".1" step="any" value="56" required></label>
+          <label>Depth (cm) <input id="depth" type="number" min=".1" step="any" value="50" required></label>
+          <label>Height (cm) <input id="height" type="number" min=".1" step="any" value="64" required></label>
+        </div>
+        <div class="options">
+          <label class="check"><input id="in-person" type="checkbox" checked> In-person size bonus applies</label>
+          <label class="check"><input id="eyewear" type="checkbox"> Missing Category C eyewear</label>
+          <label class="check"><input id="build-questions" type="checkbox"> Could not answer design questions</label>
+          <label class="check" id="impound-field" hidden><input id="impound" type="checkbox"> Late device impound</label>
+          <label class="check"><input id="unpenalized" type="checkbox"> Other unpenalized violation</label>
+          <label class="check"><input id="view" type="checkbox"> Top or two-wall viewing requirement missed</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Action Sequence List awards</legend>
+        <div class="options">
+          <label class="check"><input name="asl" type="checkbox" checked> On time</label>
+          <label class="check"><input name="asl" type="checkbox" checked> Proper format</label>
+          <label class="check"><input name="asl" type="checkbox" checked> Complete and accurate</label>
+          <label class="check"><input name="asl" type="checkbox" checked> Matching device labels and rule numerals</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Start, timer and finish</legend>
+        <div class="fields">
+          <label>Start <select id="start">
+            <option value="first">First coin</option><option value="second">Second coin</option>
+            <option value="quarter" selected>Supervisor’s quarter</option><option value="above">Team-dropped quarter</option>
+            <option value="touch">Team touch</option>
+          </select></label>
+          <label>Credited optional actions <input id="actions" type="number" min="0" max="12" step="1" value="4" required></label>
+          <label>Official operation (s) <input id="operation" type="number" min="0" step="any" value="59.8" required></label>
+          <label>Recorded adjustments <input id="touches" type="number" min="0" max="3" step="1" value="0" required></label>
+          <label>Timer start (s) <input id="timer-start" type="number" min="0" step="any" value="6" required></label>
+          <label>Timer duration (s) <input id="timer-duration" type="number" min="0" step="any" value="47.9" required></label>
+        </div>
+        <div class="options">
+          <label class="check"><input id="timer-qualifies" type="checkbox" checked> Timer initiated next action and met other conditions</label>
+          <label class="check"><input id="valid-final" type="checkbox" checked> Gum drop and retrieval qualify</label>
+          <label class="check"><input id="final-touch" type="checkbox"> Touch led directly to final release</label>
+          <label class="check"><input id="third-jam" type="checkbox"> Stalled again after the third adjustment</label>
+          <label class="check"><input id="coins-missing" type="checkbox"> At least one coin was unreturned</label>
+          <label class="check"><input id="escape" type="checkbox"> Solid or liquid escaped outside the allowed flight</label>
+          <label class="check"><input id="late-electric" type="checkbox"> Electrical action after 30 s</label>
+        </div>
+      </fieldset>
+      <div class="actions"><button type="submit">Calculate score</button><button type="reset">Reset run example</button></div>
+      <output id="score-result" role="status"></output>
+    </form>
+    <p class="note">{{rules_reference}}. Count only actions actually credited in sequence. Record the total adjustments, including any start or final touch. Use the supervisor’s classification for participation and disqualification.</p>
+    <p class="note"><a href="https://www.soinc.org/mission-possible-c">Event resources and ASL forms</a> · <a href="https://www.soinc.org/scoresheets">Official workbook and checklist</a></p>
+  </section>
+  <noscript>Enable JavaScript to use the rehearsal. The build guide has worked examples.</noscript>
+</main>
+</body>
+</html>

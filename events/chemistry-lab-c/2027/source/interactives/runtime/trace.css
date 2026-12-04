@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #153440;
+  background: #f3f7f5;
+}
+body { margin: 0; }
+main { max-width: 44rem; margin: auto; padding: 1.2rem clamp(1rem, 4vw, 2rem) 2.5rem; }
+h1 { font-size: clamp(2rem, 7vw, 3.4rem); margin: .55rem 0 .3rem; line-height: 1.05; }
+p { line-height: 1.5; }
+a { color: #005958; }
+.controls, .readings { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; }
+label { display: flex; align-items: center; gap: .45rem; min-height: 2.75rem; font-weight: 650; }
+select, button { font: inherit; color: inherit; background: white; border: 1px solid #668185; border-radius: .35rem; padding: .35rem .5rem; min-height: 2.3rem; }
+button { margin-top: .3rem; }
+figure { margin: 1.1rem 0 .6rem; padding: .65rem; background: white; border: 1px solid #b4c9c7; border-radius: .65rem; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+.axis, .grid, #curve, .interval { fill: none; stroke-width: 2; }
+.axis { stroke: #153440; }
+.grid { stroke: #b4c9c7; stroke-width: 1; }
+#curve { stroke: #006b69; stroke-width: 3; }
+.interval { stroke: #a54029; stroke-dasharray: 4 4; }
+#endpoint { fill: #a54029; }
+.ticks { font: 14px system-ui, sans-serif; fill: #153440; }
+figcaption { font-size: .92rem; padding: .4rem; }
+.readings p { margin: .45rem 0; }
+output { font-weight: 750; margin-inline-start: .3em; }
+details { border-top: 1px solid #b4c9c7; margin-top: .55rem; padding: .75rem 0; }
+summary { font-weight: 700; cursor: pointer; }
+:focus-visible { outline: 3px solid #006b69; outline-offset: 3px; }

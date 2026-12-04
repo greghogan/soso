@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "id": "R27",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Dynamic Planet C, C24–C25, §§1–4"
+    },
+    {
+      "id": "R26",
+      "title": "2026 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf",
+      "locator": "Dynamic Planet C, C24–C25, physical and geological oceanography"
+    },
+    {
+      "id": "R23",
+      "title": "2023 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/2022-09/Science_Olympiad_Div_C_2023_Rules_Manual_Web_.pdf",
+      "locator": "Dynamic Planet C, C21, freshwater"
+    },
+    {
+      "id": "P02",
+      "title": "2023 Dynamic Planet C test and key",
+      "author": "University of Michigan Science Olympiad Invitational",
+      "url": "https://drive.google.com/drive/folders/1EqMZGhuyTVT69KECICW1B7TMrppTPQue",
+      "locator": "Q1 hydrograph terminology, Q7 karst hazards, Q9 stream order and Q10 water cycle"
+    },
+    {
+      "id": "P03",
+      "title": "2023 Dynamic Planet C test and key",
+      "author": "MIT Science Olympiad Invitational",
+      "url": "https://drive.google.com/drive/folders/1SmAgeT4Dpqz-LYsdU_OKgjjzcXIPKlqA",
+      "locator": "Flowing Water short answers, geometry and Manning calculations; Groundwater short answers"
+    },
+    {
+      "id": "C01",
+      "title": "Proctor Creek at Jackson Parkway, Atlanta, Georgia",
+      "author": "U.S. Geological Survey",
+      "url": "https://waterdata.usgs.gov/monitoring-location/USGS-02336526/",
+      "locator": "Drainage area and approved instantaneous discharge (00060), September 26–27, 2024, EDT"
+    },
+    {
+      "id": "C02",
+      "title": "Hydrogeology, Karst, and Groundwater Availability of Monroe County, West Virginia",
+      "author": "Kozar and colleagues, U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/sir20235121/full",
+      "locator": "Dye-Tracer Tests, Tables 8–9 and Figures 26, 30–31"
+    }
+  ]
+}

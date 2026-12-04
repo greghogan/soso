@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 235" role="img" aria-labelledby="title desc">
+ <title id="title">A voltage divider with a removable load</title>
+ <desc id="desc">The upper resistor goes from the positive rail to OUT. The lower resistor and optional 1 kiloohm load connect OUT to the negative rail in parallel.</desc>
+ <rect width="630" height="235" fill="#fff"/>
+ <g fill="none" stroke="#213b50" stroke-width="3" stroke-linejoin="round">
+  <path d="M125 40H425 M125 196H541 M300 40V52l-7 5 14 7-14 7 14 7-14 7 7 5V117 M300 117V132l-7 5 14 7-14 7 14 7-14 7 7 5V196"/>
+  <path d="M300 117H433 M465 117H497V137l-7 5 14 7-14 7 14 7-14 7 7 5V196 M435 116l29 -15"/>
+ </g>
+ <g fill="#213b50">
+  <circle cx="125" cy="40" r="4"/><circle cx="125" cy="196" r="4"/>
+  <circle cx="300" cy="117" r="5"/><circle cx="300" cy="196" r="4"/>
+  <circle cx="433" cy="117" r="3.7"/><circle cx="465" cy="117" r="3.7"/><circle cx="497" cy="196" r="4"/>
+ </g>
+ <g font-family="DejaVu Sans,sans-serif" fill="#213b50" font-size="18">
+  <text x="125" y="27">Positive rail</text><text x="125" y="221">Negative rail / COM</text>
+  <text x="135" y="118" font-weight="bold">OUT</text>
+  <path d="M183 112H279" stroke="#366b76" stroke-width="2"/>
+  <text x="320" y="77">Upper</text><text x="320" y="157">Lower</text>
+  <text x="520" y="149">1.00 kΩ</text><text x="520" y="175">load</text>
+  <text x="430" y="83" fill="#366b76" font-size="16">Off / on</text>
+ </g>
+</svg>

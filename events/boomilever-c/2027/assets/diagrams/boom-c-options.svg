@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="374" viewBox="0 0 840 374" role="img" aria-labelledby="title desc">
+<title id="title">Base and bonus wall reactions</title><desc id="desc">At equal load and effective reach, reducing the bolt-to-bearing depth increases the horizontal reaction.</desc>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#42616c"/></marker>
+<pattern id="striped" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v9" stroke="#a07156" stroke-opacity=".49" stroke-width="2"/></pattern>
+</defs>
+<rect width="840" height="374" rx="12" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#153746">
+<text x="27" y="31" text-anchor="start" fill="#153746" font-size="23" font-weight="700">Equal load, different wall reaction</text>
+<line x1="418" y1="50" x2="418" y2="316" stroke="#c2d0d3" stroke-width="1.5" />
+<text x="39" y="72" text-anchor="start" fill="#153746" font-size="19" font-weight="700">Base layout</text>
+<line x1="94.0" y1="101" x2="94.0" y2="302" stroke="#153746" stroke-width="2.5" />
+<line x1="94.0" y1="130.0" x2="347.65" y2="130.0" stroke="#42616c" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="94.0,245.0 336.2,120.8 109.4,130.0" fill="none" stroke="#0c6973" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="58.660000000000004" y1="130.0" x2="58.660000000000004" y2="245.0" stroke="#42616c" stroke-width="1.5" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<g transform="translate(43.27 187.5) rotate(-90)"><text x="0" y="0" text-anchor="middle" fill="#153746" font-size="15">h = 125 mm</text></g>
+<circle cx="94.0" cy="245.0" r="6" fill="#0c6973"/>
+<circle cx="109.39" cy="130.0" r="5" fill="#153746"/>
+<line x1="336.25" y1="132.8" x2="336.25" y2="205.8" stroke="#42616c" stroke-width="1.5" marker-end="url(#dim)"/>
+<text x="348.25" y="204.8" text-anchor="start" fill="#153746" font-size="15">147 N</text>
+<line x1="106.0" y1="245.0" x2="144.16" y2="245.0" stroke="#42616c" stroke-width="1.5" marker-end="url(#dim)"/>
+<text x="147.01" y="254.0" text-anchor="start" fill="#153746" font-size="17" font-weight="700">≈ 468 N</text>
+<text x="443" y="72" text-anchor="start" fill="#153746" font-size="19" font-weight="700">Bonus candidate</text>
+<line x1="498.0" y1="101" x2="498.0" y2="302" stroke="#153746" stroke-width="2.5" />
+<line x1="498.0" y1="130.0" x2="751.65" y2="130.0" stroke="#42616c" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="498.0,205.4 740.2,120.8 513.4,130.0" fill="none" stroke="#0c6973" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="462.66" y1="130.0" x2="462.66" y2="205.44" stroke="#42616c" stroke-width="1.5" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<g transform="translate(447.27 167.72) rotate(-90)"><text x="0" y="0" text-anchor="middle" fill="#153746" font-size="15">h = 82 mm</text></g>
+<circle cx="498.0" cy="205.44" r="6" fill="#0c6973"/>
+<circle cx="513.39" cy="130.0" r="5" fill="#153746"/>
+<line x1="740.25" y1="132.8" x2="740.25" y2="205.8" stroke="#42616c" stroke-width="1.5" marker-end="url(#dim)"/>
+<text x="752.25" y="204.8" text-anchor="start" fill="#153746" font-size="15">147 N</text>
+<line x1="510.0" y1="205.44" x2="548.16" y2="205.44" stroke="#42616c" stroke-width="1.5" marker-end="url(#dim)"/>
+<text x="551.01" y="214.44" text-anchor="start" fill="#153746" font-size="17" font-weight="700">≈ 713 N</text>
+<text x="420" y="331" text-anchor="middle" fill="#153746" font-size="15">Both examples use a 398 mm lever arm from the bolt’s vertical reaction to the chain.</text>
+<text x="420" y="353" text-anchor="middle" fill="#153746" font-size="15">Horizontal reaction arrows show modeled totals for both pads together.</text>
+</g></svg>

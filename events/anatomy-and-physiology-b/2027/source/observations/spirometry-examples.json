@@ -1,0 +1,18 @@
+{
+  "A": {
+    "n": 12,
+    "mean_summary_fev1_ml": 2318.1,
+    "mean_summary_fvc_ml": 3556.3,
+    "mean_summary_ratio": 0.6516,
+    "mean_graph_first_second_ml": 2255.0,
+    "mean_graph_final_ml": 3224.5
+  },
+  "B": {
+    "n": 76,
+    "mean_summary_fev1_ml": 3082.2,
+    "mean_summary_fvc_ml": 3571.7,
+    "mean_summary_ratio": 0.8629,
+    "mean_graph_first_second_ml": 3030.8,
+    "mean_graph_final_ml": 3517.7
+  }
+}

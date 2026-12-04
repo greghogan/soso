@@ -1,0 +1,54 @@
+{
+  "jason": {
+    "source_id": "rs-c-jason-kelvin-wave",
+    "path": "assets/observations/jason-kelvin-wave.jpg",
+    "caption": "Shared panel scale −7 to +7 inches; near-zero is green, positive values are yellow to red. Use color print."
+  },
+  "grace": {
+    "source_id": "rs-c-grace-greenland-water-equivalent",
+    "path": "assets/observations/grace-greenland-water-equivalent.jpg",
+    "caption": "The printed scale runs from −25 through 0 to +25 cm of equivalent water height. Purple/blue indicate loss and white/red gain. Gray relief is not the retrieval."
+  },
+  "harvey": {
+    "source_id": "rs-c-harvey-gpm-goes",
+    "path": "assets/observations/harvey-gpm-goes.jpg",
+    "caption": "August 27, 2017, 11:45 UTC. In the liquid rain-rate overlay (mm/h), green is lower and red is among the highest. Blue cloud or frozen-precipitation features are not low liquid-rain values."
+  },
+  "curtain": {
+    "source_id": "rs-c-bill-cloudsat-aqua",
+    "path": "assets/observations/bill-cloudsat-aqua.png",
+    "caption": "August 19, 2009. Aqua MODIS infrared and CloudSat reflectivity along the red track. The bottom panel travels south to north.",
+    "height_in": 4.75
+  },
+  "waves": {
+    "source_id": "rs-c-jason-wave-track",
+    "path": "assets/observations/jason3-wave-track.png",
+    "caption": "June 6, 2020, cycle 159 pass 113. Dots carry good quality flags and bars mark the medians inside A, B and C.",
+    "height_in": 3.6
+  },
+  "column": {
+    "source_id": "rs-c-oco2-first-map",
+    "path": "assets/observations/oco2-first-map.png",
+    "caption": "November 21 to December 27, 2014 mean. Published color scale 387 to 407.25 ppm. Uncolored areas carry no plotted value.",
+    "height_in": 3.6
+  },
+  "sounder": {
+    "source_id": "rs-c-cris-window-map",
+    "path": "assets/observations/cris-global.png",
+    "caption": "Suomi NPP CrIS, July 24, 2016. 900 cm⁻¹, about 11 µm. The scale spans 210–310 K.",
+    "height_in": 3.7
+  },
+  "skin": {
+    "source_id": "rs-c-aqua-sst-jul23",
+    "path": "assets/observations/aqua-sst-jul23.png",
+    "caption": "July 2023. Aqua MODIS R2022 masked monthly Level 3. Gray is land or unavailable retrieval.",
+    "height_in": 3.8
+  },
+  "flux": {
+    "path": "assets/observations/ceres-aqua-flux-20110318.png",
+    "source_id": "rs-c-ceres-aqua-flux",
+    "print_max_edge_px": 2250,
+    "caption": "Aqua CERES, March 18, 2011. A shows reflected shortwave. B shows outgoing longwave. Match geography and read each W/m² scale separately.",
+    "height_in": 5.7
+  }
+}

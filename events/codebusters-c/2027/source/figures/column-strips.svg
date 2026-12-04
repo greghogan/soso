@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="246" viewBox="0 0 840 246" aria-labelledby="title desc" role="img">
+<title id="title">Compare two transmitted strips</title><desc id="desc">Both strips start R, but strip four continues E C and strip ten B M.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#4b666e"/></marker></defs>
+<rect x="0" y="0" width="840" height="246" rx="10" fill="#fff" stroke="none"/>
+<text x="24" y="33" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="23" fill="#173b49" text-anchor="start">The next row distinguishes the two R strips</text>
+<rect x="24" y="53" width="391" height="170" rx="10" fill="#e9f1ee" stroke="#acbfb8"/>
+<text x="39" y="82" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" fill="#173b49" text-anchor="start">Transmitted strip 4</text>
+<text x="66" y="108" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="15" fill="#4b666e" text-anchor="start">Row 1</text>
+<text x="149" y="108" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="21" fill="#166f73" text-anchor="middle">R</text>
+<text x="66" y="133" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="15" fill="#4b666e" text-anchor="start">Row 2</text>
+<text x="149" y="133" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="21" fill="#166f73" text-anchor="middle">E</text>
+<text x="66" y="158" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="15" fill="#4b666e" text-anchor="start">Row 3</text>
+<text x="149" y="158" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="21" fill="#166f73" text-anchor="middle">C</text>
+<text x="39" y="201" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16" fill="#173b49" text-anchor="start">Fits the second letter E in row 2</text>
+<rect x="438" y="53" width="391" height="170" rx="10" fill="#e9f1ee" stroke="#acbfb8"/>
+<text x="453" y="82" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" fill="#173b49" text-anchor="start">Transmitted strip 10</text>
+<text x="480" y="108" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="15" fill="#4b666e" text-anchor="start">Row 1</text>
+<text x="563" y="108" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="21" fill="#8c4729" text-anchor="middle">R</text>
+<text x="480" y="133" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="15" fill="#4b666e" text-anchor="start">Row 2</text>
+<text x="563" y="133" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="21" fill="#8c4729" text-anchor="middle">B</text>
+<text x="480" y="158" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="15" fill="#4b666e" text-anchor="start">Row 3</text>
+<text x="563" y="158" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="21" fill="#8c4729" text-anchor="middle">M</text>
+<text x="453" y="201" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="16" fill="#173b49" text-anchor="start">Puts B in that row instead</text>
+</svg>

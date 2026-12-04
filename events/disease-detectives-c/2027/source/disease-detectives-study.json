@@ -1,0 +1,523 @@
+{
+  "lessons": [
+    {
+      "id": "ddc-2027-format",
+      "chapter": "Disease Detectives in 2027",
+      "title": "Three parts, one team reference",
+      "deck": "Balance surveillance, outbreak investigation, and prevention.",
+      "panels": [
+        [
+          "Materials and timing",
+          "A team of up to two has about 50 minutes. Bring writing utensils, two Class II calculators and one team US Letter sheet, usable on both faces. Lamination or a sheet protector is permitted. Affixed labels and multiple sheets are prohibited."
+        ],
+        [
+          "Division C scope",
+          "Bias, study design, confidence interval interpretation, stratification and adjusted rates, and vaccine impact are in scope at all levels. Division C also calculates basic and effective reproduction numbers and an immunity threshold. Recommend prevention after establishing the cause. At Nationals, stronger evaluation includes the quality of prevention proposals and pre/post data."
+        ],
+        [
+          "Returning from 2026",
+          "The three-part scoring, equipment and named causal frameworks carry forward from 2026. The 2027 scoring section requires preselected tiebreaker questions."
+        ]
+      ],
+      "question": "An association question supplies a 95% interval for an adjusted ratio. Must you derive it? What conclusion should your explanation address?",
+      "answer": "Recognize the null value, compare the endpoints to it and explain the direction and precision the interval supports. Computing the interval itself is outside the stated calculation scope.",
+      "sources": [
+        "DD-RULE-C"
+      ]
+    },
+    {
+      "id": "ddb-populations",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-natural-history",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-surveillance-cycle",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-surveillance-systems",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-observed-heat-ed",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-case-definition",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-line-lists-curves",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-maps-subgroups",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-surveillance-cluster",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-study-design",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-triad-prevention",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-frequency",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-two-by-two",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-hill",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-causal-models",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-mortality",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-observed-alarm",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-prevention-levels",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-observed-football",
+      "include": "division-b"
+    },
+    {
+      "id": "ddb-bias",
+      "include": "division-b",
+      "chapter": "Division C analysis and decisions"
+    },
+    {
+      "id": "ddb-vaccine-impact",
+      "include": "division-b",
+      "chapter": "Division C analysis and decisions"
+    },
+    {
+      "id": "ddc-confidence",
+      "chapter": "Division C analysis and decisions",
+      "title": "Interpret a confidence interval against its null",
+      "deck": "Report direction, precision and the assumptions under the estimate.",
+      "panels": [
+        [
+          "Read the scale",
+          "For a ratio, 1 indicates equality. For a difference, 0 indicates equality. A 95% confidence interval excluding the null is conventionally evidence of an association at the two-sided 5% level when the interval and test agree. An interval containing the null can also include sizable effects."
+        ],
+        [
+          "Precision, bias and repeated samples",
+          "Under the model and sampling assumptions, the interval procedure would cover the true parameter in about 95% of repeated studies. A wide interval allows many values. Unmeasured confounding, selective reporting or outcome misclassification can shift the entire estimate."
+        ],
+        [
+          "Worked Georgia example",
+          "Georgia’s policy study reported 0.65 with 95% CI 0.39–1.07 in the 82.0–86.9 °F wet-bulb globe temperature band. The estimate suggests a lower postpolicy rate and the interval includes both equality and a small increase. The 87.0–89.9 °F band gave 0.23 with interval 0.10–0.53."
+        ]
+      ],
+      "question": "A study reports a risk difference of −3 percentage points with an interval of −8 to +2 points. Interpret this without saying the groups are equal.",
+      "answer": "The point estimate favors lower risk in the comparison direction specified. Plausible values range from 8 points lower to 2 points higher under the analysis. Zero lies within the interval. The estimate is too imprecise to distinguish those directions.",
+      "sources": [
+        "DD-ANALYSIS",
+        "DD-GEORGIA"
+      ]
+    },
+    {
+      "id": "ddc-adjustment",
+      "chapter": "Division C analysis and decisions",
+      "title": "Stratify and standardize to a common population",
+      "deck": "A crude comparison can hide the magnitude or direction of an association.",
+      "panels": [
+        [
+          "Compare within each stratum",
+          "For the modeled injury cohorts below, the hotter group gives 18/90 = 20% with the policy and 5/20 = 25% without it. The cooler group gives 1/10 = 10% with the policy and 16/80 = 20% without. The crude comparison is 19/100 = 19% versus 21/100 = 21%."
+        ],
+        [
+          "Use shared weights",
+          "With equal standard weights for hot and cool, adjusted policy risk is 0.5 × 0.20 + 0.5 × 0.10 = 15%. Adjusted no-policy risk is 0.5 × 0.25 + 0.5 × 0.20 = 22.5%. Those two standardized quantities refer to the same chosen mix. An adjusted risk ratio is 0.15 ÷ 0.225 ≈ 0.67."
+        ],
+        [
+          "Interpret heterogeneity",
+          "Different stratum-specific risk ratios can suggest effect modification. The estimates have sampling uncertainty, especially with only ten people in one cell group. Present stratum-specific estimates when they matter for decisions. Do not condition automatically on a mediator or on a common effect of exposure and outcome."
+        ]
+      ],
+      "question": "Reweight to a target with 80% hot and 20% cool. Compute both standardized risks and explain why those results differ from the equally weighted comparison.",
+      "answer": "The policy risk is 0.8 × 20% + 0.2 × 10% = 18%. The no-policy risk is 0.8 × 25% + 0.2 × 20% = 24%. The same stratum risks are averaged against a different common population mix, changing the resulting marginal comparison.",
+      "sources": [
+        "DD-ANALYSIS",
+        "DD-DAG"
+      ],
+      "table": {
+        "after_panel": 0,
+        "headers": [
+          "Conditions",
+          "Policy cases / total",
+          "No-policy cases / total"
+        ],
+        "rows": [
+          [
+            "Hot",
+            "18 / 90",
+            "5 / 20"
+          ],
+          [
+            "Cool",
+            "1 / 10",
+            "16 / 80"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "ddc-measurement-plan",
+      "chapter": "Division C analysis and decisions",
+      "title": "Design a comparison for an observed injury cluster",
+      "deck": "Make eligibility and measurement comparable before accounting for confounding.",
+      "panels": [
+        [
+          "Define an estimand",
+          "For a park committee, estimate the difference in first-injury risk if comparable eligible participants used a resurfaced court versus the existing court over the same season. Name the population, outcome, follow-up and exposure timing. Track participant groups as well as sessions if a session-based rate is wanted."
+        ],
+        [
+          "Choose controls from the source",
+          "A cohort can use both court rosters and consistent case tracking. A case–control sample could use injuries presenting from those rosters and controls selected from eligible participants at the relevant times. Select controls independently of their earlier surface use. A referral center outside the catchment can make eligibility inconsistent."
+        ],
+        [
+          "Collect the fields that change interpretation",
+          "Use the same recorded severity criteria and reporting windows for both courts. Capture skill level, match intensity, attendance and surface transitions. Compare missed follow-up and form-completion rates. Name how remaining differences could shift the association."
+        ]
+      ],
+      "question": "The resurfaced court installed an easier injury-reporting kiosk. What bias could arise, and how would you design an independent check?",
+      "answer": "Higher ascertainment at the resurfaced court could make an intervention appear less protective. Compare standardized medical records or an active sample of both rosters with the same interview and follow-up intensity.",
+      "sources": [
+        "DD-DESIGN",
+        "DD-ANALYSIS",
+        "DD-DAG"
+      ]
+    },
+    {
+      "id": "ddc-population-protection",
+      "chapter": "Division C analysis and decisions",
+      "title": "Solve a simple population protection model",
+      "deck": "The threshold is a prediction under stated assumptions about protection.",
+      "panels": [
+        [
+          "Define the quantities",
+          "The basic reproduction number describes the average number of secondary cases per case in a fully susceptible population under specified conditions. The effective reproduction number describes the current population and conditions. A value below 1 indicates decline on average. Individual and small-group outcomes vary."
+        ],
+        [
+          "Solve the simplified model",
+          "In a model with uniform mixing, durable complete protection and fixed conditions, multiply the basic number by the susceptible fraction to obtain the effective number. The threshold is the immune fraction at which the effective number equals 1. If the basic number is 2, the threshold is 50%. At 60% immune, the effective number is 0.8."
+        ],
+        [
+          "Infer from supplied estimates",
+          "If a model fitted to public-health observations gives an effective number of 0.9 with 45% susceptible under those assumptions, the basic number is 2.0. Changing contacts, uncertainty in susceptibility, uneven coverage, and incomplete protection can invalidate the simple threshold as a prediction. A trial’s reduction in clinical illness can differ from reduction in transmission."
+        ]
+      ],
+      "question": "A fictional program report supplies an effective reproduction number of 0.75 and a susceptible fraction of 0.30 in the same simple model. Find the implied basic reproduction number and the threshold immune fraction. Would the present model predict growth or decline?",
+      "answer": "The basic number is 0.75 ÷ 0.30 = 2.5. The threshold is 1 − 1/2.5 = 60%. The supplied effective number is below 1, so the model predicts decline on average.",
+      "sources": [
+        "DD-RE",
+        "DD-PRINCIPLES"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "R_{\\mathrm{e}}=R_0s,\\qquad p_\\ast = 1-\\frac{1}{R_0}",
+          "mathml": "<mrow><msub><mi>R</mi><mi>e</mi></msub><mo>=</mo><msub><mi>R</mi><mn>0</mn></msub><mi>s</mi><mo>,</mo><mspace width=\"1em\"/><msub><mi>p</mi><mo>∗</mo></msub><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>0</mn></msub></mfrac></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "ddc-prevention-national",
+      "chapter": "Division C Nationals applications",
+      "title": "Evaluate a policy when the weather also changes",
+      "deck": "Compare observed before-and-after rates within comparable conditions.",
+      "panels": [
+        [
+          "Georgia before and after",
+          "Earl Cooper and colleagues compared three preseason years before the policy with three years after. Their outcome included heat syncope and heat exhaustion. Wet-bulb globe temperature reflects heat stress conditions better than air temperature alone for this grouping. The ratios divide postpolicy rates by prepolicy rates."
+        ],
+        [
+          "Interpret the comparison",
+          "In the middle heat band, an estimated 35% lower rate comes with an interval including 1. The 87.0–89.9 °F result is farther from 1 and has an interval below 1. Stratifying by the supplied bands helps account for changing temperature mix. Other changes over time, real implementation and sparse events remain relevant."
+        ],
+        [
+          "Strengths and weaknesses of a response",
+          "A practice rule can reduce exposure, with enforcement and comparable heat measurements needed. Early recognition can limit progression if staff are trained. Track compliance and outcome separately. If injuries fall by 4 per 10,000 sessions at the program site and by 3 at a similar site, the difference in changes is −1 per 10,000. Causal interpretation assumes the trends would otherwise have been parallel."
+        ]
+      ],
+      "question": "A state proposes education alone. Give one strength, one limitation and an evidence plan to compare it with education plus a practice policy.",
+      "answer": "Education can reach many staff with few equipment demands. Awareness does not guarantee implementation when scheduling is difficult. Compare teams with measured education reach, adoption and fidelity, similar weather and practice schedules, and events per athlete-exposure before and after. A comparable concurrent group helps address changes common to both.",
+      "sources": [
+        "DD-GEORGIA",
+        "DD-FOOTBALL",
+        "DD-PRINCIPLES"
+      ],
+      "table": {
+        "after_panel": 0,
+        "headers": [
+          "WBGT band (°F)",
+          "Post / pre rate ratio",
+          "95% confidence interval"
+        ],
+        "rows": [
+          [
+            "Below 82.0",
+            "0.29",
+            "0.16–0.53"
+          ],
+          [
+            "82.0–86.9",
+            "0.65",
+            "0.39–1.07"
+          ],
+          [
+            "87.0–89.9",
+            "0.23",
+            "0.10–0.53"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "ddc-station-signal",
+      "chapter": "Practice · Surveillance",
+      "title": "Station 1 · Compare trends across reporting sites",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "During a lake heat advisory, registered clinics report 24 visits for heat illness among 8,000 visits before the advisory and 36 among 12,000 afterward. The same clinics continue reporting after advisories, and a site held out for validation sees its report share rise from 12/6,000 to 15/6,000."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate matched-clinic rates per 10,000 visits before and after the advisory.",
+            "Compare the validation site. Does it overturn the result at the registered clinics?",
+            "Name an action justified by this report and what you would collect before inferring the advisory reduced injury."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Both are 30 heat-related visits per 10,000 visits. Give both values and keep the visit unit.",
+            "3 points. Its rate rose from 20 to 25 per 10,000 visits. Different catchments and small numbers can produce different trends. Its trend does not alter the registered clinics’ arithmetic or establish a resident incidence increase.",
+            "4 points. Send a targeted update describing the available signals and pursue stable site coverage. Collect comparable resident or activity denominators, matched heat conditions, attendance, reporting checks and a concurrent comparison or suitable time series."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-ED",
+        "DD-SURVEILLANCE"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "ddc-station-attrition",
+      "chapter": "Practice · Surveillance",
+      "title": "Station 2 · Diagnose missing reports before comparing districts",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "An independent review finds 60 true cases in each of two districts. The urban system flags 64 people, 48 verified, and the rural system flags 38, 30 verified. Median report lag is 1 day urban and 5 days rural."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate sensitivity and positive predictive value for both districts.",
+            "Which system property is reflected in the lag? Why can a high predictive value coexist with many missed cases?",
+            "Recommend a test to improve geographic representativeness without treating provisional events as confirmed."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Urban sensitivity 48/60 = 80%; rural 30/60 = 50%. Urban positive predictive value 48/64 = 75%; rural 30/38 ≈ 78.9%.",
+            "3 points. Lag measures timeliness. Predictive value only concerns flagged people. High verification among flags can coexist with low sensitivity among all cases.",
+            "3 points. Pilot active standardized collection in omitted rural sites. Keep provisional status separate, then check case capture and predictive value against the same independent reference method in both districts."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-HAND1",
+        "DD-SURVEILLANCE"
+      ]
+    },
+    {
+      "id": "ddc-station-strata",
+      "chapter": "Practice · Investigation",
+      "title": "Station 3 · Explain a reversal after stratification",
+      "deck": "9 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "In a modeled policy comparison, the heat groups use the same proportion definition and period. The fitted adjusted risk ratio for intervention versus comparison is 0.71 (95% interval 0.49–1.03)."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate the crude risk in each policy group and a risk ratio within each heat stratum.",
+            "Standardize both groups to 50% hot and 50% cool. Explain the direction change.",
+            "Interpret the supplied adjusted ratio and interval. Does the interval resolve the direction at a 95% level?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Crude policy risk 10/100 = 10%, comparison 9/100 = 9%. Hot-stratum RR: (9/60)/(5/20) = 0.60. Cool-stratum RR: (1/40)/(4/80) = 0.50.",
+            "3 points. Policy 0.5 × (15% + 2.5%) = 8.75%; comparison 0.5 × (25% + 5%) = 15%. The policy group contains a greater share of the higher-risk hot stratum, shifting the crude comparison.",
+            "3 points. The point estimate is 29% lower, while the interval includes the null of 1. Values include a lower or slightly higher risk under the specified model. This interval leaves direction uncertain at the stated level."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-ANALYSIS",
+        "DD-DAG"
+      ],
+      "table": {
+        "after_panel": 0,
+        "headers": [
+          "Stratum",
+          "Policy cases / total",
+          "Comparison cases / total"
+        ],
+        "rows": [
+          [
+            "Hot",
+            "9 / 60",
+            "5 / 20"
+          ],
+          [
+            "Cool",
+            "1 / 40",
+            "4 / 80"
+          ]
+        ],
+        "compact": true
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "ddc-station-followup",
+      "chapter": "Practice · Investigation",
+      "title": "Station 4 · Choose an adjustment variable and a follow-up",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A causal diagram for a campus heat injury study proposes arrows from heat to policy adoption and injury, and from policy to lower activity duration to injury. Recorded injury status and access to a trainer both influence whether a student visits the clinic."
+        ],
+        [
+          "Questions",
+          [
+            "Select one variable to account for in the analysis of total policy effect. Describe the path it addresses.",
+            "Explain the cost of adjusting for activity duration if the target is the total effect.",
+            "Why can limiting records to clinic visitors create selection bias? Propose one comparison or ascertainment change."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Account for pre-policy heat under the assumptions. It lies on a backdoor path between policy and injury because it affects both.",
+            "3 points. Duration mediates part of the intended policy effect. Adjusting for it cuts out that pathway and changes the question.",
+            "4 points. Clinic visits depend on injury and trainer access, so conditioning on them can associate those causes within selected records. Follow the same team rosters with standardized injury ascertainment across access groups."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-DESIGN",
+        "DD-ANALYSIS",
+        "DD-DAG"
+      ]
+    },
+    {
+      "id": "ddc-station-evaluation",
+      "chapter": "Practice · Prevention",
+      "title": "Station 5 · Evaluate the same rule with two comparison groups",
+      "deck": "9 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A model district reports 24 injuries in 40,000 athlete-exposures before a rule and 12 in 30,000 afterward. A neighboring district reports 20 in 40,000 before and 12 in 30,000 afterward. Reporting definitions stay fixed and both share a cooler second season."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate each per-10,000 rate and its within-district change.",
+            "Subtract the changes and name the assumption needed to treat that estimate as an effect.",
+            "Choose a process measure and identify one potential weakness of the policy."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Rule district: 6 to 4 per 10,000, change −2. Neighbor: 5 to 4, change −1. Preserve the units and order.",
+            "3 points. The difference in changes is −1 injury per 10,000 athlete-exposures. Under the comparison logic, the districts would have followed parallel trends without the rule. Different heat or attendance changes can undermine that assumption.",
+            "3 points. Measure compliance using actual practice records and the intended schedule. Rescheduling can change who attends or shift practices to other exposures."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-ANALYSIS",
+        "DD-FOOTBALL",
+        "DD-GEORGIA"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "ddc-station-protection",
+      "chapter": "Practice · Prevention",
+      "title": "Station 6 · Interpret a fictional prevention program",
+      "deck": "6 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "An abstract trial reports 10 cases among 500 protected participants and 25 among 500 comparison participants. Separately, a simplified population model uses a basic reproduction number of 2.5 and 70% immunity under uniform mixing."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate the trial’s relative protection and absolute difference in outcome risk.",
+            "Compute the simple model’s threshold and effective reproduction number. Interpret the result.",
+            "Can 60% protection in the trial be entered as 60% immune in the model? Explain."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Risks are 2% and 5%. RR = 0.40 and relative protection = 60%. Absolute risk reduction is 3 percentage points.",
+            "3 points. Threshold is 1 − 1/2.5 = 60%. Effective reproduction number is 2.5 × 0.30 = 0.75. The averaged model projects decline under its assumptions.",
+            "3 points. No. The trial estimates a relative effect for a measured endpoint. The model fraction describes a population’s immunity under its own assumptions. Uptake, endpoint and durability would need separate evidence."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-VE",
+        "DD-RE",
+        "DD-PRINCIPLES"
+      ]
+    }
+  ],
+  "lesson_imports": {
+    "division-b": "events/disease-detectives-b/2027/source/disease-detectives-study.json"
+  }
+}

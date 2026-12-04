@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 357" role="img" aria-labelledby="title description">
+<title id="title">Contour lines around a stream valley</title>
+<desc id="description">Contours at 120, 140, 160 and 180 meters bend upstream where they cross a stream. A flow arrow points downstream toward lower elevations.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 7 4 0 8z" fill="#1c5270"/></marker></defs>
+<rect x="6" y="6" width="708" height="345" rx="15" fill="#f1f1e8" stroke="#42574c" stroke-width="2"/>
+<g fill="none" stroke="#645545" stroke-width="3" stroke-linecap="round">
+<path d="M45 119Q153 143 239 108Q285 91 332 69Q360 59 392 87Q475 161 621 100"/>
+<path d="M45 165Q142 192 235 158Q296 137 338 112Q366 100 396 129Q481 201 621 142"/>
+<path d="M45 213Q151 235 240 207Q302 183 342 157Q371 145 404 174Q491 243 621 185"/>
+<path d="M45 284Q158 288 247 258Q303 237 351 216Q384 204 419 228Q507 287 621 225"/>
+</g>
+<path d="M337 44C330 105 364 153 355 202Q353 268 424 304" stroke="#1c5270" fill="none" stroke-width="8" stroke-linecap="round"/>
+<path d="M385 264Q399 286 433 301" stroke="#1c5270" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<g fill="#2b312d" font-family="DejaVu Sans,sans-serif" font-size="21">
+<text x="626" y="105">180 m</text><text x="626" y="146">160 m</text><text x="626" y="190">140 m</text><text x="626" y="231">120 m</text>
+<text x="466" y="320">stream flow</text>
+<text x="38" y="42" font-size="20" font-weight="bold">Contour interval: 20 m</text>
+</g>
+</svg>

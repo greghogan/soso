@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="280" viewBox="0 0 740 280" font-family="DejaVu Sans, sans-serif">
+<title>Case shoes</title>
+<rect x="0" y="0" width="740" height="280" rx="11" fill="#edf3f1" stroke="none"/>
+<path d="M37 141V49m-8 15 8-15 8 15" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="369" y="23" font-size="16" fill="#192f38" text-anchor="middle" font-weight="700">Direction from dock toward corridor</text>
+<text x="113" y="259" font-size="19" fill="#192f38" text-anchor="middle" font-weight="700">Scene</text>
+<g transform="translate(69 54)">
+<path d="M0 39Q1 8 30 1Q73 -3 88 21Q98 42 79 66Q67 79 69 99L78 138Q81 161 53 164H32Q9 163 11 135L23 93Q24 78 11 66Q1 58 0 39Z" fill="#fffef8" stroke="#192f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 31L45 21L75 31" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 45L45 35L75 45" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 59L45 49L75 59" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+<rect x="24" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+<path d="M22 130l16 7" fill="none" stroke="#fffef8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 134H7m5-4-5 4 5 4" fill="none" stroke="#b94b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="285" y="259" font-size="19" fill="#192f38" text-anchor="middle" font-weight="700">Mara</text>
+<g transform="translate(241 54)">
+<path d="M0 39Q1 8 30 1Q73 -3 88 21Q98 42 79 66Q67 79 69 99L78 138Q81 161 53 164H32Q9 163 11 135L23 93Q24 78 11 66Q1 58 0 39Z" fill="#fffef8" stroke="#192f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 31L45 21L75 31" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 45L45 35L75 45" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 59L45 49L75 59" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+<rect x="24" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+</g>
+<text x="457" y="259" font-size="19" fill="#192f38" text-anchor="middle" font-weight="700">Rio</text>
+<g transform="translate(413 54)">
+<path d="M0 39Q1 8 30 1Q73 -3 88 21Q98 42 79 66Q67 79 69 99L78 138Q81 161 53 164H32Q9 163 11 135L23 93Q24 78 11 66Q1 58 0 39Z" fill="#fffef8" stroke="#192f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 25H74" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 39H74" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 53H74" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+<rect x="24" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+</g>
+<text x="629" y="259" font-size="19" fill="#192f38" text-anchor="middle" font-weight="700">Tessa</text>
+<g transform="translate(585 54)">
+<path d="M0 39Q1 8 30 1Q73 -3 88 21Q98 42 79 66Q67 79 69 99L78 138Q81 161 53 164H32Q9 163 11 135L23 93Q24 78 11 66Q1 58 0 39Z" fill="#fffef8" stroke="#192f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 31L45 21L75 31" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 45L45 35L75 45" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 59L45 49L75 59" fill="none" stroke="#356367" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+<rect x="24" y="119" width="14" height="29" rx="2" fill="#356367" stroke="none"/>
+<path d="M22 130l16 7" fill="none" stroke="#fffef8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 134H7m5-4-5 4 5 4" fill="none" stroke="#b94b2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

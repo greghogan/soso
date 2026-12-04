@@ -1,0 +1,282 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division B rules manual",
+      "url": "https://soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B41–B45",
+      "note": "Event scope, test evidence, materials, binder and event identification list."
+    },
+    {
+      "id": "R02",
+      "title": "Division B rule clarification entries",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Rocks and Minerals, October 13, 2026",
+      "note": "Names joined by slashes; separate scientific questions may distinguish alternatives."
+    },
+    {
+      "id": "R03",
+      "title": "Official rule corrections",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "author": "Science Olympiad",
+      "locator": "2027 Division B",
+      "note": "Recheck before each tournament."
+    },
+    {
+      "id": "S01",
+      "title": "What is the difference between a rock and a mineral?",
+      "url": "https://www.usgs.gov/faqs/what-difference-between-a-rock-and-mineral",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Basic terminology."
+    },
+    {
+      "id": "S02",
+      "title": "Minerals",
+      "url": "https://www.nps.gov/subjects/geology/minerals.htm",
+      "author": "National Park Service",
+      "locator": "",
+      "note": "Physical properties and mineral classification."
+    },
+    {
+      "id": "S03",
+      "title": "Handbook of Mineralogy",
+      "url": "https://handbookofmineralogy.org/",
+      "author": "Mineralogical Society of America",
+      "locator": "",
+      "note": "Individual mineral entries, formulas, physical properties, and occurrences."
+    },
+    {
+      "id": "S04",
+      "title": "Igneous rocks",
+      "url": "https://www.nps.gov/subjects/geology/igneous.htm",
+      "author": "National Park Service",
+      "locator": "",
+      "note": "Compositions and textures; Bowen series introduction."
+    },
+    {
+      "id": "S05",
+      "title": "How rocks are classified",
+      "url": "https://www.nps.gov/subjects/geology/how-rocks-are-classified.htm",
+      "author": "National Park Service",
+      "locator": "",
+      "note": "Rock classification and series of processes."
+    },
+    {
+      "id": "S06",
+      "title": "Rocks and minerals",
+      "url": "https://www.bgs.ac.uk/discovering-geology/rocks-and-minerals/",
+      "author": "British Geological Survey",
+      "locator": "",
+      "note": "Rock cycle and rock families."
+    },
+    {
+      "id": "S07",
+      "title": "Mineral resources: out of the ground into our daily lives",
+      "url": "https://pubs.usgs.gov/gip/2005/17/gip-17.pdf",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Examples of mineral uses and deposit settings."
+    },
+    {
+      "id": "S08",
+      "title": "Mineral commodity summaries",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Mineral resources and uses."
+    },
+    {
+      "id": "S09",
+      "title": "Lithologic classification of geologic map units",
+      "url": "https://apps.usgs.gov/thesaurus/thesaurus-full.php?thcode=4",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Rock names and classification."
+    },
+    {
+      "id": "S10",
+      "title": "Coal resource classification system",
+      "url": "https://pubs.usgs.gov/circ/c891/glossary.htm",
+      "author": "U.S. Geological Survey",
+      "locator": "Glossary",
+      "note": "Coal rank and anthracite."
+    },
+    {
+      "id": "S11",
+      "title": "Mudcracks",
+      "url": "https://serc.carleton.edu/NAGTWorkshops/sedimentary/images/mudcracks.html",
+      "author": "NAGT/SERC sedimentary geology teaching collection",
+      "locator": "Example cross section",
+      "note": "Original top orientation of ordinary desiccation cracks."
+    },
+    {
+      "id": "S12",
+      "title": "Glossary of geologic terms",
+      "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm",
+      "author": "National Park Service",
+      "locator": "Igneous texture and rock names",
+      "note": "Use texture alongside composition; phaneritic/aphanitic and example names."
+    },
+    {
+      "id": "S13",
+      "title": "Sedimentary rocks",
+      "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+      "author": "National Park Service",
+      "locator": "",
+      "note": "Sedimentary texture, biologic and chemical origins, and layered outcrops."
+    },
+    {
+      "id": "S14",
+      "title": "Metamorphic rocks",
+      "url": "https://www.nps.gov/subjects/geology/metamorphic.htm",
+      "author": "National Park Service",
+      "locator": "",
+      "note": "Solid-state change, common nonfoliated examples, and contact versus regional settings."
+    },
+    {
+      "id": "S15",
+      "title": "Mineral properties",
+      "url": "https://geo.libretexts.org/Bookshelves/Geology/Physical_Geology_(Panchuk)/05%3A_Minerals/5.06%3A_Mineral_Properties",
+      "author": "Karla Panchuk",
+      "locator": "Physical Geology, section 5.6",
+      "note": "Cleavage, fracture and feldspar striations as observable traits."
+    },
+    {
+      "id": "S16",
+      "title": "Grand Canyon’s three sets of rocks",
+      "url": "https://www.nps.gov/articles/000/grcatime-grand-canyon-s-three-sets-of-rocks.htm",
+      "author": "National Park Service",
+      "locator": "Layered Paleozoic Rocks",
+      "note": "Interpreting relative order and depositional setting from beds and geological context."
+    },
+    {
+      "id": "S17",
+      "title": "Image projection by fibrous minerals",
+      "url": "https://rruff.info/doclib/am/vol42/AM42_697.pdf",
+      "author": "Gretta S. Baur, Willard N. Larsen and L. B. Sand",
+      "locator": "American Mineralogist 42 (1957), pp. 697–699",
+      "note": "Study of ulexite image relay, fiber orientation and nonexclusive optical effects in other fibrous minerals."
+    },
+    {
+      "id": "S18",
+      "title": "Visualizing the fibre texture of satin spar using laboratory 2D X-ray diffraction",
+      "url": "https://doi.org/10.1107/S1600576724000529",
+      "author": "Xiaodong Wang, Christoph Schrank and Michael Jones",
+      "locator": "Journal of Applied Crystallography 57 (2024), pp. 240–247, Figure 1",
+      "note": "Powder diffraction identified gypsum; the Figure 1 micrograph is a selected edge and is not a survey of grain sizes."
+    },
+    {
+      "id": "S19",
+      "title": "Ulexite",
+      "url": "https://open-education-repository.ucl.ac.uk/308/",
+      "author": "Dr Zoe Laughlin, University College London",
+      "locator": "Polished specimen demonstration",
+      "note": "Shows image relay on a polished cross-fiber face. Sample preparation affects the observation."
+    },
+    {
+      "id": "S20",
+      "title": "Fluorite octahedron on quartz",
+      "author": "Smithsonian National Museum of Natural History; Chip Clark (photograph)",
+      "url": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1075044",
+      "locator": "NMNH 137592, Göschenen Alp, Uri, Switzerland",
+      "note": "Fluorite is the small octahedron; quartz is the associated mineral."
+    },
+    {
+      "id": "S21",
+      "title": "Fluorite cleavage fragment from near Roxbury, Connecticut",
+      "author": "Darla Sondrol, University of North Dakota Mineralogy Collection",
+      "url": "https://geodil.dperkins.org/h/179.html",
+      "locator": "GeoDIL 179",
+      "note": "The detached specimen is documented as a cleavage fragment, about 6.5 cm across."
+    },
+    {
+      "id": "S22",
+      "title": "Baraboo Quartzite field stops",
+      "author": "Wisconsin Geological and Natural History Survey",
+      "url": "https://data.wgnhs.wisc.edu/pubshare/WOFR1998-10.pdf",
+      "locator": "Open-File Report 1998-10, p. 130, Fig. 2",
+      "note": "Documents preserved cross-bedding at Skillet Creek, another Baraboo Quartzite exposure; the Tumbled Rocks Trail image is separately credited."
+    },
+    {
+      "id": "S-BORNITE-FRACTURE",
+      "title": "Bornite: fresh broken surface",
+      "url": "https://geology.cochise.edu/mineral/bornite/",
+      "author": "R. Weller, Cochise College",
+      "locator": "Photograph 5883",
+      "note": "Documented pinkish-orange fresh break. Linked photograph, not reproduced."
+    },
+    {
+      "id": "S-BORNITE-TARNISH",
+      "title": "The surface properties of bornite",
+      "url": "https://doi.org/10.1180/minmag.1987.051.360.11",
+      "author": "David J. Vaughan, John A. Tossell, and Chris J. Stanley",
+      "locator": "Mineralogical Magazine 51 (1987), pp. 285–293",
+      "note": "Laboratory comparisons of fresh and tarnished surfaces and the alteration layer."
+    },
+    {
+      "id": "S-MD-MARBLE",
+      "title": "Minerals of the Washington, D.C. Area",
+      "url": "https://mgs.md.gov/reports/ES_5.pdf",
+      "author": "Lawrence R. Bernstein; Maryland Geological Survey",
+      "locator": "Educational Series 5, pp. 35–36, Marriottsville area",
+      "note": "Documented calcite and dolomite marbles in the Cockeysville unit."
+    },
+    {
+      "id": "S-MD-QUARTZITE",
+      "title": "Frederick and Washington Counties geologic map database",
+      "url": "https://www.mgs.md.gov/maps/FredWashComp2020_GeMS/GeMSFredWash.gdb-Validation.html",
+      "author": "Maryland Geological Survey",
+      "locator": "Unit Csq, Sugarloaf Mountain Quartzite",
+      "note": "Pinkish-gray to white granular quartzite."
+    },
+    {
+      "id": "S-DOLOMITE-REACTION",
+      "title": "Dolomite identification",
+      "url": "https://commonminerals.esci.umn.edu/minerals-f/dolomite",
+      "author": "University of Minnesota",
+      "locator": "Diagnostic features",
+      "note": "Intact versus powdered carbonate response."
+    },
+    {
+      "id": "S-ROSS-SEA-SANDSTONE",
+      "title": "Petrology of gravel-sized clasts from Site U1521 core",
+      "url": "https://doi.org/10.14379/iodp.proc.374.201.2022",
+      "author": "L. Zurli, M. Perotti and F. M. Talarico",
+      "locator": "2022, p. 5 and supplementary Figs. S11 and S26",
+      "note": "Matrix proportions and mineral identifications are reported by the authors."
+    },
+    {
+      "id": "S-SANDSTONE-FRACTURE",
+      "title": "Quartzite hand specimens and fracture surfaces",
+      "url": "https://sites.pitt.edu/~cejones/GeoImages/6MetamorphicRocks/Quartzite.html",
+      "author": "Charles Jones, University of Pittsburgh",
+      "note": "Documents quartzite with relict cross-bedding and a broken face exposing sectioned grains."
+    },
+    {
+      "id": "S-BGS-INDEX-ZONES",
+      "title": "Geology of the Aboyne district",
+      "url": "https://webapps.bgs.ac.uk/memoirs/docs/B06149.html",
+      "author": "British Geological Survey",
+      "locator": "Chapter 9, Metamorphism",
+      "note": "Documents Barrovian index minerals and contrasts with nearby sequences."
+    },
+    {
+      "id": "S-USGS-RELATIVE-TIME",
+      "title": "The laws of superposition and cross-cutting relations",
+      "url": "https://pubs.usgs.gov/gip/fossils/laws.html",
+      "author": "U.S. Geological Survey",
+      "note": "Connects contact heating and the ages of intrusive bodies to field evidence."
+    },
+    {
+      "id": "S-SAMPLE-ACTIVITY",
+      "title": "Rocks and Minerals B sample activities",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Rocks_Minerals_B.pdf",
+      "author": "Science Olympiad",
+      "locator": "2026 sample, tasks a–h",
+      "note": "Representative task formats, including mineral properties and the ranking of metamorphic grade."
+    }
+  ]
+}

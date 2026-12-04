@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="289" viewBox="0 0 720 289" role="img"><title>Twenty held-out Fisher Iris petal lengths</title>
+<text x="18" y="24" text-anchor="start" fill="#193947" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700">PETAL LENGTH AND CONFIRMED SPECIES</text>
+<text x="105" y="88" text-anchor="end" fill="#193947" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400">versicolor</text>
+<text x="105" y="163" text-anchor="end" fill="#193947" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400">virginica</text>
+<path d="M120 94L516 94" fill="none" stroke="#9aaeb0" stroke-width="2"/>
+<path d="M120 167L516 167" fill="none" stroke="#9aaeb0" stroke-width="2"/>
+<path d="M298.2 46L298.2 227" fill="none" stroke="#8d4d20" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="310.2" y="54" text-anchor="start" fill="#8d4d20" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="700">4.8 cm threshold</text>
+<path d="M120 222L516 222" fill="none" stroke="#193947" stroke-width="2"/>
+<circle cx="278.4" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="209.1" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="179.4" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="209.1" cy="78" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="248.7" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="169.5" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="268.5" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="219.0" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="238.8" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<circle cx="228.89999999999998" cy="94" r="6" fill="#e4f0ed" stroke="#0d686a" stroke-width="2"/>
+<rect x="391.2" y="161" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="420.9" y="161" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="321.9" y="161" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="312.0" y="161" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="381.3" y="161" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="391.2" y="145" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="371.4" y="161" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="351.6" y="161" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="381.3" y="145" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<rect x="321.9" y="145" width="12" height="12" rx="0" fill="#f7ebd8" stroke="#8d4d20" stroke-width="2"/>
+<path d="M120 222L120 232" fill="none" stroke="#193947" stroke-width="2"/>
+<text x="120" y="250" text-anchor="middle" fill="#193947" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">3</text>
+<path d="M219 222L219 232" fill="none" stroke="#193947" stroke-width="2"/>
+<text x="219" y="250" text-anchor="middle" fill="#193947" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">4</text>
+<path d="M318 222L318 232" fill="none" stroke="#193947" stroke-width="2"/>
+<text x="318" y="250" text-anchor="middle" fill="#193947" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">5</text>
+<path d="M417 222L417 232" fill="none" stroke="#193947" stroke-width="2"/>
+<text x="417" y="250" text-anchor="middle" fill="#193947" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">6</text>
+<path d="M516 222L516 232" fill="none" stroke="#193947" stroke-width="2"/>
+<text x="516" y="250" text-anchor="middle" fill="#193947" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">7</text>
+<text x="318" y="277" text-anchor="middle" fill="#193947" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">Petal length (cm)</text>
+</svg>

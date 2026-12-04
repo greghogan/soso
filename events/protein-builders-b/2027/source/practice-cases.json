@@ -1,0 +1,248 @@
+{
+  "profiles": {
+    "Ala": [
+      "Alanine",
+      "A",
+      "Nonpolar",
+      "Small methyl group"
+    ],
+    "Arg": [
+      "Arginine",
+      "R",
+      "Basic",
+      "Usually positive near neutral pH"
+    ],
+    "Asn": [
+      "Asparagine",
+      "N",
+      "Polar",
+      "Uncharged amide"
+    ],
+    "Asp": [
+      "Aspartate",
+      "D",
+      "Acidic",
+      "Usually negative near neutral pH"
+    ],
+    "Cys": [
+      "Cysteine",
+      "C",
+      "Special",
+      "Sulfur-bearing thiol, possible disulfide"
+    ],
+    "Gln": [
+      "Glutamine",
+      "Q",
+      "Polar",
+      "Uncharged amide, longer than Asn"
+    ],
+    "Glu": [
+      "Glutamate",
+      "E",
+      "Acidic",
+      "Usually negative near neutral pH"
+    ],
+    "Gly": [
+      "Glycine",
+      "G",
+      "Special",
+      "Side chain is hydrogen, often flexible"
+    ],
+    "His": [
+      "Histidine",
+      "H",
+      "Basic",
+      "Charge changes in an accessible pH range"
+    ],
+    "Ile": [
+      "Isoleucine",
+      "I",
+      "Nonpolar",
+      "Branched hydrophobic group"
+    ],
+    "Leu": [
+      "Leucine",
+      "L",
+      "Nonpolar",
+      "Branched hydrophobic group"
+    ],
+    "Lys": [
+      "Lysine",
+      "K",
+      "Basic",
+      "Usually positive near neutral pH"
+    ],
+    "Met": [
+      "Methionine",
+      "M",
+      "Nonpolar",
+      "Thioether sulfur, often hydrophobic"
+    ],
+    "Phe": [
+      "Phenylalanine",
+      "F",
+      "Nonpolar",
+      "Aromatic ring"
+    ],
+    "Pro": [
+      "Proline",
+      "P",
+      "Special",
+      "Side chain circles back to backbone N"
+    ],
+    "Ser": [
+      "Serine",
+      "S",
+      "Polar",
+      "Hydroxyl group"
+    ],
+    "Thr": [
+      "Threonine",
+      "T",
+      "Polar",
+      "Hydroxyl group"
+    ],
+    "Trp": [
+      "Tryptophan",
+      "W",
+      "Nonpolar",
+      "Bulky aromatic group, one donor"
+    ],
+    "Tyr": [
+      "Tyrosine",
+      "Y",
+      "Polar",
+      "Aromatic ring with a hydroxyl"
+    ],
+    "Val": [
+      "Valine",
+      "V",
+      "Nonpolar",
+      "Branched hydrophobic group"
+    ]
+  },
+  "cases": [
+    {
+      "key": "aqueous",
+      "name": "Aqueous globular model",
+      "sequence": [
+        "Ser",
+        "Leu",
+        "Cys",
+        "Val",
+        "Asp",
+        "Gly",
+        "Thr",
+        "Lys",
+        "Pro",
+        "Ile",
+        "Phe",
+        "Cys",
+        "Asn",
+        "Glu",
+        "Gln"
+      ],
+      "start": 15,
+      "context": "One soluble segment folds with water around the outside. Show a nonpolar cluster and an exposed polar region. Label one opposite-charge pair and, where plausible, a disulfide.",
+      "sites": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "key_text": "One acceptable fold faces Leu2, Val4, Ile10 and Phe11 toward a common nonpolar region. Asp5–Lys8 and Cys3–Cys12 are plausible model contacts. Keep Ser1, Thr7, Asn13 and Gln15 accessible as space permits."
+    },
+    {
+      "key": "surface",
+      "name": "Surface-exposed segment",
+      "sequence": [
+        "Gln",
+        "Ala",
+        "Ser",
+        "Phe",
+        "Gly",
+        "Thr",
+        "Asp",
+        "Tyr",
+        "Pro",
+        "Arg",
+        "Ile",
+        "Asn"
+      ],
+      "start": 20,
+      "context": "One patch faces water on the outside of a larger protein. The given reverse face contacts a nonpolar protein interior. Keep both termini readable. Consider the specified wet face and interior-facing patch as you arrange the residues.",
+      "key_text": "Face one or more of Ala2, Phe4 and Ile11 toward the specified nonpolar interface. Expose several of Gln1, Ser3, Thr6 and Asn12 to water. Asp7–Arg10 is a possible salt bridge if close and ionized. No Cys is present. The Tyr8 hydroxyl can face water while its ring contacts other groups."
+    }
+  ]
+}

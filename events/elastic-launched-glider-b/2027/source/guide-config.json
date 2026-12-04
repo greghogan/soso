@@ -1,0 +1,39 @@
+{
+  "name": "Elastic Launched Glider B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "build",
+      "glider-build.json",
+      "Build guide",
+      "Build, trim and score a legal elastic-launched glider."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/glider-cover.svg"
+  },
+  "image_led_covers": [
+    "build"
+  ],
+  "cover_questions": {
+    "build": "How much of your climb becomes steady glide?"
+  },
+  "cover_purposes": {
+    "build": "Build to the box, tune a repeatable transition and prepare for six minutes of launches."
+  },
+  "introduction": "Make a dimensioned fixed-wing glider, compare launch conditions and rehearse the best-three tournament scoring.",
+  "models": [
+    {
+      "path": "interactives/rehearsal.html",
+      "title": "Flight rehearsal",
+      "description": "Determine which three flights count, practice official timer readings and estimate steady sink rate."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Determine which three flights count, practice official timer readings and estimate steady sink rate."
+  },
+  "interactive_rules_reference": "2027 Division B manual, B22–B24, and national updates",
+  "interactive_rules_checked": "30 November 2026",
+  "compact_print_sources": true
+}

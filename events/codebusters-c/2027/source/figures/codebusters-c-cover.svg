@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="524" viewBox="0 0 840 524" aria-labelledby="title desc" role="img">
+<title id="title">Two aligned rows of a K3 substitution</title><desc id="desc">The upper characters FLINTABC align with LINTABCD in the second row.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#4b666e"/></marker></defs>
+<rect x="0" y="0" width="840" height="524" rx="10" fill="#142e40" stroke="none"/>
+<rect x="64" y="53" width="712" height="418" rx="20" fill="#1d4051" stroke="#386478"/>
+<text x="104" y="116" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="28" fill="#dfb18a" text-anchor="start">K3</text>
+<line x1="104" y1="139" x2="734" y2="139" stroke="#4b7982" stroke-width="2"/>
+<rect x="96" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="128" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">F</text>
+<line x1="129" y1="257" x2="129" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="179" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="211" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">L</text>
+<line x1="212" y1="257" x2="212" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="262" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="294" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">I</text>
+<line x1="295" y1="257" x2="295" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="345" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="377" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">N</text>
+<line x1="378" y1="257" x2="378" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="428" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="460" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">T</text>
+<line x1="461" y1="257" x2="461" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="511" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="543" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#ddede3" text-anchor="middle">A</text>
+<line x1="544" y1="257" x2="544" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="594" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="626" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#ddede3" text-anchor="middle">B</text>
+<line x1="627" y1="257" x2="627" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="677" y="172" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="709" y="224" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#ddede3" text-anchor="middle">C</text>
+<line x1="710" y1="257" x2="710" y2="295" stroke="#a4c5c6" stroke-width="2"/>
+<rect x="96" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="128" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">L</text>
+<rect x="179" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="211" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">I</text>
+<rect x="262" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="294" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">N</text>
+<rect x="345" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="377" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">T</text>
+<rect x="428" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="460" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#e5b98e" text-anchor="middle">A</text>
+<rect x="511" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="543" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#ddede3" text-anchor="middle">B</text>
+<rect x="594" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="626" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#ddede3" text-anchor="middle">C</text>
+<rect x="677" y="302" width="64" height="75" rx="9" fill="#284e5c" stroke="#527786"/>
+<text x="709" y="354" font-family="DejaVu Sans Mono,sans-serif" font-weight="700" font-size="41" fill="#ddede3" text-anchor="middle">D</text>
+<text x="104" y="433" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="24" fill="#ddede3" text-anchor="start">One keyed alphabet, moved one place.</text>
+</svg>

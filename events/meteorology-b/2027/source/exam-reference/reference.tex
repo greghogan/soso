@@ -1,0 +1,287 @@
+\RequirePackage{fix-cm}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.53in,top=0.48in,bottom=0.62in,footskip=23pt]{geometry}
+\usepackage{amsmath,array,tabularx,graphicx,tikz}
+\input{@@STYLE@@}
+\input{@@NOTICE@@}
+\examsetup{Meteorology B}{2027}{12}{meteorology-b}
+\examindexfooter
+\hypersetup{pdftitle={Meteorology B 2027: Exam reference}}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{16pt}
+\renewcommand{\examsectionfont}{\fontsize{11}{13}\selectfont}
+\newcommand{\entry}[2]{\textbf{#1}\enspace #2\par}
+\newcommand{\topic}[2]{\hypertarget{met-page-\thepage}{}\examheading{#1}{#2}\fontsize{11}{14}\selectfont}
+\newcommand{\metnextcol}{\end{minipage}\hfill\begin{minipage}[t]{.48\linewidth}\raggedright}
+\newenvironment{pair}{\noindent\begin{minipage}[t]{.48\linewidth}\raggedright}{\end{minipage}\par}
+\newcommand{\lookup}[2]{\hyperlink{met-page-#1}{\textbf{#1}\enspace #2}\par}
+\newcommand{\plate}[2]{\noindent\makebox[\linewidth][c]{\includegraphics[width=\linewidth,height=#1,keepaspectratio]{#2}}\par}
+
+\begin{document}
+\topic{Severe weather reference index}{Observation products, storm hazards and worked cases}
+\begin{pair}
+\examsection{Topics and cases}
+\lookup{2}{Station model, METAR, fronts and surface map}
+\lookup{3}{Sounding, Stüve plot, hodograph, model guidance}
+\lookup{4}{Doppler radar, satellite, storm structure}
+\lookup{5}{Winter and convective precipitation, floods, heat and drought}
+\lookup{6}{Tornadoes, tropical cyclones, hazards and safety}
+\lookup{7}{Analyzed warm front: Iowa and Illinois, 2023}
+\lookup{8}{Hurricane track and intensity: Helene, 2024}
+\lookup{9}{SPC tornado outlook: probability vs. intensity}
+\lookup{10}{U.S. map with state names}
+\lookup{11}{Illinois tornado: match radar, time and sounding}
+\lookup{12}{Newton radar: compare three products}
+\metnextcol
+\examsection{Look up commonly confused observations}
+\lookup{3}{Profiles: measured environment and lifted parcel}
+\lookup{4}{Radar: base and composite reflectivity, radial and storm-relative velocity}
+\lookup{5}{Sounding layers: sleet, freezing rain and snow}
+\lookup{6}{Hurricane category and storm surge}
+\lookup{9}{Outlook: chance of a tornado and chance of stronger tornadoes}
+\entry{State and National}{Skew-T, LCL, CAPE and IDF are State/National topics. Stüve diagrams and hodographs apply at all levels.}
+\end{pair}
+\examsection{Which platform would settle it?}
+\entry{ASOS vs. mesonet}{ASOS samples conditions at established stations such as airports; a dense mesonet better resolves short-distance boundaries, but still samples points.}
+\entry{Radiosonde vs. aircraft}{A balloon samples a vertical profile along a drifting path. Aircraft sample flown routes and can release dropsondes: compare times and locations before merging profiles.}
+\entry{Buoy}{Ocean conditions at one location, e.g., sea temperature, winds or waves. A warm surface reading does not alone give total upper-ocean heat content.}
+\entry{Radar vs. satellite}{Radar details precipitation and its radial motion; satellite sees broad cloud fields and channels sensitive to different properties. Neither substitutes for a surface gust observation.}
+\examsection{What goes in the binder}
+A U.S. map labeled with state names is expected. Keep material ring-attached. If the event uses a station rotation, keep the material in the binder. Use the \href{https://www.soinc.org/meteorology-b}{event page} and \href{https://www.soinc.org/events/rules-corrections}{official corrections} to confirm current conditions.
+
+\clearpage
+\topic{Surface observations and boundaries}{Decode weather in place and time before inferring a storm environment.}
+\begin{pair}
+\examsection{Station plot}
+\noindent\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\footnotesize,line width=.7pt,baseline=(current bounding box.center)]
+\fill (0,0) -- (0,5) arc[start angle=90,end angle=270,radius=5pt] -- cycle;
+\draw (0,0) circle[radius=5pt];
+\draw (-3.54,3.54) -- (-26,26) -- (-22,37);
+\draw (-22,22) -- (-20,28);
+\node[anchor=east] at (-8,8) {23};
+\node[anchor=east] at (-8,-8) {20};
+\node[anchor=west] at (8,8) {132};
+\end{tikzpicture}\hspace{8pt}%
+\parbox[c]{.62\linewidth}{23~°C air; 20~°C dew point; 1013.2~hPa sea-level pressure; half cloud cover; wind from NW at 15~kt.}\par
+\entry{Placement}{Temperature upper left; dew point lower left; sea-level pressure upper right. Check the map's units.}
+\entry{Pressure}{In the usual three-digit sea-level code, add a leading 9 or 10 and put the decimal before the last digit to recover a meteorologically plausible pressure. Example: 132 becomes 1013.2 hPa; 987 becomes 998.7 hPa.}
+\entry{Wind barbs}{Staff points toward where the wind comes from. Half barb 5 kt, full barb 10 kt, triangle 50 kt. A 50, two 10s and a 5 indicate 75 kt.}
+\entry{Cloud cover}{More center-circle fill generally means more sky covered; distinguish complete overcast from an obscured sky using the supplied key.}
+\entry{Close isobars}{Suggest a stronger horizontal pressure gradient at the same map scale. Do not translate spacing directly to a surface gust.}
+\metnextcol
+\examsection{METAR worked read}
+{\ttfamily 312153Z 19016G28KT 2SM TSRA BKN015CB OVC035 23/20 A2976}\par
+\entry{When}{Day 31, 21:53 UTC.}
+\entry{Wind and visibility}{From 190 degrees true at 16 kt; gusting to 28 kt. Prevailing visibility 2 statute miles.}
+\entry{Weather and ceiling}{Thunderstorm with rain. Broken cumulonimbus based at 1,500 ft AGL; overcast at 3,500 ft AGL. Lowest BKN or OVC layer gives a 1,500-ft ceiling here.}
+\entry{Temperature and pressure}{23 °C, dew point 20 °C; altimeter setting 29.76 inHg. A2976 is not the three-digit sea-level-pressure code in a plotted station model. M before a temperature means minus.}
+\entry{Common weather tokens}{FZRA freezing rain; FZDZ freezing drizzle; PL ice pellets; SN snow; GR hail; BR mist. The minus and plus modifiers mean light and heavy where applicable.}
+\end{pair}
+\examsection{What boundary fits the observations?}
+\entry{Cold / warm front}{Cold-air advance vs. warm-air advance. Triangles or semicircles face the direction of motion. Check the air-mass change, wind shift, and temperature/dew-point pattern, not just the symbol.}
+\entry{Stationary / occluded}{Opposing symbols indicate a stationary boundary; an occlusion is associated with an evolving cyclone where the cold front overtakes the warm front.}
+\entry{Dryline}{Look for a strong dew-point or moisture gradient; it can focus convergence and lift without the strongest temperature contrast.}
+\entry{Gust front}{A spreading thunderstorm cold pool often brings a wind shift, gust and temperature drop. Look for a moving radar fine line plus surface observations.}
+\entry{Environment}{A jet streak, approaching trough, or fronts can support ascent; storms also need available moisture and instability. A weather map snapshot identifies ingredients, not certain storm development.}
+
+\clearpage
+\topic{Soundings and wind profiles}{Find the axis and units; pressure decreases upward on a sounding.}
+\begin{pair}
+\examsection{Stüve / Skew-T decision path}
+\entry{Identify traces}{Temperature and dew point are different curves; close spacing suggests high relative humidity at that level. Cloud is plausible, not proven from spacing alone.}
+\entry{Read a layer}{On Stüve plots, temperature lines are vertical; on Skew-T plots they are tilted. Follow the labeled line to read temperature at the chosen pressure.}
+\entry{Compare parcel and environment}{A lifted unsaturated parcel cools along a dry adiabat. After saturation it follows a moist adiabat and usually cools more slowly. Warmer parcels at the same pressure are usually more buoyant (virtual temperature is the precise comparison).}
+\entry{Spot a cap}{A relatively warm layer aloft can leave a rising parcel colder than the environment and inhibit surface-based convection. Lift or warming can overcome some caps; check the parcel origin.}
+\entry{State/National: LCL}{From initial parcel temperature follow a dry adiabat; from its dew point follow a constant mixing-ratio line. Their intersection marks saturation during lift and approximates cloud base for that parcel.}
+\entry{State/National: CAPE}{Positive buoyancy integrated through depth, in J/kg. On a sounding, follow the parcel path and check positively buoyant layers. More CAPE can support stronger updrafts; it is not a tornado probability or a surface wind forecast.}
+\metnextcol
+\examsection{Hodographs}
+\entry{Axes}{Plot eastward and northward wind components, not the direction the wind is reported as coming from. Heights label successive vector tips; the connecting curve is not a storm track.}
+\entry{Bulk shear}{Subtract the lower wind vector from the upper one. Length and orientation of that segment give speed and direction of the vector difference.}
+\entry{Worked read}{At 0 km, \(u=0,\ v=10\) kt. At 6 km, \(u=30,\ v=10\) kt. The 0--6 km bulk shear is 30 kt eastward, not 20 kt from subtracting the two wind speeds as scalars.}
+\entry{Storm structure}{Higher deep-layer shear can help separate updraft and downdraft and organize convection. Curved low-level wind profiles can favor rotating updrafts for some storm motions; they do not prove a tornado.}
+\examsection{Forecast guidance}
+\entry{Compare runs}{Use the same valid time; note grid spacing, lead time, and agreement across ensemble members. A deterministic run is one scenario, not a guaranteed track.}
+\entry{Validate}{Compare an earlier forecast with radar, surface data or soundings at that valid time. Thin boundaries or small storms can be missed by coarse models.}
+\end{pair}
+
+\clearpage
+\topic{Radar, satellite and convective structure}{Find the product and legend. Do not identify a storm from color alone.}
+\begin{pair}
+\examsection{Doppler products}
+\entry{Base reflectivity}{Echo strength at one elevation angle in dBZ; range and angle affect sampled height. Strong returns can be heavy rain, hail or other targets.}
+\entry{Composite reflectivity}{Maximum across available elevation angles at each location; a stronger echo aloft can hide a weaker low-level pattern.}
+\entry{Base velocity}{Motion toward or away from radar along its beam. Motion across the beam is not measured. Compare near-adjacent inbound/outbound pixels at same range and check aliasing.}
+\entry{Storm-relative velocity}{Radial velocity with an estimated storm-motion contribution removed. A couplet may be more visible than in base velocity. Verify motion assumption.}
+\entry{Correlation coefficient (CC)}{Similarity of horizontal and vertical returns. Low CC within a reflectivity echo and collocated strong rotation supports lofted debris, but melting or mixed particles and weak echoes can also lower CC. Absence of debris signature does not exclude a tornado.}
+\entry{Wind profiles}{Use heights and times to distinguish shear from a change in storm translation. A radar-derived profile is not always an in-storm sounding.}
+\metnextcol
+\examsection{Visible vs. infrared vs. water vapor}
+\entry{Visible}{Reflected sunlight: sharp daytime texture, no ordinary nighttime reflected-light data. Brightness depends on illumination and cloud properties.}
+\entry{Infrared}{Brightness temperature day and night. Cold tops can indicate high cloud but depend on emissivity and channel. Do not infer cloud-base height from a cold top.}
+\entry{Water vapor}{Humidity and temperature influence radiance in broad altitude layers; dark/dry appearance is not automatically dry surface air.}
+\examsection{Shape plus corroboration}
+\entry{Hook echo / TVS}{A hook is precipitation wrapping around a storm feature; a TVS is a radar-derived signature of strong rotational shear. Neither alone verifies damage or EF rating.}
+\entry{Bow echo}{Curved line can signal damaging straight-line winds near the apex. Compare radial velocity, radar trend, and reports.}
+\entry{Gust front vs. microburst}{Arcing fine line vs. compact area of spreading outflow. A downdraft that reaches ground and spreads is a downburst; microbursts are smaller than macrobursts.}
+\end{pair}
+\examsection{Cell types and cloud clues}
+\entry{Single cell to complex}{Single cell: growing updraft, mature precipitation/downdraft overlap, dissipating downdraft. Multicells regenerate; supercells have persistent rotating updrafts; mesoscale convective complexes are organized long-lived systems identified using cold-cloud canopy shape, extent and duration.}
+\entry{Visible storm clues}{Cumulonimbus, anvil, overshooting top, shelf cloud, wall cloud. A shelf cloud marks outflow; a wall cloud is a localized lowering in an inflow region and may rotate. A funnel without confirmed ground contact is not enough to prove a tornado.}
+
+\clearpage
+\topic{Precipitation, flooding, heat and drought}{Follow the vertical temperature profile and then ask where water goes.}
+\begin{pair}
+\examsection{Precipitation diagnosis}
+\entry{Snow}{Ice grows and generally remains frozen to the ground. Aggregation joins flakes; riming freezes supercooled droplets onto an ice particle.}
+\entry{Sleet / freezing rain}{Snow melts in an above-freezing layer. A deep enough cold layer below refreezes drops into ice pellets; a shallow cold layer may leave supercooled liquid that freezes on contact.}
+\entry{Freezing drizzle}{Supercooled drizzle can form through liquid-droplet growth in shallow clouds without a required snow-then-melt sequence.}
+\entry{Warm and cold processes}{Collision--coalescence merges droplets. Bergeron process: in mixed-phase cloud, ice grows at the expense of droplets because saturation vapor pressure over ice is lower.}
+\entry{Hail}{Strong updraft supports ice while it grows by collecting supercooled water. Hail growth does not require repeated complete trips through the storm. A larger stone usually poses greater impact risk.}
+\entry{Winter storms}{Blizzard conditions involve sustained winds or frequent gusts at least 35 mph, falling or blowing snow frequently reducing visibility below a quarter mile, and persistence for at least 3 consecutive hours. Nor'easters are coastal cyclones; lake-effect snow responds to cold-air fetch over open water, then downwind convergence and lift.}
+\metnextcol
+\examsection{Water on the ground}
+\entry{Rate vs. depth}{2 in/h over half an hour gives 1 in if rate is steady. Flooding depends on rate, duration, antecedent moisture, slope, cover and drainage.}
+\entry{Flood type}{Flash: rapid onset; urban: rapid runoff and overloaded drainage; stream/river: channel and floodplain response can peak after rainfall. Steep burned terrain may produce debris flows.}
+\entry{State/National: IDF}{Read duration first and the specified return-period curve second. A 1\% annual chance under stationary assumptions is not one event every 100 years on schedule. Never mistake an intensity (depth/time) for accumulation (depth).}
+\examsection{Drought and heat}
+\entry{Drought}{Precipitation deficit can develop before soil-moisture, streamflow or reservoir impacts. Choose a metric appropriate to duration and affected system.}
+\entry{Heat wave}{Use the provided regional threshold and duration; thresholds vary. Humidity can limit evaporative cooling, and warm nights can limit recovery.}
+\entry{Climate and terrain}{Ridges can support subsidence and sustained heat; terrain can enhance lift and precipitation windward, create rain shadows leeward, and channel wind. Persistent low-level moist flow can sustain intense precipitation.}
+\end{pair}
+\examsection{Fast impact checks}
+Ice can load trees and wires; heavy snow adds structural loads and impairs travel; torrential rain can cut roads, undercut bridges and threaten dams. Compare severity and exposure separately.
+
+\clearpage
+\topic{Severe-weather thresholds, tropical systems and action}{Classification is not the same as the hazard you must act on.}
+\begin{pair}
+\examsection{Tornado versus straight-line wind}
+\entry{NWS severe thunderstorm}{Tornado, hail at least 1 in in diameter, or gust at least 58 mph. A storm can be dangerous below these thresholds.}
+\entry{Tornado / waterspout}{Rotating column of air in contact with the ground or water and connected to a convective cloud. Tornadic waterspouts are tornadoes over water; fair-weather waterspouts form differently, often beneath developing cumulus.}
+\entry{Classification}{Historic F scale precedes the EF scale, adopted 1 February 2007 in the United States. Modern EF rating comes from damage indicators and degrees of damage, not hook appearance or radar velocity alone. EF0--EF5 wind estimates: 65--85, 86--110, 111--135, 136--165, 166--200, over 200 mph.}
+\entry{Life cycle and track}{Distinguish storm motion from the tornado path; a parent storm may produce multiple tracks. Compare timed damage reports and radar. Formation can occur outside typical regions, seasons or afternoon peaks.}
+\entry{Derecho}{A long-lived widespread convective wind event, not a synonym for any squall line or bow echo. Individual straight-line winds can also come from downbursts or descending terrain flow.}
+\metnextcol
+\examsection{Tropical cyclone}
+\entry{Development}{Invest is a system under investigation, not a strength category. A tropical depression has at most 33 kt sustained winds; tropical storm 34--63 kt; hurricane at least 64 kt.}
+\entry{Saffir--Simpson categories}{1: 64--82 kt; 2: 83--95; 3: 96--112; 4: 113--136; 5: at least 137 kt. Major hurricane means category 3--5. The scale rates maximum sustained wind, not surge/rain.}
+\entry{Structure and steering}{Eye is relatively calm; eyewall often has strongest winds; spiral bands can produce intense rain and tornadoes. Larger-scale flow steers; high vertical shear can tilt/disrupt the storm. Warm deep water supplies energy; land and cold wakes may weaken it.}
+\entry{Surge vs. storm tide}{Surge is the water-level anomaly above predicted astronomical tide; storm tide includes tide plus surge. Winds, track, size, bathymetry and coastline matter. Waves add separate hazards.}
+\entry{Basin and climate}{Hurricane, typhoon and cyclone are regional names for the same general phenomenon. ENSO can shift wind shear and seasonal frequency; it does not dictate one storm's path.}
+\end{pair}
+\examsection{Act on the hazard}
+\entry{Outlook}{Forecast risk across an area and valid period; not an alert for a particular storm. See \hyperlink{met-page-9}{SPC tornado outlook} to read probability and intensity separately.}
+\entry{Watch vs. warning}{Watch: ingredients or risk warrant readiness. Warning: indicated or occurring hazard; act now. Use official NWS/local alerts.}
+\entry{Match response}{Tornado: lowest interior room away from windows. Lightning: substantial enclosed building or hard-topped vehicle; wait 30 minutes after last thunder. Flood: never drive through flooded roads. Storm surge: follow local evacuation orders and routes.}
+\entry{Lightning detection}{Collisions among ice particles in mixed-phase cloud separate charge. Intra-cloud, cloud-to-cloud and cloud-to-ground flashes differ; location networks infer position from signal arrival/direction, and some systems observe optical flashes from space.}
+
+\clearpage
+\topic{Iowa and Illinois: an analyzed warm front}{21:00 UTC on 31 March 2023 · case evidence, not a forecast map}
+\plate{375pt}{@@SURFACE@@}
+{\small \href{https://www.weather.gov/dvn/summary_03312023}{NOAA/NWS Quad Cities event summary, Figure 11}; surface hand analysis from NWS Chicago.\par}
+\begin{pair}
+\examsection{Read the map}
+The red semicircles mark the analyzed warm front. Green analyses and nearby plotted dew points indicate moist low-level air on and near the boundary. Follow the long black Mississippi River trace to orient eastern Iowa and western Illinois; use the \hyperlink{met-page-10}{state map on p. 10} for regional orientation.
+\entry{What did the forecaster add?}{Front, moisture contours and highlights are inferences layered over station observations. Do not count hand-drawn symbols as independent observations.}
+\metnextcol
+\examsection{Separate environment and confirmation}
+\entry{Support}{A warm-moist boundary and converging low-level flow can favor focused lift. A sounding would help test instability and shear.}
+\entry{Limit}{This is not a tornado-track map. To establish tornado timing or location, check time-matched radar, verified reports and damage surveys. A station with a strong gust does not itself identify the mechanism.}
+\entry{Local time}{21:00 UTC was 4:00 p.m. CDT at this event; do not treat map time and ET as interchangeable.}
+\end{pair}
+
+\clearpage
+\topic{Helene: read the track and wind record separately}{2024 best track, a retrospective analysis · times UTC · verify units before assigning category}
+\plate{365pt}{@@HELENE@@}
+{\small \href{https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf}{NOAA/NHC Tropical Cyclone Report, Table 1 (redrawn track and selected data below)}.\par}
+\begin{pair}
+\examsection{Selected positions in time}
+\begin{tabular}{@{}lrrr@{}}
+\textbf{Sep / UTC}&\textbf{Lat. N}&\textbf{Wind (kt)}&\textbf{Press. (mb)}\\\hline
+26 / 1200&24.7°&85&963\\
+27 / 0000&28.7°&120&941\\
+27 / 0310&30.0°&120&939\\
+27 / 0600&31.3°&80&957\\
+27 / 1200&34.4°&45&973\\
+\end{tabular}
+\entry{Find the time}{Match each fix by date, UTC time and location. The line connects discrete fixes; it is not a record of exact positions between fixes. The 27/0310 entry is landfall near Perry, Florida.}
+\metnextcol
+\examsection{Answer with numbers}
+\entry{Change before landfall}{85 to 120 kt in 12 h is +35 kt, while pressure drops 22 mb. 120 kt is category 4; this is not a measure of rainfall.}
+\entry{Inland inference}{Winds weakened after landfall and the center moved north. Heavy rain and flooding can persist over land as a cyclone weakens; use rain, stream and terrain data, not wind category, to assess them.}
+\end{pair}
+
+\clearpage
+\topic{SPC tornado outlook: chance and intensity}{March 10, 2026 · compare two locations and three products}
+
+\examsection{Read both map layers}
+\entry{Probability contours}{The chance of a tornado within 25 mi of a point during the valid period. Use the stated window, not the issue time.}
+\entry{Hatching}{Since March 2026, SPC outlooks use Conditional Intensity Groups (CIG). On the tornado outlook they describe plausible intensity \emph{if a tornado forms}. EF2, EF3 and EF4 or higher are reasonable upper-end outcomes for CIG1, CIG2 and CIG3, respectively, not caps. Older outlooks used \texttt{SIGN} hatching differently; use that map's own legend.}
+
+\examsection{Day 1 outlook: eastern Illinois and northern Indiana}
+Issued March 10 at 16:28 UTC. Valid March 10 at 16:30 UTC to March 11 at 12:00 UTC.
+\par\noindent\begin{tabularx}{\linewidth}{@{}Xcc@{}}
+\textbf{City}&\textbf{Tornado probability band}&\textbf{Conditional intensity}\\\hline
+Joliet, Illinois&15\%&CIG2\\
+South Bend, Indiana&10\%&CIG2\\\hline
+\end{tabularx}
+\par
+SPC issued a tornado watch for parts of the region at 20:55 UTC March 10. Local warnings followed as storms developed. After the event, NWS rated the Kankakee--Roselawn tornado EF3 from surveyed damage.
+
+\examsection{Work the station}
+\entry{1. Compare chances}{Which city had a higher chance of a tornado within 25 mi, and by how many percentage points?}
+\entry{2. Read CIG2}{Does either row give a percent chance of an EF3 tornado?}
+\entry{3. Order the products}{Which product supplies the actual EF rating? How long after outlook issuance did the watch follow? Is that warning lead time?}
+
+\examsection{Check your reasoning}
+\entry{1. Chance}{Joliet's probability band was 5 percentage points higher than South Bend's.}
+\entry{2. Intensity}{Both cities were in CIG2, so EF3 was a reasonable upper-end outcome if a tornado formed. Neither row gives the probability of an EF3.}
+\entry{3. Timing and evidence}{The damage survey supplies the EF rating. The watch followed the outlook by 4 h 27 min. For warning lead time, compare the applicable warning's issuance with tornado arrival at the same location. This exhibit does not show whether either city was hit or whether the watch covered both.}
+
+{\small Sources: NOAA/NWS SPC \href{https://www.weather.gov/images/lot/pastevents/2026/03_10_SevereWeather/day1probotlk_20260310_1630_torn_prt.png}{March 10 outlook} and \href{https://www.weather.gov/media/rah/ConditionalIntensityPresentation.pdf}{CIG training}; \href{https://twister.caps.ou.edu/METR4403/lectures_2026/Tornado\%20Climatology_2026.pdf}{SPC city statistics reproduced by the University of Oklahoma}; NWS Chicago \href{https://www.weather.gov/lot/2026_03_10_severe_weather}{event review and survey}.}
+
+\clearpage
+\topic{U.S. state-name map}{Use with track, warning, rainfall and snow maps · includes Alaska and Hawaii insets}
+\plate{465pt}{@@STATE_MAP@@}
+{\small Boundaries: \href{https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html}{U.S. Census Bureau, 2024 Cartographic Boundary Files, 1:20,000,000}. Simplified boundaries are suitable for regional orientation, not surveying.\par}
+\examsection{Orient weather evidence}
+\entry{Fronts and convective systems}{Locate one upstream and one downstream state. Determine direction from consecutive images, not from a single streak or band. Convert the two map times to the same time zone.}
+\entry{Lake-effect snow}{Find the Great Lakes by the states around them. In a supplied local map, trace the wind direction across open water, then look to the downwind shore for concentrated snowbands.}
+\entry{Hurricane track and rain}{Trace center fixes from the Gulf or Atlantic onto land. Use a separate rain map to detect asymmetric inland rainfall and a water-level product for coastal flooding.}
+\clearpage
+\topic{Which air did the balloon sample?}{Newton and Lincoln, Illinois · June 21, 2026 · radar and sounding station}
+\examsection{Three pieces of evidence}
+\entry{A · Newton area, about 4:10 p.m. CDT}{The NWS case review shows a KVWX radar volume with a tight velocity couplet and locally depressed correlation coefficient within the storm echo. Use the \hyperlink{met-page-12}{three-product radar plate (p. 12)} to compare the observations.}
+\entry{B · Near Newton, 4:14 p.m. CDT}{The NWS preliminary storm report describes a large tornado debris signature on radar 1 mile SSE of Newton. Check the observation method: this report refers to radar, not a second observer who saw debris.}
+\entry{C · Lincoln, 00:00 UTC June 22}{The observed sounding was north of the front. NWS distinguishes that air from the environment of the tornadic storms. Values below come from the SPC sounding's parcel table.}
+\examsection{Read the parcel table · State/National}
+\begin{center}
+\begin{tabular}{lrrr}
+\hline
+Parcel & CAPE (J/kg) & CINH (J/kg) & LCL (m AGL)\\ \hline
+Surface & 96 & $-36$ & 153\\
+Mixed layer & 26 & $-65$ & 534\\
+Most unstable (925 mb) & 167 & $-8$ & 717\\ \hline
+\end{tabular}
+\end{center}
+CAPE measures positive buoyancy integrated over ascent; CINH is the signed negative buoyancy barrier. The LCL is where the lifted parcel first saturates, not where rotation reaches the ground.
+\examsection{Work the station}
+\entry{1 · Clock}{Which observation came first: the Newton radar report or the Lincoln sounding? CDT is UTC minus five hours.}
+\entry{2 · Parcel}{Which parcel had the most buoyant energy and the smallest barrier? How much higher was its CAPE than the mixed-layer parcel's?}
+\entry{3 · Conflicting evidence?}{A teammate argues that mixed-layer CAPE of only 26 rules out a tornado at Newton. Identify two mismatches and propose an independent check.}
+\examsection{Check your reasoning}
+\entry{1}{4:14 p.m. CDT is 21:14 UTC. The Lincoln sounding is for 7:00 p.m. CDT on June 21: 2 h 46 min later, despite the different UTC dates.}
+\entry{2}{The most-unstable parcel: $167-26=141$ J/kg more CAPE. Its inhibition has magnitude 8 J/kg, not 65. These are different starting parcels from one profile, not three stations.}
+\entry{3}{Wrong air mass and wrong time. Low correlation coefficient alone is ambiguous; collocation with rotation in the storm echo supports lofted debris. Look for an independent ground report or surveyed damage at the corresponding place and time. Radar does not assign an EF rating.}
+{\small Sources: NWS Lincoln \href{https://www.weather.gov/ilx/june212026_storms}{June 21 storm review, Newton radar and storm reports}; NOAA/SPC \href{https://www.weather.gov/images/ilx/2026-06-21\%20Tor\%20and\%20FF/ILXSounding.png}{observed Lincoln sounding, 00 UTC June 22, parcel table}.}
+\clearpage
+\topic{Newton: compare three radar products}{KVWX · June 21, 2026 · volume start 21:08:38 UTC (4:08:38 p.m. CDT)}
+\plate{250pt}{@@NEWTON_RADAR@@}
+{\small \href{https://unidata-nexrad-level2.s3.amazonaws.com/2026/06/21/KVWX/KVWX20260621_210838_V06}{NOAA/NWS KVWX Level II data} and \href{https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2395228}{USGS Newton centroid}, public domain. Native gates plotted by SOSO.\par}
+\entry{Match the views}{All three maps show the nominal \(0.5^\circ\) tilt over the same area. Near Newton, reflectivity and correlation were sampled about 21:08:51 UTC and base velocity about 21:09:12 UTC. The separate sweeps sample air roughly 1 km above radar level here.}
+\examsection{Read the three panels together}
+\entry{Find the signal}{Start in C. Find the small area of reduced correlation just south of Newton. Does it lie inside an echo in A? In B, what change in radial motion appears across the same area?}
+\entry{Check your reasoning}{The patch drops to about 0.86 amid values mostly above 0.97. It sits inside the storm echo near adjacent inbound and outbound velocity. The marked gates read about \(-12\) and \(+24\) m/s. That overlap supports the NWS interpretation of lofted debris. Low correlation can have other causes, including mixed precipitation.}
+\entry{Check at the surface}{The 4:14 p.m. report on \hyperlink{met-page-11}{p. 11} cites radar too. Compare the signature with a damage survey or a ground observation. Radar alone cannot establish a ground track or assign an EF rating. Base velocity here is as archived and can wrap across its measurement limit.}
+{\small Case interpretation: \href{https://www.weather.gov/ilx/june212026_storms}{NWS Lincoln case review}.}
+\end{document}

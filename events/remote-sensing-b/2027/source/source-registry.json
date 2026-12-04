@@ -1,0 +1,322 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division B rules manual",
+      "url": "https://soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B39–B40, sections 1–4",
+      "note": "Applicable event scope, competition materials and scoring."
+    },
+    {
+      "id": "R02",
+      "title": "Division B rule clarification entries",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Remote Sensing – Div B section",
+      "note": "Check only the current division and season."
+    },
+    {
+      "id": "R03",
+      "title": "Official rule corrections",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "author": "Science Olympiad",
+      "locator": "2027 official corrections",
+      "note": "Recheck before competition."
+    },
+    {
+      "id": "R04",
+      "title": "2026 Division B rules manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "B46–B47",
+      "note": "Historical land-use event scope, used for the season comparison."
+    },
+    {
+      "id": "S01",
+      "title": "Introduction to remote sensing",
+      "url": "https://eros.usgs.gov/earthshots/introduction-remote-sensing",
+      "author": "USGS EROS Earthshots",
+      "locator": "",
+      "note": "Earth observation basics; remote measurements and image examples."
+    },
+    {
+      "id": "S02",
+      "title": "Remote sensing systems, platforms, and sensors",
+      "url": "https://www.usgs.gov/publications/remote-sensing-systems-platforms-and-sensors-aerial-satellites-uavs-optical-radar-and",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Sensor families and sampling characteristics. Instruments outside the 2027 rules are background only."
+    },
+    {
+      "id": "S03",
+      "title": "What the colors mean",
+      "url": "https://eros.usgs.gov/earthshots/what-the-colors-mean",
+      "author": "USGS EROS",
+      "locator": "",
+      "note": "Landsat band-to-display channel examples."
+    },
+    {
+      "id": "S04",
+      "title": "Landsat satellite missions",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-satellite-missions",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Instrument/platform lineage. Landsat 6 did not reach orbit."
+    },
+    {
+      "id": "S05",
+      "title": "What are the band designations for the Landsat satellites?",
+      "url": "https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "TM, ETM+ and OLI/Landsat thermal characteristics."
+    },
+    {
+      "id": "S06",
+      "title": "The Sentinel missions",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/The_Sentinel_missions",
+      "author": "European Space Agency",
+      "locator": "",
+      "note": "Sentinel-1 radar; Sentinel-2 multispectral optical mission."
+    },
+    {
+      "id": "S07",
+      "title": "Get to know SAR",
+      "url": "https://science.nasa.gov/mission/nisar/get-to-know-sar/",
+      "author": "NASA Science",
+      "locator": "",
+      "note": "SAR concepts and backscatter examples. NISAR itself is not in the event imagery scope."
+    },
+    {
+      "id": "S08",
+      "title": "Ten ways Sentinel-1 data lets us see our world",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/10-ways-sentinel-1-data-lets-us-see-our-world",
+      "author": "European Space Agency",
+      "locator": "",
+      "note": "Examples of floods, terrain and displacement monitoring."
+    },
+    {
+      "id": "S09",
+      "title": "Terra instruments",
+      "url": "https://terra.nasa.gov/about/terra-instruments",
+      "author": "NASA Terra",
+      "locator": "",
+      "note": "MODIS and ASTER roles; other Terra instruments are outside the event imagery scope."
+    },
+    {
+      "id": "S10",
+      "title": "Mission to map the elevation of Earth",
+      "url": "https://science.nasa.gov/earth/earth-observatory/mission-to-map-the-elevation-of-earth-153199/",
+      "author": "NASA Earth Observatory",
+      "locator": "",
+      "note": "SRTM mission and radar elevation observations."
+    },
+    {
+      "id": "S11",
+      "title": "ECOSTRESS mission science",
+      "url": "https://ecostress.jpl.nasa.gov/science",
+      "author": "NASA Jet Propulsion Laboratory",
+      "locator": "",
+      "note": "Thermal measurements and water use/stress research."
+    },
+    {
+      "id": "S12",
+      "title": "GOES-R instruments: Advanced Baseline Imager",
+      "url": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/goes-east-west/advanced-baseline-imager-abi",
+      "author": "NOAA / NASA GOES-R Program",
+      "locator": "",
+      "note": "Geostationary weather observations through multiple bands."
+    },
+    {
+      "id": "S13",
+      "title": "Topographic map symbols",
+      "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Map conventions, contours and marginal information."
+    },
+    {
+      "id": "S14",
+      "title": "National Land Cover Database 2021 Products, version 2.0",
+      "url": "https://www.usgs.gov/data/national-land-cover-database-nlcd-2021-products-ver-20-june-2026",
+      "author": "U.S. Geological Survey",
+      "locator": "",
+      "note": "Legacy 2021 product and Land Cover Change Index."
+    },
+    {
+      "id": "S15",
+      "title": "Annual NLCD Product Suite",
+      "url": "https://www.usgs.gov/centers/eros/science/annual-nlcd-product-suite",
+      "author": "U.S. Geological Survey EROS",
+      "locator": "",
+      "note": "Annual product names differ from the Legacy Land Cover Change Index."
+    },
+    {
+      "id": "S16",
+      "title": "Aerosols: tiny particles, big impact",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aerosols/",
+      "author": "NASA Earth Observatory",
+      "locator": "",
+      "note": "Particle scattering, absorption and optical consequences."
+    },
+    {
+      "id": "S17",
+      "title": "Catalog of Earth satellite orbits",
+      "url": "https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/",
+      "author": "NASA Earth Observatory",
+      "locator": "",
+      "note": "Orbit altitude, period, inclination and coverage."
+    },
+    {
+      "id": "S18",
+      "title": "OpenStax College Physics 2e",
+      "url": "https://openstax.org/details/books/college-physics-2e",
+      "author": "OpenStax",
+      "locator": "",
+      "note": "Wave, radiation, refraction, gravitation and polarization concepts."
+    },
+    {
+      "id": "S19",
+      "title": "Mount Michael in false and natural color",
+      "url": "https://www.usgs.gov/media/images/false-color-landsat-8-operational-land-imager",
+      "author": "USGS Hawaiian Volcano Observatory; NASA imagery",
+      "locator": "31 January 2018; figure and detailed description",
+      "note": "Public-domain Landsat 8 OLI image shows the same scene rendered two ways."
+    },
+    {
+      "id": "S20",
+      "title": "Landsat views of California winter storms",
+      "url": "https://www.usgs.gov/media/before-after/and-after-landsat-89-images-showing-impacts-recent-storm-events",
+      "author": "Michelle Bouchard; U.S. Geological Survey Landsat Missions",
+      "locator": "13 December 2022 and 22 January 2023",
+      "note": "Before/after optical observations of the Sacramento Valley. Compare visible changes without claiming all have a single cause."
+    },
+    {
+      "id": "S22",
+      "title": "Legacy NLCD 2016 Land Cover Change Index metadata",
+      "url": "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=NLCD_Land_Cover_Change_Index_L48.xml",
+      "author": "U.S. Geological Survey metadata; Pennsylvania Spatial Data Access",
+      "locator": "Lineage and lookup table for thematic change classes",
+      "note": "Index code 2 denotes a change to or from water, not a count. Use the legend for the given edition."
+    },
+    {
+      "id": "S23",
+      "title": "ECOSTRESS maps ground heat in Las Vegas",
+      "url": "https://science.nasa.gov/photojournal/nasas-ecostress-sees-las-vegas-streets-turn-up-the-heat/",
+      "author": "NASA/JPL-Caltech",
+      "locator": "Observation at 5:23 p.m. local, June 10, 2022",
+      "note": "Surface temperature, pavement heat, and contrasting warm dark rock; not air temperature."
+    },
+    {
+      "id": "S24",
+      "title": "Sentinel-1 views flooding in Valencia",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/10-ways-sentinel-1-data-lets-us-see-our-world",
+      "author": "European Space Agency",
+      "locator": "Flood monitoring section; acquisitions October 19 and 31, 2024",
+      "note": "Radar-derived flood extent around Albufera lagoon and limits of natural-color views in cloudy conditions."
+    },
+    {
+      "id": "S25",
+      "title": "Hurricane Maria in GOES-16 GeoColor",
+      "url": "https://www.nesdis.noaa.gov/news/hurricane-maria-now-dangerous-category-5-storm",
+      "author": "NOAA NESDIS",
+      "locator": "Published September 19, 2017",
+      "note": "Storm structure from a geostationary vantage; charted movement requires a timed sequence."
+    },
+    {
+      "id": "S26",
+      "title": "Topographic map of the Iturralde Structure",
+      "url": "https://science.nasa.gov/earth/earth-observatory/topographic-map-of-the-iturralde-structure-bolivia-2791/",
+      "author": "NASA Earth Observatory; SRTM Team NASA/JPL/NIMA",
+      "locator": "February 2000 SRTM acquisition; source visualization notes",
+      "note": "Pixel height, computed slope shading and north-up orientation. The origin of the structure is not established by shape."
+    },
+    {
+      "id": "S27",
+      "title": "Mapping the flow of smoke",
+      "url": "https://science.nasa.gov/earth/earth-observatory/mapping-the-flow-of-smoke-40845/",
+      "author": "NASA Earth Observatory",
+      "locator": "Terra MODIS observations, September 25, 2009",
+      "note": "Matched date, different footprint: natural-color scene and the aerosol retrieval. Gray means missing data."
+    },
+    {
+      "id": "S28",
+      "title": "Aerosol optical depth",
+      "url": "https://science.nasa.gov/earth/earth-observatory/global-maps/aerosol-optical-depth/",
+      "author": "NASA Earth Observatory",
+      "locator": "Global maps background",
+      "note": "Aerosol optical depth describes how light is attenuated by a column of particles, not ground-level particle concentration."
+    },
+    {
+      "id": "S29",
+      "title": "Retreat of Alaska’s Columbia Glacier",
+      "url": "https://science.nasa.gov/earth/earth-observatory/retreat-of-alaskas-columbia-glacier-77938/",
+      "author": "NASA Earth Observatory",
+      "locator": "Landsat 5 TM, July 28, 1986 and May 30, 2011",
+      "note": "Glacier-front retreat and seasonal snow as a comparison limit."
+    },
+    {
+      "id": "S30",
+      "title": "Blackhawk landslide, California",
+      "url": "https://science.nasa.gov/photojournal/blackhawk-landslide-california/",
+      "author": "NASA, METI, AIST, Japan Space Systems, and the U.S./Japan ASTER Science Team",
+      "locator": "PIA21008; Terra ASTER, September 22, 2014",
+      "note": "The deposit is the hummocky lobe; the image faces south and is rendered in perspective."
+    },
+    {
+      "id": "S31",
+      "title": "Forest clearing near Santa Cruz, Bolivia",
+      "url": "https://www.esa.int/media/giving-up-forests",
+      "author": "European Space Agency",
+      "locator": "Sentinel-2A, September 30, 2017",
+      "note": "False-color geometry of agricultural clearing; the location at one date cannot measure rate."
+    },
+    {
+      "id": "S32",
+      "title": "Annual NLCD land cover classification",
+      "url": "https://www.usgs.gov/centers/eros/science/annual-nlcd-land-cover-classification",
+      "author": "U.S. Geological Survey EROS Center",
+      "locator": "Lake Stevens example and class legend; dataset DOI 10.5066/P94UXNTS",
+      "note": "Class definitions and map limitations. Annual land cover and its change layers differ from the Legacy Index."
+    },
+    {
+      "id": "S33",
+      "title": "Oxbow Lakes: Mamoré River, Bolivia",
+      "url": "https://eros.usgs.gov/earthshots/oxbow-lakes",
+      "author": "U.S. Geological Survey EROS Center",
+      "locator": "Landsat 8, path/row 232/70, August 1, 2015 and June 20, 2023; displayed 6–5–4",
+      "note": "Match landmarks before tracing the channel. The two frames bracket a cutoff; they do not by themselves establish the hydrologic trigger."
+    },
+    {
+      "id": "S34",
+      "title": "Assessment of the October 2024 Cut-Off Low Event Floods Impact in Valencia (Spain) with Satellite and Geospatial Data",
+      "author": "Ignacio Castro-Melgar, Triantafyllos Falaras, Eleftheria Basiou and Issaak Parcharidis",
+      "url": "https://doi.org/10.3390/rs17132145",
+      "locator": "Remote Sensing 17(13), 2145 (2025), §3.1 and Tables 2–3. See Figure 4 for the source views.",
+      "note": "Cross-sensor estimates depend on acquisition time, cloud cover and classification. No figure reproduced here."
+    },
+    {
+      "id": "S-THERMAL-GRID",
+      "title": "Landsat 8–9 Collection 2 Level-2 science products",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-landsat-archives-landsat-8-9-olitirs-collection-2-level-2",
+      "author": "U.S. Geological Survey",
+      "locator": "Surface Temperature",
+      "note": "Product grid and data inputs; see USGS band designations for native thermal sampling."
+    },
+    {
+      "id": "S-BALTIMORE-HEAT",
+      "title": "Urban Heat Island: Baltimore, MD",
+      "url": "https://science.nasa.gov/earth/earth-observatory/urban-heat-island-baltimore-md-36227/",
+      "author": "Robert Simmon and NASA Earth Observatory",
+      "locator": "Paired development and temperature maps",
+      "note": "Comparison based on Landsat 7 and National Land Cover Database data."
+    },
+    {
+      "id": "S-CHESAPEAKE-ICE",
+      "title": "NASA: Frozen Chesapeake Bay comparison",
+      "url": "https://science.nasa.gov/mission/landsat/outreach/chesapeake-bay-from-space/",
+      "locator": "Frozen Chesapeake Bay, Image Details"
+    }
+  ]
+}

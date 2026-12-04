@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Shoulder Pin elevation and diameters</title>
+<text x="18" y="24" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">TOP · XY</text>
+<text x="18" y="176" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">FRONT · XZ</text>
+<circle cx="242" cy="85" r="31.200000000000003" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M242 25L242 143" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M177 85L307 85" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<polygon points="262.8,320.0 262.8,268.0 273.2,268.0 273.2,247.2 210.8,247.2 210.8,268.0 221.2,268.0 221.2,320.0" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M242 234.2L242 337" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="231" y="344" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="normal" text-anchor="end">z = 0</text>
+<text x="442" y="195" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="normal" text-anchor="start">Ø8  ·  z 0–10 mm</text>
+<text x="442" y="227" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="normal" text-anchor="start">Ø12  ·  z 10–14 mm</text>
+</svg>

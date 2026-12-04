@@ -1,0 +1,38 @@
+{
+  "name": "Food Science B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "food-science-study.json",
+      "Study guide",
+      "Explain dairy chemistry and measure the three competition lab outcomes."
+    ]
+  ],
+  "compact_print_sources": true,
+  "covers": {
+    "study": "source/figures/food-science-cover.svg"
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "cover_questions": {
+    "study": "What holds a frozen dairy mixture together?"
+  },
+  "cover_purposes": {
+    "study": "From milk structure to the notebook, the bench and the written test."
+  },
+  "models": [
+    {
+      "path": "interactives/bench.html",
+      "title": "Dairy bench rehearsal",
+      "description": "Time the three tasks, evaluate modeled results, and compute the full competition score."
+    }
+  ],
+  "interactive_rules_reference": "2027 Division B rules, B27–B28 and B69",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "The offline rehearsal uses modeled lab data to compare endpoints, yields and scores."
+  }
+}

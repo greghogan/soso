@@ -1,0 +1,643 @@
+[
+  {
+    "chapter": "First deductions",
+    "id": "substitution-ledger",
+    "title": "Turn a guess into a tested mapping",
+    "deck": "Track repeated letters, word boundaries and incompatible guesses.",
+    "panels": [
+      [
+        "Read the pattern",
+        "In an Aristocrat, word breaks are real. In a Patristocrat, the printed groups of five are not words. Both use a one-to-one map between cipher and plain letters, and no letter substitutes for itself. Start an evidence ledger with cipher letters over plaintext letters. BEE and ADD are both 1–2–2; ARE is 1–2–3."
+      ],
+      [
+        "Worked example",
+        "The hint points to evidence of past tides found on the shore. Try THE for GMW. Write its three assignments wherever those cipher letters recur. Underscores mark the unsolved letters.<cipher>GMW JMWYY GWYYJ GMW JGTOP TS GMW GELW\nTHE _HE__ TE___ THE _T___ __ THE T__E</cipher> SHELL supplies J/S and Y/L. Those two assignments also turn the third word into TELLS. STORY and OF add T/O, O/R, P/Y and S/F. TIDE completes THE SHELL TELLS THE STORY OF THE TIDE."
+      ],
+      [
+        "Try it",
+        "<cipher>GMW GELW MELWJ GMW WLFW TS GMW YWLFW</cipher>"
+      ]
+    ],
+    "question": "Reuse the ledger only for this exercise. Which one new mapping completes the sentence? Why cannot you carry the same assignments into a different puzzle?",
+    "answer": "THE TIDE HIDES THE EDGE OF THE LEDGE. F/G is new, and it confirms both EDGE and LEDGE. Another puzzle may use a different alphabet. Keep the mapping direction consistent: G/T does not mean T/G.",
+    "sources": [
+      "R01"
+    ],
+    "practice_id": "CB-B-01"
+  },
+  {
+    "chapter": "First deductions",
+    "id": "patristocrat",
+    "title": "Recover the word breaks yourself",
+    "deck": "Infer boundaries without losing a letter.",
+    "panels": [
+      [
+        "Read the positions",
+        "Use the same ledger as for an Aristocrat. The final group may be short. Write letter guesses directly below their ciphertext positions and keep gaps visible until several words agree. A frequent symbol is only a clue."
+      ],
+      [
+        "Try it",
+        "<cipher>EUQTN MDEEN YQHQE QDEQO EUQLM NOPQR XAADQ VANZE YROQE\nUQHUA XQOQS WEHND EQGQZ EUAFP UQGQM JLQRY XAAWQ ODEMR\nNPUET MAYEU QDNOQ</cipher>As a warm-up hint, start with THE FIRST. The first two words use eight letters, not the first two printed groups."
+      ]
+    ],
+    "question": "Which cipher letter is E? Reuse that mapping and finish the decode. What helps you distinguish two plausible ways to divide words?",
+    "answer": "Q decodes to E each time. THE FIRST TIME WE TESTED THE BRIDGE, A LOOSE JOINT MADE THE WHOLE DECK TWIST, EVEN THOUGH EVERY BEAM LOOKED STRAIGHT FROM THE SIDE. Use the same letter mapping everywhere, then check that the proposed breaks yield grammatical phrases.",
+    "sources": [
+      "R01"
+    ],
+    "practice_id": "patristocrat"
+  },
+  {
+    "chapter": "First deductions",
+    "id": "atbash-and-caesar",
+    "title": "Two fast alphabet checks",
+    "deck": "Recognize a reversed row versus a shifted row.",
+    "panels": [
+      [
+        "Worked example",
+        "Atbash reverses the entire alphabet: A pairs with Z, B with Y. GSV reads THE, and the same operation encodes and decodes. Caesar moves every letter the same distance; decoding moves it that distance in the opposite direction. When a trial yields THE, use several other words to test the same shift."
+      ],
+      [
+        "Try it: Atbash",
+        "<cipher>XLNKZIV GSV GDL HZNKOVH YVULIV BLF OZYVO GSVN.</cipher>"
+      ],
+      [
+        "Try it: Caesar",
+        "<cipher>ABYU AOL RUVI ZSVDSF BUAPS IVAO THYRZ SPUL BW.</cipher>"
+      ]
+    ],
+    "question": "Decode both lines and give the Caesar decoding shift. Why is a plausible three-letter word insufficient evidence?",
+    "answer": "COMPARE THE TWO SAMPLES BEFORE YOU LABEL THEM. TURN THE KNOB SLOWLY UNTIL BOTH MARKS LINE UP. Shift the second cipher back seven letters, wrapping where needed. Any three-letter guess must imply the same shift at all three positions and still work across the rest of the line.",
+    "sources": [
+      "R01"
+    ],
+    "practice_id": "atbash-and-caesar"
+  },
+  {
+    "chapter": "First deductions",
+    "id": "spanish-xenocrypt",
+    "title": "Read a substitution in Spanish",
+    "deck": "Use Spanish word shapes and track N and Ñ separately.",
+    "panels": [
+      [
+        "Read the pattern",
+        "The Spanish K1 alphabet keys the plaintext side. Accented vowels are ordinary vowels for this exercise; Ñ is a distinct letter. Begin with common short words and endings such as DE, LA, UN, QUE or -CIÓN (write the accent when restoring the sentence, not as a separate letter in the ledger)."
+      ],
+      [
+        "Try it",
+        "<cipher>QISIRI, ÑRKW QKHÑVI EI WFQJVI HK GR IVJFE B IRFXIVI DFQF\nDIQJÑI WG EFRMÑXGH.</cipher>"
+      ]
+    ],
+    "question": "The first word can be MAÑANA. Which letters does that fix? Try a name for the second word, and check one of its assignments against another word.",
+    "answer": "MAÑANA gives Q/M, I/A, S/Ñ and R/N. ÑRKW can be INÉS, including K/E and W/S; W also starts the cipher word for SOMBRA. MAÑANA, INÉS MEDIRÁ LA SOMBRA DE UN ÁRBOL Y ANOTARÁ CÓMO CAMBIA SU LONGITUD. Cipher Ñ maps to plain I, while cipher S maps to plain Ñ. Do not collapse either into N.",
+    "sources": [
+      "R01",
+      "S02"
+    ],
+    "practice_id": "spanish-xenocrypt"
+  },
+  {
+    "chapter": "Read the symbols",
+    "id": "baconian",
+    "title": "Find two categories behind the symbols",
+    "deck": "Translate a carrier into five binary choices per letter.",
+    "panels": [
+      [
+        "Worked example",
+        "In the 26-letter table, read A as 0 and B as 1. AAAAA is 0, the letter A. AAABA is 2, the letter C. If plus means A and minus means B, <cipher-token>+−−++</cipher-token> becomes ABBAA, or 12, the letter M. Toebes’s 2027 practice sheet shows the 24-cell convention with I/J and U/V sharing cells. Match the table supplied for your puzzle."
+      ],
+      [
+        "Try it: original word carrier",
+        "Each five-letter carrier word stands for one encrypted letter. Letters A–M mean A; N–Z mean B. Words 1–5 decode to CHECK.<cipher>ALARM CARRY LARGE ALARM CRATE LARGE MAGIC ALARM CARRY\nALARM MAGIC BAKER COAST LARGE BAKER LARGE CARDS CROWD\nSHALT LARGE SHARP LARGE SHARK SHARP BRICK CROFT EARTH</cipher>"
+      ]
+    ],
+    "question": "Use the crib to check your translation rule. What does CARRY represent, and what is the full instruction?",
+    "answer": "CARRY becomes AABBB, or 7, the letter H. The full instruction is CHECK EACH CABLE BEFORE TESTING. Carrier words provide the five choices; their apparent meanings are not part of the decoded sentence.",
+    "sources": [
+      "R01",
+      "S02",
+      "S-CB-TABLES"
+    ],
+    "practice_id": "baconian"
+  },
+  {
+    "chapter": "Read the symbols",
+    "id": "baconian-invert",
+    "title": "Which mark can represent A?",
+    "deck": "A five-mark group can rule out a reversed interpretation before you read a word.",
+    "panels": [
+      [
+        "Where the two tables disagree",
+        "For both common Baconian tables, A represents 0 and B represents 1. The 26-letter table uses values 0–25. The 24-cell table merges I/J and U/V, using values 0–23. Even a legal group can name different letters. BAAAB has value 17, which is R in the 26-letter table and S in the 24-cell table."
+      ],
+      [
+        "Worked example · reject one orientation",
+        "The exercise uses the 26-letter table. Try reading plus as A and minus as B. The first group, <cipher-token>++−+−</cipher-token>, becomes AABAB. Its value is 5, giving F. Swapping the categories gives BBABA, or 26. There is no entry for 26, so reject the swap for every group."
+      ],
+      [
+        "Try it",
+        "<cipher>++−+− +−−−+ +−+−− +−+−− +−−−+ −+−−+ −++−− ++−−− ++−++ +−+−−\n+−−−+ −+−−+ ++++− +++++ +−−+− +−+−+ −+−++ +−−+− −++−− +−+++\n+−+−− −−+++ +−−−+ −+−++ −+++− ++−++ +++++ +++−+ ++−−− −++−−\n++−−− ++−++ ++++− −+++− +−+++ +++−− ++−−+ ++−++</cipher>"
+      ]
+    ],
+    "question": "Decode the instruction by keeping the winning polarity across the whole strip. Without relying on English fluency, what rejected the other polarity?",
+    "answer": "FOLLOW THE LOW BANK UNTIL YOU REACH THE BRIDGE. The leading group reads F under the plus-as-A orientation. The reversed group is value 26, outside both Baconian tables. Assign the categories once and apply them to every group.",
+    "sources": [
+      "R01",
+      "S08",
+      "S-CB-TABLES"
+    ],
+    "practice_id": "baconian-invert"
+  },
+  {
+    "chapter": "Read the symbols",
+    "id": "fractionated-morse",
+    "title": "Follow the gaps through Morse triplets",
+    "deck": "A cipher letter may carry part of a letter or a word break.",
+    "panels": [
+      [
+        "Read the symbols",
+        "Use x between Morse letters and xx between words. Split the full stream into successive groups of three. Each group maps to one cipher letter; xxx is not used. Keep a ledger of cipher letters and triplets and propagate a confirmed group at every occurrence."
+      ],
+      [
+        "Try it",
+        "The crib WITH A RULER starts at the first symbol of cipher letter 35. Count cipher letters, not the spaces.<cipher>MCNAR TCZTN DPUXG CVZAP TTQNG UWCJB HCGYM ANGYQ PSNFU P</cipher>"
+      ],
+      [
+        "First foothold",
+        "Write WITH A in Morse with the separators. The first four complete groups are <cipher-token>−−x</cipher-token>, <cipher-token>..x</cipher-token>, <cipher-token>−x.</cipher-token> and <cipher-token>...</cipher-token>; those pair with M, A, N and G."
+      ]
+    ],
+    "question": "How can the next group cross a word break? Decode the message. In an equally good-looking crib, would repeating one already known cipher letter mean one extra table entry?",
+    "answer": "The next triplet (Y) is xx., carrying the break and the first Morse dot of A. The message is MEASURE TWICE THEN DRAW THE GRAPH WITH A RULER. The same cipher letter repeated adds another known location, not a new entry. For a full re-encoding check, use GRAPHBCDEFIJKLMNOQSTUVWXYZ in triplet order dot, dash, x, omitting xxx.",
+    "sources": [
+      "R01",
+      "S03",
+      "S08"
+    ],
+    "practice_id": "fractionated-morse"
+  },
+  {
+    "chapter": "Read the symbols",
+    "id": "homophonic",
+    "title": "Decode the row before the letter",
+    "deck": "Use a number pair to locate one of four rotated alphabets.",
+    "panels": [
+      [
+        "Read the grid",
+        "Use ABCDEFGHIKLMNOPQRSTUVWXYZ with shared I/J. The row starts are 01, 26, 51 and 76. Treat 00 as 100 for row and offset. With a known plaintext letter, walk backward by the pair’s offset to find the starting letter of that row."
+      ],
+      [
+        "Worked example",
+        "The crib starts TURN under 09 41 55 96. Pair 09 is eight places after 01, so moving back from T gives L. In the other rows the offsets 15, 4 and 20 give E, N and S: keyword LENS. In the full worked decode TURN THE LENS TOWARD THE LAMP, T can be 09, 77 or 40."
+      ],
+      [
+        "Try it: located crib",
+        "Pairs 1–5 decode to TRACK.<cipher>18 29 66 02 47 76 45 70 51 54 26 00 42 34 45 04 04\n10 01 87 88 96 99 87 62 70 67 51 38 49 42 31 45 04\n11 13 18 96 99 88 96 99 59 73 70 60 50 42 33 42 50\n16 19 12</cipher>"
+      ]
+    ],
+    "question": "Which key letter opens the first row? Which row does the crib leave undecided, and what does the rest of the message say?",
+    "answer": "Pair 18 is 17 places after 01; move back from T to B. The crib fixes B, O and L. Pair 76 is the first in row 4; THE fits the next word and sets that start to T. The key is BOLT. TRACK THE LOOSE WHEEL BEFORE WE BLAME THE MOTOR FOR THE UNEVEN RUN.",
+    "sources": [
+      "R01",
+      "S04"
+    ],
+    "practice_id": "CB-B-05"
+  },
+  {
+    "chapter": "Read the symbols",
+    "id": "homophonic-partial",
+    "title": "Recover a fourth Homophonic row",
+    "deck": "State and National practice: use three supplied key letters as evidence.",
+    "panels": [
+      [
+        "Try it",
+        "The keyword starts CAM_. Decode the three known rows first and mark every occurrence from the unknown row instead of leaving its pairs out.<cipher>80 33 69 37 69 17 30 56 61 69 38 44 41 45 34 03 17\n20 06 91 99 80 94 91 75 53 53 57 30 47 34 42 30 16\n09 07 13 76 91 90 00 81 58 00 70 58 33 30 28 36 34\n13</cipher>"
+      ]
+    ],
+    "question": "Try one letter for the first pair, 80, and derive the same missing row across the whole passage. Which word falsifies a wrong trial quickly?",
+    "answer": "The three known rows make the first word _HE. T at pair 80 sets the fourth row to P, four steps earlier in the 25-letter alphabet. Verify more than THE: THE METER WENT QUIET WHEN THE LOOSE WIRE SLIPPED OUT OF THE CLIP.",
+    "sources": [
+      "R01",
+      "S04"
+    ],
+    "practice_id": "homophonic-partial"
+  },
+  {
+    "chapter": "Read the symbols",
+    "id": "homophonic-unplaced",
+    "title": "Put three supplied letters into four Homophonic bands",
+    "deck": "State and National practice with key letters whose positions are unknown.",
+    "panels": [
+      [
+        "Work back from a plausible word",
+        "Each token fixes its band regardless of what it decrypts to. Number the 25 letters from 0 with I/J sharing one cell. Subtract 1 from the token (read 00 as 100), and take the remainder after dividing by 25. This is its offset in that band. Subtract the offset from the guessed plaintext letter index, wrapping by 25, to obtain the band’s starting letter."
+      ],
+      [
+        "Worked example · use the set of starts",
+        "You are given D, K and U without positions. The first word is 70 23 83 41. Try MARK. The band numbers are 3, 1, 4 and 2, and the offsets are 19, 22, 7 and 15. The implied starts in token order are S, D, K and U. In band order those spell DUSK. They are all distinct and include every supplied letter. Pairs 50 05 96 then read THE and give a check on three different bands."
+      ],
+      [
+        "Try it · check two word hypotheses",
+        "Three key letters are L, M and P, in unknown order. The vertical bars mark the original words.<cipher>66 16 94 30 | 75 48 94 | 04 12 23 71 22 45 | 05 03 90 88\n22 45 07 94 22 | 08 48 20 00 16 | 39 25 35 | 67 78 37 16 73\n49 05 | 49 69 05 25 | 05 48 94 | 92 70 78 00 61 73</cipher>"
+      ]
+    ],
+    "question": "Try KEEP and MEET for the first word. Which hypothesis repeats a key letter in two different bands? Use the surviving band starts to decode the whole instruction.",
+    "answer": "Under MEET, pair 16 from band 1 would imply P and pair 30 from band 2 would also imply P. This violates the distinct-letter condition. KEEP gives U at band 3 (pair 66), P at band 1 (16), M at band 4 (94), and L at band 2 (30). The key is PLUM. The full message reads KEEP THE SAMPLE TRAY LEVEL WHILE YOU LOWER IT INTO THE COOLER.",
+    "sources": [
+      "R01",
+      "S04",
+      "S08",
+      "P-CB-2027"
+    ],
+    "practice_id": "homophonic-unplaced",
+    "model": {
+      "path": "interactives/practice-tests.html",
+      "label": "Choose Homophonic · Unplaced key letters in Quick practice for a new passage."
+    }
+  },
+  {
+    "chapter": "Keep the right order",
+    "id": "complete-columnar",
+    "title": "Find the rectangle before reading the words",
+    "deck": "Use the crib across rows, then reverse the column order to check.",
+    "panels": [
+      [
+        "Worked example",
+        "The 16 characters have four transmitted columns OCTI, PEDP, THAR and LAAA. Put the strips upright. To spell PLOT across the first row, use PEDP, LAAA, OCTI, THAR. The next three rows read EACH, DATA and PAIR. To verify, read the reconstructed columns in order 3, 1, 4, 2."
+      ],
+      [
+        "Try it",
+        "Crib: CHECK EACH. It is not marked. The printed groups do not show column boundaries.<cipher>EHBYE EBCJE OAFAK OFUSI LHCTE LHTEI ORERL CANRE TS</cipher>"
+      ]
+    ],
+    "question": "Count letters, list viable widths from 2 to 9, then place the crib. How do you distinguish competing chunks that start with the same letter?",
+    "answer": "For 42 letters, try widths 2, 3, 6 and 7. With width 6, use seven-letter chunks. At the top the crib occupies all of row 1 (CHECKE) and three cells of row 2 (ACH). The second row disambiguates the C and E chunks. CHECK EACH JOINT BEFORE YOU RELEASE THE FIRST BALL. The original column order transmitted was 3, 4, 5, 2, 6, 1.",
+    "sources": [
+      "R01",
+      "S05"
+    ],
+    "practice_id": "CB-B-03"
+  },
+  {
+    "chapter": "Keep the right order",
+    "id": "cryptarithms",
+    "title": "Solve the columns, then decode the code",
+    "deck": "Carries constrain the equation; the decoded word earns the points.",
+    "panels": [
+      [
+        "Worked example",
+        "<cipher>   CA\n+  CA\n─────\n  ATT</cipher>The hundreds carry makes A = 1. The ones column gives T = 2, without a carry. The tens column gives C + C = 12, so C = 6. Check 61 + 61 = 122. Decode 1 6 2 as ACT."
+      ],
+      [
+        "Try it",
+        "<cipher>   RAIL\n+  BALL\n───────\n  RELAY</cipher>Decode the separate code:<cipher>0 3 1 7 4</cipher> Different letters have different digits. A term cannot start with zero, but the separate code can. Align columns on paper and write the carry above the column that receives it."
+      ]
+    ],
+    "question": "Find the single assignment and recheck it with regular addition. For a 350-point cryptarithm, what do two wrong decoded letters cost?",
+    "answer": "R=1, A=3, I=5, L=7, B=9, E=0, Y=4. Check 1357 + 9377 = 10734; the code spells EARLY. Two wrong letters cost 200 points, leaving 150. Unlike ordinary decoded plaintext, a cryptarithm has no free errors.",
+    "sources": [
+      "R01",
+      "R02"
+    ],
+    "practice_id": "CB-B-02"
+  },
+  {
+    "chapter": "Recover a missing key",
+    "id": "porta",
+    "title": "Start the Porta key cycle in the correct slot",
+    "deck": "With a known key, practice table lookup; with a crib, recover the rows.",
+    "panels": [
+      [
+        "Worked example",
+        "In a Porta table, each row pairs opposite halves of the alphabet. Each pair of key letters chooses one row, so A/B are interchangeable. Under key TRACK, J at position 1 uses row S/T and pairs with S. Continue the key over letters only, ignoring printed spaces and punctuation."
+      ],
+      [
+        "Try it: State and National",
+        "The five-letter key is unknown. Cipher letters 12–16 (ZPDVU) decode to HINGE. Use a Porta table from the practice packet or the linked cipher specification.<cipher>GWMOD DWXJW UZPDV UTYPM BWCOE YYOJT KWXJW UAWHT GAHDE\nXWZHP PW</cipher>"
+      ]
+    ],
+    "question": "Which slot takes the row from letter 12? Recover the cycle and the message. Does the recovered cycle give you the exact key spelling?",
+    "answer": "Letter 12 uses slot 2. Pair H with Z in row KL. The observed rows KL, OP, UV, EF and GH fill slots 2, 3, 4, 5 and 1. The recovered cycle is GH / KL / OP / UV / EF. WE TESTED THE HINGE BEFORE WE TIGHTENED THE SCREWS ON THE FRAME. The row pairs recover the plaintext without specifying exactly which letter of each pair the author used.",
+    "sources": [
+      "R01",
+      "S06"
+    ],
+    "practice_id": "porta"
+  },
+  {
+    "chapter": "Recover a missing key",
+    "id": "nihilist",
+    "title": "Keep the Nihilist key lined up",
+    "deck": "Subtract coordinates, then read the square.",
+    "panels": [
+      [
+        "Read the square",
+        "Build the square using CLOUD followed by unused letters alphabetically, sharing I/J. Number rows and columns 1 to 5. The repeating key ZEST corresponds to 55, 23, 44, 45. In the first position, 107 − 55 = 52, or W. Advance the key by one slot per token, not per digit."
+      ],
+      [
+        "Try it",
+        "<cipher>107  46  99  77  96  64  65  89 100  68  75  68 107  44  97\n 89  78  44  56  66  90  38  55  76  78  34  77  90  86  46  78\n 66  96  68  96  77  66  46</cipher>"
+      ],
+      [
+        "Stretch: recover the key",
+        "Cover the given key, but keep the square. CHECK THE spans tokens 23–30 and the unknown key has four positions. Subtract the known plaintext coordinates from those tokens, then place each recovered value in its actual key slot."
+      ]
+    ],
+    "question": "What does token 9 decode to? What is the complete message? Which key slot receives the first recovered value, at token 23?",
+    "answer": "Token 9 returns to slot 1. Subtract 55 from 100 to get coordinate 45, or T. The message is WE ZIP PAST THE WAX SEAL AND CHECK THE MAP TWICE. At token 23, slot 3 gives 44. The crib recovers 44, 45, 55 and 23 twice. Read from slot 1 to get ZEST. State and National problems can hide the square as well.",
+    "sources": [
+      "R01",
+      "S07"
+    ],
+    "practice_id": "nihilist",
+    "tables": [
+      {
+        "headers": [
+          "Row",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "1",
+            "C",
+            "L",
+            "O",
+            "U",
+            "D"
+          ],
+          [
+            "2",
+            "A",
+            "B",
+            "E",
+            "F",
+            "G"
+          ],
+          [
+            "3",
+            "H",
+            "I/J",
+            "K",
+            "M",
+            "N"
+          ],
+          [
+            "4",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T"
+          ],
+          [
+            "5",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ]
+        ],
+        "compact": true
+      }
+    ]
+  },
+  {
+    "id": "nihilist-missing-square",
+    "chapter": "Recover a missing key",
+    "title": "Rebuild a Nihilist square from a crib",
+    "deck": "State/National practice with a known period. Start with one key slot, not all three.",
+    "panels": [
+      [
+        "What you know",
+        "The additive key repeats every three letters. The 5 × 5 square starts with five distinct keyword letters, then the unused letters in alphabetic order. I and J share a cell. Tokens 3–25 spell PACKED THE BLUE BOX AFTER WE. Number the tokens from 1. Skip the word dividers; the key continues across words and lines."
+      ],
+      [
+        "Try it",
+        "<cipher>107  36 |  84  68  27  57  78  35 |  53  86  36 |  63  88  58  65 |\n 76  54  95 |  68  37  53  78  25 |  94  78 |  37  74 108  36  64 |\n 66  44  65 |  66  25  55  69  28</cipher>"
+      ]
+    ],
+    "question": "Recover the square and decode the sentence. Hint: tokens 38 (28) and 17 (54) use the same key slot. Which coordinate leaves legal remainders in both?",
+    "answer": [
+      "Slot 2: The smallest possible plaintext remainder is 11. Of the key coordinates at most 17, only 13, 14 and 15 leave legal coordinates when subtracted from 28. Try them at token 17: only 54 − 13 = 41 is legal (40 and 39 are not).",
+      "Repeat the E: The crib places E at tokens 7, 11 and 15. Token 11 uses slot 2, so E has coordinate 36 − 13 = 23. Token 7 uses slot 1, giving 78 − 23 = 55. Token 15 uses slot 3, giving 65 − 23 = 42. The crib begins in slot 3, not slot 1.",
+      "Fill the square: Continue subtracting across the crib. Row 1 reads TRACK, so the unused letters follow alphabetically. The rows are TRACK / BDEFG / HILMN / OPQSU / VWXYZ (I/J at 32). Coordinates 55, 13 and 42 spell ZAP.",
+      "Check the boundary: Token 27 uses slot 3, so 74 − 42 = 32, the I/J cell. Token 28 uses slot 1, so 108 − 55 = 53, X. The message is WE PACKED THE BLUE BOX AFTER WE FIXED THE TRACK."
+    ],
+    "sources": [
+      "R01",
+      "S07"
+    ],
+    "figure": {
+      "file": "source/figures/nihilist-scratch.svg",
+      "caption": "Record offsets by key slot, then fill each recovered letter by row and column.",
+      "alt": "Blank scratch grids: three key offset boxes with slot numbers, and a five-by-five square with row and column numbers.",
+      "width_pt": 362,
+      "height_pt": 120,
+      "after_panel": 1
+    }
+  },
+  {
+    "chapter": "Recover a missing key",
+    "id": "checkerboard",
+    "title": "Read each pair as an address",
+    "deck": "Its first character labels a row. Its second labels a column.",
+    "panels": [
+      [
+        "Build the square",
+        "Write the Polybius keyword without duplicates, then the unused alphabet, sharing I/J. The row and column header words are independent. Count first-position symbols separately from second-position symbols to find each set of header letters."
+      ],
+      [
+        "Try it: given square keyword",
+        "Use GEOMETRY.<cipher>RA IL BE BL RF BE IA BL CF RA CE BE BE RF IM RA CF\nRF BL BE KF RF CL BL RA RE IA BM BL BE RA CF KA BL\nIM BF IA BE BE BA BE IA BL RM CF KF BL IF RF RA KA\nBL RF</cipher>"
+      ],
+      [
+        "Stretch: State and National",
+        "Pairs 28–43 read BRIDGE WITH A LEVEL. The first six square cells hold six distinct letters of its keyword. Put crib-derived assignments down first: PM is B, PU is R, PS is I and LM is E.<cipher>01–14 PM LM LI AC PU LM NI LC LM LI PS AI LU AU\n15–27 NI PU PS LU AU LS LC LM LS AM NI LC LM\n28–43 PM PU PS PI PC LM TU PS NI LC LU AU LM TM LM AU\n44–57 NI LC LM AI PU LM LS AC PU PI LM LU LS LC\n58–64 PU LM LU PI PS AI PC</cipher>"
+      ]
+    ],
+    "question": "What row and column orders work with GEOMETRY? In the stretch, which three letters must share a row and which two a column? Check the recovered square by decoding either side of the crib.",
+    "answer": "GEOMETRY uses row BRICK and column FLAME. AFTER THE LAST TRIAL, RETURN EACH METAL WEIGHT TO THE BLUE DRAWER. In the second puzzle, B, R and I share row P; B and E share column M. Row PLANT, column MUSIC and square keyword BRIDGE are consistent with all pairs. BEFORE THE FINAL TRIAL CHECK THE BRIDGE WITH A LEVEL THEN RECORD EACH READING.",
+    "sources": [
+      "R01",
+      "S09"
+    ],
+    "practice_id": "checkerboard"
+  },
+  {
+    "chapter": "Work as a team",
+    "id": "timed-opener",
+    "title": "Split the packet without losing the opener",
+    "deck": "A checked answer can earn timing points while another teammate works.",
+    "panels": [
+      [
+        "Plan at the start",
+        "Use the supervisor’s start and submission signals. You may split up questions and work out of order. Compare two practice approaches: a solver with a checker plus a teammate already taking other points, and a solo opener while the others work. Mark who owns a page and set a short handoff point when stuck."
+      ],
+      [
+        "Worked example",
+        "A submission with more than two errors does not stop the bonus clock. If a team tries at 4:10 and is accepted at 4:40, use 280 seconds for the bonus, giving 640 points. An earlier rejected check brings no timing bonus of its own."
+      ]
+    ],
+    "question": "At 4:25 a team is accepted with two errors. Its ordinary total, including the first answer, is 2,300. Two marked questions earned full credit. Find the total. What would one minute earlier add?",
+    "answer": "The opener bonus is 2 × (600 − 265) = 670. Two marked questions add 400 in total. Final score 3,370. One minute earlier would add 120 points; the bonus stops at ten minutes, but the question still has ordinary value.",
+    "sources": [
+      "R01",
+      "R02"
+    ],
+    "practice_id": "CB-B-04"
+  },
+  {
+    "chapter": "Work as a team",
+    "id": "last-minute-check",
+    "title": "Choose one last-minute correction",
+    "deck": "Balance the extra points against how confident you are about a fix.",
+    "panels": [
+      [
+        "Try it with a teammate",
+        "There is one minute left. You already have two full-credit marked questions. Assume the error counts are known in this exercise and you can make just one correction. Choose before looking at the explanation."
+      ],
+      [
+        "At the table",
+        "You normally know only which positions are suspicious. Independently decode a suspect group or check the digit-to-letter mapping against the submitted line. Reconcile page ownership before time is called. Do not spend a whole minute opening an unfamiliar cipher just because it has a bonus mark."
+      ]
+    ],
+    "question": "Which one correction gains the most points? How much does each gain? For a separate practice score, combine an ordinary total of 2,600, first accepted opener at 7:30 and two full-credit marked questions.",
+    "answer": "The marked answer gains 100 ordinary points (200 to 300) and 350 bonus points (400 to 750), for +450. The cryptarithm gains +100. The ordinary unmarked answer already has full credit, so +0. The separate score is 2,600 + 300 + 400 = 3,300.",
+    "sources": [
+      "R01",
+      "R02"
+    ],
+    "practice_id": "last-minute-check",
+    "tables": [
+      {
+        "headers": [
+          "Candidate",
+          "One correction"
+        ],
+        "rows": [
+          [
+            "Marked plaintext (300 points)",
+            "Three errors become two."
+          ],
+          [
+            "Unmarked cryptarithm (250 points)",
+            "One error becomes zero."
+          ],
+          [
+            "Unmarked ordinary plaintext",
+            "Two errors become one."
+          ]
+        ],
+        "compact": true
+      }
+    ]
+  },
+  {
+    "chapter": "Work as a team",
+    "id": "debrief-a-mock",
+    "title": "Turn a practice score into the next drill",
+    "deck": "Use the quick generator for a specific weakness and a full packet for teamwork.",
+    "panels": [
+      [
+        "Two practice modes",
+        "Use Quick practice for five questions or a single family. Use Generate a full mock for a Regional or State packet. Print the student pages single-sided. Print one practice reference set per teammate and keep the coach key separate. The packet code reproduces the same questions. Compare item IDs on two coach keys to check for repeats."
+      ],
+      [
+        "Returning from 2026",
+        "Bring writing utensils and use the supervisor's tables. Calculators and personal notes are excluded. Keep the timed Aristocrat. The 2027 rules require at least one marked Homophonic question. At Regionals, the Homophonic crib reveals at least three letters of the four-letter key. State and National exams may also supply at least three key letters directly. Checkerboard remains eligible. Affine belongs to earlier seasons."
+      ],
+      [
+        "After the clock",
+        "Use the coach scorecard to see which errors changed the exam subtotal or a marked bonus. Record the first accepted opener time separately. If a handoff caused two teammates to do the same work, record when the duplication happened and assign ownership sooner in your next mock."
+      ]
+    ],
+    "question": "Your team solved a columnar rectangle but copied its transmitted columns instead of the plaintext rows. What do you practice next? Is a generator’s preset evidence that its difficulty matches an actual tournament?",
+    "answer": "Choose Complete Columnar in Quick practice. Have a teammate read the final answer across rows and verify it by reproducing the transmitted columns. The generator's preset is a practice mix. Tournament difficulty and distribution can vary.",
+    "sources": [
+      "R01",
+      "R02",
+      "S02",
+      "R-2026-CODEBUSTERS"
+    ],
+    "practice_id": "debrief-a-mock"
+  },
+  {
+    "chapter": "Work as a team",
+    "id": "practice-score-audit",
+    "title": "Which errors cost practice points?",
+    "deck": "Use the coach scorecard to separate a deduction from the timing and marked-question bonuses.",
+    "panels": [
+      [
+        "Check the scoring unit",
+        "For an ordinary decoded text, the first two errors carry no deduction. For a cryptarithm, count errors in the decoded answer, and the first error costs 100. Treat a skipped question as zero. A marked question earns credit toward the extra bonus when no points were deducted from it, even if its rule allows a small number of errors."
+      ],
+      [
+        "Worked example · two marks and a retry",
+        "In a short round with the table below, your first opener check is rejected at 3:40 and the second is accepted at 4:05. The exam subtotal is 1,225 points. Count only the two marked questions that earned full value, for 400 bonus points, and use 245 seconds to get a 710-point time bonus. Total 2,335. Keep the first accepted time with the scorecard so a later arithmetic check uses the same time."
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Question",
+        "Possible",
+        "Errors",
+        "Earned"
+      ],
+      "rows": [
+        [
+          "Timed Aristocrat",
+          "225",
+          "2",
+          "225"
+        ],
+        [
+          "Marked Homophonic",
+          "275",
+          "2",
+          "275"
+        ],
+        [
+          "Marked Fractionated Morse",
+          "400",
+          "3",
+          "300"
+        ],
+        [
+          "Marked Baconian",
+          "250",
+          "0",
+          "250"
+        ],
+        [
+          "Unmarked Cryptarithm",
+          "275",
+          "1",
+          "175"
+        ],
+        [
+          "Unattempted Complete Columnar",
+          "275",
+          "Skipped",
+          "0"
+        ]
+      ]
+    },
+    "question": "A coach finds two transcription errors in the record. The first accepted opener time was 4:15, and the marked Fractionated Morse had two errors. Recalculate the score and name the three changed components.",
+    "answer": "The ordinary total is 1,325: 225 + 275 + 400 + 250 + 175. Time bonus is 2 × (600 − 255) = 690. Three full-credit marks give 750. The corrected total is 2,765. The changed amounts are +100 ordinary, −20 timing, and +350 marked bonus.",
+    "sources": [
+      "R01",
+      "R02"
+    ],
+    "practice_id": "practice-score-audit",
+    "model": {
+      "path": "interactives/full-mock.html",
+      "label": "Generate a packet and open the coach key to try the scorecard."
+    }
+  }
+]

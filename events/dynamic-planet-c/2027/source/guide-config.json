@@ -1,0 +1,66 @@
+{
+  "name": "Dynamic Planet C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "dynamic-planet-study.json",
+      "Study guide",
+      "Use freshwater maps, hydrographs, well measurements and lake profiles to test competing explanations."
+    ]
+  ],
+  "covers": {
+    "study": "../../dynamic-planet-b/2027/source/figures/freshwater-cover.svg"
+  },
+  "cover_questions": {
+    "study": "What would distinguish these two flow paths?"
+  },
+  "cover_purposes": {
+    "study": "Compare watershed responses, trace water underground, and explain changes with depth."
+  },
+  "compact_print_sources": true,
+  "interactive_runtime": "../../dynamic-planet-b/2027/source/interactives/runtime",
+  "models": [
+    {
+      "path": "interactives/lake-profiles.html",
+      "title": "Deep Creek Lake profile station",
+      "description": "Compare recorded temperature and oxygen by depth at two sites and test a claim about turnover."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "The offline station compares exact oxygen and temperature readings from two monitoring sites."
+  },
+  "source_imports": [
+    {
+      "file": "events/dynamic-planet-b/2027/source/source-registry.json",
+      "ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06"
+      ]
+    }
+  ]
+}

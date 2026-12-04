@@ -1,0 +1,50 @@
+{
+  "name": "Boomilever C",
+  "year": 2027,
+  "guides": [
+    [
+      "build",
+      "boomilever-build.json",
+      "Build guide",
+      "Build a light wood cantilever, test it safely, and use the evidence to revise it."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/boom-c-cover.svg"
+  },
+  "cover_questions": {
+    "build": "Where does the frame give way?"
+  },
+  "cover_purposes": {
+    "build": "Fit the outboard pads, trace the reaction forces and choose the next supervised test."
+  },
+  "introduction": "Build a wide wooden frame and use wall contact, mass, and observed failures to choose a design.",
+  "models": [
+    {
+      "path": "interactives/score.html",
+      "title": "Division C scoring and wall reactions",
+      "description": "Compare the 7,500 g bonus with the larger reaction from the shallower wall contact."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Use the offline explorer to check the separate tier, load and bonus requirements and compare the reactions at two pad depths."
+  },
+  "compact_print_sources": true,
+  "division": "C",
+  "interactive_runtime": [
+    "../../boomilever-b/2027/source/interactives/runtime",
+    "source/interactives/runtime"
+  ],
+  "source_imports": [
+    {
+      "file": "events/boomilever-b/2027/source/source-registry.json",
+      "ids": [
+        "R05",
+        "R06",
+        "S01",
+        "S02",
+        "S03"
+      ]
+    }
+  ]
+}

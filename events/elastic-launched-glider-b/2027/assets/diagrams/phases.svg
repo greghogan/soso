@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 218">
+<title>Illustrative smooth and height-losing glider transitions</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<text x="92" y="18" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Smooth transition</text>
+<text x="471" y="18" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Height lost after peak</text>
+<path d="M37,169 L374,169" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M37,160 V44" fill="none" stroke="#8e9da3" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text transform="rotate(-90 26 108)" x="26" y="108" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Height</text>
+<path d="M418,169 L755,169" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M418,160 V44" fill="none" stroke="#8e9da3" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text transform="rotate(-90 407 108)" x="407" y="108" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Height</text>
+<path d="M49,160 C78,108 108,53 147,53 C182,53 209,68 242,81 Q296,95 369,110" fill="none" stroke="#1d6575" stroke-width="3.5" stroke-linejoin="round" />
+<path d="M430,160 C459,104 491,44 534,44 C563,44 562,102 592,125 Q632,139 748,155" fill="none" stroke="#1c333f" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="11 5"/>
+<circle cx="147" cy="53" r="4" fill="#1c333f"/><circle cx="242" cy="81" r="4" fill="#1c333f"/><path d="M147,53 L257,53" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M242,81 L257,81" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M255,55 L255,79" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="141" y="47" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500">Peak</text>
+<text x="263" y="82" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500">Glide entry</text>
+<circle cx="534" cy="44" r="4" fill="#1c333f"/><circle cx="592" cy="125" r="4" fill="#1c333f"/><path d="M534,44 L607,44" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M592,125 L607,125" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M605,46 L605,123" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="528" y="38" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500">Peak</text>
+<text x="613" y="126" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500">Glide entry</text>
+<text x="395" y="201" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Time after release</text>
+
+</svg>

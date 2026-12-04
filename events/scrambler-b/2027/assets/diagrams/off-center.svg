@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 237">
+<title>The scoring distance is the diagonal from the egg tip to the target point</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<text x="25" y="28" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Floor projection at final stop</text>
+<path d="M616,48 L616,230" fill="none" stroke="#1c333f" stroke-width="6" stroke-linejoin="round" />
+<path d="M207,213 L616,213" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="616" cy="213" r="5" fill="#1c333f" stroke="#1c333f" stroke-width="1.6"/>
+<text x="635" y="217" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Target point</text>
+<rect x="215" y="34" width="217" height="38" fill="#f1d5a6" stroke="#1c333f"/>
+<path d="M432,38 Q461,26 496,53 Q462,81 432,68Z" fill="#f9ebce" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<circle cx="496" cy="53" r="4" fill="#1c333f" stroke="#1c333f" stroke-width="1.6"/>
+<text x="481" y="33" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
+<path d="M496,53 H616 V213" fill="none" stroke="#8e9da3" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M496,53 L616,213" fill="none" stroke="#1d6575" stroke-width="3" stroke-linejoin="round" />
+<text x="556" y="45" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">6 cm short</text>
+<text x="632" y="131" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">8 cm lateral</text>
+<text x="527" y="149" text-anchor="end" fill="#1d6575" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">10 cm measured</text>
+<path d="M535,141 L556,133" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+
+</svg>

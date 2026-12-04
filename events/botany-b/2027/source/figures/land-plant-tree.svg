@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="304" viewBox="0 0 720 304" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+  <title id="title">Branching map of major land-plant groups</title>
+  <desc id="desc">Five terminal branches with an embryo at the root, vascular tissue shared by lycophytes, ferns and seed plants, pollen and seeds shared by gymnosperms and angiosperms, and enclosed ovules on the angiosperm branch.</desc>
+  <path d="M0 0H720V304H0Z" fill="#f4f8f4"/>
+  <path d="M30 166H132V31H487M132 166H244V88H487M244 166H333V145H487M333 166H416V210H487M416 210V268H487" fill="none" stroke="#315857" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#315857">
+    <circle cx="132" cy="166" r="5"/><circle cx="244" cy="166" r="5"/><circle cx="333" cy="166" r="5"/><circle cx="416" cy="210" r="5"/>
+  </g>
+  <path d="M192 168v36" fill="none" stroke="#607e78" stroke-width="1.5"/>
+  <g fill="#183334" font-size="17">
+    <text x="26" y="153">Land plants</text>
+    <text x="26" y="191">Retained embryo</text>
+    <text x="148" y="219">True vascular tissue</text>
+    <text x="264" y="192">Pollen and seeds</text>
+    <text x="270" y="254">Enclosed ovules</text>
+  </g>
+  <g fill="#183334">
+    <text x="506" y="36" font-size="21" font-weight="700">Bryophytes</text>
+    <text x="506" y="56" font-size="16">Moss, liverwort, hornwort</text>
+    <text x="506" y="94" font-size="21" font-weight="700">Lycophytes</text>
+    <text x="506" y="151" font-size="21" font-weight="700">Ferns</text>
+    <text x="506" y="208" font-size="21" font-weight="700">Gymnosperms</text>
+    <text x="506" y="229" font-size="16">Conifers, cycads, ginkgo</text>
+    <text x="506" y="266" font-size="21" font-weight="700">Angiosperms</text>
+    <text x="506" y="287" font-size="16">Flowering plants</text>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title description">
+  <title id="title">Andromeda’s measured rotation curve</title>
+  <desc id="description">Neutral-hydrogen rotation measurements with uncertainties from 4 to 29 kiloparsecs. A dashed point-mass prediction falls below the measurements at larger radii.</desc>
+  <rect width="760" height="390" rx="10" fill="#fcfdfa"/>
+  <g fill="#203c38" font-family="DejaVu Sans, sans-serif" font-size="16">
+  <circle cx="101" cy="29" r="4" fill="#174b43"/><text x="113" y="35">Selected H I measurements</text>
+  <path d="M399 29h35" stroke="#674d41" stroke-width="2.3" stroke-dasharray="7 5"/><text x="444" y="35">Point-mass prediction</text>
+  <path d="M80 319.00H704" stroke="#d8e0dc"/><text x="68" y="324" text-anchor="end">140</text>
+  <path d="M80 253.40H704" stroke="#d8e0dc"/><text x="68" y="258.4" text-anchor="end">180</text>
+  <path d="M80 187.80H704" stroke="#d8e0dc"/><text x="68" y="192.8" text-anchor="end">220</text>
+  <path d="M80 122.20H704" stroke="#d8e0dc"/><text x="68" y="127.2" text-anchor="end">260</text>
+  <path d="M80 56.60H704" stroke="#d8e0dc"/><text x="68" y="61.6" text-anchor="end">300</text>
+  <g stroke="#314641" fill="none">
+  <path d="M80 56V319H704"/>
+</g>
+  <path stroke="#314641" d="M80.00 319v6"/><text x="80.00" y="345" text-anchor="middle">0</text>
+  <path stroke="#314641" d="M184.00 319v6"/><text x="184.00" y="345" text-anchor="middle">5</text>
+  <path stroke="#314641" d="M288.00 319v6"/><text x="288.00" y="345" text-anchor="middle">10</text>
+  <path stroke="#314641" d="M392.00 319v6"/><text x="392.00" y="345" text-anchor="middle">15</text>
+  <path stroke="#314641" d="M496.00 319v6"/><text x="496.00" y="345" text-anchor="middle">20</text>
+  <path stroke="#314641" d="M600.00 319v6"/><text x="600.00" y="345" text-anchor="middle">25</text>
+  <path stroke="#314641" d="M704.00 319v6"/><text x="704.00" y="345" text-anchor="middle">30</text>
+  <text x="390" y="373" text-anchor="middle">Radius in the disk (kpc)</text>
+  <text x="21" y="194" text-anchor="middle" transform="rotate(-90 21 194)">Rotation speed (km/s)</text>
+</g>
+  <path d="M325.44 114.98 L340.00 127.30 L354.56 138.62 L369.12 149.08 L383.68 158.77 L398.24 167.80 L412.80 176.22 L427.36 184.11 L441.92 191.51 L456.48 198.49 L471.04 205.07 L485.60 211.29 L500.16 217.19 L514.72 222.78 L529.28 228.11 L543.84 233.18 L558.40 238.01 L572.96 242.63 L587.52 247.06 L602.08 251.29 L616.64 255.35 L631.20 259.25 L645.76 263.00 L660.32 266.60 L674.88 270.08 L689.44 273.42 L704.00 276.65" fill="none" stroke="#674d41" stroke-width="2.3" stroke-dasharray="7 5"/>
+  <g stroke="#174b43" stroke-width="1.35">
+  <g><title>4.19 kpc, 202.6 ± 4.7 km/s</title><path d="M167.15 208.63V224.04m-4 0h8 M163.15 208.63h8"/><circle cx="167.15" cy="216.34" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>5.71 kpc, 221.6 ± 13.4 km/s</title><path d="M198.77 163.20V207.15m-4 0h8 M194.77 163.20h8"/><circle cx="198.77" cy="185.18" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>6.85 kpc, 239.8 ± 2.2 km/s</title><path d="M222.48 151.72V158.94m-4 0h8 M218.48 151.72h8"/><circle cx="222.48" cy="155.33" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>7.99 kpc, 244.3 ± 6.4 km/s</title><path d="M246.19 137.45V158.44m-4 0h8 M242.19 137.45h8"/><circle cx="246.19" cy="147.95" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>9.13 kpc, 253 ± 9.2 km/s</title><path d="M269.90 118.59V148.77m-4 0h8 M265.9 118.59h8"/><circle cx="269.90" cy="133.68" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>10.28 kpc, 262.2 ± 10.8 km/s</title><path d="M293.82 100.88V136.30m-4 0h8 M289.82 100.88h8"/><circle cx="293.82" cy="118.59" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>11.8 kpc, 264.4 ± 7.2 km/s</title><path d="M325.44 103.18V126.79m-4 0h8 M321.44 103.18h8"/><circle cx="325.44" cy="114.98" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>12.94 kpc, 265.2 ± 3.9 km/s</title><path d="M349.15 107.28V120.07m-4 0h8 M345.15 107.28h8"/><circle cx="349.15" cy="113.67" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>14.08 kpc, 259.2 ± 5.4 km/s</title><path d="M372.86 114.66V132.37m-4 0h8 M368.86 114.66h8"/><circle cx="372.86" cy="123.51" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>15.23 kpc, 259.2 ± 4.6 km/s</title><path d="M396.78 115.97V131.06m-4 0h8 M392.78 115.97h8"/><circle cx="396.78" cy="123.51" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>16.37 kpc, 270 ± 2.3 km/s</title><path d="M420.50 102.03V109.57m-4 0h8 M416.5 102.03h8"/><circle cx="420.50" cy="105.80" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>17.51 kpc, 268.5 ± 7.1 km/s</title><path d="M444.21 96.62V119.90m-4 0h8 M440.21 96.62h8"/><circle cx="444.21" cy="108.26" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>18.65 kpc, 254.1 ± 10.6 km/s</title><path d="M467.92 114.49V149.26m-4 0h8 M463.92 114.49h8"/><circle cx="467.92" cy="131.88" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>19.79 kpc, 245.7 ± 7.4 km/s</title><path d="M491.63 133.52V157.79m-4 0h8 M487.63 133.52h8"/><circle cx="491.63" cy="145.65" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>20.94 kpc, 242.3 ± 6.1 km/s</title><path d="M515.55 141.22V161.23m-4 0h8 M511.54999999999995 141.22h8"/><circle cx="515.55" cy="151.23" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>22.08 kpc, 236.1 ± 1.8 km/s</title><path d="M539.26 158.44V164.35m-4 0h8 M535.26 158.44h8"/><circle cx="539.26" cy="161.40" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>23.22 kpc, 230.1 ± 5.5 km/s</title><path d="M562.98 162.22V180.26m-4 0h8 M558.98 162.22h8"/><circle cx="562.98" cy="171.24" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>23.98 kpc, 228.7 ± 1.7 km/s</title><path d="M578.78 170.74V176.32m-4 0h8 M574.78 170.74h8"/><circle cx="578.78" cy="173.53" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>25.13 kpc, 226.9 ± 2 km/s</title><path d="M602.70 173.20V179.76m-4 0h8 M598.7 173.20h8"/><circle cx="602.70" cy="176.48" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>26.27 kpc, 230.3 ± 2 km/s</title><path d="M626.42 167.63V174.19m-4 0h8 M622.42 167.63h8"/><circle cx="626.42" cy="170.91" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>27.41 kpc, 230.1 ± 6.6 km/s</title><path d="M650.13 160.41V182.06m-4 0h8 M646.13 160.41h8"/><circle cx="650.13" cy="171.24" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>28.56 kpc, 230.9 ± 2.9 km/s</title><path d="M674.05 165.17V174.68m-4 0h8 M670.05 165.17h8"/><circle cx="674.05" cy="169.92" r="3.7" fill="#174b43" stroke="none"/></g>
+  <g><title>29.32 kpc, 228.8 ± 1.8 km/s</title><path d="M689.86 170.42V176.32m-4 0h8 M685.86 170.42h8"/><circle cx="689.86" cy="173.37" r="3.7" fill="#174b43" stroke="none"/></g>
+  </g>
+</svg>

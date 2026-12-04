@@ -1,0 +1,36 @@
+{
+  "name": "Ping Pong Parachute B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "build",
+      "parachute-build.json",
+      "Build guide",
+      "Build an air-launched carrier and test how consistently its payload opens."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/parachute-cover.svg"
+  },
+  "cover_questions": {
+    "build": "How much of the flight is under an open canopy?"
+  },
+  "cover_purposes": {
+    "build": "Build a matched canopy, check release and use ten real flights to choose a tested launch condition."
+  },
+  "introduction": "Fit the carrier and canopy, measure the four flight stages and rehearse both launches.",
+  "models": [
+    {
+      "path": "interactives/flight.html",
+      "title": "Flight scoring and canopy descent",
+      "description": "Score two recorded flights and compare steady descent after a canopy opens."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Score two recorded flights and compare steady descent after a canopy opens."
+  },
+  "interactive_rules_reference": "2027 Division B Manual, B37–B38",
+  "interactive_rules_checked": "30 November 2026",
+  "compact_print_sources": true
+}

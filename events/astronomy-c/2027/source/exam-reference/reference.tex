@@ -1,0 +1,123 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.58in,includefoot,footskip=16pt]{geometry}
+\usepackage{amsmath,booktabs,tabularx,graphicx}
+\input{@@NOTICE@@}
+@@STYLE@@
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\cue}[2]{\par\textbf{#1.} #2}
+\newcommand{\bmark}[1]{\hypertarget{#1}{}\label{astro:#1}}
+\newcommand{\bpage}[3]{\clearpage\bmark{#1}\pdfbookmark[0]{#2}{mark-#1}\examheading{#2}{#3}}
+\newcommand{\bpart}[2]{\par\bmark{#1}\pdfbookmark[1]{#2}{mark-#1}\examsection{#2}}
+\newcommand{\bentry}[2]{\hyperlink{#1}{\textbf{\pageref*{astro:#1}}\enspace #2}}
+\newenvironment{plate}{\par\smallskip\begingroup\centering}{\par\endgroup\smallskip}
+\newcommand{\platecredit}[1]{\par{\small #1}\par}
+\begin{document}
+\examsetup{Astronomy C}{2027}{@@COUNT@@}{astronomy-c}\examindexfooter
+\raggedright
+\pdfbookmark[0]{Lookup index}{index}
+\examheading{Topic and object index}{Stellar evolution in normal and starburst galaxies}
+\examsection{Formulas and observations}
+\bentry{stars}{Spectral lines, temperature, H-R diagrams and radiation}\par
+\bentry{orbits}{Kepler’s law, binary masses and galaxy rotation}\par
+\bentry{distance}{Parallax, magnitudes and distance calibrations}\par
+\bentry{worked}{Worked Cepheid period and distance modulus}\par
+\bentry{worked-two}{Worked H I widths, redshift and rotation}\par
+\bentry{galaxy}{Galaxy structure, interactions and observational bands}\par
+\bentry{visual}{Ring galaxies, tidal tails, winds and stellar populations}\par
+\bentry{m82-evidence}{M82 source positions and pulsation period}\par
+\bentry{echo-evidence}{SN 2014J light-echo sequence}\par
+\examsection{Roster objects}
+@@INDEX@@
+\examsection{Competition materials}
+Choose two three-ring binders, a binder and a computer or tablet, or two computers or tablets. Attach binder materials using the rings. Keep digital references offline. The \href{https://www.soinc.org/book/export/html/222}{official clarification} prohibits AI tool use during competition.
+\bpage{stars}{Stellar evidence and orbital dynamics}{Spectral and H-R diagnostics, binary masses and rotation curves}
+\cue{Temperature}{For an ideal thermal spectrum per unit wavelength, Wien gives \(\lambda_{\rm max}T=2.898\times10^{-3}\,\mathrm{m\,K}=2898\,\mathrm{\mu m\,K}\). Do not use the same constant for a frequency-axis peak. Dust reddening can imitate a cool photosphere.}
+\cue{Radius and output}{\(L=4\pi R^2\sigma T^4\), \(\sigma=5.670\times10^{-8}\,\mathrm{W\,m^{-2}\,K^{-4}}\). Relative form: \(L/L_\odot=(R/R_\odot)^2(T/5772\,{\rm K})^4\). Flux \(F=L/(4\pi d^2)\) assumes isotropic emission and no intervening extinction, or correction for it.}
+\cue{Composition and motion}{Identify a pattern of lines. Common fractional shifts support Doppler/redshift interpretation. Line strength also depends on excitation, ionization, temperature and blending, not only abundance.}
+\cue{From hot to cool}{O: ionized helium; B: neutral helium; A: strongest Balmer absorption; F: fading Balmer; G/K: stronger neutral metals; M: molecular bands such as TiO. Luminosity classes I, III, V distinguish supergiants, giants and dwarfs; at comparable temperature and composition dwarfs often have more pressure-broadened lines.}
+\cue{H-R diagram}{Up is higher luminosity; hot is normally left. Giants are cool and bright because they are large, white dwarfs hot and faint because they are small. A coeval population's turnoff is an age cue; blended binaries and blue stragglers can stray.}
+\cue{Evolution routes}{A Sun-like star can leave a white dwarf after core H and He burning and loss of its envelope. A massive star may undergo core collapse and leave a neutron star or black hole. Type Ia is a thermonuclear white-dwarf explosion; Si II near rest 635.5 nm is a classic classification cue.}
+\cue{Light-curve decisions}{Classical Cepheids are luminous Population I pulsators; Type II Cepheids need a different calibration. RR Lyrae are older pulsators with periods commonly under one day. Two unequal eclipsing dips can belong to one orbital cycle; measure primary to primary. A pulse, an orbital modulation and a quasi-periodic oscillation are distinct.}
+\cue{Blackbody example}{A 0.48-\(\mu\)m thermal peak implies roughly 6040 K. If \(L=4L_\odot\), then \(R/R_\odot=2(5772/6040)^2=1.83\). At fixed radius doubling temperature gives 16 times the luminosity.}
+\bpart{orbits}{Orbits, masses and rotation}
+\cue{Kepler in solar units}{\(M_1+M_2=a_{\rm AU}^3/P_{\rm yr}^2\) in solar masses. Use the semimajor axis \(a\) of the relative orbit. SI: \(M=4\pi^2a^3/(GP^2)\).}
+\cue{Velocity amplitudes}{\(M_1a_1=M_2a_2\). For two lines, \(M_1/M_2=K_2/K_1\). The larger velocity semiamplitude belongs to the smaller mass. In a circular orbit the measured semiamplitude is \(v_{\rm orbit}\sin i\). A single-lined spectroscopic orbit constrains the mass function.}
+\cue{Circular estimate}{\(M(<r)\simeq rv_c^2/G\) under spherical symmetry. A flat rotation curve implies increasing inferred enclosed mass even where light falls away. Disk geometry, noncircular motion and inclination matter.}
+\cue{Sky motion}{\(v_t=4.74047\,\mu\,d\) km/s for arcsec/yr and pc, or mas/yr and kpc. Combine perpendicular radial and transverse components in quadrature.}
+\cue{Worked binary mass}{Relative \(a=1.00\) AU and \(P=0.500\) yr imply \(M_1+M_2=4.00M_\odot\). If \(K_1=20\) and \(K_2=40\) km/s, \(M_1/M_2=2\), so \(M_1=2.67M_\odot\) and \(M_2=1.33M_\odot\). At fixed \(P\), doubling \(a\) increases total mass eightfold.}
+
+\bpage{distance}{Distance ladder and worked calculations}{Distance indicators, calibration assumptions and velocity constraints}
+\begin{tabularx}{\linewidth}{@{}p{.22\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule Observable & Model and limitation\\\midrule
+Parallax & \(d_{\rm pc}=1/p_{\rm arcsec}=1000/p_{\rm mas}\) for well measured positive parallax. Proper motion is secular drift, not annual parallax.\\
+Spectral class & Assign calibrated \(M\) from spectral and luminosity class. Spectroscopic parallax is not a measured angle.\\
+Magnitudes & \(\mu_0=m_X-A_X-M_X=5\log_{10}(d_{\rm pc})-5\). Thus \(d_{\rm Mpc}=10^{(\mu_0-25)/5}\). Keep all terms in band \(X\).\\
+Pulsators & Use the stated calibration, often \(M=a\log_{10}P+b\); verify period units, population and metallicity where required.\\
+Tully--Fisher & Calibrates spiral rotation against luminosity or baryonic mass. For an uncorrected symmetric full width \(W\), \(V\simeq W/(2\sin i)\) under the stated assumptions. Do not recorrect a corrected width.\\
+Type Ia & Use standardized \(M\) and corrected apparent peak magnitude. Extinction makes an uncorrected source appear farther.\\
+Small redshift & \(z=(\lambda_{\rm obs}-\lambda_{\rm rest})/\lambda_{\rm rest}\), \(v\simeq cz\), \(d\simeq v/H_0\). Peculiar velocities dominate some nearby systems; at appreciable \(z\) use the given cosmology and requested distance definition.\\
+\bottomrule
+\end{tabularx}
+\cue{Brightness ratios}{\(F_1/F_2=10^{-0.4(m_1-m_2)}\); 5 mag means a factor of 100. Smaller magnitude means brighter. Bolometric corrections are needed to move from a band magnitude to total luminosity.}
+\cue{Conversions}{\(1\,\mathrm{pc}=3.086\times10^{16}\,\mathrm m=3.262\,\mathrm{ly}\); \(1\,\mathrm{AU}=1.496\times10^{11}\,\mathrm m\); \(1\,\mathrm{Mpc}=10^6\) pc.}
+\bpart{worked}{Cepheid period and extinction}
+\cue{Worked calibration}{For \(P=20.0\) d, \(m_V=25.20\), \(A_V=0.35\) and \(M_V=-2.8\log_{10}(P/\mathrm d)-1.40\), obtain \(M_V=-5.043\), \(\mu_0=29.893\) and \(d=9.52\) Mpc. Ignoring extinction raises \(d\) by a factor \(10^{0.35/5}=1.175\). Blending can bias the distance downward.}
+\bpart{worked-two}{H I line width, redshift and rotation}
+\cue{Tully–Fisher}{An uncorrected full H I width of \(300\) km/s at \(i=60^\circ\) yields \(V=173.2\) km/s. With \(M=-7.5[\log_{10}(V/\mathrm{km\,s^{-1}})-2.2]-20.5\) and \(m_0=11.10\), \(M=-20.79\), \(\mu_0=31.89\) and \(d=23.9\) Mpc.}
+\cue{Redshift and Type Ia}{H\(\alpha\) observed at 669.41 nm (rest 656.28 nm) gives \(z=0.0200\), \(v\simeq6000\) km/s and \(d_H\simeq85.7\) Mpc at \(H_0=70\) km/s/Mpc. For a Type Ia with \(M=-19.30\), \(m=15.60\) and \(A=0.20\) in the same band, \(\mu_0=34.70\) and \(d_{\rm Ia}=87.1\) Mpc. Compare uncertainties before interpreting the 1.4 Mpc difference. Confirm the line with another transition.}
+\cue{Flat rotation curve}{At \(r=8.0\) kpc and \(v_c=220\) km/s, spherical symmetry gives \(M(<r)\simeq9.00\times10^{10}M_\odot\) with \(G=4.301\times10^{-6}\,\mathrm{kpc}\,(\mathrm{km/s})^2/M_\odot\). At fixed speed, twice the radius gives twice the inferred mass. At fixed radius, twice the speed gives four times the mass.}
+
+\bpage{galaxy}{Galaxy structure and observational diagnostics}{Morphology, wavebands, interactions and multi-messenger signals}
+\cue{Galaxy forms}{Spiral: disk, arms/dust lanes and bulge; barred spiral: elongated central bar where arms connect. S0: disk and bulge, no prominent arms. Elliptical: smooth light and little disk structure. An E-number describes apparent elongation; orientation hides some features.}
+\cue{Populations}{Hot young stars and H II emission signal recent star formation. Many bulges and halos are dominated by old stars. Not all globular clusters are single populations. A starburst is enhanced formation over a suitable baseline, not simply blue patches.}
+\cue{Interaction}{Look for tides, bridges, streams, double nuclei and disturbed gas; check relative velocities or distances before claiming a projected companion is bound. A near-central passage can drive a ring-shaped compression pattern; pattern speed is not stellar orbital speed.}
+\cue{Radio and IR}{H I 21-cm velocities trace neutral gas; radio continuum can trace synchrotron or free-free emission. Near-IR may trace stellar continuum through some dust; mid/far IR often highlights dust. Check filter assignments and legends.}
+\cue{Optical, UV and high energy}{Optical morphology, lines and UV trace stars and ionized gas but are sensitive to dust. Resolve X-ray compact sources from hot diffuse gas; timing and spectrum help. Prompt gamma-ray bursts and delayed X-ray afterglows need not be the same emission mechanism.}
+\cue{Other messengers}{GW chirps constrain compact orbit properties. Neutrinos can escape dense environments; charged cosmic rays can be deflected by magnetic fields. Do not imply every event had a detection in every channel.}
+\cue{Position offsets and nondetections}{Match axes, units, orientation, angular scale and resolution before claiming an offset. Read the bandpass and color mapping. A nondetection gives an upper limit at the stated sensitivity.}
+\cue{GW170817 timeline}{The short gamma-ray burst arrived about 1.7 s after the chirp. The optical/near-IR transient in NGC 4993 and later X-rays and radio distinguish the kilonova and evolving outflow. The intrinsic emission times also contribute to the measured arrival-time difference.}
+\bpart{visual}{Distinguishing similar observations}
+\cue{Concentric rings or companion}{Trace the full bright rims in \hyperlink{object-arp147}{Arp 147} and \hyperlink{object-cartwheel}{Cartwheel}. Compare their centers, any spokes, and the bandpasses before ranking contrast.}
+\cue{Wind or tidal tail}{Compare \hyperlink{object-m82}{M82} with the \hyperlink{object-antennae}{Antennae}. Emission perpendicular to a disk and coherent gas velocities support a wind. Curved stellar streams along an encounter geometry support tides. A projected image does not determine the trajectory.}
+\cue{Timing and source position}{The unresolved M82 signal requires localization to assign X-2’s neutron-star pulsations. See the \hyperlink{m82-evidence}{X-ray position and timing panels}. \hyperlink{echo-evidence}{SN 2014J} is a separate Type Ia transient.}
+\cue{Stellar populations}{Optical/IR photometry and spectroscopy establish distinct populations in \hyperlink{object-terzan}{Terzan 5}. Compare extinction-corrected color–magnitude sequences at a common distance. X-ray point colors describe a different measurement.}
+\cue{Projected field width}{At 19,000 ly, a \(3.1'\) field spans \(d\theta\approx17.1\) ly using radians. This measures the projected field, independent of the depth of objects within it.}
+\examsection{Sources}
+\href{https://www.soinc.org/rules-2027}{2027 Division C Rules Manual}, C6 §§2--3;
+\href{https://science.nasa.gov/photojournal/ultraluminous-x-ray-sources-in-m82-galaxy/}{NASA: M82 ultra-luminous sources};
+\href{https://science.nasa.gov/asset/hubble/light-echo-around-sn-2014j-in-m82/}{NASA: SN 2014J light echo};
+\href{https://chandra.harvard.edu/photo/2022/gw170817/}{Chandra: GW170817 follow-up};
+\href{https://www.eso.org/public/images/eso1630a/}{ESO: Terzan 5 populations}.
+
+\bpage{m82-evidence}{M82 source position and pulsation period}{Chandra position map and NuSTAR frequency spectrum}
+\begin{plate}
+\begin{minipage}[t]{.49\linewidth}
+\vspace{0pt}\raggedright\textbf{A · Chandra position map}\par
+\includegraphics[width=\linewidth]{@@M82_LOCATION@@}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\raggedright\textbf{B · NuSTAR power spectrum}\par
+\includegraphics[width=\linewidth]{@@M82_POWER@@}
+\end{minipage}
+\end{plate}
+\platecredit{Hamza El Byad et al., \emph{ApJ} 989:202 (2025).
+\href{https://doi.org/10.3847/1538-4357/aded8a}{DOI: 10.3847/1538-4357/aded8a}.
+\href{https://arxiv.org/html/2505.16921v1}{Author-provided figures},
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+A: Fig.~7. B: Fig.~5(a), cropped.}
+\cue{X-ray source positions}{The catalog markers separate the positions. X-1 dominates this exposure. The study did not detect X-2 at its marked position here; the nearby dark patch is not enough to identify it. The outer arc shows NuSTAR's half-energy width, a measure of image blur.}
+\cue{Pulsation period}{The horizontal axis shows logarithmic frequency in hertz. The narrow labeled peak is near \(0.73\,\mathrm{Hz}\), so \(P=1/f\approx1.37\,\mathrm{s}\). Lower-precision readout near \(0.7\,\mathrm{Hz}\) gives about \(1.4\,\mathrm{s}\).}
+\cue{Localization limits}{Independent timing and localization identify this coherent pulsation with the neutron-star accretor X-2. The power spectrum alone cannot localize a blended signal. Neither panel measures X-1's mass. The earlier QPO markers on B are reference frequencies from the cited work.}
+
+\bpage{echo-evidence}{SN 2014J light-echo sequence}{A projected brightness arc at five dates}
+\begin{plate}\includegraphics[width=.97\linewidth,height=.53\textheight,keepaspectratio]{@@SN2014J_ECHO@@}\end{plate}
+\platecredit{\href{https://esahubble.org/images/opo1742a/}{NASA, ESA, and Y. Yang (Texas A\&M University and Weizmann Institute of Science, Israel)}.
+Acknowledgment: M. Mountain (AURA) and The Hubble Heritage Team (STScI/AURA).
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\cue{Projected arc and point source}{The crosshairs mark the position of the future explosion on the 2006 M82 image. Between November 2014 and October 2016, the point source fades and the arc appears farther away in projection.}
+\cue{Light paths}{Light from the original flash follows longer paths via pre-existing dust. The changing radius traces which light paths arrive at each date. Establish the Type Ia classification independently from supernova observations.}
+
+@@DOSSIERS@@
+\end{document}
+

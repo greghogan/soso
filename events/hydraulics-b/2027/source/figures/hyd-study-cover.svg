@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="420" fill="#193039" stroke="none" stroke-width="2" rx="10" />
+<text x="76" y="65" font-size="36" font-weight="700" text-anchor="start" fill="#f6f4ee">One fluid, three ways to reason</text>
+<path d="M95 149V317H277V149 M95 185H277" fill="none" stroke="#dce6e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="98" y="188" width="176" height="126" fill="#4c8492" stroke="none" stroke-width="2" rx="0" />
+<polygon points="132.00,174.00 240.00,174.00 226.00,238.00 145.00,238.00" fill="#e5bf8f" stroke="#f9f7ed" stroke-width="2" stroke-linejoin="round"/>
+<line x1="185" y1="228" x2="185" y2="153" stroke="#f9f7ed" stroke-width="4" />
+<path d="M311 222 H395 C467 222 410 319 494 319 H529 V204 H701 V265 H529" fill="none" stroke="#a9d7dd" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="327" y="190" width="110" height="68" fill="none" stroke="#f6f4ee" stroke-width="4" rx="0" />
+<line x1="359" y1="190" x2="359" y2="258" stroke="#f6f4ee" stroke-width="5" />
+<line x1="307" y1="222" x2="359" y2="222" stroke="#f6f4ee" stroke-width="6" />
+<rect x="529" y="204" width="172" height="61" fill="none" stroke="#f6f4ee" stroke-width="4" rx="0" />
+<line x1="665" y1="204" x2="665" y2="265" stroke="#f6f4ee" stroke-width="6" />
+<line x1="665" y1="233" x2="742" y2="233" stroke="#f6f4ee" stroke-width="6" />
+<text x="185" y="385" font-size="24" font-weight="700" text-anchor="middle" fill="#f6f4ee">Buoyancy</text>
+<text x="383" y="385" font-size="24" font-weight="700" text-anchor="middle" fill="#f6f4ee">Pressure</text>
+<text x="631" y="385" font-size="24" font-weight="700" text-anchor="middle" fill="#f6f4ee">Displacement</text>
+</svg>

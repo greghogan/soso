@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "rsc-products",
+    "chapter": "What the sensors measure",
+    "title": "From a sensor reading to a climate claim",
+    "deck": "A calibrated spectrum, map or section can answer a specific question about Earth.",
+    "panels": [
+      [
+        "Read the variable and reference",
+        "A radiation detector measures energy reaching the instrument. A retrieval estimates the physical quantity that would explain that signal after accounting for effects such as the viewing angle, clouds and surface reflection. One instrument can make several products from the same measurements. A sea-surface-height anomaly subtracts an advertised reference surface. Temperature in degrees, a temperature departure from a baseline, and a color assigned to a model class are different variables."
+      ],
+      [
+        "Competition format",
+        "A two-person team has about 50 minutes. The approximate focus is 25% instrumentation and physics, 35% image and data interpretation, 20% climate processes, and 20% energy balance. Calculus is outside the required preparation. The paper option is one team ring binder. Plan to use the printed legend, axes, and dates as evidence when explaining an answer."
+      ],
+      [
+        "Returning from 2026",
+        "Band ratios and types of resolution are now explicit. Wien’s and Stefan–Boltzmann’s laws remain, and Rayleigh–Jeans is no longer listed. This year adds TROPOMI and Terra ASTER for relevant gas or aerosol products, Terra ASTER in the temperature list, and Aqua CERES alongside Suomi NPP CERES for flux. ATMS leaves the temperature list. The list of named species changes from N₂O and NH₃ to NO₂ and NH₄. Nitrogen transformations still matter under the cycle topic."
+      ]
+    ],
+    "question": "A chart describes a sea-surface-height anomaly of +11 cm. What is above what? Can the positive sign tell you whether the local mean level rose during the preceding decade?",
+    "answer": "The sea surface is 11 cm above the reference used by the product. The sign of one departure gives no time trend. Multi-date measurements at a common location, datum and sampling window, with tides and other short-period effects addressed, can estimate a rate.",
+    "sources": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "S01",
+      "S07"
+    ]
+  },
+  {
+    "id": "rsc-signal",
+    "chapter": "What the sensors measure",
+    "title": "Which signal does the instrument receive?",
+    "deck": "Passive and active describe how the measured energy reached the detector.",
+    "panels": [
+      [
+        "Reflected sunlight and emitted thermal energy",
+        "A visible imager usually detects solar photons that an atmosphere or surface redirects. Brightness depends on illumination, reflectance and viewing geometry. A thermal radiometer measures emitted radiance and may work at night. Its temperature estimate depends on emissivity and absorption along the path. A radiometer measures radiation intensity in specified channels. An imager arranges measurements across a scene. A spectrometer separates wavelengths more finely to resolve distinctive absorption or emission features."
+      ],
+      [
+        "Active range and motion",
+        "An altimeter or precipitation radar transmits a pulse and times its return. Echo power helps identify scatterers. A Doppler measurement uses changes in the returned frequency or phase to estimate the component of motion along the beam. A lidar transmits laser pulses and can detect thin cloud and aerosol layers, although thick clouds can extinguish the beam. The GRACE satellites use ranging to track changes in their separation and infer differences in the gravity field caused by mass distributions."
+      ]
+    ],
+    "question": "At night a cloud appears bright in an infrared image and weak in a separate precipitation radar image. Why can both readings be valid?",
+    "answer": "The infrared display may use bright tones for low cloud-top brightness temperature. A high, cold cloud can be composed of small ice particles that give a relatively weak precipitation radar return. Check the infrared palette, radar frequency and sensitivity, and sampling time before comparing the two.",
+    "sources": [
+      "S01",
+      "S05",
+      "S06",
+      "S08"
+    ]
+  },
+  {
+    "id": "rsc-spectra",
+    "chapter": "What the sensors measure",
+    "title": "Read a spectrum and construct a band ratio",
+    "deck": "A ratio can reduce a shared brightness effect while preserving spectral differences.",
+    "panels": [
+      [
+        "Match like quantities",
+        "A continuous spectrum spans adjacent wavelengths. Absorption selectively removes radiation and can produce dips against a background. Emission in a gas can enhance radiation at distinct wavelengths. At high spectral resolution, a group of lines can distinguish a gas from the surface or other absorbers. CO₂ spectroscopy exploits many such lines across bands. A band image instead measures an average over a finite wavelength interval."
+      ],
+      [
+        "Worked example · normalize to a nearby band",
+        "In a simplified reflected spectrum, an on-band reflectance of 0.24 and a nearby reference of 0.40 yield 0.24 ÷ 0.40 = 0.60. If the same illumination factor 0.75 affects both channels, the recorded values change to 0.18 and 0.30 and the ratio remains 0.60. The cancellation assumes that the correction acts equally on both channels. Surface spectral slope, haze and overlapping absorption can change the ratio. A production retrieval fits calibrated spectra rather than mapping this ratio straight to gas concentration."
+      ]
+    ],
+    "question": "Sample P has on- and off-band readings of 0.15 and 0.30. Sample Q has 0.18 and 0.40. Which has the deeper relative dip? Give one reason a single ratio cannot identify the responsible gas.",
+    "answer": "P has a ratio of 0.50 and Q has 0.45. The Q dip is deeper relative to its reference. Interference from another absorber or a change in the underlying surface spectrum can produce a similar ratio. Use the band wavelengths and other lines to test the assignment.",
+    "sources": [
+      "S02",
+      "S03",
+      "S12"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/spectral-ratio.svg",
+        "caption": "Illustrative reflected spectra. The shaded intervals define the on-band and comparison measurements.",
+        "alt": "Three labeled traces show a continuum and two relative absorption trough depths. Dashed bands identify the reference and absorption wavelengths.",
+        "width_pt": 440,
+        "height_pt": 170,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rsc-path",
+    "chapter": "What the sensors measure",
+    "title": "Separate extinction, absorption and scattering",
+    "deck": "The same loss along one sightline can have different consequences for Earth’s energy.",
+    "panels": [
+      [
+        "Follow incident light",
+        "Reflection redirects light at a surface. Refraction changes direction when light changes speed at an oblique boundary. Absorption transfers radiation energy to matter. Scattering redistributes light into other directions. Small molecules scatter shorter visible wavelengths strongly. Aerosol effects depend on particle size and composition, and black carbon can absorb appreciable sunlight. Water, cloud drops and vegetation behave differently across bands."
+      ],
+      [
+        "Worked example · transmittance and optical depth",
+        "For radiation remaining in a narrow path through a homogeneous layer, transmittance is the measured beam fraction. An extinction coefficient of 0.30 km⁻¹ across 2.0 km gives dimensionless optical depth 0.60. The transmitted fraction is e raised to −0.60, about 0.55. About 45% left the measured beam by absorption or scattering. This simplified model excludes light scattered back into the beam."
+      ]
+    ],
+    "question": "Two visible-band aerosol columns each have optical depth 0.60. One consists mainly of scattering particles and one absorbs more solar radiation. Which has greater direct transmission in the beam model? Which may warm the air more?",
+    "answer": "Both leave the same direct transmitted fraction in this simplified model. The column with greater absorption converts more incident radiation to heat within the layer. Scattering can markedly change surface radiation and what a sensor sees from other angles.",
+    "sources": [
+      "S02",
+      "S14"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "\\mathcal{T}=\\frac{I}{I_0}=e^{-\\tau},\\qquad\\tau=\\beta L",
+        "mathml": "<mrow><mi>T</mi><mo>=</mo><mfrac><mi>I</mi><msub><mi>I</mi><mn>0</mn></msub></mfrac><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>τ</mi></mrow></msup><mo>,</mo><mi>τ</mi><mo>=</mo><mi>β</mi><mi>L</mi></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rsc-blackbody",
+    "chapter": "What the sensors measure",
+    "title": "Temperature shifts both the peak and the flux",
+    "deck": "Wien’s law describes the spectrum. Stefan–Boltzmann describes its integral.",
+    "panels": [
+      [
+        "Read the two laws",
+        "An ideal blackbody spectrum is continuous. As temperature increases the peak wavelength moves shorter and total flux rises with the fourth power of absolute temperature. Real material emissivity can vary by wavelength and direction. For a graybody with fixed emissivity, emitted flux is emissivity times the blackbody flux. Brightness temperature in one channel is the blackbody temperature that would yield the observed radiance in that channel."
+      ],
+      [
+        "Worked example · emitting ice and warm sea",
+        "A 250 K ideal emitter peaks near 2,898 ÷ 250 = 11.6 µm. At 300 K the peak is 9.66 µm. The flux ratio is (300 ÷ 250) to the fourth power, or about 2.07. The peak moves about 1.9 µm, while the warmer object emits a little more than twice the bolometric flux per square meter."
+      ]
+    ],
+    "question": "Two ideal emitters start at 270 K. One warms to 280 K. Estimate its fractional flux increase and the direction its peak shifts.",
+    "answer": "The flux factor is (280 ÷ 270)⁴, about 1.157, or a 16% increase. The peak shifts from approximately 10.7 to 10.4 µm. Keep the temperatures in kelvin before raising them to the fourth power.",
+    "sources": [
+      "S03",
+      "S18"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\lambda_{\\max}=\\frac{2898\\,\\symup{\\mu}\\mathrm{m\\,K}}{T},\\qquad F=\\varepsilon\\,\\sigma T^4",
+        "mathml": "<mrow><msub><mi>λ</mi><mi>max</mi></msub><mo>=</mo><mfrac><mrow><mn>2898</mn><mtext> μm K</mtext></mrow><mi>T</mi></mfrac><mo>,</mo><mi>F</mi><mo>=</mo><mi>ε</mi><mi>σ</mi><msup><mi>T</mi><mn>4</mn></msup></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rsc-orbits",
+    "chapter": "What the sensors measure",
+    "title": "Choose an orbit for the observation",
+    "deck": "Orbital period, revisit interval, and image cadence describe separate clocks.",
+    "panels": [
+      [
+        "Orbit and observing geometry",
+        "Kepler’s first law puts the central body at one focus of an ellipse. The second law gives equal swept areas in equal times, so motion is faster closer to Earth. For the same central body the third law relates period squared to semimajor axis cubed. Low, medium and high Earth orbits refer to altitude ranges. A geostationary orbit is circular, equatorial and prograde with one sidereal-day period. A polar or near-polar orbit can sample different longitudes as Earth rotates. A sun-synchronous orbit uses orbital precession to pass at nearly the same local solar time."
+      ],
+      [
+        "Worked example · altitude is not radius",
+        "Take Earth’s radius as 6,371 km. A circular orbit 700 km above it has semimajor axis 7,071 km. With Earth’s gravitational parameter 398,600 km³/s², the period is about 5,918 s or 98.6 min. A target can lie outside the next swath even though the satellite has completed another orbit. A sensor’s frame or scan cadence is also separate from both times."
+      ]
+    ],
+    "question": "Two circular satellites share a central body. Satellite B has a semimajor axis 1.21 times satellite A’s. Estimate its period ratio. Is this ratio also the ratio of how often they observe one city?",
+    "answer": "The period ratio is 1.21 raised to 3/2, or 1.331. City revisit depends on swath width, orbit geometry, pointing, Earth rotation and usable views. GOES can repeatedly scan the same region without completing an orbit between scans.",
+    "sources": [
+      "S04",
+      "R01"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "P=2\\pi\\sqrt{\\frac{a^3}{GM}}",
+        "mathml": "<mrow><mi>P</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><msup><mi>a</mi><mn>3</mn></msup><mrow><mi>G</mi><mi>M</mi></mrow></mfrac></msqrt></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rsc-resolution",
+    "chapter": "What the sensors measure",
+    "title": "Ground spacing, footprint and four kinds of resolution",
+    "deck": "Sampling on a finer grid does not recover a detail the instrument never resolved.",
+    "panels": [
+      [
+        "Geometry of a scan",
+        "Instantaneous field of view is the angular patch seen by one measurement. Near nadir over locally flat terrain, multiply the small angular width in radians by height to estimate the footprint. Total field of view and scan geometry set the swath. Footprints widen and distortion grows toward the edges. Ground sample distance measures the spacing of sample centers and may differ from footprint diameter."
+      ],
+      [
+        "Worked example · compare two choices",
+        "At 700 km and 0.8 milliradian, the near-nadir footprint is about 0.56 km. At 1,400 km with the same instrument it is about 1.12 km. Interpolation can generate a 250 m product grid at either altitude, but the larger footprint still blends more terrain. Spectral resolution describes how narrowly wavelengths are distinguished, radiometric resolution how finely signals can be discriminated, and temporal resolution how often useful observations occur."
+      ]
+    ],
+    "question": "Instrument X has narrower bands and a 3 km footprint. Instrument Y has wider bands and a 0.5 km footprint. Which is the better starting choice for an isolated narrow absorption feature over a broad homogeneous plateau? What might reverse the choice?",
+    "answer": "Prefer X if its bands actually overlap and distinguish the absorber and the plateau fills its footprint. If the area is small or the narrow bands have inadequate signal-to-noise, the scene will be poorly measured. Y may map the geography well while failing to separate the gas line.",
+    "sources": [
+      "S01",
+      "S02",
+      "S04",
+      "R01"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "d_{\\mathrm{footprint}}\\approx h\\,\\theta\\quad(\\theta\\text{ in radians})",
+        "mathml": "<mrow><msub><mi>d</mi><mi>footprint</mi></msub><mo>≈</mo><mi>h</mi><mi>θ</mi><mtext> (θ in radians)</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rsc-identifiers",
+    "chapter": "What the sensors measure",
+    "title": "Match the product to the rule-listed instrument",
+    "deck": "The same satellite can carry instruments with different roles. Use the stated product and scope.",
+    "panels": [
+      [
+        "Clouds and ocean",
+        "Optical and infrared cloud context comes from Aqua MODIS, GOES or Suomi NPP. CloudSat radar, CALIPSO lidar and GPM precipitation sensors add vertical information. Jason altimetry gives sea height and wave heights, and GRACE water-equivalent mass constrains the ocean mass budget. PACE is listed for relevant products, including in gases or aerosols and radiative flux contexts. Read what its supplied optical product measures."
+      ],
+      [
+        "Gases, temperature and radiation",
+        "OCO-2 measures spectra used for column CO₂ retrievals. Aura and Sentinel-5P TROPOMI have species-specific gas products. Aerosol products can include optical depth or layer distribution. CrIS on Suomi NPP measures infrared spectra for atmospheric retrievals. Aqua MODIS, ECOSTRESS, GOES and Terra ASTER have temperature applications. Separate CERES shortwave and longwave flux from a visible color image."
+      ]
+    ],
+    "question": "A station asks how much a bright cloud reduces longwave emission to space, whether it rains, and whether its cloud top has grown. Which three product families address these questions?",
+    "answer": "Use an observed TOA longwave flux with an appropriate comparison for emission, GPM precipitation data for rain under the cloud, and repeat GOES infrared observations or a cloud-top height product for evolution. Match dates and region across the products.",
+    "sources": [
+      "R01",
+      "S05",
+      "S06",
+      "S12",
+      "S16",
+      "S25",
+      "S33"
+    ]
+  },
+  {
+    "id": "rsc-clouds",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Read cloud brightness, height and storm motion",
+    "deck": "Visible, infrared and active measurements describe different parts of a cloud field.",
+    "panels": [
+      [
+        "Visible and thermal signatures",
+        "A visibly bright cloud usually reflects a high fraction of sunlight under comparable illumination. An optically thick cloud in a thermal window radiates mostly from near its top. In a troposphere that generally cools with height, colder tops often indicate higher clouds. Thin cirrus can transmit radiation from below and appear warmer than its actual top. Temperature inversions or differing time and angle complicate height estimates."
+      ],
+      [
+        "Choose the observation",
+        "GOES offers repeated broad views for storm motion and top cooling. Aqua MODIS and Suomi NPP imagers provide finer spectral/spatial detail on overpasses. GPM is for precipitation structure and rates. The CloudSat radar curtain crosses cloud layers along a narrow track. CALIPSO lidar detects thin cloud and aerosol layers and cannot see through opaque cloud. A reflectivity image reports echo strength. A Doppler velocity field reports the radial motion component."
+      ]
+    ],
+    "question": "A dark visible strip sits between two bright arcs in a daytime cyclone. At night a window infrared image shows a warmer strip. What combined observation would make an eye interpretation stronger?",
+    "answer": "A warmer, visually dark center can fit reduced high cloud, but shadows or low clouds can complicate either signal. Confirm the same location in consecutive registered frames and look for an encircling cold cloud ring and a radar or microwave section showing an open center and precipitation outside it.",
+    "sources": [
+      "S05",
+      "S06",
+      "S18",
+      "R01"
+    ]
+  },
+  {
+    "id": "rsc-harvey",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Read Harvey’s rain alongside its cloud shield",
+    "deck": "An infrared cloud boundary and the downpour underneath cover different areas.",
+    "panels": [
+      [
+        "Match the products",
+        "The underlying GOES image locates the storm and cloud shield. The overlay uses GPM observations to estimate liquid rain rate. Use the scale in millimeters per hour. Separate the liquid-rain palette from blue high-level or frozen-precipitation features. The large cloud canopy hides spatial variation in the rain beneath it."
+      ],
+      [
+        "Worked example · a brief rate estimate",
+        "Suppose the 24 mm/h part of the storm remains over a gauge for 20 minutes. Multiplying by one-third hour gives 8 mm as a constant-rate estimate. A single overpass does not show whether that rate lasts. Integrating matched scans or using gauge observations addresses elapsed time and moving rain bands."
+      ]
+    ],
+    "question": "One location sits under a broad cloud shield for 2 hours but inside an intense displayed rain band for only one scan. Can you multiply the intense rate by 2 hours to report total rain? What data would help?",
+    "answer": "That would assume the intense rain persisted throughout the entire period. Follow the band through time and integrate valid rain-rate time intervals or use a gauge. Flood extent also depends on drainage and antecedent moisture.",
+    "sources": [
+      "S05",
+      "S06",
+      "R01"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/harvey-gpm-goes.jpg",
+        "caption": "Liquid rain rate (mm/h): greens are lower, yellows/oranges higher, and red among the highest. Blue cloud or frozen-precipitation features are not the low end of this rain scale.",
+        "alt": "Harvey storm cloud cover with an overlaid GPM rain-rate product. Strong liquid-rain echoes cluster asymmetrically around the storm.",
+        "width_pt": 492,
+        "height_pt": 270,
+        "after_panel": 0,
+        "source_id": "rs-c-harvey-gpm-goes"
+      }
+    ]
+  },
+  {
+    "id": "rsc-cloudsat",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Cut through Hurricane Bill with CloudSat",
+    "deck": "The Aqua MODIS image locates the track, and the radar curtain shows what happened beneath the cloud tops.",
+    "panels": [
+      [
+        "Use the correct axes and resolution",
+        "The red line on Aqua’s infrared view marks the narrow CloudSat transit on August 19, 2009. The reflectivity strip below shows altitude in kilometers against UTC along that same track, with northward motion to the right. Aqua’s window image shows a nearly continuous cloud shield around the eye. The curtain reveals deep columns, thinner elevated cloud and gaps beneath some upper cloud."
+      ],
+      [
+        "Worked read · the eye and adjacent column",
+        "Around 17:23:20 UTC the curtain shows a nearly clear vertical interval, next to a strong column on its northern side reaching roughly 15 km or higher. Detectable returns depend on hydrometeor properties, attenuation and instrument sensitivity. A weak gap can support a structural argument when the track intersects the eye, but it does not imply zero precipitation everywhere within that longitude band."
+      ]
+    ],
+    "question": "Compare the curtain just before 17:23 with just after 17:23:30. Which view can demonstrate a deep column of stronger returns, and what would you need to report surface wind speed?",
+    "answer": "The CloudSat profile resolves stronger returns through multiple altitudes after 17:23:30, showing vertical structure. The Aqua infrared map locates the overall cloud pattern. Neither reflectivity nor infrared imagery alone gives the local surface wind speed. Use an independent wind product or measurement.",
+    "sources": [
+      "S05",
+      "S06",
+      "S27"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/bill-cloudsat-aqua.png",
+        "caption": "August 19, 2009. Aqua MODIS infrared above CloudSat reflectivity in dBZ. The trace runs south to north.",
+        "alt": "A circular dark eye within a bright infrared cloud canopy. Below, the radar section crosses a low-reflectivity gap next to a deep column of stronger returns.",
+        "width_pt": 469,
+        "height_pt": 327,
+        "after_panel": 0,
+        "source_id": "rs-c-bill-cloudsat-aqua"
+      }
+    ]
+  },
+  {
+    "id": "rsc-range",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Read the height and width of an altimeter echo",
+    "deck": "Body-of-water height and significant wave height come from different aspects of the return.",
+    "panels": [
+      [
+        "Time and the return shape",
+        "The round-trip delay sets the slant range. Near nadir, correct the travel time for atmospheric delay and estimate satellite height against the same datum before subtracting range. The rising edge of the ocean radar return contains information about surface roughness: wave crests return first and troughs later. A retracker estimates significant wave height from the return shape. Winds, footprint and coastal reflections can affect waveform quality."
+      ],
+      [
+        "Worked example · distinguish products",
+        "The distance for a corrected round-trip delay of 8.900 ms is 1,335 km at 300,000 km/s. If two nearby tracks have equal range but one echo rises more gradually, the broader leading edge is consistent with a rougher sea and larger significant wave height. Significant wave height describes a wave population, commonly associated with the average height of the highest third of waves. It is not the highest individual wave."
+      ]
+    ],
+    "question": "If the measured delay increases by 20 ns and the satellite height stays fixed, how does inferred surface height change before additional corrections? Can you infer a change in significant wave height from that delay alone?",
+    "answer": "A 20 ns increase in round-trip travel is about 3 m more one-way range, so the inferred surface sits 3 m lower. A delay shift alone provides no comparison of the return’s leading-edge shape or significant wave height.",
+    "sources": [
+      "S07",
+      "S09"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/altimeter-returns.svg",
+        "caption": "Idealized, aligned return shapes. Compare the horizontal position and width of the leading edge.",
+        "alt": "Solid and dashed radar returns have the same central arrival marker. The broader rise corresponds to a larger spread of crest-to-trough elevations.",
+        "width_pt": 362,
+        "height_pt": 177,
+        "after_panel": 0
+      }
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "R=\\frac{c\\,\\Delta t}{2}\\qquad h_{\\mathrm{water}}\\approx h_{\\mathrm{satellite}}-R",
+        "mathml": "<mrow><mi>R</mi><mo>=</mo><mfrac><mrow><mi>c</mi><mi>Δt</mi></mrow><mn>2</mn></mfrac><mspace width=\"1em\"/><msub><mi>h</mi><mi>water</mi></msub><mo>≈</mo><msub><mi>h</mi><mi>satellite</mi></msub><mo>−</mo><mi>R</mi></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rsc-waves",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Compare observed ocean wave heights along a pass",
+    "deck": "The same Jason-3 track crosses markedly different seas in under an hour.",
+    "panels": [
+      [
+        "Treat each point as a local estimate",
+        "The dots are quality-flagged Ku-band significant wave heights from June 6, 2020. Each sampled footprint follows the satellite ground track rather than sampling all longitudes at each latitude. Empty portions of the plot contain no retained observations. The labeled bars summarize the points within each shaded latitude interval by their median."
+      ],
+      [
+        "Worked reading · compare A and B",
+        "Segment A lies between 62°S and 55°S, with 208 screened observations and a median near 5.63 m. Segment B crosses the equatorial zone, with 51 points and a median near 1.02 m. The 4.61 m difference compares two sets of wave heights along one pass. It says nothing on its own about sea-level change. Winds or incoming swell need independent data."
+      ]
+    ],
+    "question": "Estimate the median for segment C and compare it with B. Can one extrapolate these values to a zonal mean or to the height of the largest individual wave?",
+    "answer": "C is about 1.78 m and B about 1.02 m, so C is about 0.76 m higher. A single ground track samples a small subset of longitudes, and significant wave height summarizes many waves. Other passes and wave records would be needed for either extrapolation.",
+    "sources": [
+      "S07",
+      "S09",
+      "S28"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/jason3-wave-track.png",
+        "caption": "June 6, 2020, cycle 159 pass 113. The horizontal bars show the median of each marked interval.",
+        "alt": "Wave heights peak in segment A in the southern latitudes, while segments B at the equator and C in the northern Atlantic have lower medians.",
+        "width_pt": 505,
+        "height_pt": 264,
+        "after_panel": 0,
+        "source_id": "rs-c-jason-wave-track"
+      }
+    ]
+  },
+  {
+    "id": "rsc-ocean",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Trace an equatorial sea-height anomaly",
+    "deck": "Jason-3 radar altimetry tracks a dynamic sea surface against a reference.",
+    "panels": [
+      [
+        "Read the shared legend",
+        "Use the equator and coastline to align the maps. The positive band in the equatorial Pacific indicates sea surface above the product reference. Compare its reach along the equator in the two panels. A warm or thick upper layer and winds redistributing water can contribute to this signal."
+      ],
+      [
+        "Worked reasoning · compare candidate causes",
+        "A positive anomaly can reflect thermal expansion, changes in mass, or dynamic redistribution. Equatorial Kelvin signals follow a narrow east–west corridor. To interpret the pattern as part of El Niño, cross-check sea-surface-temperature anomalies, east–west winds and sustained evolution. Neither a single sea-height map nor field colors alone give sea-surface temperature or a long-term global trend."
+      ]
+    ],
+    "question": "Two marked positions on the same date read +5 and −3 inches on the same reference scale. What is their anomaly difference in centimeters? Why is this not an estimate of a global mean sea-level rise?",
+    "answer": "The anomaly difference is 8 inches, about 20.3 cm. It compares two locations against a product reference at one time. A global trend needs a repeat series of spatially weighted observations with stable datum and corrections.",
+    "sources": [
+      "S07",
+      "S10",
+      "S13"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/jason-kelvin-wave.jpg",
+        "caption": "Shared panel scale −7 to +7 inches; near-zero is green, positive values are yellow to red. Use color print.",
+        "alt": "Paired maps of Pacific sea-surface height anomaly on the same color range, highlighting an equatorial wave.",
+        "width_pt": 478,
+        "height_pt": 272,
+        "after_panel": 0,
+        "source_id": "rs-c-jason-kelvin-wave"
+      }
+    ]
+  },
+  {
+    "id": "rsc-mass",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Distinguish mass loss from expansion and redistribution",
+    "deck": "GRACE measures changes in gravity. The mapped water-equivalent height is a mass expression.",
+    "panels": [
+      [
+        "Sensing mass from orbit",
+        "A mass anomaly speeds up or slows down the leading and trailing satellites at different points. Changes in distance between them, precise orbits and models of background effects help infer a gravity-field change. Equivalent water thickness expresses mass per area as the height of a hypothetical water layer with that mass. Glacial ice, soil moisture, groundwater or ocean mass can contribute. The satellite resolves broad patterns, and smoothing can spread signals across boundaries."
+      ],
+      [
+        "Worked example · water-equivalent mass",
+        "A basin of 100,000 km² with a uniform loss equivalent to 4 cm of water lost about 4 km³ of water-equivalent volume. At 1,000 kg/m³ that is about 4 Gt of mass. Real basins require weighted cells, leakage and uncertainty estimates. Floating ice loss has a different direct sea-level effect than ice added from land. Sea-height measurements paired with ocean-mass products can help isolate a steric change caused by density."
+      ]
+    ],
+    "question": "A coastal GRACE pixel shows −10 cm water-equivalent height. Can you report 10 cm of thinning in the local glacier? What two checks would help isolate the signal?",
+    "answer": "The pixel represents a broad mass deficit expressed as equivalent water thickness, with neighboring mass potentially contributing. Check the retrieval resolution and leakage, and compare with geometric ice-elevation change and an appropriate density assumption. Hydrology and glacial isostatic adjustment can matter.",
+    "sources": [
+      "S08",
+      "S11",
+      "R01"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/grace-greenland-water-equivalent.jpg",
+        "caption": "The printed scale runs from −25 through 0 to +25 cm of equivalent water height. Purple/blue indicate loss and white/red gain. Gray relief is not the retrieval.",
+        "alt": "Greenland equivalent water height map. Loss is concentrated toward parts of the coast, with surrounding regions near zero.",
+        "width_pt": 438,
+        "height_pt": 263,
+        "after_panel": 0,
+        "source_id": "rs-c-grace-greenland-water-equivalent"
+      }
+    ]
+  },
+  {
+    "id": "rsc-mass-series",
+    "chapter": "Clouds, oceans and moving mass",
+    "title": "Measure seasonal and multi-year Greenland ice loss",
+    "deck": "Change is the difference between two mass anomalies relative to a shared reference.",
+    "panels": [
+      [
+        "Examine the time series excerpt",
+        "The monthly GRACE/GRACE-FO mass estimates are anomalies in gigatonnes. Each reported error applies to that estimate. The transition between missions creates a gap, and there is a seasonal cycle. Compare the same month for a multi-year change or compare intervals within one year to estimate seasonal evolution. Selected values from Sasgen and colleagues, 2020, via PANGAEA, CC BY 4.0."
+      ],
+      [
+        "Worked example · distinguish recovery and remaining deficit",
+        "From June to September 2019 the mass anomaly declined from −3,612 to −4,138 Gt. Subtraction gives −526 Gt. December rose 87 Gt relative to September yet remained 439 Gt below June. For uncertainty of a difference one needs the joint behavior of the errors. Two estimates with similar quoted errors need not have independent errors."
+      ]
+    ],
+    "question": "Compare June 2012 and June 2019. Estimate the net change and an average per year. Explain why a single average gives no account of what happened during the mission gap.",
+    "answer": "The June anomalies differ by −3,612 − (−2,139) = −1,473 Gt, about −210 Gt/year over seven years. The mean rate is an endpoint statistic. It does not show timing inside gaps or rates in intermediate months.",
+    "sources": [
+      "S08",
+      "S11",
+      "S29"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "June or later UTC date",
+        "Mission",
+        "Anomaly (Gt)",
+        "Reported error (Gt)"
+      ],
+      "rows": [
+        [
+          "2012-06-17",
+          "GRACE",
+          "−2,139",
+          "72"
+        ],
+        [
+          "2017-06-10",
+          "GRACE",
+          "−3,330",
+          "57"
+        ],
+        [
+          "2018-06-14",
+          "GRACE-FO",
+          "−3,441",
+          "46"
+        ],
+        [
+          "2019-06-14",
+          "GRACE-FO",
+          "−3,612",
+          "46"
+        ],
+        [
+          "2019-09-17",
+          "GRACE-FO",
+          "−4,138",
+          "49"
+        ],
+        [
+          "2019-12-17",
+          "GRACE-FO",
+          "−4,051",
+          "43"
+        ]
+      ]
+    },
+    "print_page_start": true
+  },
+  {
+    "id": "rsc-xco2",
+    "chapter": "Trace gases and atmospheric temperature",
+    "title": "Read a column-average carbon dioxide map",
+    "deck": "OCO-2 infers the dry-air column mole fraction from absorption in reflected sunlight.",
+    "panels": [
+      [
+        "Read the physical quantity",
+        "XCO₂ is the column-averaged mole fraction of carbon dioxide in dry air. A number in ppm gives molecules of CO₂ per million dry-air molecules in the sampled column. The detector measures reflected spectra and the retrieval models light paths, absorption and scattering. The oxygen band helps constrain the amount of air along the path. Concentrations near the surface can differ from the column mean."
+      ],
+      [
+        "Interpret the observed map",
+        "The map averages November 21 to December 27, 2014, across sampled regions. Higher column values appear in warm colors in parts of northern North America, Eurasia and tropical Africa. Some high-latitude stretches are uncolored. The swaths and sunlight, cloud and quality screening create sampling limits. Across filled regions, a spatial pattern may reflect transport and ecosystem exchange as well as nearby emissions."
+      ],
+      [
+        "Worked example · compare with a second measurement",
+        "A local column enhancement of 3 ppm does not give an emission rate. To test a source, use an upwind background, matched quality conditions, wind speed and direction, and measurements on multiple days. Companion observations can distinguish a combustion-related plume from transported background, although source separation still needs a transport model or independent checks."
+      ]
+    ],
+    "question": "Two coastal cells have the same hue on this map. One sits downwind of a large city and one downwind of a forest. Is equal hue evidence of equal emissions? How would you sample a fair comparison?",
+    "answer": "The colors indicate similar binned column-average concentrations, subject to the displayed scale and retrieval. Local flux can differ because transport, mixing and prior background differ. Seek quality-screened upwind and downwind comparisons at matching times with wind fields and repeated passes.",
+    "sources": [
+      "S12",
+      "S14",
+      "S22"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/oco2-first-map.png",
+        "caption": "OCO-2 averaged column CO₂, November 21–December 27, 2014. The scale spans 387–407.25 ppm. Areas beyond the colored field have no plotted value.",
+        "alt": "Global map of column-averaged atmospheric carbon dioxide. High-latitude gray areas lack colored values; the numeric scale runs from 387 to 407.25 ppm.",
+        "width_pt": 515,
+        "height_pt": 276,
+        "after_panel": 0,
+        "source_id": "rs-c-oco2-first-map"
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rsc-aerosols",
+    "chapter": "Trace gases and atmospheric temperature",
+    "title": "What a gas or aerosol product can tell you",
+    "deck": "Column amount, emission rate, pollution exposure and radiative effect require different evidence.",
+    "panels": [
+      [
+        "Recognize the retrieval",
+        "OCO-2 estimates CO₂ in dry-air columns. Aura and TROPOMI can map columns of trace gases such as NO₂ or SO₂, with retrievals tuned to the species. Ozone measurements can separate total and some vertically resolved products. Aqua MODIS, VIIRS on Suomi NPP, GEO instruments and PACE can characterize aerosol optical properties. CALIPSO gives height information along a lidar track. Terra ASTER thermal spectral products can help distinguish gases or ash in suitable volcanic scenes."
+      ],
+      [
+        "Worked example · trace the plume",
+        "Imagine two matched products show an elevated aerosol layer at 3 km and a bright column-AOD corridor over a town. AOD is dimensionless integrated extinction at a reference wavelength. Both products suggest a substantial layer along the light path. They do not establish that the layer mixes down to breathing height. Use vertical structure, surface particle sensors, wind and mixing information."
+      ]
+    ],
+    "question": "A monthly NO₂ column is twice as large on the city side of a map as in a surrounding area. Name a supported observation and two possible influences besides annual industrial emissions.",
+    "answer": "This product gives higher retrieved column NO₂ there in the specified month and filtering. A shallow boundary layer, different winds, seasonal chemistry, differences in valid observations, traffic or fires can alter the pattern. A second month and comparable observation conditions help distinguish recurring patterns from short events.",
+    "sources": [
+      "S02",
+      "S12",
+      "S14",
+      "S15",
+      "R01"
+    ]
+  },
+  {
+    "id": "rsc-temperature",
+    "chapter": "Trace gases and atmospheric temperature",
+    "title": "Read an Arctic temperature inversion",
+    "deck": "Use NOAA-20 pressure-level retrievals to test how air temperature changes with height.",
+    "panels": [
+      [
+        "A vertical retrieval combines many observations",
+        "CrIS resolves infrared absorption bands. Radiation at different wavelengths arrives from different ranges of height. NUCAPS combines CrIS infrared with ATMS microwave observations, an initial atmospheric estimate and quality checks to retrieve air temperature. Check the pressure axis first. Lower pressure is higher in the atmosphere, and plotted levels can be closer together than the retrieval’s actual vertical resolution."
+      ],
+      [
+        "Worked example · find the turn in profile A",
+        "Trace the circles upward from 1,014 to 879 hPa. A warms from 255.7 to 261.6 K, about 6 K. Above that, A cools to 253.3 K near 707 hPa. Warming with height is an inversion. The two views show the same values on different pressure scales. The turn is visible in this retrieval, but the plotted spacing cannot establish the thickness of a sharp layer."
+      ],
+      [
+        "Check what the flag can establish",
+        "A and B have quality flag 0, accepted. Another retrieval in this granule at 86.65°N, 36.66°E has flag 1, which this file labels as a rejected physical retrieval. Omit it from this comparison. An accepted profile still has broad vertical sensitivity, especially near the ground and in difficult cloud scenes. For a sharp layer, check the temperature averaging kernels or compare a suitably timed radiosonde."
+      ]
+    ],
+    "question": "Does profile B show the same direction of temperature change from about 1,014 to 879 hPa? Estimate the change to the nearest kelvin. What does the agreement between A and B leave unresolved?",
+    "answer": "Yes. B warms upward by about 6 K. The file gives 254.9 K at 1,014 hPa and 260.8 K at 879 hPa. B cools above the turn. The two nearby profiles support the broad inversion pattern in this part of the swath. They share instruments and retrieval assumptions, so their agreement cannot independently validate the exact height, thickness or cause.",
+    "sources": [
+      "S16",
+      "S17",
+      "S18",
+      "R01",
+      "S35",
+      "S36"
+    ],
+    "print_page_start": true,
+    "figures": [
+      {
+        "file": "assets/observations/noaa20-nucaps-arctic.svg",
+        "caption": "NOAA/NESDIS NUCAPS v3r2 Level 2. The left panel uses a logarithmic pressure axis. The right panel expands the same profiles on a linear axis. A and B were acquired at 04:00:32.783 and 04:00:40.783 UTC, respectively.",
+        "alt": "Two NOAA-20 Arctic profiles cool through most of the atmosphere. In the lower-level close-up, solid circles A and dashed squares B warm by about six kelvin as pressure falls from 1014 to 879 hectopascals.",
+        "width_pt": 475,
+        "print_width_pt": 475,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rsc-cris-overpass",
+    "chapter": "Trace gases and atmospheric temperature",
+    "title": "Read a CrIS atmospheric-window map",
+    "deck": "A one-channel brightness-temperature map answers a different question than a vertical retrieval.",
+    "panels": [
+      [
+        "Interpret cold features and gaps",
+        "This Suomi NPP CrIS map uses 900 cm⁻¹, about 11 µm, on descending passes July 24, 2016. The plotted temperature is the blackbody equivalent of measured radiance in that channel. Blue cold features can indicate high opaque clouds or cold surfaces. White stripes interrupt the observed swaths. Their repeating geometry is evidence of uneven sampling, not a chain of identically cold features."
+      ],
+      [
+        "Worked example · spectral channel versus pressure level",
+        "A value of 230 K for a tall opaque cloud mainly constrains the emitting layer near its top in this window. It is not a temperature reading at 500 hPa. To read air temperature at a pressure level, use a profile product derived from many channels, and check the vertical sensitivity and cloud screening."
+      ]
+    ],
+    "question": "A tropical blue patch is about 235 K and the Atlantic nearby is near 285 K on this display. Which is brighter in its thermal channel? What would you check before identifying the colder feature as cloud?",
+    "answer": "For the same channel the 285 K pixel has greater measured thermal radiance. The colder patch is consistent with high cloud. Compare a near-contemporaneous visible cloud image or cloud product and examine viewing angle, surface context and additional infrared bands.",
+    "sources": [
+      "S16",
+      "S18",
+      "S31"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/cris-global.png",
+        "caption": "Suomi NPP CrIS 11 µm brightness temperature in kelvin, descending passes on July 24, 2016.",
+        "alt": "Global brightness-temperature map with stripes of missing observations near the equator and a scale from 210 to 310 kelvin.",
+        "width_pt": 480,
+        "height_pt": 298,
+        "after_panel": 0,
+        "source_id": "rs-c-cris-window-map"
+      }
+    ]
+  },
+  {
+    "id": "rsc-sst",
+    "chapter": "Trace gases and atmospheric temperature",
+    "title": "Read a monthly sea-surface temperature front",
+    "deck": "Aqua MODIS sampled the North Atlantic’s surface, where the Gulf Stream borders cooler water.",
+    "panels": [
+      [
+        "Trace a front before estimating a value",
+        "A front is a narrow region with a large horizontal temperature gradient. On this map a warm band extends northeast from the U.S. East Coast. Cooler colors lie north of the band. The product is a monthly average of valid clear-sky infrared retrievals. Gray marks land or no valid values. The color plate uses the same scale throughout."
+      ],
+      [
+        "Worked example · read the labeled grid points",
+        "The extracted A grid point at about 40.0°N, 64.9°W is 25.3 °C. Point B at about 40.9°N, 68.1°W is 18.0 °C. A is about 7.3 °C warmer. This absolute temperature difference is neither a departure from the July climatology nor a vertical water-column measurement. Color estimates can be less precise than the underlying grid values."
+      ]
+    ],
+    "question": "Could a gray ocean cell be the coldest cell in the domain? What would be needed to calculate a July temperature anomaly at A?",
+    "answer": "The map gives no retrieved temperature at a gray ocean cell. To determine an anomaly at A, subtract a July climatological average at the same cell using comparable quality and product methods. Matching season and location matters.",
+    "sources": [
+      "S17",
+      "S30"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/aqua-sst-jul23.png",
+        "caption": "July 2023, R2022 L3 monthly product. The grid shows available sea-surface skin temperatures.",
+        "alt": "Sea-surface temperature map. A lies in the warm offshore band and B is on the cooler shelfward side. Gray represents land or unavailable retrievals.",
+        "width_pt": 496,
+        "height_pt": 293,
+        "after_panel": 0,
+        "source_id": "rs-c-aqua-sst-jul23"
+      }
+    ]
+  },
+  {
+    "id": "rsc-enso",
+    "chapter": "Climate processes and regional change",
+    "title": "Connect Pacific heat and winds to remote rainfall",
+    "deck": "El Niño and La Niña couple ocean temperatures, trade winds and tropical convection.",
+    "panels": [
+      [
+        "The coupled loop",
+        "In typical conditions, easterly trades pile warm surface water toward the western tropical Pacific, and cooler water upwells in the east. Along much of the equator the thermocline, the depth zone where temperature falls rapidly, is deeper in the west. Weaker trades can allow eastward propagation of a downwelling signal, raising eastern sea height and deepening the thermocline. Reduced supply of cooler water can reinforce eastern warming. Stronger trades and a colder central/eastern Pacific support the opposite phase. The phase also varies by event and season."
+      ],
+      [
+        "Work from more than one diagnostic",
+        "Compare SST anomalies to the same seasonal climatology over multiple months. Pair them with trades and convection or rainfall. During many El Niños, convection shifts into the central or eastern Pacific and changes atmospheric circulation elsewhere. A typical regional shift describes altered odds, and an individual season may differ."
+      ]
+    ],
+    "question": "The central equatorial Pacific warms relative to its seasonal baseline but the trade winds and rainfall index remain near their usual values after one month. What is supported, and what would establish a coupled El Niño episode?",
+    "answer": "The SST product supports a warm anomaly in the named region and month. A sustained anomaly and evidence of associated wind and convection changes would strengthen a coupled interpretation. Use a consistent index region, averaging period and agency criteria.",
+    "sources": [
+      "S07",
+      "S10",
+      "S13",
+      "S19"
+    ]
+  },
+  {
+    "id": "rsc-carbon",
+    "chapter": "Climate processes and regional change",
+    "title": "Separate carbon stocks, fluxes and atmospheric trends",
+    "deck": "An atmospheric concentration can rise while several reservoirs absorb carbon.",
+    "panels": [
+      [
+        "Reservoirs and exchanges",
+        "Carbon moves among atmosphere, land biomass and soil, ocean and rocks. Photosynthesis takes up CO₂ and respiration and decomposition return it. Ocean exchange depends on circulation, temperature and carbonate chemistry. Fossil-fuel combustion moves geologic carbon into the active system. Land-use change and fires shift storage and can increase short-term emissions. Weathering and burial act over much longer timescales."
+      ],
+      [
+        "Worked example · a mass budget",
+        "In a simplified year, 11 Gt of carbon enters the atmosphere from net human activities. Net land and ocean uptake of 3 and 2 Gt leaves a 6 Gt atmospheric increase. This balance tracks carbon mass, not total CO₂ mass. Converting carbon to CO₂ mass uses the molecular mass factor 44 ÷ 12. Local seasonal XCO₂ patterns also depend on transport. A measured rise is an integrated result of several fluxes."
+      ]
+    ],
+    "question": "Human emissions decline to 9 Gt C per year while net land and ocean uptake stay at 5 Gt C per year. Does atmospheric carbon fall? What changes?",
+    "answer": "The atmospheric stock still rises by 4 Gt C per year rather than 6. A lower positive net flux slows growth. Atmospheric carbon falls when total net removal exceeds total inputs.",
+    "sources": [
+      "S12",
+      "S19",
+      "S20"
+    ]
+  },
+  {
+    "id": "rsc-nitrogen",
+    "chapter": "Climate processes and regional change",
+    "title": "Follow nitrogen from microbes to the atmosphere",
+    "deck": "Fixation, nitrification and denitrification change both the species and the environmental effect.",
+    "panels": [
+      [
+        "Track forms rather than names",
+        "Fixation converts stable atmospheric N₂ to biologically usable forms, including ammonia or ammonium. Ammonium is NH₄⁺ and may occur in aerosol salts. Ammonia is NH₃, a gas. Under oxygenated conditions microbes can oxidize ammonium to nitrite and nitrate through nitrification. Plants assimilate reactive nitrogen, and decomposition returns some to ammonium. Under low oxygen, denitrification can convert nitrate through intermediate forms, including N₂O, to N₂."
+      ],
+      [
+        "Follow a perturbation",
+        "Fertilizer and combustion add reactive nitrogen. In a waterlogged, fertilized field, nitrate and low oxygen can promote denitrification. N₂O can be released, depending on moisture and microbial pathways. Combustion also emits nitrogen oxides that affect ozone chemistry. NO₂, N₂O, and NH₄⁺ have different lifetimes, retrievals and climate roles."
+      ]
+    ],
+    "question": "A TROPOMI map shows high NO₂ above a transport corridor. Can its units be used to infer an N₂O flux from fertilized fields? Name a parallel pathway involving ammonia.",
+    "answer": "A retrieved NO₂ column represents a different chemical species and does not give N₂O emissions. Agricultural NH₃ can react with acids in air to form ammonium-containing aerosol; the gas and particulate product need different measurements.",
+    "sources": [
+      "R01",
+      "S15",
+      "S19",
+      "S20",
+      "S23"
+    ]
+  },
+  {
+    "id": "rsc-drivers",
+    "chapter": "Climate processes and regional change",
+    "title": "Distinguish gases, particles and external drivers",
+    "deck": "Concentration, lifetime, chemistry and radiative role differ across species.",
+    "panels": [
+      [
+        "Species and lifetimes",
+        "CO₂ accumulates because modern emissions outpace removals. CH₄ is a strong infrared absorber with a shorter atmospheric lifetime; wetlands, agriculture, waste and fossil-fuel operations can supply it. Water vapor is controlled on short timescales by evaporation, condensation and circulation. Warming generally allows more vapor in the air, amplifying warming. Ozone absorbs ultraviolet aloft and also affects infrared radiation. Lower-atmosphere ozone is a pollutant. Many CFCs both absorb infrared and release ozone-destroying chlorine in the stratosphere. Common HFCs contain no chlorine and can still absorb infrared strongly."
+      ],
+      [
+        "Natural variability and its evidence",
+        "The seasonal distribution of sunlight changes with Earth’s tilt and orbit. On long timescales orbital geometry can change how sunlight is distributed. Solar variability changes incoming radiation. Large volcanic eruptions can inject SO₂ aloft and form reflective sulfate aerosols, temporarily cooling the surface. Circulation redistributes water vapor, gases and energy. Think about location, altitude, time and chemistry together."
+      ]
+    ],
+    "question": "After an explosive eruption, a SO₂ column first increases in the lower stratosphere and later declines while aerosol optical depth increases. Explain a mechanism and give a check on the predicted effect on sunlight.",
+    "answer": "SO₂ can oxidize to sulfate-containing particles that scatter sunlight. Check altitude and reflectance or outgoing shortwave flux over the affected region relative to appropriate clear/baseline conditions. A declining gas column can coexist with more particle extinction.",
+    "sources": [
+      "S14",
+      "S15",
+      "S18",
+      "S19",
+      "S23"
+    ]
+  },
+  {
+    "id": "rsc-consequences",
+    "chapter": "Climate processes and regional change",
+    "title": "From weather impacts to regional ecological change",
+    "deck": "A changed climate alters the conditions in which extreme events and ecosystems operate.",
+    "panels": [
+      [
+        "Trace the links and confounders",
+        "Warmer air can hold more water vapor at a given relative humidity. Heavy rain can intensify when storms lift that moisture, while regional mean precipitation also depends on circulation. Flooding depends on storm history, infiltration, terrain, engineered drainage and exposure. Rising mean sea level raises the baseline for coastal flooding and storm surge, while local vertical land movement changes relative level. Higher mean temperature can shift heat-wave probability. Drought, fuels, ignition and winds affect fires. Smoke can reduce surface sunlight and absorbing particles can heat layers aloft."
+      ],
+      [
+        "Worked example · population or habitat shift",
+        "Suppose repeat satellite observations show upslope movement of peak greenness during a warming, drying interval. That supports a spectral phenology change. A biome shift is a change in long-term ecological structure. Check repeated seasons, disturbance maps, species or ground observations, scale and data continuity before claiming one."
+      ]
+    ],
+    "question": "A river flooding record rises while upstream forest is converted to development. Which observations would help assess whether changing rain, runoff or both caused the shift?",
+    "answer": "Compare storm intensities and durations with consistent gauges or remotely estimated precipitation. Compare discharge for storms of similar magnitude, with soil moisture and watershed land cover accounted for. Trends in both rainfall and rainfall-to-discharge response support a mixed explanation.",
+    "sources": [
+      "S19",
+      "S21",
+      "S24"
+    ]
+  },
+  {
+    "id": "rsc-budget",
+    "chapter": "Earth’s energy budget",
+    "title": "Why solar irradiance is divided by four",
+    "deck": "Derive a top-of-atmosphere energy budget using the areas that receive and emit.",
+    "panels": [
+      [
+        "From a disk to a sphere",
+        "Solar irradiance S is specified for an area facing the Sun. Earth intercepts sunlight over a disk of area πR², but energy is averaged over the whole sphere of area 4πR². The mean incident solar flux is S/4. Planetary albedo α is the fraction reflected back to space. The absorbed flux is the remainder. For an ideal unit-emissivity emitter the outgoing thermal flux is σ times the fourth power of effective emission temperature."
+      ],
+      [
+        "Worked example · equilibrium in kelvin",
+        "Take S = 1,361 W/m² and α = 0.30. The mean absorbed flux is about 238 W/m². At equilibrium with that outgoing flux, the effective emission temperature is about 255 K. This describes the planet’s thermal emission to space, which comes from multiple atmospheric levels and the surface. The global surface temperature can be greater because the atmosphere absorbs and emits infrared."
+      ]
+    ],
+    "question": "Holding S fixed, lower albedo from 0.30 to 0.25. Calculate the increase in absorbed solar flux and the new equilibrium emission temperature.",
+    "answer": "The absorbed flux rises by 1,361 × 0.05 ÷ 4, about 17.0 W/m², to about 255 W/m². The fourth root of 255 divided by σ is about 259 K. The result compares two idealized equilibria. Ocean heat storage and atmospheric feedback influence when and how the real system responds.",
+    "sources": [
+      "S03",
+      "S18",
+      "S25"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/toa-budget.svg",
+        "caption": "Idealized top-of-atmosphere budget. Arrow labels specify the flux direction and the areas used in the global mean.",
+        "alt": "Sunlight arrives over a disk. A portion reflects back upward while thermal energy leaves Earth, averaged over the whole sphere.",
+        "width_pt": 476,
+        "height_pt": 191,
+        "after_panel": 0
+      }
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "F_{\\mathrm{abs}}=\\frac{S(1-\\alpha)}{4},\\qquad T_{\\mathrm{e}}=\\sqrt[4]{\\frac{F_{\\mathrm{abs}}}{\\sigma}}",
+        "mathml": "<mrow><msub><mi>F</mi><mi>abs</mi></msub><mo>=</mo><mfrac><mrow><mi>S</mi><mo>(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>)</mo></mrow><mn>4</mn></mfrac><mo>,</mo><msub><mi>T</mi><mi>e</mi></msub><mo>=</mo><mroot><mfrac><msub><mi>F</mi><mi>abs</mi></msub><mi>σ</mi></mfrac><mn>4</mn></mroot></mrow>"
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rsc-greenhouse",
+    "chapter": "Earth’s energy budget",
+    "title": "Add a greenhouse layer to the equilibrium model",
+    "deck": "The same outgoing flux constraint can coexist with a warmer surface.",
+    "panels": [
+      [
+        "Make the model assumptions explicit",
+        "Let a single atmospheric layer transmit solar energy, absorb all terrestrial infrared and emit equally upward and downward. Let the surface be a blackbody. At the top of the atmosphere, upward emission by the layer balances absorbed solar flux. The layer’s radiative gain from the surface balances its two emissions. Therefore the surface emits twice the top-of-atmosphere outgoing flux. This closed model neglects convection, evaporation, infrared windows and vertical structure."
+      ],
+      [
+        "Worked example · resolve both temperatures",
+        "If absorbed solar energy is 238 W/m², the layer emits 238 W/m² upward and the same downward. The surface radiative equilibrium is 476 W/m², which gives about 303 K for a blackbody surface. The layer emits at approximately 255 K. A 303 K prediction is a consequence of the opaque-layer assumption. It is not a measured global surface temperature."
+      ],
+      [
+        "A partly absorbing layer",
+        "If the layer absorbs a fraction ε of the surface infrared and passes the rest directly to space, the layer reradiates half of the absorbed portion upward. At equilibrium the outgoing top-of-atmosphere flux is (1 − ε/2) times the surface emission. Use the offline activity to vary ε from zero to one while holding albedo fixed. The model changes surface temperature and the two infrared paths at the same net balance."
+      ]
+    ],
+    "question": "Start with the opaque one-layer model. If absorbed solar energy falls to 220 W/m², calculate surface outgoing flux and estimate the surface temperature. Does the top-of-atmosphere outgoing flux also double?",
+    "answer": "The surface emits 440 W/m². Its blackbody temperature is about 297 K. The outgoing flux to space is the layer’s upward emission of 220 W/m², which balances the reduced absorbed solar flux. The other 220 W/m² from the layer returns toward the surface.",
+    "sources": [
+      "S03",
+      "S18",
+      "S25"
+    ],
+    "print_page_start": true,
+    "figures": [
+      {
+        "file": "assets/diagrams/greenhouse-layer.svg",
+        "width_pt": 486,
+        "height_pt": 215,
+        "after_panel": 0,
+        "caption": "Fluxes in the opaque-layer model with 238 W/m² of absorbed sunlight. The layer emits 238 W/m² in each direction.",
+        "alt": "Absorbed sunlight reaches the surface. The surface emits 476 watts per square meter upward into the layer. The layer emits half toward space and half back to the surface."
+      }
+    ]
+  },
+  {
+    "id": "rsc-flux-maps",
+    "chapter": "Earth’s energy budget",
+    "title": "Read opposite flux signals in the same cloud band",
+    "deck": "Aqua CERES maps reflected sunlight and outgoing thermal radiation on March 18, 2011.",
+    "panels": [
+      [
+        "Align the Pacific maps",
+        "Find Japan, then follow the bright arc over the ocean to its east. The shortwave scale runs from 50 to 750 W/m². The longwave scale runs from 150 to 350 W/m². White is at the high end of the shortwave scale and the low end of the longwave scale."
+      ],
+      [
+        "Interpret the paired observation",
+        "The bright band reflects more solar energy than the nearby dark-blue open ocean. On the infrared map the same band emits less outgoing longwave than nearby orange or red areas. High, cold clouds can explain the two patterns together. Computing the net requires the corresponding incoming solar field and matched sampling."
+      ]
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/ceres-aqua-flux-20110318.png",
+        "source_id": "rs-c-ceres-aqua-flux",
+        "print_max_edge_px": 2250,
+        "caption": "Aqua CERES, March 18, 2011. Both report top-of-atmosphere flux in W/m². High reflected shortwave and low outgoing longwave can share a white display color.",
+        "alt": "Two maps on the same projection. A has a blue-to-white reflectance scale. B has a white-to-yellow emission scale. A bright cloud band east of Japan is bright in both.",
+        "width_pt": 453,
+        "height_pt": 377,
+        "after_panel": 0
+      }
+    ],
+    "question": "Estimate whether the band reflects more or less shortwave than the clear ocean to its south. Does its low outgoing longwave prove a positive top-of-atmosphere net?",
+    "answer": "The band has higher reflected shortwave. Its low outgoing longwave is a smaller loss from Earth, but greater reflection is a larger loss. The net sign requires both outgoing fluxes and the collocated incoming solar flux. White represents different magnitudes in the two panels.",
+    "sources": [
+      "S18",
+      "S25",
+      "S26",
+      "S34"
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rsc-cloud-effect",
+    "chapter": "Earth’s energy budget",
+    "title": "Combine reflected sunlight and outgoing thermal flux",
+    "deck": "Clouds can reduce absorbed sunlight and reduce the longwave energy lost to space at the same time.",
+    "panels": [
+      [
+        "Compare defined fluxes",
+        "At the top of the atmosphere, take downward incoming solar as positive and subtract upward reflected shortwave and upward emitted longwave. A positive net means the Earth system gains energy locally. Transport can carry that energy elsewhere, so the sign does not by itself predict local temperature. CERES observes directional broadband radiance. The flux product applies sampling and angular models to estimate radiation integrated over outgoing directions."
+      ],
+      [
+        "Worked example · separate two cloud effects",
+        "Consider two matched scenes each receiving 380 W/m². The clear scene reflects 70 and emits 280 W/m², giving net +30. The cloudy scene reflects 125 and emits 245 W/m², giving +10. Clouds reduce the net by 20 W/m² here because the additional 55 W/m² of reflected sunlight outweighs the 35 W/m² decrease in outgoing longwave. These numbers are a teaching example; cloud category, temperature and sunlight change the result."
+      ]
+    ],
+    "question": "At night incoming and reflected shortwave are both zero. If a cloud lowers outgoing longwave from 270 to 230 W/m², how does net radiative loss change relative to clear conditions?",
+    "answer": "Net changes from −270 to −230 W/m². The cloudy scene still loses energy, but the loss is smaller by 40 W/m². That is a positive longwave cloud contribution relative to the clear case.",
+    "sources": [
+      "S18",
+      "S25",
+      "S26"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "F_{\\mathrm{net}}=F_{\\mathrm{solar\\,in}}-F_{\\mathrm{SW\\,up}}-F_{\\mathrm{LW\\,up}}",
+        "mathml": "<mrow><msub><mi>F</mi><mi>net</mi></msub><mo>=</mo><msub><mi>F</mi><mtext>solar in</mtext></msub><mo>−</mo><msub><mi>F</mi><mtext>SW up</mtext></msub><mo>−</mo><msub><mi>F</mi><mtext>LW up</mtext></msub></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rsc-ceres",
+    "chapter": "Earth’s energy budget",
+    "title": "Compare CERES shortwave and longwave calibration",
+    "deck": "Differences between two instruments can look like a climate change if samples and calibration drift.",
+    "panels": [
+      [
+        "Relate measured radiance to retrieved flux",
+        "Aqua and Suomi NPP both carry CERES. A sensor measures radiation from its viewing direction. To estimate upward flux in W/m², a processing algorithm accounts for angular emission or reflection. Changes in cloud retrieval, footprint and viewing angle can affect the result even over the same scene. Compare directional radiance only when the sampling geometries are matched."
+      ],
+      [
+        "Worked example · tandem observations",
+        "Su and colleagues matched CERES observations from Aqua and Suomi NPP in 2012–2013. Their matched Suomi NPP shortwave radiances were about 2% greater than Aqua’s. If a matched Aqua radiance is 100 in the reported radiance units, a 2% difference corresponds to 102 for Suomi NPP. The instruments were observing closely matched conditions. A systematic difference is evidence to investigate calibration rather than evidence of a change through time. Historical comparison results are not a correction for later releases."
+      ],
+      [
+        "Check the companion sensitivity experiment",
+        "The researchers separately investigated footprint and cloud algorithm differences. Shortwave flux was more sensitive than longwave in their study. Read whether each figure shows a matched observation, a simulated footprint, radiance, or flux. A percentage difference in directional radiance cannot be subtracted as the same number of W/m² from net TOA flux."
+      ]
+    ],
+    "question": "Suppose two platforms repeatedly report different outgoing shortwave flux for matched scenes while their longwave estimates agree. Which parts of the measurement chain would you examine and why?",
+    "answer": "Check shortwave radiometric calibration, near-synchronous matching, footprint and scene classification, and the radiance-to-flux angular models. Reflectance and cloud classification can strongly affect inferred shortwave flux. Check relative effects under similar cloud and viewing conditions before merging a trend series.",
+    "sources": [
+      "S25",
+      "S26",
+      "S32"
+    ]
+  },
+  {
+    "id": "rsc-feedback",
+    "chapter": "Earth’s energy budget",
+    "title": "Predict the sign of forcing and feedback",
+    "deck": "A forcing perturbs the energy balance. A feedback follows the system response.",
+    "panels": [
+      [
+        "Track causal order",
+        "Increasing a long-lived greenhouse gas can reduce outgoing infrared before temperatures adjust. This gives a positive radiative perturbation under the stated sign convention. As temperatures rise, increased thermal emission tends to restore balance. Ice loss exposes darker surfaces, lowering albedo and increasing absorbed sunlight. This amplifies the initial warming. Increasing water vapor with temperature can also amplify warming. Cloud feedback depends on the changes in cloud altitude, extent and optical properties, and both shortwave and longwave terms."
+      ],
+      [
+        "Worked example · wait for adjustment",
+        "At a matched time with the same sunlight and reflection, outgoing longwave drops from 240 to 237 W/m². Net energy input increases by 3 W/m². Later the outgoing flux recovers toward 240 as the planet warms. The eventual flux match does not erase the warming that changed emission. To estimate a forcing from observations, distinguish temperature responses and other changes from the initial driver."
+      ]
+    ],
+    "question": "An initial temperature rise melts sea ice. A cloud pattern at the same time increases reflected shortwave. How do their direct effects compare and what determines the total response?",
+    "answer": "Ice loss increases absorbed sunlight, amplifying the warming. More reflected sunlight by clouds reduces absorption under the stated conditions. Evaluate the flux magnitudes and also any coupled longwave changes before reporting a net effect.",
+    "sources": [
+      "S18",
+      "S19",
+      "S25",
+      "S26"
+    ]
+  },
+  {
+    "id": "rsc-rates",
+    "chapter": "Earth’s energy budget",
+    "title": "Use finite differences to classify a climate response",
+    "deck": "Over equal intervals, compare changes and compare the fraction of the remaining gap.",
+    "panels": [
+      [
+        "Read slopes over intervals",
+        "For a linear model equal time steps yield equal increments. In a piecewise-linear model each segment has its own constant slope. Use explicit breakpoints before averaging. For an exponential approach to a stable target, equal time steps remove equal fractions of the remaining gap. Absolute increments shrink even if the fractional change is constant. Short records and measurement noise may not distinguish the forms."
+      ],
+      [
+        "Worked example · time and target",
+        "A temperature perturbation approaches a target of 2.0 K. At years 0, 5, 10 and 15 it has reached 0, 1.0, 1.5 and 1.75 K. The gaps are 2.0, 1.0, 0.50 and 0.25 K. That is a half-gap time of 5 years. For a simple layer with heat capacity, the lag reflects storage. Actual climate response involves more than one heat reservoir."
+      ]
+    ],
+    "question": "A second response reaches 0, 0.3, 0.6 and 0.9 K at years 0, 5, 10 and 15. Estimate the linear rate. What extra evidence would support or reject an exponential approach?",
+    "answer": "The sampled increments are 0.3 K per 5 years, about 0.06 K per year. Later intervals could reveal shrinking increments and support a flattening response toward a defined target. Estimate uncertainty, compare a longer record, and check whether forcing changed.",
+    "sources": [
+      "R01",
+      "S19",
+      "S25"
+    ]
+  },
+  {
+    "id": "rsc-station-sensors",
+    "chapter": "Mixed stations",
+    "title": "Station set · choose a sensor, read its scale",
+    "deck": "Work for about six minutes, then compare the reasoning and score one point per numbered result.",
+    "panels": [
+      [
+        "Use the evidence supplied",
+        "Use the units and reference given in the prompt. For a numerical result show the comparison or conversion. These tasks use teaching values unless a named exhibit already supplies measurements."
+      ],
+      [
+        "Spectral and radar distinctions",
+        "A band ratio can divide out a common brightness factor. A digital return can encode both arrival time and waveform shape. A vertical sounding and a planar product may differ even over the same location."
+      ],
+      [
+        "Questions",
+        [
+          "Two scenes have on/off-band readings 0.19/0.32 and 0.21/0.41. Which has a deeper relative absorption feature? Give the evidence.",
+          "A Jason return arrives 14 ns earlier at unchanged satellite height. Estimate the measured surface displacement before corrections.",
+          "GPM gives 36 mm/h for 15 minutes. Compute a constant-rate amount. Explain why a wider IR cloud shield does not determine the rainfall total."
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "The ratios are about 0.59 and 0.51. The second scene shows the deeper relative dip in the chosen bands.",
+          "The range falls by 3.0 × 10⁸ m/s × 14 × 10⁻⁹ s ÷ 2 = 2.1 m. The inferred surface is 2.1 m higher before corrections.",
+          "36 × 0.25 = 9 mm. Cloud tops identify thermal structure, while the gauge amount depends on rain rate over time."
+        ]
+      ]
+    ],
+    "question": "Which two calculations require a ratio, and which requires a round-trip correction?",
+    "answer": "The band-ratio tasks divide measured channels and the rain-rate task scales by hours when minutes are supplied. Altimeter range uses half the full travel time.",
+    "sources": [
+      "S02",
+      "S05",
+      "S07",
+      "S12"
+    ]
+  },
+  {
+    "id": "rsc-station-climate",
+    "chapter": "Mixed stations",
+    "title": "Station set · separate climate mechanisms",
+    "deck": "Practice interpreting joint evidence in a timed argument.",
+    "panels": [
+      [
+        "The three observations",
+        "A positive sea-level anomaly occurs in the eastern equatorial Pacific. A different case shows colored aerosol layers above a town. A third record follows annual means of radiation at the top of the atmosphere. Evaluate the evidence independently in each case."
+      ],
+      [
+        "Questions",
+        [
+          "Name the datum or baseline clarification to request for the sea-height image. What evidence would connect the anomaly to El Niño?",
+          "An aerosol optical-depth maximum appears directly over a city, but lidar places the layer near 4 km. Which claim about surface exposure is supportable?",
+          "A bright cloud increases outgoing shortwave by 40 W/m² and decreases outgoing longwave by 25 W/m² while incoming solar remains the same. Compute the change in net.",
+          "Over four equal periods the remaining temperature gap declines from 1.6 to 0.8 to 0.4 to 0.2 K. What response type is consistent and why?"
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "Find the product reference surface and comparison period. Seek sustained regional SST anomalies, wind changes and a compatible shift in tropical convection.",
+          "The evidence supports appreciable extinction in an elevated layer. Establish ground-level concentrations with surface sampling or evidence of mixing down.",
+          "Change in net is −40 − (−25) = −15 W/m².",
+          "The gap halves each period, consistent with exponential approach. The absolute decrease shrinks each time."
+        ]
+      ]
+    ],
+    "question": "Across all three tasks, name one useful second variable and explain what it could separate.",
+    "answer": "A second variable should address the ambiguity. Winds and SST help diagnose ENSO. A vertical aerosol product plus ground sensors separates an elevated plume from exposure. Solar input, outgoing wavebands and other observations help distinguish the energy mechanism.",
+    "sources": [
+      "S07",
+      "S10",
+      "S14",
+      "S19",
+      "S25",
+      "S26"
+    ],
+    "print_page_start": true
+  }
+]

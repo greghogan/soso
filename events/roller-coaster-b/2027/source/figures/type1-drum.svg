@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490" role="img" aria-labelledby="title desc">
+<title id="title">One shaft, two working radii</title>
+<desc id="desc">Separate end-on drawings of two lanes on the same shaft. On the small input groove, a cord pulled vertically up from the left tangent unwinds. Clockwise rotation winds the carrier cord at the left tangent of the larger output groove. Radii end at the cord centers, not the groove surfaces. Bench measurements distinguish input travel, shaft rotation, and ball rise.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#203644"/></marker>
+</defs>
+<rect width="920" height="490" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#17252e">
+ <text x="34" y="47" font-size="32" font-weight="bold">One shaft, two working radii</text>
+ <text x="34" y="76" font-size="19">Two end views along the same axis. Measure each radius to the cord center.</text>
+ <g stroke-width="1.4"><rect x="34" y="98" width="414" height="285" rx="9" fill="#f2f7f9" stroke="#91a5b0"/><rect x="472" y="98" width="414" height="285" rx="9" fill="#faf6f0" stroke="#ad9b87"/></g>
+ <g font-size="24" font-weight="bold"><text x="54" y="133">A. Input cord unwinds</text><text x="492" y="133">B. Carrier cord winds</text></g>
+ <g stroke="#203644" stroke-width="2.5">
+  <circle cx="225" cy="258" r="34" fill="#b7ccd7"/>
+  <circle cx="686" cy="252" r="85" fill="#e9c28d"/>
+ </g>
+ <g stroke="#203644" stroke-width="4" fill="none" stroke-linecap="round">
+  <path d="M188 174 V258 A37 37 0 0 0 225 295"/>
+  <path d="M598 348 V252 A88 88 0 0 1 686 164"/>
+ </g>
+ <g stroke="#203644" stroke-width="2.4" fill="none" marker-end="url(#arrow)">
+  <path d="M169 235 V178"/><path d="M579 341 V282"/>
+  <path d="M223 210 A48 48 0 0 1 270 252"/>
+  <path d="M707 159 A96 96 0 0 1 782 235"/>
+ </g>
+ <g stroke="#203644" stroke-width="1.6" stroke-dasharray="6 4">
+  <path d="M188 258H225"/><path d="M598 252H686"/>
+ </g>
+ <g fill="#17252e">
+  <circle cx="225" cy="258" r="3.5"/><circle cx="188" cy="258" r="3.5"/>
+  <circle cx="686" cy="252" r="3.5"/><circle cx="598" cy="252" r="3.5"/>
+ </g>
+ <g font-size="19" font-weight="bold">
+  <text x="52" y="165">Lever pulls up</text><text x="492" y="368">Carrier rises</text>
+  <text x="280" y="306">10 mm</text><text x="618" y="240">25 mm</text>
+ </g>
+ <path d="M279 299L240 276L208 262" stroke="#203644" stroke-width="1.4" fill="none"/>
+ <text x="54" y="362" font-size="17">Measure cord travel, not lever tip rise.</text>
+ <rect x="34" y="402" width="852" height="65" rx="8" fill="#f4f7f8" stroke="#91a5b0"/>
+ <text x="54" y="429" font-size="19" font-weight="bold">Check three different movements under load</text>
+ <text x="54" y="452" font-size="18">Input cord travel  →  shaft rotation  →  vertical ball-center rise</text>
+</g>
+</svg>

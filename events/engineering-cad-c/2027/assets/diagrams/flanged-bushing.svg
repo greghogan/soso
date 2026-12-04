@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Bushing elevation, diameters and through bore</title>
+<text x="18" y="24" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">TOP · XY</text>
+<text x="18" y="176" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">FRONT · XZ</text>
+<circle cx="242" cy="85" r="52.0" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="242" cy="85" r="36.4" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="242" cy="85" r="20.8" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M242 25L242 143" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M177 85L307 85" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<polygon points="294.0,320.0 294.0,294.0 278.4,294.0 278.4,226.39999999999998 205.60000000000002,226.39999999999998 205.60000000000002,294.0 190.0,294.0 190.0,320.0" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M242 213.39999999999998L242 337" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="231" y="344" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="normal" text-anchor="end">z = 0</text>
+<text x="442" y="195" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="normal" text-anchor="start">Ø20  ·  z 0–5 mm</text>
+<text x="442" y="227" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="normal" text-anchor="start">Ø14  ·  z 5–18 mm</text>
+<path d="M221.2 226.39999999999998L221.2 320" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M262.8 226.39999999999998L262.8 320" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="442" y="296" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="normal" text-anchor="start">Ø8 through</text>
+</svg>

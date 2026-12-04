@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">One fair test tells an evidence story</title>
+  <desc id="desc">A question sketch, a supported paper strip under a small load, and three increasing plotted observations.</desc>
+  <defs>
+    <linearGradient id="space" x2="1" y2="1"><stop stop-color="#131f39"/><stop offset="1" stop-color="#154749"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#88d3c5" opacity=".13"/></pattern>
+  </defs>
+  <rect width="900" height="550" rx="21" fill="url(#space)"/>
+  <rect width="900" height="550" rx="21" fill="url(#grid)"/>
+  <g fill="#183149" stroke="#71adaf" stroke-width="2">
+    <rect x="26" y="122" width="250" height="286" rx="16"/><rect x="325" y="122" width="250" height="286" rx="16"/><rect x="624" y="122" width="250" height="286" rx="16"/>
+  </g>
+  <g fill="none" stroke="#ffc977" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M283 265H313M303 255L313 265L303 275M582 265H612M602 255L612 265L602 275"/>
+  </g>
+  <g font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#e5f5f3" font-weight="bold" font-size="28">
+    <text x="151" y="468">Question</text><text x="450" y="468">Fair test</text><text x="749" y="468">Evidence</text>
+  </g>
+  <g stroke="#8ad2c3" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M89 186H208V341H89Z"/>
+    <path d="M107 225H187M107 258H174M107 291H155"/>
+    <circle cx="204" cy="326" r="28" fill="#183149"/>
+    <path d="M200 315Q212 303 218 315Q222 324 211 329Q204 333 204 337M204 347V348" stroke="#ffc977"/>
+  </g>
+  <g>
+    <path d="M346 331H554" fill="none" stroke="#aad1cc" stroke-width="3"/>
+    <path d="M356 324V279H397V324M503 324V279H544V324" fill="#657c99" stroke="#aad1cc" stroke-width="3"/>
+    <path d="M368 277H392Q450 313 508 277H533" fill="none" stroke="#e1f5ef" stroke-width="7" stroke-linecap="round"/>
+    <path d="M427 243H473L466 289H434Z" fill="#a8cfdb" stroke="#e1f5ef" stroke-width="3"/>
+    <path d="M440 264H460M438 272H462M437 280H463" stroke="#ffc977" stroke-width="4"/>
+    <path d="M450 192V226M441 216L450 226L459 216" fill="none" stroke="#ffc977" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#bedad6" stroke-width="4" stroke-linecap="round"><path d="M672 181V335H834"/><path d="M672 300H688M672 250H688M672 200H688M716 335V323M760 335V323M808 335V323"/></g>
+  <g fill="#ffc977" stroke="#fff0c9" stroke-width="2"><circle cx="716" cy="305" r="8"/><circle cx="760" cy="264" r="8"/><circle cx="808" cy="222" r="8"/></g>
+  <text x="450" y="510" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#bedad6" font-size="20">Keep the same relationship visible all the way through.</text>
+</svg>

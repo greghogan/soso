@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="212" viewBox="0 0 700 212">
+<rect x="0" y="0" width="700" height="210" fill="white" stroke="none" rx="0"/>
+<path d="M243 59H420 M333 59V110 M264 110H405 M264 110V148 M405 110V148" fill="none" stroke="#243754" stroke-width="3" />
+<rect x="209" y="39" width="40" height="40" fill="#fff" stroke="#243754" rx="0"/>
+<circle cx="440" cy="59" r="20" fill="#fff" stroke="#243754" stroke-width="2"/>
+<circle cx="264" cy="167" r="20" fill="#243754" stroke="#243754" stroke-width="2"/>
+<rect x="385" y="147" width="40" height="40" fill="#fff" stroke="#243754" rx="0"/>
+<text x="78" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="start" font-weight="700">Generation I</text>
+<text x="78" y="174" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="start" font-weight="700">Generation II</text>
+<text x="229" y="103" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">I-1</text>
+<text x="440" y="103" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">I-2</text>
+<text x="264" y="206" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">II-1</text>
+<text x="405" y="206" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="middle" font-weight="400">II-2</text>
+</svg>

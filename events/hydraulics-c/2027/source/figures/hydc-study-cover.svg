@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="420" fill="#193039" stroke="none" stroke-width="2" rx="10" />
+<text x="56" y="63" font-size="37" font-weight="700" text-anchor="start" fill="#f6f4ee">Pressure, flow and settling</text>
+<path d="M55 165H200L270 201H382L463 165H530V262H463L382 237H270L200 262H55Z" fill="#447987" stroke="#f0f4ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="128" y1="165" x2="128" y2="139" stroke="#f0f4ee" stroke-width="4" />
+<ellipse cx="128" cy="134" rx="7" ry="7" fill="#a6d8d8" stroke="#f0f4ee" stroke-width="2"/>
+<line x1="330" y1="201" x2="330" y2="139" stroke="#f0f4ee" stroke-width="4" />
+<ellipse cx="330" cy="134" rx="7" ry="7" fill="#a6d8d8" stroke="#f0f4ee" stroke-width="2"/>
+<line x1="463" y1="165" x2="463" y2="139" stroke="#f0f4ee" stroke-width="4" />
+<ellipse cx="463" cy="134" rx="7" ry="7" fill="#a6d8d8" stroke="#f0f4ee" stroke-width="2"/>
+<line x1="72" y1="215" x2="201" y2="215" stroke="#a6d8d8" stroke-width="4" />
+<line x1="475" y1="215" x2="510" y2="215" stroke="#a6d8d8" stroke-width="4" />
+<rect x="600" y="111" width="133" height="228" fill="#305866" stroke="#f0f4ee" stroke-width="4" rx="7" />
+<ellipse cx="666" cy="238" rx="20" ry="20" fill="#f2c292" stroke="#f0f4ee" stroke-width="2"/>
+<line x1="614" y1="166" x2="719" y2="166" stroke="#a6d8d8" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="614" y1="208" x2="719" y2="208" stroke="#a6d8d8" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="614" y1="279" x2="719" y2="279" stroke="#a6d8d8" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="290" y="320" font-size="25" font-weight="700" text-anchor="middle" fill="#f6f4ee">Compare the static taps</text>
+<text x="666" y="379" font-size="24" font-weight="700" text-anchor="middle" fill="#f6f4ee">Time the fall</text>
+</svg>

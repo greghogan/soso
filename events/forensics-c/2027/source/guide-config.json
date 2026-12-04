@@ -1,0 +1,22 @@
+{
+  "name": "Forensics C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    ["study", "forensics-study.json", "Study guide", "Compare chemical and physical traces and write a case analysis that accounts for alternative explanations."]
+  ],
+  "covers": {"study": "source/figures/forensics-cover.svg"},
+  "compact_print_sources": true,
+  "image_led_covers": ["study"],
+  "cover_questions": {"study": "Which trace can distinguish two plausible accounts?"},
+  "cover_purposes": {"study": "Chemical tests, laboratory traces and a full five-section case."},
+  "models": [
+    {"path": "interactives/case.html", "title": "Chromatogram comparison bench",
+      "description": "Measure two bands, check your retention factors and see how a second plate changes the candidate set."}
+  ],
+  "interactive_rules_reference": "2027 Division C rules, C35–C36",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "The offline bench compares modeled chromatography lanes in two different separation systems."
+  }
+}

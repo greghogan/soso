@@ -1,0 +1,792 @@
+[
+  {
+    "id": "mpc-causality",
+    "chapter": "Plan a causal chain",
+    "title": "Trace each action to the gum release",
+    "deck": "Every action must hand off a physical change to the next. If a station can fail while the rest of the device finishes, it does not earn credit as part of the chain.",
+    "panels": [
+      [
+        "Draw the energy and the trigger separately",
+        "A falling washer can pull the pin that frees a counterweight. The washer supplies a signal and modest pin work. The counterweight supplies the energy to lift a cart. Mark which object ends each action and which different object supplies the next. The endpoint of one action may initiate the next. Keep it out of all later actions."
+      ],
+      [
+        "Start with a complete short route",
+        "The proposed mechanical baseline uses a quarter gate, magnet release, incline lift, 3:1 pulley lift, a sequence of three lever classes, a water timer, and the gum release. This earns up to four distinct intermediate action credits. The timer and connectors have their own list entries. In the shop first prove the coin and drop modules using a short connector, then add the middle stations and rewrite the final Action Sequence List (ASL)."
+      ],
+      [
+        "Audit both directions through the list",
+        "From the final release, ask what physically triggers it. Continue backward until you reach the coin gate. From the start, stop each module in turn and confirm that everything downstream waits. Label all actions, including connectors that earn zero points. At the tournament the numbered device labels should match the ASL order and identify where each motion is inspected."
+      ],
+      [
+        "Orient returning builders",
+        "The 2027 Division C event begins with supervisor-supplied coins and finishes with an unaltered five-stick gum pack. The baseline is fully mechanical and uses a water timer. Older Division B machines and historic Division C start and finish procedures can demonstrate handoffs and check-in ergonomics. At 2:15 in the 2022 Cooper Middle School walkthrough, the team’s numbers tie cup and rail motions to the visible apparatus. Apply that labeling habit to the current Division C task list and inspection geometry."
+      ]
+    ],
+    "question": "One lever arm opens the water timer and simultaneously releases the gum gate after a long ramp. The gum can fall while the timer remains empty. Which change lets the timer count?",
+    "answer": "Make the lever open only the timer. Then make water reaching its threshold mechanically release the next link to the gum gate. Test with the reservoir empty. The gum should remain latched. Document this causal sequence in the ASL.",
+    "sources": [
+      "MP-RULES",
+      "MP-CHECK",
+      "MP-SAMPLE",
+      "MP-VIDEO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/chain.svg",
+      "alt": "The baseline sequence distinguishes triggers from the stored energy available to the next module.",
+      "caption": "Each arrow is a required physical handoff. The timer and the final release share the same serial chain.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-frame",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Reserve the gum drop before mounting modules",
+    "deck": "A clear drop and an always-open retrieval face determine the frame layout. Put the other moving parts around that volume.",
+    "panels": [
+      [
+        "Build the base and viewing frame",
+        "Use a 560 × 500 × 12 mm flat plywood base, square 20 mm uprights and a roughly 640 mm maximum external height. Verify this height from the underside of the base. Set the front face at y = 0, left side at x = 0, and use the base top as z = 0. Locate the tray center at x = 310 mm, y = 110 mm. Place the coin intake at approximately x = 80 mm on the same front side. The whole device needs an open or transparent top and at least two such vertical sides. Sight along each action from the judge’s position. A brace can hide a scoring movement even in a compliant frame."
+      ],
+      [
+        "Keep a full vertical corridor clear",
+        "Use a flat rigid unpadded 115 × 115 × 4 mm tray with no sides, supported from underneath. Target a tray top at z = 26 mm. From its edges reserve at least 40 mm of free clearance for the first 500 mm above it. A 200 × 200 mm temporary cardboard gauge centered at the tray verifies the horizontal footprint. Use guide blocks on the outside of the prism. Remove the gauge before setting up the entry. Leave the retrieval opening unobstructed at all times."
+      ],
+      [
+        "Separate three work areas",
+        "Reserve the left bay for coin, magnet and ramp counterweight, the rear for incline and pulley fixtures, and the right bay for lever and timer service. Use removable screwed subplates with reference edges that return to the same place. Before mounting a station, sweep its whole stroke and route both any release cable and counterweight guide clear of the drop corridor. Put sealed, removable spill containment under the wet station, away from the tray."
+      ],
+      [
+        "Measure the legal operating envelope",
+        "Check the device while its limbs, supports and gates are in their most extended run positions. Aim to stay comfortably inside 80.0 cm in all directions. At in-person meets each dimension earns up to 30 points for being under 80 cm, at one point per centimeter in 0.1 cm increments. The planned 56, 50 and 64 cm yield 24 + 30 + 16 = 70 points. Do not encroach on the clear drop for a fractional size bonus."
+      ]
+    ],
+    "question": "You can shrink the depth by 4 cm only by moving a rear brace into the lower drop corridor. What does the change gain at the proposed baseline dimensions?",
+    "answer": "A depth of 50 cm already reaches the 30-point cap. Even at a deeper starting frame, a wall inside the defined drop corridor risks losing the 250-point final action. Keep the volume and remeasure the brace during motion.",
+    "sources": [
+      "MP-RULES",
+      "MP-FAQ",
+      "MP-CORRECTION",
+      "MP-CHECK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/frame.svg",
+      "alt": "Front and plan views give the frame and tray stations and the clear drop prism.",
+      "caption": "Coordinates are starting dimensions in millimeters. Check the actual assembled frame and travel of every moving part.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-finish",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Drop the gum flat and retrieve it from the front",
+    "deck": "The run stops when the gum comes to rest. Finish reliability protects the 250-point award and preserves the timing strategy.",
+    "panels": [
+      [
+        "Set a measured release height",
+        "Hold a commercially purchased unaltered five-stick pack on two opposed narrow support fingers with the lowest part of the gum at least z = 580 mm. With the tray top at z = 26 mm this gives at least 554 mm vertically. The opposing fingers rotate away from the center, linked to a single latch. Mount pivots outside the package sides and attach matched linkage arms above the cleared lower 500 mm. Only the released gum descends toward the tray."
+      ],
+      [
+        "Cut and adjust the release before attaching the timer",
+        "Fit two lightweight rounded fingers on free pivots, leaving only enough contact shelf to hold the wrapper at rest. Link them so both clear at a common actuation point. A small captured falling weight pulls the actuator after a separate pin clears. Use open-top capture wells for the weight located out of the drop corridor. Observe a loaded dry release from the side and measure unequal finger travel. Adjust the link lengths before changing the drop height."
+      ],
+      [
+        "Measure stop and retrieval",
+        "The platform is solid, rigid, flat, unpadded and at most 12 cm × 12 cm × 0.5 cm. The rule correction fixes the thickness unit. The gum must finish supported only by the platform and the platform must have no other item on it. The FAQ allows a supported overhang and rejects bouncing off, a movable tray, an adhesive surface, and baffles or other ways to slow the fall. After the score is observed, a teammate removes the gum through the permanent opening on the coin-slot side."
+      ],
+      [
+        "Use a high-value test",
+        "Drop the real wrapped pack repeatedly through the isolated fixture, with identical floor leveling. Inspect onset of tumble, impact center and final rest. Mark alignment on fixed frame parts outside the free-fall corridor. Compare finger synchrony with offset of the pack over the tray. Once independent tests are stable, run with the actual timer and upstream release. Hands stay out of the drop and weight paths."
+      ]
+    ],
+    "question": "A batch of drops lands near the center, but two packs bounce or slide off toward the same side. The tray meets the dimensions. Name two tests you can make within the rules.",
+    "answer": "Check platform level with a small level and measure whether one release finger opens late or holds one corner. Film from the side to distinguish initial angular velocity from impact slide. The permitted fixes include leveling and tuning the release. The tray remains rigid, unpadded and free of any adhesive or barriers.",
+    "sources": [
+      "MP-RULES",
+      "MP-FAQ",
+      "MP-CORRECTION",
+      "MP-CHECK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/finish.svg",
+      "alt": "Gum sits over two opening fingers, falls freely through the clear volume, and rests on a rigid tray.",
+      "caption": "Mount and measure the drop fixture before connecting the rest of the chain. The tray stays fixed.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-coins",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Sort by diameter and let only the quarter trigger",
+    "deck": "A larger coin bridges an opening that admits both smaller coins. Use a guide plate and a balanced lever to make that difference reliable.",
+    "panels": [
+      [
+        "Build an edgewise chute",
+        "Cut one vertical slot with an approximately 25.5 mm long opening and about 2.6 mm gap for thickness. Adjust against practice coins so only one coin can be inserted at a time. Use smooth side cheeks to keep each coin in plane, without room for coins to cross. At the lower end fit a 22.5 mm wide drop-through window between rigid rail faces. Put a catch cup below the window and a captive stop for the quarter after it tips the lever. Both cups stay reachable."
+      ],
+      [
+        "Use Mint specifications to choose a guide gap",
+        "The dime, nickel and quarter are 17.91, 21.21 and 24.26 mm in diameter. A 22.5 mm opening leaves the nickel 1.29 mm clearance and places the quarter 1.76 mm above the opening threshold. Keep the gap consistent through the window, verify using a gauge, and control coin tilt with the cheeks. Cut with a file or use a printed rail carrier and shim the running faces. A quarter can bridge even if the first small coin was the nickel."
+      ],
+      [
+        "Balance the latch lever",
+        "Position the bridging quarter to load the output lever about 35 mm from its pivot. The Mint quarter mass is 5.67 g, so the static torque is roughly 1.95 mN·m. Balance the lever with a short adjustable counterweight. Use light pivots and detent work substantially below this torque, and check that an empty rail cannot trigger it. The lever can pull a pin that frees the magnet carriage. Keep the moving lever visible so the official clock has a clear first motion."
+      ],
+      [
+        "Rehearse the selected coin order",
+        "The supervisor supplies unaltered nickel, dime and quarter. Either small coin can be first. Test with ordinary insertion. The supervisor uses the same motion for every team, so a latch that needs a hard shove can miss the start. The first coin to start the device earns 25, 50 or 200 points in sequence. If all three fail, the rule gives 20 s for the team to drop another unaltered quarter from entirely above the device for a zero-point start, or a team touch starts with a touch penalty. Keep all coins retrievable for return."
+      ]
+    ],
+    "question": "The nickel occasionally catches in trials with the quarter trigger otherwise working. Is a 24.5 mm drop-through gap a good correction?",
+    "answer": "At 24.5 mm the quarter can also pass through, so the geometry loses the discriminator. Look for taper, tilted coins or a protrusion at the smaller 22.5 mm throat. Compare both sequence orders with mixed circulated coins and retest the whole latch.",
+    "sources": [
+      "MP-RULES",
+      "MP-MINT",
+      "MP-CHECK",
+      "MP-FAQ"
+    ],
+    "figure": {
+      "file": "assets/diagrams/coins.svg",
+      "alt": "Side-on coin guide has a drop-through window for small coins, a pivot lever for the quarter and separate retained catches.",
+      "caption": "A fixed window sorts by diameter. Plate spacing keeps the disks edgewise.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-magnet",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Remove magnetic support and catch the falling object",
+    "deck": "A sliding magnet holds a steel washer through a fixed thin partition. Moving the magnet away lets the washer drop onto a different trigger.",
+    "panels": [
+      [
+        "Build the two-sided mount",
+        "Use a captive small ferrite block on a short wooden shuttle. Keep the magnet in a stop-limited channel on the rear of a vertical 1–2 mm plastic partition. An approximately 20 g ferromagnetic washer rests against the opposite face and has room to fall at least 40 mm into a local catch. Use a thin clear guard over the washer track with enough clearance for it to fall freely. The magnet travels away from the holding position and clears the wall surface."
+      ],
+      [
+        "Use a low-work trigger and stored drop",
+        "The quarter lever pulls a low-friction pin clear of a small captive weight. The weight draws the shuttle away from the surface. Guide the shuttle to move clear with no part left dragging the washer. Use the falling washer to tap the reset pin for the incline counterweight before the washer lands in its enclosed catch. Use a nonmagnetic carriage and a free washer with no tether."
+      ],
+      [
+        "Measure a release gap",
+        "Try several initial wall gaps with fixed washer mass. A washer may be held by friction caused by the magnetic normal force. Mark where it reliably holds through minor setup movement and where it drops as the magnet withdraws. Measure distance and pin stroke at both. If easy to arm but slow to drop, increase the shuttle travel before increasing magnet strength."
+      ]
+    ],
+    "question": "A washer drops when its mount is tapped, even with the magnet still parked against the wall. Does replacing the pull weight with a heavier one address the fault?",
+    "answer": "Check retention before the intended withdrawal. Reduce the starting gap, clean the dry contact or select a securely enclosed magnet and washer with repeatable margins. Change the pull weight only if the retained washer holds and the shuttle fails to clear its travel.",
+    "sources": [
+      "MP-RULES",
+      "MP-MACHINES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/magnet.svg",
+      "alt": "A shuttle carries a magnet away from the partition, allowing a retained steel washer to fall into the next latch.",
+      "caption": "Put a stop at the end of the shuttle and a catch under the washer. The washer alone triggers the next action.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-incline",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Lift the removable cart up a measured incline",
+    "deck": "A long ramp reduces the required pull. Measure ramp length along its surface for ideal mechanical advantage and height vertically for the scoring threshold.",
+    "panels": [
+      [
+        "Make a 270 mm run and 110 mm rise",
+        "Cut a 75 mm wide rigid ramp about 292 mm long. Set the start, for example, at x = 70 mm, y = 330 mm, z = 75 mm and the stop near x = 340 mm at z = 185 mm. Keep the 110 mm rise measured between the same point on the loaded cart at both stops. Put a low guide on each side and a catcher at the upper limit. The rail length divided by vertical rise gives IMA about 2.65. The manual requires strictly greater than 2."
+      ],
+      [
+        "Make the mass inspectable",
+        "Use a detachable 450 g complete trolley and ballast assembly with no hidden loose weight. It must exceed 400 g. A pinned connector lets the supervisor check mass without rebuilding the tether. Run a low-stretch line along the ramp to a fixed direction-changing pulley and a captured 280 g descending weight. Provide more than 292 mm clear fall, nominally 320 mm, with a catch. Keep cord clear of the moving cart."
+      ],
+      [
+        "Allow enough real pull",
+        "The ideal pull for 0.450 kg is about 1.67 N, while a stationary 0.280 kg driver weighs about 2.75 N. That difference is the maximum available force margin for rolling loss, pulley friction and acceleration in the simple steady model. Try a light rehearsal before raising the motorless driver weight. Set the next latch near the stop so the cart has already risen at least 100 mm when it trips."
+      ]
+    ],
+    "question": "The trolley starts at 75 mm and hits the next latch with its measured datum at 169 mm. Its mass and IMA are legal. Which part should you move?",
+    "answer": "It has gained only 94 mm. Move the trigger beyond z = 175 mm for that datum and leave a measurement margin, such as z = 182 mm. Check that the upper catcher still stops the trolley and that travel is measured vertically.",
+    "sources": [
+      "MP-RULES",
+      "MP-CHECK",
+      "MP-MACHINES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/incline.svg",
+      "alt": "A dimensioned ramp lifts a detachable cart and uses a captive hanging driver to do the work.",
+      "caption": "The scoring rise is the vertical change of the same point on the removable loaded trolley.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-pulley",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Reeve a true three-to-one lift",
+    "deck": "Count the tension branches that pull upward on the moving block. The number of visible pulleys alone gives no force ratio.",
+    "panels": [
+      [
+        "Start the rope at the moving block",
+        "Anchor the end to the removable moving carriage. Take the rope up over the first fixed upper pulley, down around a sheave on the moving block, up over the second fixed upper pulley, then down to the guided input weight. The tie and the two branches around the moving sheave give three upward pulls. Fixed upper pulleys give direction changes. Use clear rope guards so every part remains verifiable."
+      ],
+      [
+        "Lay out both strokes before drilling",
+        "A 125 mm load rise takes about 375 mm input travel. Mount the lower and upper carriage stops near z = 80 and 205 mm. Set the first lever input near z = 190 mm, leaving 15 mm of stroke after entry. Put both fixed pulleys high enough to remain clear at the upper stop. Use a removable roughly 450 g load and a lightweight block. Measure moving mass to estimate force. For a 500 g total moving assembly the ideal input is 1.64 N. A 260 g descending driver supplies about 2.55 N at rest. Reserve about 400 mm of guided free stroke and a bottom catch."
+      ],
+      [
+        "Tune the input and handoff",
+        "One upper fixed pulley can redirect the free end through the rear-right bay so it does not strike the incline or water basin. Pass the rope through flanged pulleys with minimal angular offset. A flag on the rising carriage reads against its own ruler and actuates the first lever only after the marked vertical rise. Run a few trials at lower force and compare real input distance, moving rise and repeatability."
+      ],
+      [
+        "Identify a legal alternative reeving",
+        "Two moving sheaves with four supporting rope branches can produce IMA 4. For the same load and lift the ideal pull drops to about 1.23 N with the 500 g assembly, and input stroke grows to 500 mm. Draw cable length and running friction before choosing it. The present rack has clearance for the three-branch input and its catch."
+      ]
+    ],
+    "question": "A rope is fixed to the upper frame, then runs under a moving pulley and over a fixed pulley. Its input weight falls 330 mm. What IMA does it have and can it score this action?",
+    "answer": "Only two branches support the moving assembly. The ideal displacement ratio is 2, so the motion may raise the load far enough but fails the requirement of IMA at least 3. Put the dead end on the moving carriage and use the second fixed redirect as drawn.",
+    "sources": [
+      "MP-RULES",
+      "MP-CHECK",
+      "MP-MACHINES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/pulley.svg",
+      "alt": "Three tension branches pull on the moving block, including the rope end tied directly to it.",
+      "caption": "The planned 125 mm rise needs about 375 mm at the free end. Measure both under load.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-levers",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Transfer motion through three consecutive lever classes",
+    "deck": "The ordering of effort, fulcrum and load defines the class. The arm lengths determine the force and displacement trade.",
+    "panels": [
+      [
+        "Make one linked action with three distinct pivots",
+        "Use three separate 130–160 mm wooden strips or aluminum bars, shoulder screws or bushed pivots, and individual travel stops. From the rising pulley carriage, push a first-class lever at a 65 mm effort arm with the load opposite at 35 mm. Transfer straight to a second-class lever with a 70 mm effort arm and 30 mm load arm on the same side. Its output then contacts the 25 mm effort arm of a third-class lever with a 65 mm load arm. The third lever pulls the timer plug pin."
+      ],
+      [
+        "Lay out pads against the required strokes",
+        "For small angles approximate output travel as input times load arm divided by effort arm. A 14 mm first input gives about 7.5 mm, then about 3.2 mm, then about 8.4 mm. Start with a timer release that needs around 5 mm of pin motion, and allow clearance through small contact gaps. Use rounded pads. Arrange the pivots so each contact stays nearly perpendicular during its short working motion."
+      ],
+      [
+        "Check the force that goes with the travel",
+        "The first two stages multiply force at the cost of travel. The third multiplies travel at the cost of force. The ideal overall output force factor is roughly (65 ÷ 35) × (70 ÷ 30) × (25 ÷ 65) = 1.67, before friction and direction changes. Measure required plug-pin force and all stages under load. Keep these three levers consecutive with no independent action between them."
+      ]
+    ],
+    "question": "With the same first two levers, moving the third effort point from 25 mm to 15 mm increases its finger travel. What does it do to the force and what should you verify?",
+    "answer": "Third-stage ideal force factor falls from 25/65 to 15/65, or 60% of its previous value. Test whether the output still pulls the real loaded pin over the full stroke. Prefer reducing binding before accepting a force-limited mechanism.",
+    "sources": [
+      "MP-RULES",
+      "MP-FAQ",
+      "MP-MACHINES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/levers.svg",
+      "alt": "Three connected levers mark effort, fulcrum and load with the example lever-arm lengths.",
+      "caption": "Follow the effort into each lever. Change leverage only after checking the next pad stroke and force.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-timer",
+    "chapter": "Build and calibrate the mechanical baseline",
+    "title": "Calibrate an adjustable water timer by delivered volume",
+    "deck": "A timer gives one point for each full eligible second before the target. The water itself must cause the next action.",
+    "panels": [
+      [
+        "Build a contained two-reservoir module",
+        "Use a clear reservoir about 1 L with its outlet well inside a catch basin. A shallow constant-head option uses a sealed reservoir containing plain water, with an air tube open above the cap and its inside tip about 100 mm vertical above the outlet. The third lever opens a pin-held outlet clamp. A separate receiving cup sits on a balanced beam. At its threshold the beam tips into a wider secondary catch and trips the downstream release pin. No batteries or springs power timing."
+      ],
+      [
+        "Measure rate rather than drilling to an assumed value",
+        "Use a nominal 2 mm exchangeable flow insert and check that the reservoir air tube admits bubbles while the water remains above its tip. At constant head, volume is approximately flow rate multiplied by time. An ideal short orifice gives speed near the square root of twice gravity times head. Real tubing, bubbles and the orifice reduce or vary flow. Collect the discharge over three 20 s intervals and measure milliliters. Recheck when refilling and after a transport reset."
+      ],
+      [
+        "Set a threshold for the announced target",
+        "For example, a modeled 3.0 mL/s delivering 144 mL gives 48 s. For a 60 s regional target, if the timer starts 6 s after first motion and the final chain takes 5 s, aim initially near 48 s for a finish around 59 s. At a 96 s National target the same phase budgets suggest 84 s, or 252 mL at that rate. Provide adjustable marks or sliding counterweight positions for threshold mass, and demonstrate the adjustment at State and Nationals."
+      ],
+      [
+        "Keep bonus timing and score timing separate",
+        "The designated water timer must take more than 10 s, be outside the twelve scorable actions, and initiate the next action. Count only full timer seconds before the Target Operation Time. There may be extra water time after the target, but those seconds do not earn timer points. Collect the entire water volume safely inside the frame even if the run stalls."
+      ]
+    ],
+    "question": "The water timer starts at 12.8 s, runs 52.5 s and initiates the next action. The Target Time was 60 s. How many timer points are available?",
+    "answer": "From 12.8 to 60 s there are 47.2 seconds. Count 47 full seconds. The later 5.3 seconds contribute zero even though the timer and handoff qualify.",
+    "sources": [
+      "MP-RULES",
+      "MP-CHECK",
+      "MP-FLOW"
+    ],
+    "figure": {
+      "file": "assets/diagrams/timer.svg",
+      "alt": "A vented constant-head reservoir feeds a counterbalanced receiver that unlatches the next station.",
+      "caption": "Calibrate the flow and tipping threshold separately. Secondary containment stays inside the device.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    },
+    "worksheet": {
+      "id": "mpc-timer-log",
+      "title": "Water timer calibration",
+      "purpose": "Use one sheet for a reservoir, insert and level setting.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Setup",
+          "fields": [
+            {
+              "label": "Air-tip head, water fill, outlet and receiver lever setting",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Measured pairs",
+          "columns": [
+            "Trial",
+            "Flow (mL)",
+            "Interval (s)",
+            "Threshold (mL)",
+            "Elapsed (s)",
+            "Handoff"
+          ],
+          "widths": [
+            0.1,
+            0.17,
+            0.17,
+            0.2,
+            0.17,
+            0.19
+          ],
+          "rows": 6,
+          "row_height_pt": 34
+        },
+        {
+          "kind": "fields",
+          "title": "Competition settings",
+          "fields": [
+            {
+              "label": "Regional, State and National target brackets and demonstrated adjustment",
+              "lines": 3
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 6
+    }
+  },
+  {
+    "id": "mpc-inflation",
+    "chapter": "Compare optional actions",
+    "title": "Use visible gas generation to move one trigger",
+    "deck": "Gas can expand a flexible balloon or tip a separate lever. Design the measurement and the liquid catch before choosing the mechanism.",
+    "panels": [
+      [
+        "Compare the two assigned gas actions",
+        "For i, use vinegar and baking soda to expand a balloon and measure its growth by at least 20 cm along the working direction. The target object starts at least 20 cm above the balloon and must move to initiate the next station. A flexible light nonporous inflatable bag can qualify as a balloon under the FAQ. The chemical foam and solid reactants stay in a separate vessel and catch. Use a flexible reservoir with room to expand. Never block gas into a rigid sealed container."
+      ],
+      [
+        "Set an independent tablet station",
+        "For iii, release two visibly intact unaltered Alka-Seltzer tablets into water. An open vessel can generate gas that inflates a loosely fitted flexible receiver, or the reaction can make a light baffle rise and trip a pin. Show that the motion begins because the reaction occurs. The block holding two tablets must release both. No drilling or other tablet modification. Use secondary containment and place the pivot clear of splash."
+      ],
+      [
+        "Test the motion and the cause",
+        "Measure balloon upper surface relative to a fixed scale before and after inflation. Determine the lightest load that trips the required next latch. Run the station with only one reactant, then with both. Starting liquid movement alone should leave the output closed. Vary only one factor at a time, such as rollout geometry or concentration of the same vinegar, and record failed and successful trigger times."
+      ]
+    ],
+    "question": "A balloon begins 20.5 cm below a target and its top grows 19.8 cm, but the target vibrates off before it is struck. Which two observations matter for rule i?",
+    "answer": "The balloon moved less than 20 cm and never struck the object. Increase measurable travel, retain the object until contact, and verify the serial handoff.",
+    "sources": [
+      "MP-RULES",
+      "MP-FAQ",
+      "MP-CHECK",
+      "MP-ACS"
+    ]
+  },
+  {
+    "id": "mpc-endothermic",
+    "chapter": "Compare optional actions",
+    "title": "Prove that cooling trips the next action",
+    "deck": "A temperature decrease must drive the handoff in ii. Measure the thermal trip and rule out weight, liquid movement and incidental contact.",
+    "panels": [
+      [
+        "Choose a cooling process and sensor",
+        "An endothermic process absorbs heat from its surroundings. The American Chemical Society demonstrates cooling when potassium chloride salt substitute dissolves in water. A separate temperature-controlled candidate couples a fixed metal cup to an adjustable mechanical bimetal strip. One end stays fixed. The free end deflects as cooling changes the mismatch in expansion. Mount the strip and low-force latch out of the wet chamber."
+      ],
+      [
+        "Measure threshold, lag and variability",
+        "Calibrate the strip with two water temperatures and an independent thermometer. Measure free-end displacement versus temperature and latch friction. Set an ambient clearance comfortably above setup variation. Measure the delay between the start of dissolution, temperature drop at the strip and switching. Keep the module in a removable catch. Use eye protection, and check actual materials and setup with the supervisor."
+      ],
+      [
+        "Separate cooling from other changes",
+        "At equal starting temperature run equal volumes of plain water and the dissolving mixture in the same geometry. Then warm or chill the same plain-water cup externally during a shop trial. If the dry latch trips at the same temperature in both cooling trials, you have evidence it responds to temperature. Verify that mass transferred into the cup cannot directly press or shake the latch. Use a different mechanism for the other chemical credits."
+      ]
+    ],
+    "question": "Both the identical-volume water control and the dissolving salt trip the latch immediately, before the strip cools. What observation would make the design credible?",
+    "answer": "Isolate the latch from cup load and vibration. The ambient control should stay latched. The bimetal strip should trip reproducibly after measured cooling.",
+    "sources": [
+      "MP-RULES",
+      "MP-CHECK",
+      "MP-DISSOLVE"
+    ]
+  },
+  {
+    "id": "mpc-flight",
+    "chapter": "Compare optional actions",
+    "title": "Launch and recapture across the marked top span",
+    "deck": "A first-class lever moves a commercial unmodified ping pong ball completely above the frame. Inspect the free path before integrating the lever.",
+    "panels": [
+      [
+        "Put equal-height reference marks on the frame",
+        "Locate launcher and receiver with at least 200 mm visible horizontal separation at the top. Start with about 250 mm of marked distance in a rear bay, outside the gum path. The FAQ identifies the guide as ruler or marks to establish travel. The ball must fly free above the device, re-enter and stay captured. A tube crossing the open trajectory would interfere with the flight."
+      ],
+      [
+        "Build a restrained low-energy practice fixture",
+        "Use a first-class lever with a pivot between the moving effort and the ball cup. Fit a rounded shallow cup and a controlled stroke stop, then tune geometry to send the ball toward a broad internally mounted catch. Begin isolated low-energy launches on a clear bench with everyone out of the trajectory. Practice with the catcher wings inside the measured cube. A separate catch flap can initiate the next action after re-entry."
+      ],
+      [
+        "Calculate a starting trajectory and measure departures",
+        "For equal launch and landing elevations and no drag, a 45° launch over 0.25 m requires about 1.57 m/s. Peak height in that model is about 6.3 cm above release. Start high enough relative to the top for the full ball to exit. Drag, launch angle, ball roll, release height and catcher position change the result. Use a marked side view and an approach where a miss remains in a controlled area. A tournament hand reset of a lost ball costs a touch. The related credits remain lost as specified in the national FAQ."
+      ]
+    ],
+    "question": "The ball passes the 200 mm mark above the frame, falls into the internal catch and bounces out. What would you change while preserving the required flight?",
+    "answer": "Absorb energy in a deeper internal catcher after re-entry. Keep the flight clear. A successful ball stays inside and triggers the next link. A hand reset loses the credits identified in the FAQ.",
+    "sources": [
+      "MP-RULES",
+      "MP-FAQ",
+      "MP-FLIGHT"
+    ],
+    "figure": {
+      "file": "assets/diagrams/flight.svg",
+      "alt": "The ball leaves the open top, crosses the marked horizontal span and returns into an internal catcher.",
+      "caption": "The top scale lets the supervisor verify free horizontal travel. The catcher begins after re-entry.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-electrical",
+    "chapter": "Compare optional actions",
+    "title": "Place electrical actions early and record when they act",
+    "deck": "Both optional electrical actions can be built with discrete parts. Demonstrate when each electrical action starts and finishes.",
+    "panels": [
+      [
+        "Separate the infrared geometry from the switching circuit",
+        "For v, mount an infrared LED at one end of a direct and verifiable 220–250 mm beam path and use a photodiode-based receiver at the other. A previous stage can move a shutter to let the beam cause the next trigger. Shield the photodiode from room light with a short black baffle. Measure the receiver signal with the beam open, closed and misaligned. A discrete transistor switch can operate a small relay or solenoid compatible with the pack. Check all modules for hidden integrated circuits."
+      ],
+      [
+        "Mechanically break a line with motor work",
+        "For xi, a small direct-current gearmotor turns a smooth drum under a transparent guard. Size a short, weak break thread and a retained weight so the motor actually breaks the thread and the separate falling object triggers the next action. Demonstrate the break and retain the thread and weight. Use a hard stop or end switch to open the motor circuit after the break. This test uses tension and avoids a heater or open flame. Isolate pinch points and use a current-limited bench supply for practice only."
+      ],
+      [
+        "Place both stations before the timer",
+        "Event circuits use commercial labeled batteries and no more than 9 V between any two points. Integrated circuits, electronic timers and spring-powered timers are prohibited. No scorable action can use electricity after 30 s. The FAQ allows energized standby, however a circuit still performing an action after 30 s incurs the penalty. Design and test an early physical cutoff after the final electrical handoff. Use containment and keep the wet station separate."
+      ]
+    ],
+    "question": "The IR relay was energized at 24 s, holds a latch closed and electrically releases the downstream action at 32 s. Can the team count the action just because the relay energized early?",
+    "answer": "The release uses electricity after the cutoff. Move it earlier, then use a mechanical latch. Electrical use after 30 s loses the claim and incurs a 250-point deduction.",
+    "sources": [
+      "MP-RULES",
+      "MP-FAQ",
+      "MP-CHECK"
+    ]
+  },
+  {
+    "id": "mpc-screws",
+    "chapter": "Compare optional actions",
+    "title": "Distinguish a rotating screw from an Archimedes lift",
+    "deck": "Both stations show rotation, but they earn credit by different motion. Lay out a distance scale and independent moving objects.",
+    "panels": [
+      [
+        "Design the gravity-driven lead screw",
+        "For ix, hang a captive drop weight from a spool on the screw shaft so gravity rotates it. A nut restrained against rotation drives a separate output carriage. A single-start screw with 4 mm lead moves the carriage 4 mm per turn. Plan six turns for 24 mm output and place the trip beyond 20 mm. Put a high-contrast stripe on the screw. A 10 mm spool radius needs about 377 mm of cord per six rotations. Test guide friction and keep the output clear of the drop path."
+      ],
+      [
+        "Make the marble lift visible end to end",
+        "For x, use a low-speed helical rotor inside a clear tube. As a shop starting layout, use a 45 mm inner diameter tube, a 12 mm shaft, a roughly 43 mm flight diameter and about 21 mm pitch. Verify clearance with one 13 mm marble throughout the full turn and at both openings. Provide an inlet and a discharge about 280 mm apart along the tube at 55°. The nominal height gain is about 229 mm. The released marble alone hands off to the next action after the measured rise."
+      ],
+      [
+        "Compare handbuilt and printed rotors",
+        "Use smooth hand-shaped flight segments fixed around a shaft, or print short sleeves with aligned seams. Print a short test segment and turn it through the clear tube before making the full rotor. Mark actual diameter, clearance and pitch. Hand drive the bench fixture only for fitting. Use a repeatable captive gravity drive for the event design or, if using a legal motor, finish every electric action by 30 s. Use unique components for the two scoring actions."
+      ]
+    ],
+    "question": "A screw turns nine times with 2 mm lead and then trips the next latch. A separate Archimedes rotor lifts its marble 22 cm, but an opaque section hides the middle. Which changes are needed?",
+    "answer": "Nine turns at 2 mm give 18 mm. Increase lead or turns. Replace the opaque lift section so the supervisor can follow the marble and verify its vertical rise.",
+    "sources": [
+      "MP-RULES",
+      "MP-CHECK",
+      "MP-MACHINES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/screws.svg",
+      "alt": "One diagram shows a gravity spool turning a lead screw and a separate diagram shows a marble rising inside a clear helical lift.",
+      "caption": "Measure translation in the screw station and vertical marble rise in the Archimedes station.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "mpc-selection",
+    "chapter": "Compare optional actions",
+    "title": "Add a module only if the chain can keep its finish",
+    "deck": "Compare the 50-point credit with measured handoff reliability and the 250-point finish at risk.",
+    "panels": [
+      [
+        "Choose the smallest useful comparison",
+        "Run the same predecessor and successor with a direct connector and with the new module. Reset each station as you would at an event, then time it and tally full downstream completion. Use both setup partners, and move the assembly between trial sessions to expose transport effects. A tested connector gives the team a legitimate way to shorten the entered ASL before impound."
+      ],
+      [
+        "Treat success estimates as provisional",
+        "Suppose the original path finishing is worth 450 points at the decision point because it enables the final and four actions. A module earns 50 with a perfect pass and a failed module blocks the whole remainder. At unchanged timing, the new expected branch exceeds 450 only above 450 ÷ 500 = 90% success. This optimistic calculation gives zero when jammed and ignores effects on precautions, resets and timer. A marginal module needs broader trial evidence."
+      ],
+      [
+        "Keep a full score record",
+        "Use a controlled module trial for stroke, trigger reliability, reset time and spill or loss. Use an integration trial for actual elapsed time and credit. A station may be physically reliable yet cut timer points if it shifts the timer later. Compare the completed score and common failure paths before selecting the tournament build."
+      ]
+    ],
+    "question": "A new module succeeds nine times in ten isolated bench tests. It saves no time and a jam stops the route described above. Is the expected score evidence enough to add it?",
+    "answer": "At 90% the model ties. Compare full chains under the same resets and transport. Ten isolated trials leave substantial uncertainty about timing and the finish.",
+    "sources": [
+      "MP-RULES",
+      "MP-SCORES"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Option",
+        "What becomes harder",
+        "Comparison"
+      ],
+      "rows": [
+        [
+          "Magnet and captive washer",
+          "Holding and release gap",
+          "Repeat under transport-like repositioning"
+        ],
+        [
+          "Water timer",
+          "Flow, threshold and wet reset",
+          "Run elapsed time and handoff across fill levels"
+        ],
+        [
+          "Top flight",
+          "Capture after free travel",
+          "Count re-entry and retained-ball passes"
+        ],
+        [
+          "Two early electrical stations",
+          "Safety check, cutoff and signal margin",
+          "Time the last energized motion under fresh and used cells"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mpc-asl",
+    "chapter": "Document and rehearse the official run",
+    "title": "Write an Action Sequence List a supervisor can follow",
+    "deck": "The list records the actual order, physical object and claim. The labels on the device make the list verifiable.",
+    "panels": [
+      [
+        "Match the official template",
+        "Number actions in physical order. Name the object and motion. Enter the §4.b Roman numeral for each optional claim and record its points in the last column. Identify Start, water timer and Final. Apply rulebook thresholds."
+      ],
+      [
+        "Start a baseline list with editable device labels",
+        "A practice version starts 1. Quarter bridges the sorting throat and moves the start lever. 2. The released shuttle pulls the magnet away and the steel washer falls (xii). 3. The retained ramp driver raises its removable trolley (vi). 4. The rising block lifts its own removable load using the three-support reeving (vii). 5. The block starts lever classes 1, 2 and 3 in sequence (viii)."
+      ],
+      [
+        "Name the actual handoffs in the finishing section",
+        "Next the last lever starts the water timer. When the receiving cup tips, the separate release driver rotates the paired support fingers. The gum pack then falls onto the tray and is retrieved through the always-open front. Add separately numbered connector motions wherever the installed mechanism needs them. Check the fourth ASL award by walking the printed list while the labeled device runs."
+      ],
+      [
+        "Write after the arrangement is frozen",
+        "Four fields each earn 25 points. Check timing, format, full descriptions, and matching labels and numerals. Submit at Regional check-in or State/National impound. Walk the final list against the installed labels."
+      ]
+    ],
+    "question": "The device starts action 5 from the list even though action 4 never moved. Later the team gets 4 to operate. Can 4 recover its score?",
+    "answer": "A skipped action loses credit even if it later occurs. Find why the downstream latch released early and restore the dependency.",
+    "sources": [
+      "MP-RULES",
+      "MP-SAMPLE",
+      "MP-TEMPLATE",
+      "MP-CHECK",
+      "MP-SCORES"
+    ],
+    "worksheet": {
+      "id": "mpc-asl-log",
+      "title": "Draft the numbered action list",
+      "purpose": "Use this planning sheet to trace every handoff. Transfer the final numbering and claims to the tournament ASL.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Run version",
+          "fields": [
+            {
+              "label": "Team, installed module version and configuration date",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Action sequence",
+          "columns": [
+            "Device no.",
+            "Object and motion",
+            "Output to next action",
+            "Rule / claim"
+          ],
+          "widths": [
+            0.13,
+            0.33,
+            0.35,
+            0.19
+          ],
+          "rows": 9,
+          "row_height_pt": 31
+        },
+        {
+          "kind": "fields",
+          "title": "Checks",
+          "fields": [
+            {
+              "label": "Skipped station, extra connector, or label to correct",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 6
+    }
+  },
+  {
+    "id": "mpc-scoring",
+    "chapter": "Document and rehearse the official run",
+    "title": "Calculate the score and preserve the finish",
+    "deck": "End time, full eligible timer seconds, setup and clearances contribute differently. Tier takes precedence over points.",
+    "panels": [
+      [
+        "Count the awards before deductions",
+        "A Regional run sets up in 24 minutes, has all four ASL awards, starts with the quarter, completes four unique intermediate actions, qualifies for Final and comes to rest at 59.8 s. A 47.9 s eligible timer adds 47, no touches add 75 and the 56 × 50 × 64 cm build earns 70 in person. The total is 50 + 100 + 200 + 200 + 250 + 118 + 47 + 75 + 70 = 1,110. The time award uses full seconds."
+      ],
+      [
+        "Handle the target and maximum correctly",
+        "Regionals and Invitationals use 60 s. States use 61–90 s. Nationals use 91–120 s. Up to target, each full operation second gives two points. Each full second over target through the 2× cap costs two. At 2× the target, the operation-time award is zero. A touch leading directly to release of the gum zeros the final and operation-time awards. The checklist separately records the timer that already qualified."
+      ],
+      [
+        "Keep setup, adjustments and tiers separate",
+        "At Regionals, setup through 30 minutes earns 50. At State/National, through 15 minutes earns 75 and over 15 through 30 earns 50. Up to three distinct adjustments are allowed, with 25 points per adjustment and loss of the action directly completed. If the device stops again after the third adjustment, record operation time as zero and stop scoring. For no adjustments add 75. Team touch at start takes an adjustment and gives zero start points."
+      ],
+      [
+        "Use the supervisor’s outcome",
+        "Return all coins. Check the 25-point dimension and visibility penalties, the first solid or liquid escape penalty of 50, and use-of-electricity penalty of 250. A dimension above 82 cm causes Tier 2. Late impound where required, missing Category C eye protection and inability to explain the build are Tier 3. The organizer also applies unsafe and remote-control participation outcomes and unpenalized violations. Within a tier prefer higher score, fewer penalty points, then the smaller sum of the three dimensions."
+      ]
+    ],
+    "question": "In the worked Regional case the chain is unchanged except it finishes at 63.4 s, needs one repair, and retains its four credited actions, 47 timer seconds and valid Final. What is the result?",
+    "answer": "Gain two operation points, then lose six for overtime, 25 for the repair and 75 for the missing no-adjustment award. The total is 1,006 if the repair directly completed no action.",
+    "sources": [
+      "MP-RULES",
+      "MP-CHECK",
+      "MP-SCORES"
+    ]
+  },
+  {
+    "id": "mpc-rehearsal",
+    "chapter": "Document and rehearse the official run",
+    "title": "Rehearse inspection, setup, recovery and retrieval",
+    "deck": "Both students should be able to trace the latches and demonstrate settings. Run a complete reset and inspection before changing parts.",
+    "panels": [
+      [
+        "Pack for the correct level",
+        "At State and Nationals impound the device, ASL, tools and spares. Wear Category C eyewear at every level. Prepare removable masses and fixed inspection marks. The supervisor supplies the coins. Use the logistics sheet to plan separate safety, measurement and observation roles."
+      ],
+      [
+        "Practice setup against the announced values",
+        "Rehearse both coin orders. Record the announced target time at setup start. One partner levels and resets while the other checks labels and calibrates the timer. Time the entire setup. Either partner should demonstrate the State/National water threshold adjustment."
+      ],
+      [
+        "Record the three adjustment boundaries",
+        "Observe the run from the supervisor side. Record what each adjustment directly completes. It ends when the device runs on its own. Rehearse a stall after the third adjustment. Keep hands away from the gum release. When directed, retrieve the gum and return the coins."
+      ],
+      [
+        "Build a reasoned check-out",
+        "Review official awards, measurements and touch calls with the supervisor. An appeal leaves the device and ASL in the event area. Use the run log to target the most frequent failure."
+      ]
+    ],
+    "question": "The device runs again after a third adjustment, but stalls before it releases the gum. The team offers to tilt the base and drop the gum. How would you record this?",
+    "answer": "Stop scoring and enter zero operation seconds. Record eligible earlier actions and timer credit. A fourth adjustment is unavailable, and touching the release forfeits Final and time.",
+    "sources": [
+      "MP-RULES",
+      "MP-FAQ",
+      "MP-CHECK",
+      "MP-LOGISTICS"
+    ],
+    "worksheet": {
+      "id": "mpc-run-log",
+      "title": "Tournament rehearsal and recovery",
+      "purpose": "Use the official coin order and time. Mark exactly which motion a hand completed.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Announced conditions",
+          "fields": [
+            {
+              "label": "Level, target time, coin order, device version and trial setup minutes",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Run sequence",
+          "columns": [
+            "Action",
+            "Start (s)",
+            "End (s)",
+            "Result",
+            "Handoff / repair"
+          ],
+          "widths": [
+            0.18,
+            0.14,
+            0.14,
+            0.17,
+            0.37
+          ],
+          "rows": 7,
+          "row_height_pt": 31
+        },
+        {
+          "kind": "fields",
+          "title": "Score and reset",
+          "fields": [
+            {
+              "label": "Credited actions, timer seconds, final, touches and first change to test",
+              "lines": 3
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 6
+    }
+  }
+]

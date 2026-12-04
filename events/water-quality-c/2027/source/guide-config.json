@@ -1,0 +1,143 @@
+{
+  "name": "Water Quality C",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "water-quality-study.json",
+      "Study guide",
+      "Explain marine ecosystems, identify reef organisms, and interpret water evidence."
+    ],
+    [
+      "build",
+      "water-quality-build.json",
+      "Build guide",
+      "Build a floating instrument, calibrate it, and evaluate uncertainty."
+    ]
+  ],
+  "covers": {
+    "study": "../../water-quality-b/2027/assets/illustrations/watershed-to-reef-cover.jxl",
+    "build": "../../water-quality-b/2027/assets/diagrams/hydrometer.svg"
+  },
+  "cover_questions": {
+    "study": "What does the evidence reveal?",
+    "build": "How reliable is your measurement?"
+  },
+  "introduction": "Connect estuary processes, reef organisms, monitoring records and a calibrated instrument.",
+  "atlas": "organisms.json",
+  "models": [
+    {
+      "path": "interactives/practice.html",
+      "title": "Reef identification practice",
+      "description": "Use diagnostic evidence before revealing each organism name."
+    },
+    {
+      "path": "interactives/calibration.html",
+      "title": "Calibration and uncertainty",
+      "description": "Interpolate a measured reading and test the result against a calibration curve."
+    },
+    {
+      "path": "interactives/monitoring.html",
+      "title": "Read a monitoring dataset",
+      "description": "Distinguish a supported inference from an untested explanation."
+    },
+    {
+      "path": "interactives/profiles.html",
+      "title": "Compare two observed Chesapeake Bay profiles",
+      "description": "Use paired depth measurements to estimate how far low oxygen moved between two visits."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "Practice reef identification, calibrate a scale and compare observed depth profiles offline.",
+    "build": "The companion offline build guide includes an interactive calibration exercise with interpolation, bounds checks and feedback."
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "supplemental_images": "supplemental-images.json",
+  "compact_print_sources": true,
+  "division": "C",
+  "atlas_event": "events/water-quality-b/2027",
+  "interactive_runtime": [
+    "../../water-quality-b/2027/source/interactives/runtime",
+    "source/interactives/runtime"
+  ],
+  "interactive_assets": [
+    "assets/diagrams/chesapeake-profiles.svg"
+  ],
+  "source_imports": [
+    {
+      "file": "events/water-quality-b/2027/source/source-registry.json",
+      "ids": [
+        "R05",
+        "S-YOSHIDA-HYDROMETER",
+        "S-SAWADA-HYDROMETER",
+        "S-DFO-HYDROMETER-FIELD",
+        "S-REISER-NACL-DENSITY",
+        "F01",
+        "F02",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "P01",
+        "E09",
+        "E10",
+        "BIO-URCHIN",
+        "BIO-DIADEMA",
+        "BIO-CORAL-REPRO",
+        "BIO-CORAL-SYMB",
+        "BIO-SHRIMP",
+        "BIO-SPONGE",
+        "BIO-MORAY",
+        "BIO-SEAFAN",
+        "BIO-CUCUMBER",
+        "M-PH",
+        "M-SOLIDS",
+        "M-DO",
+        "M-NITRATE",
+        "M-PHOSPHATE",
+        "M-TURBIDITY",
+        "BIO-BUTTERFLY",
+        "BIO-PARROTFISH",
+        "BIO-SNAPPER",
+        "BIO-NASSAU",
+        "BIO-PENCIL",
+        "BIO-FLAMINGO",
+        "BIO-TRITON",
+        "BIO-CLAM",
+        "BIO-HUMPBACK",
+        "BIO-BUMPHEAD",
+        "BIO-WRASSE",
+        "BIO-SWEETLIPS",
+        "BIO-GROUPER",
+        "BIO-LOBSTER",
+        "BIO-COTS",
+        "BIO-SNAPPER-CUBERA",
+        "BIO-SNAPPER-BLUESTRIPE",
+        "BIO-SWEETLIPS-JUVENILE",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "M-SATURATION-EPA",
+        "S-BRINE-DENSITY",
+        "M-CHOPTANK-OYSTERS",
+        "R07",
+        "R08"
+      ]
+    }
+  ]
+}

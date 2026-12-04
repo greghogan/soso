@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The missing calibration tile · Crime Busters B</title>
+<link rel="stylesheet" href="field-case.css">
+<script defer src="field-case.js"></script>
+</head>
+<body>
+<header class="model-header"></header>
+<header class="page-head">
+<div class="identity"><nav aria-label="Guide links"><a href="../study-guide.html">Study guide</a><a href="../../exam-reference.pdf">Exam reference</a></nav>
+<h1>The missing calibration tile</h1>
+<p>Regional practice case · 100 points</p></div>
+</header>
+<main>
+<div class="timer" aria-label="Case timer">
+<label>Mode <select id="duration"><option value="3000">50-minute rehearsal</option><option value="600">10-minute preview</option><option value="0">Untimed</option></select></label>
+<output id="clock" aria-label="Time remaining" role="timer" aria-live="off">50:00</output>
+<button type="button" id="clock-toggle">Start timer</button>
+</div>
+<p id="status" role="status">Open the evidence sections and write responses before using the scoring key.</p>
+<nav aria-label="Case sections" class="stations">@@STATIONS@@</nav>
+<form id="case">
+@@EXHIBITS@@
+<section id="review" class="review">
+<h2>Score this attempt</h2>
+<p>Open the rubric when you are ready to check your work. Award points section by section.</p>
+<button type="button" id="reveal">Show scoring key</button>
+<div id="keys" hidden>@@KEYS@@<p class="total">Total <output id="score" aria-live="polite">0</output> / 100</p></div>
+</section>
+</form>
+</main>
+</body>
+</html>

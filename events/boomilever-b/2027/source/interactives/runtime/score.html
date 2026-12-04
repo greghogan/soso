@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Boomilever score and force explorer</title><link rel="stylesheet" href="score.css"><script src="score.js" defer></script></head><body>
+<header class="model-header"></header>
+<main>
+<p class="eyebrow">Boomilever B · Design explorer</p>
+<h1>Test the score, then follow the force</h1>
+<p>Use a hypothetical tournament result. This tool does not decide whether your structure is legal or safe, and it does not predict its failure load.</p>
+<section aria-labelledby="scoring">
+<h2 id="scoring">1. Separate score from tier</h2>
+<p>Predict what happens if a frame holds the same weight, but its lower contacts move below the 15 cm line. Then change the contact region and check. Example scores are rounded to one decimal place; do not use them to determine a tie. Tier 1 always ranks ahead of Tier 2.</p>
+<form id="score-form" hidden>
+  <div class="grid">
+  <label>Structure mass (g)<input id="mass" type="number" min="0.01" step="0.01" value="18.00" required></label>
+  <label>Supported load, assembly and sand (g)<input id="load" type="number" min="0" max="15000" step="1" value="15000" required></label>
+  <label>Lowest wall contact during test<select id="zone">
+    <option value="bonus">Clearly above the 15 cm line</option>
+    <option value="base">Between 15 and 20 cm lines</option>
+    <option value="below">Clearly below the 20 cm line</option>
+  </select></label>
+  <label>Other requirements (assumed here)<select id="other">
+    <option value="meets">No other issue</option>
+    <option value="tier2">Other Tier 2 violation; safe and loadable</option>
+    <option value="participation">Can't carry assembly, unsafe, can't fit/load, or no required eye protection</option>
+  </select></label>
+  </div>
+  <button type="submit">Calculate example</button>
+  <output id="score-result" role="status" aria-live="polite"></output>
+</form>
+<details><summary>Worked example without the calculator</summary><p>An 18.00 g frame holds 15,000 g. Staying clearly above 15 cm earns a 5,000 g bonus: 20,000 ÷ 18.00 ≈ 1,111.1. Moving into the base-only band removes the bonus, yielding 15,000 ÷ 18.00 ≈ 833.3. Contact in that band alone does not make it Tier 2. An unrelated Tier 2 violation does not by itself remove an otherwise earned bonus.</p></details>
+</section>
+<section aria-labelledby="forces">
+<h2 id="forces">2. Change the separation, not the load</h2>
+<p>The diagram in the guide shows a two-dimensional model. The load’s turning effect is its weight multiplied by its horizontal reach from the bolt’s vertical reaction line to the chain. Measuring reach from the wall is an approximation. A smaller vertical separation between bolt and lower bearing needs a larger horizontal force to balance the same turn.</p>
+<form id="force-form" hidden>
+  <div class="grid">
+  <label>Suspended force (N)<input id="weight" type="number" min="1" max="200" step="1" value="100" required></label>
+  <label>Bolt reaction line to chain (cm)<input id="reach" type="number" min="40" max="45" step="0.1" value="42" required></label>
+  <label>Vertical bolt-to-bearing separation (cm)<input id="depth" type="number" min="5" max="20" step="0.1" value="18" required></label>
+  </div>
+  <button type="submit">Compare forces</button>
+  <output id="force-result" role="status" aria-live="polite"></output>
+</form>
+<details><summary>Worked example without the calculator</summary><p>At 100 N and 42 cm reach, an 18 cm separation needs approximately 233 N of horizontal reaction. Changing only the separation to 12 cm raises it to 350 N. Since 18 ÷ 12 is 1.5, the required reaction is 50% higher. Frame weight, joint behavior, friction and twist are omitted; the numbers are not a device’s load rating.</p></details>
+</section>
+</main><footer>Independent practice. Not affiliated with or endorsed by Science Olympiad.</footer></body></html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="392" viewBox="0 0 920 392" role="img" aria-labelledby="title desc">
+  <title id="title">Time the whole ball crossing Finish</title>
+  <desc id="desc">Two side views show the same final track and catcher. At 45.80 seconds the front edge touches the vertical Finish plane, but the rest of the ball is behind it. At 46.12 seconds the trailing edge has cleared the plane. With a 45-second target the correct time score is 220 rather than 225.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#263743"/>
+    </marker>
+    <g id="track">
+      <path d="M29 153H309V177H29Z" fill="#e2b980" stroke="#263743" stroke-width="2"/>
+      <path d="M309 153L330 197H367L390 141" fill="none" stroke="#263743" stroke-width="12" stroke-linejoin="round"/>
+      <path d="M203 75V153" fill="none" stroke="#263743" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <path d="M139 94H175" stroke="#263743" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <g font-size="17">
+        <text x="203" y="64" text-anchor="middle" font-weight="bold">FINISH</text>
+        <text x="346" y="226" text-anchor="middle">Catcher</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="920" height="392" fill="#fff"/>
+  <g fill="#17252e" font-family="Helvetica, Arial, sans-serif">
+    <text x="34" y="49" font-size="32" font-weight="bold">Time the whole ball crossing Finish</text>
+    <text x="34" y="77" font-size="18">Side view · ball travels left to right · example target: 45 s</text>
+    <g transform="translate(34 99)">
+      <rect width="414" height="255" rx="9" fill="#faf7f4" stroke="#b2a89e"/>
+      <text x="19" y="36" font-size="23" font-weight="bold">A. Front edge arrives</text>
+      <use href="#track"/>
+      <circle cx="179.5" cy="131" r="22" fill="#fff" stroke="#263743" stroke-width="3"/>
+      <text x="20" y="226" font-size="20" font-weight="bold">45.80 s · Not finished</text>
+    </g>
+    <g transform="translate(472 99)">
+      <rect width="414" height="255" rx="9" fill="#f4f8fa" stroke="#98abb6"/>
+      <text x="19" y="36" font-size="23" font-weight="bold">B. Trailing edge clears</text>
+      <use href="#track"/>
+      <circle cx="229" cy="131" r="22" fill="#fff" stroke="#263743" stroke-width="3"/>
+      <text x="20" y="226" font-size="20" font-weight="bold">46.12 s · Finished</text>
+    </g>
+    <text x="34" y="382" font-size="18">Use 46.12 s: 220 time points, not 225. The catcher stops the ball after Finish.</text>
+  </g>
+</svg>

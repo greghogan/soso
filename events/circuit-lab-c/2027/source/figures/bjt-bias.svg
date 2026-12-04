@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 245" role="img">
+  <title>NPN low-side and PNP high-side DC examples</title>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#142c3b" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="8" width="320" height="229" rx="13" fill="#f3f7f7" stroke="#d5e1e1"/>
+    <rect x="342" y="8" width="320" height="229" rx="13" fill="#f3f7f7" stroke="#d5e1e1"/>
+    <text x="20" y="32" font-size="15" font-weight="bold" fill="#006765">NPN  ·  Emitter low</text>
+    <text x="356" y="32" font-size="15" font-weight="bold" fill="#006765">PNP  ·  Emitter high</text>
+    <path d="M240 54V66M240 131V143L215 158M215 146V185M215 171H161M96 171H66M215 179L240 195V209" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <path d="M240 66v7l-7 5 14 10 -14 10 14 10 -14 10 7 5v8" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <path d="M96 171h7l5 -7 10 14 10 -14 10 14 10 -14 5 7h8" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <path d="M226 187L238 194" fill="none" stroke="#006765" stroke-width="2.4" marker-end="url(#head)"/>
+    <circle cx="240" cy="54" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="66" cy="171" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M231 209h18m-15 5h12m-9 5h6" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <text x="257" y="61" font-size="15" >+5.00 V</text>
+    <text x="254" y="103" font-size="15" >1.20 kΩ</text>
+    <text x="23" y="159" font-size="15" >3.30 V</text>
+    <text x="83" y="195" font-size="15" >39.0 / 100 kΩ</text>
+    <text x="257" y="151" font-size="15" >C</text>
+    <text x="201" y="161" font-size="15" >B</text>
+    <text x="257" y="199" font-size="15" >E</text>
+    <path d="M573 54V82L548 97M548 91V138M548 112H493M428 112H400M548 128L573 145V150M573 215V217" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <path d="M573 150v7l-7 5 14 10 -14 10 14 10 -14 10 7 5v8" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <path d="M428 112h7l5 -7 10 14 10 -14 10 14 10 -14 5 7h8" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <path d="M563 88L550 96" fill="none" stroke="#006765" stroke-width="2.4" marker-end="url(#head)"/>
+    <circle cx="573" cy="54" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="400" cy="112" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M564 217h18m-15 5h12m-9 5h6" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <text x="590" y="61" font-size="15" >+5.00 V</text>
+    <text x="587" y="183" font-size="15" >1.00 kΩ</text>
+    <text x="358" y="99" font-size="15" >0 or 5 V</text>
+    <text x="428" y="137" font-size="15" >22.0 kΩ</text>
+    <text x="588" y="145" font-size="15" >C</text>
+    <text x="532" y="105" font-size="15" >B</text>
+    <text x="588" y="87" font-size="15" >E</text>
+  </g>
+</svg>

@@ -1,0 +1,998 @@
+[
+  {
+    "id": "wq-overview",
+    "chapter": "Read a changing environment",
+    "title": "Water Quality B in 2027",
+    "deck": "Water quality is a question about a place, an organism and a time.",
+    "kind": "text",
+    "panels": [
+      [
+        "Four connected challenges",
+        "The 2027 event combines ecology, reef-organism identification and interpretation of monitoring data, each contributing 30% of the score. A student-built salinity instrument supplies the remaining 10%. Treat the written portions as connected evidence: an organism observation becomes more useful when you know the habitat, water conditions and sampling method."
+      ],
+      [
+        "From freshwater to reefs and estuaries",
+        "In 2026, students identified freshwater macroinvertebrates and nuisance organisms. In 2027, the written event moves to marine and estuary ecology and the corrected 23-category reef roster. Monitoring now includes aragonite saturation. The four score shares, single duplex reference sheet, and salinometer range carry over. A prior-season freshwater test is still useful for general data and measurement practice."
+      ],
+      [
+        "Practice before consulting the reference",
+        "Attempt each question without looking at its answer. Explain a mechanism in your own words, then revisit it in a mixed problem later. The separate exam reference retrieves familiar ideas; it cannot replace learning how to interpret a new graph or recognize a variable specimen. Part III uses supplied data rather than physical water-analysis tests performed by students."
+      ]
+    ],
+    "question": "One reef has fewer large groupers than another. What must you know before blaming water pollution?",
+    "answer": "Compare habitat, fishing pressure, sampling effort, visibility, season and fish movement, as well as water measurements. An abundance difference is evidence to investigate, not a unique diagnosis.",
+    "sources": [
+      "R01",
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "source_urls": [
+      "https://www.soinc.org/water-quality-b",
+      "https://www.soinc.org/events/rules-corrections",
+      "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf"
+    ]
+  },
+  {
+    "id": "wq-estuaries",
+    "chapter": "Read a changing environment",
+    "title": "An estuary is a mixing zone",
+    "deck": "Freshwater input and tides continually reshape the habitat.",
+    "kind": "text",
+    "panels": [
+      [
+        "A gradient, not one salinity",
+        "In a coastal estuary, river water mixes with seawater. Salinity usually increases toward the sea, but tide, drought, rainfall and channel shape shift the pattern. Organisms must regulate water and ions across their body surfaces; tolerances differ between species and life stages."
+      ],
+      [
+        "Nursery and filter",
+        "Marshes, mangroves and seagrass habitats can provide feeding and shelter for young animals. Vegetation slows flow and traps some particles. These functions have limits: a wetland cannot safely absorb unlimited nutrients, sewage or toxic substances. Habitat loss can remove protection even if one water reading looks acceptable."
+      ],
+      [
+        "Predict before sampling",
+        "After heavy rain, a station near a river mouth may become fresher and more turbid. Compare samples at the same tide and depth before treating a difference as a long-term trend. A bay may contain several distinct water masses on the same day."
+      ]
+    ],
+    "question": "Why could salinity at one dock change substantially over six hours without a new pollution source?",
+    "answer": "Tidal exchange can move a different mixture of river water and seawater past the dock. Compare tide, river flow and depth before attributing the change to pollution.",
+    "sources": [
+      "E01",
+      "R01"
+    ],
+    "source_urls": [
+      "https://oceanservice.noaa.gov/education/tutorial_estuaries/"
+    ]
+  },
+  {
+    "id": "wq-watershed",
+    "chapter": "Read a changing environment",
+    "title": "Trace the watershed connection",
+    "deck": "A reef or estuary receives more than water from upstream.",
+    "kind": "text",
+    "panels": [
+      [
+        "Follow the route",
+        "Precipitation can run over land, infiltrate soil, enter groundwater, or return to the atmosphere through evaporation and transpiration. A watershed is the land area draining to an outlet. Surface and groundwater pathways connect activities far from the shoreline to coastal water."
+      ],
+      [
+        "Sources and timing",
+        "A pipe is a relatively identifiable point source; runoff from many streets or fields is diffuse. Impervious surfaces speed runoff, while exposed soil supplies sediment. Dissolved nutrients may travel differently from particles. Groundwater transport can delay the response to a land-management change."
+      ],
+      [
+        "Choose a mechanism to interrupt",
+        "Vegetated buffers, erosion control, better fertilizer timing, sewage treatment and restored wetlands address different pathways. Choose an intervention based on the source and transport process. Measure downstream response over enough time to detect delayed effects rather than expecting immediate recovery."
+      ]
+    ],
+    "question": "A downstream nutrient concentration stays high a month after fertilizer use declines. Does that prove the intervention failed?",
+    "answer": "No. Stored nutrients, groundwater delays and other sources can maintain the concentration. Evaluate transport time, flow and repeated measurements before concluding that source control failed.",
+    "sources": [
+      "R01",
+      "E02"
+    ],
+    "source_urls": [
+      "https://www.epa.gov/nutrientpollution"
+    ],
+    "figure": {
+      "file": "assets/illustrations/watershed-pathways.jxl",
+      "width_pt": 440,
+      "print_width_pt": 430,
+      "detail": {
+        "crop": [
+          0.622,
+          0.444,
+          0.771,
+          0.613
+        ],
+        "label": "Pipe below the town"
+      },
+      "caption": "Compare diffuse runoff from fields and streets with the pipe below the town, a point source. A sediment plume shows transport, not the identity or concentration of dissolved pollutants.",
+      "alt": "Oblique coastal watershed with farms, town, and wetland. A dark pipe at the riverbank below the town discharges near the sediment plume.",
+      "after_panel": 0
+    }
+  },
+  {
+    "id": "wq-stratification",
+    "chapter": "Read a changing environment",
+    "title": "Layers control oxygen supply",
+    "deck": "Density differences can separate surface and bottom water.",
+    "kind": "text",
+    "panels": [
+      [
+        "How layers form",
+        "Saltier water is denser than fresher water at the same temperature. Fresh surface water can overlie saltier bottom water; surface warming can strengthen the layering. Wind and tides can break it up."
+      ],
+      [
+        "The bottom-water trap",
+        "Microbes and animals consume oxygen at depth. When the density boundary limits mixing, oxygen from the air and surface photosynthesis may not replace it. Bottom water can run low even when the surface has plenty."
+      ],
+      [
+        "Habitat squeeze at Sharps Island",
+        "NOAA’s July 23, 2025, 00:00 UTC readings (temperature, salinity-adjusted oxygen): 2 m (28.74 °C, 7.79 mg/L); 5 m (28.34 °C, 4.63 mg/L); 11 m (26.05 °C, 0.39 mg/L). For striped bass, screen for water cooler than 28 °C and oxygen above 4 mg/L. The two shallower readings fail on heat; 11 m fails on oxygen."
+      ]
+    ],
+    "question": "The shallow oxygen readings look fine. Do any sampled depths meet both habitat criteria? Could a suitable layer still lie between 5 and 11 m?",
+    "answer": "None of these depths meets both criteria. A suitable layer between them is possible; sample temperature and oxygen at closer depth intervals. These measurements do not locate the fish.",
+    "sources": [
+      "E01",
+      "W01",
+      "E18",
+      "E19"
+    ],
+    "source_urls": [
+      "https://oceanservice.noaa.gov/education/tutorial_estuaries/",
+      "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water",
+      "https://buoybay.noaa.gov/locations/sharps-island",
+      "https://content.buoybay.noaa.gov/web/news/summer-2026-water-temperature-status-its-complicated"
+    ]
+  },
+  {
+    "id": "wq-marine-zones",
+    "chapter": "Read a changing environment",
+    "title": "A sunlit reef is still benthic",
+    "deck": "Position and light describe different things about the same habitat.",
+    "kind": "text",
+    "panels": [
+      [
+        "Position: on the bottom or in the water?",
+        "Benthic means on or in the bottom. Pelagic means in the open water. An organism attached to a rock on the intertidal shore is benthic whether the tide covers it or not."
+      ],
+      [
+        "Light: can photosynthesis keep up?",
+        "The euphotic zone has enough light to support photosynthesis. The twilight (dysphotic) zone has dim light; the aphotic zone gets essentially no sunlight. Sediment or plankton can make the sunlit layer shallower."
+      ],
+      [
+        "Why this matters at a reef",
+        "A shallow reef can be both benthic and euphotic: the colonies are anchored to the bottom and sunlight reaches their photosynthetic symbionts. Deep attached coral is still benthic."
+      ]
+    ],
+    "question": "A suspended-sediment plume shades a shallow reef without changing its depth. Which label can change: benthic or euphotic?",
+    "answer": "The benthic position is unchanged. If less light reaches the bottom and it falls below the level needed to support photosynthesis, that part of the bottom may no longer be euphotic. Measure underwater light before concluding that it crossed this boundary.",
+    "sources": [
+      "R01",
+      "E03",
+      "E14"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Example",
+        "Position",
+        "Light"
+      ],
+      "rows": [
+        [
+          "Attached shallow reef coral",
+          "Benthic",
+          "Euphotic (sunlit reef)"
+        ],
+        [
+          "Surface-water phytoplankton",
+          "Pelagic",
+          "Euphotic"
+        ],
+        [
+          "Deep coral on dark rock",
+          "Benthic",
+          "Aphotic"
+        ]
+      ]
+    },
+    "source_urls": [
+      "https://oceanexplorer.noaa.gov/ocean-fact/light-distributed/"
+    ]
+  },
+  {
+    "id": "wq-food-web",
+    "chapter": "Ecosystems and human pressure",
+    "title": "Follow energy and matter separately",
+    "deck": "Energy flows through food webs; nutrients are recycled.",
+    "kind": "text",
+    "panels": [
+      [
+        "Build the arrows correctly",
+        "Primary producers convert available energy into organic material. Consumers obtain food from other organisms; decomposers and detritivores process dead material and wastes. In a food web, draw an arrow from food to eater when the arrow represents energy transfer. A coral can receive photosynthetic products from symbionts and also capture food."
+      ],
+      [
+        "Not every organism fits one label",
+        "A food web is richer than a single chain. A fish may change diet with age. Omnivores connect several pathways; suspension feeders capture material carried in water. Energy is used in metabolism and leaves as heat, so it is not recycled like nitrogen or phosphorus atoms."
+      ],
+      [
+        "A grazing comparison",
+        "If herbivores decline, algae may face less grazing. More algae can compete with corals for space, but nutrient supply and disturbance also matter. Predict the direction of several linked changes instead of assuming every reef follows a single simple chain."
+      ]
+    ],
+    "question": "Why is “decomposers recycle energy back to producers” misleading?",
+    "answer": "Decomposers recycle nutrients and matter. Energy is transferred and eventually dissipated as heat; producers require a continuing energy input.",
+    "sources": [
+      "R01",
+      "E03"
+    ],
+    "source_urls": [
+      "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems"
+    ]
+  },
+  {
+    "id": "wq-populations",
+    "chapter": "Ecosystems and human pressure",
+    "title": "Population changes need a mechanism",
+    "deck": "Births, deaths and movement all change local counts.",
+    "kind": "text",
+    "panels": [
+      [
+        "Count what changed",
+        "Population size changes through reproduction, mortality, immigration and emigration. A survey counts organisms detected in a sampled place, not necessarily the whole population. Tide, shelter, behavior and visibility can alter detection. Use the same search area, duration and method for comparisons."
+      ],
+      [
+        "Interactions",
+        "Competition is a shared demand for a limiting resource. Predation consumes another organism; parasitism benefits one partner at the other’s expense. Mutualism benefits both partners. These interactions depend on context: reef-building corals and their photosynthetic symbionts exchange resources, but heat stress can destabilize the relationship."
+      ],
+      [
+        "Density and disturbance",
+        "Food or space can limit population growth. A storm, heatwave or disease outbreak can abruptly change survival. A native predator can be important at ordinary abundance and damaging during an outbreak; “harmful species” is a contextual role, not proof that every individual should be removed."
+      ]
+    ],
+    "question": "A survey finds twice as many shrimp after divers search for twice as long. What comparison is fairer?",
+    "answer": "Compare detections per standardized effort and comparable habitat, while recognizing that detection may not increase perfectly linearly with search time.",
+    "sources": [
+      "R01",
+      "E03"
+    ],
+    "source_urls": [
+      "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems"
+    ]
+  },
+  {
+    "id": "wq-nutrients",
+    "chapter": "Ecosystems and human pressure",
+    "title": "Nutrients can become an oxygen problem",
+    "deck": "The harmful effect may appear after the bloom.",
+    "kind": "text",
+    "panels": [
+      [
+        "A useful resource in excess",
+        "Nitrogen and phosphorus support growth, but excessive supply can stimulate blooms. Which nutrient limits growth varies with place, season and community. High nutrient concentration does not guarantee a bloom if light, temperature or another resource limits growth."
+      ],
+      [
+        "Follow the atoms",
+        "Producers incorporate dissolved nutrients into biomass; feeding moves those atoms through the food web, and decomposition releases them again. Nitrogen fixation converts nitrogen gas into biologically usable forms. Ammonification releases ammonium from organic matter; nitrification converts ammonium through nitrite to nitrate. Denitrification returns nitrate nitrogen to gas. Phosphorus moves from weathered rock and runoff into water, organisms and sediments. Carbon enters biomass through photosynthesis and returns as carbon dioxide through respiration and decomposition. A nutrient can change chemical form without leaving the ecosystem."
+      ],
+      [
+        "Follow the sequence",
+        "An enrichment pulse may increase algae. Algae and animals respire, and microbes decompose organic material when cells die. This oxygen demand can deplete the water, especially where mixing is weak. A daytime surface oxygen peak does not rule out low oxygen before dawn or at depth."
+      ],
+      [
+        "Harmful algal blooms",
+        "Some blooms produce toxins; others cause harm through shading, oxygen depletion or physical effects. Water color alone cannot identify a toxin or establish safety. Never taste a sample or use appearance to decide whether water is safe to drink or swim in."
+      ]
+    ],
+    "question": "A bloom has high afternoon oxygen but fish die overnight. Give a plausible mechanism and one useful test.",
+    "answer": "Photosynthesis can raise daytime oxygen, while respiration continues after dark and lowers it. A time series that includes predawn oxygen, plus depth measurements, can test this explanation.",
+    "sources": [
+      "E02",
+      "W01",
+      "W02",
+      "E10"
+    ],
+    "source_urls": [
+      "https://www.epa.gov/nutrientpollution",
+      "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water",
+      "https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water",
+      "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+    ]
+  },
+  {
+    "id": "wq-reef-health",
+    "chapter": "Ecosystems and human pressure",
+    "title": "Bleaching is not the same as death",
+    "deck": "Look for living tissue and environmental context.",
+    "kind": "text",
+    "panels": [
+      [
+        "A living animal and a skeleton",
+        "Stony corals are animals that build calcium-carbonate skeletons. Many shallow reef-building corals host photosynthetic symbionts. Bleaching means a loss of symbionts or their pigments, so the pale skeleton becomes more visible through living tissue. A bleached colony can recover if stress subsides."
+      ],
+      [
+        "Recently killed coral",
+        "Dead coral has lost living tissue. A freshly exposed skeleton can initially look pale and later become colonized by algae and other organisms. Color alone is not a reliable tissue assessment. Learn to distinguish live polyps/tissue, exposed skeleton and overgrowth using suitable photographs and context."
+      ],
+      [
+        "Multiple pressures",
+        "Heat stress, sediment, destructive fishing, disease, nutrient enrichment and altered chemistry can interact. Sediment can shade or bury tissue; excess algae can compete for space. Healthy reefs still contain predators and dead patches. Evaluate patterns and change through time, not an unrealistic “perfect” reef."
+      ]
+    ],
+    "question": "Why would labeling every white coral as dead distort a reef survey?",
+    "answer": "It combines living but bleached colonies with dead skeletons. These states have different recovery possibilities and require different evidence.",
+    "sources": [
+      "E04",
+      "E03"
+    ],
+    "source_urls": [
+      "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+    ],
+    "figure": {
+      "file": "assets/illustrations/coral-health-comparison.jxl",
+      "width_pt": 440,
+      "caption": "Conceptual comparison. Left: healthy coral. Center: bleached coral with living tissue. Right: dead skeleton colonized by algae. These are contrasting states, not an inevitable sequence: bleached coral can recover. Actual surveys require tissue evidence and context, not color alone.",
+      "alt": "Three coral states compared: healthy, bleached, and algae-colonized skeleton",
+      "after_panel": 0
+    }
+  },
+  {
+    "id": "wq-acidification",
+    "chapter": "Ecosystems and human pressure",
+    "title": "pH and aragonite describe different things",
+    "deck": "A lower pH can occur while seawater remains basic.",
+    "kind": "text",
+    "panels": [
+      [
+        "Read the pH scale",
+        "pH describes hydrogen-ion activity on a logarithmic scale. A decrease of one pH unit corresponds to about ten times the hydrogen-ion activity. “Acidification” means decreasing pH; it does not require the water to fall below pH 7. Do not average pH values as though they were linear concentrations."
+      ],
+      [
+        "Carbonate availability",
+        "Dissolved carbon dioxide participates in reactions that increase hydrogen ions and reduce available carbonate ions. Corals and many shell-forming organisms use calcium and carbonate to form calcium carbonate. The chemistry depends on temperature, salinity, pressure and alkalinity as well as pH."
+      ],
+      [
+        "Aragonite saturation",
+        "Aragonite is a calcium-carbonate mineral. Its saturation state compares the relevant ion supply with the equilibrium requirement. Values below 1 favor dissolution thermodynamically; values above 1 are supersaturated. Supersaturation does not guarantee healthy coral growth, because physiology, food, temperature and other stressors still matter."
+      ],
+      [
+        "Know how pH is measured",
+        "A pH electrode compares an electrical response with reference buffers. Calibrate with suitable known buffers, record temperature and allow the reading to settle. Dirty electrodes, old buffers and delayed sampling can bias a result. A color comparator is less precise than a well-maintained laboratory meter. At this event you interpret such procedures and results, not perform the laboratory test."
+      ]
+    ],
+    "question": "An estuary shifts from pH 8.1 to 7.9. Is it acidifying even though both measurements exceed 7?",
+    "answer": "Yes. Its pH decreased. That direction matters for carbonate chemistry even though the water remains on the basic side of neutral under ordinary conditions.",
+    "sources": [
+      "W03",
+      "E05",
+      "M-PH"
+    ],
+    "source_urls": [
+      "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+      "https://www.usgs.gov/water-science-school/science/ph-and-water",
+      "https://archive.epa.gov/water/archive/web/html/vms54.html"
+    ]
+  },
+  {
+    "id": "wq-treatment",
+    "chapter": "Ecosystems and human pressure",
+    "title": "Drinking-water and wastewater treatment have different jobs",
+    "deck": "A clear sample is not necessarily safe.",
+    "kind": "text",
+    "panels": [
+      [
+        "Make source water potable",
+        "A conventional surface-water treatment train may destabilize particles by coagulation, form larger flocs, settle them, filter remaining particles and disinfect. Actual plants vary with source water. Removing suspended particles does not automatically remove every dissolved salt, medicine or persistent chemical. Desalination requires an appropriate separation process."
+      ],
+      [
+        "Treat used water",
+        "Wastewater treatment commonly separates large solids, settles material and uses microorganisms to consume degradable organic matter. Clarification separates biomass; disinfection reduces pathogens. Additional processes can remove nutrients. Sludge needs separate handling. Treatment is an engineered sequence, not simply “add chlorine.”"
+      ],
+      [
+        "Choose what to monitor",
+        "Compare influent and effluent using relevant measurements: suspended solids, oxygen demand, microbes and nutrients. Good removal of one contaminant does not establish complete removal of another. Preventing a contaminant from entering a waterway can be more effective than relying only on downstream treatment."
+      ]
+    ],
+    "question": "Why might a plant produce low-turbidity water that still needs additional treatment?",
+    "answer": "Dissolved substances and microorganisms may remain even when particles have been removed. Clarity is only one property, not a complete safety test.",
+    "sources": [
+      "R01",
+      "E06",
+      "E09"
+    ],
+    "source_urls": [
+      "https://www.cdc.gov/drinking-water/about/how-water-treatment-works.html",
+      "https://www.usgs.gov/water-science-school/science/wastewater-treatment-water-use"
+    ]
+  },
+  {
+    "id": "wq-contaminants",
+    "chapter": "Ecosystems and human pressure",
+    "title": "Pollution is more than visible litter",
+    "deck": "Different contaminants need different evidence.",
+    "kind": "text",
+    "panels": [
+      [
+        "Sediment and emerging chemicals",
+        "Sediment can bury habitat and reduce light. Medicines, industrial chemicals and PFAS can enter water through different pathways. Many PFAS persist for long periods, but the group includes many compounds with different behavior. A clear-water photograph cannot tell you whether such chemicals are present."
+      ],
+      [
+        "Marine debris",
+        "Floating debris can accumulate in the North and South Pacific, North and South Atlantic, and Indian Ocean subtropical gyres. These are shifting concentrations, not five solid islands. Plastic fragments occur through the water column as well as at the surface. Animals may ingest debris or become entangled."
+      ],
+      [
+        "Source control and scale",
+        "A beach cleanup removes accessible debris but cannot by itself prevent continuing inputs or remove every microplastic. Compare prevention, improved waste handling, fishing-gear management and cleanup as complementary approaches. State the scale of a claim: a local litter decrease is not proof of ocean-wide recovery."
+      ]
+    ],
+    "question": "Why does sailing through a garbage-patch region without seeing a floating island not disprove debris accumulation?",
+    "answer": "The debris is dispersed, much of it small or below the surface. Its concentrations and boundaries shift with circulation rather than forming a continuous island.",
+    "sources": [
+      "E07",
+      "E08",
+      "R01"
+    ],
+    "source_urls": [
+      "https://www.epa.gov/pfas/pfas-explained",
+      "https://oceanservice.noaa.gov/facts/garbagepatch.html"
+    ]
+  },
+  {
+    "id": "wq-identification",
+    "chapter": "Recognize and interpret reef life",
+    "title": "Identify a combination of features",
+    "deck": "Use the atlas to compare, not just memorize a photograph.",
+    "kind": "text",
+    "panels": [
+      [
+        "Start broad, then refine",
+        "First decide whether the organism is a fish, crustacean, mollusk, echinoderm, coral, sponge or alga. Then compare body outline, fins or limbs, mouth, spines, shell form, texture and habitat. Color is useful but varies with age, lighting and behavior. A common name is the event answer, but scientific scope helps avoid mismatched examples."
+      ],
+      [
+        "Use the corrected list",
+        "The November 6 correction includes spiny lobsters rather than clawed lobsters, corrected pencil-urchin spelling, revised parrotfish classification, and alternative names for humpback grouper and sea fans. The atlas follows that corrected list. The “around the globe” group is a study grouping; it does not mean each listed species occurs in every ocean."
+      ],
+      [
+        "Practice transfer",
+        "Hide labels, identify a new image, name two diagnostic features and explain one look-alike difference. Then state feeding role, life-cycle pattern and ecological relevance. For grouper and parrotfish targets with size thresholds, an unscaled photograph cannot establish body length."
+      ]
+    ],
+    "question": "An unfamiliar reef animal has a robust segmented body, long antennae and no large front claws. Why should “lobster” alone not end your reasoning?",
+    "answer": "The corrected target is spiny lobster. The combination of long antennae and lack of enlarged claws supports it; compare the full body and other features rather than assuming all lobsters match the required family.",
+    "sources": [
+      "R01",
+      "R03"
+    ],
+    "source_urls": [
+      "https://www.soinc.org/events/rules-corrections"
+    ]
+  },
+  {
+    "id": "wq-nassau-phase",
+    "chapter": "Recognize and interpret reef life",
+    "title": "Little Cayman: when a grouper loses its bars",
+    "deck": "Separate species identification from evidence about behavior.",
+    "kind": "text",
+    "panels": [
+      [
+        "Start with the whole fish",
+        "The usual Nassau grouper has irregular dark body bars and a dark saddle on top of the tail base. The oblique Bahamas photo shows its large mouth and robust head, but does not show the full flank or saddle clearly. Ask for a broadside view; a big mouth alone does not distinguish it from other groupers."
+      ],
+      [
+        "Color can change while the species stays the same",
+        "At spawning aggregations, individuals can temporarily lose their familiar bars and show a dark-and-pale bicolor pattern. The field paper’s Figure 1 shows four phases. Neither a bicolor pattern nor missing bars alone identifies an unknown fish or proves spawning. The Bahamas photo is not from the Little Cayman study."
+      ]
+    ],
+    "figure": {
+      "file": "assets/supplemental/nassau-grouper-oblique.jpg",
+      "source_id": "wq-photo-nassau-grouper-oblique",
+      "width_pt": 250,
+      "height_pt": 162,
+      "after_panel": 0,
+      "caption": "Oblique Bahamas view. The mouth and head are conspicuous; the angle hides the usual tail-base clue. The archive does not identify its color phase.",
+      "alt": "A robust reef fish facing the camera at an angle with a large mouth and little of its flank in view."
+    },
+    "table": {
+      "compact": true,
+      "headers": [
+        "Daytime survey relative to peak spawning",
+        "Mean bicolor share in larger fish"
+      ],
+      "rows": [
+        [
+          "Three days before",
+          "5%"
+        ],
+        [
+          "Peak day or days",
+          "40%"
+        ]
+      ]
+    },
+    "question": "By how many percentage points did the mean bicolor share rise? What would you observe next to test whether the gathering is about to spawn?",
+    "answer": "40% minus 5% is 35 percentage points. Use the daytime pattern to decide when to watch; compare repeated dusk observations for actual spawning, such as coordinated spawning rushes and egg or sperm release. The numbers come from one Little Cayman aggregation over five spawning years, not every reef, and do not show that an individual bicolor fish spawned.",
+    "sources": [
+      "BIO-NASSAU",
+      "E20",
+      "E21"
+    ],
+    "source_urls": [
+      "https://www.reef.org/sites/default/files/currentzoology_NGcolorphase_0112.pdf",
+      "https://www.govinfo.gov/content/pkg/FR-2024-01-02/pdf/2023-28483.pdf"
+    ]
+  },
+  {
+    "id": "wq-indicators",
+    "chapter": "Recognize and interpret reef life",
+    "title": "An indicator is a clue, not a verdict",
+    "deck": "Interpret organisms in a community and through time.",
+    "kind": "text",
+    "panels": [
+      [
+        "Several routes to change",
+        "Large predator fish can decline through fishing or habitat loss. Grazers influence algal cover. Some organisms depend strongly on live coral; others can persist on disturbed reefs. The same count can have different meaning in different habitats. Species abundance is not a direct chemical instrument."
+      ],
+      [
+        "Life cycles link places",
+        "Many reef animals have drifting larval stages and more localized adults. Recruitment depends on spawning, larval survival, currents and settlement habitat. Adult abundance can change long after a water-quality event. Not all species share the same reproductive strategy, so use each atlas entry’s qualifications."
+      ],
+      [
+        "Compare equivalent observations",
+        "Record location, depth, habitat, transect area, survey effort and visibility. Repeat across time and include reference sites. Pair organism counts with coral condition, algae, nutrients and other water measurements. More independent lines of evidence can narrow competing explanations."
+      ]
+    ],
+    "question": "Two reefs have equal coral cover, but one has much lower grazing-fish abundance. What should you monitor next?",
+    "answer": "Follow algal cover and coral recruitment through time, and check fishing, habitat and survey differences. Low grazers may increase future algal competition, but the observation alone does not prove the outcome.",
+    "sources": [
+      "R01",
+      "E03"
+    ],
+    "source_urls": [
+      "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems"
+    ]
+  },
+  {
+    "id": "wq-sampling",
+    "chapter": "Water measurements as evidence",
+    "title": "A number needs a sampling story",
+    "deck": "Record where, when, how and in what units.",
+    "kind": "text",
+    "panels": [
+      [
+        "Compare like with like",
+        "A useful record includes station, date, time, tide, depth, weather, method, calibration and units. Sampling surface water at noon and bottom water before dawn confounds depth and time. Replicates estimate variability; reference samples and instrument checks help identify systematic errors."
+      ],
+      [
+        "Do not confuse quantities",
+        "Concentration describes amount per volume or mass. Load describes amount transported per time. A diluted river can have a lower concentration but carry more total pollutant because its flow is much larger. Percent change is a relative comparison; an absolute difference retains the original units."
+      ],
+      [
+        "Worked example",
+        "A stream carries 2 mg/L of nitrate at 100 L/s: its transported rate is 200 mg/s. After rain it carries 1.5 mg/L at 300 L/s: 450 mg/s. Concentration fell, but the nitrate transport rate rose. Check that the substance and sampling period are comparable before interpreting the result."
+      ]
+    ],
+    "question": "Why can repeated measurements that are nearly identical still be wrong?",
+    "answer": "They may be precise but biased by a miscalibrated instrument, contaminated sample or consistent procedural error. Check against an independent standard, not only against repeated readings.",
+    "sources": [
+      "R01"
+    ],
+    "source_urls": []
+  },
+  {
+    "id": "wq-salinity",
+    "chapter": "Water measurements as evidence",
+    "title": "Salinity numbers need units",
+    "deck": "Oceanographic salinity and the device’s concentration are not interchangeable.",
+    "kind": "text",
+    "panels": [
+      [
+        "What is being measured?",
+        "Dissolved salts influence density, conductivity and organisms’ water balance. Practical salinity is inferred from a defined conductivity relationship; it is not simply a mass percentage. Natural seawater contains a mixture of ions. The competition device measures a supplied salt solution over a specified mass/volume range."
+      ],
+      [
+        "The event concentration",
+        "Here, 1% mass/volume means 1 g of solute per 100 mL of final solution. A 5% solution therefore contains 50 g/L. Do not call that exactly 50 parts per thousand by mass: the mass of a liter of solution is not necessarily 1 kg."
+      ],
+      [
+        "A changing estuary",
+        "Rain and river flow tend to dilute coastal water; evaporation tends to concentrate dissolved salts. Mixing changes both concentration and habitat. A sudden shift may stress organisms adapted to a narrower range. Compare temperature and depth because both affect measurement and ecological interpretation."
+      ]
+    ],
+    "question": "How much salt is required to prepare 500 mL of 4% mass/volume solution, and is that 500 mL of starting water?",
+    "answer": "20 g of salt, diluted to a final solution volume of 500 mL. It is not 20 g added to exactly 500 mL of starting water.",
+    "sources": [
+      "R01",
+      "E01"
+    ],
+    "source_urls": [
+      "https://oceanservice.noaa.gov/education/tutorial_estuaries/"
+    ]
+  },
+  {
+    "id": "wq-oxygen",
+    "chapter": "Water measurements as evidence",
+    "title": "Oxygen supply and demand must balance",
+    "deck": "Dissolved oxygen is available oxygen; BOD measures consumption under a test protocol.",
+    "kind": "text",
+    "panels": [
+      [
+        "Read dissolved oxygen",
+        "DO is molecular oxygen dissolved in water, often reported in mg/L or percent saturation. It is not the oxygen chemically bound in water molecules. Temperature, salinity and pressure affect saturation; warmer or saltier water generally holds less oxygen at equilibrium with air. Photosynthesis, respiration and mixing also change actual DO."
+      ],
+      [
+        "Read biochemical oxygen demand",
+        "BOD estimates oxygen consumed by microorganisms under specified test conditions and duration. A higher result indicates greater oxygen demand in that test; it is not the oxygen left in the water. In a simple undiluted teaching example, a fall from 8 to 3 mg/L over the test gives 5 mg/L consumption. Real procedures may require dilution, blanks and other corrections."
+      ],
+      [
+        "Combine the evidence",
+        "High BOD and low DO support an organic-loading explanation, especially with weak mixing. Low DO alone can also result from warm water or stratification. Record when the sample was collected: photosynthesis and respiration can create strong daily cycles."
+      ],
+      [
+        "Protect the sample from artificial oxygen changes",
+        "DO may be measured with a calibrated probe or a chemical titration method. Avoid adding air by splashing or trapping bubbles; record depth, time and temperature. A stored sample can keep respiring after collection, so a late result may not represent the original water. BOD instead deliberately measures oxygen loss over a specified incubation."
+      ]
+    ],
+    "question": "Which observation means less oxygen remains: DO of 2 mg/L or BOD of 2 mg/L?",
+    "answer": "DO of 2 mg/L directly reports the remaining dissolved oxygen concentration. BOD of 2 mg/L reports oxygen consumed under the test conditions; it does not specify the current DO.",
+    "sources": [
+      "W01",
+      "W02",
+      "M-DO"
+    ],
+    "source_urls": [
+      "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water",
+      "https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water",
+      "https://archive.epa.gov/water/archive/web/html/vms52.html"
+    ]
+  },
+  {
+    "id": "wq-oxygen-saturation",
+    "chapter": "Water measurements as evidence",
+    "title": "Compare oxygen against what the water can hold",
+    "deck": "A decrease in mg/L does not always mean that the water moved farther from equilibrium with air.",
+    "kind": "text",
+    "panels": [
+      [
+        "Use a condition-specific reference",
+        "The example samples are from the same depth at a coastal station, with salinity 18 ppt and approximately sea-level air pressure. The measured values are hypothetical. The saturation column, from the EPA table, gives the dissolved oxygen concentration expected at equilibrium for each temperature."
+      ],
+      [
+        "Worked example: sample A",
+        "Divide the measured concentration by the saturation concentration, then multiply by 100. For A, 7.4 ÷ 8.2 × 100 gives about 90% saturation. Keep both measures: how far the percentage lies below 100% describes the relative deficit; mg/L tells you how much oxygen is actually dissolved per liter."
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Sample",
+        "Temperature (°C)",
+        "Measured DO (mg/L)",
+        "Saturation DO (mg/L)"
+      ],
+      "rows": [
+        [
+          "A",
+          "20",
+          "7.4",
+          "8.2"
+        ],
+        [
+          "B",
+          "30",
+          "6.1",
+          "6.8"
+        ],
+        [
+          "C",
+          "30",
+          "4.1",
+          "6.8"
+        ]
+      ]
+    },
+    "question": "Calculate percent saturation for B and C. Which sample is farthest below saturation as a percentage? Does the drop in mg/L from A to B by itself show increased oxygen demand? Name one useful follow-up to test an oxygen-demand explanation for C.",
+    "answer": "B is about 90% saturated and C about 60%. A and B have nearly the same percent saturation even though B has less oxygen per liter. The lower mg/L is consistent with the lower saturation concentration of warmer water; it does not by itself establish more oxygen demand. C has the largest percentage deficit. Compare biochemical oxygen demand (BOD) across matched samples to test for increased oxygen consumption. Repeated depth profiles at comparable times and tidal stages can help distinguish weak mixing from oxygen demand. Neither concentration nor percent saturation alone identifies the cause.",
+    "sources": [
+      "M-SATURATION-EPA",
+      "W02"
+    ],
+    "source_urls": [
+      "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1007NHX.TXT"
+    ]
+  },
+  {
+    "id": "wq-solids",
+    "chapter": "Water measurements as evidence",
+    "title": "Turbidity and solids are related, not identical",
+    "deck": "An optical reading is not a mass measurement.",
+    "kind": "text",
+    "panels": [
+      [
+        "See the distinction",
+        "Turbidity measures light scattering or related optical behavior under a defined method, commonly reported in NTU. Total solids includes dissolved and suspended material remaining under the stated analytical procedure. Salt can raise dissolved solids while leaving a solution visually clear; fine clay can strongly increase turbidity."
+      ],
+      [
+        "Effects on organisms",
+        "Suspended particles can reduce light for photosynthesis, carry attached contaminants, interfere with feeding and settle onto habitat. Larger mineral grains may settle rapidly while fine particles remain suspended. The same solids concentration can produce different turbidity for different particle sizes and compositions."
+      ],
+      [
+        "Choose the next test",
+        "If water becomes cloudy after rain, compare turbidity with suspended solids, nutrients and biological observations. If water is clear but conductivity rises, dissolved ions are a candidate explanation. Neither observation alone identifies a particular pollutant."
+      ],
+      [
+        "Match the instrument to the question",
+        "A turbidity meter compares scattered light with standards; dirty sample cells, bubbles and settling particles can distort readings. A solids test dries a measured sample volume and weighs the residue after subtracting the empty container mass. Divide residue mass by sample volume to obtain concentration. The drying and filtration protocol determines which material is counted; do not substitute an optical turbidity reading for that mass."
+      ]
+    ],
+    "question": "Can you convert every NTU reading to mg/L of solids using one universal factor?",
+    "answer": "No. Particle size, shape, composition and the measurement method affect the optical response. A local calibration may be useful for a particular sediment, but it is not universal.",
+    "sources": [
+      "W04",
+      "R01",
+      "M-SOLIDS",
+      "M-TURBIDITY"
+    ],
+    "source_urls": [
+      "https://www.usgs.gov/water-science-school/science/turbidity-and-water",
+      "https://archive.epa.gov/water/archive/web/html/vms58.html",
+      "https://archive.epa.gov/water/archive/web/html/vms55.html"
+    ]
+  },
+  {
+    "id": "wq-choptank-oysters",
+    "chapter": "Water measurements as evidence",
+    "title": "Does oyster filtration lower suspended solids everywhere?",
+    "deck": "Follow the particles after they leave the water.",
+    "kind": "text",
+    "panels": [
+      [
+        "Compare two model runs",
+        "Researchers simulated Maryland’s Choptank River and its creeks using a recent estimate of eastern oyster abundance and, separately, a scenario with no oysters. The table summarizes differences in predicted total suspended solids (TSS) for June 13 to August 2, 2010. Field samples helped evaluate the model; the differences between scenarios are predictions, not measurements from removing oysters."
+      ],
+      [
+        "Track where the particles go",
+        "Oysters filter particles from the water, but some of that material settles as organic deposits. Strong enough flow can lift deposited material into suspension again. The model authors also considered changes in phytoplankton growth. These processes can affect different parts of the estuary in different ways."
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Location",
+        "Predicted TSS with oysters vs. without"
+      ],
+      "rows": [
+        [
+          "Broad Creek and Harris Creek",
+          "Lower"
+        ],
+        [
+          "Parts of the upper and middle Choptank main channel",
+          "Higher"
+        ]
+      ]
+    },
+    "question": "Two-minute station: A teammate says filter feeders must lower suspended solids throughout the estuary. Which result makes you revise that claim? Propose one process that could help explain it and one field comparison that would test your idea.",
+    "answer": "TSS rose in parts of the main channel in this model run, so a local filtering effect does not predict the sign everywhere. To test whether deposits are returning to suspension, compare near-bottom organic suspended solids and current speed during comparable tides at multiple oyster and similar reference sites. Match depth and repeat at different flows. To test an alternative involving more phytoplankton, compare chlorophyll-a under comparable conditions. Neither a single turbidity reading nor the model difference establishes the cause.",
+    "sources": [
+      "R01",
+      "M-CHOPTANK-OYSTERS"
+    ],
+    "source_urls": []
+  },
+  {
+    "id": "wq-microbes-nutrients",
+    "chapter": "Water measurements as evidence",
+    "title": "Read nutrients and microbial indicators cautiously",
+    "deck": "Detection, risk and cause are different claims.",
+    "kind": "text",
+    "panels": [
+      [
+        "Nitrate and phosphate",
+        "These are nutrient measurements, not a complete inventory of nitrogen or phosphorus. Check whether a result is reported as the element or as the full ion before comparing numbers. Dissolved and total measurements also differ. A time series and nearby source information are more useful than a single unexplained value."
+      ],
+      [
+        "Fecal coliform",
+        "Fecal-coliform counts are indicators used to assess possible fecal contamination. They do not directly count every pathogen or uniquely identify a human source. Wildlife, livestock, sewage and sampling conditions can matter. Units may be counts per 100 mL under a particular method; compare methods as well as numbers."
+      ],
+      [
+        "Safety and inference",
+        "Do not culture unknown environmental microbes at home for this event or taste water. Part III is data interpretation, not a requirement to run these tests. A test result supports a bounded statement about the measured indicator, not a guarantee that water is safe or unsafe in every use."
+      ],
+      [
+        "Interpret a nutrient test",
+        "Many nitrate and phosphate methods use a reagent that creates color, then compare its intensity with standards. A blank checks background color or contamination. Filtration or digestion changes the nutrient fraction measured, so reactive phosphate and total phosphorus are not interchangeable. Check that the method works for the sample matrix and concentration range; a freshwater kit is not automatically suitable for seawater."
+      ]
+    ],
+    "question": "A downstream sample has more fecal-coliform colonies than an upstream sample. Can you conclude that a particular sewer is leaking?",
+    "answer": "Not from those two counts alone. The evidence supports investigating fecal contamination, but source tracking, repeated samples, flow information and other possible sources are needed.",
+    "sources": [
+      "R01",
+      "E02",
+      "M-NITRATE",
+      "M-PHOSPHATE"
+    ],
+    "source_urls": [
+      "https://www.epa.gov/nutrientpollution",
+      "https://archive.epa.gov/water/archive/web/html/vms57.html",
+      "https://archive.epa.gov/water/archive/web/html/vms56.html"
+    ]
+  },
+  {
+    "id": "wq-case-storm",
+    "chapter": "Put the evidence together",
+    "title": "Case study: after the storm",
+    "deck": "Separate observations, explanations and tests.",
+    "kind": "text",
+    "panels": [
+      [
+        "The supplied observations",
+        "This original practice dataset compares one station at the same tidal stage; the measurements are shown below. Salinity is practical salinity, not device % mass/volume. Nitrate is reported as nitrogen."
+      ],
+      [
+        "Build an explanation",
+        "The freshening and turbidity increase are consistent with runoff. The delayed oxygen decrease could reflect biological consumption following an organic or nutrient input, but temperature and stratification are alternatives or contributing factors. Notice that the largest oxygen change is not on the cloudiest day."
+      ],
+      [
+        "Test competing ideas",
+        "Request depth profiles, temperature, BOD, chlorophyll or algal observations, and repeated DO through the daily cycle. Compare a reference station and river discharge. A causal argument improves when it predicts observations beyond the ones used to invent it."
+      ]
+    ],
+    "question": "Name one conclusion supported directly by the dataset and one conclusion that remains a hypothesis.",
+    "answer": "Direct observation: DO fell from 7 to 3 mg/L over the sampled interval. Hypothesis: decomposition after runoff caused that fall. The mechanism needs additional evidence; the timing alone does not prove it.",
+    "sources": [
+      "R01"
+    ],
+    "source_urls": [],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Measurement",
+        "Before rain",
+        "1 day after",
+        "4 days after"
+      ],
+      "rows": [
+        [
+          "Practical salinity",
+          "25",
+          "15",
+          "22"
+        ],
+        [
+          "Turbidity (NTU)",
+          "4",
+          "35",
+          "8"
+        ],
+        [
+          "Nitrate (mg/L as N)",
+          "0.3",
+          "1.2",
+          "0.8"
+        ],
+        [
+          "DO (mg/L)",
+          "7",
+          "6",
+          "3"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wq-case-reef-heat",
+    "chapter": "Put the evidence together",
+    "title": "Florida Keys: heat today vs heat over time",
+    "deck": "Use real NOAA Coral Reef Watch observations from the 2023 marine heatwave.",
+    "kind": "text",
+    "panels": [
+      [
+        "Read the columns",
+        "Sea-surface temperature (SST) describes conditions on that date. The HotSpot is excess warmth above the local climatological warmest-month mean, not above the previous reading. NOAA reports SST from the satellite pixel at the region’s 90th-percentile HotSpot. That pixel can change from day to day; this is neither a regional average nor an individual reef’s thermometer reading."
+      ],
+      [
+        "How heat stress accumulates",
+        "Degree Heating Weeks (DHW) add the daily HotSpots of at least 1 °C from the latest 84 days, including today, then divide by seven to express the total in °C-weeks. A full week with a 2 °C HotSpot adds 2 °C-weeks if no older qualifying days drop out. Count the full 2 °C each day, not just the 1 °C above the cutoff."
+      ],
+      [
+        "Check the biological outcome",
+        "Surveys of marked brain and boulder corals found bleaching and different mortality among reefs. DHW tracks heat exposure, not tissue condition or survival. To test how a particular reef fared, revisit marked colonies and score whether living tissue remains."
+      ]
+    ],
+    "question": "Calculate the SST and DHW changes from August 15 to September 20. Explain why they ran in opposite directions and why DHW was still positive on October 15.",
+    "answer": "SST fell by 0.72 °C while DHW rose by 3.97 °C-weeks. September 20 was cooler than August 15 but its HotSpot still exceeded 1 °C. Across the interval, newly added heat exceeded old heat falling out of the window. October 15 added nothing, but earlier qualifying days remained in the 84-day window. The regional data alone do not tell you which corals died.",
+    "sources": [
+      "E15",
+      "E16",
+      "E17"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Date, 2023",
+        "SST (°C)",
+        "HotSpot (°C)",
+        "DHW (°C-weeks)"
+      ],
+      "rows": [
+        [
+          "Aug 15",
+          "32.18",
+          "2.51",
+          "18.33"
+        ],
+        [
+          "Sep 20",
+          "31.46",
+          "1.74",
+          "22.30"
+        ],
+        [
+          "Oct 15",
+          "29.92",
+          "0.37",
+          "14.36"
+        ]
+      ]
+    },
+    "source_urls": [
+      "https://coralreefwatch.noaa.gov/product/vs/data/florida_keys.txt",
+      "https://coralreefwatch.noaa.gov/product/5km/methodology.php",
+      "https://doi.org/10.3389/fmars.2024.1489273"
+    ]
+  },
+  {
+    "id": "wq-mixed-review",
+    "chapter": "Put the evidence together",
+    "title": "Diagnose oxygen and habitat changes together",
+    "deck": "Separate differences in oxygen supply, biological demand and sampling.",
+    "kind": "text",
+    "panels": [
+      [
+        "Scenario",
+        "An estuary receives a nutrient pulse. A shallow reef nearby has fewer grazers, increasing fleshy algae and some pale corals. Afternoon surface DO remains high, but bottom DO is low. The observations are deliberately incomplete."
+      ],
+      [
+        "Questions",
+        [
+          "Explain how high surface DO can coexist with low bottom DO.",
+          "Give two reasons pale corals cannot simply be counted as recently killed coral.",
+          "Describe one way reduced grazing and nutrient enrichment could interact.",
+          "Propose a sampling plan that distinguishes daily cycles from depth differences.",
+          "Name one datum that would help distinguish fishing pressure from poor water quality as the cause of fewer grazers.",
+          "A warm surface sample contains 7.2 mg/L DO and would hold 6.4 mg/L at saturation. A cooler bottom sample contains 4.8 mg/L and would hold 8.0 mg/L. Calculate percent saturation at each depth and explain what this adds to the comparison.",
+          "Two surveys find 18 parrotfish in 150 m² at Reef A and 12 in 75 m² at Reef B. Compare density per 100 m². Reef B had much clearer water. How does that affect the conclusion?"
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "Surface photosynthesis and air exchange can maintain high DO while bottom respiration depletes oxygen beneath a mixing barrier.",
+          "Living bleached tissue can expose the white skeleton, and color varies with lighting and tissue condition; assess tissue and follow change through time.",
+          "More nutrient supply may promote algae while fewer grazers reduce removal; both can increase competition with corals.",
+          "Sample matched surface and bottom stations repeatedly through day and night while recording salinity, temperature and tide.",
+          "Fishing effort or catch records, matched protected sites, size distributions and standardized surveys could help; no one datum guarantees a unique answer.",
+          "Surface saturation is 100 × 7.2 ÷ 6.4 = 112.5%. Bottom saturation is 100 × 4.8 ÷ 8.0 = 60%. The depth difference remains after accounting for differences in oxygen solubility. Surface photosynthesis or rapid physical change can contribute to supersaturation. Oxygen use or weak renewal could account for the bottom deficit. Repeat profiles over a day to separate these mechanisms.",
+          "Reef A has 12 fish per 100 m² and Reef B has 16. The smaller absolute count at B hides a higher observed density. Clearer water can improve detection and make B appear denser even at equal true density. Repeat matched transects and record detection conditions before attributing the difference to habitat quality."
+        ]
+      ]
+    ],
+    "question": "What makes a strong answer more than a list of facts?",
+    "answer": "It links observations to a plausible mechanism, states assumptions and alternatives, and proposes evidence that could distinguish them.",
+    "sources": [
+      "R01",
+      "E02",
+      "E03",
+      "R07",
+      "W01"
+    ],
+    "source_urls": [
+      "https://www.epa.gov/nutrientpollution",
+      "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "https://www.soinc.org/sites/default/files/uploaded_files/8-27-WQ-SAMPLE_MARINE-ESTUARYdocx.pdf",
+      "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water"
+    ]
+  }
+]

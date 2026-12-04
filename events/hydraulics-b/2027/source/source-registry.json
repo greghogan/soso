@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "id": "HY-RULES",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B64–B66",
+      "note": "National featured-trial scope, device, operation and scoring.",
+      "accessed": "2026-11-30",
+      "author": "Science Olympiad"
+    },
+    {
+      "id": "HY-TRIAL",
+      "title": "Featured trials and development process",
+      "url": "https://www.soinc.org/learn/trial-events",
+      "locator": "2027 featured trials",
+      "note": "National status and event description.",
+      "accessed": "2026-11-30",
+      "author": "Science Olympiad"
+    },
+    {
+      "id": "HY-VA",
+      "title": "Virginia Hydraulics trial",
+      "url": "https://www.virginiaso.org/events-bc/hydraulics",
+      "locator": "September 25, 2026, HY 1 and HY 2",
+      "note": "Virginia runs device testing only at its state trial.",
+      "accessed": "2026-11-30",
+      "author": "Virginia Science Olympiad"
+    },
+    {
+      "id": "HY-VA-SCORE",
+      "title": "Virginia Hydraulics B/C state-trial scoring workbook",
+      "url": "https://docs.google.com/spreadsheets/d/1zUod9If_nqyvRNX4ujEHKVTex34XfqXeb745SDP7DTU/edit",
+      "locator": "Scoring I3:M3 and S7:V7, September 27, 2026 revision",
+      "note": "State-only battery inputs and time calculation. Example runs in the guide are original practice.",
+      "accessed": "2026-11-30",
+      "author": "Virginia Science Olympiad"
+    },
+    {
+      "id": "HY-STATIC",
+      "title": "Fluid statics",
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-introduction-to-fluid-statics",
+      "locator": "Chapter 11, §§11.2–11.7",
+      "note": "Density, pressure measurement, Pascal, displacement and buoyancy.",
+      "accessed": "2026-11-30",
+      "author": "OpenStax"
+    },
+    {
+      "id": "HY-GAS",
+      "title": "The ideal gas law",
+      "url": "https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law",
+      "locator": "§13.3",
+      "note": "Absolute temperature, absolute pressure and fixed-variable gas-law cases.",
+      "accessed": "2026-11-30",
+      "author": "OpenStax"
+    },
+    {
+      "id": "HY-FLOW",
+      "title": "Fluid dynamics",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-introduction-to-fluid-dynamics-and-its-biological-and-medical-applications",
+      "locator": "Chapter 12, §§12.1–12.4",
+      "note": "Continuity, Bernoulli’s model, viscosity and real flow.",
+      "accessed": "2026-11-30",
+      "author": "OpenStax"
+    },
+    {
+      "id": "HY-WATER",
+      "title": "Selected Procedures for Volumetric Calibrations",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2013/NIST.IR.7383e2013.pdf",
+      "locator": "GLP 10, p. 5, Example Data",
+      "note": "Air-free and air-saturated water densities based on the Tanaka reference formulation.",
+      "accessed": "2026-11-30",
+      "author": "National Institute of Standards and Technology"
+    },
+    {
+      "id": "HY-POLICY",
+      "title": "Building and Tools Policy",
+      "url": "https://www.soinc.org/building-and-tools-policy",
+      "locator": "Student construction and assembly",
+      "note": "Construct and explain your own device.",
+      "accessed": "2026-11-30",
+      "author": "Science Olympiad"
+    },
+    {
+      "id": "HY-PURGE",
+      "title": "Syringe actuators for model limbs",
+      "url": "https://www.teachengineering.org/activities/hydraulic_joy",
+      "locator": "Preparation and Procedure",
+      "note": "Equal-height, water-filled syringe pairs. The limb is a teaching example.",
+      "accessed": "2026-11-30",
+      "author": "TeachEngineering"
+    },
+    {
+      "id": "HY-CELL",
+      "title": "Energizer 522 product data sheet",
+      "url": "https://data.energizer.com/pdfs/522.pdf",
+      "locator": "Industry standard dimensions and typical mass",
+      "note": "Representative practice object, not a mandated tournament brand.",
+      "accessed": "2026-11-30",
+      "author": "Energizer"
+    }
+  ]
+}

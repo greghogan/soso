@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who was in each group? · {{event_name}}</title>
+<style>
+:root { color-scheme: light; --paper: #f6f4ec; --text: #193645; --rule: #c9d3cb; --accent: #176343; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1.06rem/1.55 Georgia, serif; background: var(--paper); color: var(--text); }
+.model-header { padding: .8rem max(1rem, calc((100% - 65rem) / 2)); font: .95rem/1.45 system-ui, sans-serif; }
+.model-header a { color: inherit; }
+main { max-width: 67rem; margin: auto; padding: 1.4rem 1rem 3rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.55rem); margin: .4rem 0 .4rem; line-height: 1.1; }
+h2, legend, label, th, button, output, summary { font-family: system-ui, sans-serif; }
+h2 { font-size: 1.23rem; margin: 0 0 .65rem; }
+.lede { max-width: 68ch; margin: .65rem 0 1.5rem; }
+.mobile-result { display: none; }
+.workspace { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 1rem; align-items: start; }
+fieldset, .result, .practice { margin: 0; border: 1px solid var(--rule); background: #fff; padding: 1rem 1.2rem; min-width: 0; }
+legend { font-weight: 650; padding: 0 .35rem; }
+label { display: flex; gap: .65rem; justify-content: space-between; align-items: baseline; font-size: .96rem; margin-top: .75rem; }
+input[type=range] { margin: .5rem 0 .7rem; width: 100%; accent-color: var(--accent); }
+button { padding: .48rem .7rem; border: 1px solid var(--accent); color: var(--accent); background: #fff; border-radius: .25rem; cursor: pointer; margin: .65rem 0 .2rem; }
+:focus-visible { outline: 3px solid #ae5724; outline-offset: 3px; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-variant-numeric: tabular-nums; }
+caption { text-align: left; font-weight: bold; }
+td, th { text-align: left; border-bottom: 1px solid var(--rule); padding: .48rem .4rem; }
+th { font-size: .84rem; }
+.result p { font-size: .97rem; margin: .65rem 0 0; }
+.practice { margin-top: 1rem; }
+.practice p { max-width: 75ch; }
+summary { color: var(--accent); cursor: pointer; font-size: .95rem; }
+@media (max-width: 740px) {
+  .workspace { grid-template-columns: 1fr; }
+  .mobile-result { display: flex; justify-content: space-between; gap: .5rem; position: sticky; top: 0; z-index: 1; background: #e6eee7; border: 1px solid var(--rule); padding: .5rem .65rem; margin: 0 0 .85rem; font: .84rem/1.4 system-ui, sans-serif; }
+  fieldset, .result, .practice { padding: .75rem; }
+}
+</style>
+<script src="compare-risks.js" defer></script>
+</head>
+<body>
+<header class="model-header"></header>
+<main id="main">
+<h1>Who was in each group?</h1>
+<p class="lede">Two groups report injuries under hot and cool practice conditions. Their risks within each condition are fixed in this model. Change how many athletes in each group practice in the heat and see what happens to the overall comparison.</p>
+<p class="mobile-result" aria-hidden="true"><span>Crude risk ratio <strong id="mobile-crude">1.39</strong></span><span>Standardized <strong id="mobile-standard">0.58</strong></span></p>
+<div class="workspace">
+<form id="composition">
+<fieldset>
+<legend>Group composition</legend>
+<label for="policy">Policy group practicing in heat <output id="policy-value" for="policy">80%</output></label>
+<input id="policy" name="policy" type="range" min="0" max="100" step="5" value="80">
+<label for="comparison">Comparison group practicing in heat <output id="comparison-value" for="comparison">20%</output></label>
+<input id="comparison" name="comparison" type="range" min="0" max="100" step="5" value="20">
+<label for="standard">Standard population practicing in heat <output id="standard-value" for="standard">50%</output></label>
+<input id="standard" name="standard" type="range" min="0" max="100" step="5" value="50">
+<button type="reset">Reset group composition</button>
+</fieldset>
+<table>
+<caption>Fixed injury risks within each condition</caption>
+<thead><tr><th scope="col">Conditions</th><th scope="col">Policy</th><th scope="col">Comparison</th></tr></thead>
+<tbody><tr><th scope="row">Hot</th><td>15%</td><td>25%</td></tr><tr><th scope="row">Cool</th><td>2.5%</td><td>5%</td></tr></tbody>
+</table>
+</form>
+<section class="result" aria-labelledby="result-title">
+<h2 id="result-title">Overall injury risks</h2>
+<table>
+<thead><tr><th scope="col">Comparison</th><th scope="col">Policy</th><th scope="col">Comparison group</th><th scope="col">Risk ratio</th></tr></thead>
+<tbody>
+<tr><th scope="row">Each group’s own mix</th><td id="crude-policy">12.50%</td><td id="crude-comparison">9.00%</td><td id="crude-ratio">1.39</td></tr>
+<tr><th scope="row">Same standard mix</th><td id="standard-policy">8.75%</td><td id="standard-comparison">15.00%</td><td id="standard-ratio">0.58</td></tr>
+</tbody>
+</table>
+<p id="interpretation" role="status">The policy group has higher crude risk and lower standardized risk.</p>
+<p id="arithmetic">Policy crude calculation: 80% × 15% + 20% × 2.5% = 12.50%.</p>
+<p>Each standardized risk gives the same weight to hot and cool practice for both groups. A different standard may change the size of the comparison.</p>
+</section>
+</div>
+<section class="practice" aria-labelledby="practice-title">
+<h2 id="practice-title">Make the comparison reverse</h2>
+<p>Keep the comparison group at 20% hot. Starting from 20% hot for the policy group, predict which result can cross 1 as you increase the share through 80%. Use the same reference group throughout.</p>
+<details><summary>Show the explanation</summary><p>The crude ratio crosses 1 between 50% and 55% heat in the policy group. The comparison risk remains 9.00%. Policy risk is 8.75% at 50% heat and 9.38% at 55%, rounded. The adjusted ratio stays about 0.58 when the standard remains 50% hot. Both stratum-specific ratios also stay fixed.</p></details>
+<p>Now change the standard from 50% hot to 100% hot. What result does the standardized ratio approach?</p>
+<details><summary>Show the calculation</summary><p>At 100% hot both adjusted risks equal their hot-stratum risks. The ratio is 15% ÷ 25% = 0.60. At 0% hot it is 2.5% ÷ 5% = 0.50.</p></details>
+</section>
+<noscript><p>The tables show the starting groups. The worked comparisons remain available below the controls.</p></noscript>
+</main>
+</body>
+</html>

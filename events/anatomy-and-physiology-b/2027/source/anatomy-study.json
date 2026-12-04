@@ -1,0 +1,1163 @@
+[
+  {
+    "id": "apb-format",
+    "chapter": "Anatomy & Physiology in 2027",
+    "title": "A two-person station and one reference sheet",
+    "deck": "The 2027 season moves from the nervous system, special senses and endocrine signaling to respiration, digestion and immunity.",
+    "panels": [
+      [
+        "Competition format",
+        "A team of up to two has approximately 50 minutes. Bring writing utensils, up to two Class II calculators and one US Letter sheet with both sides available. Lamination or a sheet protector is permitted. Affixed labels and extra sheets are prohibited. The supervisor may use a written test or lab-practical stations. Preselected questions break ties."
+      ],
+      [
+        "Work in two passes",
+        "For a graph, one partner can read axes and values while the other checks units and identifies the governing relationship. For an image, agree on the orientation and the boundary being examined before assigning a label. A tissue name, a visible feature and its functional consequence give three places to earn credit in a station that asks for all three."
+      ],
+      [
+        "Returning to the 2023 system rotation",
+        "The 2023 exams practiced the same three body systems. In 2027, the additional respiratory, digestive and immune topics in Division B can be tested at State as well as National. The separate reference matches the current two-side allowance."
+      ]
+    ],
+    "question": "A station gives two volume-time curves and asks which sample moved less air during the first second. A teammate spots the lower plateau on trace A. What evidence actually answers the question?",
+    "answer": "Read both curves at one second from the start of expiration and compare their volumes in the stated units. The plateaus tell you the final expired volumes. An earlier value and a final value can rank the same two curves differently.",
+    "sources": [
+      "AP-BRULE",
+      "AP-SAMPLE"
+    ]
+  },
+  {
+    "id": "ap-air-route",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Follow air from the nasal cavity to the alveoli",
+    "deck": "Air moves through a branching conducting system before reaching exchange surfaces.",
+    "panels": [
+      [
+        "Orient the tract",
+        "Air entering through the nose travels through the nasal cavity, pharynx, larynx and trachea. The trachea divides into the right and left main bronchi. Lobar and segmental bronchi branch further into bronchioles. Terminal bronchioles end the conducting zone. Respiratory bronchioles, alveolar ducts and alveoli form the respiratory zone. Air entering through the mouth joins the route at the oropharynx."
+      ],
+      [
+        "Keep a tube open and clean",
+        "Cartilage supports the trachea and larger bronchi. Mucus traps particles and cilia move that layer toward the pharynx. Bronchioles lack cartilage and smooth muscle can change airway caliber. The right lung has three lobes. The left has two and a cardiac notch that accommodates the heart."
+      ],
+      [
+        "Cross to the blood",
+        "At an alveolus, a thin type I epithelial cell and capillary endothelium make a short exchange path. Type II alveolar cells secrete surfactant, which reduces surface tension at the air–liquid interface and helps keep alveoli open. Alveolar macrophages remove debris where the mucociliary escalator no longer reaches."
+      ]
+    ],
+    "question": "Bronchioles narrow while the alveolar walls remain intact. Distinguish the first limitation from the limitation caused by thickening the alveolar walls.",
+    "answer": "A narrower bronchiole raises resistance and reduces ventilation downstream for the same pressure difference. A thicker alveolar wall lengthens the diffusion path. The second change can impair transfer even when bulk airflow reaches the alveolus.",
+    "sources": [
+      "AP-R-AIR",
+      "AP-R-GAS"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/airway-route.svg",
+        "caption": "The conducting pathway ends at the terminal bronchiole. Gas exchange begins in the respiratory zone.",
+        "alt": "A three-part diagram follows air down a branching airway and enlarges the alveolus next to a capillary.",
+        "after_panel": 0,
+        "width_pt": 354,
+        "height_pt": 165,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-ventilation",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Explain inspiration with three pressures",
+    "deck": "Pressure differences move air. The pleural pressure difference helps the chest and lungs move together.",
+    "panels": [
+      [
+        "Quiet inspiration",
+        "The diaphragm contracts and descends while the external intercostals help lift the ribs. The thoracic cavity expands. Intrapleural pressure becomes more negative, expansion of the lung briefly lowers alveolar pressure below atmospheric pressure, and air enters. At the end of inspiration, the alveolar and atmospheric pressures equalize."
+      ],
+      [
+        "Quiet and forced expiration",
+        "When the inspiratory muscles relax, elastic recoil decreases lung volume and raises alveolar pressure above atmospheric pressure. Air moves out during quiet breathing without active expiratory muscle contraction. Forced expiration recruits abdominal muscles and expiratory portions of the internal intercostals. Accessory muscles can also assist a strong inspiration."
+      ],
+      [
+        "Pleural coupling",
+        "The visceral pleura covers the lung and the parietal pleura lines the chest wall. The thin liquid layer lets the surfaces slide while they remain mechanically coupled. Outside air entering the pleural space can greatly reduce the expanding pressure difference and let the lung recoil inward."
+      ]
+    ],
+    "question": "At the end of a quiet inhalation, the lungs are expanded and flow is zero. Compare alveolar pressure with atmospheric pressure and explain why the lungs are still expanded.",
+    "answer": "With open airways and no flow, alveolar and atmospheric pressures have equalized. Pleural pressure remains below alveolar pressure. The resulting positive pressure difference across the lung wall maintains expansion even though the pressure difference driving airflow is zero.",
+    "sources": [
+      "AP-R-AIR",
+      "AP-R-MECH"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/breathing-pressure.svg",
+        "caption": "During flow, alveolar pressure dips below atmospheric pressure on inspiration and rises above it on expiration. Values are schematic.",
+        "alt": "Two pressure traces share a breathing-cycle time axis. Alveolar pressure crosses atmospheric zero twice while pleural pressure stays negative.",
+        "after_panel": 2,
+        "width_pt": 354,
+        "height_pt": 165,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-breathing-patterns",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Separate breathing rate from effective ventilation",
+    "deck": "Minute ventilation describes total air moved. Alveolar ventilation excludes each breath's conducting-space volume.",
+    "panels": [
+      [
+        "Read rate, depth and pauses separately",
+        "Tidal volume is the amount moved per breath. The respiratory rate counts breaths per minute. Tachypnea and bradypnea describe fast and slow rates relative to context. Apnea is a pause in breathing. Hyperventilation means ventilation is high relative to carbon dioxide production, reducing arterial carbon dioxide. Fast breathing alone does not establish hyperventilation."
+      ],
+      [
+        "Dead space and effective volume",
+        "Air in the nose, trachea and conducting branches has no direct exchange with blood during its passage. Anatomical dead space is the volume of these conducting airways. Alveolar dead space is ventilated alveolar volume with little or no perfusion. For basic calculations with normal gas exchange, subtract the stated dead-space volume from tidal volume before multiplying by the rate."
+      ],
+      [
+        "Worked example · Separate the two rates",
+        "With 0.60 L tidal volume, 0.15 L dead space and 15 breaths per minute, minute ventilation is 0.60 × 15 = 9.0 L/min. Estimated alveolar ventilation is (0.60 − 0.15) × 15 = 6.75 L/min."
+      ]
+    ],
+    "question": "Two steady patterns each move 6.0 L/min. One uses 0.50 L breaths at 12 per minute and the other 0.25 L breaths at 24 per minute. Assume 0.15 L dead space for both. Calculate alveolar ventilation and explain the difference.",
+    "answer": "The deeper pattern supplies (0.50 − 0.15) × 12 = 4.2 L/min. The shallower pattern supplies (0.25 − 0.15) × 24 = 2.4 L/min. The same conducting-space volume is filled twice as often in the shallow pattern.",
+    "sources": [
+      "AP-R-MECH",
+      "AP-R-GAS"
+    ]
+  },
+  {
+    "id": "ap-spirogram",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Read tidal and reserve volumes from a spirogram",
+    "deck": "A volume is one measured interval. A capacity adds two or more volumes.",
+    "panels": [
+      [
+        "Use the landmarks on the volume axis",
+        "Tidal volume spans ordinary inspiration and expiration. Inspiratory reserve volume spans from the end of a quiet inspiration to maximal inspiration. Expiratory reserve volume spans from the end of quiet expiration to maximal expiration. Residual volume remains after maximal expiration."
+      ],
+      [
+        "Build a capacity from intervals",
+        "Vital capacity is tidal volume plus the two reserve volumes. Total lung capacity adds residual volume to vital capacity. Inspiratory capacity runs from the end of a quiet exhalation to maximum inflation. Functional residual capacity is expiratory reserve plus residual volume. A simple spirometer measures air moving across its sensor, so it cannot directly measure residual volume or a capacity containing it."
+      ],
+      [
+        "Forced and quiet maneuvers",
+        "Forced vital capacity is the total volume expelled during a sustained forced exhalation after full inspiration. FEV₁ is the volume expelled during its first second. A quiet tidal tracing, a slow vital capacity maneuver and a forced exhalation answer different questions."
+      ]
+    ],
+    "question": "A tracing shows tidal volume 0.45 L, inspiratory reserve 2.25 L and expiratory reserve 0.85 L. A separate measurement gives residual volume 1.10 L. Find vital capacity, functional residual capacity and total lung capacity.",
+    "answer": "Vital capacity is 0.45 + 2.25 + 0.85 = 3.55 L. Functional residual capacity is 0.85 + 1.10 = 1.95 L, the volume left after quiet exhalation. Total lung capacity is 3.55 + 1.10 = 4.65 L. Only the vital-capacity calculation can be completed from the stated spirometry volumes alone.",
+    "sources": [
+      "AP-R-MECH",
+      "AP-ATS"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/lung-volumes.svg",
+        "caption": "The three moving-volume intervals add to vital capacity. The residual interval needs a separate measurement.",
+        "alt": "A volume-time spirogram with tidal cycles, maximum inspiration, forced expiration, and brackets for four disjoint volume intervals.",
+        "after_panel": 0,
+        "width_pt": 354,
+        "height_pt": 163,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-observed-spirometry",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Compare two groups of measured forced exhalations",
+    "deck": "Selected survey groups differ in how quickly they expire air despite similar mean final volumes.",
+    "panels": [
+      [
+        "Match a fraction to the correct denominator",
+        "Read FEV₁ from the first second of forced expiration and FVC from the total forced exhaled volume. Divide the first value by the second in the same units. Two people can exhale nearly the same total volume yet reach it at different rates. A low fraction compared with an appropriate reference can indicate airflow obstruction."
+      ],
+      [
+        "Check the maneuver before the pattern",
+        "A cough or a false start can distort the first second. Stopping early can underestimate FVC and inflate the ratio. A low FVC with a preserved ratio needs more context. Total lung capacity provides the direct evidence for restriction."
+      ],
+      [
+        "Read the survey examples",
+        "The published NHANES summaries for selected group A average 2.318 L in one second and 3.556 L in total, with a mean individual fraction of 0.65. Group B averages 3.082 L in one second and 3.572 L in total, with a mean fraction of 0.86. The graph averages one acceptable baseline maneuver from each participant. At one second, group B is higher. Group A is still gaining volume at six seconds, so the fixed graph endpoint differs from mean FVC. The groups were chosen by their published ratios and volumes for comparison."
+      ]
+    ],
+    "question": "Two measurements give 2.16 L and 3.60 L for FEV₁ and FVC in A, and 2.70 L and 3.00 L in B. Calculate both fractions. A person says A has lower capacity because its fraction is lower. Use the values to respond.",
+    "answer": "The fractions are 0.60 for A and 0.90 for B. A actually expelled more volume in total, 3.60 L versus 3.00 L, while expelling a smaller fraction by one second. An interpretation about airflow or true restriction would also require quality checks, reference limits and, for restriction, a direct lung-volume measurement.",
+    "sources": [
+      "AP-NHANES",
+      "AP-NHRAW",
+      "AP-ATS"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/observed-spirometry.svg",
+        "caption": "Source: CDC/NCHS NHANES 2011–2012. Selected unweighted means use 12 and 76 records, respectively, over a common six-second interval. The two groups illustrate a measurement contrast. They do not estimate how common either pattern is.",
+        "alt": "Mean expired volume increases more slowly in solid group A than dashed group B. At six seconds, group A is visibly still rising.",
+        "after_panel": 2,
+        "width_pt": 390,
+        "height_pt": 178,
+        "print_width_pt": 402
+      }
+    ]
+  },
+  {
+    "id": "ap-gas-exchange",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Predict diffusion across an alveolar wall",
+    "deck": "The partial-pressure difference drives a gas. The membrane and its perfusion determine how much can cross.",
+    "panels": [
+      [
+        "Track each gas independently",
+        "Partial pressure represents the contribution of a gas to total pressure. Oxygen moves from the alveolar air toward the blood arriving in pulmonary capillaries, while carbon dioxide moves the other way. At systemic tissues, cells use oxygen and produce carbon dioxide, maintaining opposite gradients."
+      ],
+      [
+        "Change one term at a time",
+        "Diffusion increases with exchange area and the partial-pressure difference and decreases as the barrier thickens. Fluid can lengthen the path, and destruction of alveolar walls can reduce area. Ventilation supplies fresh gas and perfusion brings blood to collect it. An alveolus with ample airflow but little blood flow contributes little exchange."
+      ],
+      [
+        "The two gases can move in opposite directions at once",
+        "A typical alveolar-to-venous oxygen difference is much larger than the opposite carbon dioxide difference. Carbon dioxide is more soluble in tissue and diffuses readily. A smaller partial-pressure difference does not imply that carbon dioxide stops crossing."
+      ]
+    ],
+    "question": "In an exercise model, alveolar oxygen partial pressure is 102 mm Hg and the entering capillary value is 42 mm Hg. In a second model the two values are 76 and 42 mm Hg. Compare initial gradients and give a structural change that could further reduce oxygen transfer.",
+    "answer": "The first driving difference is 60 mm Hg and the second is 34 mm Hg, both from alveolus to blood. With other properties unchanged, the smaller difference supports slower initial transfer. Edema can lengthen the diffusion path and reduce transfer further.",
+    "sources": [
+      "AP-R-GAS",
+      "AP-NHLBI"
+    ]
+  },
+  {
+    "id": "ap-hemoglobin",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Read oxygen loading and unloading on the same curve",
+    "deck": "Hemoglobin saturation is the occupied fraction of its binding sites. Oxygen content also depends on how much hemoglobin is present.",
+    "panels": [
+      [
+        "Distinguish pressure, fraction and amount",
+        "Dissolved oxygen contributes to its partial pressure. Most blood oxygen is bound to hemoglobin. The saturation tells what fraction of available sites are occupied. Two samples at the same saturation can carry different oxygen amounts if their hemoglobin concentrations differ. For example, halving the amount of hemoglobin roughly halves the oxygen carried by hemoglobin at unchanged saturation."
+      ],
+      [
+        "Cooperativity bends the curve",
+        "Binding one oxygen increases hemoglobin's tendency to bind the next. Near high oxygen partial pressures the curve is flat, which helps preserve loading in the lungs across modest pressure changes. At intermediate pressures the steep region permits substantial unloading where tissues lower the partial pressure."
+      ],
+      [
+        "Move along the curve or shift the curve",
+        "A fall in tissue oxygen pressure moves the state along a given curve. Higher temperature, more carbon dioxide and lower pH favor a right shift under common physiological conditions. At the same oxygen partial pressure this decreases saturation and helps unloading in active tissue."
+      ]
+    ],
+    "question": "At a tissue oxygen partial pressure of 40 mm Hg, a sample's hemoglobin saturation falls from 75% to 68% when the sample warms. Which direction did the curve move and what does the lower saturation imply at that pressure?",
+    "answer": "The curve shifted to the right. At the same oxygen partial pressure the warmer blood holds a smaller fraction of its oxygen binding capacity, so more oxygen can unload. Exhalation, blood flow and hemoglobin concentration are separate variables.",
+    "sources": [
+      "AP-R-TRANSPORT",
+      "AP-R-GAS"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/oxygen-binding.svg",
+        "caption": "Schematic binding curves separate a change in oxygen partial pressure from a shift at the same pressure.",
+        "alt": "Two S-shaped oxygen saturation curves with a vertical comparison at 40 millimeters of mercury.",
+        "after_panel": 1,
+        "width_pt": 354,
+        "height_pt": 165,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-exercise-altitude",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Compare exercise with exposure to altitude",
+    "deck": "Exercise raises the demand for exchange. Altitude lowers the oxygen pressure available at the airway opening.",
+    "panels": [
+      [
+        "Exercise on level ground",
+        "Working muscle uses more oxygen and produces more carbon dioxide. Ventilation and cardiac output increase. Warmer, more acidic active tissues favor oxygen unloading. At a moderate steady workload, arterial oxygen and carbon dioxide can remain close to resting values despite much higher fluxes."
+      ],
+      [
+        "Arrival at altitude",
+        "The fraction of oxygen in dry air stays near 21%, but a lower barometric pressure means a lower inspired oxygen partial pressure. Peripheral chemoreceptors drive ventilation upward. Increased ventilation removes carbon dioxide, tending to raise blood pH initially."
+      ],
+      [
+        "Adaptation takes time",
+        "The kidneys compensate for sustained alkalosis by adjusting bicarbonate handling. Over longer exposure, signaling that includes erythropoietin can raise red-cell mass and oxygen-carrying capacity. The time scales of immediate ventilation, kidney compensation and new red cells differ."
+      ]
+    ],
+    "question": "Why can a person breathe more at altitude even when the fraction of oxygen in dry outdoor air remains about 21%? Predict the direction of immediate blood carbon dioxide change if carbon dioxide production stays fixed.",
+    "answer": "Total atmospheric pressure falls, so oxygen partial pressure falls even at unchanged fraction. The fall in arterial oxygen stimulates peripheral chemoreceptors and ventilation increases. With production fixed, greater effective ventilation removes more carbon dioxide and arterial carbon dioxide tends to fall.",
+    "sources": [
+      "AP-R-MECH",
+      "AP-R-TRANSPORT",
+      "AP-ALTITUDE"
+    ]
+  },
+  {
+    "id": "ap-respiratory-patterns",
+    "chapter": "Ventilation and gas exchange",
+    "title": "Localize a respiratory disorder by what limits exchange",
+    "deck": "Airway narrowing, alveolar filling and impaired clearance leave different evidence even when breathlessness overlaps.",
+    "panels": [
+      [
+        "Asthma and chronic obstruction",
+        "Asthma involves inflamed, responsive airways that can narrow with smooth-muscle contraction, swelling and mucus. Symptoms and airflow obstruction often vary. COPD causes persistent airflow limitation, commonly through small-airway disease and emphysema. Emphysema destroys alveolar walls, lowering recoil and exchange area. Chronic bronchitis describes a pattern of chronic productive cough, frequently associated with COPD."
+      ],
+      [
+        "Mucus, filling and sleep",
+        "Cystic fibrosis alters epithelial salt and water movement. Thick secretions impair clearance and can also block pancreatic ducts. Pneumonia can inflame alveoli and fill them with fluid and inflammatory cells, compromising gas exchange. Obstructive sleep apnea involves recurrent upper-airway collapse during sleep. In central sleep apnea the breathing drive pauses."
+      ],
+      [
+        "Use more than breathlessness",
+        "Pair symptoms with the named situation and specimen evidence. Variable awake wheeze, chronic productive cough, low recoil, a new alveolar opacity, thick secretions across organs and repeated nighttime pauses point to different mechanisms even if symptoms share a label."
+      ]
+    ],
+    "question": "Sample A has episodes of wheeze with substantial between-episode improvement in airflow. Sample B shows progressive exertional breathlessness and loss of alveolar walls. Which mechanism is more likely in each, and why could both produce expiratory obstruction?",
+    "answer": "A fits variable airway narrowing, as in asthma. B fits emphysema, where loss of elastic recoil and attachments around small airways makes them collapse more readily during expiration. Both limit flow, but the affected structures and time courses differ.",
+    "sources": [
+      "AP-NHLBI",
+      "AP-LUNG-CARE",
+      "AP-ATS"
+    ]
+  },
+  {
+    "id": "ap-breath-control",
+    "chapter": "Respiratory regulation and disorders · State and National",
+    "title": "Trace a change in blood chemistry to the next breath",
+    "deck": "Sensors report arterial or brain-fluid chemistry. Brainstem networks adjust respiratory muscle activity.",
+    "panels": [
+      [
+        "Rhythm and effectors",
+        "Brainstem circuits in the medulla help generate the respiratory rhythm, and pontine networks shape it. Descending signals activate spinal motor neurons, including those that drive the diaphragm through the phrenic nerves. The result changes tidal volume, rate, or both."
+      ],
+      [
+        "Place the sensors",
+        "Carbon dioxide crosses into brain fluid, where conversion to bicarbonate produces hydrogen ions. Central chemoreceptor pathways respond primarily to local pH associated with carbon dioxide. Carotid and aortic bodies detect arterial oxygen and also respond to carbon dioxide and pH. Peripheral oxygen drive becomes especially important when arterial oxygen pressure drops substantially."
+      ],
+      [
+        "Separate a chemical perturbation from its compensation",
+        "At equal metabolism, less effective ventilation retains carbon dioxide. More effective ventilation clears it. A primary fall in pH from a metabolic cause can stimulate breathing, reducing carbon dioxide as compensation for a different initiating process."
+      ]
+    ],
+    "question": "At steady metabolism, a sustained reduction in effective ventilation raises arterial carbon dioxide. Predict the direction of pH change and the expected ventilatory response with intact feedback.",
+    "answer": "Carbon dioxide retention favors more hydrogen ions and a fall in pH. Central chemoreceptor pathways detect the resulting change in surrounding fluid, while peripheral chemoreceptors also report arterial changes. Increased ventilatory drive helps remove carbon dioxide and opposes the initiating change.",
+    "sources": [
+      "AP-R-MECH",
+      "AP-R-TRANSPORT"
+    ]
+  },
+  {
+    "id": "ap-lung-injury",
+    "chapter": "Respiratory regulation and disorders · State and National",
+    "title": "Compare pleural, alveolar and interstitial injury",
+    "deck": "Compartment, exposure and time course organize the longer disease list.",
+    "panels": [
+      [
+        "Pleura, fluid and scar",
+        "Pleurisy is pleural inflammation. Pain from pleural irritation may be sharper with deep breathing. Pulmonary edema is fluid accumulation in lung interstitium and potentially alveoli. Pulmonary fibrosis involves interstitial scarring and can lower compliance and impair diffusion. The location of fluid or scar tells you what can no longer function normally."
+      ],
+      [
+        "Compare exposure histories",
+        "Silicosis follows crystalline silica exposure, coal workers’ pneumoconiosis follows coal-mine dust exposure, and asbestosis follows asbestos exposure. All involve inhaled dust or fibers and tissue response. Exposure control aims to prevent new damage. Tuberculosis is an infection, with latent and active disease distinguished by clinical and laboratory evidence. Active pulmonary disease requires appropriate care and infection-control measures."
+      ],
+      [
+        "Lung cancer and intervention principles",
+        "Small-cell and non-small-cell lung cancers are distinct pathological groups. Small-cell typically grows and spreads rapidly. Subtype and stage guide treatment, so symptoms alone do not identify type. Bronchodilators reduce smooth-muscle narrowing, anti-inflammatory treatments reduce airway inflammation, positive airway pressure can reduce obstructive sleep apnea, and treatments for pneumonia and tuberculosis address the cause. Avoiding tobacco and controlling harmful exposures reduce preventable risks. Fluid, scar, cancer and airway disease call for different approaches."
+      ],
+      [
+        "Compare treatment goals",
+        "For selected cystic fibrosis variants, CFTR modulators improve function of the altered airway transport protein. Airway clearance addresses mucus buildup. In pulmonary fibrosis, antifibrotic treatment can slow some forms of scarring, and oxygen supports the exchange function that is already impaired. Edema care addresses its cause, such as elevated vascular pressures. Pain control for pleurisy and treatment of its underlying cause address different problems."
+      ]
+    ],
+    "question": "An occupational history describes dust from cutting engineered stone. Testing suggests interstitial scarring and greater effort to expand the lungs. Which listed exposure-related disorder fits and what functional property has changed?",
+    "answer": "Silicosis fits exposure to respirable crystalline silica. Scarring can reduce lung compliance, meaning a larger expanding pressure is required for the same volume change. A dust history supports the explanation, while imaging and clinical assessment establish the diagnosis.",
+    "sources": [
+      "AP-NHLBI",
+      "AP-DUST",
+      "AP-TB",
+      "AP-LUNG-CANCER",
+      "AP-LUNG-CARE",
+      "AP-CF-CARE",
+      "AP-FIBROSIS-CARE"
+    ]
+  },
+  {
+    "id": "ap-food-route",
+    "chapter": "The digestive tract and a meal",
+    "title": "Trace food, bile and pancreatic juice along different routes",
+    "deck": "The alimentary canal has a continuous lumen. Accessory organs send material into it without receiving the meal.",
+    "panels": [
+      [
+        "The meal passes through the lumen",
+        "Teeth mechanically break food, and the tongue mixes it with saliva and moves a bolus toward the pharynx. Swallowing routes the bolus into the esophagus, which moves it to the stomach. The stomach mixes its contents into chyme. The pylorus releases chyme into the duodenum, then material passes through the jejunum, ileum, cecum, colon, rectum and anal canal."
+      ],
+      [
+        "Secretions join the meal",
+        "Salivary glands send saliva to the mouth. The liver produces bile, and the gallbladder stores and concentrates it. Bile enters the duodenum through bile ducts. The exocrine pancreas sends enzymes and bicarbonate through pancreatic ducts. Endocrine pancreatic hormones enter blood."
+      ],
+      [
+        "Open and close the right gate",
+        "The lower esophageal sphincter reduces backflow into the esophagus. The pyloric sphincter regulates delivery out of the stomach. The ileocecal valve separates the end of the small intestine from the cecum. Each has a different upstream and downstream compartment."
+      ]
+    ],
+    "question": "A blockage sits in the common bile duct upstream of the point where it joins the pancreatic duct. The pancreatic duct and their common exit into the duodenum are open. Which contribution is lost and which routes still work?",
+    "answer": "Bile delivery is interrupted while pancreatic enzyme and bicarbonate secretion can still enter through its own open duct in this scenario. Bile helps make lipids available to lipases and supports uptake of the products. The normal food route through the duodenum remains open.",
+    "sources": [
+      "AP-D-INTRO",
+      "AP-D-ACCESS",
+      "AP-D-SMALL"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/digestive-routes.svg",
+        "caption": "Food remains within the alimentary canal. Ducts carry bile and pancreatic juice to the duodenum.",
+        "alt": "A diagram separates the food pathway from liver, gallbladder and pancreas ducts at the duodenum.",
+        "after_panel": 0,
+        "width_pt": 354,
+        "height_pt": 165,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-gut-wall",
+    "chapter": "The digestive tract and a meal",
+    "title": "Orient a gut-wall section from lumen to outer surface",
+    "deck": "Recognize four layers by their jobs and position.",
+    "panels": [
+      [
+        "Mucosa and submucosa",
+        "The mucosa faces the lumen. It contains epithelium, the supporting lamina propria and a thin muscularis mucosae. Depending on region it protects, secretes or absorbs. The submucosa lies beneath it and carries connective tissue, larger blood and lymph vessels, and a nerve plexus. Some regions also place glands in it."
+      ],
+      [
+        "Muscularis externa",
+        "The muscularis externa generally has inner circular and outer longitudinal muscle. Circular contraction narrows the lumen. Longitudinal contraction shortens a segment. The myenteric nerve plexus lies between the muscle layers. The stomach has an additional oblique muscle component that aids mixing."
+      ],
+      [
+        "Serosa or adventitia",
+        "The outer coat is serosa where the organ has a mesothelium-covered surface. Elsewhere an adventitia of connective tissue anchors it to surroundings. The outer layer helps orient a section, but the mucosa often provides the fastest evidence for organ identity."
+      ]
+    ],
+    "question": "A labeled section has a thin muscle strip immediately below the lamina propria and a much thicker circular muscle layer deeper in the wall. Name the two layers and explain which moves a bolus.",
+    "answer": "The inner strip is the muscularis mucosae, part of the mucosa. It moves the local lining. The thick deeper layer belongs to the muscularis externa. Its coordinated contractions, with the longitudinal layer, contribute to propulsion.",
+    "sources": [
+      "AP-D-INTRO",
+      "AP-D-MOTION"
+    ]
+  },
+  {
+    "id": "ap-lining",
+    "chapter": "The digestive tract and a meal",
+    "title": "Identify four digestive linings by their surface",
+    "deck": "A protective lining, a secretory lining and two absorptive linings solve different problems.",
+    "panels": [
+      [
+        "Esophagus and stomach",
+        "The esophagus uses layers of flat, nonkeratinized stratified squamous epithelium to withstand abrasion from food. The stomach has simple columnar surface mucous cells and gastric pits leading to glands. In the acid-secreting region, parietal cells release acid and intrinsic factor, while chief cells release pepsinogen."
+      ],
+      [
+        "Small intestine and colon",
+        "The small intestine presents villi and brush-border microvilli, which increase the absorptive surface. A villus contains blood capillaries and a lymphatic lacteal. The colon lacks villi and has straight crypts with many goblet cells and absorptive cells. A crypt is a depression or gland, whereas a villus projects toward the lumen."
+      ],
+      [
+        "Check cut direction",
+        "An oblique cut through a villus can show an isolated circular profile. Find a continuous lumen-facing edge before counting projections. Look across a broad view and use a close-up to confirm an epithelial feature."
+      ]
+    ],
+    "question": "One unlabeled tissue shows fingerlike projections with a thin surface. Another shows closely packed straight gland openings and many pale mucus-secreting cells, with a flat luminal edge. Identify both and explain why the projections matter.",
+    "answer": "The first is small intestine. Villi add surface area and bring transport structures close to the lumen. The second fits colon, where crypts and goblet cells support absorption of residual water and movement of compacting contents. A clear luminal edge matters because a folded or tilted section can disguise these structures.",
+    "sources": [
+      "AP-D-FOOD",
+      "AP-D-STOMACH",
+      "AP-D-SMALL"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/lining-comparison.svg",
+        "caption": "Read the outline first, then the surface cells. The drawings emphasize relative structure, so their widths do not establish tissue scale.",
+        "alt": "Four labeled drawings show layered esophagus, stomach pits, small-intestinal villi with crypts, and colon crypts with a flat surface.",
+        "after_panel": 1,
+        "width_pt": 388,
+        "height_pt": 173,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-villus-sections",
+    "chapter": "The digestive tract and a meal",
+    "title": "Recognize a villus cut across its long axis",
+    "deck": "Read the section plane and the visible epithelium before naming an organ.",
+    "panels": [
+      [
+        "Different views answer different questions",
+        "In the ileal cross-section, darker cells mark the edges around many repeated villus cores. In the colonic close-up, the epithelial sheet borders a light open space on the right and includes large pale goblet cells. These two views emphasize different features. The source images supply no scale bars, so their apparent sizes cannot be compared."
+      ]
+    ],
+    "question": "The ileum contains numerous round profiles outlined by epithelium. Why can these be villi even though they do not look like the usual fingerlike diagram? In the colonic detail, which pale features lie within the epithelial layer?",
+    "answer": "The cutting plane crosses the villi, so each projection appears as a separate profile with an epithelial rim around a core. The pale, cup-shaped areas in the colon detail are the mucus-containing regions of goblet cells. This close view alone does not show the full depth of the colonic crypts.",
+    "sources": [
+      "AP-D-SMALL"
+    ],
+    "compare_figures": "Observed normal mucosa · H&E stain",
+    "figures": [
+      {
+        "file": "assets/observations/ileum.jpg",
+        "source_id": "apb-ileum-histology",
+        "caption": "Terminal ileum. A crosswise cut turns the villi into rounded profiles with pale gaps between them.",
+        "alt": "Many rounded intestinal villus profiles with dark-stained epithelial rims and internal cells.",
+        "after_panel": 0,
+        "width_pt": 222,
+        "height_pt": 157
+      },
+      {
+        "file": "assets/observations/colon.jpg",
+        "source_id": "apb-colon-histology",
+        "caption": "Colon. In this detail, pale goblet cells interrupt the darker epithelial border beside the lumen.",
+        "alt": "Curved band of dark columnar cells with large pale goblet-cell cups along an open edge.",
+        "after_panel": 0,
+        "width_pt": 222,
+        "height_pt": 157
+      }
+    ]
+  },
+  {
+    "id": "ap-gut-motion",
+    "chapter": "The digestive tract and a meal",
+    "title": "Separate propulsion, mixing and chemical breakdown",
+    "deck": "Movement changes where food and enzymes meet. Chemical digestion changes the molecules.",
+    "panels": [
+      [
+        "Movement within the tube",
+        "In peristalsis, coordinated contraction behind a bolus and relaxation ahead move it forward. Segmentation alternates local contractions that mix small-intestinal contents with secretions and repeatedly bring them near the wall. Gastric churning mixes a meal with acid and enzymes and meters delivery through the pylorus."
+      ],
+      [
+        "Mechanical changes can assist chemical changes",
+        "Chewing and churning alter size and distribution. Bile emulsifies lipids, increasing the accessible surface. Enzymes then cut chemical bonds by hydrolysis. Amylase acts on starch. Proteases act on proteins or peptides. Lipases act on lipids."
+      ],
+      [
+        "Worked example · Track products",
+        "Suppose two tubes each start with the same mass of starch. Tube A is stirred without enzyme, while tube B has active amylase and is also stirred. If shorter carbohydrate products increase only in B, the evidence supports chemical digestion by the enzyme under those conditions."
+      ]
+    ],
+    "question": "A station shows fat droplets getting smaller as bile mixes with them while the total number of triglyceride molecules remains unchanged. Classify this step and say what measurement would show chemical digestion.",
+    "answer": "Emulsification disperses the fat into smaller droplets and increases the interface available to enzymes. It is a physical change. Detecting products such as fatty acids and monoacylglycerols produced by lipase would support chemical digestion.",
+    "sources": [
+      "AP-D-MOTION",
+      "AP-D-CHEM"
+    ]
+  },
+  {
+    "id": "ap-carbohydrate",
+    "chapter": "The digestive tract and a meal",
+    "title": "Trace starch and lactose into absorbable sugars",
+    "deck": "The final step for many carbohydrates happens at enzymes attached to the small-intestinal lining.",
+    "panels": [
+      [
+        "Starch takes more than one step",
+        "Salivary amylase begins hydrolyzing starch in the mouth. Acidic conditions in the stomach diminish its activity. Pancreatic amylase acts in the small intestine to form shorter carbohydrates. Brush-border enzymes finish the work to release absorbable monosaccharides."
+      ],
+      [
+        "Disaccharides need the matching enzyme",
+        "Lactase breaks lactose into glucose and galactose. Sucrase splits sucrose into glucose and fructose. Brush-border maltase releases glucose from maltose. The small intestine transports these individual sugars into epithelial cells, then into blood on the portal route toward the liver."
+      ],
+      [
+        "The consequence of incomplete digestion",
+        "Unabsorbed lactose retains water in the gut and can be fermented in the colon, producing gas. The local digestion problem explains why cramps, bloating and loose stool can appear together after lactose exposure. An immune reaction to milk proteins uses a different mechanism."
+      ]
+    ],
+    "question": "A station finds normal starch digestion but very little glucose or galactose produced from lactose in a small-intestinal brush-border sample. Which step is affected, and why can the result coexist with normal starch digestion?",
+    "answer": "Low lactase activity would impair splitting lactose into glucose and galactose. Amylases and other brush-border enzymes handle starch and its fragments. Damage or low expression of one enzyme can disproportionately affect its own substrate.",
+    "sources": [
+      "AP-D-CHEM",
+      "AP-GI"
+    ]
+  },
+  {
+    "id": "ap-protein",
+    "chapter": "The digestive tract and a meal",
+    "title": "Follow protein digestion through two pH environments",
+    "deck": "Stomach acid unfolds proteins and helps activate pepsin. The small intestine completes much of the breakdown and absorption.",
+    "panels": [
+      [
+        "Stomach conditions",
+        "Parietal cells secrete acid. Acidity helps denature dietary proteins and converts pepsinogen into active pepsin. Pepsin cuts some peptide bonds, creating shorter chains. Mucus and local bicarbonate help protect the epithelial surface against the lumen contents."
+      ],
+      [
+        "Duodenal conditions",
+        "Pancreatic duct cells deliver bicarbonate-rich fluid that neutralizes acidic chyme. Pancreatic proteases are delivered as inactive precursors. Brush-border enteropeptidase activates trypsin, which activates several other pancreatic proteases."
+      ],
+      [
+        "From peptides to the portal route",
+        "Pancreatic and brush-border peptidases create small peptides and amino acids. Epithelial transporters take up amino acids and short peptides. Many absorbed short peptides are split inside the epithelial cell. Amino acids enter blood and reach the liver through the portal circulation."
+      ]
+    ],
+    "question": "A pancreas sends enzymes into the intestine, but its bicarbonate secretion falls. Why could protein digestion decline even when the amount of enzyme delivered stays the same?",
+    "answer": "Acidic chyme is neutralized less effectively. Pancreatic proteases work best in a less acidic environment than pepsin does, so reduced bicarbonate can lower the enzymes' effectiveness even when enzyme quantity is unchanged.",
+    "sources": [
+      "AP-D-STOMACH",
+      "AP-D-ACCESS",
+      "AP-D-CHEM"
+    ]
+  },
+  {
+    "id": "ap-fat",
+    "chapter": "The digestive tract and a meal",
+    "title": "Follow dietary fat from a droplet to lymph",
+    "deck": "Bile salts and lipase cooperate before a different transport route carries most long-chain lipids away.",
+    "panels": [
+      [
+        "Emulsion and hydrolysis",
+        "Bile salts disperse fat and help pancreatic lipase reach its surface. Lipase hydrolyzes triglycerides into smaller lipid products. Mixed micelles keep products dispersed and deliver them near the intestinal cell membrane."
+      ],
+      [
+        "Micelles and chylomicrons have different jobs",
+        "A micelle delivers lipids to the epithelial surface from the lumen. Within the cell, many long-chain lipid products are reassembled into triglycerides and packaged as chylomicrons. Chylomicrons enter lacteals and pass through lymph before reaching venous blood. Many short-chain products instead reach portal blood."
+      ],
+      [
+        "Vitamins and a missing contribution",
+        "Normal bile delivery and lipid handling support absorption of vitamins A, D, E and K. A deficit in bile delivery, pancreatic lipase or intestinal absorptive surface can all reduce fat uptake. Their anatomical locations and accompanying findings differ."
+      ]
+    ],
+    "question": "A small-intestinal villus retains its blood capillaries but its lacteal is obstructed. Name two products likely to enter blood through the capillaries and one package whose exit is impaired.",
+    "answer": "Glucose and amino acids can still enter villus blood capillaries. Chylomicrons, the particles carrying much of the absorbed long-chain fat, normally enter the lacteal. Impaired lymphatic exit especially affects that path.",
+    "sources": [
+      "AP-D-ACCESS",
+      "AP-D-CHEM",
+      "AP-D-SMALL"
+    ]
+  },
+  {
+    "id": "ap-transit-water",
+    "chapter": "The digestive tract and a meal",
+    "title": "Read a transit timeline and account for water loss",
+    "deck": "Time in a region answers a different question from the quantity absorbed there.",
+    "panels": [
+      [
+        "Track a marker across boundaries",
+        "A single timestamp at each boundary allows the elapsed time between them to be calculated. If a marker enters the duodenum at hour 2, crosses the ileocecal valve at hour 7 and passes the rectum at hour 25, it spent 5 hours or 20% of the measured interval in the small intestine. These are example values, and transit varies."
+      ],
+      [
+        "A water balance includes secretions",
+        "Digestive secretions add substantial water to the lumen. Most of the total is reabsorbed by the small intestine. The colon recovers much of what remains and helps turn contents into stool. Net movement depends on dissolved particles, secretion, absorption and transit."
+      ],
+      [
+        "Exercise and obesity change the context",
+        "Intense or prolonged exercise can redistribute blood away from the gut and contribute to nausea, cramps or loose stool, especially with heat or dehydration. Obesity is associated with higher risks of conditions such as reflux, gallstones and metabolic liver disease. A single bout of exercise or a body-size measurement cannot establish a digestive diagnosis."
+      ]
+    ],
+    "question": "A marker passes the pylorus 4 hours after a meal, the ileocecal valve at 9 hours and exits at 24 hours. What fraction of this marker's observed total time was between the two valves? Does that fraction tell where water was mostly absorbed?",
+    "answer": "The marker took 5 hours to cross the small intestine, or about 21% of the total 24 hours. Residence time alone gives no absorbed volume. The small intestine usually absorbs most water, and the colon recovers much of the remainder.",
+    "sources": [
+      "AP-D-CHEM",
+      "AP-GUT-HEALTH",
+      "AP-SAMPLE",
+      "AP-EXERCISE-GI",
+      "AP-GI",
+      "AP-HEPATIC"
+    ]
+  },
+  {
+    "id": "ap-digestive-patterns",
+    "chapter": "The digestive tract and a meal",
+    "title": "Locate digestive disorders from the tissue and time course",
+    "deck": "One symptom can arise from a surface injury, an enzyme deficit, inflammation or abnormal growth.",
+    "panels": [
+      [
+        "Upper-tract injury and large-volume water loss",
+        "Gastric and duodenal ulcers are breaks in the lining. Infection with H. pylori and use of certain anti-inflammatory medicines are common causes of peptic ulcers. Diarrhea is a symptom rather than one disease. It can result from impaired absorption, retained solute, excess secretion, altered transit or inflammation."
+      ],
+      [
+        "Inflammation at a named organ",
+        "Hepatitis is liver inflammation with several possible causes. Impaired bilirubin processing or excretion can contribute to jaundice. In a classic appendicitis case, early diffuse pain localizes near the appendix as inflammation irritates the nearby lining."
+      ],
+      [
+        "Cancers differ by site",
+        "Esophageal cancer may interfere with swallowing. Stomach and colorectal cancers can bleed, with the pattern depending on site. Pancreatic tumors near the bile duct can impair bile flow. These clues locate affected structures but diagnosis relies on additional evidence such as imaging, endoscopy and tissue examination."
+      ]
+    ],
+    "question": "A station compares watery stool after lactose with upper abdominal pain and an ulcer crater visible in the first section of small intestine. Identify the affected process and region in each example.",
+    "answer": "The lactose case points to an intestinal brush-border enzyme deficit and retained luminal solute. The second finding is a duodenal ulcer, a lesion of the mucosal surface of the first part of the small intestine. Pain or diarrhea by themselves are less specific than those clues.",
+    "sources": [
+      "AP-GI",
+      "AP-NCI-GI",
+      "AP-GUT-HEALTH"
+    ]
+  },
+  {
+    "id": "ap-state-liver",
+    "chapter": "Digestive disorders and accessory organs · State and National",
+    "title": "Distinguish liver, gallbladder and pancreatic jobs",
+    "deck": "A secretion's origin, storage and route are three distinct coordinates.",
+    "panels": [
+      [
+        "Follow blood and bile in different directions",
+        "Blood arriving from the gut enters the liver through the hepatic portal vein. Hepatocytes process absorbed compounds, store or release glucose, and make bile. Blood flows through sinusoids past hepatocytes before reaching hepatic veins. Bile enters its own canaliculi and ducts and can be stored in the gallbladder."
+      ],
+      [
+        "Look for the resident macrophages",
+        "Kupffer cells occupy the sinusoidal environment. They clear particles and help coordinate immune responses to material in portal blood. Their job differs from bile production by hepatocytes and from the release of pancreatic digestive enzymes."
+      ],
+      [
+        "Pancreatic acini, ducts and islets",
+        "Acinar cells supply digestive enzymes. Duct cells add bicarbonate-rich fluid. Endocrine cells in islets release hormones such as insulin and glucagon into blood. A question about the delivery of bicarbonate and one about blood glucose require different pathways."
+      ]
+    ],
+    "question": "A damaged liver sinusoid loses many Kupffer cells, while the pancreatic duct remains normal. Which function is directly reduced and which nearby digestive process can continue?",
+    "answer": "Kupffer cells are resident macrophages that remove particles and respond to material arriving in liver blood. Losing them reduces that local immune and clearance function. A functioning exocrine pancreas can still deliver bicarbonate and digestive enzymes to the duodenum.",
+    "sources": [
+      "AP-D-ACCESS",
+      "AP-HEPATIC"
+    ]
+  },
+  {
+    "id": "ap-state-gut-disease",
+    "chapter": "Digestive disorders and accessory organs · State and National",
+    "title": "Separate reflux, ulcers, inflammatory bowel disease and celiac disease",
+    "deck": "Mechanism, distribution and depth distinguish disorders that share pain or diarrhea.",
+    "panels": [
+      [
+        "Reflux and an ulcer",
+        "In gastroesophageal reflux disease, repeated backflow exposes esophageal tissue to stomach contents. Peptic ulcer disease involves a mucosal lesion in the stomach or duodenum. Reducing acidity can reduce ongoing injury in appropriate cases. When H. pylori is the cause of an ulcer, addressing that infection is also important."
+      ],
+      [
+        "Inflammation and the bowel wall",
+        "Ulcerative colitis usually starts at the rectum and involves continuous areas of colonic mucosa. Crohn’s can affect different regions with intervening spared segments and can extend through the wall. Anti-inflammatory or immune-directed approaches can address inflammatory bowel disease, while surgery has different roles depending on the disorder and complication."
+      ],
+      [
+        "Villi and pouches",
+        "In celiac disease, a response to dietary gluten injures small-intestinal villi, compromising absorption. Excluding gluten addresses the trigger in confirmed disease. Diverticulosis means pouches are present. Diverticulitis describes inflammation of diverticula and can range from uncomplicated to severe. Local inflammation in a pouch differs from diffuse immune-mediated mucosal disease."
+      ],
+      [
+        "Treat the underlying mechanism and its consequences",
+        "For lactose intolerance, reducing the lactose load or replacing lactase lessens the unabsorbed solute. Rehydration replaces water and salts lost in diarrhea while other care depends on the cause. Appendicitis is often treated by removing the inflamed appendix and using antibiotics. The cause of hepatitis guides care, including whether antiviral treatment or removal of a damaging exposure is relevant. Surgery, radiation and systemic treatments have different roles across digestive cancers and stages."
+      ]
+    ],
+    "question": "One sample has continuous mucosal inflammation from the rectum into the colon. A second has patchy, deep inflammation in the terminal ileum. Which named disorders match these distributions?",
+    "answer": "Continuous colonic mucosal inflammation starting in the rectum supports ulcerative colitis. Patchy, deeper inflammation that includes the ileum supports Crohn’s disease. A single patch or symptom is weaker evidence than the distribution and involved layers together.",
+    "sources": [
+      "AP-GI",
+      "AP-GUT-HEALTH",
+      "AP-LIVER-CARE",
+      "AP-NCI-GI"
+    ]
+  },
+  {
+    "id": "ap-immune-organs",
+    "chapter": "Immune anatomy and responses",
+    "title": "Separate tissue drainage, blood filtration and cell maturation",
+    "deck": "A lymph node samples material arriving from a tissue. The spleen samples blood.",
+    "panels": [
+      [
+        "Primary lymphoid organs",
+        "Blood-cell precursors arise in bone marrow. B lymphocytes mature there. T-cell precursors leave the marrow and mature in the thymus, where selection helps establish which cells can respond appropriately to antigens presented by the body's own molecules."
+      ],
+      [
+        "Secondary lymphoid organs",
+        "Lymphatic vessels return tissue fluid to circulation. Lymph nodes filter lymph and provide meeting places for antigen-bearing cells and lymphocytes. The spleen filters blood. Its white pulp supports immune responses, and its red pulp helps remove aged red cells."
+      ],
+      [
+        "Barriers and surfaces",
+        "Skin provides a tight physical barrier with chemical and microbial defenses. Mucosal surfaces replace a dry outer barrier with mucus, junctions, fluid movement and local immune cells. Respiratory mucus and cilia move trapped material toward the throat."
+      ]
+    ],
+    "question": "A local immune response begins in the skin of a hand. Which kind of organ first samples its lymph drainage? Which listed organ would instead sample material circulating in the blood?",
+    "answer": "A draining lymph node samples lymph from the hand. The spleen samples blood. The route matters because lymph from a local tissue and circulating blood reach different filters before the response becomes widespread.",
+    "sources": [
+      "AP-I-ORGANS"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/immune-routes.svg",
+        "caption": "Three routes connect the primary and secondary lymphoid organs to the material each encounters.",
+        "alt": "A route map follows T cell precursors from bone marrow to thymus, tissue fluid to a node, and blood to the spleen.",
+        "after_panel": 1,
+        "width_pt": 354,
+        "height_pt": 165,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-innate-signals",
+    "chapter": "Immune anatomy and responses",
+    "title": "Explain heat, swelling and cell arrival at an injured site",
+    "deck": "Barriers and receptors act first. Blood vessels and immune cells change the tissue environment.",
+    "panels": [
+      [
+        "Recognize broad patterns",
+        "Innate barriers and cells act before an antigen-specific response peaks. Toll-like receptors are examples of pattern-recognition receptors. Recognition of conserved molecular patterns can trigger signals that help recruit immune cells. Damaged tissue can also provoke an innate response."
+      ],
+      [
+        "Vessels change before cell composition changes",
+        "Inflammatory mediators such as histamine can promote local vasodilation and permeability. Extra blood flow produces redness and heat. Extra fluid contributes to swelling. Chemical signals and adhesion guide leukocytes from blood into tissue."
+      ],
+      [
+        "Match cells to actions",
+        "Neutrophils are prominent early phagocytes in many inflammatory responses. Monocytes circulate, and some enter tissues and differentiate into macrophages. Macrophages also include long-lived resident populations. Mast cells release mediators, dendritic cells connect local recognition to adaptive activation, and natural killer cells can kill abnormal host cells."
+      ]
+    ],
+    "question": "A local injury produces warmth and swelling, and a sample later contains many neutrophils. Give one mechanism for each observation.",
+    "answer": "Vasodilation increases local blood flow and accounts for warmth. Greater permeability allows fluid to leave the vessels, causing swelling. Chemotactic signals and changes in the vessel lining help neutrophils leave the blood and reach the injured tissue.",
+    "sources": [
+      "AP-I-INNATE"
+    ]
+  },
+  {
+    "id": "ap-complement",
+    "chapter": "Immune anatomy and responses",
+    "title": "Distinguish complement tagging, signaling and membrane damage",
+    "deck": "A cascade can amplify a small initiating signal into several different effects.",
+    "panels": [
+      [
+        "Three outcomes",
+        "Complement proteins form a cascade in blood and tissue fluid. Fragments such as C3b coat a surface and make it easier for phagocytes to recognize. Other fragments promote inflammation and recruit cells. A terminal membrane attack complex can damage susceptible membranes."
+      ],
+      [
+        "Link to antibodies",
+        "Some complement routes start from innate recognition. The classical pathway can start when complement proteins encounter suitable antibodies bound to their targets. The routes converge on shared steps, so upstream differences can yield some of the same downstream effects."
+      ],
+      [
+        "Read a result from its effect",
+        "A phagocyte taking up more of a tagged target points to opsonization. More immune-cell arrival suggests recruitment. A target membrane losing integrity points to a different endpoint. These outputs can occur together."
+      ]
+    ],
+    "question": "Phagocytes are present, but some surfaces lack their normal C3b tag. Which function is most directly affected, and what complement function uses a different endpoint?",
+    "answer": "Tagging promotes attachment and engulfment. Loss of surface C3b weakens this recognition route. Formation of a membrane attack complex is a different endpoint and can damage susceptible membranes, although defects at an early shared step can affect multiple outputs.",
+    "sources": [
+      "AP-I-INNATE"
+    ]
+  },
+  {
+    "id": "ap-adaptive",
+    "chapter": "Immune anatomy and responses",
+    "title": "Track a B cell, helper T cell and cytotoxic T cell",
+    "deck": "Recognition, help, secretion and killing are roles of different cells.",
+    "panels": [
+      [
+        "Select and expand",
+        "An antigen is a structure an immune receptor can recognize. Each lymphocyte carries receptors with a limited specificity. When the appropriate cell receives the necessary signals, it proliferates. Some descendants act immediately and others become long-lived memory cells."
+      ],
+      [
+        "Separate the two recognition modes",
+        "A B cell can bind intact antigen through its receptor. T cells recognize short fragments displayed by major histocompatibility complex molecules, often abbreviated MHC. Dendritic cells can present antigen and help start T-cell activation. Helper T cells coordinate responses and can provide signals B cells need for robust antibody responses."
+      ],
+      [
+        "Follow what each effector changes",
+        "Plasma cells secrete antibodies. Those antibodies bind targets, can block their function or entry, and can help recruit other defenses. Cytotoxic T cells detect appropriately marked host cells and can cause those cells to die. Memory cells help explain why a repeat exposure can produce a faster response."
+      ]
+    ],
+    "question": "A culture contains many antigen-specific B cells and their descendants. Which descendants produce the most secreted antibody? Which population supports a faster response on a later encounter?",
+    "answer": "Plasma cells secrete large quantities of antibody. Memory B cells persist and help mount a rapid response when the antigen returns. Antigen-specific B cells can bind the antigen at their surfaces, but detection of binding alone does not establish secretion.",
+    "sources": [
+      "AP-I-T",
+      "AP-I-B"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/adaptive-branches.svg",
+        "caption": "An antigen-presenting cell, a helper T cell and the antibody-producing and cytotoxic branches contribute different actions.",
+        "alt": "Two branches distinguish antibody secretion by plasma cells and recognition of host cells by cytotoxic T cells.",
+        "after_panel": 2,
+        "width_pt": 354,
+        "height_pt": 165,
+        "print_width_pt": 375
+      }
+    ]
+  },
+  {
+    "id": "ap-allergy",
+    "chapter": "Immune anatomy and responses",
+    "title": "Distinguish the four hypersensitivity mechanisms",
+    "deck": "Classify a response by its effector and target form, with timing as supporting evidence.",
+    "panels": [
+      [
+        "Type I · IgE and mast cells",
+        "In sensitization, IgE to an allergen can bind mast cells. Re-exposure can trigger rapid mediator release. Urticaria gives raised itchy wheals. Anaphylaxis involves dangerous systemic effects and may impair breathing or circulation. Allergy can affect one site or several systems."
+      ],
+      [
+        "Types II and III · where antibodies bind",
+        "Type II antibodies bind targets fixed to cell surfaces or tissue. They may cause injury or alter receptor function. In myasthenia gravis, many patients have antibodies that reduce acetylcholine-receptor function at the neuromuscular junction. In type III, complexes of soluble antigen and antibody can deposit in tissue, triggering inflammation. An Arthus reaction is local, while serum sickness is systemic."
+      ],
+      [
+        "Type IV · cells rather than secreted antibody",
+        "T cells drive delayed contact dermatitis. A small substance such as nickel or a chemical from a plant can alter how a tissue exposure is recognized. Delayed symptoms reflect T-cell activation and recruitment of other cells. A timeline alone does not determine the mechanism."
+      ]
+    ],
+    "question": "Compare itchy localized swelling minutes after a sting with an itchy rash that develops a day or two after nickel contact. Which mechanisms fit, and what causes the delay in the second?",
+    "answer": "The fast localized response fits type I, with IgE-triggered mast-cell mediators. A delayed contact rash fits type IV, in which antigen-specific T cells and recruited cells drive the inflammation. Time supports the distinction alongside the exposure and action of the effector.",
+    "sources": [
+      "AP-I-HYPER",
+      "AP-ANAPH"
+    ]
+  },
+  {
+    "id": "ap-deficiency",
+    "chapter": "Immune disorders",
+    "title": "Find the missing immune function",
+    "deck": "Separate poor antibody responses from broad failure of lymphocyte development.",
+    "panels": [
+      [
+        "Acquired or inborn",
+        "Acquired immune deficiency develops after a person initially has functioning defenses. In untreated HIV infection, CD4 helper T cells can decline, weakening coordination of adaptive immunity. AIDS describes advanced immune impairment from HIV. Effective antiretroviral care can preserve or restore important immune function."
+      ],
+      [
+        "Common variable immunodeficiency",
+        "CVID is a group of disorders with deficient antibody production. A patient can have B cells yet make too little effective antibody. Immunoglobulin replacement can provide ready-made antibodies in appropriate cases."
+      ],
+      [
+        "Severe combined immunodeficiency",
+        "SCID groups conditions with very poor T-cell development or function and poor adaptive immunity overall, often presenting in infancy. Some forms have measurable B cells without effective antibody responses. Specialist treatment can include replacing blood-forming cells, depending on the subtype."
+      ]
+    ],
+    "question": "A station shows one sample with very low antibody levels and poor antibody responses, but substantial T-cell activity. In a second, functional T-cell development is severely impaired from infancy and antibody function is also poor. Which listed disorders fit the patterns?",
+    "answer": "The first fits common variable immunodeficiency, where effective antibody production is impaired. The second fits severe combined immunodeficiency, which severely impairs T-cell function and also compromises antibody responses. Specific laboratory findings and clinical context are needed to identify a subtype.",
+    "sources": [
+      "AP-I-HYPER",
+      "AP-INBORN",
+      "AP-HIV"
+    ]
+  },
+  {
+    "id": "ap-autoimmune",
+    "chapter": "Immune disorders",
+    "title": "Identify the tissue or receptor affected by autoimmunity",
+    "deck": "An attack on myelin, joints or thyroid tissue creates a different physiological signature.",
+    "panels": [
+      [
+        "Central myelin and synovial joints",
+        "In multiple sclerosis, immune injury affects myelin and other tissues in the central nervous system, disrupting neural signaling. Rheumatoid arthritis commonly causes inflammatory synovitis in joints, with potential damage to cartilage and bone. A nerve-conduction change and a chronically swollen synovial joint point to different systems."
+      ],
+      [
+        "Underactive and overactive thyroid",
+        "Autoimmune injury in Hashimoto thyroiditis can lower thyroid output. In Graves disease, antibodies stimulate the receptor normally activated by pituitary thyroid-stimulating hormone. A receptor can therefore be overactivated by an antibody rather than simply removed or destroyed."
+      ],
+      [
+        "Local injury and system-level findings",
+        "Match a finding to the tissue and direction of change. Hormone levels can distinguish stimulation from loss of function. Imaging, examination and antibody results often supply complementary information."
+      ]
+    ],
+    "question": "Two stations describe thyroid autoantibodies. In one case thyroid output is low because the gland is damaged. In the other, receptor stimulation drives high output. Identify the more likely listed disease in each case.",
+    "answer": "Hashimoto thyroiditis can gradually damage the gland and reduce hormone production. Graves disease involves antibodies that stimulate the thyroid-stimulating hormone receptor and generally increase hormone production. The mechanism explains why both autoimmunity and opposite hormone outputs can coexist.",
+    "sources": [
+      "AP-I-HYPER",
+      "AP-AUTO",
+      "AP-THYROID"
+    ]
+  },
+  {
+    "id": "ap-systemic-autoimmune",
+    "chapter": "Transplantation and immunotherapy · State and National",
+    "title": "Compare the additional inflammatory disorders",
+    "deck": "Joint pain alone can overlap. Skin pattern, muscle weakness and vascular findings distinguish cases.",
+    "panels": [
+      [
+        "Multisystem, muscle and connective tissue",
+        "Systemic lupus erythematosus can affect skin, joints, kidneys and other organs. Immune complexes help explain some of its injury. Dermatomyositis combines characteristic skin changes with inflammatory muscle disease and commonly proximal weakness. Systemic sclerosis, often called scleroderma, involves vascular dysfunction and fibrosis of skin or organs."
+      ],
+      [
+        "Psoriatic disease",
+        "Psoriasis often produces sharply defined scaly plaques. Psoriatic arthritis can include inflammatory joint disease, inflamed tendon insertions or swelling of an entire digit. Skin severity and joint severity can differ."
+      ],
+      [
+        "Therapy follows the mechanism and affected organ",
+        "Care can suppress damaging inflammation in lupus, dermatomyositis and rheumatoid arthritis. In systemic sclerosis, treatment often targets a particular vascular or organ problem. Skin-directed therapies can help plaques in psoriasis. Inflammatory arthritis can need broader treatment to protect joints. Hormone replacement instead addresses a hormone deficit, as in some thyroid disease. Immediate treatment and longer-term prevention also differ in anaphylaxis, where epinephrine is first line during the emergency and trigger management reduces future exposures."
+      ]
+    ],
+    "question": "A station offers a skin-only plaque case and a second case with similar plaques, swollen fingers and inflammatory joint pain. Why is the second pattern evidence of psoriatic arthritis?",
+    "answer": "The plaques support psoriasis in both cases. Inflammatory joints and swollen digits show that disease extends beyond skin in the second case, supporting psoriatic arthritis. Finding plaques alone does not establish arthritis.",
+    "sources": [
+      "AP-I-HYPER",
+      "AP-AUTO",
+      "AP-RHEUM"
+    ]
+  },
+  {
+    "id": "ap-grafts",
+    "chapter": "Transplantation and immunotherapy · State and National",
+    "title": "Predict where a graft encounters a different immune identity",
+    "deck": "Compare the origin of the tissue and the immune cells encountering it.",
+    "panels": [
+      [
+        "Autograft and allograft",
+        "An autograft comes from the recipient. An allograft comes from a genetically different person. Donor antigens, including differences in human leukocyte antigen molecules, can be recognized by the recipient's immune system."
+      ],
+      [
+        "Transplant care acts on different steps",
+        "Compatibility testing helps estimate or reduce recognition risk. Immunosuppressive treatment reduces parts of the response but can also reduce defense against infections. A functioning graft depends on blood supply and tissue health as well as immune compatibility."
+      ],
+      [
+        "Why this distinction matters",
+        "Little mismatch does not imply that a tissue will heal well. Blood supply, local damage and inflammation can still affect a transplant. Match the question to an immune cause or a tissue-repair cause."
+      ]
+    ],
+    "question": "One person receives skin moved from their thigh to a burn, while another receives a kidney from a genetically different donor. Classify both grafts and give the basic expected difference in rejection risk.",
+    "answer": "The skin transfer is an autograft, from elsewhere on the same person, so mismatched donor antigens are not the typical cause of failure. The donor kidney is an allograft, from another member of the same species. Recipient immune responses to donor tissue can cause rejection.",
+    "sources": [
+      "AP-I-GRAFT"
+    ]
+  },
+  {
+    "id": "ap-cancer-immune",
+    "chapter": "Transplantation and immunotherapy · State and National",
+    "title": "Compare an antibody therapy with CAR T-cell therapy",
+    "deck": "A medicine that binds a target and a cellular therapy that detects a target engage the immune system in different ways.",
+    "panels": [
+      [
+        "Antibodies have several roles",
+        "Some therapeutic antibodies bind a tumor-associated target and recruit immune destruction. Others interfere with signaling or change regulation of the patient's immune response. Which mechanism applies depends on the specific antibody and its target."
+      ],
+      [
+        "CAR T cells supply a cellular effector",
+        "A chimeric antigen receptor enables treated T cells to bind a selected target and attack cells displaying it. This is distinct from infusing an antibody. Tumor markers can vary among cells, and expression on healthy cells matters when evaluating harms."
+      ],
+      [
+        "Read evidence at the right level",
+        "Detection of the target supports eligibility for a particular mechanism. Demonstrating shrinkage or prolonged remission requires measured outcomes. The type of cancer, the target, the treatment and the outcome each answer different questions."
+      ]
+    ],
+    "question": "A therapy directly supplies an antibody against a tumor surface marker. An alternative uses a patient's T cells with a receptor for that marker. How do the immediate effectors differ, and what could make the marker a poor choice for both?",
+    "answer": "The first immediate recognition agent is the supplied antibody. The second uses modified T cells as target-recognizing effectors. A marker absent on many tumor cells or important on normal tissues could limit the value of either approach.",
+    "sources": [
+      "AP-I-GRAFT",
+      "AP-NCI-IMMUNE"
+    ]
+  },
+  {
+    "id": "apb-station-volume",
+    "chapter": "Four scored practice stations",
+    "title": "Station 1 · Pair a forced tracing with a ventilation calculation",
+    "deck": "Seven minutes · 8 points · calculator and reference sheet.",
+    "panels": [
+      [
+        "Supplied measurements",
+        "Both hypothetical forced maneuvers passed the station quality review. Quiet and forced measurements are separate. Give ratios to two decimal places and use L/min for ventilation."
+      ],
+      [
+        "Questions",
+        [
+          "Sample J has FEV₁ 2.04 L and FVC 3.40 L. Sample K has FEV₁ 2.74 L and FVC 3.30 L. Compute both ratios and identify which sample expired the smaller fraction of its final volume in the first second.",
+          "Sample J also breathed quietly at 15/min with a tidal volume of 0.52 L. With 0.15 L dead space, find minute and alveolar ventilation.",
+          "Give one separate measurement that would establish true restriction in a different sample with a low FVC and preserved ratio."
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "3 points. J: 2.04/3.40 = 0.60. K: 2.74/3.30 ≈ 0.83. J exhaled the smaller first-second fraction. It had more of the eventual volume still left to exhale after one second.",
+          "3 points. Minute ventilation: 0.52 × 15 = 7.8 L/min. Alveolar ventilation: (0.52 − 0.15) × 15 = 5.55 L/min.",
+          "2 points. Measure total lung capacity and compare it with the appropriate reference limit. FVC is expired air, and alone cannot establish reduced total capacity."
+        ]
+      ]
+    ],
+    "sources": [
+      "AP-R-MECH",
+      "AP-ATS"
+    ]
+  },
+  {
+    "id": "apb-station-gut",
+    "chapter": "Four scored practice stations",
+    "title": "Station 2 · Trace a secretion and identify a lining",
+    "deck": "Seven minutes · 8 points · digestive anatomy and mechanism.",
+    "panels": [
+      [
+        "Two specimen descriptions",
+        "X has a lumen bordered by many layers of cells. The cells surface-side are flattened. Y shows straight parallel crypts approaching the luminal surface and abundant mucus-producing cells. Its surface lacks projections."
+      ],
+      [
+        "Questions",
+        [
+          "Identify sections X and Y and name one feature supporting each.",
+          "Condition P removes pancreatic bicarbonate but leaves stomach juice and bile delivery intact. Explain a likely downstream effect on protein digestion.",
+          "Which route takes absorbed amino acids away from Y if Y were replaced by normal jejunal tissue? Which route takes most chylomicrons?"
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "4 points. X is esophagus: the mucosa presents many layers of flattened protective cells. Y is colon: the surface has straight mucosal crypts and no villi. Both answers need the diagnostic clue.",
+          "2 points. The duodenum remains more acidic after a meal. That can reduce pancreatic protease activity, compromising digestion even though stomach pepsin worked.",
+          "2 points. Amino acids enter intestinal blood capillaries and reach the liver by portal blood. Most chylomicrons enter villus lacteals and pass through lymph."
+        ]
+      ]
+    ],
+    "sources": [
+      "AP-D-CHEM",
+      "AP-D-INTRO",
+      "AP-D-SMALL"
+    ]
+  },
+  {
+    "id": "apb-station-immune",
+    "chapter": "Four scored practice stations",
+    "title": "Station 3 · Identify the effector and where it acts",
+    "deck": "Seven minutes · 8 points · allergy, clearance and adaptive responses.",
+    "panels": [
+      [
+        "Compare mechanism first",
+        "Each example supplies an exposure or cellular clue. Give the class and mechanism. A timing word alone earns less credit than the effector or target distinction."
+      ],
+      [
+        "Questions",
+        [
+          "Classify rapid wheals after exposure to an allergen and state the key effector.",
+          "Classify a receptor-blocking antibody at a neuromuscular junction and state what makes it distinct.",
+          "Classify systemic disease after soluble antigen–antibody complexes deposit and explain what triggers injury.",
+          "Classify a delayed nickel-contact rash and name the effector.",
+          "Name the organ that samples lymph draining the skin and the cell that secretes large quantities of antibody."
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "1 point. Rapid itchy wheals fit type I, whose typical mechanism is IgE and mast-cell mediator release.",
+          "1 point. The antibody recognizes a target fixed on a cell surface, supporting type II.",
+          "2 points. Soluble complexes deposit in tissue and provoke inflammation, supporting type III.",
+          "2 points. Type IV. T cells and recruited cells drive the delayed reaction.",
+          "2 points. A draining lymph node samples tissue lymph. A plasma cell is a high-output antibody secretor."
+        ]
+      ]
+    ],
+    "sources": [
+      "AP-I-ORGANS",
+      "AP-I-B",
+      "AP-I-HYPER"
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "apb-station-integration",
+    "chapter": "Four scored practice stations",
+    "title": "Station 4 · Link a shared epithelial defect across organs",
+    "deck": "Nine minutes · 10 points · mixed reasoning and a State/National extension.",
+    "panels": [
+      [
+        "Supplied evidence",
+        "An epithelial transport defect is associated with thicker secretions at airway surfaces and in pancreatic ducts. Some airway cilia still move. The small-intestinal lining has preserved villi. An unrelated sample in the final part illustrates a respiratory control problem."
+      ],
+      [
+        "Make each link explicit",
+        "Name the organ-specific job first, then connect the changed secretion to the function lost. The final part asks how the system tries to compensate, even when the mechanical problem remains."
+      ],
+      [
+        "Questions",
+        [
+          "Explain why this one epithelial change can impair respiratory clearance and absorption of fat.",
+          "Name an affected process at each site and specify the job it normally does.",
+          "State/National: A second case has fibrosis and elevated carbon dioxide. If chemoreceptor pathways are intact, predict the pH shift due to retained carbon dioxide and one compensating respiratory response."
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "4 points. Thick airway mucus impairs movement of trapped particles toward the pharynx. Thick secretions obstructing pancreatic ducts impair delivery of digestive enzymes, especially affecting lipid digestion when lipase delivery falls.",
+          "3 points. Mucociliary clearance transports trapped matter. Pancreatic lipase breaks triglycerides into smaller products for intestinal uptake. Credit concrete processes and their functions.",
+          "3 points. Retained carbon dioxide shifts the chemistry toward more hydrogen ions and lower pH. Chemoreceptor pathways increase respiratory drive, which can increase rate or depth when mechanics permit. Fibrosis can limit how effectively the lungs respond."
+        ]
+      ]
+    ],
+    "sources": [
+      "AP-NHLBI",
+      "AP-R-MECH",
+      "AP-D-CHEM"
+    ]
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "sources": [
+    {
+      "id": "E01",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B25–26, Experimental Design",
+      "note": "Event rules and timing; rules manual not included."
+    },
+    {
+      "id": "E02",
+      "title": "2027 Division B Student Report Form, version 2",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/2027%20Div%20B%20Experimental%20Design%20Report%20Packet.V2.pdf",
+      "locator": "Updated Oct. 30, 2026",
+      "note": "Official report prompts and level labels. The cover retains a two-material penalty from 2026. Use the current rules and checklist for scoring."
+    },
+    {
+      "id": "E03",
+      "title": "2027 Division B Experimental Design Checklist",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/2027_Experimentel_Design_Checklist.Div_C.pdf",
+      "locator": "Division B heading; posted Oct. 20, 2026",
+      "note": "Official evidence categories. The download filename says Div_C, but the document linked for Division B is headed Division B."
+    },
+    {
+      "id": "E04",
+      "title": "Current official score sheets and forms",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/scoresheets",
+      "locator": "Experimental Design (Division B)",
+      "note": "Recheck revisions here; older files on the event page may be for prior years."
+    },
+    {
+      "id": "E05",
+      "title": "National rules corrections",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "locator": "2027 corrections",
+      "note": "Recheck before competing."
+    },
+    {
+      "id": "E06",
+      "title": "National rule clarifications",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Experimental Design, Division B",
+      "note": "Recheck the event-specific entries."
+    },
+    {
+      "id": "E07",
+      "title": "Measures of the Center of the Data",
+      "author": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+      "locator": "Introductory Statistics 2e, §2.5",
+      "note": "Definitions of mean, median and mode; examples in this guide are independently authored."
+    },
+    {
+      "id": "E08",
+      "title": "Measures of the Spread of the Data",
+      "author": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+      "locator": "Introductory Statistics 2e, §2.7",
+      "note": "Range and the distinction between sample and population standard deviation."
+    },
+    {
+      "id": "E09",
+      "title": "Measures of Scale",
+      "author": "NIST/SEMATECH",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+      "locator": "e-Handbook of Statistical Methods",
+      "note": "Standard deviation and other spread summaries describe different aspects of variability."
+    },
+    {
+      "id": "E10",
+      "title": "Eye Protection",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/eye-protection",
+      "locator": "Category C",
+      "note": "Official splash-goggle requirements."
+    },
+    {
+      "id": "E-2026",
+      "title": "2026 Division B Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "locator": "Experimental Design B24, §§2.d, 3.d and 4.e"
+    },
+    {
+      "id": "E-NIST-UNIT",
+      "title": "A Glossary of DOE Terminology",
+      "author": "NIST/SEMATECH",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section7/pri7.htm",
+      "locator": "Experimental unit and blocking"
+    },
+    {
+      "id": "E-JPL-PAPER",
+      "title": "Make a Paper Mars Helicopter",
+      "author": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-mars-helicopter-2/",
+      "locator": "Experiment with your design; optional practice activity"
+    },
+    {
+      "id": "E-USGS-WICK",
+      "title": "Capillary Action and Water",
+      "author": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/capillary-action-and-water",
+      "locator": "Paper and porous materials, adhesion and cohesion"
+    },
+    {
+      "id": "E-CER",
+      "title": "Using Claim/Evidence/Reasoning in Scientific Communication",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/exp_des_ClaimEvidenceReason.pdf",
+      "locator": "Claim, evidence and reasoning roles. Use the current checklist for points and level requirements."
+    }
+  ]
+}

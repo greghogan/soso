@@ -1,0 +1,581 @@
+[
+  {
+    "id": "bands",
+    "tab": "Bands",
+    "title": "Band mapping: one scene, two displays",
+    "lookup": "RGB, false color, burnt vegetation",
+    "layout": "wide",
+    "detail": [
+      "rs-mount-michael",
+      "Follow the small blue summit feature from the full false-color panel to this enlarged crop. Enlargement helps locate the signal; it does not add new sensor detail."
+    ],
+    "images": [
+      [
+        "rs-mount-michael",
+        "Mount Michael · Landsat 8 OLI · January 31, 2018",
+        "Same Saunders Island footprint in both panels. Left, a composite using SWIR and red wavelengths; right, natural color (visible red, green and blue). Locate the summit in both panels before comparing hue."
+      ]
+    ],
+    "read": [
+      [
+        "Match the signal",
+        "The small blue feature at the summit in the left display flags a high-temperature surface in that mapping. The right image provides the geographic context."
+      ],
+      [
+        "Rule out a time change",
+        "Both renderings are from the same acquisition. The visible contrast is a display difference, not an eruption between dates."
+      ],
+      [
+        "Don't invent a channel assignment",
+        "Use the display key for the exact RGB-to-band order. Neither blue color nor visible brightness supplies a calibrated temperature."
+      ],
+      [
+        "Check resolution",
+        "A small hot target can influence a larger pixel. Do not infer the feature's area from the displayed spot alone."
+      ]
+    ]
+  },
+  {
+    "id": "radar",
+    "tab": "Radar",
+    "title": "Radar: amplitude versus phase",
+    "lookup": "dark radar, flood mask, fringes",
+    "layout": "pair",
+    "detail": [
+      "rs-hawaii-insar",
+      "Follow the map key: repeated colors describe wrapped range change. This key is not an elevation scale, and its convention does not transfer automatically to other interferograms."
+    ],
+    "images": [
+      [
+        "rs-valencia-radar",
+        "Valencia · Sentinel-1 · October 19 to 31, 2024",
+        "The arrows mark likely newly flooded areas near the Albufera lagoon. Cyan marks a mapped result; the red sea background is a display color."
+      ],
+      [
+        "rs-hawaii-insar",
+        "Hawaiʻi · Sentinel-1 · March 31, 2019 to January 31, 2020",
+        "Follow the repeating fringes near Kīlauea. Use this map's legend and acquisition direction rather than treating the colors as elevation."
+      ]
+    ],
+    "read": [
+      [
+        "Amplitude",
+        "Smooth open water often returns little signal. Rough water, urban double bounce, slopes and radar shadow can break a simple bright-land/dark-water rule."
+      ],
+      [
+        "Phase",
+        "A coherent interferogram uses a phase difference between acquisitions. Repeating colors are wrapped phase; interpret relative change along the radar line of sight."
+      ],
+      [
+        "Not interchangeable",
+        "A flood mask is not a depth chart. A phase map does not by itself split vertical and horizontal motion or establish its cause."
+      ],
+      [
+        "Check geometric traps",
+        "A dark patch aligned with terrain can be shadow rather than flood. A patch lacking coherent fringes is not evidence of zero motion."
+      ]
+    ]
+  },
+  {
+    "id": "heat-weather",
+    "tab": "Heat / weather",
+    "title": "Thermal surface temperature versus a cloud image",
+    "lookup": "cold cloud, warm surface, GOES",
+    "layout": "pair",
+    "images": [
+      [
+        "rs-vegas-ecostress",
+        "Las Vegas · ECOSTRESS · June 10, 2022",
+        "Use the temperature scale. Find hot streets and compare them with Lake Mead and warm natural rock to the west."
+      ],
+      [
+        "rs-maria-goes",
+        "Hurricane Maria · GOES-16 ABI GeoColor · published September 19, 2017",
+        "The rotating cloud bands surround a small eye. GeoColor is a rendering; the appearance of its colors is not a direct scale for wind speed."
+      ]
+    ],
+    "read": [
+      [
+        "Read the product name",
+        "The ECOSTRESS pixels show estimated land surface temperature, not air temperature at breathing height. City and bare rock can both register as hot."
+      ],
+      [
+        "Read time correctly",
+        "An acquisition time matters for surface heat and shadow. An image publication date may not be the scan time."
+      ],
+      [
+        "Choose a time series",
+        "Repeated GOES observations show motion and structural evolution; a single view can't measure translation or diagnose a change in intensity."
+      ],
+      [
+        "Keep proxies separate",
+        "An eye or bright cloud top can support a qualitative description. It does not uniquely determine surface wind or rainfall at a location."
+      ]
+    ]
+  },
+  {
+    "id": "terrain",
+    "tab": "Terrain",
+    "title": "Terrain products: height, shade and perspective",
+    "lookup": "hillshade, slopes, valleys",
+    "layout": "pair",
+    "images": [
+      [
+        "rs-bolivia-srtm",
+        "Iturralde Structure, Bolivia · SRTM · February 2000",
+        "This is elevation with computed hillshade. North is up. Find the roughly 8 km ring left of center among sinuous valleys."
+      ],
+      [
+        "rs-blackhawk-aster",
+        "Blackhawk landslide, California · Terra ASTER perspective",
+        "The ASTER source image was acquired September 22, 2014. The rough lobate deposit extends onto the flatter ground, not across the entire slope."
+      ]
+    ],
+    "read": [
+      [
+        "Hillshade test",
+        "Brightness depends on slope aspect and the chosen virtual illumination. Use elevations or contours for height; use the map scale for horizontal distance."
+      ],
+      [
+        "Perspective test",
+        "Far and near distances shrink differently. Measure position, area or runout on an orthorectified image or map with a known scale."
+      ],
+      [
+        "Describe the evidence",
+        "Use outline, texture, relief, source slope and the toe to identify a candidate deposit. Circular shape alone does not establish what formed a ring."
+      ],
+      [
+        "Slope calculation · p. 4",
+        "Keep rise and run in the same units; use run measured horizontally, not a sloping surface length."
+      ]
+    ]
+  },
+  {
+    "id": "aerosol",
+    "tab": "Aerosol",
+    "title": "Aerosol: visible plume versus derived loading",
+    "lookup": "MODIS, smoke, no retrieval",
+    "layout": "pair",
+    "images": [
+      [
+        "rs-oregon-visible",
+        "Oregon · Terra MODIS natural color · September 25, 2009",
+        "Look for the inland gray-brown plume extending from narrow sources. The broad offshore cloud has a different location and texture."
+      ],
+      [
+        "rs-oregon-aerosol",
+        "Oregon region · Terra MODIS aerosol product · same date",
+        "This view covers a much wider area. Brown to orange marks higher aerosol loading in this display; gray marks missing retrieval."
+      ]
+    ],
+    "read": [
+      [
+        "Match the map first",
+        "Use the coast and the state outlines as anchors. The two plots must not be compared pixel-by-pixel: their footprints and apparent scales differ."
+      ],
+      [
+        "Read no-data as unknown",
+        "A retrieval can fail over clouds or when surface conditions make it unreliable. Gray in the product is not a measurement of clean air."
+      ],
+      [
+        "Separate what is measured",
+        "A satellite aerosol product can indicate loading along the atmospheric column. It does not give smoke mass near the ground or distinguish every aerosol type."
+      ],
+      [
+        "Test a transport claim",
+        "A plume aligned away from a likely source supports transport. Check wind, neighboring times and a surface measurement before claiming an exposure level."
+      ]
+    ]
+  },
+  {
+    "id": "flood",
+    "tab": "Flood",
+    "title": "Before and after: identify the same place first",
+    "lookup": "storm, ponding, two dates",
+    "layout": "pair",
+    "images": [
+      [
+        "rs-sacramento-before",
+        "Sacramento Valley · Landsat 9 OLI-2 · December 13, 2022",
+        "Natural color. Match the delta and bay to the southwest and the field pattern west of Sacramento before judging change."
+      ],
+      [
+        "rs-sacramento-after",
+        "Sacramento Valley · Landsat 8 OLI · January 22, 2023",
+        "Same display type and footprint. Inspect the band west of Sacramento and the color change along some channels separately."
+      ]
+    ],
+    "read": [
+      [
+        "Use a fixed landmark",
+        "Compare the same fields against intersections, bends and shorelines. Avoid reading a difference from unmatched view extents."
+      ],
+      [
+        "Separate two observations",
+        "A broad dark band can be consistent with standing water; a changed channel color can be consistent with suspended sediment. Neither is direct depth or concentration."
+      ],
+      [
+        "State the strongest justified claim",
+        "The snapshots document a difference by the later date. Storm impacts may be consistent with it; timing, persistence and cause need other evidence."
+      ],
+      [
+        "Quantify only with inputs",
+        "For area, use aligned pixels of known ground area, a repeatable class rule and a denominator that excludes no-data pixels."
+      ]
+    ]
+  },
+  {
+    "id": "ice",
+    "tab": "Ice",
+    "title": "Glacier: terminus retreat is not backward ice flow",
+    "lookup": "glacier edge, area or rate",
+    "layout": "pair",
+    "images": [
+      [
+        "rs-columbia-1986",
+        "Columbia Glacier · Landsat 5 TM · July 28, 1986",
+        "Connected ice extends down the middle of the inlet. Trace the coherent glacier edge rather than detached ice in front of it."
+      ],
+      [
+        "rs-columbia-2011",
+        "Columbia Glacier · Landsat 5 TM · May 30, 2011",
+        "Much of that inlet now shows open water. Use the same valley walls as alignment landmarks."
+      ]
+    ],
+    "read": [
+      [
+        "Pick the boundary",
+        "The terminus is the end of the connected glacier. Seasonal snow on adjacent slopes or floating ice is a different boundary."
+      ],
+      [
+        "Compare to matching landmarks",
+        "The connected edge has shifted up-valley relative to both walls; this supports net retreat between the two dates. Different seasons still matter for snow cover."
+      ],
+      [
+        "Convert an interval",
+        "Average terminus retreat rate = mapped along-valley distance change divided by elapsed time; keep distance and time units explicit."
+      ],
+      [
+        "Don't substitute another rate",
+        "Tracking an ice feature estimates motion of material, not movement of the terminus. A glacier can flow downstream while its terminus retreats upstream."
+      ]
+    ]
+  },
+  {
+    "id": "cover",
+    "tab": "Cover classes",
+    "title": "Land cover: patterns, class labels and change",
+    "lookup": "NLCD classes, edge, habitat",
+    "layout": "pair",
+    "detail": [
+      "rs-lake-stevens-nlcd",
+      "Start with the original legend, shown enlarged. To identify a pixel, match its map label to this key, not to an optical band name. At class boundaries, check neighboring pixels."
+    ],
+    "images": [
+      [
+        "rs-santa-cruz-sentinel",
+        "Río Grande, Bolivia · Sentinel-2A · September 30, 2017",
+        "False color. Match the winding river with the rectangular fields on its right; geometry is useful even without color. Do not guess a per-channel band order from the view."
+      ],
+      [
+        "rs-lake-stevens-nlcd",
+        "Lake Stevens, Washington · USGS Annual NLCD land-cover product",
+        "Class colors are assigned labels, not reflectance. Use the map's year (if supplied) and key before interpreting pixels."
+      ]
+    ],
+    "read": [
+      [
+        "Recognize fragmentation",
+        "Straight boundaries and repeating agricultural shapes interrupt a broad forest patch. One snapshot supports a spatial pattern, not its timing."
+      ],
+      [
+        "Class versus cause",
+        "Land cover describes what is on the surface; inferred use, population and the cause of change need independent evidence."
+      ],
+      [
+        "Class versus change product",
+        "A land-cover layer labels the surface for one date. A change-index layer summarizes a theme of change across a named interval. Use the key for the edition on the map; see the worked index on the next page."
+      ],
+      [
+        "Compare reliably",
+        "Check aligned dates, pixel size, legend, masks and uncertainty. Mixed pixels and class ambiguity near boundaries can make a narrow apparent change unreliable."
+      ]
+    ]
+  },
+  {
+    "id": "change-index",
+    "tab": "Change index",
+    "title": "NLCD: read a change index, not a land-cover map",
+    "lookup": "legend, change code vs. direction",
+    "layout": "wide",
+    "images": [
+      [
+        "rs-nlcd-change-index-conus",
+        "CONUS · USGS Annual NLCD Collection 1.0 · 1985–2023",
+        "Dark green means no mapped class change in this summary, not forest cover. Compare the dark background with the blue clusters visible in the western U.S."
+      ]
+    ],
+    "legend": [
+      [
+        1,
+        "No mapped change",
+        "005F01"
+      ],
+      [
+        2,
+        "Water change",
+        "0000FE"
+      ],
+      [
+        3,
+        "Urban change",
+        "EC83EC"
+      ],
+      [
+        4,
+        "Wetland within-class change",
+        "7AFFD2"
+      ],
+      [
+        5,
+        "Herbaceous wetland change",
+        "009EDF"
+      ],
+      [
+        6,
+        "Agriculture within-class change",
+        "FF9F00"
+      ],
+      [
+        7,
+        "Cultivated crop change",
+        "9F2929"
+      ],
+      [
+        8,
+        "Hay/pasture change",
+        "FFFF00"
+      ],
+      [
+        9,
+        "Rangeland grass/shrub change",
+        "D1B585"
+      ],
+      [
+        10,
+        "Barren change",
+        "C0C0C0"
+      ],
+      [
+        12,
+        "Woody wetland change",
+        "FE0000"
+      ],
+      [
+        14,
+        "Forest type change",
+        "FFFFFF"
+      ],
+      [
+        21,
+        "Urban within-class change",
+        "9F20EB"
+      ],
+      [
+        22,
+        "Forest transition: mixed rangeland",
+        "00FF01"
+      ],
+      [
+        23,
+        "Forest transition: mixed shrub/scrub",
+        "00FF01"
+      ]
+    ],
+    "read": [
+      [
+        "Read an example",
+        "Blue clusters use code 2: a mapped change involving water. The code does not say whether water expanded or shrank, or how many changes occurred."
+      ],
+      [
+        "Get direction from dated maps",
+        "Check the same pixel in dated land-cover or annual transition layers for the before and after classes. For timing or count, use the appropriate separate product."
+      ],
+      [
+        "Do not guess a near-match",
+        "Codes 22 and 23 look essentially the same in this published image. Use the original raster value to distinguish them. Unclassified is not the same as unchanged."
+      ],
+      [
+        "Check the product edition",
+        "Annual and Legacy NLCD summarize different periods and editions. Use the map’s own key, not an unlabeled color or a code from a different product."
+      ]
+    ]
+  },
+  {
+    "id": "glacier-heat",
+    "title": "A warm valley is not a warm glacier bed",
+    "tab": "Glacier failure",
+    "lookup": "warm debris, ASTER, night",
+    "layout": "wide",
+    "images": [
+      [
+        "rs-bukadaban-aster-night",
+        "Bukadaban East, Tibetan Plateau · Terra ASTER at night",
+        "Panel a: 1 May 2021, before the 1 November 2022 ice avalanche. The cyan fill and white deposit outline mark the later event. Panel b: 20 August 2025; the black outline marks the former detachment area. This is surface temperature, not temperature beneath the ice."
+      ]
+    ],
+    "read": [
+      [
+        "Locate the warm zone",
+        "In panel a, find the filled tongue just above and right of the Fumarole arrow tip. The brightest patches lie downhill from it, near the foot of the slope and the suspected warm springs."
+      ],
+      [
+        "Read the temperature key",
+        "The plotted scale is for panel a; 273 K is about 0 °C. Across several night scenes, the suspected spring zone was usually 10–15 °C warmer than its surroundings, not necessarily 10–15 °C above freezing."
+      ],
+      [
+        "Do not infer the cause",
+        "Panel b shows no obvious hot spot inside the black outline on that date. Neither date tells you the glacier bed temperature before failure. Compare season, footprint and slope before comparing temperatures across dates."
+      ],
+      [
+        "Test with independent evidence",
+        "Use aligned optical dates to track ice movement; compare elevation models for ice loss at the source and deposition downslope. To test heat as a trigger, seek repeat temperature measurements and evidence about the glacier bed."
+      ]
+    ]
+  },
+  {
+    "id": "river-cutoff",
+    "tab": "River cutoff",
+    "title": "River channel change: find the shortcut",
+    "lookup": "oxbow, same-band dates",
+    "layout": "pair",
+    "images": [
+      [
+        "rs-mamore-2015",
+        "August 1, 2015 · Landsat 8 OLI",
+        "Match the large dark lake left of the river. In the lower part of the frame, trace the broad loop that projects to the right."
+      ],
+      [
+        "rs-mamore-2023",
+        "June 20, 2023 · Landsat 8 OLI",
+        "The lower channel now takes a short path to the left of the former loop. Follow the thin curved remnant to its right."
+      ]
+    ],
+    "read": [
+      [
+        "Register before comparing",
+        "Match the lake left of the river and nearby stable field patterns. Follow the wide continuous channel at the lower bend in each frame."
+      ],
+      [
+        "Identify the cutoff",
+        "In 2015 the wide route goes around the right-hand loop. In 2023 it takes a shortcut left of the narrower curved remnant. A shade change alone would not show that."
+      ],
+      [
+        "Explain the geometry",
+        "Outer-bank erosion and inner-bank deposition can enlarge a bend and narrow its neck. A new route can leave part of the former loop holding water."
+      ],
+      [
+        "Check what the pair cannot show",
+        "Same Landsat 8 display: red = SWIR1, green = NIR, blue = visible red. Use intermediate scenes and stage records for timing or a flood hypothesis. No ground scale is supplied."
+      ]
+    ]
+  },
+  {
+    "id": "matched-thermal",
+    "tab": "Optical and thermal",
+    "title": "Read the same volcanic plume in two parts of the spectrum",
+    "lookup": "same overpass, ash and gas",
+    "layout": "wide",
+    "images": [
+      [
+        "rs-aster-iceland-apr19",
+        "Eyjafjallajökull · Terra ASTER · April 19, 2010",
+        "Left: reflected visible and near infrared. Right: three thermal-infrared bands. The panes show the same footprint and date."
+      ]
+    ],
+    "read": [
+      [
+        "Register the views",
+        "Use the terrain and coastline to match positions and then compare the plume."
+      ],
+      [
+        "Check where the signal comes from",
+        "The left panel uses reflected sunlight. The right panel displays differences in emitted thermal radiation across bands."
+      ],
+      [
+        "Read the product key",
+        "Dense plume and snow can appear green. NASA identifies yellow with sulfur dioxide and red or purple with ash in this display."
+      ],
+      [
+        "Find temperature elsewhere",
+        "The assigned color represents a spectral contrast. Use a calibrated temperature map with units to estimate degrees."
+      ]
+    ]
+  },
+  {
+    "id": "measured-motion",
+    "tab": "Afterslip",
+    "title": "Separate radar range change and horizontal movement",
+    "lookup": "Sentinel-1A, GPS and range",
+    "layout": "wide",
+    "images": [
+      [
+        "rs-napa-afterslip",
+        "South Napa · Sentinel-1A · August 31 to October 6, 2014",
+        "The main earthquake was August 24. White arrows represent mapped horizontal GPS displacement. Thin black lines mark the mapped rupture."
+      ]
+    ],
+    "read": [
+      [
+        "Look after the shock",
+        "The radar dates cover later change. The thick black arrow points to the main afterslip zone."
+      ],
+      [
+        "Read the right scale",
+        "The 5 km bar measures separation on the map. The white-arrow key represents 0.6 cm of displacement."
+      ],
+      [
+        "Estimate horizontal change",
+        "The prominent white arrow west of the rupture is about 3.5 times the reference, around 2.1 cm northwest."
+      ],
+      [
+        "Read the radar geometry",
+        "Color repeats over 2.77 cm of line-of-sight range change. Vertical and horizontal motion can contribute to range."
+      ]
+    ],
+    "print_height_pt": 340
+  },
+  {
+    "id": "measured-contours",
+    "tab": "Published contour map",
+    "title": "Measure distance and slope on a surveyed map",
+    "lookup": "bar scale, grade",
+    "layout": "wide",
+    "images": [
+      [
+        "rs-kellogg-topo",
+        "Kellogg West, Idaho · 1996 · USGS / U.S. Forest Service",
+        "The contour interval is 40 ft. The enlarged kilometer bar and the map remain at the same scale. Measure between leader tips."
+      ]
+    ],
+    "read": [
+      [
+        "Read the spot heights",
+        "A is 2,673 ft, B is 2,219 ft, and C is 2,848 ft. All heights use the same vertical datum."
+      ],
+      [
+        "Measure the horizontal span",
+        "B to A is about 2.77 km. B to C is about 1.65 km. Compare each span with the 1 km interval."
+      ],
+      [
+        "Use common units",
+        "B to A gains 454 ft, about 138 m, so grade is about 5.0%. B to C gains 629 ft, about 192 m, for about 11.6%."
+      ],
+      [
+        "Read local slopes separately",
+        "Closer contours show a locally steeper slope. A winding route can take a different grade from the straight span."
+      ]
+    ],
+    "print_height_pt": 350
+  }
+]

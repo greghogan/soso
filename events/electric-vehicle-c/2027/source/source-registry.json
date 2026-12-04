@@ -1,0 +1,95 @@
+{
+  "sources": [
+    {
+      "id": "EV-RULES",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C26–C31, §§1–8"
+    },
+    {
+      "id": "EV-FAQ",
+      "title": "National Electric Vehicle clarifications",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Electric Vehicle C, including the December 2, 2026 measurement-point holder ruling"
+    },
+    {
+      "id": "EV-SCORES",
+      "title": "2027 Electric Vehicle scoring workbook",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027ElectricVehicleC_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "Scoring row 9, input fields and constants"
+    },
+    {
+      "id": "EV-CHECK",
+      "title": "2027 Electric Vehicle checklist",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027ElectricVehicleC_checklist.pdf",
+      "author": "Science Olympiad",
+      "locator": "Team inspection and two-run data fields"
+    },
+    {
+      "id": "EV-KIT",
+      "title": "2027 Electric Vehicle kit modification guidance",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Electric_Vehicle_Kit_Modification_Guidance_2027_final.pdf",
+      "author": "Science Olympiad",
+      "locator": "Functional modifications and intended scope"
+    },
+    {
+      "id": "EV-FORM",
+      "title": "2027 Electric Vehicle kit modification form",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Electric_Vehicle_Kit_Modification_Form_2027_final.pdf",
+      "author": "Science Olympiad",
+      "locator": "What teams record and impound"
+    },
+    {
+      "id": "EV-2026",
+      "title": "2026 Division C Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "Electric Vehicle C previous-year course and goal"
+    },
+    {
+      "id": "EV-MOTOR",
+      "title": "Motor #4862 manufacturer specifications",
+      "url": "https://www.pololu.com/product/4862/specs",
+      "author": "Pololu",
+      "locator": "Speed, current, motor ratio and shaft"
+    },
+    {
+      "id": "EV-DRIVER",
+      "title": "DRV8874 #4035 carrier",
+      "url": "https://www.pololu.com/product/4035",
+      "author": "Pololu",
+      "locator": "Carrier wiring, modes and current limits"
+    },
+    {
+      "id": "EV-ARDUINO",
+      "title": "Nano Every documentation",
+      "url": "https://docs.arduino.cc/hardware/nano-every/",
+      "author": "Arduino",
+      "locator": "Board pinout, power and controller"
+    },
+    {
+      "id": "EV-VIDEO",
+      "title": "2027 Electric Vehicle supervisor guide",
+      "url": "https://www.youtube.com/watch?v=3kiqHqQvXpA&t=639s",
+      "author": "Science Olympiad TV",
+      "locator": "10:39 and 11:28 setup, 12:52–13:13 route animation"
+    },
+    {
+      "id": "EV-2026-VIDEO",
+      "title": "2026 Electric Vehicle supervisor guide",
+      "url": "https://www.youtube.com/watch?v=4mWBpyJ_Q7A&t=108s",
+      "author": "Science Olympiad TV",
+      "locator": "1:48–2:24 gap setup and 5:24 front measurement"
+    },
+    {
+      "id": "EV-ROLLING",
+      "title": "Rolling motion",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "author": "OpenStax",
+      "locator": "No-slip geometry and rolling versus sliding"
+    }
+  ]
+}

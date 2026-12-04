@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 461">
+<title>Outboard path and padded falling mass catch</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<text x="25" y="25" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Plan · power stays outboard</text>
+<rect x="54" y="51" width="653" height="153" fill="#f8fbfa" stroke="#8e9da3"/>
+<path d="M67,69 L696,69" fill="none" stroke="#1d6575" stroke-width="4" stroke-linejoin="round" />
+<path d="M67,185 L696,185" fill="none" stroke="#1d6575" stroke-width="4" stroke-linejoin="round" />
+<path d="M73,100 L730,100" fill="none" stroke="#8e9da3" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<path d="M73,155 L730,155" fill="none" stroke="#8e9da3" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="134" y="108" width="222" height="39" fill="#f1d5a6" stroke="#1c333f"/>
+<path d="M356,119 Q368,111 391,127 Q368,145 356,136Z" fill="#fff5dd" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="117" y="61" width="12" height="135" fill="#adc8c5" stroke="#1d6575"/>
+<path d="M130,69 L671,69" fill="none" stroke="#977146" stroke-width="3" stroke-linejoin="round" />
+<circle cx="671" cy="69" r="12" fill="#bdddde" stroke="#1c333f" stroke-width="1.6"/>
+<text x="124" y="219" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Captive pusher</text>
+<text x="647" y="222" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Wheel paths</text>
+<path d="M646 211 L618 177 L618 155" fill="none" stroke="#1d6575" stroke-width="1.6" stroke-linejoin="round" />
+<path d="M27,239 L754,239" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<text x="25" y="266" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Side · fall drives the pusher</text>
+<path d="M65,421 L713,421" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M566,415 V282 H685 V415" fill="none" stroke="#1d6575" stroke-width="4" stroke-linejoin="round" />
+<path d="M103,403 H573 Q591,403 591,384 V294 Q591,286 602,286 H653 Q664,286 664,295 V326" fill="none" stroke="#977146" stroke-width="3" stroke-linejoin="round" />
+<circle cx="592" cy="398" r="9" fill="white" stroke="#1d6575" stroke-width="1.6"/>
+<circle cx="601" cy="286" r="9" fill="white" stroke="#1d6575" stroke-width="1.6"/>
+<circle cx="653" cy="286" r="9" fill="white" stroke="#1d6575" stroke-width="1.6"/>
+<rect x="644" y="326" width="41" height="24" fill="#f1d5a6" stroke="#1c333f"/>
+<path d="M702,320 L702,381" fill="none" stroke="#1d6575" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="718" y="350" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Fall</text>
+<rect x="631" y="399" width="68" height="20" fill="#bfd5d4" stroke="#1d6575"/>
+<text x="626" y="444" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Padded catch</text>
+<rect x="104" y="384" width="105" height="16" fill="#dae3e1" stroke="#1d6575"/>
+<path d="M141,373 L237,373" fill="none" stroke="#1d6575" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="184" y="353" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Pusher travel</text>
+<text x="394" y="370" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Guarded redirect</text>
+<path d="M510,368 L583,393" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+
+</svg>

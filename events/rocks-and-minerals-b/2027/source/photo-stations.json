@@ -1,0 +1,574 @@
+{
+  "stations": [
+    {
+      "id": "growth",
+      "title": "Photo station · Growth faces or breaks?",
+      "question": "Compare the pale crystals in A, the purple cubes in B, and the clear pointed crystal in C. Can the visible flat surfaces tell you how the minerals will break? What evidence would you ask for?",
+      "answer": "A shows calcite growth; B shows fluorite cubes on a pale calcite matrix; C is a natural quartz prism. The original faces show habits, not cleavage. Look for reported oblique breaks in calcite, four cleavage directions in fluorite, and curved fracture in quartz.",
+      "views": [
+        {
+          "asset": "assets/specimens/calcite.jxl",
+          "source_id": "rm-photo-calcite",
+          "label": "Specimen A",
+          "alt": "Colorless to pale flat crystals with visible growth faces"
+        },
+        {
+          "asset": "assets/specimens/fluorite.jxl",
+          "source_id": "rm-photo-fluorite",
+          "label": "Specimen B",
+          "alt": "Purple cubes on a pale crystal matrix"
+        },
+        {
+          "asset": "assets/specimens/quartz.jxl",
+          "source_id": "rm-photo-quartz",
+          "label": "Specimen C",
+          "alt": "Single clear elongated crystal with a pointed termination"
+        }
+      ]
+    },
+    {
+      "id": "oxide",
+      "title": "Photo station · Dark iron minerals",
+      "question": "A, B and C are dark; B and C both show sharp crystal faces. Use these supplied observations, not tests on the photographed pieces: A and C leave red-brown streaks. B leaves a black streak and is strongly attracted to a magnet. Identify the minerals. Why would sharp faces alone mislead?",
+      "answer": "A and C are hematite; B is magnetite. Focus on the powder color (streak), not the surface color. C is martite: hematite replaced magnetite but kept the original crystal outline. If a real specimen is mixed, use evidence from the portion actually tested.",
+      "views": [
+        {
+          "asset": "assets/specimens/hematite.jxl",
+          "source_id": "rm-photo-hematite",
+          "label": "Specimen A",
+          "alt": "Smooth dark gray specimen with rounded clusters"
+        },
+        {
+          "asset": "assets/specimens/magnetite.jxl",
+          "source_id": "rm-photo-magnetite",
+          "label": "Specimen B",
+          "alt": "Gray-black octahedral crystals set in a rough matrix"
+        },
+        {
+          "asset": "assets/specimens/martite-utah.jpg",
+          "source_id": "rm-station-photo-martite-utah",
+          "label": "Specimen C",
+          "alt": "A cluster of dark, angular crystals with sharply defined triangular faces on a brown base"
+        }
+      ]
+    },
+    {
+      "id": "angular",
+      "title": "Photo station · Trace the outlines",
+      "question": "Follow the edges of three large clasts in each specimen. Which rock contains rounder gravel? Can you infer how far it traveled?",
+      "answer": "A is breccia (angular gravel); B is conglomerate (more rounded gravel). Rounding distinguishes these rocks but can be inherited. Without context it does not give a unique distance or environment.",
+      "views": [
+        {
+          "asset": "assets/specimens/breccia.jxl",
+          "source_id": "rm-photo-breccia",
+          "label": "Specimen A",
+          "alt": "Rock section with many sharp-cornered fragments in a contrasting matrix"
+        },
+        {
+          "asset": "assets/specimens/conglomerate.jxl",
+          "source_id": "rm-photo-conglomerate",
+          "label": "Specimen B",
+          "alt": "Coarse rock with rounded pebbles set in a finer matrix"
+        }
+      ]
+    },
+    {
+      "id": "vesicles",
+      "title": "Photo station · Examine the holes",
+      "question": "Compare the cavities in A and B. A is pale and very light for its size; B is darker and denser than A. What can the photos show, and how do the extra data help?",
+      "answer": "Both images show vesicular texture compatible with bubbles in lava. A fits pumice; B fits scoria. Density and composition clues are additional evidence; not all pumice is pale and the shade of a photograph is not a density test.",
+      "views": [
+        {
+          "asset": "assets/specimens/pumice.jxl",
+          "source_id": "rm-photo-pumice",
+          "label": "Specimen A",
+          "alt": "Light tan rock with a porous, foamy surface"
+        },
+        {
+          "asset": "assets/specimens/scoria.jxl",
+          "source_id": "rm-photo-scoria",
+          "label": "Specimen B",
+          "alt": "Dark porous rock with visible rounded cavities"
+        }
+      ]
+    },
+    {
+      "id": "foliation",
+      "title": "Photo station · Find the grain scale",
+      "question": "A is an outcrop, while B and C show specimens. Match slate, schist and gneiss using recorded observations: A splits along fine flat planes, B has visible aligned mica, and C has alternating light and dark mineral bands. Which evidence is visible and which would you confirm in hand?",
+      "answer": "A fits slate: the outcrop shows a closely spaced planar fabric; splitting and grain size would be confirmed in hand. B fits schist: visible mica helps, but the view is not edge-on, so the stated alignment adds evidence. C fits gneiss: distinct compositional bands are visible.",
+      "views": [
+        {
+          "asset": "assets/specimens/slate.jxl",
+          "source_id": "rm-photo-slate",
+          "label": "Specimen A",
+          "alt": "Outcrop of thin dark closely spaced planar sheets"
+        },
+        {
+          "asset": "assets/specimens/schist.jxl",
+          "source_id": "rm-photo-schist",
+          "label": "Specimen B",
+          "alt": "Rock surface with reflective mica and dark garnet crystals"
+        },
+        {
+          "asset": "assets/specimens/gneiss.jxl",
+          "source_id": "rm-photo-gneiss",
+          "label": "Specimen C",
+          "alt": "Hand specimen with alternating pale and dark mineral bands beside a five-centimeter scale"
+        }
+      ]
+    },
+    {
+      "id": "feldspar",
+      "title": "Photo station · Color is not a feldspar test",
+      "question": "This specimen is not pink. Could it still be potassium feldspar? What evidence would make that more convincing than a photograph?",
+      "answer": "Yes. This specimen is amazonite (a microcline variety). Many potassium feldspars are pale, pink or green. Prefer repeated near-right-angle cleavage, hardness near 6, and appropriate twinning or composition evidence when choosing among feldspars.",
+      "views": [
+        {
+          "asset": "assets/specimens/microcline.jxl",
+          "source_id": "rm-photo-microcline",
+          "label": "Specimen A",
+          "alt": "Blue-green crystal specimen with angular blocky faces"
+        }
+      ]
+    },
+    {
+      "id": "sulfide",
+      "title": "Photo station · Compare brassy minerals",
+      "question": "A has brassy patches and some tarnish; B has brassy cubes. In unseen tests, an apatite standard scratches A, while B scratches ordinary glass. How do the extra data help you separate the minerals?",
+      "answer": "A favors chalcopyrite (Mohs about 3.5 to 4); B favors pyrite (about 6 to 6.5). Tarnish and cubes are useful supporting observations but are not sufficient by themselves. Never infer hardness from a photograph.",
+      "views": [
+        {
+          "asset": "assets/specimens/chalcopyrite.jxl",
+          "source_id": "rm-photo-chalcopyrite",
+          "label": "Specimen A",
+          "alt": "Brassy metallic specimen with tarnished areas"
+        },
+        {
+          "asset": "assets/specimens/pyrite.jxl",
+          "source_id": "rm-photo-pyrite",
+          "label": "Specimen B",
+          "alt": "Brass-colored metallic cubes with visible flat faces"
+        }
+      ]
+    },
+    {
+      "id": "chalcopyrite-surfaces",
+      "title": "Photo station · Fresh and treated chalcopyrite",
+      "question": "A is a freshly exposed mixed-sulfide face. Identify the region the source labels chalcopyrite and compare its color with the other specimens. Can a rainbow sheen alone distinguish chalcopyrite from bornite?",
+      "answer": "In A, the brassy material is chalcopyrite; the silvery phase is pyrrhotite. White glare does not identify either. B is a different chalcopyrite specimen with artificial tarnish. C shows brassy grains on pale quartz. A rainbow sheen can reflect surface history rather than mineral identity. Use supplied hardness, streak or composition to test the identification.",
+      "views": [
+        {
+          "asset": "assets/specimens/chalcopyrite-fresh-cable.jpg",
+          "source_id": "rm-sheet-photo-chalcopyrite-fresh-cable",
+          "label": "A · Fresh mixed-sulfide face",
+          "alt": "Brassy areas beside silvery gray patches on a fresh metallic fracture"
+        },
+        {
+          "asset": "assets/specimens/chalcopyrite-artificial-tarnish.jpg",
+          "source_id": "rm-sheet-photo-chalcopyrite-artificial-tarnish",
+          "label": "B · Artificially tarnished",
+          "alt": "Blue and purple iridescent metallic surface"
+        },
+        {
+          "asset": "assets/specimens/chalcopyrite-quartz.jpg",
+          "source_id": "rm-sheet-photo-chalcopyrite-quartz",
+          "label": "C · On quartz",
+          "alt": "Brassy grains next to pointed pale quartz crystals"
+        }
+      ]
+    },
+    {
+      "id": "calcite-surfaces",
+      "title": "Photo station · Same mineral, different surface history",
+      "question": "A, B and C are calcite. A is a broken fragment; a corner is missing from B; C has an intact point. Find the flat faces in B and the ridges and steps in C. Which show cleavage, and why are steps alone not enough to tell?",
+      "answer": "A is a cleavage rhomb. In B, repeated flat planes expose the interior at a missing corner: the collection records a cleavage break. In C, the raised growth ridges join near the intact tip: the catalog records those steps as growth, not breaking. Look for planes that repeat on a known broken surface, not just steps or a flat face. You cannot measure all of calcite’s cleavage directions from these photos.",
+      "views": [
+        {
+          "asset": "assets/specimens/calcite-cleavage.jxl",
+          "source_id": "rm-photo-calcite-cleavage",
+          "label": "View A",
+          "alt": "Transparent angular fragment with inclined faces and narrow steps near the bottom right"
+        },
+        {
+          "asset": "assets/specimens/calcite-notched-cleavage.jpg",
+          "source_id": "rm-sheet-photo-calcite-notched-cleavage",
+          "label": "View B",
+          "alt": "Pale block showing a large notch with smooth planes at upper left"
+        },
+        {
+          "asset": "assets/specimens/calcite-stepped-growth.jpg",
+          "source_id": "rm-sheet-photo-calcite-stepped-growth",
+          "label": "View C",
+          "alt": "Amber pointed crystal with stepped faces and long raised ridges converging toward the tip"
+        }
+      ]
+    },
+    {
+      "id": "quartz-variation",
+      "title": "Photo station · Look past the color",
+      "question": "Compare crystals in A and B. Neither is scratched by a Mohs 6 standard; reported broken pieces of both are curved. Do color and whether crystals grow in a cluster give sufficient evidence for different mineral species?",
+      "answer": "No. A is clear quartz (rock crystal); B is amethyst, a purple variety of quartz. The supplied hardness and curved breaks support shared properties; color variety and cluster shape do not establish a different species.",
+      "views": [
+        {
+          "asset": "assets/specimens/quartz.jxl",
+          "source_id": "rm-photo-quartz",
+          "label": "View A",
+          "alt": "Clear elongated crystal with a pointed termination"
+        },
+        {
+          "asset": "assets/specimens/amethyst.jxl",
+          "source_id": "rm-photo-amethyst",
+          "label": "View B",
+          "alt": "Purple cluster of many partly overlapping crystals"
+        }
+      ]
+    },
+    {
+      "id": "feldspar-faces",
+      "title": "Photo station · Read the fine lines",
+      "question": "Both specimens are feldspars. Which shows thin parallel lines under strong reflection, and what would you ask to see if the lines were ambiguous?",
+      "answer": "B, the labradorite, shows thin parallel twinning striations on the shiny face. A is green amazonite. If the lines were ambiguous, ask for a view confirming they run along a cleavage face or for another clue such as composition, not a color match.",
+      "views": [
+        {
+          "asset": "assets/specimens/microcline.jxl",
+          "source_id": "rm-photo-microcline",
+          "label": "View A",
+          "alt": "Blue-green, blocky specimen with angular flat faces"
+        },
+        {
+          "asset": "assets/specimens/plagioclase-striations.jxl",
+          "source_id": "rm-photo-plagioclase-striations",
+          "label": "View B",
+          "alt": "Dark blocky specimen with fine parallel lines on a shiny face"
+        }
+      ]
+    },
+    {
+      "id": "felsic-textures",
+      "title": "Photo station · Look at the background first",
+      "question": "The source identifies both as felsic. In which sample does the background resolve into visible grains? Does the answer let you prove that the two samples cooled from the same body of magma?",
+      "answer": "A is coarse-textured granite. B is mainly fine-textured rhyolite, despite some visible flecks. The combination of known composition and texture supports those names; neither establishes a shared source magma.",
+      "views": [
+        {
+          "asset": "assets/specimens/granite.jxl",
+          "source_id": "rm-photo-granite",
+          "label": "View A",
+          "alt": "Rough tan slab made up of separate tan, pale and dark fitted grains"
+        },
+        {
+          "asset": "assets/specimens/rhyolite.jxl",
+          "source_id": "rm-photo-rhyolite",
+          "label": "View B",
+          "alt": "Light tan fractured block with mostly uniform matrix and scattered small flecks"
+        }
+      ]
+    },
+    {
+      "id": "mafic-textures",
+      "title": "Photo station · A second coarse and fine pair",
+      "question": "Both specimens are mafic. Name the one with visibly resolved background grains. Before naming the fine one, how does a fresh surface help you rule out a shiny weathered coating or a rock made mainly of glass?",
+      "answer": "A, gabbro, has a coarse background. The fine sample is basalt, but grain size and overall composition are supplied separately. Examine a fresh face for discernible crystals or glassy reflectance and ask for mineral or chemical evidence; shade and a glossy weathered patch are not enough.",
+      "views": [
+        {
+          "asset": "assets/specimens/gabbro.jxl",
+          "source_id": "rm-photo-gabbro",
+          "label": "View A",
+          "alt": "Dark rock with several discrete lighter grains within the surface"
+        },
+        {
+          "asset": "assets/specimens/basalt.jxl",
+          "source_id": "rm-photo-basalt",
+          "label": "View B",
+          "alt": "Dark fractured hand specimen with sharp edges and a finely speckled surface"
+        }
+      ]
+    },
+    {
+      "id": "carbonate-textures",
+      "title": "Photo station · Read the material between shells",
+      "question": "Which view shows shell pieces occupying more of the rock? Suppose both samples are reported to be carbonate. What clues would you still need to choose between a surf zone and a sheltered part of a shelf?",
+      "answer": "Shell debris is more pervasive in A, the coquina. B has fossils within a continuous fine matrix. Shell packing and matrix help separate textures; sorting, wear, intact or attached fossils, and neighboring sediment help test an environmental claim.",
+      "views": [
+        {
+          "asset": "assets/specimens/coquina.jxl",
+          "source_id": "rm-photo-coquina",
+          "label": "View A",
+          "alt": "Rough pale rock filled with visible shell fragments"
+        },
+        {
+          "asset": "assets/specimens/fossiliferous-limestone.jxl",
+          "source_id": "rm-photo-fossiliferous-limestone",
+          "label": "View B",
+          "alt": "Rounded pale fossil section and smaller light fragments in dark fine rock"
+        }
+      ]
+    },
+    {
+      "id": "carbonate-grains-and-composition",
+      "title": "Photo station · A rough surface or visible crystals?",
+      "question": "View A and view B both show rough gray carbonate rocks. Compare the surfaces beside their own rulers. Which view shows a sugar-like texture across more of the face? If the starting material in A was 98.8% dolomite and the starting material in B was 96.9% calcite, identify each rock and explain what the photos alone could establish.",
+      "answer": "A is Qixia dolostone. Much of its pale surface has the texture of sugar crystals. B is Yingshan micrite, a fine-grained limestone. Its broken face is rough even where individual calcite grains are hard to resolve. X-ray diffraction supplied the mineral percentages. The photos support a texture comparison, while the mineral evidence settles the rock names. Use the rulers separately because the photos have different scales.",
+      "views": [
+        {
+          "asset": "assets/specimens/chen-qixia-sucrosic-dolostone.png",
+          "source_id": "rm-photo-chen-qixia-sucrosic-dolostone",
+          "label": "View A",
+          "alt": "Broad gray hand specimen with a fine sparkling surface and a dual-unit tape above it"
+        },
+        {
+          "asset": "assets/specimens/chen-yingshan-micrite.png",
+          "source_id": "rm-photo-chen-yingshan-micrite",
+          "label": "View B",
+          "alt": "Round gray hand specimen with irregular ridges and a dual-unit tape above it"
+        }
+      ]
+    },
+    {
+      "id": "fine-carbonate-lookalikes",
+      "title": "Photo station · Two fine-grained carbonates",
+      "question": "Both gray specimens have few individual grains you can resolve. From the photos alone, is the lack of a sugary face enough to choose limestone? Use these supplied station clues: A fizzed strongly on an intact surface. B barely reacted on an intact surface, but the powdered sample fizzed more strongly. Identify A and B.",
+      "answer": "A is fine-grained limestone and B is very fine-grained dolostone in the FHWA photos. The supplied observations illustrate why intact and powdered results need their own labels. Calcite-rich limestone commonly fizzes on an intact face. Powdering dolostone exposes more surface area, making its weaker reaction easier to see. Both rocks can look fine-grained. The reaction clues in this exercise are illustrative, and the source does not report these measurements for the pictured specimens.",
+      "views": [
+        {
+          "asset": "assets/specimens/fhwa-fine-limestone.png",
+          "source_id": "rm-photo-fhwa-fine-limestone",
+          "label": "View A",
+          "alt": "Dark gray rock with scattered small pale flecks and a 1 cm scale bar"
+        },
+        {
+          "asset": "assets/specimens/fhwa-very-fine-dolostone.png",
+          "source_id": "rm-photo-fhwa-very-fine-dolostone",
+          "label": "View B",
+          "alt": "Gray rock with a relatively even face, scattered tiny pits and a 1 cm scale bar"
+        }
+      ]
+    },
+    {
+      "id": "field-patterns",
+      "title": "Photo station · A hill is not a hand specimen",
+      "question": "Where would you trace repeated inclined layers in A? In B, what pattern is visible, and what separate view would help confirm the original top of the bed?",
+      "answer": "Trace a group of tilted laminae toward a bounding surface on the hill. B shows polygonal outlines; a section through the dry-crack fill and neighboring beds would help check orientation. The views differ in scale and do not establish a single environment.",
+      "views": [
+        {
+          "asset": "assets/specimens/cross-bedding.jxl",
+          "source_id": "rm-photo-cross-bedding",
+          "label": "View A",
+          "alt": "Sandstone hill with stacks of sloping layers meeting other surfaces above trees"
+        },
+        {
+          "asset": "assets/specimens/mud-cracks.jxl",
+          "source_id": "rm-photo-mud-cracks",
+          "label": "View B",
+          "alt": "Rock surface with raised polygon outlines highlighted by shadows"
+        }
+      ]
+    },
+    {
+      "id": "ripples-at-an-angle",
+      "title": "Photo station · Find the missing view",
+      "question": "The rock surface shows repeating curves. In one view, can you decide whether a back-and-forth wave or a mostly one-way current moved the sediment?",
+      "answer": "Not reliably. Trace several ripple crests; then ask for a section perpendicular to the crest direction. Asymmetry can support a current interpretation, while symmetric profiles can be consistent with oscillation. Use surrounding beds too.",
+      "views": [
+        {
+          "asset": "assets/specimens/ripple-marks.jxl",
+          "source_id": "rm-photo-ripple-marks",
+          "label": "View A",
+          "alt": "Repeated curved ridges on a sandstone surface beside small flowers"
+        }
+      ]
+    },
+    {
+      "id": "opal-play-of-color-rotation",
+      "title": "Photo station · Opal as it turns",
+      "question": "These views show the same 5.22 ct Ethiopian opal as it turns. Where is the strongest green patch in A, and what happens to it in B? Track the white reflection separately. What can a single view with no colored flash tell you about whether an opal is common or precious?",
+      "answer": "In A a green patch is bright near the lower center. In B it is much fainter, while orange-red is still visible at the left. The white surface reflection moves from the lower right toward the upper left. The colored patches that change with viewing geometry are play-of-color. One flash-free view is insufficient to classify an opal as common because a precious opal can look quiet at some angles. A view in grayscale also cannot establish the presence or absence of play-of-color.",
+      "views": [
+        {
+          "asset": "assets/specimens/opal-gemselect-angle-a.png",
+          "source_id": "rm-sheet-photo-opal-gemselect-angle-a",
+          "label": "View A",
+          "alt": "Rounded opal in tweezers with a bright green patch at lower center, orange-red at left and a white reflection at lower right"
+        },
+        {
+          "asset": "assets/specimens/opal-gemselect-angle-b.png",
+          "source_id": "rm-sheet-photo-opal-gemselect-angle-b",
+          "label": "View B",
+          "alt": "The same opal turned, with fainter green at lower center, orange-red at left and a white reflection at upper left"
+        }
+      ]
+    },
+    {
+      "id": "nonfoliated-lookalikes",
+      "title": "Photo station · Two pale crystalline samples",
+      "question": "A and B both look pale and granular. In the supplied tests, A is softer than a fluorite standard and reacts readily with dilute acid; B scratches ordinary glass and shows no such reaction. Explain what separates them.",
+      "answer": "A fits calcite-rich marble; B fits quartzite. The clues about hardness and carbonate response separate them; the visible pale color and granular appearance are shared.",
+      "views": [
+        {
+          "asset": "assets/specimens/marble.jxl",
+          "source_id": "rm-photo-marble",
+          "label": "View A",
+          "alt": "Pale finely sparkling slab with a rough edge against a dark background"
+        },
+        {
+          "asset": "assets/specimens/quartzite.jxl",
+          "source_id": "rm-photo-quartzite",
+          "label": "View B",
+          "alt": "Pale gray to buff rock with subtle pink and granular sparkling patches"
+        }
+      ]
+    },
+    {
+      "id": "quartz-rich-interior-textures",
+      "title": "Photo station · Quartz-rich rocks at the same scale",
+      "question": "Compare the outlines of individual grains in the two 50× interior views. What can the texture tell you about each specimen? What would you check on a hand specimen to infer how it broke?",
+      "answer": "The quartz sandstone shows distinct coarse grains (>0.25 mm). The recrystallized quartzite looks more uniform and has finer grains (<0.062 mm). Both images have 1 mm bars. Grain size differs as well as texture, and the source does not trace a fracture path. On a fresh break, follow the surface across several grain boundaries and check whether it cuts the grains or passes around them.",
+      "views": [
+        {
+          "asset": "assets/specimens/cenieh-quartz-arenite-50x.png",
+          "source_id": "rm-photo-cenieh-quartz-arenite",
+          "label": "Quartz sandstone · CENIEH.F.017",
+          "alt": "Quartz sandstone interior with distinct coarse grain outlines and a 1 mm scale bar"
+        },
+        {
+          "asset": "assets/specimens/cenieh-quartzite-50x.png",
+          "source_id": "rm-photo-cenieh-quartzite",
+          "label": "Quartzite · CENIEH.216",
+          "alt": "Recrystallized quartzite interior with fine texture and a 1 mm scale bar"
+        }
+      ]
+    },
+    {
+      "id": "pale-sediments",
+      "title": "Photo station · Two pale sedimentary rocks",
+      "question": "State/National practice: A and B are chalk and diatomite, in some order. First decide what you can tell from the photos alone. Then use these supplied practice observations: A fizzes clearly in dilute acid; microscopy of B shows patterned silica shells. Name each rock and give the decisive clue.",
+      "answer": "A is chalk: a pale, fine limestone rich in calcium carbonate. The reported fizz supports carbonate. B is diatomite: the silica shells are remains of diatoms. A light, powdery appearance alone cannot decide. The test observations were supplied for the exercise, not measured on the photographed specimens.",
+      "views": [
+        {
+          "asset": "assets/specimens/chalk-geodil-488.jpg",
+          "source_id": "rm-sheet-photo-chalk-geodil-488",
+          "label": "Specimen A",
+          "alt": "White fine-looking rock on a dark background with a blue collection marker"
+        },
+        {
+          "asset": "assets/specimens/diatomite.jpg",
+          "source_id": "rm-sheet-photo-diatomite",
+          "label": "Specimen B",
+          "alt": "Cream-colored fine-looking block with a blue collection marker"
+        }
+      ]
+    },
+    {
+      "id": "beryl-or-schorl",
+      "title": "Photo station · Two minerals, one host",
+      "question": "Follow the upright pale prism on the left (A) and the short black prism just below center (B). In a station problem, separately measured single-mineral samples A and B both scratch glass. Their supplied densities are 2.72 and 3.20 g/cm³, respectively. Which matches beryl, and which matches schorl tourmaline? Why does their shared host not settle the question?",
+      "answer": "A matches beryl (here aquamarine); B matches schorl. Measured mineral densities in the Handbook of Mineralogy are 2.63–2.97 g/cm³ for beryl and 3.18–3.22 g/cm³ for schorl. Both can grow together and both are harder than ordinary glass. The two station values are illustrative, not measurements on this photograph, and the density of the whole rock would mix several minerals.",
+      "views": [
+        {
+          "asset": "assets/specimens/beryl-schorl-erongo.jpg",
+          "source_id": "rm-sheet-photo-beryl-schorl-erongo",
+          "label": "A at left; B below center",
+          "alt": "Upright pale blue prism at left and short dark prismatic crystal below the center, among intergrown minerals"
+        }
+      ]
+    },
+    {
+      "id": "ross-sea-grains",
+      "title": "Two sandstones from a sediment core",
+      "views": [
+        {
+          "source_id": "rm-study-photo-iodp-374-s11-greywacke",
+          "asset": "assets/specimens/iodp-374-s11-greywacke-ppl.png",
+          "alt": "Microscope view of numerous small pale angular grains surrounded by a finely mottled matrix. The scale bar is 1 mm.",
+          "label": "Specimen 1 · 1 mm bar"
+        },
+        {
+          "source_id": "rm-study-photo-iodp-374-s26-arkose",
+          "asset": "assets/specimens/iodp-374-s26-arkose-ppl.png",
+          "alt": "Microscope view with larger pale grains and a conspicuous dark-granular patch. The scale bar is 1 mm.",
+          "label": "Specimen 2 · 1 mm bar"
+        }
+      ],
+      "question": "The authors report over 20% mud-sized matrix and volcanic fragments in specimen 1, and about 10–15% matrix plus abundant potassium feldspar in specimen 2. Which is Greywacke and which is Arkose? Where would you look in one panel for evidence of matrix?",
+      "answer": "Specimen 1 is Greywacke. Specimen 2 is Arkose. In specimen 1, look at the fine material between neighboring larger grains. Darkness alone is insufficient: coarse grains can also look dark, and cement can occupy gaps. The percentages and mineral identities are the researchers’ observations."
+    }
+  ],
+  "specimen_photos": {
+    "calcite": [
+      "rm-photo-calcite-cleavage",
+      "rm-photo-calcite"
+    ],
+    "fluorite": [
+      "rm-photo-fluorite"
+    ],
+    "rock-crystal": [
+      "rm-photo-quartz"
+    ],
+    "amethyst": [
+      "rm-photo-amethyst"
+    ],
+    "hematite": [
+      "rm-photo-hematite"
+    ],
+    "magnetite": [
+      "rm-photo-magnetite"
+    ],
+    "breccia": [
+      "rm-photo-breccia"
+    ],
+    "conglomerate": [
+      "rm-photo-conglomerate"
+    ],
+    "pumice": [
+      "rm-photo-pumice"
+    ],
+    "scoria": [
+      "rm-photo-scoria"
+    ],
+    "slate": [
+      "rm-photo-slate"
+    ],
+    "garnet-schist": [
+      "rm-photo-schist"
+    ],
+    "gneiss": [
+      "rm-photo-gneiss"
+    ],
+    "amazonite": [
+      "rm-photo-microcline"
+    ],
+    "labradorite": [
+      "rm-photo-plagioclase-striations"
+    ],
+    "chalcopyrite": [
+      "rm-photo-chalcopyrite"
+    ],
+    "pyrite": [
+      "rm-photo-pyrite"
+    ],
+    "granite": [
+      "rm-photo-granite"
+    ],
+    "rhyolite": [
+      "rm-photo-rhyolite"
+    ],
+    "gabbro": [
+      "rm-photo-gabbro"
+    ],
+    "basalt": [
+      "rm-photo-basalt"
+    ],
+    "coquina": [
+      "rm-photo-coquina"
+    ],
+    "fossil-limestone": [
+      "rm-photo-fossiliferous-limestone"
+    ],
+    "marble": [
+      "rm-photo-marble"
+    ],
+    "quartzite": [
+      "rm-photo-quartzite"
+    ]
+  }
+}

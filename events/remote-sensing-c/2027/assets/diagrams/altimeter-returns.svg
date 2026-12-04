@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" font-family="DejaVu Sans, sans-serif">
+<rect width="680" height="340" rx="14" fill="#f3f7f4"/>
+<path d="M75 50v221h558" stroke="#203944" stroke-width="3" fill="none"/>
+<path d="M343 53v219 M74 174h538" stroke="#8a9b9e" stroke-width="2.4" stroke-dasharray="6 6"/>
+<path d="M78 246H267Q318 246 343 174T416 105H623" stroke="#286878" stroke-width="4.5" fill="none"/>
+<path d="M78 246H193Q275 246 343 174T502 105H623" stroke="#984426" stroke-width="4.5" stroke-dasharray="12 7" fill="none"/>
+<g fill="#1e3741" font-size="19" font-weight="bold">
+  <text x="343" y="35" text-anchor="middle">Same midpoint time</text>
+  <text x="620" y="303" text-anchor="end">Time after pulse</text>
+  <text x="33" y="222" transform="rotate(-90 33 222)">Echo power</text>
+</g>
+<g font-size="18" font-weight="bold"><text x="436" y="93" fill="#226477">Steeper rise</text><text x="171" y="191" fill="#843f26">Broader rise</text></g>
+</svg>

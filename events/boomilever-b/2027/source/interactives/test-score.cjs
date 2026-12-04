@@ -1,0 +1,18 @@
+'use strict';
+const assert = require('node:assert/strict');
+const {scoreResult, horizontalReaction} = require('./runtime/score.js');
+assert.equal(scoreResult(18, 15000, 'bonus', 'meets').scored, 20000);
+assert.equal(scoreResult(18, 14999, 'bonus', 'meets').bonus, 0);
+assert.equal(scoreResult(18, 15000, 'base', 'meets').scored, 15000);
+assert.equal(scoreResult(18, 15000, 'base', 'meets').tier, 'Tier 1');
+assert.equal(scoreResult(18, 15000, 'below', 'meets').tier, 'Tier 2');
+assert.equal(scoreResult(18, 15000, 'below', 'meets').bonus, 0);
+assert.equal(scoreResult(18, 15000, 'bonus', 'tier2').bonus, 5000);
+assert.equal(scoreResult(18, 15000, 'bonus', 'tier2').tier, 'Tier 2');
+assert.equal(scoreResult(18, 0, 'base', 'participation').scored, null);
+assert.throws(() => scoreResult(18, 15001, 'base', 'meets'), RangeError);
+assert.throws(() => scoreResult(0, 15000, 'base', 'meets'), RangeError);
+assert.equal(horizontalReaction(100, 42, 12), 350);
+assert.ok(Math.abs(horizontalReaction(100, 42, 12) / horizontalReaction(100, 42, 18) - 1.5) < 1e-12);
+assert.throws(() => horizontalReaction(100, 42, 0), RangeError);
+console.log('Boomilever score, tier, bonus, and force logic passed.');

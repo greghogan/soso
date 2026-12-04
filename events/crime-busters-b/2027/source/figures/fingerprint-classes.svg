@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="192" viewBox="0 0 740 192" font-family="DejaVu Sans, sans-serif">
+<title>Fingerprint classes</title>
+<rect x="0" y="0" width="740" height="192" rx="11" fill="#edf3f1" stroke="none"/>
+<rect x="19" y="18" width="220" height="132" rx="8" fill="#fffef8" stroke="#7d9296"/>
+<text x="129" y="177" font-size="19" fill="#192f38" text-anchor="middle" font-weight="700">Plain arch</text>
+<g transform="translate(27 23)">
+<path d="M14 35 C55 39 76 14 103 15 S151 36 190 35" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 47 C55 51 76 26 103 27 S151 48 190 47" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 59 C55 63 76 38 103 39 S151 60 190 59" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 71 C55 75 76 50 103 51 S151 72 190 71" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 83 C55 87 76 62 103 63 S151 84 190 83" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 95 C55 99 76 74 103 75 S151 96 190 95" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 107 C55 111 76 86 103 87 S151 108 190 107" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="260" y="18" width="220" height="132" rx="8" fill="#fffef8" stroke="#7d9296"/>
+<text x="370" y="177" font-size="19" fill="#192f38" text-anchor="middle" font-weight="700">Loop</text>
+<g transform="translate(268 23)">
+<path d="M15 23 C72 18 129.0 6 161 34.0 C205.0 73.0 155.0 120.0 104.0 105.0 Q58 101.0 15 109" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 29 C72 24 126.9 12 155 36.82 C199.84 73.42 150.98 115.56 102.92 101.16 Q58 97.04 15 103" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 35 C72 30 124.8 18 149 39.64 C194.68 73.84 146.96 111.12 101.84 97.32 Q58 93.08 15 97" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 41 C72 36 122.7 24 143 42.46 C189.52 74.26 142.94 106.68 100.76 93.48 Q58 89.12 15 91" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 47 C72 42 120.6 30 137 45.28 C184.36 74.68 138.92 102.24000000000001 99.68 89.64 Q58 85.16 15 85" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 53 C72 48 118.5 36 131 48.1 C179.2 75.1 134.9 97.8 98.6 85.8 Q58 81.2 15 79" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 59 C72 54 116.4 42 125 50.92 C174.04 75.52 130.88 93.36 97.52 81.96000000000001 Q58 77.24 15 73" fill="none" stroke="#356367" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M169 106l6-11 6 11z" fill="#b94b2f" stroke="#b94b2f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="501" y="18" width="220" height="132" rx="8" fill="#fffef8" stroke="#7d9296"/>
+<text x="611" y="177" font-size="19" fill="#192f38" text-anchor="middle" font-weight="700">Whorl</text>
+<g transform="translate(509 23)">
+<ellipse cx="102" cy="58" rx="14" ry="9" fill="none" stroke="#356367" stroke-width="2.2"/>
+<ellipse cx="102" cy="58" rx="22" ry="16" fill="none" stroke="#356367" stroke-width="2.2"/>
+<ellipse cx="102" cy="58" rx="30" ry="23" fill="none" stroke="#356367" stroke-width="2.2"/>
+<ellipse cx="102" cy="58" rx="38" ry="30" fill="none" stroke="#356367" stroke-width="2.2"/>
+<ellipse cx="102" cy="58" rx="46" ry="37" fill="none" stroke="#356367" stroke-width="2.2"/>
+<ellipse cx="102" cy="58" rx="54" ry="44" fill="none" stroke="#356367" stroke-width="2.2"/>
+<path d="M10 46q20-15 35-9m116 0q23-4 32 9M10 88q21 0 34-10m115 0q15 12 33 10" fill="none" stroke="#356367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41 108l6-11 6 11zM153 108l6-11 6 11z" fill="#b94b2f" stroke="#b94b2f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

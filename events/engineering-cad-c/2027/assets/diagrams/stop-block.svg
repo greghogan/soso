@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Stop Block top and front views</title>
+<text x="18" y="24" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">TOP · XY</text>
+<text x="18" y="216" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">FRONT · XZ</text>
+<rect x="100" y="110.11111111111111" width="105.55555555555556" height="73.88888888888889" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M131.66666666666666 110.11111111111111L131.66666666666666 184" stroke="#945421" stroke-width="1.7"/>
+<circle cx="163.33333333333331" cy="147.05555555555554" r="21.11111111111111" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M137.2222222222222 147.05555555555554L189.44444444444443 147.05555555555554" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M163.33333333333331 120.94444444444443L163.33333333333331 173.16666666666666" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<polygon points="100.0,319.0 205.55555555555554,319.0 205.55555555555554,224.0 131.66666666666666,224.0 131.66666666666666,255.66666666666669 100.0,255.66666666666669" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M142.22222222222223 319.0L142.22222222222223 224.0" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M184.44444444444446 319.0L184.44444444444446 224.0" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M100 336L205.55555555555554 336" stroke="#536773" stroke-width="1.7"/>
+<path d="M100 331L100 341" stroke="#536773" stroke-width="1.7"/>
+<path d="M205.55555555555554 331L205.55555555555554 341" stroke="#536773" stroke-width="1.7"/>
+<text x="152.77777777777777" y="357" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">20</text>
+<path d="M100 184L70 184" stroke="#126365" stroke-width="1.7"/>
+<path d="M100 184L100 196" stroke="#126365" stroke-width="1.7"/>
+<text x="90" y="177" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="normal" text-anchor="end">0</text>
+<text x="498" y="69" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">Overall X × Y × Z</text>
+<text x="498" y="99" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="normal" text-anchor="start">20 × 14 × 18 mm</text>
+<text x="498" y="143" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Ø8 through</text>
+<text x="498" y="169" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Step 6 mm along X</text>
+<text x="498" y="195" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">and 6 mm down</text>
+</svg>

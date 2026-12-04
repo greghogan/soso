@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" role="img" aria-labelledby="title desc">
+  <title id="title">Paper bridge measured in two views</title>
+  <desc id="desc">Side view shows blocks, paper, centered cup, vertical ruler and a gap of ten centimeters. Top view locates the cup on the center of the strip.</desc>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 1L8 4L0 7Z" fill="#163349"/></marker></defs>
+  <rect width="900" height="316" rx="12" fill="#f6faf9" stroke="#7b979f" stroke-width="2"/>
+  <path d="M450 25V291" stroke="#aec9c8" stroke-width="2"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#163349">
+    <g font-size="25" font-weight="bold"><text x="28" y="46">Side view</text><text x="475" y="46">Top view</text></g>
+    <g font-size="21">
+      <text x="111" y="92">Cup and coins</text><text x="314" y="112">Ruler</text><text x="222" y="282" text-anchor="middle">10 cm gap</text>
+      <text x="660" y="101" text-anchor="middle">Center of strip</text><text x="660" y="280" text-anchor="middle">Mark the fixed block positions.</text>
+    </g>
+  </g>
+  <path d="M29 226H415M51 221V174H114V221M320 221V174H382V221" fill="#bccad0" stroke="#163349" stroke-width="3"/>
+  <path d="M61 171H111Q214 210 324 171H373" fill="none" stroke="#036f71" stroke-width="6"/>
+  <path d="M190 121H238L231 188H198Z" fill="#efc777" stroke="#163349" stroke-width="3"/>
+  <path d="M201 171H225M201 178H224M200 185H223" stroke="#72511b" stroke-width="3"/>
+  <path d="M263 142V223H282V142Z" fill="#e6eee7" stroke="#163349" stroke-width="2"/>
+  <path d="M263 151H275M263 161H272M263 171H275M263 181H272M263 191H275M263 201H272M263 211H275" stroke="#163349" stroke-width="2"/>
+  <path d="M111 252H322M180 90L202 120M314 115L280 145M245 187H262" fill="none" stroke="#163349" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M113 241V258M323 241V258" stroke="#163349" stroke-width="2"/>
+  <path d="M477 171H850V220H477Z" fill="#e7efed" stroke="#036f71" stroke-width="3"/>
+  <path d="M501 148H540V243H501ZM792 148H831V243H792Z" fill="#bccad0" stroke="#163349" stroke-width="3"/>
+  <path d="M477 195H850M662 151V243" stroke="#163349" stroke-width="2" stroke-dasharray="9 6"/>
+  <circle cx="662" cy="195" r="34" fill="#efc777" stroke="#163349" stroke-width="3"/>
+  <circle cx="662" cy="195" r="4" fill="#163349"/>
+  <path d="M661 110V155" stroke="#163349" stroke-width="2" marker-end="url(#a)"/>
+</svg>

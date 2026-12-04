@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="304" viewBox="0 0 700 304" role="img" aria-labelledby="title desc">
+  <title id="title">A 2-to-1 selector built from four NAND gates</title>
+  <desc id="desc">S supplies both inputs to the inverter, whose output NOT S feeds the upper branch with D0. S also feeds the lower branch with D1. The NAND of the two active-low branch signals X and Z is Y. Numbered gate connections match the TI SN74HC00N PDIP; supply and input switches are not shown.</desc>
+  <rect width="700" height="304" rx="12" fill="#fff"/>
+  <g fill="none" stroke="#20354a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 146H84 M84 132V160 M84 132H130 M84 160H130 M199 146H245V100H320 M233 62H320 M233 225H320 M233 263H320 M389 81H462V143H550 M389 244H462V181H550 M619 162H658"/>
+    <path d="M130 119H156A27 27 0 0 1 156 173H130Z M320 54H346A27 27 0 0 1 346 108H320Z M320 217H346A27 27 0 0 1 346 271H320Z M550 135H576A27 27 0 0 1 576 189H550Z" fill="#eaf1f7"/>
+    <circle cx="191" cy="146" r="8" fill="#fff"/>
+    <circle cx="381" cy="81" r="8" fill="#fff"/>
+    <circle cx="381" cy="244" r="8" fill="#fff"/>
+    <circle cx="611" cy="162" r="8" fill="#fff"/>
+  </g>
+  <circle cx="84" cy="146" r="3.8" fill="#20354a"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#152a40">
+    <g font-size="18" font-weight="bold">
+      <text x="24" y="152">S</text>
+      <text x="226" y="67" text-anchor="end">D0</text>
+      <text x="226" y="230" text-anchor="end">D1</text>
+      <text x="226" y="268" text-anchor="end">S</text>
+      <text x="658" y="151">Y</text>
+    </g>
+    <g font-size="14">
+      <text x="116" y="127">1</text><text x="116" y="155">2</text><text x="205" y="138">3</text>
+      <text x="298" y="56">4</text><text x="298" y="94">5</text><text x="393" y="73">6 · X</text>
+      <text x="298" y="219">9</text><text x="293" y="257">10</text><text x="393" y="236">8 · Z</text>
+      <text x="523" y="135">12</text><text x="523" y="174">13</text><text x="625" y="154">11</text>
+    </g>
+    <text x="252" y="128" font-size="16">NOT S</text>
+    <text x="24" y="289" font-size="14">Both points marked S are the same signal. Supply connections are not shown.</text>
+  </g>
+</svg>

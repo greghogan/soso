@@ -1,0 +1,28 @@
+:root{color-scheme:light;font:17px/1.55 system-ui,sans-serif;color:#183544;background:#eef4f4;--accent:#176a68;--border:#b9cece}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0}
+main{max-width:63rem;margin:auto;padding:clamp(.8rem,4vw,2.5rem)}
+h1,h2{margin:0;line-height:1.18}
+h1{font-size:clamp(1.9rem,5vw,2.8rem)}
+h2{font-size:1.4rem}
+.lede,.source{color:#46656f;margin:.5rem 0}
+section{border:1px solid var(--border);border-radius:.8rem;background:#fff;margin-top:1rem;padding:clamp(.85rem,3vw,1.55rem)}
+a{color:var(--accent);text-underline-offset:.18em}
+.compare,.dimensions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-top:.75rem}
+fieldset{border:1px solid var(--border);border-radius:.45rem;padding:.7rem;min-width:0;margin:0}
+legend{font-weight:700;padding:0 .35rem}
+.timers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}
+label{display:grid;gap:.23rem;min-width:0;font-weight:550}
+label.single{max-width:20rem}
+.flag{display:flex;align-items:flex-start;gap:.6rem;margin-top:.65rem;font-weight:450}
+input[type=checkbox]{width:1.15rem;height:1.15rem;flex:none;margin:.2rem 0 0;accent-color:var(--accent)}
+input:not([type=checkbox]),select,button{min-height:2.6rem;font:inherit;padding:.45rem .55rem;border:1px solid var(--border);border-radius:.35rem;color:inherit;background:#fff;min-width:0;width:100%}
+button{display:block;width:auto;margin:.8rem 0 0;padding:.45rem .9rem;background:var(--accent);border-color:var(--accent);color:white;font-weight:700;cursor:pointer}
+:focus-visible{outline:3px solid #a05616;outline-offset:2px}
+output{white-space:pre-line;display:block;margin-top:.75rem;border-left:4px solid var(--accent);padding:.65rem .8rem;background:#eff6f4;font-weight:600}
+output:empty{display:none}
+.note{margin:.85rem 0 .2rem}
+.source{font-size:.9rem}
+@media(max-width:39rem){.compare,.dimensions{grid-template-columns:1fr}}
+@media(max-width:24rem){.timers label{font-size:.86rem}.timers input{font-size:1rem}}

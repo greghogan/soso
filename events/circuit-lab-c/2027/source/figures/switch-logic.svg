@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 272" role="img">
+  <title>Series and parallel switches as NAND and NOR pull-down networks</title>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#142c3b" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="8" width="320" height="256" rx="13" fill="#f3f7f7" stroke="#d5e1e1"/>
+    <rect x="342" y="8" width="320" height="256" rx="13" fill="#f3f7f7" stroke="#d5e1e1"/>
+    <text x="20" y="32" font-size="15" font-weight="bold" fill="#006765">NAND  ·  Both switches must close</text>
+    <text x="356" y="32" font-size="15" font-weight="bold" fill="#006765">NOR  ·  Either switch can close</text>
+    <path d="M146 47v7l-7 5 14 10 -14 10 14 10 -14 10 7 5v8" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <circle cx="146" cy="47" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M146 112v10h54" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <circle cx="200" cy="122" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="146" cy="122" r="4" fill="#142c3b" />
+    <text x="163" y="57" font-size="15" >+5.00 V</text>
+    <text x="163" y="88" font-size="15" >10.0 kΩ</text>
+    <text x="208" y="127" font-size="15" >Y</text>
+    <path d="M475 47v7l-7 5 14 10 -14 10 14 10 -14 10 7 5v8" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <circle cx="475" cy="47" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M475 112v10h54" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <circle cx="529" cy="122" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="475" cy="122" r="4" fill="#142c3b" />
+    <text x="492" y="57" font-size="15" >+5.00 V</text>
+    <text x="492" y="88" font-size="15" >10.0 kΩ</text>
+    <text x="537" y="127" font-size="15" >Y</text>
+    <path d="M146 122v22m0 21v20m0 21v26" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <circle cx="146" cy="144" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="146" cy="165" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M146 165l12 -15" fill="none" stroke="#006765" stroke-width="2.4" />
+    <text x="122" y="161" font-size="15" fill="#006765" font-weight="bold">A</text>
+    <circle cx="146" cy="185" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="146" cy="206" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M146 206l12 -15" fill="none" stroke="#006765" stroke-width="2.4" />
+    <text x="122" y="202" font-size="15" fill="#006765" font-weight="bold">B</text>
+    <path d="M137 232h18m-15 5h12m-9 5h6" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <path d="M475 122v20m-55 20v-20h110v20M420 183v32h110v-32M475 215v17" fill="none" stroke="#142c3b" stroke-width="2.4" />
+    <circle cx="420" cy="162" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="420" cy="183" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M420 183l12 -15" fill="none" stroke="#006765" stroke-width="2.4" />
+    <text x="396" y="179" font-size="15" fill="#006765" font-weight="bold">A</text>
+    <circle cx="530" cy="162" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <circle cx="530" cy="183" r="4" fill="white" stroke="#142c3b" stroke-width="2"/>
+    <path d="M530 183l12 -15" fill="none" stroke="#006765" stroke-width="2.4" />
+    <text x="506" y="179" font-size="15" fill="#006765" font-weight="bold">B</text>
+    <circle cx="475" cy="142" r="4" fill="#142c3b" />
+    <circle cx="475" cy="215" r="4" fill="#142c3b" />
+    <path d="M466 232h18m-15 5h12m-9 5h6" fill="none" stroke="#142c3b" stroke-width="2.4" />
+  </g>
+</svg>

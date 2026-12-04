@@ -1,0 +1,316 @@
+{
+  "sources": [
+    {
+      "id": "forensics-blood-human",
+      "title": "Topological Structures and Membrane Nanostructures of Erythrocytes after Splenectomy in Hereditary Spherocytosis Patients via Atomic Force Microscopy, Figure 1a",
+      "author": "Ying Li, Liyuan Lu and Juan Li",
+      "url": "https://doi.org/10.1007/s12013-016-0755-4",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Cropped field rescaled using the original 10 µm bar."
+    },
+    {
+      "id": "forensics-blood-duck",
+      "title": "Reference intervals for hematology and biochemistry in juvenile Eastern spot-billed ducks (Anas zonorhyncha) and validation of an automated hematology analyzer for avian blood analysis, Figure 1a",
+      "author": "Ockju Im and colleagues",
+      "url": "https://doi.org/10.1371/journal.pone.0334942.g001",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Cropped field rescaled using the original 10 µm bar."
+    },
+    {
+      "id": "forensics-blood-tortoise",
+      "title": "Haematology and plasma biochemistry reference intervals for the critically endangered western Santa Cruz Galapagos tortoise (Chelonoidis porteri), Figure 2a",
+      "author": "Ainoa Nieto-Claudín, Julie L. Palmer, Fernando Esperón and Sharon L. Deem",
+      "url": "https://doi.org/10.1093/conphys/coab019",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Cropped field rescaled using the original 10 µm bar."
+    },
+    {
+      "id": "forensics-blood-frog",
+      "title": "Morphology and cytochemical patterns of peripheral blood cells of tiger frog (Rana rugulosa), Figure 1A",
+      "author": "Xianxian Chen and colleagues",
+      "url": "https://doi.org/10.7717/peerj.13915/fig-1",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Cropped field rescaled using the original 10 µm bar."
+    },
+    {
+      "id": "FC-DUNN-SEM",
+      "title": "Universality of Hair as a Nucleant: Exploring the Effects of Surface Chemistry and Topography",
+      "author": "Thomas H. Dunn and colleagues",
+      "url": "https://doi.org/10.1021/acs.cgd.3c01035",
+      "locator": "Figure 7 and the associated uncrystallized hair SEM dataset"
+    },
+    {
+      "id": "FC-RULE",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "C35–C36 and C73"
+    },
+    {
+      "id": "FC-FAQ",
+      "title": "Forensics C official clarification",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "October 28, 2026, two note sheets may differ"
+    },
+    {
+      "id": "FC-EVENT",
+      "title": "Forensics C event page",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/forensics-c",
+      "locator": "Current scope, event resources and released practice"
+    },
+    {
+      "id": "FC-EXPECT",
+      "title": "Core Lab Expectations for Chemistry Events",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/ChemistryExpeC.pdf",
+      "locator": "Measurement and equipment expectations"
+    },
+    {
+      "id": "FC-RSC-STARCH",
+      "title": "Detecting starch in food on a microscale",
+      "author": "Royal Society of Chemistry and Nuffield Foundation",
+      "url": "https://edu.rsc.org/experiments/detecting-starch-in-food-on-a-microscale/563.article",
+      "locator": "Blue-black response and controls"
+    },
+    {
+      "id": "FC-OPEN-REACTION",
+      "title": "Classifying Chemical Reactions",
+      "author": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+      "locator": "Acid–base, gas and precipitation examples"
+    },
+    {
+      "id": "FC-OPEN-ACID",
+      "title": "Relative Strengths of Acids and Bases",
+      "author": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+      "locator": "Conjugates, pH and competing reactive species"
+    },
+    {
+      "id": "FC-RSC-FLAME",
+      "title": "Flame tests using metal salts",
+      "author": "Royal Society of Chemistry and Nuffield Foundation",
+      "url": "https://edu.rsc.org/resources/flame-tests-using-metal-salts/1875.article",
+      "locator": "Reported colors and contamination"
+    },
+    {
+      "id": "FC-GYPSUM",
+      "title": "Calcium sulfate dihydrate",
+      "author": "ILO and WHO",
+      "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=1734",
+      "locator": "ICSC 1734, water solubility"
+    },
+    {
+      "id": "FC-SUGARS",
+      "title": "Carbohydrates",
+      "author": "OpenStax Organic Chemistry",
+      "url": "https://openstax.org/books/organic-chemistry/pages/25-6-reactions-of-monosaccharides",
+      "locator": "Sugar oxidation and reducing ends"
+    },
+    {
+      "id": "FC-BORIC",
+      "title": "Boric acid",
+      "author": "NIH PubChem",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Boric-Acid",
+      "locator": "Physical properties and acid dissociation"
+    },
+    {
+      "id": "FC-RSC-DENSITY",
+      "title": "Identifying polymers by density",
+      "author": "Royal Society of Chemistry",
+      "url": "https://edu.rsc.org/experiments/identifying-polymers-by-density/385.article",
+      "locator": "Float and sink comparison, polymer densities"
+    },
+    {
+      "id": "FC-POLYMER",
+      "title": "Science assessment of plastic pollution",
+      "author": "Environment and Climate Change Canada and Health Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/science-assessment-plastic-pollution.html",
+      "locator": "Table 2-2, density differences across polymers"
+    },
+    {
+      "id": "FC-FBI-FIBERS",
+      "title": "Fiber training addendum",
+      "author": "Federal Bureau of Investigation",
+      "url": "https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/jan2000/fiber.htm",
+      "locator": "Fiber classification, morphology, thermal and optical comparison"
+    },
+    {
+      "id": "FC-FBI-HAIR",
+      "title": "Microscopy of Hair, Part II",
+      "author": "D. W. Deedrick and S. L. Koch, FBI",
+      "url": "https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/july2004/research/2004_03_research02.htm",
+      "locator": "Scale types and Fig. 86 bat comparison"
+    },
+    {
+      "id": "FC-FBI-HUMAN",
+      "title": "Microscopy of Hair, Part I",
+      "author": "D. W. Deedrick and S. L. Koch, FBI",
+      "url": "https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/jan2004/research/2004_01_research01b.htm",
+      "locator": "Human hair anatomy and medullary features"
+    },
+    {
+      "id": "FC-DOMESTIC",
+      "title": "Hair histology for identification of domestic animal species",
+      "author": "Y. A. Ahmed, S. Ali and A. Ghallab",
+      "url": "https://doi.org/10.17179/excli2018-1478",
+      "locator": "Table 1 and Figures 2–3, cow C and horse D"
+    },
+    {
+      "id": "FC-SQUIRREL",
+      "title": "Atlas and Key to the Hair of Terrestrial Texas Mammals",
+      "author": "A. Debelica and M. L. Thies",
+      "url": "https://www.depts.ttu.edu/nsrl/publications/downloads/SP55.pdf#page=72",
+      "locator": "Eastern gray squirrel SHM 689, linked atlas"
+    },
+    {
+      "id": "FC-ACS-CHROM",
+      "title": "Color Quest",
+      "author": "American Chemical Society",
+      "url": "https://www.acs.org/content/dam/acsorg/education/outreach/kidszone/acs-kids-zone-color-quest.pdf",
+      "locator": "Paper chromatography and solvent placement"
+    },
+    {
+      "id": "FC-TLC",
+      "title": "Thin-layer chromatography",
+      "author": "Lisa Nichols, Butte College",
+      "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/02%3A_Chromatography/2.03%3A_Thin_Layer_Chromatography_(TLC)",
+      "locator": "Spotting, interpreting factors and solvent strength"
+    },
+    {
+      "id": "FC-NIST-BUTANONE",
+      "title": "2-Butanone electron ionization spectrum",
+      "author": "NIST Chemistry WebBook, SRD 69",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C78933&Mask=200",
+      "locator": "CAS 78-93-3, published reference spectrum"
+    },
+    {
+      "id": "FC-NIST-ACETATE",
+      "title": "Ethyl acetate electron ionization spectrum",
+      "author": "NIST Chemistry WebBook, SRD 69",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C141786&Mask=200",
+      "locator": "CAS 141-78-6, published reference spectrum"
+    },
+    {
+      "id": "FC-IUPAC-MS",
+      "title": "Definitions of terms relating to mass spectrometry",
+      "author": "IUPAC",
+      "url": "https://doi.org/10.1351/PAC-REC-06-04-06",
+      "locator": "Base peak, molecular ion and isotope terminology"
+    },
+    {
+      "id": "FC-CIAAW",
+      "title": "Chlorine isotope abundances",
+      "author": "IUPAC Commission on Isotopic Abundances and Atomic Weights",
+      "url": "https://www.ciaaw.org/chlorine.htm",
+      "locator": "35Cl and 37Cl amount fractions"
+    },
+    {
+      "id": "FC-CIAAW-BR",
+      "title": "Bromine isotope abundances",
+      "author": "IUPAC Commission on Isotopic Abundances and Atomic Weights",
+      "url": "https://www.ciaaw.org/bromine.htm",
+      "locator": "79Br and 81Br amount fractions"
+    },
+    {
+      "id": "FC-FBI-PRINT",
+      "title": "The Science of Fingerprints",
+      "author": "Federal Bureau of Investigation",
+      "url": "https://www.gutenberg.org/files/19022/19022-h/19022-h.htm",
+      "locator": "Chapter II, pattern definitions and delta-to-delta test"
+    },
+    {
+      "id": "FC-NIJ-PRINT",
+      "title": "The Fingerprint Sourcebook",
+      "author": "National Institute of Justice",
+      "url": "https://www.ojp.gov/pdffiles1/nij/225320.pdf",
+      "locator": "Chapters 2–3, 5 and 7–8, anatomy, classification and development"
+    },
+    {
+      "id": "FC-NIST-DNA",
+      "title": "DNA Mixture Interpretation: A Scientific Foundation Review",
+      "author": "NISTIR 8351, National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8351.pdf",
+      "locator": "Human forensic STR workflow, mixtures and artifacts"
+    },
+    {
+      "id": "FC-NIST-GLASS",
+      "title": "Archived Certificate of Analysis, SRM 1822a",
+      "author": "National Institute of Standards and Technology",
+      "url": "https://tsapps.nist.gov/srmext/certificates/archives/1822a.pdf",
+      "locator": "Table 1, index at six wavelengths and 22 °C"
+    },
+    {
+      "id": "FC-ENFSI-GLASS",
+      "title": "Guideline for refractive index of glass fragments",
+      "author": "European Network of Forensic Science Institutes",
+      "url": "https://enfsi.eu/wp-content/uploads/2022/12/08.0-Guideline-for-the-Determination-1.pdf",
+      "locator": "Measurement conditions and comparison"
+    },
+    {
+      "id": "FC-FBI-GLASS",
+      "title": "Glass analysis examiner guidance",
+      "author": "Federal Bureau of Investigation",
+      "url": "https://archives.fbi.gov/archives/about-us/lab/forensic-science-communications/fsc/jan2005/standards/2005standards5.htm",
+      "locator": "Fractures and fracture-sequence discussion"
+    },
+    {
+      "id": "FC-ENTOMOLOGY",
+      "title": "Forensic Entomology in Animal Cruelty Cases",
+      "author": "A. Brundage and J. H. Byrd",
+      "url": "https://doi.org/10.1177/0300985816651683",
+      "locator": "Temperature and development models"
+    },
+    {
+      "id": "FC-NIST-BPA",
+      "title": "Method for Estimating the Angle of Impact of Spatter Stains",
+      "author": "NIST OSAC 2024-S-0021",
+      "url": "https://www.nist.gov/standard/2596",
+      "locator": "Width and length for impact angle"
+    },
+    {
+      "id": "FC-POLLEN",
+      "title": "Pollen image collections",
+      "author": "Botanical Research Institute of Texas",
+      "url": "https://pollen.brit.org/collections.html",
+      "locator": "Optical and scanning electron microscopy of pollen"
+    },
+    {
+      "id": "FC-NIST-SHOES",
+      "title": "Quantitative Evaluation of Footwear Evidence",
+      "author": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/publications/quantitative-evaluation-footwear-evidence-initial-workflow-end-end-system",
+      "locator": "Design, size, wear and randomly acquired characteristics"
+    },
+    {
+      "id": "FC-SOIL",
+      "title": "Soils Planner: Agriculture and Beyond",
+      "author": "USDA Natural Resources Conservation Service",
+      "url": "https://nrcspad.sc.egov.usda.gov/distributioncenter/pdf.aspx?productID=1644#page=4",
+      "locator": "Forensic soil morphology and mineralogy"
+    },
+    {
+      "id": "FC-OPEN-BLOOD",
+      "title": "Blood Typing",
+      "author": "OpenStax Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+      "locator": "ABO antigens and agglutination"
+    },
+    {
+      "id": "FC-BLOOD-MORPH",
+      "title": "Light and scanning electron microscopy of red blood cells",
+      "author": "Gheorghe Benga and Guy Cox",
+      "url": "https://doi.org/10.3389/fphys.2022.838071",
+      "locator": "Figures 1–3, vertebrate erythrocyte morphology"
+    },
+    {
+      "id": "FC-NIST-MARKS",
+      "title": "Surface texture and forensic topography",
+      "author": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography",
+      "locator": "Standard reference surfaces and comparison methods"
+    }
+  ]
+}

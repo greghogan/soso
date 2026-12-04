@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="526" viewBox="0 0 920 526" role="img" aria-labelledby="title desc">
+  <title id="title">Align the rolling surfaces at a track joint</title>
+  <desc id="desc">Three side views show an uphill lip, a matched butt joint supported underneath, and a test that releases the same ball from a marked upstream point without pushing.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#263743"/>
+    </marker>
+  </defs>
+  <rect width="920" height="526" fill="#fff"/>
+  <g fill="#17252e" font-family="Helvetica, Arial, sans-serif">
+    <text x="34" y="49" font-size="32" font-weight="bold">A joint slow balls can cross</text>
+    <text x="34" y="77" font-size="17">Side views · ball travels left to right · not to scale</text>
+    <rect x="34" y="99" width="414" height="221" rx="9" fill="#faf7f4" stroke="#b2a89e"/>
+    <rect x="472" y="99" width="414" height="221" rx="9" fill="#f4f8fa" stroke="#98abb6"/>
+    <text x="53" y="134" font-size="23" font-weight="bold">A. Uphill lip</text>
+    <text x="491" y="134" font-size="23" font-weight="bold">B. Flush butt joint</text>
+    <path d="M61 215L239 232L239 248L61 231Z M243 207L418 224L418 240L243 223Z" fill="#e2b980" stroke="#263743" stroke-width="2"/>
+    <path d="M500 206L674 225L674 241L500 222Z M676 225L859 245L859 261L676 241Z" fill="#e2b980" stroke="#263743" stroke-width="2"/>
+    <path d="M612 234L735 248L735 267L612 254Z" fill="#96b3c5" stroke="#263743" stroke-width="2"/>
+    <path d="M500 206L674 225L859 245" fill="none" stroke="#263743" stroke-width="3"/>
+    <circle cx="186" cy="208" r="18" fill="#fff" stroke="#263743" stroke-width="3"/>
+    <circle cx="641" cy="203" r="18" fill="#fff" stroke="#263743" stroke-width="3"/>
+    <g fill="none" stroke="#263743" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M155 174h54"/>
+      <path d="M611 166h59"/>
+      <path d="M280 157l-29 48"/>
+      <path d="M782 181l-77 46"/>
+      <path d="M733 289l-43-30"/>
+    </g>
+    <text x="282" y="155" font-size="15">Higher edge</text>
+    <text x="785" y="179" font-size="15">Rolling floor</text>
+    <text x="736" y="293" font-size="15">Support below</text>
+    <text x="53" y="294" font-size="16">A slow ball can bump, hop, or stop here.</text>
+    <rect x="34" y="343" width="852" height="150" rx="9" fill="#fafbfc" stroke="#a3b2bb"/>
+    <text x="53" y="377" font-size="23" font-weight="bold">Check the seam without a fast shove</text>
+    <path d="M61 437L444 467" stroke="#263743" stroke-width="4"/>
+    <path d="M127 431l-2 15 M318 456l-2 13" stroke="#263743" stroke-width="2" stroke-dasharray="3 2"/>
+    <circle cx="128" cy="428" r="13" fill="#fff" stroke="#263743" stroke-width="2"/>
+    <path d="M150 425L217 430" fill="none" stroke="#263743" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="74" y="472" font-size="15">Release mark</text>
+    <text x="310" y="447" font-size="15">Seam</text>
+    <text x="485" y="416" font-size="17">Release the same ball from the same mark.</text>
+    <text x="485" y="442" font-size="17">Change only the support beneath the joint.</text>
+    <text x="485" y="468" font-size="17">Record clean rolls, clicks, hops, and stops.</text>
+  </g>
+</svg>

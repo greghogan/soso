@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" role="img" aria-labelledby="title desc">
+<title id="title">Measure the full Roller Coaster device</title>
+<desc id="desc">A plan shows an out-and-back track on a base, with examples of a ball completely behind Start and completely beyond Finish. A side elevation shows height measured at the tallest support.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#263743"/></marker>
+ <marker id="travel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#263743"/></marker>
+</defs>
+<rect width="920" height="560" fill="white"/>
+<g fill="#17252e" font-family="Helvetica, Arial, sans-serif">
+ <text x="34" y="49" font-size="31" font-weight="bold">Measure everything on the device</text>
+ <text x="34" y="79" font-size="17">Maximum: 30 cm wide × 80 cm long × 60 cm high. Example, not to scale. Circles show one ball at two times.</text>
+ <text x="35" y="130" font-size="22" font-weight="bold">Top view</text>
+ <rect x="159" y="148" width="655" height="161" rx="3" fill="#eef4f6" stroke="#263743" stroke-width="2"/>
+ <path d="M218 191H674Q747 191 747 228Q747 267 674 267H224" stroke="#a6bece" stroke-width="28" fill="none"/>
+ <rect x="166" y="244" width="64" height="46" stroke="#263743" stroke-width="2" fill="#d5ba98"/>
+ <rect x="155" y="251" width="13" height="33" stroke="#263743" stroke-width="2" fill="#d5ba98"/>
+ <path d="M254 175v32M281 252v30" fill="none" stroke="#263743" stroke-width="4"/>
+ <circle cx="228" cy="191" r="9" stroke="#263743" fill="white" stroke-width="2"/>
+ <circle cx="253" cy="267" r="9" stroke="#263743" fill="white" stroke-width="2"/>
+ <text x="261" y="173" font-size="15" font-weight="bold">START</text>
+ <text x="290" y="288" font-size="15" font-weight="bold">FINISH</text>
+ <text x="35" y="226" font-size="15">Catcher lip</text>
+ <path d="M108 222L159 249" stroke="#263743" stroke-width="2" marker-end="url(#travel)"/>
+ <path d="M309 191h65" stroke="#263743" stroke-width="2" fill="none" marker-end="url(#travel)"/>
+ <path d="M374 267h-65" stroke="#263743" stroke-width="2" fill="none" marker-end="url(#travel)"/>
+ <path d="M156 289v48M814 312v25M816 148h32M816 309h32" stroke="#536a76" fill="none"/>
+ <path d="M156 332H814M843 148V309" stroke="#263743" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <rect x="397" y="317" width="175" height="29" fill="white"/>
+ <text x="485" y="337" text-anchor="middle" font-size="18" font-weight="bold">74 cm incl. lip</text>
+ <text x="859" y="229" transform="rotate(-90 859 229)" text-anchor="middle" font-size="18" font-weight="bold">28 cm</text>
+ <text x="35" y="386" font-size="22" font-weight="bold">Side view</text>
+ <path d="M159 515H814V527H159Z" fill="#b4c7d0" stroke="#263743" stroke-width="2"/>
+ <path d="M229 514V408M406 514V421M686 514V444M747 514V451M229 514L406 422M406 514L686 445" stroke="#698795" stroke-width="5"/>
+ <path d="M218 408L747 451M218 502L747 451" stroke="#263743" stroke-width="4" fill="none"/>
+ <path d="M218 407H158M159 527H138" stroke="#536a76"/>
+ <path d="M158 408V526" stroke="#263743" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="145" y="468" transform="rotate(-90 145 468)" text-anchor="middle" font-size="18" font-weight="bold">54 cm</text>
+ <text x="405" y="389" font-size="16">Include supports, braces, and any moving parts.</text>
+ <path d="M564 399l-24 53" stroke="#263743" stroke-width="2" marker-end="url(#travel)"/>
+ <text x="195" y="489" font-size="14">Catcher</text>
+ <path d="M163 492H218V514H163Z" fill="#d5ba98" stroke="#263743" stroke-width="2"/>
+</g>
+</svg>

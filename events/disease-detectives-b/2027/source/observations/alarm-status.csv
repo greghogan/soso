@@ -1,0 +1,4 @@
+status,symptomatic_cases,count_method
+no_functioning_alarm_reported,109,published
+functioning_alarm_reported,15,124_minus_109
+total,124,published

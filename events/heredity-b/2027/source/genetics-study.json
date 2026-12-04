@@ -1,0 +1,987 @@
+{
+  "lessons": [
+    {
+      "id": "herb-2027-format",
+      "chapter": "Heredity in 2027",
+      "title": "Plan for six kinds of genetics questions",
+      "deck": "Bring one two-sided sheet and prepare to reason from the supplied evidence.",
+      "panels": [
+        [
+          "Format and equipment",
+          "Heredity is a written test that may be arranged as stations. Up to two students have approximately 50 minutes. The team may bring writing utensils, two Class II calculators and one US Letter sheet with information on both faces. A clear protector or lamination is allowed. Multiple sheets and affixed labels are prohibited."
+        ],
+        [
+          "What earns points",
+          "A question may ask for an inheritance model, a genotype probability, a classification, a calculation or an explanation of a measured result. The six domains should appear without overemphasis on any one. High score wins. Preselected questions resolve ties."
+        ],
+        [
+          "Returning from 2026",
+          "Population and evolutionary genetics are now a separate domain. Mutation classification now appears in the all-level DNA topics. Proofreading is explicit for all levels. State and Nationals add UV damage and repair, among other advanced applications. The trp operon is a Nationals-only topic."
+        ]
+      ],
+      "question": "You have the offspring counts and a prediction of 3:1. What evidence can you give beyond writing the name of the proposed inheritance pattern?",
+      "answer": "Calculate expected counts using the observed total, compare their discrepancies to the observed counts, and state a condition under which the inheritance model would not apply.",
+      "sources": [
+        "GEN-RULE-B"
+      ]
+    },
+    {
+      "id": "gen-segregation",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Follow an allele from parent to offspring",
+      "deck": "A Punnett square records a probability distribution over fertilization outcomes.",
+      "panels": [
+        [
+          "Separate the terms",
+          "A locus is a position on a chromosome. Alternative forms of a gene at a locus are alleles. A diploid individual usually carries two alleles at an autosomal locus, one from each parent. The allele pair is a genotype. A measured or visible characteristic is a phenotype. Heterozygous means two different alleles."
+        ],
+        [
+          "Why segregation gives halves",
+          "Homologous chromosomes segregate during meiosis. An Rr heterozygote typically makes half R and half r gametes under simple Mendelian segregation. A gamete contains one allele at that locus. If R shows complete dominance, RR and Rr produce the same phenotype while rr produces the other. Dominance is a phenotype relation. It says nothing about how common an allele is."
+        ],
+        [
+          "Worked monohybrid",
+          "Cross Rr × Rr. Each parent contributes R with probability 1/2. Multiplying yields 1/4 RR and 1/4 rr. Rr can result from two mutually exclusive parental assignments, each with probability 1/4, giving 1/2 Rr. The phenotype expectations are 3/4 and 1/4."
+        ]
+      ],
+      "question": "A round-seeded plant from an Rr × Rr family is drawn at random. Under complete dominance, what is the probability it carries r? What tester could reveal an r allele?",
+      "answer": "Among the three equally likely round-producing outcomes, two are Rr. The conditional probability is 2/3. Crossing to rr can reveal r through any rr offspring. A small family with all round offspring still cannot exclude Rr.",
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-NHGRI"
+      ],
+      "table": {
+        "headers": [
+          "Gametes",
+          "R from parent 2",
+          "r from parent 2"
+        ],
+        "rows": [
+          [
+            "R from parent 1",
+            "RR · 1/4",
+            "Rr · 1/4"
+          ],
+          [
+            "r from parent 1",
+            "Rr · 1/4",
+            "rr · 1/4"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "gen-two-loci",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Count classes in a two-locus cross",
+      "deck": "Use a product of single-locus outcomes when the loci assort independently.",
+      "panels": [
+        [
+          "List gametes",
+          "RrYy makes RY, Ry, rY and ry with probabilities 1/4 each if the loci assort independently and there is no distortion. In a 4 × 4 grid against itself, 16 cells are equally likely. Identical phenotype classes can occupy several cells."
+        ],
+        [
+          "Use a shorter calculation",
+          "For the two complete-dominance traits model, a round yellow seed has probability (3/4)(3/4) = 9/16. Round green and wrinkled yellow each have probability 3/16. Wrinkled green has probability 1/16. If both conditions must occur, multiply independent probabilities. If mutually exclusive outcomes can qualify, add."
+        ],
+        [
+          "Test the premise",
+          "Linkage can make some two-locus gametes more common. Gene interaction can change which genotypes belong to each phenotype group, even with independent assortment. Distinguish the rule generating gamete probabilities from the rule assigning traits to genotypes."
+        ]
+      ],
+      "question": "For a cross RrYy × Rryy, what fraction is predicted to be wrinkled and green? What fraction has at least one dominant phenotype?",
+      "answer": "At the R locus, rr has probability 1/4. At the Y locus, yy has probability 1/2. Both recessive phenotypes occur with probability 1/8. Its complement, at least one dominant phenotype, occurs with probability 7/8.",
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-progeny-data",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Read Mendel’s counted peas",
+      "deck": "Test the size and direction of discrepancies from a two-locus model.",
+      "panels": [
+        [
+          "Observed exhibit",
+          "Gregor Mendel reported 556 seeds from 15 plants in a two-trait hybrid family. In this historical report, seed form and cotyledon color separate four visible classes. The figure compares his counts with predictions at the same total."
+        ],
+        [
+          "Worked comparison",
+          "In the independent 9:3:3:1 model, expected counts are 312.75, 104.25, 104.25 and 34.75 for round yellow, round green, wrinkled yellow and wrinkled green. The observed − expected deviations are +2.25, +3.75, −3.25 and −2.75. Expected counts can be fractional because they are averages under a model."
+        ],
+        [
+          "A molecular observation",
+          "A later study linked wrinkled seed shape in this pea system to a change affecting a starch-branching enzyme. The molecular evidence helps explain a visible trait. The cross counts estimate inheritance probabilities and cannot by themselves identify the affected protein."
+        ]
+      ],
+      "question": "Pool across seed color. How many seeds are round, and what round fraction results? Does the closeness to 3/4 establish that the loci are on different chromosomes?",
+      "answer": "315 + 108 = 423 round seeds. The fraction is 423/556 ≈ 76.1%, close to 75%. Pooling removes the joint pattern, and an approximately independent outcome also occurs for sufficiently separated loci on one chromosome.",
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-PEA-R"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/mendel-counts.svg",
+          "caption": "Observed counts from Mendel (1866). Expected counts are the 9:3:3:1 model scaled to the 556 observed seeds.",
+          "alt": "Four groups show observed and expected counts. Round yellow: 315 and 312.75. Round green: 108 and 104.25. Wrinkled yellow: 101 and 104.25. Wrinkled green: 32 and 34.75.",
+          "after_panel": 0,
+          "width_pt": 448,
+          "print_width_pt": 448
+        }
+      ]
+    },
+    {
+      "id": "gen-probability",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Combine probabilities across children and traits",
+      "deck": "Separate ordered sequences from “exactly” and “at least” outcomes.",
+      "panels": [
+        [
+          "Exactly one versus a specified outcome",
+          "If each offspring independently has recessive phenotype probability 1/4, the chance that the first of three is recessive and the others are not is (1/4)(3/4)². Exactly one can instead occur at any of three positions. The total is 3 × (1/4)(3/4)² = 27/64."
+        ],
+        [
+          "At least one",
+          "The complement of at least one is none. In three offspring, the chance of at least one recessive phenotype is 1 − (3/4)³ = 37/64. To use a complement, confirm that the chosen events cover all possibilities."
+        ],
+        [
+          "Unknown parent identity",
+          "Independent fertilizations are independent conditional on known parental genotypes. If a parent’s genotype is unknown, each observation can change what you infer about that parent. A clear testcross result can change your prediction for the next offspring through that inference."
+        ]
+      ],
+      "question": "For two siblings of two known heterozygotes, what is the chance that both show the same phenotype under complete dominance?",
+      "answer": "Both are dominant with probability (3/4)² and both are recessive with probability (1/4)². Add the disjoint outcomes to get 10/16 or 5/8. The siblings do not have to share the same genotype to share a phenotype.",
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-pedigrees",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Use a pedigree to eliminate inheritance models",
+      "deck": "Check who could pass which chromosome before assigning an unknown genotype.",
+      "panels": [
+        [
+          "Record family and trait status",
+          "A pedigree identifies individuals, generations, parents, siblings, and affected status. Standard drawings use squares and circles for recorded sexes and fill symbols for the phenotype being scored. Number individuals within each generation. Keep an unknown phenotype or genotype explicitly unresolved."
+        ],
+        [
+          "Eliminate an impossible transmission",
+          "In a simplified single-locus model with full penetrance and no new mutation, two unaffected parents can have an affected child for an autosomal recessive trait. A genetic father cannot pass his X chromosome to a son. In the same model, an affected daughter with X-linked recessive inheritance needs a paternal recessive X."
+        ],
+        [
+          "Worked evidence",
+          "The figure shows two unaffected parents and an affected daughter. This excludes dominant transmission in the simplified model. It also excludes X-linked recessive transmission from the unaffected father. Autosomal recessive inheritance fits. Genotype inference depends on the assumptions and on correct relatives and phenotypes."
+        ]
+      ],
+      "question": "Draw the same family from its written description, changing the affected daughter to an affected son. Label each individual. Which two recessive explanations fit, and what family evidence could distinguish them?",
+      "answer": "Draw two open parental symbols labeled I-1 and I-2. Connect them to the siblings, with a filled square for the affected son. Label the second generation II-1 and II-2. Autosomal recessive and X-linked recessive both fit. An affected daughter with an unaffected genetic father would challenge simple X-linked recessive inheritance.",
+      "sources": [
+        "GEN-NHGRI"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/pedigree.svg",
+          "caption": "Two unaffected parents have an affected daughter and an unaffected son. Filled symbols are affected, outlined symbols are unaffected.",
+          "alt": "Parents I-1 and I-2 are unaffected. Their children include an affected daughter II-1 and an unaffected son II-2.",
+          "after_panel": 1,
+          "width_pt": 410,
+          "print_width_pt": 410
+        }
+      ]
+    },
+    {
+      "id": "gen-chromosome-count",
+      "chapter": "Chromosomes in division",
+      "title": "Count chromosomes, chromatids and DNA separately",
+      "deck": "Replication doubles DNA content. Separation changes which chromosomes occupy each cell.",
+      "panels": [
+        [
+          "Name the structure you count",
+          "A chromosome is counted by its centromere in this simplified exercise. After replication, one chromosome has two sister chromatids. Homologous chromosomes carry the same corresponding loci and can have different alleles. A diploid cell holds homologous sets. Replication changes DNA content without changing ploidy."
+        ],
+        [
+          "Mitosis or meiosis",
+          "Mitosis aligns individual duplicated chromosomes and separates sisters into daughter nuclei with the original ploidy. Meiosis I pairs homologs, allows crossing over between nonsister chromatids and separates homologs. Meiosis II separates sisters. No second replication occurs between meiosis I and II."
+        ],
+        [
+          "Track the spindle",
+          "Kinetochore attachments allow the spindle to move chromosomes. Cohesion keeps sister chromatids together until the appropriate separation. In prophase, chromosomes condense and the division machinery assembles. In metaphase, the relevant units align. In anaphase they move apart. In telophase nuclei can re-form."
+        ]
+      ],
+      "question": "In a toy cell with 2n = 6, report chromosomes and chromatids per nucleus after S phase and in each daughter after meiosis I.",
+      "answer": "After S phase there are 6 chromosomes and 12 chromatids in one nucleus. After meiosis I each nucleus has 3 chromosomes, each duplicated, giving 6 chromatids. Meiosis I halves the homologous sets.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ],
+      "table": {
+        "headers": [
+          "Stage",
+          "Chromosomes per nucleus",
+          "DNA molecules per nucleus"
+        ],
+        "rows": [
+          [
+            "Before S phase, 2n = 6",
+            "6",
+            "6"
+          ],
+          [
+            "After S phase",
+            "6",
+            "12"
+          ],
+          [
+            "After meiosis I",
+            "3",
+            "6"
+          ],
+          [
+            "After meiosis II",
+            "3",
+            "3"
+          ]
+        ],
+        "compact": true
+      },
+      "figures": [
+        {
+          "file": "source/figures/meiosis-units.svg",
+          "after_panel": 2,
+          "width_pt": 440,
+          "print_width_pt": 440,
+          "caption": "One homologous pair in a 2n = 2 model. Meiosis I separates the homologs. Meiosis II separates sisters.",
+          "alt": "From left to right: two duplicated homologs in one cell, one duplicated homolog in each of two cells, one unduplicated chromosome in each of four products."
+        }
+      ]
+    },
+    {
+      "id": "gen-karyotype",
+      "chapter": "Chromosomes in division",
+      "title": "Read a karyotype by comparing pairs and bands",
+      "deck": "A karyotype can show copy number and large rearrangements from chromosome images.",
+      "panels": [
+        [
+          "How a karyotype is organized",
+          "A laboratory karyotype arranges condensed chromosomes from a cell image. Comparison uses relative length, centromere position and band patterns. Numbered human autosomal groups 1–22 are followed by sex chromosomes. A sister-chromatid pair is still one replicated chromosome in the image."
+        ],
+        [
+          "Worked image comparison",
+          "In the historical CDC exhibit, chromosomes are arranged in groups A through G. Group G contains chromosomes 21 and 22 together. Four members would be expected in that group in this display. Five are shown, and the source arrow identifies the extra 21. The original collage also marks the two X chromosomes with group C."
+        ],
+        [
+          "What the evidence resolves",
+          "A third member with the size and bands of chromosome 21 supports trisomy 21. If material instead occurs on another chromosome, a visible translocation can complicate the count. A normal-looking karyotype cannot resolve individual bases or all small deletions. A finding in one cell may not describe every cell in a mosaic sample."
+        ],
+        [
+          "Why segregation can fail",
+          "Failure of homologs to separate in meiosis I can produce gametes with an extra copy or a missing copy. Failure of sisters to separate in meiosis II affects one post-meiosis-I lineage, so the other can still yield the expected chromosome number. The extra copy alone does not determine which stage failed."
+        ]
+      ],
+      "question": "A stylized karyotype has 46 chromosomes but one pair has visibly unequal band patterns. Does the total eliminate a large structural difference? What comparison follows?",
+      "answer": "No. Compare the discordant homologs’ band order and lengths, and check other chromosomes for matching moved material. A rearrangement can preserve the total chromosome count.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ],
+      "figures": [
+        {
+          "file": "assets/observations/cdc-karyotype-12504.png",
+          "source_id": "gen-cdc-karyotype-12504",
+          "after_panel": 1,
+          "width_pt": 391,
+          "print_width_pt": 385,
+          "caption": "Historical CDC karyotype, 1967. Group G contains five members and the original arrow points to the additional chromosome 21.",
+          "alt": "A human karyotype arranged in groups A through G. In group G, five small chromosomes appear and a black arrow marks the extra chromosome 21."
+        }
+      ]
+    },
+    {
+      "id": "gen-dna-direction",
+      "chapter": "DNA structure, copying and change",
+      "title": "Read a DNA strand with its direction",
+      "deck": "Base complementarity and antiparallel backbones determine the opposite strand.",
+      "panels": [
+        [
+          "A nucleotide and a chain",
+          "A DNA nucleotide contains deoxyribose, phosphate and a base. Covalent phosphodiester bonds link sugars and phosphates in an oriented backbone. Bases pair across the two strands. In ordinary double-stranded DNA, A pairs with T and G with C."
+        ],
+        [
+          "Worked complement",
+          "A short illustrative strand with 5′–A C G T T–3′ above it pairs with 3′–T G C A A–5′. If the prompt wants the complementary strand in conventional 5′ to 3′ order, reverse that second written order to report 5′–A A C G T–3′."
+        ],
+        [
+          "Use the labeled end",
+          "A free 3′ end can accept the next nucleotide during DNA synthesis. The new strand grows 5′ to 3′ while the template is read in the reverse direction. A printed right-hand arrow is ambiguous until the strand ends are marked."
+        ]
+      ],
+      "question": "What is the reverse complement of 5′–C A G T–3′ written 5′ to 3′? What would the complementary strand look like under the original?",
+      "answer": "The reverse complement is 5′–A C T G–3′. Written below the original, it runs 3′–G T C A–5′. Both descriptions specify the same strand with different reading directions.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-fork",
+      "chapter": "DNA structure, copying and change",
+      "title": "Explain leading and lagging synthesis at one fork",
+      "deck": "Both new strands grow 5′ to 3′ even though the templates have opposite orientations.",
+      "panels": [
+        [
+          "Open and copy",
+          "Helicase separates strands, single-strand binding proteins stabilize the exposed templates and topoisomerases relieve torsional stress. Primase supplies starting points with a 3′ end. DNA polymerases extend those starting points by adding complementary deoxyribonucleotides."
+        ],
+        [
+          "Two geometries at one fork",
+          "One template is read toward the advancing fork, allowing continuous leading-strand synthesis. The other strand is made in short Okazaki fragments pointing away from the fork. Primer material is removed and replaced. Ligase seals remaining breaks in the sugar–phosphate backbone."
+        ],
+        [
+          "Fidelity after copying",
+          "Base selection favors the correct pairing. Proofreading removes many incorrectly added terminal nucleotides before synthesis continues. Mismatch repair can act on replication errors remaining afterward. These processes reduce errors through different opportunities to detect them."
+        ]
+      ],
+      "question": "A fork moves to the right and its upper template runs 3′ to 5′ left to right. Which daughter is leading? Predict what changes at the fork moving left from the same origin.",
+      "answer": "The upper template supports leading synthesis at the right-moving fork because its 3′ to 5′ orientation points toward the fork. At the left-moving fork the lower template instead has that orientation, so leading and lagging assignments switch.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/replication-fork.svg",
+          "caption": "Direction at a right-moving fork. The leading daughter extends toward the fork and lagging fragments extend away from it.",
+          "alt": "Upper template’s 3′ end is left and 5′ end right. Daughter synthesis points right on the upper template and left in short pieces on the lower template.",
+          "after_panel": 1,
+          "width_pt": 452,
+          "print_width_pt": 452
+        }
+      ]
+    },
+    {
+      "id": "gen-copy-evidence",
+      "chapter": "DNA structure, copying and change",
+      "title": "Distinguish replication models from density bands",
+      "deck": "A measurement after two generations separates predictions that agree after one.",
+      "panels": [
+        [
+          "Observed historical design",
+          "Meselson and Stahl compared DNA density after a labeled culture began growing in a condition with a lighter nitrogen isotope. Band position in a density gradient represented the density of DNA molecules. Replication models predict different mixtures over successive generations."
+        ],
+        [
+          "One generation",
+          "Conservative replication predicts separate heavy copies and light copies. Both semiconservative replication and a dispersive model predict a single intermediate band after one generation. One band at that point rules against the conservative prediction but does not resolve the other two."
+        ],
+        [
+          "Two generations",
+          "The experiment found intermediate-density DNA and light DNA after two generations. Semiconservative replication predicts those classes because a hybrid molecule can yield a hybrid and a light molecule. A simple dispersive prediction instead retains one shifting band."
+        ]
+      ],
+      "question": "Under the semiconservative prediction after three generations from an initially fully heavy sample, what fraction of DNA molecules still has a heavy strand?",
+      "answer": "One quarter. Two original heavy strands remain from each original duplex. They are now in two of its eight descendant duplexes. The remaining six are light under the idealized complete-switch model.",
+      "sources": [
+        "GEN-MES",
+        "GEN-CELLS"
+      ]
+    },
+    {
+      "id": "gen-packaging",
+      "chapter": "DNA structure, copying and change",
+      "title": "Separate chromosome packaging from DNA copy number",
+      "deck": "Read accessible and compact chromatin as states of organization.",
+      "panels": [
+        [
+          "Eukaryotic chromosomes",
+          "DNA wraps around histone proteins in nucleosomes, and additional organization compacts it into chromatin. Euchromatin often corresponds to greater accessibility. Heterochromatin is generally more compact and less transcriptionally active, but these terms describe states and tendencies."
+        ],
+        [
+          "Plasmids and chromosomes",
+          "A plasmid is an extrachromosomal DNA molecule with its own maintenance and inheritance characteristics. Chromosomal DNA carries the primary genome in this comparison. An isolated plasmid signal can change in abundance without a change in chromosomal copy number."
+        ],
+        [
+          "Interpreting a regional signal",
+          "A chromosome image, accessible-chromatin signal, and RNA count answer different questions. A region can be present in DNA yet produce little RNA in one cell type. Comparing a DNA-level measure with an RNA-level measure separates a copy-number hypothesis from a regulation hypothesis."
+        ]
+      ],
+      "question": "Two leaf cell types have equal DNA copy count for a gene. One has ten times as much mature RNA. What two stages could account for that difference?",
+      "answer": "Transcription may differ, or transcript processing or stability may differ. Equal DNA count rules out a simple gene-copy explanation in the measured cells. Protein abundance would need a separate measurement.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-mutations",
+      "chapter": "DNA structure, copying and change",
+      "title": "Predict what a DNA change can do to a transcript or protein",
+      "deck": "Identify the location and reading frame before classifying a coding change.",
+      "panels": [
+        [
+          "Sequence and chromosome scales",
+          "A substitution replaces a base. Insertions and deletions change length. Larger rearrangements include duplication, inversion and translocation, and can change dosage, gene context or both. A change can affect a regulatory region even when the protein-coding sequence stays intact."
+        ],
+        [
+          "Worked coding examples",
+          "Suppose an RNA codon GAA encodes glutamate. GAG still encodes glutamate, so that codon change is synonymous. GUA encodes valine, making the change missense. UAA is a stop, making that change nonsense. A one-base deletion in the coding region typically changes downstream codon grouping."
+        ],
+        [
+          "In-frame versus frameshift",
+          "A net deletion of three bases can remove an amino acid or alter a local codon boundary while preserving the downstream frame. Even a synonymous variant can change expression or processing. The classification tells what changed in the coding message and does not determine all phenotypic effects."
+        ]
+      ],
+      "question": "Compare deleting six adjacent coding bases and inserting one base before the same codon. Which preserves downstream reading frame? Can you infer either trait from the change alone?",
+      "answer": "Six bases are a multiple of three, so the downstream frame is preserved. Inserting one changes downstream triplet phase. Neither edit’s effect on the whole trait follows from length alone. Position and the protein’s function matter.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-transcription",
+      "chapter": "Gene expression",
+      "title": "Track the DNA template through RNA maturation",
+      "deck": "The coding strand resembles the RNA once U replaces T, while polymerase reads the template strand.",
+      "panels": [
+        [
+          "Transcription begins at a selected position",
+          "Promoter recognition and associated factors help recruit RNA polymerase. The enzyme reads a DNA template 3′ to 5′, producing RNA 5′ to 3′. Initiation establishes the start, elongation extends the transcript and termination releases or ends synthesis of the transcript. Signals and mechanisms vary by system. Activators can favor transcription initiation, while repressors can prevent recruitment or interfere with the steps that lead to productive transcription."
+        ],
+        [
+          "Mature eukaryotic RNA",
+          "A typical protein-coding eukaryotic transcript receives a modified 5′ cap, is cleaved and polyadenylated at its 3′ end, and has introns removed by splicing. Exons retained in mature RNA can include untranslated sequence. Alternative splicing can yield multiple mature messages from one region."
+        ],
+        [
+          "Work from labeled strands",
+          "A given coding segment 5′–A T G C A A–3′ yields the corresponding RNA sequence 5′–A U G C A A–3′ if those bases appear in the mature transcript. The DNA template is complementary and antiparallel. Outside the retained segment, a genomic sequence may not match the mature transcript."
+        ]
+      ],
+      "question": "One transcript contains exons 1, 2 and 3 while a second contains exons 1 and 3. What explanation fits if both came from the same unchanged chromosome? What does the same DNA sequence establish about protein length?",
+      "answer": "Alternative splicing could skip exon 2 in the second transcript. Protein length depends on the retained coding bases, frame and termination position. An omitted untranslated exon can leave the protein length unchanged.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-translation",
+      "chapter": "Gene expression",
+      "title": "Trace a codon and its amino acid through the ribosome",
+      "deck": "The reading frame begins at an initiation site and is maintained during elongation.",
+      "panels": [
+        [
+          "Initiation and elongation",
+          "The small ribosomal subunit positions a message and initiator tRNA near the start codon. Charged tRNAs match codons through their anticodons. During elongation the ribosome adds amino acids through peptide bonds and advances by one codon. The polypeptide grows from its amino end toward its carboxyl end."
+        ],
+        [
+          "Sites and termination",
+          "A is the incoming aminoacyl site, P holds the growing peptidyl chain and E is the exit site. At a stop codon a release factor promotes release of the chain. A stop has no corresponding amino acid in the standard code. More than one codon can encode the same amino acid."
+        ],
+        [
+          "Worked readout",
+          "Using the standard genetic code, AUG GCU CAA UGA gives methionine, alanine, glutamine and then stop. If GCU changes to GCC, it still encodes alanine. If CAA changes to UAA, the stop comes one codon earlier. Context and organism can change some decoding details."
+        ]
+      ],
+      "question": "Given a change that leaves total RNA amount and mature sequence unchanged but changes protein production, name two stages to investigate.",
+      "answer": "Check translation efficiency and protein turnover. Ribosome recruitment or availability of translation factors can change synthesis. Protein breakdown can alter steady-state abundance without changing how much RNA is present.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-hardy",
+      "chapter": "Populations and selection",
+      "title": "Derive the Hardy–Weinberg prediction from gamete frequencies",
+      "deck": "Calculate allele frequencies from observed genotypes before testing expected genotype counts.",
+      "panels": [
+        [
+          "Count copies",
+          "In 100 diploid individuals with 36 AA, 48 Aa and 16 aa, there are 200 allele copies. A has 2 × 36 + 48 = 120 copies, so p = 0.60 and q = 0.40 for a. A genotype proportion divides by individuals, not by total allele copies."
+        ],
+        [
+          "Random gamete union",
+          "If gametes unite independently with common allele fractions p and q, expected genotype fractions are p², 2pq and q². The heterozygote can be made by two parental orders. For p = 0.60, expectations in 100 individuals are 36, 48 and 16."
+        ],
+        [
+          "Separate one-generation proportions from stability",
+          "Random mating determines the simple prediction for genotype frequencies. To preserve allele frequencies across generations, the ideal model also excludes selection, migration and mutation, and assumes a population large enough that drift is negligible. Population mixtures and nonrandom mating can change genotype proportions without an immediate change in the pooled allele frequencies."
+        ]
+      ],
+      "question": "A trait is fully recessive and its phenotype occurs in 9% of a population assumed to be at Hardy–Weinberg equilibrium. Estimate the recessive allele frequency and carrier frequency.",
+      "answer": "The recessive genotype frequency is q² = 0.09, giving q = 0.30 and p = 0.70. Heterozygotes have frequency 2pq = 0.42. This inference depends on the phenotype model and equilibrium assumption.",
+      "sources": [
+        "GEN-HWE",
+        "GEN-NHGRI"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "p+q=1,\\qquad (p+q)^2=p^2+2pq+q^2",
+          "mathml": "<mrow><mi>p</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>1</mn><mo>,</mo><mspace width=\"1em\"/><msup><mrow><mo>(</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>p</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>p</mi><mi>q</mi><mo>+</mo><msup><mi>q</mi><mn>2</mn></msup></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "gen-frequency-change",
+      "chapter": "Populations and selection",
+      "title": "Identify a mechanism from an allele-frequency change",
+      "deck": "Compare a change in allele counts with the way the next generation was formed.",
+      "panels": [
+        [
+          "Drift and demographic events",
+          "Genetic drift is random sampling of alleles from one generation to the next. Sampling effects are stronger in smaller effective populations. A bottleneck reduces the number of survivors in an existing population. A founder event samples the source population to start a new one. Either can lose rare alleles through chance."
+        ],
+        [
+          "Gene flow",
+          "If a fraction m of the resulting population’s allele copies comes from immigrants, the new allele frequency is the weighted average. With resident frequency 0.20, migrant frequency 0.70 and m = 0.10, the expected mixture is 0.9 × 0.20 + 0.1 × 0.70 = 0.25."
+        ],
+        [
+          "Fitness means contribution to later generations",
+          "Relative fitness compares expected genetic contribution in a defined environment. If three starting genotype fractions are 0.25, 0.50, 0.25 and relative contributions are 1.0, 0.8, 0.4, multiply and renormalize. The weighted totals are 0.25, 0.40 and 0.10. The contribution fractions become 1/3, 8/15 and 2/15."
+        ]
+      ],
+      "question": "In the fitness example, what is the A allele frequency after the weighting step? Explain how drift and selection would differ as explanations for an observed change.",
+      "answer": "The A frequency is the AA fraction plus half the Aa fraction, or 1/3 + 4/15 = 0.60. Selection predicts a shift associated with genotype-specific contribution. Drift can produce shifts even with equal expected contributions, especially in small replicates.",
+      "sources": [
+        "GEN-HWE",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-pcr-concept",
+      "chapter": "Molecular evidence",
+      "title": "Interpret a targeted DNA readout",
+      "deck": "Relate the stages of polymerase chain reaction to what a result can establish.",
+      "panels": [
+        [
+          "What is copied",
+          "A DNA template provides the target, short primers mark the region to be copied, a DNA polymerase extends the primers and nucleotides provide the material for new strands. The reaction is meant to enrich a selected region. A standard targeted signal gives much less information than a whole-genome measurement."
+        ],
+        [
+          "Three named stages",
+          "Denaturation is separation of duplex strands at higher temperature. Annealing is complementary binding by the primers as temperature falls. Extension is polymerase copying from the bound primers. From these stage names, identify which molecular interaction each stage makes possible."
+        ],
+        [
+          "How to interpret the supplied controls",
+          "In a modeled plant ancestry test, an expected-length signal can be evidence that the targeted region is present. A known positive verifies that signal can be observed, a blank checks unexpected background and a separate internal control can show that the sample was measurable. Equal fragment length does not establish identical sequence."
+        ]
+      ],
+      "question": "A plant test shows no target signal, no internal-control signal and a valid known positive in the same batch. Is absence of the target established?",
+      "answer": "No. The positive shows the batch can give the expected signal, but the failed internal control leaves the particular sample uninterpretable. Poor sample quality is one alternative explanation.",
+      "sources": [
+        "GEN-NHGRI",
+        "GEN-CELLS"
+      ]
+    },
+    {
+      "id": "gen-dominance-patterns",
+      "chapter": "State and National applications",
+      "title": "Distinguish alleles, interacting genes and complementation",
+      "deck": "A phenotype ratio follows from which genotypes fall into each scored class.",
+      "panels": [
+        [
+          "One locus with two observable contributions",
+          "In incomplete dominance, the heterozygote has an intermediate phenotype. In codominance, contributions of both alleles are distinguishable in the heterozygote. A heterozygote cross can therefore yield 1:2:1 phenotype classes when all three genotypes can be distinguished."
+        ],
+        [
+          "Two loci with a shared output",
+          "Suppose a pigment requires both an A function and a B function. AAbb and aaBB each lack one function, and their AaBb offspring have both. In this simplified case, the two recessive defects complement. If a test cross fails to restore phenotype, that can suggest defects in the same gene, subject to controls and other genetic explanations."
+        ],
+        [
+          "Recessive epistasis",
+          "In a toy pigment circuit, aa prevents color, while A_ permits a second locus to distinguish purple B_ and pink bb. In AaBb × AaBb with independent loci, purple has probability 9/16, pink 3/16 and colorless 4/16, because aaB_ and aabb share the same colorless phenotype."
+        ]
+      ],
+      "question": "In the pigment model, what fraction of colorless offspring are bb? How would the answer change if bb itself also prevented all pigment?",
+      "answer": "Of the four colorless cells, one is aabb, so 1/4 of colorless offspring are bb. If either aa or bb blocks pigment, seven cells are colorless, including all four bb cells. The conditional fraction is then 4/7.",
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-NHGRI"
+      ],
+      "table": {
+        "headers": [
+          "Interaction",
+          "Read the heterozygote or gate",
+          "Example expectation"
+        ],
+        "rows": [
+          [
+            "Incomplete dominance",
+            "Intermediate heterozygote",
+            "1:2:1"
+          ],
+          [
+            "Codominance",
+            "Both allele contributions visible",
+            "1:2:1"
+          ],
+          [
+            "Both functions required",
+            "A_ and B_ needed",
+            "9:7 from AaBb × AaBb"
+          ],
+          [
+            "Recessive epistasis",
+            "aa masks the B color distinction",
+            "9:3:4 in this model"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "gen-linkage",
+      "chapter": "State and National applications",
+      "title": "Infer linkage from parental and recombinant classes",
+      "deck": "A testcross makes each offspring a report of one heterozygous parent’s gamete.",
+      "panels": [
+        [
+          "Phase matters",
+          "AB/ab and Ab/aB carry the same unphased genotype at both loci, but different allele arrangements on the homologs. The first has AB and ab parental combinations. Crossing over between loci can yield Ab and aB recombinants."
+        ],
+        [
+          "Worked testcross",
+          "In an AB/ab × ab/ab testcross, counts 42 AB, 40 ab, 9 Ab and 9 aB sum to 100. The recombinant fraction is (9 + 9)/100 = 0.18. Expected deviations between reciprocal classes can reflect sampling. Unequal survival or scoring can disturb the simple interpretation."
+        ],
+        [
+          "Read the limits",
+          "An observed fraction near one half can fit independent assortment or widely separated linked loci. Recombination fractions are limited near one half because even numbers of exchanges can restore the parental combination, and the parental categories and assignments depend on phase."
+        ]
+      ],
+      "question": "A heterozygote tester produces 47 Ab, 43 aB, 6 AB and 4 ab. What is the likely phase and what fraction is recombinant?",
+      "answer": "Ab/aB is the likely phase. There are 10 recombinant offspring out of 100, giving 0.10. Identify the parental combinations before summing recombinant classes.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-uv-repair",
+      "chapter": "State and National applications",
+      "title": "Distinguish UV lesions from the repair response",
+      "deck": "A physical DNA lesion can block copying even when its bases have not yet been substituted.",
+      "panels": [
+        [
+          "UVA and UVB",
+          "UVB strongly contributes to cyclobutane pyrimidine dimers and other direct photoproducts. UVA penetrates differently and can contribute oxidative damage as well as dimers. The dominant lesions depend on exposure and tissue. A lesion changes DNA chemistry or structure. A mutation is a stable change in sequence."
+        ],
+        [
+          "Repair at the level of the cell",
+          "Nucleotide excision repair recognizes a helix-distorting lesion or blocked transcription. It removes a short damaged stretch, fills the gap using the complementary strand and seals the backbone. This differs from correcting a mispaired base during ongoing replication."
+        ],
+        [
+          "Work from supply and outcome",
+          "Suppose a region initially contains 160 measured lesions with 40 remaining after a fixed interval. The measured reduction is 75%. A comparison using the same initial count and elapsed time can test whether clearance differed. The disappearance of a lesion signal alone does not establish that all sequence errors were prevented."
+        ]
+      ],
+      "question": "The control and altered groups have 60 lesions remaining at the same time. The control started at 120 and the altered group at 240. Which shows the larger fractional reduction?",
+      "answer": "The control fell by 50% and the altered group by 75%. Equal final counts do not imply equal change. Equal measurement sensitivity and comparable initial conditions still matter for a causal interpretation.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-polygenic",
+      "chapter": "State and National applications",
+      "title": "Estimate the effective number of additive factors",
+      "deck": "Continuous variation can arise from many discrete genotypes plus environmental variation.",
+      "panels": [
+        [
+          "Sum allele effects",
+          "If each increasing allele contributes the same amount in a simple model, the genotype score is the number of increasing alleles. With two independent loci segregating in an F2 cross, five scores from 0 through 4 occur in expected proportions 1:4:6:4:1. Environmental variation broadens each genotype class, often overlapping adjacent classes."
+        ],
+        [
+          "Two ways to estimate",
+          "Under equal additive effects with visible classes and no overlap, n loci can give 2n + 1 distinct scores. Alternatively, for fixed divergent parents and an independent F2, subtract estimated environmental variance from observed F2 variance. With equal effects and no dominance, difference in parent means squared divided by eight times this genetic variance estimates n."
+        ],
+        [
+          "Worked model",
+          "Two fixed seed lines average 10 and 18 units. F2 variance is 3 units squared and environmental variance is estimated at 1. The genetic part is 2 and the effective number is 64/(8 × 2) = 4. Linkage, unequal effects, interaction and environment can change the estimate. A locus count from marker association and this effective factor count answer different questions."
+        ]
+      ],
+      "question": "If environmental variance was 2 units squared under the same numbers, how would the estimate change? Why can that happen?",
+      "answer": "The estimated genetic variance becomes 1, so the effective estimate increases to 8. The formula attributes less F2 spread to genetic differences at the same fixed parent mean difference. The result depends on its assumptions and the uncertainty in variance.",
+      "sources": [
+        "GEN-MAIZE",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "herb-lac",
+      "chapter": "State and National applications",
+      "title": "Predict a lac operon expression pattern",
+      "deck": "Use negative and positive regulation to explain a qualitative result.",
+      "panels": [
+        [
+          "A shared transcript",
+          "An operon groups genes under coordinated transcriptional control. In the textbook lac model, the LacI repressor binds the operator when its inducer is absent. Allolactose reduces this repression. At low glucose, cAMP-associated CAP supports stronger transcription."
+        ],
+        [
+          "Two signals must be considered",
+          "With lactose absent, repression keeps expression low regardless of glucose. When lactose is present, repression can be relieved. Low glucose then favors strong expression. Presence of glucose can keep activation low even when lactose is available."
+        ],
+        [
+          "Read a discrepancy",
+          "A measured reporter output in a textbook laboratory model can reflect promoter activation, repressor state and measurement delays. Use the control that changes only the proposed explanatory variable before attributing a trend to one regulator."
+        ]
+      ],
+      "question": "Compare lactose present in two otherwise matched observations with high and low glucose. Which condition is expected to show greater lac transcription?",
+      "answer": "Low glucose favors CAP activation, and lactose relieves repression, so the low-glucose observation is expected to show greater transcription. Compare the same lactose availability in both groups.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "herb-sanger",
+      "chapter": "State and National applications",
+      "title": "Read a Sanger sequence from termination evidence",
+      "deck": "Identify what length-ordered fragment endpoints reveal about a selected template.",
+      "panels": [
+        [
+          "Why termination marks a base",
+          "A labeled chain-terminating nucleotide can stop a growing strand at a corresponding base. Ordered fragment lengths identify successive endpoints, reported in the direction of the newly copied strand. Conventional PCR instead produces copies of a targeted interval."
+        ],
+        [
+          "Worked supplied pattern",
+          "A supplied fragment pattern gives the shortest endpoint A, then C, then C and then T. Read ACCT in the direction of the newly synthesized strand. The paired template, reported in its own 5′ to 3′ direction, is AGGT."
+        ],
+        [
+          "Check the trace quality",
+          "Overlapping peaks can arise in a mixed sample or in a region with poor read quality. A clean peak in a limitation-prone area does not by itself establish a variant. Corroborate orientation, trace quality and a matched reference before interpreting the result."
+        ]
+      ],
+      "question": "A supplied read gives a clean A or G difference at one position between two pea lines. Why is that comparison a better question for sequencing than a same-size signal check?",
+      "answer": "The read distinguishes base identity at the position. A standard same-length targeted signal generally cannot distinguish a single-base substitution within the product.",
+      "sources": [
+        "GEN-SANGER",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "herb-trp",
+      "chapter": "Nationals applications",
+      "title": "Explain repression and attenuation in the trp operon",
+      "deck": "Distinguish whether transcription starts from whether it continues.",
+      "panels": [
+        [
+          "Feedback at initiation",
+          "In the textbook bacterial trp model, abundant tryptophan acts with a repressor to lower transcription initiation. When tryptophan is scarce, the repressor is less able to reduce initiation. This feedback links synthesis to demand."
+        ],
+        [
+          "A second control during transcription",
+          "Attenuation couples translation of a short leader to folding of a nascent RNA. In the simplified model, plentiful charged tryptophan tRNA permits continued leader translation and favors a termination structure. Scarcity can stall the ribosome, favoring an alternative RNA structure and more transcription into the synthesis genes."
+        ],
+        [
+          "Compare with lac",
+          "The lac example concerns availability of a substrate for use. The trp example concerns abundance of a product made by the pathway. Both regulate transcription, from different signals and at different points."
+        ]
+      ],
+      "question": "In the conceptual model, transcription starts at the same rate across two conditions but fewer full-length transcripts appear when tryptophan is abundant. Which regulatory idea fits?",
+      "answer": "Attenuation can shorten transcription after initiation when the product is abundant. A change in initiation alone would change how many transcripts begin. Measuring transcript length and start frequency helps distinguish the ideas.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "herb-station-peas",
+      "chapter": "Practice · Inheritance",
+      "title": "Station 1 · Compare progeny counts with a model",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "An original model cross between two RrYy parent plants yields 160 seeds. Its scored classes are 89 round yellow, 28 round green, 32 wrinkled yellow and 11 wrinkled green. Assume complete dominance and compare a model with independent assortment."
+        ],
+        [
+          "Questions",
+          [
+            "List the four expected gametes from one parent and their probabilities.",
+            "Compute the four expected phenotype counts. Which class has the largest absolute discrepancy?",
+            "Compute the probability of at least one wrinkled seed among two future seeds from the same modeled cross. Why avoid treating a small discrepancy as proof of linkage?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. RY, Ry, rY and ry each have probability 1/4 in the model.",
+            "4 points. 90, 30, 30 and 10. The round-green and wrinkled-yellow classes tie at an absolute discrepancy of two.",
+            "3 points. 1 − (3/4)² = 7/16. Ordinary sampling produces unequal finite counts, so evaluate the joint distribution and additional evidence before inferring linkage."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-MENDEL"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "herb-station-pedigree",
+      "chapter": "Practice · Inheritance",
+      "title": "Station 2 · Infer genotypes from an affected daughter",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "Two unaffected genetic parents have a child with an affected phenotype, recorded as female. The pedigree has full penetrance, no new mutations and complete information for these three people. Assume one nuclear locus."
+        ],
+        [
+          "Questions",
+          [
+            "Draw and label the three-person pedigree. Compare autosomal dominant, autosomal recessive and X-linked recessive models.",
+            "If the fitting recessive model applies, give both parental genotypes and the probability their next child is affected.",
+            "A later child is unaffected. What is that child’s carrier probability, and why does conditioning change the denominator?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Use two open parent symbols above a filled daughter circle. Autosomal recessive fits. A dominant model needs an affected parent under the assumptions. X-linked recessive inheritance needs a recessive paternal X, so the father would be affected.",
+            "3 points. Both are Aa carriers. The probability of aa is 1/4.",
+            "3 points. Among unaffected A_ outcomes, the Aa cells account for two of the three equally probable cells. Conditional probability 2/3."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "herb-station-division",
+      "chapter": "Practice · Chromosomes and DNA",
+      "title": "Station 3 · Identify what a cell division separated",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "A model diploid cell begins with eight chromosomes. After copying, a student counts eight centromeres and sixteen DNA molecules. After a division, each nucleus has four centromeres and eight DNA molecules."
+        ],
+        [
+          "Questions",
+          [
+            "Give the prior and later number of chromatids and explain why centromeres did not double at S phase.",
+            "Which meiotic division fits the observations? What structures were separated?",
+            "At a human chromosome-image station, a group shows three objects with pair-21 size and banding. What conclusion does that support, and what molecular detail is unresolved?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. There are 16 chromatids after copying and eight in each daughter nucleus. Replication produces the sister of each original chromatid but the sisters still form one duplicated chromosome.",
+            "4 points. Meiosis I. Homologous chromosomes separated while sister chromatids remained together.",
+            "3 points. Trisomy 21 in the pictured cell. A karyotype is insufficient to identify base substitutions or establish the cause of the extra chromosome."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-NHGRI",
+        "GEN-CELLS"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "herb-station-message",
+      "chapter": "Practice · Chromosomes and DNA",
+      "title": "Station 4 · Follow a coding change through the message",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "This toy segment is entirely in the retained reading frame. The reference coding strand reads ATG GCT CAA from 5′ to 3′. A second line replaces the first C in CAA with T. In the supplied key, AUG is methionine, GCU is alanine, CAA is glutamine and UAA is stop."
+        ],
+        [
+          "Questions",
+          [
+            "Write the mature RNA coding segment of the reference in order and identify the first three amino acids.",
+            "Give the altered third RNA codon and classify the coding change.",
+            "A six-base deletion elsewhere preserves codon grouping downstream. Can you conclude it preserves protein function?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. The RNA reads AUG GCU CAA from 5′ to 3′. The amino acids are methionine, alanine and glutamine.",
+            "4 points. The coding TAA gives UAA, a stop. It is a base substitution at DNA level and a nonsense mutation at coding level.",
+            "3 points. No. The frame stays in phase downstream, but one or more relevant amino acids can be lost or replaced and the protein’s fold or interaction could change."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-NHGRI",
+        "GEN-CELLS"
+      ]
+    },
+    {
+      "id": "herb-station-population",
+      "chapter": "Practice · Population and methods",
+      "title": "Station 5 · Test a population prediction",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "An original plant transect contains 50 AA, 20 Aa and 30 aa adult plants. The sampled locus has two alleles. Two disjoint slopes differ in soil type and were pooled for the counts."
+        ],
+        [
+          "Questions",
+          [
+            "Find the sampled A and a fractions.",
+            "Calculate the Hardy–Weinberg expectations for the same sample size and state the direction of the heterozygote discrepancy.",
+            "Give an explanation to test using the unpooled observations."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. A is (2 × 50 + 20)/200 = 0.60. The a fraction is 0.40.",
+            "4 points. Expected counts 36 AA, 48 Aa and 16 aa. Observed heterozygotes are lower than expected by 28.",
+            "3 points. If the slopes have different allele frequencies, pooling their distributions can produce a heterozygote deficit relative to expectation for the pooled p. Compute estimates for each slope or measure mating patterns before inferring selection."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-HWE",
+        "GEN-NHGRI"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "herb-station-test",
+      "chapter": "Practice · Population and methods",
+      "title": "Station 6 · Interpret controls in a pea DNA test",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "A supplied targeted DNA test reports the expected signal for a known positive and no signal for a blank. Plant 1 gives no target and a valid internal-control signal. Plant 2 gives neither target nor internal-control signal."
+        ],
+        [
+          "Questions",
+          [
+            "Which result is interpretable as a negative under the supplied controls?",
+            "Can Plant 2 be classified the same way? Name an observation that would resolve the main uncertainty.",
+            "What does binding a complementary primer during the annealing stage enable?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Plant 1. Its internal control supports measurement of this sample. The exact claim remains limited to the target and sensitivity of the assay.",
+            "4 points. No. Its control failure leaves sample quality or measurement failure unresolved. Obtain a valid internal-control result for Plant 2 before drawing the same inference.",
+            "3 points. It identifies a location and gives the polymerase a paired starting end for copying during extension."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-NHGRI",
+        "GEN-CELLS"
+      ]
+    }
+  ]
+}

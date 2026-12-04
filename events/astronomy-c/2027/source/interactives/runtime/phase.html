@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fold the light curve of Andromeda V1</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="phase.css">
+</head>
+<body>
+  <header class="model-header"></header>
+  <main class="phase-lab" id="main">
+    <h1>Find a period for Andromeda V1</h1>
+    <p>Fold 152 brightness measurements by a trial period. Look for a steep
+      rise in brightness and a slower decline that repeat across observations.</p>
+    <div class="phase-grid">
+      <figure>
+        <svg id="curve" viewBox="0 0 500 330" role="img" aria-labelledby="plot-title plot-description">
+          <title id="plot-title">Folded light curve</title>
+          <desc id="plot-description">Try a period to display the measured points.</desc>
+          <g class="phase-axes">
+            <path d="M60 24v252h420 M60 80h420 M60 136h420 M60 192h420 M60 248h420"/>
+            <text x="52" y="85" text-anchor="end">18.0</text>
+            <text x="52" y="141" text-anchor="end">18.5</text>
+            <text x="52" y="197" text-anchor="end">19.0</text>
+            <text x="52" y="253" text-anchor="end">19.5</text>
+            <text x="60" y="298" text-anchor="middle">0</text>
+            <text x="165" y="298" text-anchor="middle">0.25</text>
+            <text x="270" y="298" text-anchor="middle">0.50</text>
+            <text x="375" y="298" text-anchor="middle">0.75</text>
+            <text x="480" y="298" text-anchor="middle">1</text>
+            <text x="270" y="322" text-anchor="middle">Fraction of one cycle</text>
+            <text x="15" y="150" text-anchor="middle" transform="rotate(-90 15 150)">R magnitude</text>
+          </g>
+          <g id="points"></g>
+        </svg>
+        <figcaption>Each dot is one Cousins R measurement. Smaller magnitudes
+          mean brighter. The observations wrap onto one cycle.</figcaption>
+      </figure>
+      <div>
+        <fieldset>
+          <legend>Trial period</legend>
+          <label><input type="radio" name="period" value="28" checked> 28 days</label>
+          <label><input type="radio" name="period" value="31.4"> 31.4 days</label>
+          <label><input type="radio" name="period" value="36"> 36 days</label>
+        </fieldset>
+        <p id="scatter" role="status"></p>
+        <p>Scatter is the root-mean-square difference from the mean within
+          ten phase bins. Smaller scatter can help compare these trials.
+          Check the shape too. A bin can span a steep part of the curve.</p>
+        <details>
+          <summary>Check your reasoning</summary>
+          <p>The 31.4-day trial aligns measurements from different cycles and
+            gives the smallest binned scatter of the three. The original
+            study also corrected offsets between observers and estimated a
+            period uncertainty. This exercise uses approximate plot values
+            from the published light curve.</p>
+        </details>
+      </div>
+    </div>
+    <noscript><p>The <a href="../study-guide.html#variables-and-phase">study guide</a>
+      includes a printable comparison of the 28-day and 31.4-day folds.</p></noscript>
+    <p class="phase-credit">The measurements come from <a href="https://arxiv.org/abs/1111.0262">Templeton
+      et al., Figure 1</a>. The exercise uses the 152 filled-circle Cousins R
+      points, read from the plotted positions to about 0.1 day and 0.01 magnitude.
+      These are readback increments. Observing errors and offsets are larger.</p>
+  </main>
+  <script src="v1-observations.js"></script>
+  <script src="phase.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Protein Modeling C, C48–C49 §§2–4",
+      "author": "Science Olympiad"
+    },
+    {
+      "id": "R02",
+      "title": "Division C event overview",
+      "url": "https://www.soinc.org/protein-modeling-c",
+      "locator": "Competition resources and event logistics"
+    },
+    {
+      "id": "S01",
+      "title": "Proteins",
+      "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+      "locator": "OpenStax Biology 2e, §3.4"
+    },
+    {
+      "id": "S02",
+      "title": "Myoglobin",
+      "url": "https://pdb101.rcsb.org/motm/01",
+      "locator": "RCSB PDB-101, one polypeptide chain with a heme group"
+    },
+    {
+      "id": "S03",
+      "title": "Human ubiquitin (1UBQ)",
+      "url": "https://doi.org/10.2210/pdb1UBQ/pdb",
+      "locator": "Vijay-Kumar, Bugg and Cook; chain A"
+    },
+    {
+      "id": "S04",
+      "title": "Deposited coordinate data for 1UBQ",
+      "url": "https://files.rcsb.org/view/1UBQ.pdb",
+      "locator": "Positions of alpha carbon atoms and ranges in the SHEET records"
+    },
+    {
+      "id": "S05",
+      "title": "How to interpret biological assemblies",
+      "url": "https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/biological-assemblies",
+      "locator": "RCSB PDB-101, biological assembly and asymmetric unit"
+    },
+    {
+      "id": "S06",
+      "title": "Rainbow trout hemoglobin (1OUT)",
+      "url": "https://www.rcsb.org/structure/1OUT",
+      "locator": "One alpha and one beta chain in the asymmetric unit"
+    },
+    {
+      "id": "S07",
+      "title": "Human deoxyhemoglobin (2HHB)",
+      "url": "https://www.rcsb.org/structure/2HHB",
+      "locator": "Two copies each of alpha and beta chains in one tetramer"
+    },
+    {
+      "id": "S08",
+      "title": "Bar-headed goose hemoglobin (1HV4)",
+      "url": "https://www.rcsb.org/structure/1HV4",
+      "locator": "Two tetramers in the asymmetric unit"
+    },
+    {
+      "id": "S09",
+      "title": "Green fluorescent protein paper model",
+      "url": "https://cdn.rcsb.org/pdb101/learn/resources/green-fluorescent-protein/gfp-model.pdf",
+      "locator": "RCSB PDB-101; link to the published template, not a redistributed copy"
+    },
+    {
+      "id": "S10",
+      "title": "Green fluorescent protein (1EMA)",
+      "url": "https://www.rcsb.org/structure/1EMA",
+      "locator": "Ormö and colleagues; crystal structure"
+    },
+    {
+      "id": "S11",
+      "title": "3D print green fluorescent protein",
+      "url": "https://pdb101.rcsb.org/learn/3d-printing/3d-print-green-fluorescent-protein",
+      "locator": "RCSB PDB-101; example STL is the related cyan fluorescent protein 4AR7"
+    },
+    {
+      "id": "S12",
+      "title": "Coordinate data in the PDB",
+      "url": "https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/dealing-with-coordinates",
+      "locator": "RCSB PDB-101 guide to atoms and Cartesian coordinates"
+    },
+    {
+      "id": "R03",
+      "title": "Protein Modeling C rule clarifications",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Protein Modeling – Div C, October 6, 22 and 28, 2026",
+      "note": "Allowed device resources, different note sheets, backbone diameter, printed endcaps and supervisor-provided JUDE."
+    },
+    {
+      "id": "S-IMMUNE",
+      "title": "Principles of innate and adaptive immunity",
+      "author": "Janeway, Travers, Walport and Shlomchik",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK27090/",
+      "locator": "Immunobiology, fifth edition, Chapter 1"
+    },
+    {
+      "id": "S-ANTIGEN",
+      "title": "Antigenic characterization",
+      "author": "CDC",
+      "url": "https://www.cdc.gov/flu/php/viruses/antigenic.html",
+      "locator": "Influenza surface antigens and immune recognition",
+      "note": "Source for general antigen, antibody and influenza surface-protein vocabulary."
+    },
+    {
+      "id": "S-HOW-FLU",
+      "title": "Influenza and the Centers for Disease Control and Prevention",
+      "author": "CDC Museum Public Health Academy",
+      "locator": "Overview of influenza",
+      "url": "https://www.cdc.gov/museum/pdf/cdcm-pha-stem-investigating-influenza-lesson.pdf",
+      "note": "Public education about the viral envelope and broad infection and immune-response concepts."
+    },
+    {
+      "id": "S-DEMO",
+      "title": "Protein Modeling Demo",
+      "author": "RCSB PDB-101",
+      "url": "https://pdb101.rcsb.org/events/science-olympiad/protein-modeling-demo",
+      "locator": "Benign zinc finger and bendable-backbone practice",
+      "note": "The older activity demonstrates marking a backbone and tracing secondary structure. Its competition settings are historical."
+    },
+    {
+      "id": "S-CRYSTAL",
+      "title": "Structure of ubiquitin refined at 1.8 Å resolution",
+      "author": "Vijay-Kumar, Bugg and Cook",
+      "url": "https://doi.org/10.1016/0022-2836(87)90679-6",
+      "locator": "Journal of Molecular Biology 194, 531–544 (1987)",
+      "note": "Human ubiquitin’s observed mixed sheet, hydrophobic core and comparatively mobile C-terminal region."
+    },
+    {
+      "id": "S-THERMO",
+      "title": "Protein structure",
+      "author": "OpenStax",
+      "url": "https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure",
+      "locator": "Organic Chemistry, §26.9",
+      "note": "Backbone organization and forces that contribute to protein conformations."
+    },
+    {
+      "id": "S-BINDING",
+      "title": "Analyzing kinetic binding data",
+      "author": "Hoare et al.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK569501/",
+      "locator": "Assay Guidance Manual, basic ligand-binding kinetics, Equation 2",
+      "note": "One-site equilibrium affinity and fractional occupancy. The study exercise uses fictional data."
+    }
+  ]
+}

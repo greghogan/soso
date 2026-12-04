@@ -1,0 +1,312 @@
+[
+  {
+    "id": "protein-model-impound",
+    "chapter": "Prepare and impound",
+    "title": "Inspect the finished model and its feature legend",
+    "deck": "The physical model and its printed legend are submitted together.",
+    "panels": [
+      [
+        "Requirements from the 2027 manual",
+        "The event model uses a hand-folded, primarily gray flexible backbone with a 0.75–1.25 cm diameter and a nominal 2 cm per amino acid. The backbone may not be 3D printed. The official clarification permits printed terminal caps. The whole model, including features, must fit inside 50 × 50 × 50 cm. A judge must be able to lift it off any support and turn it for inspection."
+      ],
+      [
+        "Record where a feature is, what it means and how to read it",
+        "The printed Model Description Legend is 8.5 × 5.5 in and has three columns: what is displayed, how it is displayed and why it is displayed. Put the chemical property on its Cα location when a side chain is shown. For practice, build a legend row for a benign structure first. In myoglobin, an atom marker can identify the histidine that coordinates heme iron. The attachment should make clear which mark is the backbone site and which is the represented side-chain atom."
+      ],
+      [
+        "Worked example · check cube and support",
+        "A practice model measures 38 × 46 × 47 cm before attaching a feature. The feature sticks out 5 cm on the 47 cm axis, yielding 52 cm in that orientation. Check whether another orientation fits all three dimensions. Compare orientation without letting a support hide the protrusion. Then lift and rotate the free model. Record changes before packing it and its legend for impound."
+      ]
+    ],
+    "question": "A flexible practice model bends into the size gauge only when taped to its stand. What two independent checks should follow?",
+    "answer": "Check the finished model’s dimensions including all features in a free resting orientation. Then lift off the stand and rotate it, checking whether the backbone holds its intended fold and features stay attached. The model and legend both go to impound.",
+    "sources": [
+      "R01",
+      "R02",
+      "R03",
+      "S02"
+    ]
+  },
+  {
+    "id": "scale-two-views",
+    "chapter": "Build a practice model",
+    "title": "Shape a six-landmark practice backbone",
+    "deck": "Use two perpendicular reference views to check distances and handedness.",
+    "panels": [
+      [
+        "Start with three landmarks",
+        "Draw a front and a side view on paper from the same template. Mark an origin and an agreed up direction. Choose at least three landmarks that are not on one line; use a fourth point out of their plane when checking handedness. Label the N and C ends before shaping. Make a scale card showing millimeters or centimeters per ångström."
+      ],
+      [
+        "Worked example: compare spans",
+        "At 1.5 cm per Å, an 18 Å span becomes 27 cm. A 25 cm model spacing is −2 cm from the target, with about 7% absolute relative error. Measure from the same endpoints. The length of the cord between them is a different quantity. Keep that separate."
+      ],
+      [
+        "Use a removable gauge if helpful",
+        "Shape paper-covered wire or another craft backbone. Mark each landmark temporarily with a tab. Set a paper or printed jig against the selected landmarks and remove it after checking. PLA is one option for a rigid small jig; paper and a ruler work without a printer. A loose gauge changes nothing about the structure being represented."
+      ],
+      [
+        "Mark and bend",
+        "For the six-landmark exercise, cut about 14 cm of flexible, paper-covered craft wire and leave 2 cm handling tails at both ends. Along the middle 10 cm, make marks every 2 cm, from A through F. Start with A on your practice origin. Bend at B, C, D and E, tracing the path between the table coordinates. Keep enough radius at each bend to keep the wire intact. Bring the named marks to their intended positions, and use the positive axes on both views to keep orientation consistent."
+      ],
+      [
+        "Worked check · two different measures",
+        "Every neighboring step in the schematic has a 2 cm target. B and E differ by 2 cm in x, y and z, so their straight-line target is about 3.46 cm. The wire follows three steps totaling 6 cm along the path. For this exercise aim for each checked span within 2 mm and keep all axes in the correct quadrant. The 2 mm value is a practice tolerance."
+      ]
+    ],
+    "question": "At 1.5 cm per Å, two landmarks 12 Å apart measure 17 cm on your model. What is the expected span? What could be wrong even if you fix that one length?",
+    "answer": "Expect 18 cm. Check a second independent spacing, then look from the other direction and trace the N-to-C order. One span can match while a third landmark is on the wrong side or the chain is reversed.",
+    "sources": [
+      "S03",
+      "S04",
+      "S12",
+      "S-DEMO"
+    ],
+    "figure": {
+      "file": "source/figures/six-landmark-views.svg",
+      "caption": "Six-landmark practice path drawn by SOSO. Views share an up direction. Labels paired with a slash overlap in that view. Use the coordinates for scale.",
+      "alt": "Front projection overlaps B with C and E with F. Side projection overlaps A with B and D with E. The oblique view separates the six labels.",
+      "print_width_pt": 485,
+      "width_pt": 485,
+      "height_pt": 165,
+      "after_panel": 3
+    },
+    "table": {
+      "compact": true,
+      "headers": [
+        "Mark",
+        "x (cm)",
+        "y (cm)",
+        "z (cm)"
+      ],
+      "rows": [
+        [
+          "A",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "B",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "C",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "D",
+          "2",
+          "2",
+          "2"
+        ],
+        [
+          "E",
+          "0",
+          "2",
+          "2"
+        ],
+        [
+          "F",
+          "0",
+          "4",
+          "2"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gfp-barrel-seam",
+    "chapter": "Build a practice model",
+    "title": "Close a barrel without losing strand direction",
+    "deck": "A fold can put distant parts of the chain beside one another.",
+    "panels": [
+      [
+        "Start on paper",
+        "Use the linked black-and-white PDB-101 template, scissors and tape. Arrange template strands A through K in their printed order, with A pointing up and adjacent arrows alternating. Before taping, predict the directions at the closing seam. Use the template’s strand numbers for chain order and letters for its positions around the barrel."
+      ],
+      [
+        "Look from both ends",
+        "Tape the seam. Hold the paper barrel with its axis pointing toward you, then turn it side-on. In the end view the strands surround an interior; in the side view they extend lengthwise. The arrows show backbone direction, not gravity, light or charge. Tape marks a contact in the paper model, not a chemical bond."
+      ],
+      [
+        "Optional print comparison",
+        "The linked PDB-101 print article uses mTurquoise (4AR7), a related cyan fluorescent protein, not the 1EMA GFP the paper activity references. Keep the two identities on their labels. Its example used PLA with soluble supports. A rigid print makes the shape tangible; the paper arrows can still be better for seeing direction."
+      ]
+    ],
+    "question": "Find the K–A seam and explain why both arrows point the same way. Could strict alternation close a ten-strand schematic barrel? Would it tell you the arrangement of an actual protein?",
+    "answer": "A to K includes ten changes of direction, so K points the same way as A. With ten strands there would be nine changes and opposite arrows at the closing seam, making strict alternation possible. This parity argument tests a diagram and does not establish the structure of a different protein.",
+    "sources": [
+      "S09",
+      "S10",
+      "S11"
+    ],
+    "figure": {
+      "file": "figures/gfp-barrel-seam.svg",
+      "caption": "End view of the paper arrangement: strands K and A share a direction across the closing seam. Diagram by SOSO using the strand order in the RCSB PDB-101 paper activity.",
+      "alt": "End view of the paper arrangement: strands K and A share a direction across the closing seam.",
+      "width_pt": 440,
+      "height_pt": 175,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "protein-gauge-comparison",
+    "chapter": "Check what the model shows",
+    "title": "Compare a drawn jig and a removable printed gauge",
+    "deck": "Check whether a second builder gets the same span and orientation.",
+    "panels": [
+      [
+        "Hand-built gauge",
+        "Draw the x–z and y–z views on 1 mm graph paper with the origins and positive axes labeled. Fold or tape the two guides to adjacent faces of a square corner. Place the model against the base plane without pressing it into position. Read the named landmarks against each guide, then use a ruler for a diagonal span."
+      ],
+      [
+        "Removable printed option",
+        "Print a small flat L with two 20 mm inner edges using PLA. Lay it flat while printing so both arms share one build plane. Use 4 mm thickness and 8 mm arms as practice dimensions. First measure the actual opening against a ruler. Aim for 20 mm within 0.5 mm and check that the two arms meet at a right angle. Set the gauge against the marked span, then remove it before lifting the model."
+      ],
+      [
+        "Worked decision",
+        "If the wire accepts the jig only when pushed, the apparent match hides an error or a flexible springback. Use the paper view to check if a landmark moved in depth. To compare the jigs, have the same person measure B–E three times with each, replacing the model and recording the results. Compare the spread and time needed before choosing a gauge."
+      ]
+    ],
+    "question": "Three readings with a paper jig are 34, 35 and 35 mm. Three repeated readings with a printed jig are 34, 37 and 35 mm. Which tool is more repeatable in this practice and what else would inform the choice?",
+    "answer": "The paper results span 1 mm and the printed results span 3 mm. Check gauge calibration, how hard it contacts the wire and whether the endpoint markers are consistent. One sample of three readings does not decide which tool will be better for every span.",
+    "sources": [
+      "S12",
+      "S-DEMO"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Approach",
+        "Advantage",
+        "Check before relying on it"
+      ],
+      "rows": [
+        [
+          "Two paper projections",
+          "Clear axes and inexpensive changes",
+          "Square the guides and read from perpendicular views"
+        ],
+        [
+          "Rigid removable gauge",
+          "Quick check of repeated right-angle offsets",
+          "Calibrate opening and avoid bending the wire with it"
+        ],
+        [
+          "Ruler or caliper",
+          "Direct straight-line check of a named span",
+          "Use the same endpoints without squeezing"
+        ]
+      ]
+    },
+    "worksheet": {
+      "kind": "worksheet",
+      "id": "protein-fit-trials",
+      "title": "Practice backbone fit and repeatability",
+      "purpose": "Measure the same span without forcing the backbone into the gauge. Record the outcome after lifting and rotating the free model.",
+      "sections": [
+        {
+          "kind": "fields",
+          "id": "setup",
+          "title": "Before measuring",
+          "fields": [
+            {
+              "label": "Mark pair and target span (mm)",
+              "lines": 1
+            },
+            {
+              "label": "Gauge and verified opening (mm)",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "id": "readings",
+          "title": "Repeated readings",
+          "widths": [
+            0.13,
+            0.3,
+            0.57
+          ],
+          "rows": 6,
+          "columns": [
+            "Trial",
+            "Measured span (mm)",
+            "Position error or observation"
+          ],
+          "row_height_pt": 28
+        },
+        {
+          "kind": "fields",
+          "id": "decision",
+          "title": "After measuring",
+          "fields": [
+            {
+              "label": "Largest deviation and repeatability",
+              "lines": 2
+            },
+            {
+              "label": "Fit or orientation correction to make",
+              "lines": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-audit",
+    "chapter": "Check what the model shows",
+    "title": "Can your partner reconstruct the evidence?",
+    "deck": "A readable model exposes both its answer and its simplifications.",
+    "panels": [
+      [
+        "Check orientation before adding labels",
+        "Give a partner the same structure identifier, selected chain and marked landmarks, but not your answer. Have them find the N and C ends, then match your front and side scaffold to the reference views. Check a second span if the first is correct. A shape can have one right length but a reversed helix or swapped landmarks."
+      ],
+      [
+        "Separate clues from decoration",
+        "Choose one representation that shows how the chain folds and one that supports a particular measurement. Identify color labels, omitted segments and the model scale. A larger object or a brighter label can make a feature easier to see; its size does not establish physical strength or interaction. Keep a written log of what was modeled and how it was checked."
+      ]
+    ],
+    "question": "A partner measures two matching spans on a model, but the three visible landmarks appear in opposite order along the backbone. Which measurement or label was not checked, and what should they do next?",
+    "answer": "The distances are compatible with a reversed or mislabeled chain. Trace continuously from N to C and compare the same named landmarks in the correct order. Use a second view to distinguish a mirrored layout from an incorrect rotation of the drawing.",
+    "sources": [
+      "R01",
+      "S03",
+      "S12"
+    ]
+  },
+  {
+    "id": "protein-model-retention",
+    "chapter": "Check what the model shows",
+    "title": "Verify the model again after lifting it off the support",
+    "deck": "Run the same test before and after transport.",
+    "panels": [
+      [
+        "Test sequence",
+        "Mark and measure the same reference spans on the supported model. Have a partner lift underneath the backbone, turn it a quarter turn and turn it upside down over a padded surface. Set it back down, check the spans again and find any shifted markers. Repeat after a practice trip in its box."
+      ],
+      [
+        "Reduce common failure modes",
+        "Thin sleeves can slip on a flexible backbone. Paper flags can twist and hide their labels. Overly heavy features can sag or change a turn. Check that a display stand supports the piece without masking the underside. A backing sketch with the axis directions and target spans makes future checks faster."
+      ],
+      [
+        "Worked decision",
+        "A 34.6 mm target reads 35 mm before lifting and 40 mm after rotation. Retest after checking whether the marker slipped. If the marker is fixed but the bend moved, reshape the bend and repeat the same load with the same grip before committing to the final placement."
+      ]
+    ],
+    "question": "The model passes front-view measurements until it is lifted. In a side view afterward, F is lower but no labels moved. Where would you inspect first?",
+    "answer": "Inspect the backbone bends or attachments that support the F end. Check the height of the preceding mark and whether the final segment bent independently. Repositioning the paper guide would hide rather than correct that physical change.",
+    "sources": [
+      "R01",
+      "S-DEMO"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "Codebusters C18–C19; format, scope and scoring"
+    },
+    {
+      "id": "S02",
+      "title": "Codebusters C national event resources",
+      "url": "https://www.soinc.org/codebusters-c",
+      "author": "Science Olympiad",
+      "locator": "Division C resources, test archive and supervisor guidance"
+    },
+    {
+      "id": "R-2026-CODEBUSTERS",
+      "title": "2026 Division C Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "Codebusters C18–C19; calculators, Hill and marked Checkerboard"
+    },
+    {
+      "id": "P-C-NORTH",
+      "title": "2026 Northridge Division C Invitational",
+      "url": "https://toebes.com/codebusters/TestManage.html?importURL=Samples/2026_C_Invitational_Northridge.json",
+      "author": "Northridge Invitational event staff",
+      "locator": "Released test and answer export; keyword requests and point values"
+    }
+  ]
+}

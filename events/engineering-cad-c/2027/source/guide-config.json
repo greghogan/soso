@@ -1,0 +1,50 @@
+{
+  "name": "Engineering CAD C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "engineering-cad-study.json",
+      "Study guide",
+      "Read engineering drawings, build named parts in Onshape and diagnose volume and center-of-mass scores."
+    ],
+    [
+      "build",
+      "engineering-cad-practice.json",
+      "Build guide and drawing packets",
+      "Model the Locator and Gauge fixtures from dimensioned drawings, then check your submitted geometry and assembly."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/study-cover.svg",
+    "build": "assets/diagrams/packet-cover.svg"
+  },
+  "cover_questions": {
+    "study": "What moves the center of mass?",
+    "build": "Can you reconstruct both fixtures from their drawings?"
+  },
+  "cover_purposes": {
+    "study": "Reconstruct solid geometry and follow mass through its assembled coordinate frame.",
+    "build": "Build in parallel from a printed packet and check the geometry after submission."
+  },
+  "compact_print_sources": true,
+  "image_led_covers": [
+    "study",
+    "build"
+  ],
+  "models": [
+    {
+      "title": "Fixture practice scorer",
+      "path": "interactives/fixture-scorer.html",
+      "description": "Download the base models, then compare your named volumes and assembly center with the answer key."
+    }
+  ],
+  "introduction": "Read the drawings, build parts in parallel, and verify the assembly with two original practice fixtures.",
+  "interactive_rules_reference": "2027 Division C manual, C32, §§2–4",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "The companion scorer gives access to the two fixture starters and checks rehearsal measurements.",
+    "build": "Print the individual drawing pages for a rehearsal. Open the fixture practice scorer to download the starting models."
+  }
+}

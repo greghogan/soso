@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measure a fold | Protein Modeling C</title><link rel="stylesheet" href="ubiquitin-distance.css"><script src="ubiquitin-distance.js" defer></script>
+</head>
+<body><a class="skip" href="#main">Skip to the activity</a>
+<header class="model-header"></header>
+<main id="main">
+<a class="lesson-link" href="../study-guide.html#ubiquitin-distance">Return to the study lesson</a>
+<p class="tag">HUMAN UBIQUITIN · 1UBQ · CHAIN A</p>
+<h1>Measure a fold</h1>
+<p>Phe 4 and Val 5 are neighbors along the chain. Which other alpha carbon might be nearly as close in the fold? Predict before comparing the coordinates.</p>
+<div class="table-wrap">
+<table><caption>Five alpha carbon positions, in ångströms</caption><thead><tr><th scope="col">Residue</th><th scope="col">x</th><th scope="col">y</th><th scope="col">z</th></tr></thead>
+<tbody>
+<tr><th scope="row">Phe 4</th><td>26.772</td><td>33.436</td><td>9.197</td></tr>
+<tr><th scope="row">Val 5</th><td>28.605</td><td>33.965</td><td>12.503</td></tr>
+<tr><th scope="row">Thr 14</th><td>30.505</td><td>33.884</td><td>6.512</td></tr>
+<tr><th scope="row">Glu 34</th><td>39.676</td><td>35.547</td><td>12.072</td></tr>
+<tr><th scope="row">Thr 66</th><td>23.212</td><td>32.762</td><td>11.891</td></tr>
+</tbody></table></div>
+<p class="data-credit">Data: Vijay-Kumar, Bugg and Cook · <a href="https://www.rcsb.org/structure/1UBQ">RCSB PDB 1UBQ</a> · <a href="https://files.rcsb.org/view/1UBQ.pdb">Deposited coordinates</a></p>
+<form id="measure">
+<label for="residue">Compare Phe 4 with</label>
+<select id="residue"><option value="5">Val 5</option><option value="14">Thr 14</option><option value="34">Glu 34</option><option value="66">Thr 66</option></select>
+<button type="submit">Compare</button><button type="reset">Reset</button>
+<output id="result" for="residue" aria-live="polite"></output>
+</form>
+<p>For a straight-line distance, square each signed coordinate change, add the three squares, then take their square root. For sequence separation, subtract the residue numbers; it is a count of steps, not a distance.</p>
+<details><summary>Show the comparison</summary><p>From Phe 4 the sequence order is Val 5, Thr 14, Glu 34, Thr 66. Ordering by distance instead gives Val 5 (3.82 Å), Thr 66 (4.52 Å), Thr 14 (4.62 Å), and Glu 34 (13.39 Å). Thr 66 is 62 steps away but is closer than Thr 14 among these positions. A short alpha carbon distance does not establish a hydrogen bond.</p></details>
+</main></body></html>

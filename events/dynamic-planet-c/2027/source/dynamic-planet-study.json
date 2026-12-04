@@ -1,0 +1,451 @@
+{
+  "lesson_imports": {
+    "freshwater": "events/dynamic-planet-b/2027/source/dynamic-planet-study.json"
+  },
+  "lessons": [
+    {
+      "id": "dpc-return",
+      "chapter": "Water in motion",
+      "title": "Which oceanography skills transfer to fresh waters?",
+      "panels": [
+        [
+          "From circulation to watershed evidence",
+          "The 2026 event emphasized the physical and geological ocean. Retain density, movement of sediment, profile interpretation and use of a shared datum. This season routes that reasoning through catchments, sediment and channels, groundwater and karst, lakes, wetlands, water quality and monitoring. The 2022 and 2023 freshwater exams offer comparable skills. Equipment and scoring come from the current rules."
+        ],
+        [
+          "Station and exam format",
+          "Teams of up to two have about 50 minutes. Bring writing utensils, up to two Class II calculators, and one binder of any size per team. Tabs, labels, lamination and sheet protectors are permitted. If rotating through lab stations involving specimens, samples or displays, keep the material in the binder throughout. Tasks can be an exam, timed stations or both. Points reward accuracy, supporting reasoning and scientific methods. The supervisor identifies tiebreak questions ahead of time."
+        ],
+        [
+          "New cases in this edition",
+          "Compare the September 2024 Atlanta gages on the same normalized scale and trace groundwater connections in a real West Virginia dye study. The final circuit combines those techniques with a head-contour calculation and a separate lake-profile decision. The freshwater topics themselves apply at all tournament levels in both divisions."
+        ]
+      ],
+      "question": "An old packet asks for a comparison of colder and warmer seawater using the same salinity. What transfers to a freshwater lake station, and what condition changes the simple warm-over-cold prediction?",
+      "answer": "Compare the temperatures at the sampled depths, then connect the profile to density and mixing. Fresh water reaches its greatest density near 4 °C. Under ice, colder and less dense water may lie over water near 4 °C. Also check for a meaningful dissolved-solids gradient if the lake is chemically stratified.",
+      "sources": [
+        "R27",
+        "R26",
+        "R23"
+      ]
+    },
+    {
+      "id": "dp-budget",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-climate",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-divide",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-network",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-planform",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-load",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-bedforms",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-valley",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-floodplain",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-discharge",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-hydraulics",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-hydrograph",
+      "include": "freshwater"
+    },
+    {
+      "id": "dpc-area-response",
+      "chapter": "Rivers and sediment",
+      "title": "Can the smaller creek have the stronger flood response?",
+      "panels": [
+        [
+          "Pick the comparison before reading the larger number",
+          "Total peak discharge is the rate past each gage. Specific discharge is that rate divided by the drainage area upstream of the gage. Dividing puts the crests on a common area basis. An integrated flow volume per drainage area has units of depth. A dimensionless event runoff ratio divides an estimated stormflow depth, above a justified baseflow, by the basin's average event precipitation depth. Each comparison answers a different question."
+        ],
+        [
+          "Worked example · two Atlanta gages",
+          "On September 27, 2024, Peachtree Creek reached 20,000 ft³/s at 05:45 EDT, and Proctor Creek reached 5,580 ft³/s at 02:15. Gage drainage areas are 86.8 and 13.4 mi², respectively. The peak scales are about 230 and 416 ft³/s per mi², so Proctor's normalized crest is about 1.8 times as high while Peachtree sends more water per second past its gage. The 3 h 30 min difference compares discharge crest times between these sites."
+        ],
+        [
+          "What comparison could test a cause?",
+          "The two time series show different responses during the same period. Spatially varying rainfall, wetness, storage, drainage geometry and land cover can all affect the normalized crest and timing. To test pavement or basin size as a cause, compare basin-averaged rainfall timing and magnitude, antecedent wetness, and watershed properties across several storms. Report the spread across events. The curves alone give neither a rainfall-to-flow lag nor a recurrence interval."
+        ]
+      ],
+      "question": "A 6 mi² headwater creek has a 900 ft³/s crest. A nearby 30 mi² basin crests at 2,400 ft³/s. Which gage records the greater total peak and which has greater specific discharge? State what other observation is needed before comparing event runoff ratios.",
+      "answer": "The 30 mi² basin has the greater total peak. Specific discharge in the headwaters is 900 ÷ 6 = 150 ft³/s per mi² versus 2,400 ÷ 30 = 80 ft³/s per mi². Event runoff ratios also need each basin's mean storm precipitation and the time-integrated stormflow above an estimated baseflow. The crest alone provides neither volume nor precipitation.",
+      "sources": [
+        "R27",
+        "D03",
+        "C01",
+        "S08"
+      ],
+      "figure": {
+        "file": "source/figures/atlanta-unit-discharge.svg",
+        "caption": "Both traces use discharge divided by the mapped drainage area of the gage. Original plot of 15-minute approved readings and drainage areas from USGS gages 02336300 and 02336526. The shapes mark each highest observation in this window.",
+        "alt": "Area-normalized September 2024 flood curves on the same axes. The dashed Proctor Creek curve peaks first at 02:15, over 400 cubic feet per second per square mile. The solid Peachtree Creek curve peaks at 05:45, near 230.",
+        "print_width_pt": 447,
+        "width_pt": 447,
+        "height_pt": 222,
+        "after_panel": 1
+      },
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "q_A=\\frac{Q}{A},\\qquad d=\\frac{V}{A}",
+          "mathml": "<mrow><msub><mi>q</mi><mi>A</mi></msub><mo>=</mo><mfrac><mi>Q</mi><mi>A</mi></mfrac><mo>,</mo><mspace width=\"1em\"/><mi>d</mi><mo>=</mo><mfrac><mi>V</mi><mi>A</mi></mfrac></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "dp-frequency",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-aquifers",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-head",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-exchange",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-karst",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-lakes",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-profile",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-wetlands",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-record",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-human",
+      "include": "freshwater"
+    },
+    {
+      "id": "dp-monitor",
+      "include": "freshwater"
+    },
+    {
+      "id": "dpc-tracer",
+      "chapter": "Water history and impacts",
+      "title": "What does the first recovered dye actually prove?",
+      "panels": [
+        [
+          "Distinguish three clocks",
+          "First detection identifies the earliest sampled positive concentration above background. The water carrying the largest concentration can arrive later. The end of monitoring can precede the end of recovery. A reported elapsed time also depends on the sampling interval and detection sensitivity. Dividing straight-line distance by first-detection time gives an apparent speed, with limitations from both the travel path and the detection time."
+        ],
+        [
+          "Worked example · two routes near Union, West Virginia",
+          "A USGS study under low-flow conditions traced fluorescein from Taggart Branch to Dickson Spring, about 9.4 mi away in plan view. First measurable recovery was reported after 29 days. The peak followed at about 35 days. At the end of monitoring, the study estimated that 8.72% of the injected mass had been recovered there, based on an assumed discharge and time-varying concentrations. A separate Rhodamine WT trace from Burnside Branch reached the head of Indian Creek, about 0.36 mi away, after one day."
+        ],
+        [
+          "Why travel time and recovery tell different stories",
+          "Using the reported values, the two apparent speeds are 9.4 ÷ 29 ≈ 0.32 mi/day and 0.36 ÷ 1 ≈ 0.36 mi/day. The first route's longer time comes with a far greater straight-line distance. Neither calculation gives the true curved conduit length or a mean speed of all the water. A tracer found farther downstream in Indian Creek could have traveled through the stream after the first spring outlet. At Dickson Spring, dye was still detectable when monitoring stopped. Unmeasured flow paths, dilution and slow storage or release complicate a mass balance."
+        ]
+      ],
+      "question": "A new trace over a shorter mapped distance is detected on day 2 but stops being sampled four days later while its concentration is still above background. Give one inference about connection and one extra observation needed to compare the fraction of tracer recovered against the Dickson Spring test.",
+      "answer": "The detection supports a hydraulic connection for that test, with sampled arrival by day 2. Measure outlet discharge and concentration repeatedly until the dye returns to background, subtracting background and integrating their product. An isolated concentration does not give the recovered mass. Compare recovery as a fraction of injected mass and account for multiple exits and differing sample windows.",
+      "sources": [
+        "R27",
+        "C02",
+        "S10",
+        "S12"
+      ]
+    },
+    {
+      "id": "dpc-station-flow",
+      "chapter": "Four-station practice circuit",
+      "title": "Station 1 · Rank flood volumes on a common area basis",
+      "panels": [
+        [
+          "Six minutes · six points",
+          "The table gives three approved values from the Atlanta gages on September 27, 2024. Use straight-line interpolation over the two 15-minute intervals (900 s each). Include all flow in this half hour. A depth of 1 ft over 1 mi² equals 27,878,400 ft³. One foot equals 304.8 mm. Catchment areas are 86.8 mi² for Peachtree and 13.4 mi² for Proctor."
+        ]
+      ],
+      "question": "Estimate the volume past each gage from 02:00 to 02:30 EDT. Convert each to a basin-equivalent depth in mm. Which creek ranks higher by each measure? Explain why these depths cannot be identified with the entire storm's runoff depths.",
+      "answer": [
+        "<strong>Volume, two points.</strong> For Peachtree the interval averages are 14,450 and 15,150 ft³/s. The sum times 900 s is 26.64 million ft³. For Proctor the averages are 5,505 and 5,555 ft³/s, giving 9.954 million ft³. Award one point per station volume.",
+        "<strong>Depth, two points.</strong> Divide volume by area × 27,878,400 to get feet of basin-equivalent depth, then multiply by 304.8. The results are about 3.36 mm and 8.12 mm, respectively. Award one point per station depth.",
+        "<strong>Comparison and limit, two points.</strong> Peachtree has greater total volume while Proctor has greater equivalent depth (one point). This is a half-hour gross-flow comparison. A full-event stormflow estimate requires the wider record and subtracting baseflow (one point)."
+      ],
+      "sources": [
+        "R27",
+        "D03",
+        "C01",
+        "S08"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Time (EDT)",
+          "Peachtree (ft³/s)",
+          "Proctor (ft³/s)"
+        ],
+        "rows": [
+          [
+            "02:00",
+            "14,000",
+            "5,430"
+          ],
+          [
+            "02:15",
+            "14,900",
+            "5,580"
+          ],
+          [
+            "02:30",
+            "15,400",
+            "5,530"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "dpc-station-head",
+      "chapter": "Four-station practice circuit",
+      "title": "Station 2 · Draw a flow direction from three well levels",
+      "panels": [
+        [
+          "Six minutes · six points",
+          "East and north are positive in the local coordinate grid. Measuring-point elevations and depths to water are in meters. The wells in Unit U have a common datum, simultaneous static measurements and locally isotropic hydraulic conductivity K = 1.5 × 10⁻⁴ m/s. Unit L is a deeper confined unit. Use a local plane through the wells in Unit U."
+        ]
+      ],
+      "question": "Which wells define the head plane? Convert readings to head. Find the east and north components of head drop per unit distance, then give the flow direction, overall gradient magnitude and magnitude of Darcy flux.",
+      "answer": [
+        "<strong>Selection and heads, two points.</strong> Use A, B and C (one point). Subtract depth from measuring-point elevation to obtain 117, 112 and 114 m (one point). Well D is open to Unit L, so its water level belongs on a different surface.",
+        "<strong>Slope and direction, two points.</strong> Head drops 5 m over 500 m east (0.010) and 3 m over 250 m north (0.012), one point. Water therefore moves northeast, with a stronger north component (one point). The angle is arctan(0.012 ÷ 0.010), approximately 50° north of east.",
+        "<strong>Gradient and flux, two points.</strong> Square the two components, add their squares, and take the square root to get a gradient magnitude of about 0.0156 (one point). Multiplying by K gives a Darcy flux magnitude of about 2.34 × 10⁻⁶ m/s (one point). This is a bulk flux per area. Dividing by effective porosity would estimate pore-water speed under the model's assumptions."
+      ],
+      "sources": [
+        "R27",
+        "D05",
+        "S10",
+        "P03"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Well and unit",
+          "East, north (m)",
+          "Measuring point (m)",
+          "Depth to water (m)"
+        ],
+        "rows": [
+          [
+            "A · Unit U",
+            "(0, 0)",
+            "132.2",
+            "15.2"
+          ],
+          [
+            "B · Unit U",
+            "(500, 0)",
+            "129.5",
+            "17.5"
+          ],
+          [
+            "C · Unit U",
+            "(0, 250)",
+            "119.3",
+            "5.3"
+          ],
+          [
+            "D · Unit L",
+            "(40, 10)",
+            "130.4",
+            "42.4"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dpc-station-karst",
+      "chapter": "Four-station practice circuit",
+      "title": "Station 3 · Separate a tracer route from its missing mass",
+      "panels": [
+        [
+          "Six minutes · six points",
+          "In the Monroe County USGS example, Dickson Spring yielded a first detection after 29 reported days and strongest sampled concentration after about 35 days. Fluorescein was still detectable when monitoring ended after 55 days. Measured recovery was estimated as 8.72% of the injected mass. In the second trace, the Rhodamine WT dye appeared at the Indian Creek head pond after one day and downstream at Salt Sulphur Springs after two days. No monitored tributary spring between those sites yielded a positive detection."
+        ]
+      ],
+      "question": "Compute the first-detection-to-peak time and approximate unaccounted fraction at the end of the Dickson Spring monitoring. Give two mechanisms that could contribute to the unaccounted amount. Does the second detection downstream establish another underground route? Specify one measurement plan to distinguish continuous surface transport from an additional groundwater contribution.",
+      "answer": [
+        "<strong>Readbacks, two points.</strong> The reported first-to-peak interval is about 6 days (one point). About 91.28% of the injected amount was unaccounted for at this spring by the measurement cutoff (one point). The figure is specific to the measured recovery.",
+        "<strong>Mass balance, two points.</strong> Award one point each for two plausible mechanisms such as ongoing release after sampling stopped, storage in slow zones, transport to an unmonitored exit, dilution below detection or uncertainty in the estimated discharge used for mass recovery.",
+        "<strong>Route and test, two points.</strong> Downstream dye can be carried in the stream from the head pond, so the detection alone leaves another underground connection unresolved (one point). Track concentration and discharge at the head pond outlet, along the stream and at separate inflows, with enough time resolution to compare expected surface travel and mass recovery (one point)."
+      ],
+      "sources": [
+        "R27",
+        "C02",
+        "S10",
+        "S12"
+      ]
+    },
+    {
+      "id": "dpc-station-lake",
+      "chapter": "Four-station practice circuit",
+      "title": "Station 4 · Find where oxygen falls below a threshold",
+      "panels": [
+        [
+          "Six minutes · six points",
+          "These paired oxygen values were measured on October 25, 2018. The dam's temperature was 13.2 °C at 14 and 15 m, 13.1 °C at 16 m and 11.2 °C at 17 m. The deepest sample at the bridge that day was at 13.8 m. The threshold of 2.0 mg/L is a chosen value for this exercise."
+        ]
+      ],
+      "question": "At the dam, bracket the depth where observed dissolved oxygen passes below 2.0 mg/L. Estimate the crossing by linear interpolation. Compare the temperature and oxygen changes from 16 to 17 m. Explain why the evidence favors more complete mixing at the bridge than at the dam and give one condition that limits the conclusion.",
+      "answer": [
+        "<strong>Depth, two points.</strong> The crossing is bracketed by the 16 m and 17 m observations (one point). It is about 16.70 m by interpolation, from 16 + (5.2 − 2.0) ÷ (5.2 − 0.6) (one point). The fraction assumes a straight change between measurements.",
+        "<strong>Dam at 16–17 m, two points.</strong> Water temperature falls 1.9 °C (one point) and oxygen falls 4.6 mg/L (one point). The nearly uniform temperatures higher in the profile leave this deeper transition unresolved without the deep samples.",
+        "<strong>Mixing extent and limit, two points.</strong> The bridge's October temperature and oxygen were nearly uniform through the sampled column, while the dam still had a deep cold, low-oxygen layer (one point). Either site covers a limited location and date, or the bridge sampling ended shallower (one point). Use repeat full profiles to test timing and spatial extent."
+      ],
+      "sources": [
+        "R27",
+        "D04",
+        "S13"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Depth (m)",
+          "Dam DO (mg/L)",
+          "Bridge DO (mg/L)"
+        ],
+        "rows": [
+          [
+            "1.0",
+            "7.1",
+            "8.6"
+          ],
+          [
+            "13.8",
+            "No sample",
+            "8.2"
+          ],
+          [
+            "14.0",
+            "6.6",
+            "No sample"
+          ],
+          [
+            "15.0",
+            "6.5",
+            "No sample"
+          ],
+          [
+            "16.0",
+            "5.2",
+            "No sample"
+          ],
+          [
+            "17.0",
+            "0.6",
+            "No sample"
+          ]
+        ]
+      },
+      "worksheet": {
+        "id": "dpc-transfer-circuit",
+        "title": "Freshwater transfer circuit answer sheet",
+        "purpose": "24 minutes total. Each station is worth six points. Keep the four setups in the practice chapter open while you record units, reasoning and evidence.",
+        "paragraph_gap_pt": 2,
+        "sections": [
+          {
+            "title": "1 · Gages",
+            "kind": "fields",
+            "fields": [
+              {
+                "label": "Both interval volumes (ft³) and equivalent depths (mm)",
+                "lines": 2
+              },
+              {
+                "label": "Which ranking changes and why?",
+                "lines": 1
+              }
+            ]
+          },
+          {
+            "title": "2 · Head plane",
+            "kind": "fields",
+            "fields": [
+              {
+                "label": "Wells, heads (m), direction and component gradients",
+                "lines": 2
+              },
+              {
+                "label": "Total gradient and Darcy flux (m/s)",
+                "lines": 1
+              }
+            ]
+          },
+          {
+            "title": "3 · Tracer",
+            "kind": "fields",
+            "fields": [
+              {
+                "label": "First-to-peak time and missing mass fraction with two explanations",
+                "lines": 2
+              },
+              {
+                "label": "Additional connection and a discriminating test",
+                "lines": 1
+              }
+            ]
+          },
+          {
+            "title": "4 · Lake",
+            "kind": "fields",
+            "fields": [
+              {
+                "label": "Depth bracket, estimated crossing and both property changes",
+                "lines": 2
+              },
+              {
+                "label": "Evidence for relative mixing and one limit",
+                "lines": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

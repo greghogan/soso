@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Volume segments of a spirogram</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#162d39"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="0" fill="#fbfdfb" stroke="none" stroke-width="2"/>
+<text x="62" y="41" font-size="23" text-anchor="start" fill="#162d39" font-weight="700">Lung volume (L)</text>
+<text x="316" y="337" font-size="21" text-anchor="middle" fill="#162d39" font-weight="400">Time →</text>
+<path d="M60 65L60 295" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 295L527 295" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 293L527 293" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="299" font-size="20" text-anchor="end" fill="#162d39" font-weight="400">0</text>
+<path d="M60 256L527 256" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="262" font-size="20" text-anchor="end" fill="#162d39" font-weight="400">1</text>
+<path d="M60 219L527 219" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="225" font-size="20" text-anchor="end" fill="#162d39" font-weight="400">2</text>
+<path d="M60 182L527 182" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="188" font-size="20" text-anchor="end" fill="#162d39" font-weight="400">3</text>
+<path d="M60 145L527 145" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="151" font-size="20" text-anchor="end" fill="#162d39" font-weight="400">4</text>
+<path d="M60 108L527 108" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="114" font-size="20" text-anchor="end" fill="#162d39" font-weight="400">5</text>
+<path d="M60 71L527 71" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="77" font-size="20" text-anchor="end" fill="#162d39" font-weight="400">6</text>
+<path d="M72.0 204.2 L112.0 204.2 L152.0 183.8 L192.0 204.2 L232.0 183.8 L272.0 204.2 L312.0 183.5 L368.0 89.5 L402.0 89.5 L456.0 250.4 L492.0 250.4 L512.0 204.2" stroke="#1a6470" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 293L706 293" stroke="#c9d6d8" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M525 250.45L706 250.45" stroke="#c9d6d8" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M525 204.2L706 204.2" stroke="#c9d6d8" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M525 183.85L706 183.85" stroke="#c9d6d8" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M525 89.5L706 89.5" stroke="#c9d6d8" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M550 250.45H563V293H550" stroke="#1a6470" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="574" y="278.725" font-size="20" text-anchor="start" fill="#162d39" font-weight="400">Residual volume</text>
+<path d="M550 204.2H563V250.45H550" stroke="#1a6470" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="574" y="234.325" font-size="20" text-anchor="start" fill="#162d39" font-weight="400">Expiratory reserve</text>
+<path d="M550 183.85H563V204.2H550" stroke="#1a6470" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="574" y="201.02499999999998" font-size="20" text-anchor="start" fill="#162d39" font-weight="400">Tidal</text>
+<path d="M550 89.5H563V183.85H550" stroke="#1a6470" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="574" y="143.675" font-size="20" text-anchor="start" fill="#162d39" font-weight="400">Inspiratory reserve</text>
+</svg>

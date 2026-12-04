@@ -1,0 +1,1425 @@
+[
+  {
+    "id": "rs-overview",
+    "chapter": "From a signal to a claim",
+    "title": "What did the instrument really measure?",
+    "deck": "A colored pixel is the end of a measurement and display chain, not a direct label for a place.",
+    "kind": "text",
+    "panels": [
+      [
+        "What the detector records",
+        "Remote sensing records information without touching the target. A detector measures selected wavelengths or received radar echoes; calibration and processing turn signals into data; a display assigns shades, colors, or classes. The image is evidence for an interpretation, not a copy of reality."
+      ],
+      [
+        "What the event asks",
+        "About 25–35% of the score assesses sensor, orbit and light concepts; about 65–75% assesses interpretation and analysis. Expect an exam, timed stations, or both. The official rules are the authority. Spend most practice time working with unfamiliar images, maps or observations rather than memorizing acronyms."
+      ],
+      [
+        "Returning from the 2026 land-use event",
+        "The 2027 Observable Earth rules add ECOSTRESS and GOES, treat SAR and InSAR at a basic interpretive level, and name slope, glacial movement and stream processes. The current quantitative physics equations are the wave equation, Wien’s law and radar-altimetry range. The mapping tasks include slope, distance, area, perimeter, elevation and altitude. The 2026 list of azimuth and coordinate conversions no longer appears as a separate measurement requirement."
+      ],
+      [
+        "Worked example · a darker riverside strip",
+        "A riverside strip is darker on a second near-infrared image. The measurement is lower near-infrared response in that strip. Floodwater is one explanation; deep shadow could look similar. A second band, radar image, or a local water gauge can help distinguish them."
+      ]
+    ],
+    "question": "One rectangle turns red on a display. Before identifying it as vegetation, what two pieces of context do you need?",
+    "answer": "Check what wavelength is assigned to red and what the legend or product says red means. Color-infrared red can indicate strong near-infrared response from vegetation; thermal or class-map red represents something else.",
+    "sources": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "S01"
+    ]
+  },
+  {
+    "id": "rs-light",
+    "chapter": "From a signal to a claim",
+    "title": "Light carries energy and information",
+    "deck": "A surface and the atmosphere both change the signal reaching the detector.",
+    "kind": "text",
+    "panels": [
+      [
+        "From ultraviolet to microwaves",
+        "Wavelength is crest-to-crest spacing; frequency is cycles per second. Order from short to long: ultraviolet, visible, near infrared, shortwave infrared, thermal infrared, then microwaves in the portion of the spectrum relevant here. Band boundaries are conventions and detector response spans a range."
+      ],
+      [
+        "Reflect, refract, absorb or scatter",
+        "Reflection redirects energy at a surface. Refraction bends a ray when it enters a medium where its speed differs, unless it enters along the normal. Absorption transfers energy into matter. Scattering redistributes light into other directions; aerosols may scatter and absorb. Several processes can happen at once."
+      ],
+      [
+        "Worked example: wavelength and frequency",
+        "Convert 0.60 micrometers to 0.00000060 m. Using the vacuum speed of light, the frequency is about 500 trillion Hz (5.0 × 10^14 Hz). If the wavelength doubles in the same medium, frequency halves."
+      ]
+    ],
+    "question": "Two bands have representative wavelengths of 0.50 and 1.00 micrometers. Which has the higher frequency, and by what factor?",
+    "answer": "The 0.50-micrometer band has twice the frequency because wave speed in the same medium is fixed. Shorter wavelength is not the same thing as brighter light.",
+    "sources": [
+      "R01",
+      "S02",
+      "S18"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "c=\\lambda\\nu,\\qquad c\\approx3.00\\times10^8\\,\\mathrm{m/s}",
+        "mathml": "<mrow><mi>c</mi><mo>=</mo><mi>λ</mi><mi>ν</mi><mo>,</mo><mi>c</mi><mo>≈</mo><mn>3.00</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> m/s</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rs-direction",
+    "chapter": "From a signal to a claim",
+    "title": "Direction changes the reading",
+    "deck": "A sensor reports what reaches its particular view from a particular direction.",
+    "kind": "text",
+    "panels": [
+      [
+        "Irradiance versus radiance",
+        "Irradiance is incoming radiant power per receiving area. Radiance describes radiant power from a direction per projected area and per solid angle (a measure of angular spread). Spectral irradiance or radiance additionally specifies a wavelength interval. Having strong sunlight on the ground does not tell you how much light heads toward one detector."
+      ],
+      [
+        "Qualitative laws",
+        "With the same point source in clear space, irradiance falls with the inverse square of distance because power spreads across a larger sphere. Snell’s law describes how ray direction changes at a boundary; light entering a higher-index medium bends toward the normal at oblique incidence. Angles are measured from the normal, not the surface."
+      ],
+      [
+        "Polarization and glare",
+        "Polarization describes the orientation of an electromagnetic wave’s electric field. Surface reflection and scattering can favor particular orientations. A polarizing filter can reduce some water glare; it does not remove all reflected light. Radar transmit and receive polarization choices change sensitivity to target structure and geometry."
+      ]
+    ],
+    "question": "The same lake looks bright in one photograph and dark in another. Give a reason that does not require a change in the lake itself.",
+    "answer": "A change in view geometry or Sun position can move a bright reflection into or out of the camera view; a polarization choice could also alter glare. This is why viewing information matters.",
+    "sources": [
+      "R01",
+      "S07",
+      "S18"
+    ]
+  },
+  {
+    "id": "rs-passive",
+    "chapter": "How sensors and orbits work",
+    "title": "Passive sensors: sunlight and emitted heat",
+    "deck": "A passive detector does not supply the illumination.",
+    "kind": "text",
+    "panels": [
+      [
+        "Reflected and emitted signals",
+        "Daytime UV, visible, near-infrared and shortwave-infrared imagery often records reflected solar radiation. Thermal-infrared sensors can receive emitted radiation by night as well as day. Clouds and atmosphere can impede optical and thermal surface views; thermal means a wavelength region and retrieval method, not a temperature result without processing."
+      ],
+      [
+        "What temperature changes",
+        "Ideal blackbodies peak at shorter wavelengths when warmer (Wien), and emit more total power per area as absolute temperature rises (Stefan–Boltzmann; qualitative for this event). Real surfaces emit differently from an ideal blackbody; atmosphere and emissivity affect temperature retrieval. A thermal image estimates a surface or cloud-top property, not automatically the air temperature at a person’s height."
+      ],
+      [
+        "Worked example: Wien’s law",
+        "With b about 2,900 micrometer kelvin, a 290 K blackbody peaks near 10 micrometers. Use kelvin, and keep b and the wavelength units consistent. An instrument can detect radiation away from the peak, so a spectral detection is not a claim that the measured band is exactly the peak."
+      ]
+    ],
+    "question": "An idealized surface warms from 290 K to 310 K. Where does its thermal emission peak move, and can a clear-night thermal image still measure emitted energy?",
+    "answer": "Its peak moves to about 9.35 micrometers (2,900 divided by 310), shorter than 10 micrometers. It still emits at night. Use an appropriate cloud and atmosphere check for a real retrieval.",
+    "sources": [
+      "R01",
+      "S02",
+      "S11",
+      "S18"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "\\lambda_{\\mathrm{max}}=\\frac{b}{T},\\qquad b\\approx 2{,}900\\,\\mu\\mathrm{m\\,K}",
+        "mathml": "<mrow><msub><mi>λ</mi><mtext>max</mtext></msub><mo>=</mo><mfrac><mi>b</mi><mi>T</mi></mfrac><mo>,</mo><mi>b</mi><mo>≈</mo><mn>2900</mn><mtext> μm K</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rs-aster-plume",
+    "chapter": "How sensors and orbits work",
+    "title": "Compare the same plume in reflected light and thermal infrared",
+    "deck": "Terra ASTER captured both panels over Eyjafjallajökull on April 19, 2010.",
+    "panels": [
+      [
+        "Match the footprint",
+        "Locate the ice-covered high ground and shoreline in both panels. The left display combines reflected visible and near-infrared signals. The right uses three thermal-infrared bands, assigned to display colors to make differences among materials stand out. The source documents the same acquisition date for both panels. A relative color difference between them cannot represent a later eruption."
+      ],
+      [
+        "Interpret the supplied product key",
+        "In the left view a gray veil extends away from the vent and can look fairly uniform. In the thermal composite the plume separates into parts. Dense opaque plume and snow can both be green in this mapping. The source identifies a yellow sulfur dioxide plume and red-to-purple drifting ash by their emissions across the bands."
+      ],
+      [
+        "Distinguish a spectral composite from a temperature map",
+        "Several materials at different temperatures can share a hue in a combined display. Conversely, a spectral contrast can separate ash from volcanic gas without showing absolute temperature. Use this product for the footprint and likely materials. For a temperature estimate, seek a calibrated product and read its units, emissivity correction and quality flags."
+      ]
+    ],
+    "question": "The expanded image shows a green patch over ice and another green patch connected to the vent. A classmate says the vent patch is the same temperature as the ice. Why do the two green patches provide weak evidence for that claim? What display would help?",
+    "answer": "The green in this composite flags similar spectral behavior for those channels. The left view and the positions show different scene contexts. The source key associates green with both snow and dense plume. A co-located calibrated temperature product with units and quality information would be more relevant than reusing the composite shades.",
+    "sources": [
+      "R01",
+      "S09"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/aster-iceland-apr19.jpg",
+        "source_id": "rs-aster-iceland-apr19",
+        "caption": "One Terra ASTER acquisition on April 19, 2010. Left, reflected visible and near-infrared composite. Right, three-band thermal infrared composite. The thermal colors identify spectral contrasts. No temperature scale is supplied.",
+        "alt": "Two aligned views of Iceland with ice above the volcano and a plume downwind over the coastline. The gray veil in reflected light separates into several colored regions in the thermal composite.",
+        "width_pt": 507,
+        "print_width_pt": 507,
+        "height_pt": 245,
+        "after_panel": 0
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rs-vegas-thermal",
+    "chapter": "How sensors and orbits work",
+    "title": "Read heat on the ground in Las Vegas",
+    "deck": "A thermal image can map the surface without measuring the air that people breathe.",
+    "kind": "text",
+    "panels": [
+      [
+        "A late-afternoon snapshot",
+        "At 5:23 p.m. local time on June 10, 2022, ECOSTRESS observed thermal emission from Las Vegas. The map shows an estimate of land surface temperature (LST), not a regular photograph."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "Read the key: blue is cooler, red is hotter, and the unit is degrees Celsius. The lowest and highest colors on the key are 30 °C and 50 °C; a darkest-red surface is not necessarily exactly 50 °C.",
+          "Find the street grid around the city label. Warm lines follow the road network. The reddish mountains south of Lake Mead are a useful counterexample: bare rock can also heat up.",
+          "The pattern supports hotter pavement at this time. It does not say that every neighborhood had equally warm air or that asphalt alone explains every hot pixel."
+        ]
+      ],
+      [
+        "Make a fair comparison",
+        "To test whether shaded surfaces stay cooler, compare nearby shaded and exposed surfaces of similar material at the same time. Air measurements require a different instrument and measurement setup."
+      ]
+    ],
+    "question": "Someone calls every red patch “developed land.” Identify one counterexample and one extra kind of evidence that would help.",
+    "answer": "Natural dark rock south of Lake Mead is also hot. Compare natural-color or mapped land-cover information and the shape of the street network; ground observations can resolve doubtful areas. The color key describes temperature, not the type of land.",
+    "sources": [
+      "S11",
+      "S23"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/vegas-ecostress.jxl",
+        "caption": "June 10, 2022 · ECOSTRESS land surface temperature. Read the units and find the Las Vegas grid, Red Rock Canyon and Lake Mead.",
+        "alt": "Heat map centered on Las Vegas. The street grid near the center is red; Lake Mead on the right is blue. The color bar runs from 30 to 50 degrees Celsius.",
+        "width_pt": 395,
+        "print_width_pt": 395,
+        "height_pt": 224,
+        "after_panel": 0,
+        "source_id": "rs-vegas-ecostress"
+      }
+    ]
+  },
+  {
+    "id": "rs-thermal-grid",
+    "chapter": "How sensors and orbits work",
+    "title": "A smaller map cell is not a sharper measurement",
+    "deck": "Check what the instrument sampled before interpreting temperatures for individual surfaces.",
+    "kind": "text",
+    "panels": [
+      [
+        "One image, two scales",
+        "Landsat 8 and 9 sample thermal infrared at 100 m. The distributed land surface temperature product places estimates on a 30 m grid. Placing the data on a finer grid (resampling) does not add new thermal observations."
+      ],
+      [
+        "Worked example: a park next to pavement",
+        "Two neighboring output cells show 34 °C and 36 °C. The first cell lies over a small park; the second lies over pavement. The numbers describe a 2 °C difference between the map values, not necessarily a 2 °C difference between those surfaces. The thermal signal used for either cell can include both surfaces."
+      ],
+      [
+        "Try it on a real map",
+        "NASA’s paired Baltimore maps let you compare broad patterns of development and surface temperature. These older maps use Landsat 7, whose thermal band sampled at 60 m. Find a broad warm area and see whether it overlaps developed land. That comparison works at a larger scale than identifying the temperature of a single paved lot."
+      ]
+    ],
+    "question": "A teammate reports that the park was independently measured at 34 °C and the pavement at 36 °C. What can you report instead? What measurement would test the teammate’s claim?",
+    "answer": "Report the displayed values and their 2 °C difference, but not separate measurements of the park and pavement. Check the sensor and product metadata. Test the contrast with thermal imagery that resolves both surfaces, or repeat ground surface-temperature measurements on each at comparable times and conditions. An air thermometer tests a different claim.",
+    "sources": [
+      "S05",
+      "S-THERMAL-GRID",
+      "S-BALTIMORE-HEAT"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/thermal-grid.svg",
+        "caption": "Example map values. The 100 m scale bar is just over three 30 m cells wide.",
+        "alt": "A grid with adjacent cells labeled 34 and 36 degrees Celsius. A separate 100 meter scale bar spans just over three times the width of one 30 meter cell.",
+        "width_pt": 408,
+        "print_width_pt": 408,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rs-radar",
+    "chapter": "How sensors and orbits work",
+    "title": "Radar: read echoes, not colors",
+    "deck": "A radar uses its own transmitted microwave energy and listens for returns.",
+    "kind": "text",
+    "panels": [
+      [
+        "Backscatter depends on the target and view",
+        "Backscatter is the part of a return directed toward the sensor. Smooth calm water often reflects away from a side-looking antenna and looks dark. Rough or wet surfaces often return more; corner-like surfaces can return a strong echo. Wavelength, viewing angle, polarization, roughness and moisture can all change brightness. A dry smooth road or radar shadow may look as dark as water."
+      ],
+      [
+        "How SAR sharpens a view",
+        "Synthetic aperture radar (SAR) combines echoes gathered as the spacecraft moves, making the effective aperture longer along its travel direction. It can image in darkness and through most clouds. Speckle is graininess from interference among scatterers, not necessarily fine-grained land cover. Steep terrain can be geometrically distorted or hidden."
+      ],
+      [
+        "Worked example: time of flight",
+        "A radar altimeter emits a pulse and measures round-trip time. Divide the travel distance by two for range. A 0.0040 s return corresponds to about 600 km one-way range at 300,000 km/s, ignoring path-delay corrections. Range is not surface elevation."
+      ]
+    ],
+    "question": "Two nearby dark patches appear in a radar flood image: one on a flat riverbank, one behind a steep slope. What extra evidence distinguishes likely water from radar shadow?",
+    "answer": "Compare the pre-flood scene, elevation/terrain and look direction. The dark lowland patch newly connected to a swollen river supports inundation. A patch always dark on the far side of a slope may be shadow. Check another view or independent evidence.",
+    "sources": [
+      "R01",
+      "S07",
+      "S08"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 2,
+        "tex": "R=\\frac{c\\,\\Delta t}{2}",
+        "mathml": "<mrow><mi>R</mi><mo>=</mo><mfrac><mrow><mi>c</mi><mi>Δt</mi></mrow><mn>2</mn></mfrac></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "rs-valencia-flood",
+    "chapter": "How sensors and orbits work",
+    "title": "Map likely flooding when clouds linger",
+    "deck": "A change in radar return can locate inundation without proving which buildings were damaged.",
+    "kind": "text",
+    "panels": [
+      [
+        "Two radar passes, one change map",
+        "ESA compared Sentinel-1 observations from October 19 and 31, 2024 around Valencia, Spain. Find the dark Albufera lagoon first; arrows identify newly flooded ground around it."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "Compare before and after radar returns: a smooth water surface often sends little energy back toward the antenna. Newly weak returns in low, connected terrain can support a flood interpretation.",
+          "Read the displayed map, not just a general radar rule. The colored flood overlay is a derived comparison, not the natural color of water or a direct display of radar brightness.",
+          "Separate standing water from new inundation. The central lagoon already existed; the newly mapped patches are mostly next to it."
+        ]
+      ],
+      [
+        "Know where to double-check",
+        "Buildings can bounce radar energy back strongly, even when streets flood. Wind-roughened water, dense vegetation and radar shadow can also defeat a simple dark-water rule. Check an earlier pass, a terrain map, and field reports."
+      ]
+    ],
+    "question": "A neighborhood has no marked flood pixels. Give one reason it could still have flooded and one piece of evidence to check.",
+    "answer": "Small or brief flooding may be missed, or the radar response among buildings may not look like smooth open water. Check reports, flood gauges, or a sufficiently detailed view close in time. No mark is not proof of no damage.",
+    "sources": [
+      "S08",
+      "S24"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/valencia-radar.jxl",
+        "caption": "Sentinel-1, October 19–31, 2024. Two arrows point to flood patches around the Albufera lagoon south of Valencia. The red sea background and cyan flood marks are display colors.",
+        "alt": "Radar change map: Valencia sits near the coast; arrows point to turquoise inundation around the dark lagoon south of the city. Source scale: 2 km.",
+        "width_pt": 405,
+        "print_width_pt": 405,
+        "height_pt": 228,
+        "after_panel": 0,
+        "source_id": "rs-valencia-radar"
+      }
+    ]
+  },
+  {
+    "id": "rs-valencia-area",
+    "chapter": "How sensors and orbits work",
+    "title": "Did the flood grow, or did the sensor change?",
+    "deck": "Use real measurements from Valencia to distinguish a change in the world from a change in how we observe it.",
+    "kind": "text",
+    "panels": [
+      [
+        "Separate maps from measurements",
+        "The earlier ESA map compares two radar passes. In a separate 2025 study of the same flood, researchers estimated areas from one image at a time. The October 30 and 31 values below are estimates of area classified as flooded within the study region. They are not three measurements made with the same instrument and method."
+      ],
+      [
+        "What might change the estimate?",
+        "Clouds and their shadows obscured some ground in the October 31 optical image. Radar can observe through clouds, but its contrast depends on water roughness and on what surrounds the water, including buildings and vegetation. Floodwater can also move in the hours between passes."
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Sensor",
+        "Acquired (UTC, 2024)",
+        "Estimated flooded area"
+      ],
+      "rows": [
+        [
+          "Landsat 8 (optical)",
+          "Oct 30, 10:37",
+          "199.03 km²"
+        ],
+        [
+          "Sentinel-2 (optical)",
+          "Oct 31, 10:51",
+          "84.16 km²"
+        ],
+        [
+          "Sentinel-1 (radar)",
+          "Oct 31, 18:03",
+          "87.53 km²"
+        ]
+      ]
+    },
+    "question": "How much later was the Sentinel-1 pass than the Sentinel-2 pass, and how much larger was its estimate? Does that prove the flood spread in the interval? Name one useful check.",
+    "answer": "The radar pass was 7 h 12 min later, and 87.53 − 84.16 = 3.37 km² more area was classified as flooded. Neither subtraction proves the flood spread. It may have changed, or the two methods may detect different areas. Compare near-simultaneous observations to test method differences, or use comparable repeated observations and time-matched gauges to check the timing of change. A gauge alone does not measure the total flooded area. The authors favored the Oct 30 scene for their analysis because it had less cloud interference and was closer in time to peak flooding, not because its estimate was largest.",
+    "sources": [
+      "S08",
+      "S34"
+    ]
+  },
+  {
+    "id": "rs-phase",
+    "chapter": "How sensors and orbits work",
+    "title": "InSAR and elevation: what moved?",
+    "deck": "Radar brightness, radar phase, range, and elevation answer different questions.",
+    "kind": "text",
+    "panels": [
+      [
+        "Compare phases, not just brightness",
+        "Interferometric SAR (InSAR) compares the wave phase in appropriately matched radar scenes. Changes in distance along the radar line of sight can shift phase; an interferogram shows relative phase patterns. Terrain, atmosphere, changing surfaces and measurement geometry can also produce or spoil fringes. Interpret the legend, reference, and which direction the sensor sees."
+      ],
+      [
+        "Elevation from range and geometry",
+        "A radar altimeter can estimate height along its track by subtracting corrected range from known orbital height in a common reference system, for near-nadir geometry. A digital elevation model (DEM) is a gridded elevation product, not a sensor. SRTM derived elevation using paired radar measurements; check whether a dataset represents terrain or the surface seen by the instrument."
+      ],
+      [
+        "Worked example: understand evidence limits",
+        "A coherent patch shows motion away from a satellite that looks diagonally down. Subsidence is physically possible, but horizontal movement can also increase range. Compare another viewing geometry or a ground benchmark before labeling the motion as vertical."
+      ]
+    ],
+    "question": "A new interferogram has noisy, irregular colors above a harvested field. Is that strong evidence for sudden vertical motion?",
+    "answer": "No. Harvest may change the scatterers enough to lose coherence. Check image quality and consistency across acquisitions or independent measurements before interpreting the pattern as motion.",
+    "sources": [
+      "R01",
+      "S07",
+      "S08",
+      "S10"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/hawaii-insar.jxl",
+        "width_pt": 310,
+        "height_pt": 240,
+        "after_panel": 0,
+        "source_id": "rs-hawaii-insar",
+        "caption": "Sentinel-1 interferogram of Mauna Loa and Kīlauea: 31 March 2019 to 31 January 2020. Repeating color cycles in the coherent areas represent relative range change toward or away from the sensor, not direct vertical motion.",
+        "alt": "Interferogram of part of Hawaiʻi Island with colored displacement fringes near volcano summits. Colors represent relative change along the radar line of sight, not visible terrain colors.",
+        "print_width_pt": 496,
+        "detail": {
+          "crop": [
+            0.761,
+            0.819,
+            0.99,
+            0.931
+          ],
+          "label": "Enlarged range-change key"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rs-napa-motion",
+    "chapter": "How sensors and orbits work",
+    "title": "Compare radar range with actual ground motion",
+    "deck": "Sentinel-1A and GPS observations, August 31 to October 6, 2014.",
+    "panels": [
+      [
+        "Locate the afterslip",
+        "The main shock was August 24, a week before the first radar pass. The star locates the epicenter. The thick black arrow points to the strongest signal from slow slip after the shock."
+      ],
+      [
+        "Worked example · measure a GPS arrow",
+        "The white arrow west of the rupture spans about 3.5 times the 0.6 cm GPS reference, so the ground moved about 2.1 cm northwest. The colors repeat every 2.77 cm of radar range change. The tilted viewing direction mixes vertical and horizontal motion, so color alone cannot give a change in elevation."
+      ]
+    ],
+    "question": "Estimate the horizontal displacement for the long white arrow immediately east of the rupture. Which scale applies? Can these observations measure the displacement at the instant of the main shock?",
+    "answer": "The map arrow is about 2.6 times the 0.6 cm reference, roughly 1.6 cm southward. Use the displacement reference. The 5 km bar measures geographic separation along the map. The observations started August 31, after the August 24 event, so the figure describes later movement. Radar alone would leave its vertical and horizontal contributions mixed.",
+    "sources": [
+      "R01",
+      "S07",
+      "S08"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/napa-afterslip.png",
+        "source_id": "rs-napa-afterslip",
+        "caption": "Thin black line: mapped rupture. White arrows: horizontal GPS displacement. Colored fringes: changes in radar range.",
+        "alt": "Sentinel-1A range-change image with the mapped fault and GPS vectors. West of the fault, a long white arrow points northwest. East of the fault, a long white arrow points south. The legend gives 0.6 cm per reference arrow length.",
+        "width_pt": 480,
+        "print_width_pt": 480,
+        "height_pt": 316,
+        "after_panel": 0
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rs-orbits",
+    "chapter": "How sensors and orbits work",
+    "title": "The orbit sets which views are possible",
+    "deck": "Altitude, inclination and period are different choices.",
+    "kind": "text",
+    "panels": [
+      [
+        "Low, medium or high",
+        "In a low Earth orbit a satellite is comparatively close and moves across the sky quickly. A medium Earth orbit is higher, as used by many navigation satellites. A circular geosynchronous orbit is about 35,786 km above the equator; this altitude is commonly used as the boundary between medium and high Earth orbits. A geosynchronous orbit has a period of one sidereal day, but need not be circular. Kepler’s third law: a greater orbital semimajor axis means a longer period around the same body. For this event use that relationship qualitatively."
+      ],
+      [
+        "Polar versus nonpolar",
+        "A near-polar track passes near both poles while Earth rotates under it, eventually covering much of the planet. A lower-inclination track misses the most poleward latitudes unless the sensor’s view extends there. Many land-imaging polar orbits are Sun-synchronous so successive views have similar local solar time, not necessarily the same surface state or cloud cover."
+      ],
+      [
+        "Why GOES stays over one region",
+        "A geostationary orbit is a geosynchronous orbit that is circular, in the equatorial plane and prograde (moves in the same direction as Earth’s rotation). From the ground the satellite appears fixed over one longitude. It repeatedly covers a broad region, but its view of polar areas is poor. Not every geosynchronous orbit is geostationary."
+      ]
+    ],
+    "question": "Which view is better for watching the hourly evolution of many thunderstorms over the same country: one polar satellite’s single pass or repeated local geostationary observations?",
+    "answer": "Repeated geostationary observations track a broad region over time. A polar instrument might show details on a single pass but leave time gaps. Pick a view according to the question and local coverage.",
+    "sources": [
+      "R01",
+      "S02",
+      "S12",
+      "S17"
+    ]
+  },
+  {
+    "id": "rs-goes-storm",
+    "chapter": "How sensors and orbits work",
+    "title": "Follow a hurricane from a fixed vantage point",
+    "deck": "Use repeated views to measure a track; one impressive image cannot give a speed.",
+    "kind": "text",
+    "panels": [
+      [
+        "An observing job for GOES",
+        "This image shows Hurricane Maria over the northeastern Caribbean. A geostationary satellite moves with Earth’s rotation and keeps the same broad region in view, which makes it useful for a rapid series of weather images."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "Locate the center consistently: look for the opening surrounded by curved bands. Some storms hide the center under clouds; record that uncertainty instead of assigning a precise point.",
+          "Match a second timed image to the same map grid. The direction and distance between center positions describe the storm track; changes in the surrounding bands describe its structure.",
+          "Use the product label. Reflected visible light needs sunlight. A thermal infrared image can be used at night to follow cloud structure, but cloud-top temperature is not ocean temperature or wind speed."
+        ]
+      ],
+      [
+        "Choose a complementary view",
+        "A lower-orbit imager may show finer land features when it passes, but not the same region continuously. A clear land scene or radar-derived flood product is better evidence about inundated ground than a hurricane image containing mostly cloud."
+      ]
+    ],
+    "question": "You need to estimate how far the center moved in an hour and locate likely flooding after landfall. Which observations would you use for the two jobs?",
+    "answer": "Use at least two dated, georeferenced GOES images for storm motion (thermal infrared if dark) and a before/after surface observation, such as a Sentinel-1 comparison in cloudy conditions, for likely inundation. Neither image alone answers both questions.",
+    "sources": [
+      "S12",
+      "S17",
+      "S25"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/maria-goes.png",
+        "caption": "Hurricane Maria in NOAA’s GOES-16 GeoColor image, published September 19, 2017. Locate the small opening inside the dense spiral of clouds.",
+        "alt": "Curving bands of bright clouds surround the small eye over the dark Caribbean. The brightest clouds show the storm structure, not wind speed.",
+        "width_pt": 395,
+        "print_width_pt": 395,
+        "height_pt": 222,
+        "after_panel": 0,
+        "source_id": "rs-maria-goes"
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rs-resolution",
+    "chapter": "How sensors and orbits work",
+    "title": "Four kinds of detail",
+    "deck": "A sharp-looking image can still be poor evidence for a specific question.",
+    "kind": "text",
+    "panels": [
+      [
+        "Space and time",
+        "Spatial resolution is the ability to separate nearby features. Pixel spacing is a useful cue, not always the true resolvable detail; a 30 m sample may mix trees, soil and water. Temporal resolution is revisit or sampling frequency; clouds and acquisition plans can make useful observations less frequent than the orbit suggests."
+      ],
+      [
+        "Wavelength and signal",
+        "Spectral resolution is the ability to distinguish wavelength regions; narrower, appropriately placed bands help separate materials with similar visible appearance. For this event, think of radiometric resolution in terms of sensitivity and signal-to-noise ratio: a sensor cannot reliably distinguish a contrast smaller than measurement variability."
+      ],
+      [
+        "Worked example: fit the job",
+        "Use a detector with frequent coverage to watch fast cloud growth, a smaller pixel for a narrow stream, appropriate visible and infrared bands to distinguish vegetation, and high signal-to-noise when measuring subtle brightness contrasts. Upscaling pixels on a screen does not create new measured detail."
+      ]
+    ],
+    "question": "A flooded road is 8 m across and appears in an image with 30 m pixels. What can you conclude from the absence of a clearly defined road?",
+    "answer": "Very little about whether it flooded: the road is narrower than one pixel and its signal may be mixed with the surroundings. Use finer observations or another independent source.",
+    "sources": [
+      "R01",
+      "S02",
+      "S05",
+      "S12"
+    ]
+  },
+  {
+    "id": "rs-instruments",
+    "chapter": "How sensors and orbits work",
+    "title": "Match the instrument to the question",
+    "deck": "Choose a measurement type before you choose a satellite product.",
+    "kind": "text",
+    "panels": [
+      [
+        "What the instrument does",
+        "A scanning system samples across a swath as its platform moves (some instruments sweep a detector, others use a line of detectors). An imager builds a spatial picture. A multispectral imager samples several bands. A radiometer measures received radiation quantitatively; it may be an imaging radiometer. Thermal imagers sense emitted infrared, radar altimeters time pulses, and SAR imagers use moving-platform echoes. A DEM is a derived elevation grid."
+      ],
+      [
+        "Allowed observations, not mission trivia",
+        "These are examples of what each rule-listed archive can reveal, not a requirement that each product can answer every question. Historic data can be used; a named spacecraft need not still be operating. The NOAA GOES-R example uses the ABI instrument. ECOSTRESS is a sensor on the International Space Station, not a standalone satellite."
+      ]
+    ],
+    "question": "Which archive in the table best supports tracking a cloudy flood at night, and which one supports mapping the heights surrounding a low-lying basin?",
+    "answer": "A Sentinel-1A/1B SAR scene can show backscatter changes by night and through most clouds. A suitable SRTM elevation product shows surrounding topography, though its historical acquisition does not show which places flooded today.",
+    "sources": [
+      "R01",
+      "S04",
+      "S05",
+      "S06",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Rule-listed source",
+        "Typical evidence"
+      ],
+      "rows": [
+        [
+          "Landsat 5 (TM), 7 (ETM+), 8/9 (OLI)",
+          "Land-cover contrast and change from multispectral views. Landsat 6 did not reach orbit."
+        ],
+        [
+          "Sentinel-1A/1B",
+          "Active SAR backscatter; floods, surface structure, InSAR."
+        ],
+        [
+          "Sentinel-2A/2B",
+          "MSI multispectral optical scenes; vegetation, inland/coastal water and land change."
+        ],
+        [
+          "Terra MODIS / ASTER",
+          "MODIS: wide-area frequent observations. ASTER: detailed visible/infrared observations and stereo elevation products."
+        ],
+        [
+          "SRTM",
+          "Historical radar-derived topography, not a modern daily flood image."
+        ],
+        [
+          "ECOSTRESS on the ISS",
+          "Thermal infrared and land-surface temperature products; plant-water studies."
+        ],
+        [
+          "GOES",
+          "Frequent views over a broad region; weather, clouds, and fires using suitable products."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "rs-metadata",
+    "chapter": "Read and measure a map",
+    "title": "Read the margin before the image",
+    "deck": "Place, time, geometry and units determine what a display can answer.",
+    "kind": "text",
+    "panels": [
+      [
+        "A short margin check",
+        "Find the title or location, acquisition time (not web-post date), orientation, scale, map projection or grid, legend, units and nodata labels. For images also check sensor, band combination, pixel size and any color stretch. A topographic contour is an elevation line; a scale bar is a length. Neither substitutes for the other."
+      ],
+      [
+        "Know what kind of view you have",
+        "Aerial photography starts as a camera perspective, which can shift or distort tall objects; an orthorectified image has been corrected to fit map geometry. Use a map or stated scale for measurement, not the apparent size of an object in an oblique view. North can point anywhere on a display. Use its arrow, not the page edge."
+      ],
+      [
+        "Worked example: choose what to compare",
+        "Two views show the same shoreline. One is a recent false-color product, the other an older aerial photograph without a scale. First align common features and confirm orientation; compare a well-defined shoreline position, not the raw colors. Without consistent viewing and water level information, be cautious about inferring erosion."
+      ]
+    ],
+    "question": "A north arrow points toward the lower left of an image. Which way is north from the harbor, and why does the lower edge of the display not answer that question?",
+    "answer": "North is in the arrow direction, toward the lower left. The image was rotated or displayed in that orientation; the page itself is not a compass.",
+    "sources": [
+      "R01",
+      "S02",
+      "S13"
+    ]
+  },
+  {
+    "id": "rs-color",
+    "chapter": "Read and measure a map",
+    "title": "Why can one scene have two colors?",
+    "deck": "Display colors are a key for reading selected wavelengths.",
+    "kind": "text",
+    "panels": [
+      [
+        "Natural color, false color and grayscale",
+        "A natural-color Landsat 8/9 display commonly maps visible red, green and blue bands (4, 3, 2) to red, green and blue. A false-color display substitutes bands or changes their mapping; a color-infrared 5, 4, 3 view often shows vigorous vegetation in red because strong near-infrared response drives the red channel. A single-band grayscale image maps low or high signal to shades according to its stretch or legend."
+      ],
+      [
+        "Worked comparison: Mount Michael",
+        "Both panels show the same 31 January 2018 Landsat 8 scene. The left panel uses red and shortwave-infrared observations, not the standard color-infrared display above or a calibrated thermal-infrared temperature product. In this display, a blue spot at the summit reflects the chosen mapping of a high-temperature signal; right, the natural-color view lacks that spectral discrimination. The blue is not the speed, material color or temperature value of the lava. Snow/ice appear red in this particular false-color display, but use the source legend rather than memorizing a universal snow color."
+      ],
+      [
+        "Check the product before reading brightness",
+        "Thermal palettes can be reversed and calibrated in different units. Radar bright commonly means larger backscatter in that display, not high visible reflectance. Elevation colors, hillshade and classified-map colors show distinct derived quantities. Read the scale or legend each time."
+      ]
+    ],
+    "question": "Which panel provides better evidence for the hot summit area? What single additional item would you request to estimate its temperature?",
+    "answer": "The false-color panel makes the summit anomaly more distinct. A calibrated temperature product and its units/legend would be needed to estimate surface temperature. Its blue display color alone does not supply a temperature.",
+    "sources": [
+      "R01",
+      "S03",
+      "S19"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/mount-michael.jxl",
+        "caption": "Mount Michael and Saunders Island: Landsat 8 OLI, 31 January 2018. Red-plus-SWIR false color at left and natural color at right show the same scene. The blue summit spot marks the high-temperature surface in this mapping. The inset magnifies the tiny summit anomaly from the left image.",
+        "alt": "Two views of the same scene: both contain a snow-covered volcanic island. The false-color view identifies a small blue patch near the summit that is not distinct in the natural-color view.",
+        "width_pt": 440,
+        "after_panel": 0,
+        "source_id": "rs-mount-michael",
+        "print_width_pt": 496,
+        "detail": {
+          "crop": [
+            0.207,
+            0.485,
+            0.272,
+            0.605
+          ],
+          "label": "Enlarged false-color summit"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rs-distance",
+    "chapter": "Read and measure a map",
+    "title": "Measure length, perimeter and area",
+    "deck": "The length conversion applies twice when you calculate area.",
+    "kind": "text",
+    "panels": [
+      [
+        "Distance and perimeter",
+        "Use a scale bar or known pixel spacing. Match units before calculating. Straight-line distance joins two endpoints; a curved river or boundary is better approximated by several shorter segments. Add all edge lengths for a perimeter; a coarse tracing will usually miss fine boundary detail."
+      ],
+      [
+        "Worked example: scale and pixel area",
+        "At 1:25,000, 4 cm on the map represents 100,000 cm, or 1 km, on the ground. In a map grid with 30 m square pixels, one full pixel covers 900 square meters, not 30. Eight full pixels cover 7,200 square meters (0.0072 square kilometers). Partial edges make the real area uncertain."
+      ],
+      [
+        "A fair comparison",
+        "Use the same spatial units, projection and counting method across images. Do not calculate area from latitude/longitude degree spacing without a suitable conversion or map projection. At a printed or screen scale that may have changed, a graphic scale bar resized along with the image is safer than a printed ratio."
+      ]
+    ],
+    "question": "A rectangular park spans six 30 m square cells across and four cells down. Assuming full cells, estimate its area and perimeter.",
+    "answer": "Length is 180 m and width is 120 m. Area is 21,600 square meters; perimeter is 2 × (180 + 120) = 600 m. The area uses squared length units; the perimeter uses length units.",
+    "sources": [
+      "R01",
+      "S13"
+    ]
+  },
+  {
+    "id": "rs-contours",
+    "chapter": "Read and measure a map",
+    "title": "Read terrain and measure slope",
+    "deck": "Separate vertical rise from horizontal run.",
+    "kind": "text",
+    "panels": [
+      [
+        "Contours are not boundaries between materials",
+        "Each contour connects points of the same elevation, measured relative to a stated vertical reference. The contour interval is the height difference between neighboring contours. Close spacing indicates a steeper slope when map scale and interval are equal. In a valley a contour commonly forms a V pointing uphill when it crosses a stream. Follow labels and flow direction instead of assuming every V is a valley."
+      ],
+      [
+        "Worked example: check the units",
+        "Over 500 m of horizontal map distance, elevation rises from 120 m to 170 m. Rise is 50 m. The rise/run gradient is 0.10 or 10%. A percent grade is not an angle in degrees. Along a meandering route the run would be measured differently."
+      ],
+      [
+        "Altitude, elevation and relief",
+        "State what reference a height is above. Elevation is land-surface height relative to a vertical datum; object altitude also needs its reference (above mean sea level or above ground, for example). Relief is high minus low elevation in the area. For radar, line-of-sight range is not either height until geometry and reference are accounted for."
+      ]
+    ],
+    "question": "Two contour pairs each differ by 20 m. The western pair is separated by 100 m on the ground; the eastern pair by 400 m. Which has the greater average gradient?",
+    "answer": "The western pair: 20/100 = 20%, compared with 20/400 = 5%. Both pairs have the same change in elevation, but the western change takes place over one quarter of the horizontal distance.",
+    "sources": [
+      "R01",
+      "S10",
+      "S13"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/contour-valley.svg",
+        "caption": "Schematic map view: contour Vs point uphill along the stream. The same vertical interval can be spread over different horizontal distances.",
+        "alt": "Four labeled contour lines point upstream where each crosses a stream following the valley.",
+        "width_pt": 355,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rs-kellogg-topo",
+    "chapter": "Read and measure a map",
+    "title": "Measure two grades on a published topographic map",
+    "deck": "Kellogg West, Idaho, 1996. Measure from the labeled points using the graphic scale.",
+    "panels": [
+      [
+        "Locate the spot elevations",
+        "The callouts mark published elevations in feet above the stated datum. Contours are spaced 40 ft apart in elevation. Use the brown contours for relief and the separate symbols to trace transport routes."
+      ],
+      [
+        "Worked example · airport B to Blue Star Ridge A",
+        "Measure between the leader tips. The straight span is 2.77 times the 1 km bar, about 2,770 m on the ground. From 2,219 to 2,673 ft the rise is 454 ft, about 138 m. The grade is 100 times 138 ÷ 2,770, about 5.0%. A winding trail or a shorter stretch of slope can have a different grade."
+      ]
+    ],
+    "question": "From B to C, estimate horizontal distance, elevation gain and average percent grade. Which of the two straight spans is steeper, and how would a trail winding along the slopes change the calculation?",
+    "answer": "The ruler gives about 1.65 km from B to C. The gain is 2,848 − 2,219 = 629 ft, about 192 m. The average grade is about 11.6%, steeper than the 5.0% from B to A. An indirect trail generally increases the run and can change the intermediate rises and descents. Measure its route separately. Small differences in ruler readings are expected.",
+    "sources": [
+      "R01",
+      "S13"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/kellogg-west-topo.png",
+        "source_id": "rs-kellogg-topo",
+        "caption": "Take ruler measurements between the leader tips. The source map and bar scale were enlarged by the same factor.",
+        "alt": "Published USGS topo map with the South Fork Coeur d’Alene River, Shoshone County Airport, contour lines and three lettered elevation marks. Beneath the map is the original graphic scale and the 40-foot interval.",
+        "width_pt": 497,
+        "print_width_pt": 497,
+        "height_pt": 318,
+        "after_panel": 0
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rs-srtm-relief",
+    "chapter": "Read and measure a map",
+    "title": "Separate elevation from shading",
+    "deck": "An elevation product may use color for height and lighting for the shape of slopes.",
+    "kind": "text",
+    "panels": [
+      [
+        "A radar-derived view of terrain",
+        "Shuttle Radar Topography Mission (SRTM) observations were processed into a digital elevation model. In this product from the Bolivian Amazon, look for a small, enclosed, nearly circular hollow left of center."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "Use the source description: this product combines color-coded height with computed shading. That artificial lighting is not a photograph of sunlight at the time of the radar pass.",
+          "Inspect how connected channels wind along lows and branch into smaller valleys. The circular hollow does not have the same long, branching shape.",
+          "State what the map supports: a broad low area bounded by a rim. Circular shape alone does not identify how it formed; check field geology before calling it an impact crater."
+        ]
+      ],
+      [
+        "Use the right product for a number",
+        "For an actual slope, read two elevations from a DEM or labeled contours and use horizontal distance from a scale. Do not subtract the brightness of two points from the shaded image."
+      ]
+    ],
+    "question": "A shaded face is darker than the face beside it. Does that prove the shaded point is lower? Name a measurement that would settle it.",
+    "answer": "No. The darker tone may mainly reflect the simulated lighting direction and the way the slope faces. Read terrain height at both points from a DEM or labeled contours in the same vertical datum.",
+    "sources": [
+      "S10",
+      "S13",
+      "S26"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/bolivia-srtm.jxl",
+        "caption": "February 2000 · SRTM elevation with shaded relief. North is up. Find the roughly 8 km Iturralde Structure left of center, distinct from the winding valleys.",
+        "alt": "Square terrain map: a small round depression sits left of center, among branching valleys cut across otherwise gently varying terrain.",
+        "width_pt": 350,
+        "print_width_pt": 350,
+        "height_pt": 246,
+        "after_panel": 0,
+        "source_id": "rs-bolivia-srtm"
+      }
+    ]
+  },
+  {
+    "id": "rs-surface",
+    "chapter": "Explain change on Earth",
+    "title": "Compare surfaces, not just colors",
+    "deck": "Different properties can explain the same change in appearance.",
+    "kind": "text",
+    "panels": [
+      [
+        "Reflectance, albedo and aerosols",
+        "Reflectance describes the fraction of incident energy reflected for a band and specified geometry. Albedo summarizes reflected fraction over directions and a stated wavelength range; a bright pixel in one color channel is not necessarily a high broadband albedo. Aerosols may scatter light into the detector or absorb/redirect light out of the path. Haze often reduces surface contrast; atmospheric correction and quality masks help but are imperfect."
+      ],
+      [
+        "Thermal and reflective evidence differ",
+        "Asphalt in sunlight often reaches a higher surface temperature than well-watered vegetation under similar conditions because shade and evaporation cool the vegetated surface. Air temperature, time, moisture, material emissivity and observation geometry matter. A thermal contrast alone is not a population map, and a bright visible surface is not automatically hot."
+      ],
+      [
+        "Worked example: classify cautiously",
+        "A field is very bright in green but dark in near infrared. It may be a brightly surfaced bare patch rather than vigorous vegetation. Test other bands, compare adjacent and known examples, and review the scene for clouds or shadow. A strong vegetation signature combines multiple measurements and context."
+      ]
+    ],
+    "question": "Two images show lower visible contrast on a hazy day. Does that alone prove the ground’s reflectance properties changed?",
+    "answer": "No. Aerosols can change the signal reaching the sensor even with the same surface. Compare clear observations, quality flags and atmospheric correction before attributing the difference to land cover.",
+    "sources": [
+      "R01",
+      "S02",
+      "S11",
+      "S16"
+    ]
+  },
+  {
+    "id": "rs-terra-smoke",
+    "chapter": "Explain change on Earth",
+    "title": "Trace smoke beyond the visible plume",
+    "deck": "A true-color image and a derived aerosol product reveal different pieces of the same event.",
+    "kind": "text",
+    "panels": [
+      [
+        "Oregon and farther east",
+        "Terra MODIS observed smoke on September 25, 2009. In the image at left, find the coastal curve, then look inland for narrow plumes and gray-brown haze. The aerosol map at right covers a larger region: compare their geography, not their pixel positions."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "In true color, smoke partly hides the land. Aerosols scatter and absorb light, so a land pixel can look different even when nothing on the ground changed.",
+          "The aerosol product estimates how much particles in the atmospheric column weaken light. Darker orange-brown patterns spread well east of the labeled fires; gray means no aerosol retrieval, not clean air.",
+          "Two products support transport, but a column amount is not a measure of what people breathe at ground level. Winds, monitoring stations, and plume height add different evidence."
+        ]
+      ],
+      [
+        "Read the scale of the question",
+        "For a local surface change, check a clearer pass or an appropriate alternate sensor. For aerosol transport, the wider product and weather observations may be more informative."
+      ]
+    ],
+    "question": "The aerosol map has a wide gray gap between colored regions. Explain why it is wrong to infer there was no smoke there.",
+    "answer": "Gray is missing retrieval, not a measured zero. Get another pass, weather and plume information, or local observations to evaluate the gap. The true-color scene also covers a smaller area, so absence outside its map is not evidence.",
+    "sources": [
+      "S16",
+      "S27",
+      "S28"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/oregon-visible.jxl",
+        "caption": "Terra MODIS natural color, September 25, 2009. Spot narrow source plumes and gray-brown haze inland from the Oregon coast; do not confuse the broad offshore cloud with smoke.",
+        "alt": "Natural-color view of the Pacific Northwest. Narrow pale source plumes and diffuse gray-brown haze lie inland; a broad white cloud bank lies off the Pacific coast.",
+        "width_pt": 290,
+        "print_width_pt": 290,
+        "height_pt": 220,
+        "after_panel": 0,
+        "source_id": "rs-oregon-visible"
+      },
+      {
+        "file": "assets/observations/oregon-aerosol.png",
+        "caption": "Terra MODIS aerosol product, same date and wider footprint. Orange-brown marks higher aerosol loading in this display; gray marks no retrieval.",
+        "alt": "Map of the United States and southern Canada. Orange-brown patches extend from the labeled fires eastward; gray areas have no retrieved values.",
+        "width_pt": 290,
+        "print_width_pt": 290,
+        "height_pt": 220,
+        "after_panel": 0,
+        "source_id": "rs-oregon-aerosol"
+      }
+    ],
+    "compare_figures": "Compare the two products, not their pixel grids",
+    "print_page_start": true
+  },
+  {
+    "id": "rs-california",
+    "chapter": "Explain change on Earth",
+    "title": "Track flooding without overstating it",
+    "deck": "A before-and-after comparison is stronger when the scenes are comparable.",
+    "kind": "text",
+    "panels": [
+      [
+        "Hold the display and location constant",
+        "The USGS pair compares the same area of the Sacramento Valley in Landsat 9 and Landsat 8 natural color (4, 3, 2). Match river bends, reservoirs and field borders before comparing. The source notes swollen reservoirs, turbid rivers and wet fields after heavy storms. Different dates, platforms and processing still matter."
+      ],
+      [
+        "Worked example: separate what is seen and inferred",
+        "A reservoir edge expands in the later scene; some fields and river surfaces also change shade. Write separate evidence and inference statements. More visible water at the reservoir edge supports increased extent in that scene. Brown water can be consistent with suspended sediment, but a displayed color alone cannot give a sediment concentration."
+      ],
+      [
+        "Make an independent check",
+        "Ground gauges can check a rise in water level. Cloud-free imagery in near infrared, or qualified SAR evidence in cloudy conditions, can help distinguish inundation from shadow or very wet soil. A mapped edge cannot prove that all affected locations flooded simultaneously or show who was harmed."
+      ]
+    ],
+    "question": "Both images use the same bands, but the later image shows a dark field. Can you conclude that every dark part of the field is open water?",
+    "answer": "No. Wet soil, dark vegetation or shadow can also reduce the displayed response. Look for new connected water-like patches; compare an independent band or radar view with water records and the terrain.",
+    "sources": [
+      "R01",
+      "S20"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/sacramento-before.jxl",
+        "caption": "December 13, 2022 · Landsat 9 OLI-2. Locate the bay west of the delta and the fields directly west of Sacramento.",
+        "alt": "Northern California before the January storm period; distinguish the curving waterways, fields and reservoir shoreline.",
+        "width_pt": 270,
+        "after_panel": 0,
+        "source_id": "rs-sacramento-before",
+        "height_pt": 240
+      },
+      {
+        "file": "assets/observations/sacramento-after.jxl",
+        "caption": "January 22, 2023 · Landsat 8 OLI. Compare the same bay and fields. Both dates use natural color.",
+        "alt": "Same northern California view after winter storms; some shorelines and water/field shades have changed.",
+        "width_pt": 270,
+        "after_panel": 0,
+        "source_id": "rs-sacramento-after",
+        "height_pt": 240
+      }
+    ],
+    "compare_figures": "Compare the same valley on both dates"
+  },
+  {
+    "id": "rs-mamore-cutoff",
+    "chapter": "Explain change on Earth",
+    "title": "Trace a meander cutoff in two Landsat images",
+    "deck": "Two dates show a new river route. They do not show when it formed or prove what triggered it.",
+    "kind": "text",
+    "panels": [
+      [
+        "Match the scenes before interpreting color",
+        "Both USGS views show the Mamoré River in Bolivia with Landsat 8 OLI. Their displayed red, green and blue channels use bands 6, 5 and 4: shortwave infrared, near infrared and visible red. Vegetation often appears green and open water dark or blue in this display. Start with the large lake at left and stable field patterns, not the shifting riverbank."
+      ],
+      [
+        "Worked example: separate geometry from mechanism",
+        "Trace the wider channel around the lower loop in the first image. In the second, the wide channel passes to the left of that loop and a thin curved trace remains to the right. A different water level can change the apparent width of a channel or expose a bar. A continuous shortcut across the former loop neck is stronger evidence of a cutoff than a color or width change alone."
+      ],
+      [
+        "Explain the process, then test it",
+        "An outside bank commonly erodes as sediment builds a point bar on the inside. A growing bend can narrow the land between two parts of the channel. A shorter route can then take most of the flow, leaving a curved remnant that may retain water or still connect at high stage. These dates bracket the change; to test the timing or a flood trigger, seek intervening images and gauge records."
+      ]
+    ],
+    "question": "Your teammate points to dark water in the old loop in 2023 and says there was no cutoff. Trace both routes. What visible evidence would you use to answer, and what would two scenes leave uncertain?",
+    "answer": "Dark water can remain in the old loop after the main flow takes the shortcut. Compare the wide, continuous lower channel on each date against the stable lake and fields. By 2023 the wide route is on the left and the old right-hand loop is a narrower trace. The pair supports a changed main route, not total disconnection at all water levels, an exact date, or a specific flood trigger.",
+    "sources": [
+      "R01",
+      "S33"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/mamore-2015.png",
+        "caption": "August 1, 2015 · Landsat 8 OLI. Match the large dark lake left of the river. In the lower part of the frame, trace the broad loop that projects to the right.",
+        "alt": "The main channel travels around a broad lower loop to the right before turning back left.",
+        "width_pt": 272,
+        "after_panel": 0,
+        "source_id": "rs-mamore-2015",
+        "height_pt": 204
+      },
+      {
+        "file": "assets/observations/mamore-2023.png",
+        "caption": "June 20, 2023 · Landsat 8 OLI. The lower channel now takes a short path to the left of the former loop. Follow the thin curved remnant to its right.",
+        "alt": "A short lower channel lies to the left of the old broad loop; the old trace is much narrower.",
+        "width_pt": 272,
+        "after_panel": 0,
+        "source_id": "rs-mamore-2023",
+        "height_pt": 204
+      }
+    ],
+    "compare_figures": "Mamoré River: compare the same reach and channel display",
+    "print_page_start": true
+  },
+  {
+    "id": "rs-chesapeake-ice",
+    "chapter": "Explain change on Earth",
+    "title": "Same bay, different Landsat band numbers",
+    "deck": "Match wavelengths before comparing images. Match the shoreline before interpreting bright patches.",
+    "kind": "text",
+    "panels": [
+      [
+        "Translate the bands",
+        "Landsat 1 MSS: green 4, red 5, near infrared 6. Landsat 8/9 OLI: green 3, red 4, near infrared 5. Read each caption’s three band numbers in display red, green, blue order."
+      ],
+      [
+        "Look at location as well as tone",
+        "Find the Potomac mouth, the large tributary entering from the left near the middle. In the 1977 view, compare the broad pale strip along the opposite bay shore with the pale inland patch in the upper left. Similar shades can represent different surfaces. Both views are mosaics, each assembled from scenes acquired over two days."
+      ]
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/chesapeake-ice-1977.jpg",
+        "source_id": "rs-chesapeake-ice-1977",
+        "caption": "Feb 7–8, 1977 · Landsat 1 MSS · RGB: 6–5–4.",
+        "alt": "A pale strip lines the right side of the central bay; much of the inland upper-left corner is also pale.",
+        "width_pt": 232,
+        "height_pt": 220,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/observations/chesapeake-ice-2026.jpg",
+        "source_id": "rs-chesapeake-ice-2026",
+        "caption": "Feb 4–5, 2026 · Landsat 8/9 OLI · RGB: 5–4–3.",
+        "alt": "The same bay outline is visible, but much of the middle channel is dark; broad pale patches remain on land.",
+        "width_pt": 232,
+        "height_pt": 220,
+        "after_panel": 0
+      }
+    ],
+    "compare_figures": "Chesapeake Bay in two February windows",
+    "print_page_start": true,
+    "question": "90-second station: Which wavelengths go into display red, green, and blue in each image? Which of the two pale patches in the 1977 view better supports an ice-on-water interpretation, and why? What evidence would you want before calling the difference between the mosaics a long-term trend?",
+    "answer": "Both recipes assign near infrared to red, visible red to green and visible green to blue. The pale strip lies on the water side of the shoreline and is consistent with bay ice; the inland patch is consistent with snow. Two winter windows show different conditions, not a trend. Compare many winters at similar dates, applying the same bay boundary and ice criteria. Account for sensor bandpass, spatial detail, coverage and acquisition dates before comparing ice-covered area.",
+    "sources": [
+      "R01",
+      "S05",
+      "S-CHESAPEAKE-ICE"
+    ]
+  },
+  {
+    "id": "rs-hazards",
+    "print_page_start": true,
+    "chapter": "Explain change on Earth",
+    "title": "Match change evidence to the process",
+    "deck": "Use different sensors for heat, surface shape, water and motion.",
+    "kind": "text",
+    "panels": [
+      [
+        "Volcanoes, wildfires and landslides",
+        "Thermal or suitable shortwave infrared observations can indicate hot areas; cloud, saturation and other warm surfaces constrain interpretations. Optical observations may show distinct burn scars or a newly bare landslide slope. Near-infrared and shortwave-infrared imagery or a second date helps separate change from naturally bare ground. InSAR can detect coherent range change, if surfaces and imaging geometry permit."
+      ],
+      [
+        "Glaciers, rivers and growing settlements",
+        "Track matching ice features over repeat images to estimate horizontal glacier motion or compare a glacier terminus with the same season in another year. A branching network shows where water drains. To test for sediment movement, align two images on fixed landmarks and look for a migrating bank or a growing bar. New pavement or subdivisions may support an urbanization inference; forest loss or fragmentation can reduce habitat even without a dramatic change in average greenness."
+      ],
+      [
+        "Damage and recovery require a timeline",
+        "Before/after imagery can locate burn scars, floodwater, slope failure or changed infrastructure. A third observation may distinguish temporary water from permanent conversion. Combining consistent images with gauges, field reports, weather, and terrain gives a stronger case than treating any one dataset as ground truth."
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": ["Observation", "Competing explanation", "Measurement that separates them"],
+      "rows": [
+        ["A dark patch appears after heavy rain.", "Permanent water or radar shadow can also look dark.", "Compare same-orbit radar before the storm and during recession. Check terrain and a nearby gauge."],
+        ["A pale lobe lies below a steep slope.", "Bare ground may be old. Brightness alone gives no date.", "Look for a new scar uphill and a new deposit below it in aligned images from either side of the suspected slide."],
+        ["A river bar looks wider at the second date.", "Lower water can expose sediment already there.", "Compare bank position and exposed area at similar river stages, keeping the image scale fixed."]
+      ]
+    },
+    "question": "A glacier front sits farther upslope in two late-summer images taken five years apart. Does that mean every piece of glacier ice flowed uphill?",
+    "answer": "No. The terminus position is a balance of ice flow and loss; it can retreat uphill even as ice flows downslope. Track individual recognizable features separately to estimate ice motion, and compare imagery taken under comparable seasonal conditions.",
+    "sources": [
+      "R01",
+      "S08",
+      "S19",
+      "S20",
+      "S30",
+      "S33",
+      "S34"
+    ]
+  },
+  {
+    "id": "rs-columbia-glacier",
+    "chapter": "Explain change on Earth",
+    "title": "Read the retreat of Columbia Glacier",
+    "deck": "A moving ice front and moving glacier ice are not the same observation.",
+    "kind": "text",
+    "panels": [
+      [
+        "Two dates from the same instrument",
+        "Both false-color scenes are from Landsat 5 TM. In the 1986 image the connected ice reaches farther down the central inlet. Follow that same inlet in the 2011 image rather than comparing scattered ice or seasonal snow."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "Find fixed landmarks on either side of the inlet. Use them to compare the connected glacier front in both images.",
+          "In 2011 dark water reaches much farther inland where continuous ice was visible in 1986. Exposed rock belts are also more widespread near the former ice margins.",
+          "NASA reported over 20 km of retreat by 2011. The scenes are from different months, so differences in snow cover on the slopes are not all long-term glacier loss."
+        ]
+      ],
+      [
+        "Separate motion from a changing boundary",
+        "Ice can continue flowing downhill while the terminus retreats uphill as ice is lost faster than it is supplied. To track the ice itself, follow a recognizable ice feature in closer-spaced images."
+      ]
+    ],
+    "question": "The 2011 view is brighter cyan on some high slopes. Does that rule out retreat? Which evidence should you use instead?",
+    "answer": "No. Seasonal snow can alter brightness or cover at high elevations. Compare the position of the connected ice front relative to the same inlet and landmarks; a series of images from matching seasons would help check the long-term trend.",
+    "sources": [
+      "S29"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/columbia-1986.jxl",
+        "caption": "July 28, 1986 · Landsat 5 TM. In the central channel, connected blue ice reaches toward the bottom of the view.",
+        "alt": "False-color Alaska view: snow and ice are cyan; at the center a broad connected tongue fills much of the inlet.",
+        "width_pt": 290,
+        "print_width_pt": 290,
+        "height_pt": 151,
+        "after_panel": 0,
+        "source_id": "rs-columbia-1986"
+      },
+      {
+        "file": "assets/observations/columbia-2011.jxl",
+        "caption": "May 30, 2011 · Landsat 5 TM. Dark water now fills much of the central inlet previously occupied by connected ice.",
+        "alt": "Same Alaska view in 2011. The central dark channel is now open farther inland and the connected glacier front is much higher in the view.",
+        "width_pt": 290,
+        "print_width_pt": 290,
+        "height_pt": 151,
+        "after_panel": 0,
+        "source_id": "rs-columbia-2011"
+      }
+    ],
+    "compare_figures": "Trace the same central inlet on both dates",
+    "print_page_start": true
+  },
+  {
+    "id": "rs-blackhawk-landslide",
+    "chapter": "Explain change on Earth",
+    "title": "Recognize a landslide deposit in perspective",
+    "deck": "An oblique view explains the shape but can play tricks on size and distance.",
+    "kind": "text",
+    "panels": [
+      [
+        "Look across Lucerne Valley",
+        "Terra ASTER data were used to make a south-looking perspective view of the Blackhawk landslide in California. The hummocky tongue in the lower foreground is the deposit; the mountain front rises behind it."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "Trace the deposit’s boundary and look for the raised, uneven surface. It differs in shape and texture from the branching stream channels on nearby slopes.",
+          "Imagine rotating the scene to look down from above. The deposit would still be broad and lobate, but the foreground would not look artificially larger than distant features.",
+          "The picture supports a debris deposit but cannot reveal the date or exact trigger of the ancient slide. Material tests, field mapping and other evidence are needed for a cause."
+        ]
+      ],
+      [
+        "Decide what to measure",
+        "Use a dated, georeferenced overhead image or mapped boundary with a scale for area. For monitoring a recent slide, compare matched before/after images and collect field evidence where safe."
+      ]
+    ],
+    "question": "A student draws a ruler line across the foreground and another of the same length along the distant ridge. Can the two ground distances be assumed equal?",
+    "answer": "No. Perspective changes apparent scale with distance and relief. Use an overhead map with known horizontal scale, or a measured DEM and correctly georeferenced coordinates.",
+    "sources": [
+      "S09",
+      "S30"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/blackhawk-aster.jxl",
+        "caption": "Terra ASTER perspective view from September 22, 2014. The rough lobe at lower center is the mapped deposit, not the entire mountain slope.",
+        "alt": "Oblique view with mountains behind a broad hummocky lobe protruding into smoother land at lower center.",
+        "width_pt": 325,
+        "print_width_pt": 325,
+        "height_pt": 245,
+        "after_panel": 0,
+        "source_id": "rs-blackhawk-aster"
+      }
+    ]
+  },
+  {
+    "id": "rs-forest-pattern",
+    "chapter": "Explain change on Earth",
+    "title": "Recognize fragmentation in a forest landscape",
+    "deck": "Shape and connectivity can matter more than average greenness.",
+    "kind": "text",
+    "panels": [
+      [
+        "A false-color view near Santa Cruz",
+        "On September 30, 2017, Sentinel-2A imaged a patchwork in Bolivia. To the east (right) of the Río Grande, look for straight-edged fields and spoke-like patterns. Compare those shapes with curved rivers and less regular areas."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "The rectangular and radial patterns support a human land-use interpretation; one color alone does not tell us that a particular crop is present.",
+          "A road or cleared strip through forest can divide formerly connected habitat. Equal remaining forest area can be arranged in one block or scattered patches with very different connections.",
+          "One snapshot shows the current pattern. For a clearing rate, compare consistently classified, same-season observations across several known dates and verify uncertain edge pixels."
+        ]
+      ],
+      [
+        "Test a habitat inference",
+        "Patch shapes are a clue, not proof of species loss. Species records, habitat requirements, and field observations help establish what fragmentation means for particular organisms."
+      ]
+    ],
+    "question": "Two landscapes each retain half their forest. In one, the forest is a single connected block; in the other, it is split by fields and roads. What important difference can the one-half figure hide?",
+    "answer": "It hides fragmentation, distance between habitat patches, and whether a species can move between them. Map patch boundaries and connections, then check the organism’s needs instead of inferring abundance from area.",
+    "sources": [
+      "S06",
+      "S31"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/santa-cruz-sentinel.jxl",
+        "caption": "September 30, 2017 · Sentinel-2A false color, Bolivia. Match the curving Río Grande at center to the regular fields on its right. Geometric shapes remain useful in grayscale.",
+        "alt": "False-color scene with the Río Grande winding from top to bottom near the center. The right-hand area has many rectilinear fields and radial farm patterns.",
+        "width_pt": 402,
+        "print_width_pt": 402,
+        "height_pt": 232,
+        "after_panel": 0,
+        "source_id": "rs-santa-cruz-sentinel"
+      }
+    ]
+  },
+  {
+    "id": "rs-classify",
+    "chapter": "Explain change on Earth",
+    "title": "Turn measurements into land-cover classes",
+    "deck": "Class labels summarize observations; they are not always ground truth.",
+    "kind": "text",
+    "panels": [
+      [
+        "Supervised versus unsupervised",
+        "Supervised classification uses labeled examples to train a rule; a poor or unrepresentative training set makes poor labels. Unsupervised classification groups similar signal patterns without training labels first; people still interpret or name the groups afterward. In either case validate against independent, representative observations and watch mixed pixels."
+      ],
+      [
+        "What the Land Cover Change Index says",
+        "NLCD maps land cover across the conterminous United States (CONUS). The Legacy NLCD Land Cover Change Index summarizes the types of mapped change that happened at least once across product epochs. Theme priority can hide lower-priority changes at the same pixel; use the legend and dates for the product edition. Its class is not the number of changes, their dates, or necessarily the direction of every transition. The separate change-count and individual land-cover layers answer different questions. Annual NLCD is a newer suite with distinct products."
+      ],
+      [
+        "Worked example: read a code, not a count",
+        "In the Legacy 2016 index, code 2 means a change to or from water between at least one pair of adjacent map epochs. It does not mean two changes. Match the pixel across individual class maps to determine which transition happened and when it first appears. A class transition can suggest habitat change, but does not tell you which species gained or lost habitat."
+      ]
+    ],
+    "question": "A pixel is mapped as water at both ends of the Legacy 2016 time series, yet its index is 2. Give a sequence of classifications that explains this.",
+    "answer": "An intermediate map can show land between maps showing water. The water-to-land and land-to-water transitions qualify for this index class even though the endpoints match. The code itself gives neither dates nor a count. Check the actual epoch maps, and validate against independent evidence if it matters.",
+    "sources": [
+      "R01",
+      "S14",
+      "S15",
+      "S22"
+    ]
+  },
+  {
+    "id": "rs-nlcd-map",
+    "chapter": "Explain change on Earth",
+    "title": "Read a real land-cover map before calling change",
+    "deck": "A thematic class display is not a photograph or a history.",
+    "kind": "text",
+    "panels": [
+      [
+        "Lake Stevens, Washington",
+        "The USGS Annual NLCD example assigns a predominant land-cover class to each mapped cell. Find the lake near the center, the branching developed pattern to its west, and more continuous forest patches toward the right."
+      ],
+      [
+        "Worked example: follow the evidence",
+        [
+          "Match the patterns against the legend: blue is open water, red tones are the more developed categories, and green shades distinguish forest classes in this particular map.",
+          "Compare the same cells across dates to test a trend. A mapped developed class near the shore is not itself evidence that the land changed recently.",
+          "This is an Annual NLCD land-cover map. An annual change layer, a pair of annual class maps, and the Legacy Land Cover Change Index answer different questions; always identify the product and period first."
+        ]
+      ],
+      [
+        "Check the boundary pixels",
+        "Features smaller than a mapped cell can be mixed, and two similar classes can be mislabeled. Validate suspected urban growth with same-location older maps, clearer imagery, or independent surveys."
+      ]
+    ],
+    "question": "You see two red blocks by the lake. A teammate says two new neighborhoods were built this year. Name two missing pieces of evidence.",
+    "answer": "You need a comparison date and evidence that the same locations changed class; you also need independent checks that the mapped developed classes correspond to actual new buildings rather than mixed pixels or relabeling. The single image shows mapped cover, not annual construction counts.",
+    "sources": [
+      "S14",
+      "S15",
+      "S32"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/lake-stevens-nlcd.jxl",
+        "caption": "USGS Annual NLCD classification near Lake Stevens. The center lake is open water; the road grid lies to its west and a broad evergreen forest patch lies to its east. This is a class map, not a change map.",
+        "alt": "Classified Lake Stevens map with blue open water in the middle, red development west of the lake, and a broad patch of dark green evergreen forest on the right. The original legend is at lower left.",
+        "width_pt": 420,
+        "print_width_pt": 420,
+        "height_pt": 270,
+        "after_panel": 0,
+        "source_id": "rs-lake-stevens-nlcd",
+        "detail": {
+          "crop": [
+            0.0,
+            0.625,
+            0.204,
+            1.0
+          ],
+          "label": "Map legend (enlarged)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rs-station-mixed",
+    "chapter": "Practice like a station",
+    "title": "Three stations: choose, measure, defend",
+    "deck": "Allow roughly four minutes each. Attempt all parts before opening the reasoning.",
+    "kind": "text",
+    "panels": [
+      [
+        "Directions",
+        "Work without the answer first. Underline the requested quantity, state what the sensor actually measures, then show your evidence and one important limitation. The scenarios below are original training cases, not official test items."
+      ],
+      [
+        "Questions",
+        [
+          "After severe rain, thick cloud persists over a river. A Landsat natural-color scene from yesterday, a new Sentinel-1 SAR scene, and a GOES cloud image are offered. Which gives the strongest direct evidence of today’s possible surface inundation? What non-flood feature can mimic the expected return?",
+          "At 1:50,000 a map segment is 3.0 cm long and elevation rises 90 m between its endpoints. Calculate horizontal distance and percent grade. Explain why the contour interval alone would not be enough.",
+          "A hot-looking patch is bright red in a palette, and then the same shape becomes blue after changing the palette. Separately, two pixels at the edge of an NLCD class change. What two checks do you need before claiming newly developed land?"
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "Use Sentinel-1: radar reaches the surface through most cloud. Shadows, calm ponds or smooth dry land can mimic weak floodwater returns. Check terrain and a pre-storm pass.",
+          "3.0 × 50,000 cm = 150,000 cm = 1,500 m. Grade = 100 × 90/1,500 = 6%. Contour interval gives vertical change per step, not the horizontal distance.",
+          "Check the color key, unit and measured quantity. Then compare class labels and dates at the same sites and independently verify borderline pixels. Warm does not mean developed."
+        ]
+      ]
+    ],
+    "question": "What do all three stations have in common?",
+    "answer": "Each case starts with what the display directly measures. Show evidence before drawing a conclusion.",
+    "sources": [
+      "R01",
+      "S02",
+      "S08",
+      "S13",
+      "S14"
+    ]
+  },
+  {
+    "id": "rs-station-disagreement",
+    "chapter": "Practice like a station",
+    "title": "Three stations: diagnose disagreement",
+    "deck": "Choose the next observation that would actually discriminate between your explanations.",
+    "kind": "text",
+    "panels": [
+      [
+        "Directions",
+        "The products below are not necessarily wrong. They may describe different properties, scales, dates or viewpoints. Answer with an explicit comparison rather than a satellite name alone."
+      ],
+      [
+        "Questions",
+        [
+          "A 280 K idealized cloud top is observed at night. Estimate its peak emission wavelength with b = 2,900 micrometer kelvin. Can a natural-color daytime method simply be reused at night?",
+          "A radar altimeter at nominal 800 km height reports a corrected round-trip travel time of 0.00530 s. Approximate range using 300,000 km/s. Assuming near-nadir geometry and a common reference, estimate surface height. Why is range not itself height?",
+          "An InSAR product suggests the surface moved away from the satellite. A classified optical map still shows forest at the same spot. Explain why both results can coexist. What evidence would support a claim of vertical subsidence?"
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "2,900/280 is about 10.4 micrometers. Thermal emission can be sensed at night; conventional natural color relying on reflected sunlight cannot simply be reused.",
+          "Range = 300,000 × 0.00530/2 = 795 km. Estimated height = 800 − 795 = 5 km. Range measures the sensor-to-surface path; height is measured relative to a declared reference.",
+          "Land cover can stay classified as forest while the surface moves or the radar signal changes. The radar measures line-of-sight change and can be influenced by the atmosphere and coherence. Compare another viewing direction or ground benchmarks and check that the change is persistent."
+        ]
+      ]
+    ],
+    "question": "What mistake links the altimeter and InSAR questions?",
+    "answer": "Both can be misread as direct measurements of height or vertical motion. The instrument measures a path length or a change along its viewing direction. Convert to an Earth-referenced claim only with the needed geometry and checks.",
+    "sources": [
+      "R01",
+      "S07",
+      "S08",
+      "S11",
+      "S18"
+    ],
+    "note": "Practice notes: Use the remaining space to sketch one explanation and write what evidence would distinguish it from an alternative.",
+    "print_page_start": true
+  }
+]

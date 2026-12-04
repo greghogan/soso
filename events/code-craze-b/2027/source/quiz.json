@@ -1,0 +1,150 @@
+{
+  "rapid": [
+    {
+      "prompt": "A robot faces west and turns left once. What direction does it face?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correct": 1,
+      "feedback": "On a compass, west rotates counterclockwise to south.",
+      "code": ""
+    },
+    {
+      "prompt": "Which operator gives the remainder of 19 divided by 4?",
+      "options": [
+        "19 / 4",
+        "19 // 4",
+        "19 % 4",
+        "19 * 4"
+      ],
+      "correct": 2,
+      "feedback": "Percentage-sign modulo returns 3. Floor division returns 4.",
+      "code": ""
+    },
+    {
+      "prompt": "What protection is directly supplied by encrypting a message with a strong scheme and keeping the key secret?",
+      "options": [
+        "Confidentiality",
+        "Public authorship",
+        "A verified recipient address",
+        "A shorter message"
+      ],
+      "correct": 0,
+      "feedback": "Encryption protects readability from parties lacking the key. Authentication may need a separate guarantee.",
+      "code": ""
+    },
+    {
+      "prompt": "Which split gives a stronger check for a classifier intended for completely new recordings?",
+      "options": [
+        "Split each recording across training and test",
+        "Train and test on identical audio",
+        "Use the longest clip for both",
+        "Hold out entire recording sessions"
+      ],
+      "correct": 3,
+      "feedback": "Holding out sessions reduces shared noise, background and microphone artifacts.",
+      "code": ""
+    },
+    {
+      "prompt": "What result does Python give for range(2, 5) when expanded in a loop?",
+      "options": [
+        "2, 3, 4, 5",
+        "3, 4, 5",
+        "2, 3, 4",
+        "2, 5"
+      ],
+      "correct": 2,
+      "feedback": "Start is included and stop is excluded.",
+      "code": ""
+    },
+    {
+      "prompt": "Which two credentials represent different factor categories?",
+      "options": [
+        "Two passwords",
+        "Password and a security key",
+        "Two challenge questions",
+        "Two memorized PINs"
+      ],
+      "correct": 1,
+      "feedback": "A remembered password is knowledge. A security key uses possession.",
+      "code": ""
+    }
+  ],
+  "deliberate": [
+    {
+      "prompt": "What appears on the single printed output line?",
+      "options": [
+        "12",
+        "57",
+        "75",
+        "An input error"
+      ],
+      "correct": 1,
+      "feedback": "Both raw inputs are strings, so + concatenates them as 57.",
+      "code": "a = \"5\"\nb = \"7\"\nprint(a + b)"
+    },
+    {
+      "prompt": "The accepted range is 0 through 10 inclusive. Which replacement for the predicate matches the requirement?",
+      "options": [
+        "n >= 0 or n <= 10",
+        "0 < n < 10",
+        "0 <= n <= 10",
+        "n == 0 or n == 10"
+      ],
+      "correct": 2,
+      "feedback": "The chained comparison requires both inclusive bounds.",
+      "code": "if n >= 0 or n <= 10:\n    print(\"accepted\")"
+    },
+    {
+      "prompt": "What value is returned to a caller of score(4)?",
+      "options": [
+        "4",
+        "5",
+        "None",
+        "An undefined name error"
+      ],
+      "correct": 2,
+      "feedback": "Printing has a side effect. Without an explicit return the value sent to the caller is None.",
+      "code": "def score(value):\n    print(value + 1)"
+    },
+    {
+      "prompt": "What is printed after the loop?",
+      "options": [
+        "0",
+        "3",
+        "8",
+        "11"
+      ],
+      "correct": 2,
+      "feedback": "The loop adds 0, 3 and 5. Negative input is skipped, so the final total is 8.",
+      "code": "total = 0\nfor item in [0, 3, -2, 5]:\n    if item < 0:\n        continue\n    total += item\nprint(total)"
+    },
+    {
+      "prompt": "At 5.2 cm on the Iris sample there are 7 true positives, 3 false negatives and no false positives. What is recall?",
+      "options": [
+        "7/7",
+        "7/10",
+        "17/20",
+        "3/10"
+      ],
+      "correct": 1,
+      "feedback": "Recall uses all ten actual positives as its denominator. 7/7 is precision.",
+      "code": ""
+    },
+    {
+      "prompt": "Which input best isolates a wrong maximum initialized to zero?",
+      "options": [
+        "[4, -8]",
+        "[0, 3]",
+        "[1, 2]",
+        "[-9, -2]"
+      ],
+      "correct": 3,
+      "feedback": "The correct maximum is -2. Starting at 0 can incorrectly return 0 when every value is negative.",
+      "code": ""
+    }
+  ]
+}

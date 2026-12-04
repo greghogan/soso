@@ -1,0 +1,668 @@
+{
+  "lessons": [
+    {
+      "id": "jcc-categories",
+      "chapter": "Walk into the build with two plans",
+      "title": "Pack for the category announced after impound",
+      "deck": "One on-site challenge is selected based on tournament level. Bring raw materials for the category or categories that can occur.",
+      "panels": [
+        [
+          "Follow the 2027 category split",
+          "Regionals use Category 1, the unknown mass. State uses Category 2, the mixed coins. Nationals may use either. The supervisor announces the selected category after impound. Confirm whether your tournament offers this featured trial and check its posted instructions. Up to two students may participate. Allow approximately 50 minutes overall and at most 30 minutes to construct the device."
+        ],
+        [
+          "Measure the outside with the lid fully seated",
+          "The rectangular materials box is limited to 32.0 × 26.0 × 47.0 cm outside, including the lid, with all materials inside and the lid fully closed. A 430 × 240 × 305 mm outside box fits the limits, but handles, hinges and actual internal dimensions decide the fit. Test-close the actual packed box and measure fixed protrusions. Carry non-electronic hand tools in a separate impounded container. Use each tool for its intended function, then return it to the tool container."
+        ],
+        [
+          "Keep construction and operation separate",
+          "Build on site using items from the impounded materials box. Make it free-standing, use only the specified Scotch tape, masking tape or duct tape for adhesion, and keep liquids, electronics and electricity out. Use mechanical connections such as screws or slots where tape would creep. Wear the specified Category B impact goggles during setup and operation. Show the supervisor the moving clearances, retained parts and stable base at the required safety inspection."
+        ],
+        [
+          "Wisconsin organizer example",
+          "Wisconsin allows an otherwise legal item packed in the materials box to double as a tool and device part. An item from the separate tool box still cannot stay in the device. Wisconsin also permits pre-glued parts and joints, but no glue in the materials box or during the build. Check your own host’s guidance before relying on these allowances."
+        ],
+        [
+          "Put older plans in context",
+          "National 2009 challenges used different material requirements, timing and scoring. The current coin task covers nickels, dimes and quarters. Current mass measuring lasts two minutes. Reuse a pivot or routing idea after checking it against today’s kit, challenge and procedures."
+        ]
+      ],
+      "question": "The divider to your materials box is a steel ruler from the tool case. Can it remain as a structural rail after the build? What must be impounded?",
+      "answer": "A tool can serve its intended measuring function only. Build the rail from an ordinary piece of material packed with the other parts. Impound the closed materials box and its contents, and the separate tool container.",
+      "sources": [
+        "JC-RULES",
+        "JC-TRIAL",
+        "JC-EYE",
+        "JC-HIST",
+        "JC-WI-FAQ"
+      ]
+    },
+    {
+      "id": "jcc-kit",
+      "chapter": "Walk into the build with two plans",
+      "title": "Choose stock that fits both plans",
+      "deck": "Use one base and one set of bracing materials where practical. Dry-pack the longest pieces and budget the small items explicitly.",
+      "panels": [
+        [
+          "Stock a common flat base",
+          "Measure a 360 × 235 × 12 mm plywood panel and two 365 × 22 × 22 mm straight wood post blanks against the inside of your actual box. Add short hardwood cleats, raw diagonal braces, lidded parts cups, washers, machine screws, nuts, wood screws, cord, 3 mm panel stock, card, thin clear plastic sheet and the allowed tape. Use separate containers within the materials box for small parts. Show how every piece stays within the fully closed box."
+        ],
+        [
+          "Reserve the mass hardware",
+          "Pack a straight 410 × 26 × 18 mm beam blank, short steel rod for a pivot, stock for a captive sliding saddle and check reference, a spare saddle, and ordinary stock for a sling. A school workshop can compare the repeatability of a sliding saddle with a fixed-arm pan before practice. Ask the tournament how it interprets everyday reference objects or calibration pieces under the balance-weight prohibition before selecting the event kit."
+        ],
+        [
+          "Reserve the coin hardware",
+          "Pack a 330 × 105 mm backing blank, three approximately 95 × 75 × 45 mm empty containers, three chute blanks, stock for a smooth continuous track, two ledge blanks, a card sheet for liners and sturdy bracing. The sorter needs no scale, electronics or commercial sorting parts. Keep device stock and tool roles visibly separate."
+        ],
+        [
+          "Compare a removable gauge with direct layout",
+          "A shop-only gauge with 19.5 and 22.7 mm steps can speed repeated practice. A printed gauge can be made flat, with enough wall thickness to resist bending. Measure its steps with a caliper, compare them to the nominal dimensions, and reject a rounded edge or a step more than 0.2 mm off. In competition a hand ruler, mechanical caliper or a locally approved dedicated measuring aid belongs with tools and comes off the build. A marked square and repeated measurements give the same layout without a print."
+        ]
+      ],
+      "question": "A nominal 430 mm outside box gives 415 mm inside with the lid closed. Does the 410 mm beam fit on paper, and what further check matters?",
+      "answer": "Length alone gives 5 mm nominal clearance. Test the actual board with its end shape, the lid hardware, the packaging and the other pieces installed. Verify the external size with the full box closed.",
+      "sources": [
+        "JC-RULES",
+        "JC-TOOLS"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Kit part",
+          "Mass device",
+          "Coin device"
+        ],
+        "rows": [
+          [
+            "Base and braces",
+            "Catch lateral sway and support the pivot",
+            "Support the deck and leave all bins removable"
+          ],
+          [
+            "Cord and small hardware",
+            "Cradle attachment and slider capture",
+            "Mechanical deck fastening and removable bin stops"
+          ],
+          [
+            "Dedicated pieces",
+            "Beam, captive pivot, cradle and sliders",
+            "Backing, window edges, feed rail and chutes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jcc-tiers",
+      "chapter": "Walk into the build with two plans",
+      "title": "Protect the tier before optimizing points",
+      "deck": "The challenge outcome and rule compliance determine the starting tier. Each category then uses its own ranking fields.",
+      "panels": [
+        [
+          "Classify the outcome",
+          "Tier 1 is compliant and accomplishes the challenge. Tier 2 is compliant and falls short. Tier 3 accomplishes the challenge with a violation. Tier 4 has a violation and falls short. Compliance and success are distinct facts. An unauthorized change after construction moves a team one tier lower than it would otherwise rank. The text gives no additional tier below Tier 4. Record the underlying facts and follow the supervisor’s decision."
+        ],
+        [
+          "Know how the judge recognizes success",
+          "For mass, produce a real device-based measurement, explain how you obtained it, and give the supervisor the written mass and object. For sorting, finish with at least one correctly sorted coin of each denomination in its labeled bin. A clean full path to just two bins is an incomplete challenge."
+        ],
+        [
+          "Keep the two heights separate",
+          "The height used for Tiers 2 and 4 is from the floor to the device’s highest point. The coin sorter’s slot height is from the floor to the bottom of the hopper entry. Measure and record them separately. Review the supervisor’s recorded data. If a team appeals, the device, materials and box stay in the event area."
+        ]
+      ],
+      "question": "A compliant sorter finishes with 465 cents correctly binned but misses every dime. Another compliant sorter gets one of each denomination and 335 cents total. Which starts in the better tier?",
+      "answer": "The 335-cent device meets the each-denomination threshold and starts in Tier 1. The 465-cent device starts in Tier 2 because no dime reached its assigned bin. Tier ranking comes before comparison of within-tier values.",
+      "sources": [
+        "JC-RULES",
+        "JC-CORRECTIONS"
+      ]
+    },
+    {
+      "id": "jcc-torque",
+      "chapter": "Measure an unknown mass",
+      "title": "Turn two positions into a mass",
+      "deck": "A fixed cradle applies force along one vertical line. The force from a sliding reference has a different lever arm at every reading.",
+      "panels": [
+        [
+          "Use the line of force",
+          "At the level reading, the suspended object pulls down. Its torque about the fulcrum equals its mass times gravitational acceleration times the horizontal distance from the axis to the suspension line. On the opposite side the slider torque changes as it moves. The target mass and reference share the same gravitational acceleration, so it cancels when you compare the two."
+        ],
+        [
+          "Subtract the empty reading",
+          "Balance the empty cradle, beam and slider at position x₀. Add a known check mass, balance again and record the check position. Put the unknown object in the same suspended cradle during the scored measurement and read the unknown position. Use the same slider, pivot, cradle setting and level datum for all three readings. Subtraction removes the constant torque from the empty cradle, the beam and any fixed trim."
+        ],
+        [
+          "Worked example · balance an unknown",
+          "With a 200 g check mass, an empty position of 25 mm and a check position of 100 mm, an unknown position of 167 mm gives 200 × (167 − 25)/(100 − 25) = 378.7 g. Treat the decimal as arithmetic precision. The announced reporting precision and the repeatability of your instrument decide the written form."
+        ]
+      ],
+      "question": "An empty position of 22 mm moves to 82 mm with a 100 g reference. An unknown moves the same slider to 136 mm. Find the mass and explain what the empty reading removes.",
+      "answer": "The result is 100 × (136 − 22)/(82 − 22) = 190 g. Each difference measures a torque change from the same empty rig, so beams, cradle and fixed trim need not be weighed separately.",
+      "sources": [
+        "JC-TORQUE",
+        "JC-RULES"
+      ],
+      "figure": {
+        "file": "assets/diagrams/torque.svg",
+        "alt": "Beam pivot with the suspended cradle on one side, the slider locations on the other, and their vertical force lines.",
+        "caption": "Measure slider positions from one fixed mark and find the change from the unloaded balance point. Read the beam at the same angle each time.",
+        "after_panel": 0,
+        "width_pt": 450,
+        "print_width_pt": 450
+      },
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "m_{u}=m_{c}\\,\\frac{x_{u}-x_{0}}{x_{c}-x_{0}}",
+          "mathml": "<mrow><msub><mi>m</mi><mi>u</mi></msub><mo>=</mo><msub><mi>m</mi><mi>c</mi></msub><mfrac><mrow><msub><mi>x</mi><mi>u</mi></msub><mo>−</mo><msub><mi>x</mi><mn>0</mn></msub></mrow><mrow><msub><mi>x</mi><mi>c</mi></msub><mo>−</mo><msub><mi>x</mi><mn>0</mn></msub></mrow></mfrac></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "jcc-mass-frame",
+      "chapter": "Measure an unknown mass",
+      "title": "Keep the long object clear of the tower",
+      "deck": "The cradle hangs from one point and holds the long axis across the beam. Put upright posts on the reference side to leave room under the load end.",
+      "panels": [
+        [
+          "Lay out the frame",
+          "On the 360 × 235 mm base, locate the support pair about 145 mm toward the reference side of the pivot and about 75 mm on either side of the beam centerline. Keep their lower edges clear of the load envelope. Make two stiff triangular cantilever cheeks from wood stock and screw them to cleats and posts during the build. Mount a smooth captive 6 mm steel pivot between the cheeks at approximately 365 mm above the base. Shim the frame square and keep the axis horizontal. Never rely on a single tape joint to suspend the object."
+        ],
+        [
+          "Fit a low cradle and stops",
+          "Hang one short yoke and a sling with two spaced support straps to keep a long object level. Aim for a cradle bottom about 45 mm above the floor and attach the suspension at the 45, 75 or 100 mm test-arm position selected during the build. At the shortest arm, a centered 250 mm-wide load can extend 80 mm onto the reference side. Keep tower faces at least 130 mm onto that side. Sight the outline both above the cradle and from the end. Verify room for strap movement. Add fixed soft-lined stops so an out-of-balance beam cannot send the cradle into the floor."
+        ],
+        [
+          "Assemble without locking in twist",
+          "Line up the two cheek holes by using the pivot rod during fit-up before tightening the post and brace screws. Remove the rod and confirm the beam moves freely through a small, repeatable angle. Capture the rod at both ends. Set a stationary pointer and a mark on the beam so you can approach the same level from either direction. Verify that both stops leave free room around the level mark."
+        ],
+        [
+          "Proof the frame from low height",
+          "At practice start with a compact light bag, use an adult-supervised incremental load, and keep a catching tray just beneath the suspended payload. Stop for screw movement, play, increasing deflection or base rocking. For the long surrogate, also check the full 100 cm crosswise span and when only part of the load has reached the sling. Before tournament operation ask for the supervisor’s inspection. Support the test object with two hands and keep fingers clear of the balance stops."
+        ]
+      ],
+      "question": "The 250 mm wide load straddles its hanging line, 45 mm to the load side of the pivot. How far can its near edge reach onto the reference side when centered? What can invalidate the nominal clearance?",
+      "answer": "The near edge is 125 − 45 = 80 mm onto the reference side. Check the actual load shape, sling angle and swing, as well as protruding fasteners. A bowed or swinging load can contact the frame despite the nominal 50 mm gap to the nearest tower face.",
+      "sources": [
+        "JC-RULES",
+        "JC-TORQUE"
+      ],
+      "figure": {
+        "file": "assets/diagrams/mass-frame.svg",
+        "alt": "Elevation and plan locate the base, cantilever support, sling payload envelope, and braced reference-side posts.",
+        "caption": "Starting dimensions in millimeters. The 1000 mm object dimension runs across the beam, beyond the base.",
+        "after_panel": 0,
+        "width_pt": 450,
+        "print_width_pt": 450
+      }
+    },
+    {
+      "id": "jcc-mass-calibration",
+      "chapter": "Measure an unknown mass",
+      "title": "Choose a range that gives a long readable travel",
+      "deck": "A small slider and a longer load arm improve low-mass sensitivity. A bigger slider and a shorter load arm make room for a heavy object.",
+      "panels": [
+        [
+          "Plan overlapping travel ranges",
+          "Use the beam from roughly 140 mm on the load side to 270 mm on the reference side. Mark the 45, 75 and 100 mm test positions. Aim for a zero near 20–25 mm on the slider rail and physical travel up to 250 mm. Use three separate slider setups in shop testing. In competition build and zero the chosen one before the end of construction. The guide’s range table uses effective slider masses that include the carrier. Nominal movement follows test arm divided by effective slider mass."
+        ],
+        [
+          "Choose reference stock with the organizer",
+          "Do not use commercial scales or their components, commercial balance weights or pre-measured physics masses. An example training reference is a counted roll-free batch of ordinary U.S. nickels using the Mint’s nominal 5.00 g each. The organizer should confirm whether these are admissible as the team’s calibration reference. Practice with outside verification at home and plan an approved alternative before relying on the design at a meet. Use a centered batch of clean pieces, with no wrapper mass included. Handle a loose batch in the same fixed cradle by keeping the container in place for zero and reference."
+        ],
+        [
+          "Read from both directions",
+          "Approach level from the lower and higher reading sides with the same test load. Record both positions. A persistent gap suggests pivot friction or a sliding mount that binds. Mark the bracket endpoints and use their midpoint only if the range is acceptable for your target error. Recheck zero after a different load or after settling. Move a larger reference check mass into the cradle when feasible to make the calibration denominator large."
+        ],
+        [
+          "Worked example · estimate reading sensitivity",
+          "A heavy setup with a 45 mm load arm and 400 g effective slider moves about 0.1125 mm for each gram of load. A one-millimeter reading error then corresponds to about 8.9 g of unknown mass with other readings held fixed. The light setup moves roughly 3.33 mm per gram and is worth using for a small object. Changing arm or slider requires a fresh calibration."
+        ]
+      ],
+      "question": "A heavy setup reaches a zero near 23 mm and ends at 250 mm. Use the 45 mm load arm and 400 g slider estimate to see whether a 2000 g check is within modeled travel. Name one reason it might still fail the physical test.",
+      "answer": "The needed movement is 2000 × 45/400 = 225 mm, giving 248 mm. That leaves only 2 mm to the stop. Slider mass, the zero position, frame bending or safe end clearance can remove the margin. Move zero nearer the start or increase the effective slider mass, then rerun calibration and proof the range.",
+      "sources": [
+        "JC-RULES",
+        "JC-TORQUE",
+        "JC-MINT"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Setup for shop trials",
+          "Load arm",
+          "Nominal slider",
+          "Approx. travel per gram"
+        ],
+        "rows": [
+          [
+            "Fine · test about 10–60 g",
+            "100 mm",
+            "30 g",
+            "3.33 mm/g"
+          ],
+          [
+            "Middle · test about 55–300 g",
+            "75 mm",
+            "120 g",
+            "0.625 mm/g"
+          ],
+          [
+            "Heavy · test about 250–2000 g",
+            "45 mm",
+            "400 g",
+            "0.1125 mm/g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jcc-mass-alternatives",
+      "chapter": "Measure an unknown mass",
+      "title": "Compare a sliding beam with equal-arm substitution",
+      "deck": "Both plans need a supported load and an accepted mass reference. The quickest operation depends on how much usable reference stock you can pack.",
+      "panels": [
+        [
+          "Assemble the equal-arm alternative",
+          "Use the same tower and a centered pivot with two 120 mm hanger marks. Use two low trays or suspended slings. Add fixed trim before testing to make the two empty sides balance. Choose an adjustable basket if the reference objects are small. Add reference batches in practice until the pointer brackets level. A 5 g nominal fine step yields up to about 2.5 g quantization error if the bracket is valid."
+        ],
+        [
+          "Make the comparison fair",
+          "At home use three blind masses in the overlap of both methods, then one near each target endpoint. Alternate which method goes first and repeat each mass three times. Record the time from placement to handoff, signed mass error, zero spread and any contact. A consistent error of the same sign suggests calibration or a shifted load line. Wide spread at the same mass suggests friction or inconsistent reading."
+        ],
+        [
+          "Test reference uncertainty separately",
+          "The U.S. Mint reports a −0.80% mean weight change for the isolated incumbent struck quarter group after 320 hours in a simulated wear test. The value is specific to that test, and it does not predict the loss in a team’s loose change. If a hypothetical 200 g reference had a measured 0.8% deficit, entering 200 g instead of 198.4 g would bias results upward by about 0.81%. Contrast that systematic error with jitter from reading a scale line."
+        ]
+      ],
+      "question": "A nominal 100 g reference really has mass 99 g. Does entering 100 g bias the sliding-beam result upward or downward when all position readings are correct?",
+      "answer": "It biases the result upward by the factor 100/99, about 1.01. You multiply the measured displacement ratio by a reference value that is too large. A longer calibration travel will not fix the reference mass.",
+      "sources": [
+        "JC-TORQUE",
+        "JC-MINT",
+        "JC-WEAR"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Method",
+          "What helps",
+          "First comparison"
+        ],
+        "rows": [
+          [
+            "Sliding calibrated beam",
+            "Less reference stock than one-to-one weighing",
+            "Bracket the two range ends and compare approach directions"
+          ],
+          [
+            "Equal-arm substitution",
+            "Direct sum of reference masses",
+            "Time the addition of batches and check enough mass is on hand"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jcc-mass-score",
+      "chapter": "Measure an unknown mass",
+      "title": "Demonstrate the mass and hand off both items",
+      "deck": "The supervisor reveals the object just before the build, announces reporting precision, and supplies the object and writing sheet for the run.",
+      "panels": [
+        [
+          "Plan from shape without handling the object",
+          "Available test masses span 10.0–2000.0 g and can reach 25 × 25 × 100 cm. You may see the object before building but may not touch it before your construction period ends. Use its visible dimensions to leave clearance and judge which pre-rehearsed range can cover a plausible mass. Pack an overlapping range solution before arriving."
+        ],
+        [
+          "Rehearse the two minutes",
+          "Put the object in the completed device, read the level position and have your partner compute the mass and prepare the written result. State which values were measured and why motion of the slider corresponds to mass. Give the written mass and test object back to stop the timer. Prepare the device before the construction cutoff. A guessed value or an unconnected visual estimate cannot demonstrate the challenge. Keep intermediate digits during calculation. Round the written value at the precision announced for the run."
+        ],
+        [
+          "Worked example · error and tie",
+          "The official reading is 640 g and the team submits 646 g at the required precision. Absolute error is 6 g, so the Tiers 1 and 3 raw score is 4994. If handoff took 84.18 s, 35.82 s remains and Category 1 truncates the tie field to 35 s. Tiers 2 and 4 use the highest point of the device above the floor."
+        ],
+        [
+          "Decide what a full-scale reading means",
+          "A slider at its end stop has not necessarily reached equilibrium. Note whether the pointer actually brackets level. If it does not, report that the load is beyond the calibrated range instead of extrapolating from the mechanical stop. During practice find the largest load that still balances with visible clearance. Choose the range for a wide or poorly known load during construction and fall back to a wider calibrated rig only when that plan can be built and checked within the allotted time."
+        ]
+      ],
+      "question": "Two Tier 1 teams each miss the mass by 4 g. Their elapsed times are 73.99 and 74.01 seconds. Find their whole seconds remaining and the winner of the tie.",
+      "answer": "Both earn 4996. The first has 46.01 seconds remaining, recorded as 46. The second has 45.99 remaining, recorded as 45. The first wins the tie.",
+      "sources": [
+        "JC-RULES",
+        "JC-CORRECTIONS",
+        "JC-PRECISION"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 2,
+          "tex": "\\text{score}=5000-\\left|m_{\\mathrm{official}}-m_{\\mathrm{measured}}\\right|",
+          "mathml": "<mrow><mtext>score</mtext><mo>=</mo><mn>5000</mn><mo>−</mo><mo>|</mo><msub><mi>m</mi><mtext>official</mtext></msub><mo>−</mo><msub><mi>m</mi><mtext>measured</mtext></msub><mo>|</mo></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "jcc-coin-gates",
+      "chapter": "Sort a mixed five-dollar batch",
+      "title": "Separate diameter from thickness",
+      "deck": "Use a rolling coin’s diameter to choose its route. A leaning coin that loses its back support can tip through a low window.",
+      "panels": [
+        [
+          "Read the Mint dimensions",
+          "A circulating dime has a nominal diameter of 17.91 mm, a nickel 21.21 mm, and a quarter 24.26 mm. Thickness order is dime 1.35 mm, quarter 1.75 mm, nickel 1.95 mm. A mixed stack is a feed problem. Diameter is the sorting signal in this design."
+        ],
+        [
+          "Put the smaller window upstream",
+          "Start with a 19.5 mm height for the dime window and 22.7 mm for the nickel window, measured up the backing face from the rolling surface. A dime can pass the first height and a nominal upright nickel still contacts the backing above that window. At the second height the nickel can tip through and a nominal quarter still has support. A quarter rolls to the end. Round edges and confirm window height across its length."
+        ],
+        [
+          "Allow for orientation and speed",
+          "The geometric clearances are only about 1.5–1.7 mm. A coin that leans the wrong way, bounces, or leans more within the plane as it rolls can pass the wrong limit. A coin traveling too fast can cross an opening before it tips. Run the single-coin sequence slowly and then at target pace. Adjust pitch and window length one at a time during practice."
+        ]
+      ],
+      "question": "Both larger coins are bypassing the dime window, but dimes skip it at high feed rate. Which two changes could you test one at a time without increasing the chance a nickel fits the opening?",
+      "answer": "Lower the approach speed or lengthen the opening along the track while keeping its height fixed. Run the same mixed sequence after each change and also track coins that arrive at the window touching one another.",
+      "sources": [
+        "JC-MINT",
+        "JC-RULES"
+      ],
+      "figure": {
+        "file": "assets/diagrams/coin-gates.svg",
+        "alt": "Three coin diameter silhouettes align at a rolling surface below 19.5 and 22.7 millimeter gate limits.",
+        "caption": "The U.S. Mint publishes the nominal diameters. Window heights are starting dimensions for the proposed sorter.",
+        "after_panel": 0,
+        "width_pt": 450,
+        "print_width_pt": 450
+      }
+    },
+    {
+      "id": "jcc-coin-build",
+      "chapter": "Sort a mixed five-dollar batch",
+      "title": "Build a continuous track through two open windows",
+      "deck": "A single hopper leads to a rolling rail. Two windows send dimes and nickels behind the panel. The terminal ramp carries quarters to their bin.",
+      "panels": [
+        [
+          "Cut and stiffen the backing",
+          "Clamp the 330 × 105 mm backing stock flat. Mark a shared track line, a first opening from 55 to 120 mm along the rolling direction and a second from 156 to 221 mm. Use the specified gate heights along the backing face. A hand-cut notch from the lower edge gives a clean opening. Bolt or lash a stiff top strip to keep the remaining backing straight. Make the edges smooth and start within ±0.3 mm of each nominal window height. Check the opening at three positions."
+        ],
+        [
+          "Fit a narrow continuous rail",
+          "Run a smooth narrow ledge along the bottom of the backing. It projects about 2–3 mm toward the coin side and stays flush with the backing edge toward the discharge side, so a tipping coin can drop behind the board. Support it from below through the window sections without filling the discharge path. Start with about 10° of lean toward the backing and 12° of descent along the track. A 300 mm horizontal run drops about 64 mm at that pitch. Check straightness across the joint before tightening the braces."
+        ],
+        [
+          "Install the bins and chute separators",
+          "Center the first and second catch chutes beneath their windows on the discharge side and guide the track end to the third bin. Use cardstock flaps that end inside each open rim and add fixed dividers between discharge lanes. Leave space to withdraw each labeled bin from the side after timing without moving the sorter. Check the tallest coin can pass the hopper entry and verify which lower rim the supervisor uses for slot height."
+        ],
+        [
+          "Set a one-coin entry",
+          "Make a single hopper slot roughly 27 mm wide in the coin plane and start with about 2.2–2.4 mm depth normal to the coin face. Feed a nickel with no squeeze. Try two dimes together and check the slot rejects the stack without wedging, then test worn and slight burr examples in practice. Round the inlet edges and leave room for fingers to let go of a coin without touching the device. At the meet present coins one at a time from the unsorted mix."
+        ]
+      ],
+      "question": "A nickel fits the hopper but both nickels and quarters skip into the dime bin after the rail flares rearward at the first window. Is changing only the labeled window height a sound first repair?",
+      "answer": "First restore the tangent line and rail width. A flare can let a larger coin tip or fall before its top is supported by the backing. Verify a rigid, continuous tangent line, then measure the height and retest each denomination.",
+      "sources": [
+        "JC-RULES",
+        "JC-MINT"
+      ],
+      "figure": {
+        "file": "assets/diagrams/coin-track.svg",
+        "alt": "Inclined coin track with one feed slot, two backed cutouts, three discharge paths and bins labeled dime, nickel and quarter.",
+        "caption": "Dimensions along the rolling surface govern window length and spacing. The side inset shows how a coin leans on the backing above an opening.",
+        "after_panel": 0,
+        "width_pt": 450,
+        "print_width_pt": 450
+      }
+    },
+    {
+      "id": "jcc-coin-alternatives",
+      "chapter": "Sort a mixed five-dollar batch",
+      "title": "Choose a feed method by following where coins stall",
+      "deck": "A controlled hand feed reduces overlap. A pour needs a device that singulates mixed coins before their first size decision.",
+      "panels": [
+        [
+          "Compare with a two-stage flat sliding deck",
+          "A backup build uses two separate 65 mm-long floor openings with longitudinal rails, 19.55 and 22.75 mm wide, along a 26 mm centered approach. Use smooth sheet stock and a guide at the entry to put each coin on the centerline. The first opening sends dimes downward, the second nickels, and the end sends quarters. Start the deck at 15° inclination, brace both rails, and verify support on both sides before depending on any bridge. At the second opening a nominal quarter centered in the opening has just 0.755 mm overlap on each side. More lateral offset than that can remove one side of support."
+        ],
+        [
+          "Work the two-rate comparison",
+          "Run 10 loose coins through each opening at wide spacing and record where each stops. Repeat with 20 in random order at 0.8 s spacing, then at 0.55 s spacing. Use a practice-side timer. Track first bad location, correct value, per-denomination completion and time after the last release before bins are settled. If errors rise at the second window only, inspect the second discharge before changing the upstream feeder."
+        ],
+        [
+          "Test a pour feeder as its own mechanism",
+          "Pour into a shallow gravity tray that presents one layer to a narrow exit. A fixed roof sets a single thickness gap, but overlaps can arch at its mouth and jam the run. Use the same mixed batch and at least three repeats at each feed strategy. Compare no-touch clears and coins correctly binned when you call Stop or reach 60 s. Prefer the simpler single hand-feed when it meets the timing and sort reliability targets."
+        ]
+      ],
+      "question": "A dime falls through the 19.55 mm flat opening when centered. What is the nominal side allowance before it can touch one edge? Why is that geometry alone insufficient?",
+      "answer": "The allowance is (19.55 − 17.91)/2 = 0.82 mm. Friction, tip angle, centerline drift, coin wear and travel time over the gap also affect whether it falls before reaching the far edge.",
+      "sources": [
+        "JC-RULES",
+        "JC-MINT"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feed and gate",
+          "Potential gain",
+          "First failure to separate"
+        ],
+        "rows": [
+          [
+            "Edge roll · hand feed",
+            "Track guides the coin to both windows",
+            "Bounce over the back-support gap versus a blocked chute"
+          ],
+          [
+            "Flat deck · hand feed",
+            "Fast stock layout and accessible openings",
+            "Off-center coin losing one rail before a drop"
+          ],
+          [
+            "Tray and single-layer throat",
+            "Less hand motion per coin",
+            "An overlap bridging the throat before any gate"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jcc-coin-score",
+      "chapter": "Sort a mixed five-dollar batch",
+      "title": "Count only coins in their assigned bins",
+      "deck": "The tournament supplies quarters, dimes and nickels totaling 500 cents. Every team receives the same mix. The team has one minute from first entry.",
+      "panels": [
+        [
+          "Run without directing individual routes",
+          "All coins enter the one hopper. Teams may feed them one by one or pour them together. You cannot sort them by hand before feeding. Once the first coin enters, keep hands off the sorter until sorting is complete. Call “Stop” once you finish early to claim remaining time. At the minute, stop sorting and count only coins already in a bin. Remove the labeled bins and hand them to the supervisor after timing."
+        ],
+        [
+          "Compute the verified fields",
+          "Count each dime, nickel and quarter in its correct bin and convert them to cents. Verify at least one of each to qualify for success tiers. Measure slot height from the floor to the bottom of the entry. Record remaining time rounded to whole seconds for Category 2. Ties use higher slot height, then higher correct value, then higher bonus seconds. Use highest device height for Tiers 2 and 4. For an exact half-second, the national measurement policy rounds to an even retained digit."
+        ],
+        [
+          "Worked example · interpret a bin audit",
+          "An original five-dollar practice mix is 10 quarters, 15 dimes and 20 nickels, for 45 total coins. If 9 quarters, 13 dimes and 18 nickels reached their correct bins, 445 cents count. With Stop at 53.2 seconds, 6.8 seconds remain and the rounded time is 7 seconds. At 0.9 s between releases, 45 coins require about 39.6 s from first to last release, plus the tail travel."
+        ],
+        [
+          "Verify the total separately",
+          "Science Olympiad’s September 22 entry identifies a corrected equation for Tiers 1 and 3. The equation image on that page requires sign-in as checked November 30. This guide and the offline tool retain the verified fields and tie order. Obtain the applicable equation from the organizer before using a combined total or trading slot height against mis-sorts."
+        ]
+      ],
+      "question": "In the 45-coin practice mix, every quarter, 14 dimes and 18 nickels arrive before Stop. One additional nickel lands after time. What correct value counts, and has the device met the three-denomination threshold?",
+      "answer": "Record 25 × 10 + 10 × 14 + 5 × 18 = 480 cents. The late nickel earns nothing. All three denominations are present, so the performance meets the success threshold. The supervisor assigns rule compliance and the final score.",
+      "sources": [
+        "JC-RULES",
+        "JC-CORRECTIONS",
+        "JC-HIST",
+        "JC-PRECISION"
+      ]
+    },
+    {
+      "id": "jcc-mass-rehearsal",
+      "chapter": "Rehearse the build and judge handoff",
+      "title": "Run the two-minute measurement with a hidden mass",
+      "deck": "Use a partner who knows the official mass and announces precision but does not coach the build. Practice moving a surrogate safely before timing the handoff.",
+      "panels": [
+        [
+          "Case A · compare both ends of the range",
+          "Use a narrow light object of known mass and a separate long surrogate with known mass. Keep their true values hidden. Start with box closing, tool separation and check-in. With the chosen fixture built, complete zero and two reference checks during construction and record the measured spread. Run the unknown after construction. Compare the measured and official values only after handoff."
+        ],
+        [
+          "Case B · diagnose a repeatable bad reading",
+          "For a practice pair at 350 g, cross the same level pointer from both directions. Suppose you get 347, 352, and 348 g in three trials. Record the signed errors and range. Then try deliberate centering changes to tell pivot friction apart from load contact. Treat these numbers as an exercise. Bring the completed reusable log to the review with your partner."
+        ]
+      ],
+      "question": "In the 350 g practice case, find the signed errors and range. Which quick check can identify drift in the empty balance point?",
+      "answer": "Errors are −3, +2 and −2 g, and the observed range is 5 g. Rebalance the empty fixture and compare with the original zero from both approach directions. A shifted zero points to drift or a changed setup. A wide approach gap suggests friction.",
+      "sources": [
+        "JC-RULES",
+        "JC-TORQUE"
+      ],
+      "worksheet": {
+        "id": "jcc-mass-log",
+        "title": "Blind mass and calibration log",
+        "purpose": "Coach records hidden mass and reporting precision. Builders complete the setup fields and then run the timed handoff.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Before the build",
+            "fields": [
+              {
+                "label": "Object envelope and planned clearance",
+                "lines": 2
+              },
+              {
+                "label": "Range and rider, load-arm setting, reference material and accepted mass",
+                "lines": 2
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Runs and readings",
+            "columns": [
+              "Run",
+              "Empty / check (mm)",
+              "Loaded (mm)",
+              "Reported (g)",
+              "Official (g)",
+              "Time (s)"
+            ],
+            "widths": [
+              0.09,
+              0.22,
+              0.18,
+              0.17,
+              0.17,
+              0.17
+            ],
+            "rows": 5,
+            "row_height_pt": 31
+          },
+          {
+            "kind": "fields",
+            "title": "After the handoff",
+            "fields": [
+              {
+                "label": "Repeatability or signed bias, suspected cause, next controlled change",
+                "lines": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "jcc-coin-rehearsal",
+      "chapter": "Rehearse the build and judge handoff",
+      "title": "Run the full batch with one known failure inserted",
+      "deck": "Alternate a high-count mix that tests feed rate and a quarter-heavy mix that exposes costly misroutes.",
+      "panels": [
+        [
+          "Work the batch arithmetic",
+          "The 45-coin standard case has 10 quarters, 15 dimes and 20 nickels. A longer case has 4 quarters, 10 dimes and 60 nickels, or 74 total coins. The first-to-last release interval is about 58.4 s at 0.8 s spacing for 74 coins. That leaves only 1.6 s for the final chute travel and Stop. A third case has 17 quarters, 5 dimes and 5 nickels, for 27 total coins. Shuffle every batch."
+        ],
+        [
+          "Score the run before diagnosing it",
+          "A coach records first entry, Stop or cutoff, per-denomination counts and the first visible failure. Freeze and inspect the bins, then use a separate training run for close-up replay. Try a slightly lower angle only after recording the current fail point. Match coin order between comparisons to distinguish sequence effects from a meaningful change."
+        ],
+        [
+          "Rehearse a clear two-person role split",
+          "One student feeds and the second watches the last destination and calls Stop when sorted. During the build, assign frame and measurement to one person and the backing, gauges and bin access to the other. Exchange one alignment check before the last five minutes. Keep the judging measurement separate from adjustments."
+        ],
+        [
+          "Insert one known routing fault in practice",
+          "After a complete baseline run, place a removable folded-card obstruction inside the empty nickel chute before the next practice run starts. Leave the two gates unchanged. Feed the same ordered, mixed batch without touching the device. Record whether the first failed nickel clears its gate, stops in the chute or bounces into another bin. Remove the obstruction after the run, then repeat the original setup to see whether normal behavior returns. Use this drill to distinguish catching from sorting."
+        ],
+        [
+          "Budget the last five construction minutes",
+          "At 25 minutes, aim to have a free-standing frame, two openings, an uninterrupted rail and three removable bins. Spend the last five minutes verifying the required labels, the direction of lean, and whether the narrowest coin path stays clear. At home take one test coin through each route before committing to the final angle. At the tournament use practice coins only if the organizer permits that check. The design and procedure must be complete by construction cutoff."
+        ],
+        [
+          "Worked example · recover enough throughput",
+          "The 74-coin batch takes 58.4 s to feed at 0.8 s intervals. If a trial measures 2.6 s from the last release to the last coin arriving, the finish is about 61.0 s. To preserve 4 s for the tail and the call, the feed interval must average at most 56/73, or about 0.77 s. Compare 0.75 s at the same angle and batch order with 0.80 s. Keep the faster rhythm only if all three routes continue to deliver their coins."
+        ]
+      ],
+      "question": "Run A sorts 445 cents but misses every dime. Run B sorts 415 cents and has all three denominations. Leaving the start or stop time unknown, which device should you retest before changing hopper height?",
+      "answer": "Retest A to restore the missing dime route. Under otherwise compliant conditions A has not met the challenge threshold, while B has. The next comparison should isolate whether the first drop misses or the dime chute delivers to the wrong place.",
+      "sources": [
+        "JC-RULES",
+        "JC-CORRECTIONS",
+        "JC-MINT"
+      ],
+      "worksheet": {
+        "id": "jcc-coin-log",
+        "title": "Coin flow and bin audit",
+        "purpose": "Use one row per comparable run. Record what changed and leave the slots and bins untouched until the run ends.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Hold constant",
+            "fields": [
+              {
+                "label": "Batch composition and order, approach geometry, window heights, feed mode",
+                "lines": 2
+              },
+              {
+                "label": "Slot and device heights (cm), run condition being tested",
+                "lines": 2
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Runs and correct bin counts",
+            "columns": [
+              "Run",
+              "Nickels",
+              "Dimes",
+              "Quarters",
+              "Correct value (¢)",
+              "Stop (s)"
+            ],
+            "widths": [
+              0.1,
+              0.14,
+              0.14,
+              0.15,
+              0.24,
+              0.23
+            ],
+            "rows": 5,
+            "row_height_pt": 31
+          },
+          {
+            "kind": "fields",
+            "title": "First failure and next change",
+            "fields": [
+              {
+                "label": "Earliest jam or wrong route, remaining coins, outcome and next controlled test",
+                "lines": 3
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

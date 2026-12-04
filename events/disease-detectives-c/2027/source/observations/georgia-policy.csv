@@ -1,0 +1,6 @@
+wbgt_band_f,post_to_pre_rate_ratio,ci_95_low,ci_95_high
+below 82.0,0.29,0.16,0.53
+82.0 to 86.9,0.65,0.39,1.07
+87.0 to 89.9,0.23,0.10,0.53
+90.0 to 92.0,,,
+above 92.0,,,

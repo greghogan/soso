@@ -1,0 +1,37 @@
+{
+  "name": "Remote Sensing B",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "remote-sensing-study.json",
+      "Study guide",
+      "Read satellite imagery, maps, and datasets as evidence about a changing Earth."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/observable-earth-cover.svg"
+  },
+  "cover_questions": {
+    "study": "What changed on Earth, and how can you tell?"
+  },
+  "introduction": "Remote Sensing turns light, heat, radar echoes, and maps into testable claims about Earth.",
+  "interactive_descriptions": {
+    "study": "Use the color edition where thematic classes differ only in hue. In the offline Sacramento Valley station, compare two Landsat views and check your evidence against the worked reasoning."
+  },
+  "cover_purposes": {
+    "study": "Connect patterns on a map to physical measurements, then test your interpretation."
+  },
+  "interactive_assets": [
+    "assets/observations/sacramento-before.jxl",
+    "assets/observations/sacramento-after.jxl"
+  ],
+  "models": [
+    {
+      "path": "interactives/compare.html",
+      "title": "Sacramento Valley change station",
+      "description": "Slide between two Landsat views and separate a visible change from what it can prove."
+    }
+  ],
+  "compact_print_sources": true
+}

@@ -1,0 +1,181 @@
+{
+  "lesson_imports": {
+    "shared": "events/hovercraft-b/2027/source/hover-build.json"
+  },
+  "lessons": [
+    {
+      "id": "hover-event",
+      "chapter": "Design for the track and inspection",
+      "title": "Carry nickels through a timed lane",
+      "deck": "Choose a load and speed that your craft can repeat after impound.",
+      "panels": [
+        [
+          "Competition task",
+          "Two teammates prepare one self-propelled, air-levitated device. The supervisor supplies a 185 cm timed segment and announces one target time for everyone. In Division C it is 6.0–26.0 s, with 1.0 s steps at Regionals and 0.5 s at State and National tournaments. Teams may adjust and run their device during an eight-minute window."
+        ],
+        [
+          "What changed since 2026",
+          "The event now scores distance out of 40, time out of 40 and retained nickels out of 20. The 2026 bonus-target decision is gone. Division C retains its 6–26 s range. The time increments are finer at Regionals and States. A ramp halves the distance component and removes all mass credit on its run."
+        ],
+        [
+          "What enters the event area",
+          "Impound the vehicle, spares, and all notes or calibration sheets you will use. Keep the batteries stored separately for inspection. Tools and up to two Class III calculators need not be impounded. Tools do not ride on a run and cannot use lasers. Bring Category B eye protection. The supervisor supplies the masses, track, and ramp."
+        ]
+      ],
+      "question": "You have a 2026 bonus-target prediction chart and a 2027 table of speed and load settings. Which helps you choose the run after impound?",
+      "answer": "Use the impounded 2027 table. The current score uses the best single run, including mass, with no separate bonus target. A useful table predicts the whole run and records finish reliability at each load.",
+      "sources": [
+        "H-RULES",
+        "H-HISTORY",
+        "H-CHECK",
+        "H-EYE"
+      ]
+    },
+    {
+      "id": "hover-envelope",
+      "include": "shared"
+    },
+    {
+      "id": "hover-safety",
+      "include": "shared"
+    },
+    {
+      "id": "hover-pressure",
+      "include": "shared"
+    },
+    {
+      "id": "hover-plan",
+      "include": "shared"
+    },
+    {
+      "id": "hover-skirt",
+      "include": "shared"
+    },
+    {
+      "id": "hover-current",
+      "include": "shared"
+    },
+    {
+      "id": "hover-bays",
+      "include": "shared"
+    },
+    {
+      "id": "hover-choices",
+      "include": "shared"
+    },
+    {
+      "id": "hover-observed",
+      "include": "shared"
+    },
+    {
+      "id": "hover-yaw",
+      "include": "shared"
+    },
+    {
+      "id": "hover-fixture",
+      "include": "shared"
+    },
+    {
+      "id": "hover-calibrate",
+      "chapter": "Calibrate load, heading and runtime",
+      "title": "Bracket the target with repeatable settings",
+      "deck": "A calibration table should reveal missed starts, stalling, and shifts across batteries and surfaces.",
+      "panels": [
+        [
+          "Calibrate two controls in order",
+          "Use the lift-only balance procedure at low, medium and high payload. Retain only packages that lift and start reliably, including under a battery that has already completed several runs. At each retained load, bracket the target with two or more thrust settings or repeatable setbacks. Record three launches for each pair before estimating a median."
+        ],
+        [
+          "Find the slow range without relying on a stall",
+          "Across 1.85 m, 6 and 26 s mean 0.308 and 0.071 m/s. Test 22 and 26 s in both headings with a partly discharged pack. Tune for continuous motion. Record launch delay, both half-lane times and all stalls."
+        ],
+        [
+          "Model an interpolation locally",
+          "At one load and unchanged setback, suppose detent 2 takes 10.6 s and detent 3 takes 13.8 s. A 12.0 s target lies 1.4 s into the 3.2 s interval, or about 44% of the way from detent 2 to 3 if the response is locally linear. With discrete clicks, score both adjacent settings and select using completion history. Do not extrapolate from the fast end to a slow unseen target."
+        ]
+      ],
+      "question": "At the same load, detent 2 completes in 10.6, 10.8, 11.0 s. Detent 3 completes in 12.0 and 12.4 s but stalls once. The target is 12 s. What should you record before selecting your first setting?",
+      "answer": "Record all three outcomes per detent and the time deviations among completions. Detent 3 gets closer when it finishes and has one demonstrated stall. Detent 2 has the better observed finish record in this small sample. A repeated target-oriented calibration on a second surface helps distinguish an occasional rail event from a marginal low-thrust condition.",
+      "sources": [
+        "H-RULES",
+        "H-TRACK",
+        "H-WEBINAR",
+        "H-BOOK"
+      ],
+      "worksheet": {
+        "id": "hover-test-log",
+        "title": "Calibration trial log",
+        "purpose": "Use one copy per surface and battery state. Enter stalls and no-starts as well as completions.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Setup",
+            "fields": [
+              {
+                "label": "Track surface, lane slope and battery ID",
+                "lines": 1
+              },
+              {
+                "label": "Cushion setup, estimated tare and start setback",
+                "lines": 1
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Trials",
+            "columns": [
+              "Cargo (g)",
+              "Setting",
+              "Launch delay (s)",
+              "Run time or stop",
+              "Short (cm)",
+              "Retained coins / rolls"
+            ],
+            "widths": [
+              0.13,
+              0.12,
+              0.16,
+              0.22,
+              0.14,
+              0.23
+            ],
+            "rows": 6,
+            "row_height_pt": 35
+          },
+          {
+            "kind": "fields",
+            "title": "Compare",
+            "fields": [
+              {
+                "label": "Repeat the bracketing settings and record what changed",
+                "lines": 2
+              }
+            ]
+          }
+        ],
+        "paragraph_gap_pt": 5
+      }
+    },
+    {
+      "id": "hover-walk",
+      "include": "shared"
+    },
+    {
+      "id": "hover-complete",
+      "include": "shared"
+    },
+    {
+      "id": "hover-partial",
+      "include": "shared"
+    },
+    {
+      "id": "hover-penalty",
+      "include": "shared"
+    },
+    {
+      "id": "hover-choice",
+      "include": "shared"
+    }
+  ]
+}

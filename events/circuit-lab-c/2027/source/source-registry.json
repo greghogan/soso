@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Circuit Lab C, C16–C17",
+      "author": "Science Olympiad"
+    },
+    {
+      "id": "P-C-GULL",
+      "title": "2025–2026 GullSO Circuit Lab Invitational",
+      "url": "https://drive.google.com/drive/folders/1rgYOuLSE0nN4YiokMhNHmRTtzo2EBsHw",
+      "locator": "Question 51 and corresponding scoring key, historical loaded-divider station",
+      "author": "Tomi Chen and Krish Shah"
+    },
+    {
+      "id": "R02",
+      "title": "2027 Circuit Lab C rule clarifications",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "September 30, 2026 (transistor logic) and October 28, 2026 (inductance exclusion)",
+      "author": "Science Olympiad"
+    },
+    {
+      "id": "S03",
+      "title": "Circuit Lab C event resources",
+      "url": "https://www.soinc.org/circuit-lab-c",
+      "locator": "National supervisor practice presentation 15 and the previous-season practice sets",
+      "author": "Science Olympiad"
+    },
+    {
+      "id": "S-C-FIELD",
+      "title": "Electric field",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+      "locator": "University Physics Volume 2, §5.4, component addition of source fields",
+      "author": "OpenStax"
+    },
+    {
+      "id": "S-C-74HC74",
+      "title": "SNx4HC74 dual positive-edge-triggered D flip-flops",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hc74.pdf",
+      "locator": "Rev. F, §§6.7, 6.9 and 7, timing requirements, switching characteristics and test waveforms",
+      "author": "Texas Instruments"
+    },
+    {
+      "id": "S-C-HAZARDS",
+      "title": "Glitches and hazards in digital circuits",
+      "url": "https://web.cecs.pdx.edu/~mperkows/CLASS_573/febr-2007/hazards.pdf",
+      "locator": "Figure 1-3, static-1 hazard from reconverging paths",
+      "author": "John Knight, Carleton University"
+    },
+    {
+      "id": "S-C-3904",
+      "title": "2N3904 NPN general-purpose amplifier",
+      "url": "https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf",
+      "locator": "Electrical characteristics and Figures 1–2, gain and collector–emitter saturation",
+      "author": "onsemi"
+    },
+    {
+      "id": "S-C-3906",
+      "title": "2N3906 PNP general-purpose transistor",
+      "url": "https://www.onsemi.com/download/data-sheet/pdf/2n3906-d.pdf",
+      "locator": "Electrical characteristics, active gain and saturation test conditions",
+      "author": "onsemi"
+    },
+    {
+      "id": "S-C-AMP-COOKBOOK",
+      "title": "Analog Engineer’s Circuit Cookbook: Amplifiers",
+      "url": "https://www.ti.com/design-development/analog-circuits.html",
+      "locator": "Basic amplifier circuits, buffer, inverting and noninverting stages; comparator circuits",
+      "author": "Texas Instruments"
+    },
+    {
+      "id": "S-C-AMP-OFFSET",
+      "title": "Inverting op amp with non-inverting positive reference voltage",
+      "url": "https://www.ti.com/tool/CIRCUIT060019",
+      "locator": "CIRCUIT060019, referenced input, resistor ratio and output swing",
+      "author": "Texas Instruments"
+    }
+  ]
+}

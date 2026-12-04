@@ -1,0 +1,1027 @@
+{
+  "lessons": [
+    {
+      "id": "botb-2027-format",
+      "chapter": "Botany in 2027",
+      "title": "Read specimens, diagrams and measurements",
+      "deck": "Botany moves from the published trial section to the regular event slate.",
+      "panels": [
+        [
+          "Format and materials",
+          "The test can use a written paper or a series of stations. A team of up to two has approximately 50 minutes and may bring writing utensils, two Class II calculators and one US Letter sheet printed on both sides. A protector or lamination is permitted. Extra sheets and affixed labels are prohibited."
+        ],
+        [
+          "Returning from the 2026 trial",
+          "The 2026 trial already used one team sheet and two Class II calculators. The 2027 event keeps that allowance and the written-or-station format. The October clarification specifies which land-plant groups to compare. Photographs, slides and graphs are all plausible evidence at a station."
+        ],
+        [
+          "Look for a diagnostic structure",
+          "At a microscope or photo station, identify the orientation and name the visible character that supports the answer. A broken or sterile plant fragment may lack the reproductive structures that distinguish two groups. Use supplied measurements or additional views to resolve the alternatives."
+        ],
+        [
+          "Group the land plants",
+          "Within embryophytes (land plants), the 2027 clarification compares nonseed plants with seed-bearing plants. Mosses and ferns fall on the nonseed side of this comparison, even though they differ in whether they have true vascular tissues. The older word cryptogam has also been applied more broadly to unrelated groups."
+        ]
+      ],
+      "question": "A specimen has vascular tissue and clusters of sporangia on the underside of a frond. Does it fit the seed-bearing or nonseed side of the competition comparison? What character does vascular tissue help you distinguish?",
+      "answer": "The clusters of sporangia on the frond support a fern and hence a nonseed land plant in this comparison. Vascular tissue distinguishes the fern from nonvascular land-plant groups such as mosses. Seed plants also contain vascular tissue, so that feature alone does not identify a fern.",
+      "sources": [
+        "BOT-B-RULE",
+        "BOT-LAND-PLANTS-FAQ"
+      ]
+    },
+    {
+      "id": "bot-cell",
+      "chapter": "Plant cells, organs and tissues",
+      "title": "Relate a plant cell’s structures to water, strength and storage",
+      "deck": "A cell wall bears load. A membrane regulates exchange. A vacuole and a plastid have different jobs.",
+      "panels": [
+        [
+          "Follow pressure across the boundary",
+          "The plasma membrane controls movement of solutes. The cellulose-rich primary wall sets a limit on expansion. When water enters, the vacuole fills and contents exert turgor pressure against the wall. Water loss reduces turgor and can make soft leaves droop even while their walls remain intact."
+        ],
+        [
+          "Find which compartment does the work",
+          "The central vacuole stores water and solutes and can hold pigments. Chloroplasts contain the photosynthetic machinery. Other plastids, including starch-storing amyloplasts, can dominate in non-green organs. Mitochondria support respiration in both green and non-green cells."
+        ],
+        [
+          "Match tissue jobs to cells",
+          "Parenchyma can photosynthesize or store reserves. Collenchyma supports still-growing parts with flexible thickened primary walls. Sclerenchyma can provide stiff support with reinforced secondary walls. A cuticle reduces water loss across the epidermal surface."
+        ]
+      ],
+      "question": "A fresh leaf wilts but its cell walls remain intact. Which property of its cells changed? Would loss of that property alone prove that the membranes were damaged?",
+      "answer": "Turgor fell as the cells lost water. An intact membrane and wall can be present in a low-turgor cell, so wilting alone does not establish membrane damage. Recovery after restoring water supply would support a reversible water deficit.",
+      "sources": [
+        "BOT-BODY"
+      ]
+    },
+    {
+      "id": "bot-root",
+      "chapter": "Plant cells, organs and tissues",
+      "title": "Trace the root from growing tip to the water-absorbing surface",
+      "deck": "Zone, organ and cross-section angle tell you what a root image can show.",
+      "panels": [
+        [
+          "Read along a root",
+          "The root cap protects the tip. Behind it, the apical meristem supplies cells by division, the elongation zone lengthens, and cells farther back differentiate. Root hairs are extensions of epidermal cells in the differentiation region. Their large combined area improves contact with soil. Root hairs are different from lateral roots, which originate deeper in the root."
+        ],
+        [
+          "Read across a root",
+          "The epidermis encloses the cortex. The endodermis borders the vascular cylinder. Its Casparian strip blocks diffusion around the endodermal cells through their walls, forcing transport across a selectively permeable membrane at some point before solutes enter the vascular system. Xylem and phloem occupy the inner region."
+        ],
+        [
+          "Support can differ from storage",
+          "Taproot systems have a dominant primary root. Fibrous systems have many roots of broadly similar size. A carrot stores reserves in a swollen root. A potato tuber has stem nodes and buds, so its underground position is insufficient evidence for root identity."
+        ]
+      ],
+      "question": "A longitudinal root view shows a fuzzy zone just behind a smooth, elongating segment. What are the fuzz and the cells they extend from? What visible feature would favor a lateral root instead?",
+      "answer": "The fuzz is root hairs from epidermal cells. A lateral root is a multi-tissue branch with its own growing apex, rather than a projection from one outer cell.",
+      "sources": [
+        "BOT-ROOT",
+        "BOT-STEM"
+      ]
+    },
+    {
+      "id": "bot-stem-bundles",
+      "chapter": "Plant cells, organs and tissues",
+      "title": "Distinguish stem types from the arrangement of vascular bundles",
+      "deck": "Read a transverse section from its edge to its center before assigning a group.",
+      "panels": [
+        [
+          "Map the whole section",
+          "The epidermis is the outside boundary. In a typical sunflower stem, vascular bundles surround a central pith in a ring. In maize the bundles are distributed across the ground tissue. They need not be evenly spaced. Look for the pattern among several bundles before classifying a section."
+        ],
+        [
+          "Then look within a bundle",
+          "In these stems, xylem is generally toward the center and phloem toward the outside. Vessel lumens can look like large pale circles, but an isolated pale space could be a different tissue feature. Use position, several cells and adjacent tissue. An individual bundle cannot reveal the whole arrangement."
+        ],
+        [
+          "Cross-check a second trait",
+          "One seed leaf, parallel venation and floral parts commonly in threes support monocot identity. Two seed leaves, netted venation and parts commonly in fours or fives support many eudicots. Use a combination of observable characters where exceptions are possible."
+        ]
+      ],
+      "question": "A fragment shows several bundles in a curved row along the edge. The center of the stem is missing. What observation would best distinguish a ring from peripheral crowding?",
+      "answer": "Inspect an intact transverse section through edge and center. Ground tissue without additional bundles in a central pith supports a ring. Bundles also distributed through the interior support the maize-like pattern.",
+      "sources": [
+        "BOT-STEM",
+        "BOT-BODY"
+      ],
+      "compare_figures": "Stem sections · compare the perimeter and interior",
+      "figures": [
+        {
+          "file": "assets/specimens/maize-stem.jpg",
+          "source_id": "botany-maize-stem",
+          "caption": "Maize transverse section. Bundles are dense near the curved perimeter and present farther into the interior. The image shows part of the stem.",
+          "alt": "Maize stem section with numerous dark-stained bundles near its edge and smaller groups seen deeper in the interior.",
+          "after_panel": 0,
+          "print_width_pt": 280
+        },
+        {
+          "file": "assets/specimens/sunflower-stem.jpg",
+          "source_id": "botany-sunflower-stem",
+          "caption": "Sunflower transverse section. Distinct groups make a ring around a wide central pith. These photographs are shown at separate scales.",
+          "alt": "Sunflower stem with a continuous exterior boundary and discrete vascular bundles in a ring.",
+          "after_panel": 0,
+          "print_width_pt": 280,
+          "height_pt": 230
+        }
+      ]
+    },
+    {
+      "id": "bot-secondary-growth",
+      "chapter": "Plant cells, organs and tissues",
+      "title": "Reconstruct growth in length and in width",
+      "deck": "The direction in which cambium adds tissue tells you which material is younger.",
+      "panels": [
+        [
+          "Locate growing regions",
+          "Apical meristems extend root and shoot axes through primary growth. Vascular cambium is a lateral meristem that produces secondary xylem on its inner side and secondary phloem on its outer side. Cork cambium contributes protective tissue to the periderm as stems and some roots widen."
+        ],
+        [
+          "Read a woody cross section",
+          "Wood is secondary xylem. Outer sapwood still transports water in many woody stems, while inner heartwood can function mainly in support. Current sugar transport occupies living phloem outside the vascular cambium. Tree rings reflect differences in xylem formation through a growing season, but missing or false rings are possible."
+        ],
+        [
+          "Separate growth form from ancestry",
+          "Woody stems make substantial lignified support. In a mature woody eudicot, circumferential bands can dominate. Grasses can have strong lignified tissues while retaining a different bundle arrangement and growth pattern. Woodiness by itself does not establish a single lineage."
+        ]
+      ],
+      "question": "A sample from immediately inside the vascular cambium and one deeper in the trunk both contain xylem. Which is ordinarily younger? Which side of the cambium would a new secondary phloem cell occupy?",
+      "answer": "The xylem just inside the cambium is ordinarily younger because the cambium adds to the existing wood from its outer edge. New secondary phloem lies just outside the cambium.",
+      "sources": [
+        "BOT-STEM",
+        "BOT-BODY"
+      ]
+    },
+    {
+      "id": "bot-leaf-section",
+      "chapter": "Plant cells, organs and tissues",
+      "title": "Locate the gas route and the water barriers in a leaf",
+      "deck": "Read the orientation of the tissue before using a “top” or “bottom” label.",
+      "panels": [
+        [
+          "Separate four sites",
+          "The epidermis forms a surface boundary and may carry a protective cuticle. In many horizontally held eudicot leaves, upper palisade mesophyll is tightly packed and rich in chloroplasts, while spongy mesophyll has larger air spaces. A vein contains xylem and phloem. A stoma is a pore controlled by guard cells."
+        ],
+        [
+          "Trace molecules",
+          "Carbon dioxide diffuses from outside through an open pore, across connected air spaces and into photosynthetic tissue. Water delivered by veins evaporates into leaf spaces and can leave through stomata. A change in stomatal aperture can therefore change both gas exchange and water loss."
+        ],
+        [
+          "Use tissue arrangement as evidence",
+          "A floating leaf may have pores mainly on its upper side, where that surface contacts air. Some upright leaves have pores on both sides. Notice which surface is exposed before applying a familiar textbook pattern."
+        ]
+      ],
+      "question": "An unknown floating-leaf section has abundant pores on just one surface. How would you test whether the porous surface is uppermost on the intact plant?",
+      "answer": "Keep the leaf orientation from collection and examine both surfaces, or match the section edge to a known upper-surface view. The expected air-facing position is a hypothesis supported by orientation and pore counts, not by the stain color.",
+      "sources": [
+        "BOT-LEAF",
+        "BOT-WATER"
+      ]
+    },
+    {
+      "id": "bot-tropisms",
+      "chapter": "Plant cells, organs and tissues",
+      "title": "Distinguish directional growth from temporary motion",
+      "deck": "A plant can change shape by uneven growth or by changing cell pressure.",
+      "panels": [
+        [
+          "Track an interval of growth",
+          "For a light-directed shoot response, signal perception can redistribute growth regulation across the shoot. In a typical shoot bending toward one-sided light, greater elongation on the shaded side bends the shoot toward the light. Roots and shoots can respond differently to gravity and plant hormones."
+        ],
+        [
+          "Use a time course",
+          "Reversible leaf movements can depend on turgor rather than growth. Slow, persistent bending and different length changes on the two sides are evidence of uneven growth. Timing alone cannot establish the mechanism."
+        ],
+        [
+          "Distinguish light direction from the day-length cue",
+          "Phototropism uses the direction of a light stimulus. Photoperiod responses depend on day or night duration. In some plants a light interruption during the night changes flowering even when total light energy differs little."
+        ]
+      ],
+      "question": "One shoot tip steadily bends toward a side lamp, and marks 1 cm apart on its shaded side spread farther apart. A neighboring leaf folds and unfolds over minutes with no lasting length change. Which evidence distinguishes the two mechanisms?",
+      "answer": "Permanent unequal spacing of the marks supports differential growth in the shoot. Rapid reversible folding without measured elongation is consistent with pressure-driven movement. Track both sides or inspect the movement region to test the latter inference.",
+      "sources": [
+        "BOT-GROWTH"
+      ]
+    },
+    {
+      "id": "bot-xylem",
+      "chapter": "Water, gases and sugars",
+      "title": "Predict water movement through a plant",
+      "deck": "Water moves from higher to lower water potential through soil, root, xylem and leaf.",
+      "panels": [
+        [
+          "Read the gradient",
+          "Water potential describes the tendency of water to move relative to pure water under reference conditions. Dissolved solutes lower its solute component. Pressure can raise water potential when water is compressed and lower it when a water column is under tension. Compare the total potential, not one contribution in isolation."
+        ],
+        [
+          "Follow cohesion and evaporation",
+          "Evaporation from wet leaf cell walls lowers leaf water potential. Cohesion helps transmit tension through connected xylem water columns. Lignified tracheary cells resist collapse. An air embolism can interrupt a conduit and reduce conductance even when neighboring conduits still carry water."
+        ],
+        [
+          "Work an example",
+          "If soil, root xylem and leaf are at −0.10, −0.30 and −0.80 MPa respectively, water can move toward the leaf along decreasing water potential. Drying or salinizing the soil can lower soil water potential, narrowing or reversing the first step."
+        ]
+      ],
+      "question": "A wet-looking soil is at −0.65 MPa. The nearby root surface is at −0.35 MPa. Which direction is water favored to move across the boundary? What change to the soil could explain the observation?",
+      "answer": "The root surface has the higher potential, so water is favored to move from root toward soil across that boundary. A rise in dissolved solutes can make wet soil have a low water potential. Strong drying can also lower soil water potential by different means.",
+      "sources": [
+        "BOT-WATER"
+      ]
+    },
+    {
+      "id": "bot-phloem",
+      "chapter": "Water, gases and sugars",
+      "title": "Track sugar from a source to changing sinks",
+      "deck": "A source exports sugars. A sink uses or stores them. An organ can change roles.",
+      "panels": [
+        [
+          "Separate loading from long-distance flow",
+          "Loading sucrose at a source can lower water potential in phloem. Incoming water can raise pressure. Unloading and use at a sink can maintain a lower local pressure. Sap flows along that pressure difference through sieve tubes. Individual source-to-sink routes can point upward or downward."
+        ],
+        [
+          "Predict how roles change",
+          "A mature sunlit leaf often exports carbon to young leaves, roots, developing seeds and storage organs. When a stored reserve is mobilized, a formerly importing organ can export to shoots. The current direction of sugar movement follows the source-to-sink relation."
+        ],
+        [
+          "Connect the model to a measurement",
+          "Morning glory experiments measured the properties of transport paths and sap pressure. Those observations let researchers test whether pressure can drive the flow over the relevant distances. A tracer showing where sugar travels establishes direction, while a pressure or resistance measurement addresses the mechanism."
+        ]
+      ],
+      "question": "In spring a seedling sends sugar from a storage organ to new leaves. Later the mature leaves replenish that organ. Identify the source and sink at each time.",
+      "answer": "At first the store is a source and the growing leaves are sinks. Later the mature leaves become sources and the store is a sink. The direction of phloem transport for that pair changes.",
+      "sources": [
+        "BOT-WATER",
+        "BOT-MUNCH"
+      ]
+    },
+    {
+      "id": "bot-gas-exchange",
+      "chapter": "Water, gases and sugars",
+      "title": "Use mass loss and carbon uptake to reason about stomata",
+      "deck": "A rapid change in water loss can give a different answer from growth measured weeks later.",
+      "panels": [
+        [
+          "Distinguish a rate from a total",
+          "Transpiration is water vapor loss. A short trial using mass change estimates total loss from the weighed setup. Covering the pot surface and running a matched pot control help isolate the leaf contribution. Divide the loss by elapsed time, and consider dividing by leaf area for comparisons between sizes."
+        ],
+        [
+          "Test the water–carbon tradeoff",
+          "Drier surrounding air usually increases the vapor pressure difference from a hydrated leaf. Stomata may close, however, so loss need not rise proportionally. Closure can also restrict CO₂ entry. Compare both mass loss and a gas-exchange measure if the question concerns the tradeoff."
+        ],
+        [
+          "Work a matched comparison",
+          "A plant setup loses 6.0 g in 30 min. Its matched pot without a shoot loses 1.5 g in the same interval. Estimated shoot loss is 4.5 g per 30 min, or 9.0 g/h. Pot evaporation must be comparable for that subtraction to hold."
+        ]
+      ],
+      "question": "Two covered setups both lose 3 g per hour. Plant A has half as much leaf area as plant B. Which has the larger loss per unit area, and what other observation would directly support a stomatal explanation?",
+      "answer": "A loses twice as much water per unit area, because equal mass loss is spread over half the area. Compare stomatal conductance or aperture under matched leaf temperature and humidity to test whether stomata account for the difference.",
+      "sources": [
+        "BOT-LEAF",
+        "BOT-WATER"
+      ]
+    },
+    {
+      "id": "bot-land-tree",
+      "chapter": "Land-plant lineages and fossils",
+      "title": "Read a branching tree of plant character changes",
+      "deck": "Classify a specimen with reproductive and structural traits, then use a tree to connect the groups.",
+      "panels": [
+        [
+          "Separate algae from land plants",
+          "Many photosynthetic organisms called algae belong to separate evolutionary branches. Green algae are more closely related to land plants than brown or red algae are. Multicellularity occurs in several algal groups. Land plants share a retained developing embryo, among other traits. A green color or a large flat body does not establish membership in the land plants."
+        ],
+        [
+          "Map a sequence of comparisons",
+          "Within land plants, bryophytes lack true vascular tissue. Lycophytes and ferns have vascular tissue and disperse via spores without forming seeds. Gymnosperms and flowering plants have pollen and seeds. Flowering plants also enclose ovules within ovaries, which contribute to fruit after fertilization. A living moss is a present-day branch, not a stage through which a modern fern grows."
+        ],
+        [
+          "Build a key for the actual specimens",
+          "A short key can ask first whether seeds or seed structures are visible, then whether they are enclosed, or whether a specimen instead has vascular axes and sporangia. Every choice should be observable in the supplied exhibits. A missing organ in a damaged fragment is an unknown state."
+        ]
+      ],
+      "question": "A sterile green fragment might be sea lettuce or part of a land plant. Which evidence would be more decisive than color or blade shape?",
+      "answer": "Reproductive and tissue evidence would be more decisive. An embryo retained on parent tissue supports a land plant, and true xylem and phloem identify a vascular land plant. A broad green blade alone can occur in algae as well as land plant organs.",
+      "sources": [
+        "BOT-ORIGIN",
+        "BOT-ALGAE",
+        "BOT-MOSS",
+        "BOT-FERNS",
+        "BOT-SEEDS"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/land-plant-tree.svg",
+          "caption": "Simplified relationships for the competition comparison. Branch lengths are not a time scale, and internal branches within the named groups are omitted.",
+          "alt": "Branching comparison of bryophytes, fern and lycophyte groups, gymnosperms and angiosperms, with vascular tissue, seeds and enclosed ovules on successive branches.",
+          "after_panel": 1,
+          "height_pt": 181,
+          "print_width_pt": 432
+        }
+      ]
+    },
+    {
+      "id": "bot-nonseed-specimens",
+      "chapter": "Land-plant lineages and fossils",
+      "title": "Match fern sori, moss capsules and liverwort gemma cups to their jobs",
+      "deck": "Three visible structures can all be round. Their position and relationship to the plant resolve the differences.",
+      "panels": [
+        [
+          "Read the frond undersides",
+          "A sorus is a group of sporangia on a fertile fern frond. Individual sporangia make spores. Their repeated pattern follows the frond rather than being scattered independently across its surface. The conspicuous frond is part of the diploid sporophyte. Some ferns put their sporangia on specialized fertile fronds or modified regions."
+        ],
+        [
+          "Read the stalk and capsule",
+          "In a typical moss, the green leafy shoots are gametophytes. The spore-bearing sporophyte grows attached to a gametophyte. It often has a long seta (stalk) holding a capsule, its sporangium. Hornwort sporophytes often look like long slender horns growing from a flat thallus."
+        ],
+        [
+          "Find a shallow cup on a thallus",
+          "In Marchantia the cup belongs to the gametophyte. It can hold gemmae, pieces of tissue that produce new gametophytes without fertilization. A gemma cup and a true sporangium are different reproductive structures, even when both shapes look circular at first glance."
+        ]
+      ],
+      "question": "A flat liverwort thallus bears small open cups, and a neighboring moss bears capsules at the ends of thin stalks. Which material is clonal and which structure makes meiotic spores? How does an undersurface fern sorus compare?",
+      "answer": "The liverwort cups can contain clonal gemmae. Each moss sporophyte capsule is a sporangium that makes meiotic spores. A fern sorus contains multiple sporangia and is attached to a sporophyte frond.",
+      "sources": [
+        "BOT-MOSS",
+        "BOT-FERNS",
+        "BOT-FERN-SMITHSONIAN"
+      ],
+      "compare_figures": "Spore-bearing structures · match each one to its support",
+      "figures": [
+        {
+          "file": "assets/specimens/fern-sori.jpg",
+          "source_id": "botany-fern-sori",
+          "caption": "Common polypody, underside of a fertile frond. Round sori repeat along the lobes. Each sorus contains several sporangia.",
+          "alt": "Underside of an entire lobed green frond with pairs of patterned rows of round sori.",
+          "after_panel": 1,
+          "print_width_pt": 280
+        },
+        {
+          "file": "assets/specimens/moss-capsules.jpg",
+          "source_id": "botany-moss-capsules",
+          "caption": "Moss. Short green shoots are gametophytes. Taller stalks hold attached sporophyte capsules.",
+          "alt": "Green moss shoots with longer thin reddish stalks ending in visible capsules.",
+          "after_panel": 1,
+          "print_width_pt": 280
+        },
+        {
+          "file": "assets/specimens/liverwort-cups.jpg",
+          "source_id": "botany-liverwort-cups",
+          "caption": "Marchantia polymorpha. Open cups sit on the flattened gametophyte. They contain or can release vegetative gemmae.",
+          "alt": "Flat branching liverwort tissue with light-rimmed cups on the upper side.",
+          "after_panel": 2,
+          "print_width_pt": 220
+        }
+      ]
+    },
+    {
+      "id": "bot-seed-lines",
+      "chapter": "Land-plant lineages and fossils",
+      "title": "Recognize exposed seed-bearing surfaces and flower structures",
+      "deck": "Decide where the ovule or seed is attached and what covers it.",
+      "panels": [
+        [
+          "Read the seed-bearing structure",
+          "Gymnosperms include conifers, cycads, Ginkgo, and gnetophytes. Their ovules are not enclosed by an ovary. Seed cones usually carry ovules on scales or other modified structures. A cone that looks closed can still be a gymnosperm cone. The enclosing tissues are different from an angiosperm ovary."
+        ],
+        [
+          "Read the flowers and fruits",
+          "Angiosperm ovules develop within an ovary. After fertilization the ovules become seeds and the ovary typically contributes to the fruit. A fruit can be dry and small, as in many grasses. A fruit wall and a seed coat arise from different parts of the plant."
+        ],
+        [
+          "Follow pollen separately",
+          "A pollen grain contains the male gametophyte. It may be carried by air or by animals. Pollen and pollen tubes help transfer the male gametes without relying on a film of free external water in typical seed-plant reproduction. Some gymnosperms still have swimming sperm within their ovules."
+        ]
+      ],
+      "question": "A dry specimen has a seed attached to a woody scale. Another has seeds inside a chamber formed by an ovary. Which observation is most informative for separating their groups?",
+      "answer": "The tissue relationship is informative. Seeds on exposed cone scales support a gymnosperm such as a conifer. Seeds in a structure derived from an ovary indicate an angiosperm, even if the fruit is dry and woody.",
+      "sources": [
+        "BOT-SEEDS",
+        "BOT-FLOWER",
+        "BOT-FERT"
+      ],
+      "compare_figures": "Seed plant structures · cone scales and a flower",
+      "figures": [
+        {
+          "file": "assets/specimens/pine-cone.jpg",
+          "source_id": "botany-pine-cone",
+          "caption": "Ponderosa pine cone section, photographed about 1960. The cut exposes rows of seeds next to scales.",
+          "alt": "Black-and-white longitudinal pine cone section with rows of pale seeds between dark scales.",
+          "after_panel": 1,
+          "print_width_pt": 280,
+          "height_pt": 252
+        },
+        {
+          "file": "assets/specimens/lily-flower.jpg",
+          "source_id": "botany-lily-flower",
+          "caption": "Lily flower detail. Dark anthers surround the higher stigma. The ovary is lower and falls outside this view.",
+          "alt": "Close-up of dark lily anthers on filaments surrounding a higher central stigma.",
+          "after_panel": 1,
+          "print_width_pt": 280,
+          "height_pt": 252
+        }
+      ]
+    },
+    {
+      "id": "bot-fossil-evidence",
+      "chapter": "Land-plant lineages and fossils",
+      "title": "Separate what a plant fossil preserves from what it suggests",
+      "deck": "An external silhouette, in-place spores and preserved conducting cells provide different evidence.",
+      "panels": [
+        [
+          "Inspect attachment and layer",
+          "A leafless, forking compression can preserve external shape. Bulbs at attached tips support terminal sporangia if their shape or contents are diagnostic. Separate fragments on the same slab are weaker evidence of attachment. Spores in a reproductive structure provide stronger evidence of which plant made them than dispersed spores alone."
+        ],
+        [
+          "Compare hypotheses at tissue scale",
+          "Living vascular plants have recognizable water-conducting cells. Well-preserved fossil strands can contain thickening patterns consistent with tracheids. Where these occur within an attached fossil axis, they provide stronger evidence of that specimen’s vascular organization than a dark line in a compression."
+        ],
+        [
+          "Use dates as minimum ages",
+          "The oldest known occurrence shows that the character was present by then. Poor preservation and incomplete sampling can hide earlier occurrences. Exceptionally preserved extinct forms can combine features seen separately in living groups."
+        ]
+      ],
+      "question": "Two equally old fossils show forked axes. Fossil A preserves only an outline. Fossil B also preserves spores inside terminal structures and water-conducting cells within an attached axis. What does B establish that A cannot?",
+      "answer": "B gives direct evidence of the association between spores and the attached structures and supports a vascular axis from its tissue. A shows shape and branching but leaves reproductive identity and internal anatomy unresolved.",
+      "sources": [
+        "BOT-ORIGIN",
+        "BOT-FOSSIL",
+        "BOT-DEVONIAN"
+      ]
+    },
+    {
+      "id": "bot-plant-life-cycle",
+      "chapter": "Life cycles, flowers and inheritance",
+      "title": "Follow chromosome number through the plant life cycle",
+      "deck": "Meiosis makes spores. The gametophyte makes gametes. Fertilization joins gametes.",
+      "panels": [
+        [
+          "Follow the transitions",
+          "The diploid sporophyte has two chromosome sets. Certain cells in its sporangia undergo meiosis to form haploid spores. A spore can divide by mitosis and grow into a multicellular haploid gametophyte. A gametophyte produces haploid gametes by mitosis. Fertilization restores the diploid number in the zygote."
+        ],
+        [
+          "Find which generation you see",
+          "The moss’s green shoots are gametophytes and the attached stalk and capsule are sporophytes. The leafy fern is a sporophyte. A fern gametophyte can be a small separate thallus. In seed plants both gametophytes are reduced and develop within structures made by the larger sporophyte."
+        ],
+        [
+          "Work backward from a count",
+          "If this sporophyte has 24 chromosomes in a body cell, its meiotic spores have 12, as do its gametophyte cells and gametes. Fertilization returns to 24. The identity of a structure still requires more than one chromosome count."
+        ]
+      ],
+      "question": "A plant has 16 chromosomes in a gametophyte cell. Predict the number in its gametes, zygote and spores if the ordinary life cycle proceeds without chromosome doubling.",
+      "answer": "The gametes and spores each have 16. The zygote has 32. Gametes inherit the gametophyte count by mitosis, fertilization combines two sets, and meiosis later reduces the sporophyte count.",
+      "sources": [
+        "BOT-ORIGIN",
+        "BOT-MOSS",
+        "BOT-FERNS",
+        "BOT-FLOWER"
+      ]
+    },
+    {
+      "id": "bot-flower-seed",
+      "chapter": "Life cycles, flowers and inheritance",
+      "title": "Follow pollen, ovules and fruit through fertilization",
+      "deck": "Pollination transports pollen to a receptive structure. Fertilization follows only if the gametes meet.",
+      "panels": [
+        [
+          "Find the diagnostic flower parts",
+          "A stamen has an anther on a filament. A carpel includes a stigma, style and ovary in a typical flower. Ovules are inside the ovary. Sepals often protect buds. Petals may attract animal pollinators, but some successful wind-pollinated flowers have inconspicuous or reduced petals."
+        ],
+        [
+          "Trace double fertilization",
+          "On a compatible stigma, pollen can germinate and a tube can grow toward an ovule. In flowering plants one sperm fuses with the egg to form the embryo’s first cell. Another sperm usually fuses with the central cell containing two maternal nuclei, forming a typically triploid precursor of endosperm."
+        ],
+        [
+          "Track which tissue changes identity",
+          "The seed coat develops from the ovule’s outer layers. The embryo comes from the zygote. Endosperm provides or transfers nutrients during development. The ovary contributes to fruit, and other tissues can contribute in accessory fruits."
+        ]
+      ],
+      "question": "A flower receives compatible pollen on its stigma, but no pollen tube reaches an ovule. Which event happened and which has yet to happen? What two fusion products would be expected if the tube delivered sperm in a typical flowering plant?",
+      "answer": "Pollination happened. Fertilization did not. Under typical double fertilization, the egg plus one sperm forms a diploid zygote, and the central cell plus another sperm gives a typically triploid endosperm precursor.",
+      "sources": [
+        "BOT-FLOWER",
+        "BOT-FERT"
+      ]
+    },
+    {
+      "id": "bot-inheritance",
+      "chapter": "Life cycles, flowers and inheritance",
+      "title": "Predict inheritance from a cross and evaluate a sample",
+      "deck": "Expected fractions describe repeated outcomes. Finite samples can differ from them.",
+      "panels": [
+        [
+          "Define phenotype and genotype",
+          "Alleles are alternate versions of a gene. Genotype identifies the alleles present. Phenotype is an observable result that can also depend on the environment and other genes. A heterozygote carries two different alleles."
+        ],
+        [
+          "Work a simple testcross",
+          "For one locus with complete dominance, cross a dominant-phenotype plant of unknown genotype with aa. If the unknown is AA, all offspring get A. If it is Aa, eggs or pollen from that parent are expected to carry A and a with equal probabilities. Crossing with aa yields an expected 1:1 ratio."
+        ],
+        [
+          "Distinguish likelihood from proof",
+          "A heterozygote can produce all dominant offspring in a small sample by chance. Independent assortment applies to loci whose allele combinations assort independently, such as many loci on different chromosomes. Linked genes can deviate from simple dihybrid expectations."
+        ]
+      ],
+      "question": "An Aa × aa cross gives four dominant-looking offspring. What is the probability of this result under the simple model? Does this small sample contradict heterozygosity?",
+      "answer": "Under independent offspring and a one-half chance per offspring, the probability is (1/2)⁴ = 1/16. The count is possible with a heterozygous parent. Larger offspring samples or direct genotype evidence are more informative.",
+      "sources": [
+        "BOT-INHERIT"
+      ]
+    },
+    {
+      "id": "bot-vegetative",
+      "chapter": "Life cycles, flowers and inheritance",
+      "title": "Distinguish a clonal propagule from a seed by its structure",
+      "deck": "A node, bud or parent tissue connection can reveal where a new shoot came from.",
+      "panels": [
+        [
+          "Trace the tissue before growth begins",
+          "Runners are horizontal stems that can root at nodes. A potato tuber is a swollen stem with buds. Stem cuttings can grow roots from sites other than the original root system. A seed contains an embryo and reserve or storage tissues. Its usual origin in flowering plants follows fertilization, although some plants make seeds asexually."
+        ],
+        [
+          "Compare the genetic consequences",
+          "Vegetative descendants generally share the source genotype, barring mutations or differences among cell lineages. Seeds formed sexually can combine maternal and paternal alleles in new ways. A clonal cultivar can preserve a selected trait, and uniform plantings may share vulnerabilities."
+        ],
+        [
+          "Predict which observation resolves a case",
+          "If new shoots sit where a horizontal structure meets soil and the structure includes nodes and internodes, a runner is plausible. A swollen underground structure with no obvious buds might be a root, but a close look for nodes or origin on a shoot helps distinguish them."
+        ]
+      ],
+      "question": "A plant produces small new shoots attached to a horizontal strand at evenly spaced nodes. Where would you look for new root formation? What evidence would change your interpretation to seed reproduction?",
+      "answer": "Look at the nodes where shoots are attached and contact suitable substrate. An embryo enclosed by a seed coat, followed by germination without a vegetative connection, would support seed origin. To establish sexual origin specifically, examine how the seed formed or use inheritance evidence.",
+      "sources": [
+        "BOT-CLONE",
+        "BOT-STEM",
+        "BOT-FERT"
+      ]
+    },
+    {
+      "id": "bot-leaf-optics",
+      "chapter": "Light and carbon",
+      "title": "Account for incoming light at a leaf",
+      "deck": "Reflection, transmission and absorption partition the incident light at a specified wavelength.",
+      "panels": [
+        [
+          "Track all three fractions",
+          "Light returned from the incident side is reflected. Light emerging on the other side is transmitted. The remainder was absorbed. At one wavelength the three fractions add to 1. Some of the absorbed light supports photochemistry and some energy takes other paths, including heating and fluorescence."
+        ],
+        [
+          "Read the visible bands",
+          "The data come from black mustard grown under the study’s low-light condition. The absorbed fraction varies strongly with wavelength. At 550 nm the fraction reflected is 0.187 and the fraction transmitted is 0.199. That leaves 0.614 absorbed, compared with 0.921 at 680 nm."
+        ],
+        [
+          "Compare spectra by what they measure",
+          "A whole-leaf spectrum combines pigment absorption and the optical effects of tissues. An action spectrum instead tracks a biological response across wavelengths. To compare effects on photosynthesis, measure net carbon uptake while holding incident photon flux and other important conditions constant."
+        ]
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Wavelength (nm)",
+          "Absorbed fraction",
+          "Reflected fraction",
+          "Transmitted fraction"
+        ],
+        "rows": [
+          [
+            "450",
+            "0.928",
+            "0.058",
+            "0.014"
+          ],
+          [
+            "550",
+            "0.614",
+            "0.187",
+            "0.199"
+          ],
+          [
+            "680",
+            "0.921",
+            "0.061",
+            "0.019"
+          ],
+          [
+            "700",
+            "0.640",
+            "0.172",
+            "0.188"
+          ]
+        ]
+      },
+      "note": "Source: Retta and colleagues, Zenodo v2, CC BY 4.0. Values are selected workbook means rounded to three decimal places.",
+      "question": "The measured absorbed fractions are 0.921 at 680 nm and 0.614 at 550 nm. Calculate the difference in percentage points. What measurement would compare photosynthesis rates at these wavelengths?",
+      "answer": "The difference is 30.7 percentage points of incident light. Net CO₂ uptake per unit leaf area, measured at equal incident photon flux and comparable conditions, would compare rates. The extra absorbed fraction does not all become stored chemical energy.",
+      "sources": [
+        "BOT-LEAF-OPTICS"
+      ]
+    },
+    {
+      "id": "bot-light-reactions",
+      "chapter": "Light and carbon",
+      "title": "Trace light energy from a pigment to ATP and NADPH",
+      "deck": "Separating water, electrons and protons explains how the released oxygen and useful energy arise.",
+      "panels": [
+        [
+          "Find the membrane and its compartments",
+          "Chlorophyll and other pigments are organized with proteins in thylakoid membranes. Excitation can reach a reaction center and move electrons to an acceptor. Photosystem II replaces lost electrons by oxidizing water, releasing O₂. The protons released on the inner side and moved by the chain help build a gradient across the membrane."
+        ],
+        [
+          "Assign two outputs different roles",
+          "Protons moving through ATP synthase help make ATP. Electron transfer through photosystem I makes reducing power available for the production of NADPH. ATP supplies energy and NADPH supplies reducing equivalents for carbon metabolism. PSI’s number reflects order of discovery, and linear electron flow passes through PSII before PSI."
+        ],
+        [
+          "Compare direct and downstream effects",
+          "When the proton gradient collapses, ATP synthesis driven by that gradient falls directly. When light input drops, several linked steps can change. Track what was manipulated before naming what failed first."
+        ]
+      ],
+      "question": "Label the water in a photosynthesizing setup with a distinguishable oxygen isotope. Where would that oxygen label appear directly in the light reactions?",
+      "answer": "It appears in oxygen gas released from oxidation of water at PSII. The released molecule’s oxygen does not come directly from the CO₂ fixed in the Calvin cycle.",
+      "sources": [
+        "BOT-PS-LIGHT",
+        "BOT-PS-CARBON"
+      ]
+    },
+    {
+      "id": "bot-carbon-fixation",
+      "chapter": "Light and carbon",
+      "title": "Account for carbon entering and leaving a photosynthetic leaf",
+      "deck": "A leaf can absorb light while temporarily fixing little carbon.",
+      "panels": [
+        [
+          "Track three steps in the stroma",
+          "Rubisco adds CO₂ to the five-carbon acceptor RuBP, and the unstable product yields two three-carbon molecules. ATP and NADPH help reduce pathway intermediates. Some resulting triose phosphate can be used elsewhere, while much remains in the cycle to regenerate RuBP."
+        ],
+        [
+          "Compare fixation to net exchange",
+          "Net uptake includes the balance of uptake and simultaneous CO₂ release. A plant still respires in light. In the dark, net exchange commonly shows CO₂ loss. A compensation point under fixed conditions is where the CO₂ exchange balances at zero. It can occur even while reactions continue."
+        ],
+        [
+          "Identify a limit with a changed input",
+          "If light increases net uptake only at low intensities, another factor can dominate at high intensities. Changing CO₂ under otherwise matched conditions probes one candidate. A measured plateau in one experiment does not identify all possible limitations."
+        ]
+      ],
+      "question": "At high irradiance, a leaf’s net CO₂ uptake stops rising. At the same irradiance, raising CO₂ makes net uptake increase. What does that response support under these conditions?",
+      "answer": "It supports an influence of CO₂ availability or CO₂-related metabolism on the original high-light plateau. The evidence comes from the controlled CO₂ contrast. It does not establish that light is never limiting at lower irradiance.",
+      "sources": [
+        "BOT-PS-CARBON",
+        "BOT-PS-LIGHT"
+      ]
+    },
+    {
+      "id": "bot-c3-c4-cam",
+      "chapter": "Light and carbon",
+      "title": "Compare three carbon strategies when heat and water change",
+      "deck": "C₄ and CAM concentrate carbon in different ways, and both have ecological tradeoffs.",
+      "panels": [
+        [
+          "Start with C₃ and photorespiration",
+          "Rubisco can react with oxygen as well as CO₂. Oxygenation initiates photorespiratory processing, which can cost energy and release previously fixed CO₂. Hot conditions and low internal CO₂ can favor this cost."
+        ],
+        [
+          "Separate location and time",
+          "In many C₄ plants, initial fixation captures inorganic carbon into a four-carbon product in mesophyll cells. Carbon is delivered to bundle-sheath cells and released near Rubisco. Many CAM plants take in much of their CO₂ at night, store organic acids, and release CO₂ internally by day. C₄ commonly separates steps spatially, and CAM separates them by time."
+        ],
+        [
+          "Compare measured outcomes",
+          "The strategies have costs, including extra energy for concentrating carbon. C₄ can be advantageous in hot bright conditions, and CAM often saves water. The best prediction uses the actual light, temperature and water conditions. A plant’s pathway does not by itself rank its growth under every combination."
+        ]
+      ],
+      "question": "Leaf X takes up most CO₂ at night and accumulates acid overnight. Leaf Y takes up CO₂ in daylight and releases concentrated CO₂ inside a different leaf cell type from initial uptake. Which strategies fit and what evidence separates them?",
+      "answer": "X supports a CAM pattern from the timing and acid cycle. Y supports a typical C₄ pattern from the daytime uptake and spatial separation. Both can concentrate CO₂ internally, so that shared effect is less diagnostic than timing or tissue arrangement.",
+      "sources": [
+        "BOT-PS-CARBON",
+        "BOT-LEAF"
+      ]
+    },
+    {
+      "id": "bot-botany-history",
+      "chapter": "Resources, crops and plant health",
+      "title": "Use a herbarium specimen to audit a historical observation",
+      "deck": "A voucher ties a plant name to a physical specimen and the information recorded with it.",
+      "panels": [
+        [
+          "Compare records across time",
+          "Pressed plants historically let botanists compare specimens away from their original sites. During the eighteenth century, Linnaeus and others organized plant descriptions and names systematically. A physical specimen can be checked when names change, and type specimens anchor the application of names."
+        ],
+        [
+          "Read a label as data",
+          "The place, date, collector and habitat help answer different questions. The specimen can show whether it was in flower at collection. A series can show the distribution of observed flowering dates. The records are shaped by when and where people collected."
+        ],
+        [
+          "Choose a fair comparison",
+          "When comparing two eras, use comparable regions, seasons and identification standards. More occupied map cells in a period with heavier collecting can reflect collection effort as well as a change in range."
+        ]
+      ],
+      "question": "Two specimens have the same original species name but a later botanist finds different diagnostic structures. What should remain linked to each record so a third botanist can revisit that interpretation?",
+      "answer": "The physical vouchers (or traceable images of them), their unique record identifiers, dated original determinations and later identifications should remain linked. The vouchers allow the same structures to be reexamined even if the names change.",
+      "sources": [
+        "BOT-KEW-HERBARIUM",
+        "BOT-KEW-HISTORY"
+      ]
+    },
+    {
+      "id": "bot-element-cycles",
+      "chapter": "Resources, crops and plant health",
+      "title": "Distinguish carbon and nitrogen pools from rates of movement",
+      "deck": "A large standing pool does not show how fast material is moving through it.",
+      "panels": [
+        [
+          "Follow a carbon budget",
+          "Gross primary production is total carbon fixation by producers over the interval. Plant respiration returns some carbon as CO₂. Net primary production equals gross production minus plant respiration. A soil–plant system also loses carbon through decomposers, export and disturbances."
+        ],
+        [
+          "Find the plant–microbe handoff in nitrogen",
+          "Most plants cannot use atmospheric N₂ directly. Nitrogen-fixing microorganisms can convert N₂ to forms that enter the biosphere. Decomposers can release ammonium from organic matter, and nitrifiers convert ammonium through nitrite to nitrate. Roots can take up available ammonium or nitrate. Denitrification can transfer nitrogen back to atmospheric gases."
+        ],
+        [
+          "Work a carbon interval",
+          "A plot fixes 180 g C/m² in a month and plant respiration returns 75 g C/m². The month’s net primary production is 105 g C/m². A separate decomposer loss would change the net ecosystem balance, not the definition of plant NPP."
+        ]
+      ],
+      "question": "A plot has gross primary production 140 g C/m² per month and plant respiration 55. Heterotrophic respiration is 60 in the same units. What are NPP and net ecosystem production before harvest or fire losses?",
+      "answer": "NPP is 85 g C/m² per month. Net ecosystem production is 25 in the same units after subtracting 60 for heterotrophic respiration. Plant and heterotrophic respiration use different boundaries in the two calculations.",
+      "sources": [
+        "BOT-CYCLES",
+        "BOT-NASA-CARBON"
+      ]
+    },
+    {
+      "id": "bot-competition",
+      "chapter": "Resources, crops and plant health",
+      "title": "Test whether light or soil resources explain competition",
+      "deck": "Crowding can change several resources together, so measure or manipulate the proposed cause.",
+      "panels": [
+        [
+          "Frame a comparison with the same metric",
+          "Plants can compete for light, water, mineral nutrients or space. Two neighboring plants growing poorly can share a stressful environment even when neither causes the other’s loss. A neighbor-removal or controlled comparison can help separate these explanations."
+        ],
+        [
+          "Work a transplant contrast",
+          "In a model, transplanted understory seedlings grow 5 cm beneath neighbors and 11 cm after neighbor shoots are removed, with the neighboring roots retained. This pattern is consistent with an above-ground effect. A shaded control after removal or a matched artificial shade treatment can test whether light explains the difference."
+        ],
+        [
+          "Apply the comparison to succession",
+          "Disturbance changes what remains, what arrives, and which resources are available. Species with fast dispersal and rapid growth may establish early. Shade tolerance, soil development or differences in disturbance return can change which species persist. A single site’s succession is not a fixed universal sequence."
+        ]
+      ],
+      "question": "Removing neighbors increases seedling growth. Adding neutral shade to the cleared plots restores the low growth rate. What hypothesis does the combined observation support, and what environmental measurement would confirm the treatments differed as intended?",
+      "answer": "It supports reduced light as part of the neighbors’ competitive effect. Measure light reaching the seedlings under all treatments, and check factors such as temperature or soil moisture that shade could also alter.",
+      "sources": [
+        "BOT-COMMUNITY"
+      ]
+    },
+    {
+      "id": "bot-products-and-selection",
+      "chapter": "Resources, crops and plant health",
+      "title": "Follow a plant organ into a food, fiber or crop trait",
+      "deck": "An edible part can come from a leaf, stem, root, fruit or seed. The organ’s job explains what it contains.",
+      "panels": [
+        [
+          "Identify the tissue harvested",
+          "Spinach supplies leaves. A potato supplies a stem tuber. Carrot supplies a storage root and tomato supplies a fruit. Grains are fruits with tightly associated seed and fruit layers, and much of their usable starch is stored in endosperm. Cotton fibers are elongated seed-surface cells. Wood used for timber comes primarily from secondary xylem."
+        ],
+        [
+          "Compare changes in heritable traits",
+          "Selection changes which plants reproduce. Crosses recombine inherited variants. Modern genetic engineering can alter genetic information using molecular techniques. A shared phenotype can arise through different histories, so treat the trait, the method, and the evidence for each separately."
+        ],
+        [
+          "Use evidence appropriate to the claim",
+          "Animals and people obtain energy and useful materials from plants, and plant or product properties matter for those uses. A sweetness measurement can compare samples, but pedigree or molecular evidence would be needed to infer how a difference arose."
+        ]
+      ],
+      "question": "A plant line produces higher-starch underground organs than another line, and both underground structures have nodes and buds. Identify the likely organ category and name evidence needed to decide how the trait arose.",
+      "answer": "Nodes and buds support a stem storage organ such as a tuber. The outcome alone does not distinguish selection, crossbreeding, environmental effects and modern genetic modification. Compare records of ancestry or development and measure the plants in comparable environments.",
+      "sources": [
+        "BOT-STEM",
+        "BOT-FERT",
+        "BOT-GENETICS-FOOD"
+      ]
+    },
+    {
+      "id": "bot-deficiency",
+      "chapter": "Resources, crops and plant health",
+      "title": "Use leaf age and vein pattern to distinguish nutrient clues",
+      "deck": "The age of the first affected leaves helps identify whether the plant can relocate the limiting nutrient.",
+      "panels": [
+        [
+          "Compare young and old tissue",
+          "A plant can remobilize some nutrients, such as nitrogen and magnesium, from older tissue to younger tissue. Deficiency symptoms may appear first on old leaves. Nitrogen shortage often causes diffuse yellowing, while magnesium shortage can begin between veins. Iron is less readily moved in many plants, so interveinal chlorosis may appear first in young leaves."
+        ],
+        [
+          "Separate supply from availability",
+          "Soil can contain a nutrient that roots cannot readily acquire. Soil pH, waterlogging and root injury can change availability or uptake. Similar yellowing can result from several stresses. Compare plants of the same species and stage and check pH, roots or tissue nutrient levels."
+        ],
+        [
+          "Use a measured comparison",
+          "USDA geranium deficiency exhibits show that symptoms depend on the element and growing conditions. Use leaf age and pattern as evidence within the supplied case. A tissue analysis or controlled treatment contrast can help resolve a competing explanation."
+        ]
+      ],
+      "question": "Young leaves on otherwise comparable plants become yellow between green veins, while the oldest leaves remain green. Which of nitrogen or iron deficiency is more consistent? What would a high total soil iron value leave unresolved?",
+      "answer": "Iron deficiency is more consistent with this distribution. High total iron does not establish that roots can take it up. pH, water conditions, root condition and tissue measurements help distinguish poor availability or uptake from a different cause.",
+      "sources": [
+        "BOT-NUTRIENTS",
+        "BOT-AGRONOMY"
+      ]
+    },
+    {
+      "id": "bot-plant-health",
+      "chapter": "Resources, crops and plant health",
+      "title": "Distinguish infection from shared environmental injury",
+      "deck": "A leaf spot or a patch of stunted plants is evidence to combine with the field pattern.",
+      "panels": [
+        [
+          "Separate symptoms from signs",
+          "Chlorosis, necrosis, wilting and distorted growth are symptoms shown by the plant. A sign is direct physical evidence of the causal organism, if its identity and association are verified. Plants in the same area can show similar symptoms after nutrient stress, root damage, weather or infection."
+        ],
+        [
+          "Compare spatial and temporal patterns",
+          "Symptoms restricted to a low wet strip can indicate a soil or water effect. A pattern expanding from foci may raise suspicion of an infectious cause, but insects, irrigation or field operations can also create clusters. Leaf age, affected species and tissue distribution help discriminate."
+        ],
+        [
+          "Choose independent evidence",
+          "Compare symptom distribution with measured soil conditions, root injury and appropriate diagnostic observations. Preserve the distinction between evidence that an organism is present and evidence that it explains the observed injury. Management decisions should fit the verified cause."
+        ]
+      ],
+      "question": "In a planting, plants in one flooded row wilt and more exposed rows stay healthy. One leaf in the flooded row also has a dark spot. Does the spot establish an infectious cause of the row-wide wilting? What additional comparison would help?",
+      "answer": "A spot alone does not establish what caused the row-wide effect. Compare root condition, moisture and symptom distribution across wet and dry plants of the same kind. Use appropriate diagnostic evidence if infection remains plausible.",
+      "sources": [
+        "BOT-NUTRIENTS",
+        "BOT-AGRONOMY",
+        "BOT-PLANT-DIAGNOSIS"
+      ]
+    },
+    {
+      "id": "botb-station-specimen",
+      "chapter": "Scored practice stations",
+      "title": "Station 1 · Identify reproductive structures and stem tissues",
+      "deck": "9 minutes · 12 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "Exhibit A shows an unfamiliar field specimen. Exhibit B is described as a transverse stem view with 16 small bundles in the outer half and 9 bundles scattered in broad ground tissue closer to the center."
+        ],
+        [
+          "Questions",
+          [
+            "Identify the plant group in A and name the structure at the top of a tall stalk.",
+            "Name the generation that makes spores in A and state what the short shoots represent.",
+            "Is B more consistent with a maize-like monocot or a sunflower-like eudicot stem? Support the choice using the interior and perimeter evidence."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. A is moss. The dark tips on the tall stalks are capsules, or sporangia.",
+            "4 points. The attached sporophyte makes the spores. The shorter moss shoots are gametophytes.",
+            "4 points. Maize-like monocot. Some bundles cluster toward the perimeter, and more also occur in the interior. A typical sunflower-like pattern has a ring around pith."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-MOSS",
+        "BOT-STEM"
+      ],
+      "figures": [
+        {
+          "file": "assets/specimens/practice-moss.jpg",
+          "source_id": "botany-practice-moss",
+          "caption": "Exhibit A. Inspect the tips of the long stalks and the plants supporting them.",
+          "alt": "Low mat with a small upright tuft. Several slender stalks extend above it with dark tips.",
+          "after_panel": 0,
+          "print_width_pt": 252
+        }
+      ]
+    },
+    {
+      "id": "botb-station-flow",
+      "chapter": "Scored practice stations",
+      "title": "Station 2 · Test xylem and phloem explanations",
+      "deck": "10 minutes · 12 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "In a model, water potentials are −0.15 MPa in soil, −0.30 MPa at root xylem and −0.72 MPa in a leaf. A mature leaf exports labeled sugars to a storage stem. A second trial makes the soil potential −0.45 MPa while the root and leaf values are initially unchanged."
+        ],
+        [
+          "Questions",
+          [
+            "Give the direction of the initial favorable water path and state the driving comparison.",
+            "Predict the new direction of water movement at the soil–root boundary immediately after the change.",
+            "Identify the source and sink for the sugar tracer. Name one measurement needed to test the proposed pressure-flow mechanism beyond locating the tracer."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Soil to root xylem toward leaf. Water follows decreasing potential from −0.15 to −0.30 to −0.72 MPa.",
+            "4 points. Root toward soil at that boundary. −0.30 MPa is higher than −0.45 MPa.",
+            "4 points. Mature leaf is source and storage stem is sink. A pressure comparison between those ends or a pressure and resistance comparison can test whether pressure drives the observed flow."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-WATER",
+        "BOT-MUNCH"
+      ]
+    },
+    {
+      "id": "botb-station-reproduction",
+      "chapter": "Scored practice stations",
+      "title": "Station 3 · Follow generations and distinguish two seed outcomes",
+      "deck": "9 minutes · 11 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "Plant F has 20 chromosomes in its sporophyte, and its fertile frond has many sori. Plant L is a flowering plant with 20 chromosomes in its sporophyte. A grain of its pollen has landed on a compatible stigma."
+        ],
+        [
+          "Questions",
+          [
+            "Predict the chromosome count of a typical spore and a gamete in F. Name the process that makes each.",
+            "Does the position of L’s pollen establish that fertilization happened? What observation would establish that the egg was fertilized?",
+            "Calculate the usual chromosome counts in L’s new embryo and endosperm precursor."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Each has 10 chromosomes. Spores result from meiosis within a sporophyte, gametes from mitosis within a gametophyte.",
+            "3 points. It establishes pollination. Evidence of sperm–egg fusion or of the resulting zygote establishes fertilization.",
+            "4 points. Embryo 20 and endosperm precursor usually 30. One haploid sperm joins the haploid egg, and the other contributes one set to the two-set central cell."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-ORIGIN",
+        "BOT-FLOWER",
+        "BOT-FERT"
+      ]
+    },
+    {
+      "id": "botb-station-optics",
+      "chapter": "Scored practice stations",
+      "title": "Station 4 · Separate a spectrum from a rate measurement",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A leaf sample transmits 0.20 and reflects 0.18 of incident light at wavelength P. At Q it transmits 0.05 and reflects 0.07. At constant Q and increasing photon flux, measured net CO₂ uptake plateaus. Raising CO₂ at the same high photon flux raises net uptake again. Measurements are modeled."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate the absorbed fraction at each wavelength and compare by percentage points.",
+            "What does the CO₂ manipulation suggest about the plateau?",
+            "Why do light fractions alone fail to give the net CO₂ uptake at P and Q? Name a measured quantity and a condition to control."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. P absorbs 0.62 and Q absorbs 0.88, an increase of 26 percentage points.",
+            "3 points. CO₂ availability or linked reactions contribute to the high-light limitation under the supplied conditions.",
+            "3 points. Absorption tracks energy intercepted, and other reactions determine carbon uptake. Measure net CO₂ uptake per unit area at matched incident photon flux, temperature or other relevant set conditions."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-LEAF-OPTICS",
+        "BOT-PS-CARBON"
+      ]
+    },
+    {
+      "id": "botb-station-field",
+      "chapter": "Scored practice stations",
+      "title": "Station 5 · Interpret leaf symptoms and the plot’s carbon budget",
+      "deck": "9 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "The youngest leaves in a greenhouse row are yellow between green veins, and mature leaves remain green. Soil analysis reports abundant total iron and an unusually high pH. An adjoining model plot fixes 150 g C/m² over a month, and plants respire 58 g C/m² while heterotrophs respire 73 g C/m²."
+        ],
+        [
+          "Questions",
+          [
+            "Does the symptom pattern better fit low nitrogen or poor iron supply to young leaves? Explain the role of leaf age.",
+            "What might link the high pH to symptoms despite high total iron, and what independent test would help?",
+            "Calculate plant NPP and net ecosystem production before removals."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Iron availability is more consistent. Iron is less readily remobilized and younger tissue is affected first.",
+            "3 points. Iron can be present in soil yet poorly available at high pH. Tissue iron, resolved soil availability or a controlled response comparison could test the idea.",
+            "4 points. NPP 92 g C/m² for the month. Net ecosystem production 19 g C/m² for the month."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-AGRONOMY",
+        "BOT-CYCLES",
+        "BOT-NASA-CARBON"
+      ]
+    }
+  ]
+}

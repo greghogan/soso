@@ -1,0 +1,504 @@
+{
+  "title": "Study guide",
+  "lesson_imports": {
+    "foundation": "events/thermodynamics-b/2027/source/thermodynamics-study.json"
+  },
+  "lessons": [
+    {
+      "id": "thermo-c-orientation",
+      "chapter": "Energy and measurement",
+      "title": "From a phase diagram to a heat collector",
+      "deck": "Written problems and workshop trials use the same system boundaries and energy balances.",
+      "panels": [
+        [
+          "Five written areas",
+          "Every tournament tests systems, properties and units; phases, latent heat and gases; heat transfer and material properties; processes, cycles, engines and the first two laws; and the work of eight named scientists. There are at least three questions from each area. Use metric units and appropriate significant figures unless told otherwise."
+        ],
+        [
+          "Two additional areas",
+          "State and National add radiant exitance, blackbodies, the Stefan–Boltzmann law and the third law as one area, plus entropy and enthalpy as another. Algebra can involve several variables and linked steps. Ratios, exponents, absolute values and familiar areas and volumes are in scope. Trigonometry and calculus are excluded."
+        ],
+        [
+          "From cooling to heating",
+          "In 2019, Division C used a 15 cm insulator around a team-supplied beaker and scored cooling rate and calibration charts. In 2027, your passive collector fits within a 30 cm cube and warms a supplied plastic cup under a lamp. Calibration still makes predictions better. See the build guide for fixture dimensions, scored gain and prediction, and timed handling."
+        ]
+      ],
+      "question": "At a Regional, are the first and second laws or only the first law part of a cycle question? What about a numerical entropy balance?",
+      "answer": "Both laws are in the core processes and engines area. A numerical entropy balance belongs to the additional State and National area.",
+      "sources": [
+        "R01",
+        "R10"
+      ]
+    },
+    {
+      "id": "thermo-system",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-temperature",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-scales",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-units",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-capacity",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-calorimetry",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-phases",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-phase-diagram",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-phase-energy",
+      "chapter": "Phases and gases",
+      "title": "Recover the mass that melted",
+      "deck": "A plateau supplies a second condition and makes an inverse calorimetry problem solvable.",
+      "panels": [
+        [
+          "Constrain the final state",
+          "An insulated cup holds 150.0 g of ice at 0.0 °C. A 160.0 g copper slug at 95.0 °C goes in. For this problem the cup absorbs negligible energy, copper has c = 0.385 J/(g·K), and ice has L = 334 J/g. First check whether the copper can melt all the ice while it cools to 0 °C."
+        ],
+        [
+          "Worked example",
+          "Copper can supply (160.0)(0.385)(95.0) = 5.85 kJ. Melting all the ice would take (150.0)(334) = 50.1 kJ. Ice and liquid coexist at 0 °C. The mass melted is 5852 J ÷ (334 J/g) = 17.5 g, leaving about 132 g of ice. An assumed final temperature above 0 °C would ask for more energy than the system can supply."
+        ],
+        [
+          "Change the boundary",
+          "A real room-temperature cup can also release energy while cooling to 0 °C. If its heat capacity and starting temperature are known, add its energy to the numerator for the melted mass. With all the ice gone, put the remaining energy into warming the liquid, using liquid-water specific heat."
+        ]
+      ],
+      "question": "Mix 100.0 g of water at 22.0 °C with 20.0 g of ice at 0 °C in an insulated cup of negligible heat capacity. Use c = 4.18 J/(g·K) and L = 334 J/g. Does all the ice melt, and what is the final temperature?",
+      "answer": "Cooling the original water to 0 °C releases 9196 J, exceeding 6680 J for fusion. The excess 2516 J warms 120.0 g of liquid. Divide by (120.0)(4.18) J/K to get 5.0 °C.",
+      "sources": [
+        "R01",
+        "P01",
+        "R-2019-FL"
+      ]
+    },
+    {
+      "id": "thermo-c-gas-volume",
+      "chapter": "Phases and gases",
+      "title": "Find the pressure after the stop",
+      "deck": "Track which constraints still hold when a piston changes from movable to fixed.",
+      "panels": [
+        [
+          "What the gas law holds fixed",
+          "In pV = nRT, p is absolute pressure, V is volume, n is the amount in moles, and T is absolute temperature. R = 8.314 J/(mol·K). For a fixed amount, pV/T stays constant. Express p and V as Pa and m³, or as kPa and L, so their product is in joules. A gauge reading must have local atmospheric pressure added before using this law."
+        ],
+        [
+          "Initial state and first step",
+          "An ideal gas starts at 100 kPa, 2.00 L and 300 K. A freely moving weighted piston holds pressure at 100 kPa while heating drives it against a stop at 3.00 L. The gas amount stays fixed. Under constant pressure, volume scales with absolute temperature, so the piston reaches the stop at 450 K."
+        ],
+        [
+          "Worked example",
+          "Heating continues with the piston against the stop until the gas reaches 525 K. Now volume is constant, so pressure scales with absolute temperature and the final pressure is 116.7 kPa. The first step does +100 J of work, because (100 kPa)(1.00 L) = 100 J. The second step has no boundary work. Pressure increased while the boundary stayed still."
+        ],
+        [
+          "An endpoint check",
+          "Use the combined gas law between the first and last states to verify the final pressure, but use the actual two steps for the work. A direct path between the same endpoints can have different work."
+        ]
+      ],
+      "question": "Suppose the same piston reaches a stop at 2.50 L and is still heated to 525 K. Find the temperature at the stop, the final pressure and the work done by the gas.",
+      "answer": "T at the stop is 375 K. At 2.50 L, pressure rises to (100 kPa)(525/375) = 140 kPa. Only the first step does boundary work: (100 kPa)(0.50 L) = +50 J.",
+      "sources": [
+        "R01",
+        "P02",
+        "P-C-ENERGY"
+      ]
+    },
+    {
+      "id": "thermo-transfer",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-conduction",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-thermal-network",
+      "chapter": "Heat transfer",
+      "title": "Find the temperature at a layered wall",
+      "deck": "Series resistance divides the temperature drop. A parallel bridge changes the total heat flow.",
+      "panels": [
+        [
+          "Same rate through each layer",
+          "At steady state, two flat layers in series carry the same conduction rate, assuming one-dimensional flow, fixed conductivities and no energy production at the join. For layer thickness L, conductivity k and area A, the resistance is L/(kA) in K/W. Add series resistances before dividing the full temperature difference by their sum."
+        ],
+        [
+          "Worked example",
+          "A 60 °C hot face and a 20 °C cold face enclose a layer of 2.0 K/W followed by one of 6.0 K/W. The rate is 40 K ÷ 8.0 K/W = 5.0 W. The first layer drops 10 K, so the join is 50 °C. The second drops the other 30 K. This is a steady heat-flow model, with the face temperatures already given."
+        ],
+        [
+          "A fast route in parallel",
+          "A separate 20 K/W metal bridge between the faces carries another 2.0 W. Add those rates to get 7.0 W. In a collector, changing the fastener route can matter even if the surrounding barrier has high resistance. Contact and air-interface resistances may dominate a real measurement."
+        ]
+      ],
+      "question": "The two series layers switch order and the bridge remains. What changes for the join and the total heat rate?",
+      "answer": "The first drop is now (5.0 W)(6.0 K/W) = 30 K, so the join is 30 °C. The series sum and the bridge are unchanged, so both rates and their 7.0 W total are unchanged.",
+      "sources": [
+        "R01",
+        "P01"
+      ]
+    },
+    {
+      "id": "thermo-convection",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-radiation",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-first-law",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-processes",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-engines",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-cycle-work",
+      "chapter": "Laws and processes",
+      "title": "Read a complete cycle on a pressure–volume diagram",
+      "deck": "Find net work from the area and efficiency from the positive heat inputs.",
+      "panels": [
+        [
+          "A clockwise rectangle",
+          "A monatomic ideal gas of fixed amount moves A → B → C → D → A. The pressure is 100 or 200 kPa, the volume is 2.00 or 5.00 L, and expansion is along the top edge. The vertical legs do no boundary work. The horizontal expansion does +600 J and compression does −300 J. A kPa·L is a joule."
+        ],
+        [
+          "Worked example",
+          "Total work is +300 J. The cycle returns to its starting state, so net internal energy change is zero and signed net heat is +300 J. For a monatomic ideal gas, ΔU = 1.5 Δ(pV). The first two legs absorb 300 J and 1500 J, after including the 600 J of expansion work on the second leg. So total heat input is 1800 J, heat rejected is 1500 J, and efficiency is 300 ÷ 1800 ≈ 16.7%. Net heat is only 300 J because it already subtracts the rejected heat."
+        ],
+        [
+          "Reverse the sequence",
+          "The reverse loop does −300 J of boundary work. This alone reveals that the working gas needs net work input. A refrigeration claim also needs the heat taken from the cold side. The pressure–volume diagram alone does not identify the reservoirs for a piecewise cycle."
+        ]
+      ],
+      "question": "Keep the pressure bounds, but widen the loop from 2.00–5.00 L to 2.00–6.00 L. What is net work forward? If the revised cycle takes in 2.30 kJ of heat, find the efficiency and heat rejected.",
+      "answer": "The new rectangle is (100 kPa)(4.00 L) = 400 J. Efficiency is 400/2300 ≈ 17.4%. It rejects 1900 J of heat. Compare work and total heat input separately.",
+      "sources": [
+        "R01",
+        "P-C-ENERGY"
+      ],
+      "figures": [
+        {
+          "file": "cycle-rectangle.svg",
+          "alt": "Clockwise A B C D pressure–volume loop. High-pressure expansion runs from 2 to 5 liters at 200 kPa. Lower-pressure compression runs back at 100 kPa.",
+          "caption": "The shaded area is the difference between the expansion and compression work. The graph models the example's states.",
+          "after_panel": 0,
+          "full_width": true,
+          "width_pt": 423,
+          "print_width_pt": 423
+        }
+      ],
+      "model": {
+        "path": "interactives/cycle.html",
+        "label": "Reverse the loop and test a new work prediction."
+      }
+    },
+    {
+      "id": "thermo-c-engine-bound",
+      "chapter": "Laws and processes",
+      "title": "Check an engine against both laws",
+      "deck": "An energy balance can pass while the proposed efficiency is impossible.",
+      "panels": [
+        [
+          "The two-reservoir ceiling",
+          "For a cyclic engine that exchanges heat only with reservoirs at fixed absolute temperatures, the reversible efficiency is 1 − Tcold/Thot. A real engine between those reservoirs has efficiency at most this value. The bound depends on temperature ratio, so Celsius values are unsuitable."
+        ],
+        [
+          "Worked example",
+          "A proposal takes in 900 J at 500 K, rejects 450 J at 320 K and delivers 450 J as work. The first law balances. The efficiency is 50%, but the reversible ceiling is 1 − 320/500 = 36%. At this input the work ceiling is 324 J and heat rejection must be at least 576 J."
+        ],
+        [
+          "When to use the bound",
+          "If exchanges occur with more than two reservoirs, describe them individually. A cylinder wall with changing temperature and a room-temperature sink alone do not prove the apparatus is a two-reservoir engine."
+        ]
+      ],
+      "question": "Two proposed engines take in 1200 J from a 600 K reservoir and reject heat only to a 300 K reservoir. One claims 550 J of work and the other 650 J. Which claims pass the two checks, assuming the remainder is rejected?",
+      "answer": "At this heat input the reversible work ceiling is 600 J. Both can be made to balance the energy account with the stated remainder. The 550 J claim is within the bound. The 650 J claim would exceed it by 50 J.",
+      "sources": [
+        "R01",
+        "P03",
+        "P-C-ENTROPY"
+      ]
+    },
+    {
+      "id": "thermo-history",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-blackbody",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-radiative-budget",
+      "chapter": "State and National extension",
+      "title": "Separate emitted power from net radiation",
+      "deck": "The surroundings send energy back. Ignore that term only when it is negligible.",
+      "panels": [
+        [
+          "Read what the question asks",
+          "Radiant exitance is emitted power per surface area, measured in W/m². For a blackbody, it is the Stefan–Boltzmann constant times the fourth power of absolute temperature. For a simplified grey surface in a large black enclosure at a uniform temperature, compute the net outward power from the difference of fourth powers."
+        ],
+        [
+          "Worked example",
+          "Use σ ≈ 5.67 × 10⁻⁸ W/(m²·K⁴). For a 0.020 m² surface at 400 K, ε = 0.80 and a 300 K enclosure, outgoing emission is 23.2 W and absorbed radiation is 7.35 W. The net outward rate is 15.9 W. Every point on the simplified surface sees the enclosure. A lamp aimed at one part of a collector is a different radiation geometry."
+        ],
+        [
+          "Use the surface area that exchanges",
+          "For a cube of edge length L, count 6L² only if all six faces are exposed. A face laid flat against a support belongs to a different heat-transfer path. The formula gives a rate, so multiply by elapsed seconds only if the rate is treated as constant."
+        ]
+      ],
+      "question": "For the same surface and area at 300 K inside a 400 K enclosure, what changes sign? Does the emitted power also change sign?",
+      "answer": "The net rate is now −15.9 W, indicating inward transfer. Emission is always outward, and its magnitude is smaller at 300 K. Absorbed incoming radiation now exceeds emission.",
+      "sources": [
+        "R01",
+        "P01"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "M=\\sigma T^4,\\qquad P_{\\mathrm{net}}=\\varepsilon\\sigma A(T_{\\mathrm{surf}}^{4}-T_{\\mathrm{enc}}^{4})",
+          "mathml": "<mi>M</mi><mo>=</mo><mi>σ</mi><msup><mi>T</mi><mn>4</mn></msup><mspace width='1.6em'/><msub><mi>P</mi><mtext>net</mtext></msub><mo>=</mo><mi>ε</mi><mi>σ</mi><mi>A</mi><mo>(</mo><msubsup><mi>T</mi><mtext>surf</mtext><mn>4</mn></msubsup><mo>−</mo><msubsup><mi>T</mi><mtext>enc</mtext><mn>4</mn></msubsup><mo>)</mo>"
+        }
+      ]
+    },
+    {
+      "id": "thermo-ir-can",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-third-law",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-enthalpy-path",
+      "chapter": "State and National extension",
+      "title": "Compare constant-pressure and rigid-vessel heating",
+      "deck": "Name the boundary work before replacing heat with a state change.",
+      "panels": [
+        [
+          "The state quantity",
+          "Enthalpy is internal energy plus the pressure–volume term. In a closed, mechanically equilibrated system that does only pressure–volume work, heat at constant pressure equals the enthalpy change. At fixed volume with no other work, heat equals the internal energy change."
+        ],
+        [
+          "Worked example",
+          "For 0.500 mol of a monatomic ideal gas, take the molar heat capacity at constant volume to be 12.47 J/(mol·K). The gas warms by 50.0 K. Internal energy rises by (0.500)(12.47)(50.0) = 312 J. At constant pressure the gas also does nRΔT = 208 J of work, so Qp = ΔH = 520 J. A rigid vessel with the same initial and final temperatures needs 312 J instead."
+        ],
+        [
+          "Compare state changes",
+          "For a fixed amount of ideal gas, both internal energy and enthalpy are functions of temperature. These two paths can end at different pressures and volumes yet have equal ΔU and ΔH for equal starting and final temperatures. For real substances, check the supplied property model."
+        ]
+      ],
+      "question": "The same amount of gas cools by 20.0 K at constant pressure. Find the signed changes in U and H, and the work done by the gas.",
+      "answer": "ΔU = −125 J. W = nRΔT = −83.1 J, so compression does work on the gas. ΔH = ΔU + nRΔT ≈ −208 J, which equals the signed heat here.",
+      "sources": [
+        "R01",
+        "P-C-ENERGY",
+        "P-C-ENTHALPY"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "H=U+pV,\\qquad \\Delta H=\\Delta U+\\Delta(pV)",
+          "mathml": "<mi>H</mi><mo>=</mo><mi>U</mi><mo>+</mo><mi>p</mi><mi>V</mi><mspace width='2em'/><mi>Δ</mi><mi>H</mi><mo>=</mo><mi>Δ</mi><mi>U</mi><mo>+</mo><mi>Δ</mi><mo>(</mo><mi>p</mi><mi>V</mi><mo>)</mo>"
+        }
+      ]
+    },
+    {
+      "id": "thermo-c-entropy-ledger",
+      "chapter": "State and National extension",
+      "title": "Account for entropy on both sides of a transfer",
+      "deck": "A reversible path gives a system’s entropy change. The whole system gives the direction test.",
+      "panels": [
+        [
+          "Where Q/T applies",
+          "Entropy is a state function. For a reversible heat transfer at a single absolute temperature, ΔS = Qrev/T. A large reservoir stays at essentially one temperature, so its own entropy change uses the heat it gains or loses and its reservoir temperature. For a sample that changes temperature, do not divide the actual heat by an arbitrarily chosen temperature."
+        ],
+        [
+          "Worked example",
+          "An insulated pair of reservoirs transfers 720 J from 360 K to 300 K. The hot reservoir loses 720/360 = 2.00 J/K. The cold gains 720/300 = 2.40 J/K. Total entropy increases by 0.40 J/K even though the pair gains no energy. The reverse transfer alone would decrease total entropy and cannot occur spontaneously."
+        ],
+        [
+          "Isolated and adiabatic",
+          "A reversible adiabatic path changes entropy by zero. An irreversible adiabatic change, such as a gas freely expanding into a vacuum in an insulated rigid chamber, can produce entropy with zero heat transfer. Identify both reversibility and the heat boundary before making the inference."
+        ]
+      ],
+      "question": "An engine absorbs 800 J from a 500 K reservoir, rejects 490 J to a 300 K reservoir and completes a cycle. Compute the total entropy change and work if there are no other heat exchanges.",
+      "answer": "The working gas returns to its starting entropy. For the reservoirs, −800/500 + 490/300 = +0.0333 J/K. The engine does 310 J of net work. Its positive entropy production is compatible with the two-reservoir efficiency ceiling of 40%.",
+      "sources": [
+        "R01",
+        "P-C-ENTROPY"
+      ],
+      "figures": [
+        {
+          "file": "entropy-ledger.svg",
+          "alt": "720 joules flows from a 360 K reservoir to a 300 K reservoir. The hot side loses 2.00 joules per kelvin, and the cold side gains 2.40.",
+          "caption": "The heat appears with opposite signs. Dividing by different temperatures leaves a positive total entropy change.",
+          "after_panel": 1,
+          "full_width": true,
+          "width_pt": 423,
+          "print_width_pt": 423
+        }
+      ]
+    },
+    {
+      "id": "thermo-c-water-saturation",
+      "chapter": "State and National extension",
+      "title": "Read a saturation table for water",
+      "deck": "Use the liquid and vapor columns at the same pressure to compute phase-change energy.",
+      "panels": [
+        [
+          "Which rows go together?",
+          "The table gives NIST Chemistry WebBook saturation properties for water. Each line pairs equilibrium liquid and vapor at the same temperature and pressure. Specific enthalpy is energy per mass. The liquid and vapor values share a common reference, so their difference is useful even though the individual zero is conventional."
+        ],
+        [
+          "Worked example",
+          "At 110.93 kPa, the saturation temperature is 102.53 °C. Vaporizing 0.0250 kg of saturated liquid at this pressure requires (0.0250 kg)(2679.5 − 429.85) kJ/kg = 56.2 kJ. No sensible warming is included because the initial liquid is already at saturation. Using the rounded absolute temperature 375.68 K gives ΔS ≈ 150 J/K for the water during a reversible transition."
+        ],
+        [
+          "Why pressure changes boiling",
+          "At 74.157 kPa the same equilibrium occurs at 91.457 °C. Lower pressure lets bubbles persist at a lower temperature. For a mixture at equilibrium, changing vapor fraction at fixed saturation pressure adds or removes latent heat while the temperature stays the same."
+        ]
+      ],
+      "question": "At 74.157 kPa, 0.0150 kg of saturated vapor condenses to liquid. Calculate the signed enthalpy change and the heat to the surroundings at constant pressure, with only pressure–volume work.",
+      "answer": "The water’s ΔH is (0.0150)(383.17 − 2661.9) = −34.2 kJ. The surroundings take in 34.2 kJ. Assign the sign for the chosen system before subtracting property values.",
+      "sources": [
+        "R01",
+        "P-C-ENTHALPY",
+        "P-C-NIST"
+      ],
+      "table": {
+        "headers": [
+          "Pressure (kPa)",
+          "Temperature (°C)",
+          "Liquid h (kJ/kg)",
+          "Vapor h (kJ/kg)"
+        ],
+        "rows": [
+          [
+            "74.157",
+            "91.457",
+            "383.17",
+            "2661.9"
+          ],
+          [
+            "110.93",
+            "102.53",
+            "429.85",
+            "2679.5"
+          ],
+          [
+            "147.70",
+            "110.89",
+            "465.17",
+            "2692.4"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "thermo-practice",
+      "include": "foundation",
+      "print_page_start": true
+    },
+    {
+      "id": "thermo-c-qualifier-practice",
+      "chapter": "Practice and reference",
+      "title": "Five decisions under a 20-minute clock",
+      "deck": "Core tasks 1–3 and State/National tasks 4–5. Award two points per task, one for the setup and one for the result or explanation.",
+      "panels": [
+        [
+          "Scoring",
+          "Use the rest of this page for your equations and decisions. Stop after 20 minutes and then check each solution. Mark which misses came from units, signs or a model assumption."
+        ],
+        [
+          "Questions",
+          [
+            "A rigid vessel holds an ideal gas at 90.0 kPa and 17.0 °C. It rises to 47.0 °C. Find its final pressure and say whether pressure–volume work occurs.",
+            "The hot face of a layered wall is 55 °C and the cool face is 25 °C. From hot to cold its two resistances are 4 and 2 K/W. Find the heat rate and the temperature at their join.",
+            "A cyclic engine absorbs 720 J and rejects 500 J between 450 K and 330 K. Compute the work and determine whether the engine is possible between these two reservoirs.",
+            "A grey surface of fixed area and emissivity warms from 300 K to 360 K. Find the ratio of its emitted powers. A uniform enclosure is held at 290 K. Is the ratio of net outward powers larger, smaller or equal?",
+            "A hot reservoir at 480 K loses 840 J to a cold reservoir at 350 K. Compute the entropy change of their isolated combination and explain what a negative value would mean for this proposed process."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "Use absolute temperatures, so P = 90.0 × 320.15/290.15 kPa ≈ 99.3 kPa. The rigid wall does not move, so W = 0.",
+            "30 K ÷ 6 K/W = 5 W. The first drop is (5 W)(4 K/W) = 20 K, leaving 35 °C at the join.",
+            "Energy balances with 220 J of work. The claimed efficiency is 30.6%, above 1 − 330/450 ≈ 26.7%. It is impossible with only these two reservoirs.",
+            "Emission increases by (360/300)⁴ ≈ 2.07. The net power ratio is larger because the same incoming enclosure term is subtracted from both positive values.",
+            "The total is −840/480 + 840/350 = +0.650 J/K. A negative total for an isolated system would violate the second law and signal an impossible proposal or an incomplete boundary."
+          ]
+        ]
+      ],
+      "question": "In problems 1, 3 and 4, circle the temperatures that must be absolute before you use a ratio.",
+      "answer": "Problem 1 uses an ideal-gas temperature ratio. Problem 3 uses a reservoir temperature ratio for the reversible ceiling. Problem 4 uses fourth powers and a ratio of emitted or net powers. Every temperature that appears in those ratios must be in Kelvin.",
+      "sources": [
+        "R01",
+        "P01",
+        "P02",
+        "P-C-ENTROPY"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "thermo-c-released-practice",
+      "chapter": "Practice and reference",
+      "title": "Practice from released North Carolina exams",
+      "deck": "Choose questions by the current scope and check the assumptions behind the original keys.",
+      "print_page_start": true,
+      "panels": [
+        [
+          "Regional set",
+          "From the 2019 Regional packet, try questions 4, 9, 11, 13–15 and 19–21 for energy bookkeeping, heat transfer, calorimetry, cycles and ideal gases. The test follows the answer sheet and the key is at the back. Save question 23, on radiant exitance, for State/National practice under the 2027 rules."
+        ],
+        [
+          "State set",
+          "From the 2018 State packet, start on the second PDF page so the key stays out of view. Try questions 6–10 for a pressure–volume loop, engine efficiency, Carnot paths and phase changes. For question 10, assume the mixture starts at 0 °C and becomes steam at 100 °C."
+        ],
+        [
+          "Two properties in one question",
+          "Question 16 in the 2019 packet asks which liquid expands more after it absorbs a fixed amount of energy. Heat capacity determines the temperature rise. To compare volume changes you also need each liquid’s expansion coefficient and initial volume. The posted choice cannot be determined from the supplied heat capacities alone."
+        ],
+        [
+          "Draw the boundary",
+          "The 2018 State packet calls the system in question 1 isolated, yet describes both work and heat crossing its boundary. Following the given transfers, the system receives about 50 J as heat and 20 J as net work. Its internal energy rises by 70 J. An isolated boundary would require zero transfers."
+        ],
+        [
+          "Worked key check",
+          "In the 2018 State packet, question 19 asks for the initial temperature of aluminum. Under the two-body calorimetry model, the water absorbs 15.23 kJ. The aluminum heat capacity is 230.25 J/K, so the metal cools by 66.1 K. Add that drop to the final 62.0 °C to get about 128 °C. The value in the published key is the temperature drop."
+        ]
+      ],
+      "question": "In the same calculation, the cup has a heat capacity of 30.0 J/K and warms with the water from 55.0 °C to 62.0 °C. How much does that increase the inferred initial aluminum temperature? Assume negligible exchange with the room.",
+      "answer": "The cup absorbs (30.0 J/K)(7.0 K) = 210 J. The same metal must supply this extra energy, so the inferred initial temperature rises by 210 J ÷ 230.25 J/K ≈ 0.91 K, or 0.91 °C.",
+      "sources": [
+        "R01",
+        "R-2019-NC-C",
+        "R-2018-NC-C"
+      ]
+    }
+  ]
+}

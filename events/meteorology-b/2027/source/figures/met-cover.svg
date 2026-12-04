@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="420" fill="#193039" stroke="none" stroke-width="2" rx="10" />
+<text x="59" y="56" font-size="35" font-weight="700" text-anchor="start" fill="#f6f4ee">Severe Weather &amp; Storms</text>
+<path d="M60 240C100 201 138 179 193 179C248 179 270 221 300 223C325 225 353 202 344 180C334 158 309 163 299 177" fill="none" stroke="#8ad2d9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M56 266C134 239 206 224 238 252C280 289 326 293 366 248" fill="none" stroke="#c6dcdb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<line x1="480" y1="106" x2="480" y2="300" stroke="#8ca9ad" stroke-width="1" />
+<line x1="543" y1="106" x2="543" y2="300" stroke="#8ca9ad" stroke-width="1" />
+<line x1="606" y1="106" x2="606" y2="300" stroke="#8ca9ad" stroke-width="1" />
+<line x1="669" y1="106" x2="669" y2="300" stroke="#8ca9ad" stroke-width="1" />
+<line x1="732" y1="106" x2="732" y2="300" stroke="#8ca9ad" stroke-width="1" />
+<line x1="466" y1="106" x2="736" y2="106" stroke="#8ca9ad" stroke-width="1" />
+<line x1="466" y1="154" x2="736" y2="154" stroke="#8ca9ad" stroke-width="1" />
+<line x1="466" y1="202" x2="736" y2="202" stroke="#8ca9ad" stroke-width="1" />
+<line x1="466" y1="250" x2="736" y2="250" stroke="#8ca9ad" stroke-width="1" />
+<line x1="466" y1="298" x2="736" y2="298" stroke="#8ca9ad" stroke-width="1" />
+<path d="M647 300L624 251L636 236L603 186L550 143L509 106" fill="none" stroke="#8ad2d9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M622 300L597 251L606 237L571 185L518 142L487 106" fill="none" stroke="#ecc99e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="219" y="366" font-size="26" font-weight="700" text-anchor="middle" fill="#f6f4ee">Radar evidence</text>
+<text x="605" y="366" font-size="26" font-weight="700" text-anchor="middle" fill="#f6f4ee">Sounding evidence</text>
+</svg>

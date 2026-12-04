@@ -1,0 +1,477 @@
+[
+  {
+    "id": "R01",
+    "title": "Science Olympiad 2027 Division B Rules, Water Quality B59–B60 (user-supplied official PDF)",
+    "url": "",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "R02",
+    "title": "Official Water Quality event resources",
+    "url": "https://www.soinc.org/water-quality-b",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "R03",
+    "title": "Official 2027 rules corrections, Water Quality B revision of 6 November",
+    "url": "https://www.soinc.org/events/rules-corrections",
+    "accessed_date": "2026-11-17",
+    "verification_note": "Corrected organism names applied; required common-name scope retained, including spiny lobsters (Palinuridae)."
+  },
+  {
+    "id": "R04",
+    "title": "Official printer-friendly rule clarifications, complete Water Quality B section",
+    "url": "https://www.soinc.org/book/export/html/222",
+    "accessed_date": "2026-11-17",
+    "verification_note": "Complete Water Quality B section inspected in printer-friendly listing on 2026-11-17; no posted Water Quality B Q&A entries appeared between the event heading and next section. Recheck before tournament."
+  },
+  {
+    "id": "R05",
+    "title": "Science Olympiad: Making and Using a Salinometer",
+    "url": "https://www.soinc.org/sites/default/files/uploaded_files/7-WQ-HANDOUT-P4-SALINOMETER.pdf",
+    "locator": "p. 3, straw-and-clay float. Use 2027 rules for the sample range and vessel.",
+    "accessed_date": "2026-11-23"
+  },
+  {
+    "id": "S-YOSHIDA-HYDROMETER",
+    "title": "Yoshida, Making a hydrometer from drinking straws",
+    "author": "Nara Women's University Secondary School student research",
+    "url": "https://nwuss.nara-wu.ac.jp/media/sites/11/20_27.pdf",
+    "locator": "2020 research collection, sections 2–4 and Figure 2",
+    "accessed_date": "2026-11-30",
+    "note": "Three readings per density. No raw repeats or blind check."
+  },
+  {
+    "id": "F01",
+    "title": "Prusa Research: PLA material guide",
+    "url": "https://help.prusa3d.com/article/pla_2062",
+    "note": "Supports PLA for easily printed low-stress prototypes; the stem jig is our suggested design.",
+    "accessed_date": "2026-11-25"
+  },
+  {
+    "id": "F02",
+    "title": "Prusa Research: PETG material guide",
+    "url": "https://help.prusa3d.com/article/petg_2059",
+    "note": "Supports PETG as a candidate for a tougher small part; does not establish watertightness of this cap.",
+    "accessed_date": "2026-11-25"
+  },
+  {
+    "id": "E01",
+    "title": "NOAA National Ocean Service: Estuaries tutorial",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E02",
+    "title": "US EPA: Nutrient Pollution",
+    "url": "https://www.epa.gov/nutrientpollution",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E03",
+    "title": "NOAA: Coral reef ecosystems",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E04",
+    "title": "NOAA National Ocean Service: What is coral bleaching?",
+    "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E05",
+    "title": "NOAA: Ocean acidification",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E06",
+    "title": "CDC: How Water Treatment Works",
+    "url": "https://www.cdc.gov/drinking-water/about/how-water-treatment-works.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E07",
+    "title": "US EPA: PFAS Explained",
+    "url": "https://www.epa.gov/pfas/pfas-explained",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E08",
+    "title": "NOAA National Ocean Service: What is the Great Pacific Garbage Patch?",
+    "url": "https://oceanservice.noaa.gov/facts/garbagepatch.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "W01",
+    "title": "USGS Water Science School: Dissolved Oxygen and Water",
+    "url": "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "W02",
+    "title": "USGS Water Science School: Biochemical Oxygen Demand and Water",
+    "url": "https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "W03",
+    "title": "USGS Water Science School: pH and Water",
+    "url": "https://www.usgs.gov/water-science-school/science/ph-and-water",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "W04",
+    "title": "USGS Water Science School: Turbidity and Water",
+    "url": "https://www.usgs.gov/water-science-school/science/turbidity-and-water",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "P01",
+    "title": "OpenStax College Physics 2e: Archimedes’ Principle",
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "E09",
+    "title": "USGS Water Science School: Wastewater Treatment Water Use",
+    "url": "https://www.usgs.gov/water-science-school/science/wastewater-treatment-water-use",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "WQ-R01",
+    "title": "Science Olympiad 2027 Division B Rules, Water Quality B59–B60 (user-supplied official PDF)",
+    "url": "",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "WQ-R02",
+    "title": "Official 2027 rules corrections, Water Quality B revision of 6 November",
+    "url": "https://www.soinc.org/events/rules-corrections",
+    "accessed_date": "2026-11-17",
+    "verification_note": "Corrected organism names applied; required common-name scope retained, including spiny lobsters (Palinuridae)."
+  },
+  {
+    "id": "E10",
+    "title": "OpenStax Biology 2e: Biogeochemical cycles",
+    "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-URCHIN",
+    "title": "EPA ReefLink: Sea urchins",
+    "url": "https://archive.epa.gov/ged/coralreef/web/html/long_seaurchins.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-DIADEMA",
+    "title": "Animal Diversity Web: Diadema antillarum",
+    "url": "https://animaldiversity.org/accounts/Diadema_antillarum/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-CORAL-REPRO",
+    "title": "NOAA: How do corals reproduce?",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral06_reproduction.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-CORAL-SYMB",
+    "title": "NOAA: Coral photosynthetic symbionts",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral02_zooxanthellae.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-SHRIMP",
+    "title": "Animal Diversity Web: Stenopus hispidus (Kristen Sanderson)",
+    "url": "https://animaldiversity.org/accounts/Stenopus_hispidus/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-SPONGE",
+    "title": "Animal Diversity Web: Demospongiae (Kristen Wheeler)",
+    "url": "https://animaldiversity.org/accounts/Demospongiae/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-MORAY",
+    "title": "Florida Museum: Green moray (Cathy Bester and Robert Robins)",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/green-moray/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-SEAFAN",
+    "title": "Animal Diversity Web: Gorgonia ventalina (Lee Goetz)",
+    "url": "https://animaldiversity.org/accounts/Gorgonia_ventalina/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-CUCUMBER",
+    "title": "Animal Diversity Web: Holothuroidea (Renee Sherman Mulcrone)",
+    "url": "https://animaldiversity.org/accounts/Holothuroidea/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "M-PH",
+    "title": "EPA Volunteer Stream Monitoring: pH",
+    "url": "https://archive.epa.gov/water/archive/web/html/vms54.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "M-SOLIDS",
+    "title": "EPA Volunteer Stream Monitoring: Total solids",
+    "url": "https://archive.epa.gov/water/archive/web/html/vms58.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "M-DO",
+    "title": "EPA Volunteer Stream Monitoring: Dissolved oxygen and BOD",
+    "url": "https://archive.epa.gov/water/archive/web/html/vms52.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "M-NITRATE",
+    "title": "EPA Volunteer Stream Monitoring: Nitrates",
+    "url": "https://archive.epa.gov/water/archive/web/html/vms57.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "M-PHOSPHATE",
+    "title": "EPA Volunteer Stream Monitoring: Phosphorus",
+    "url": "https://archive.epa.gov/water/archive/web/html/vms56.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "M-TURBIDITY",
+    "title": "EPA Volunteer Stream Monitoring: Turbidity",
+    "url": "https://archive.epa.gov/water/archive/web/html/vms55.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-BUTTERFLY",
+    "title": "Florida Museum: Banded butterflyfish",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/banded-butterflyfish/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-PARROTFISH",
+    "title": "Florida Museum: Stoplight parrotfish",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/stoplight-parrotfish/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-SNAPPER",
+    "title": "Florida Museum: Gray snapper",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/gray-snapper/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-NASSAU",
+    "title": "NOAA Fisheries: Nassau grouper",
+    "url": "https://www.fisheries.noaa.gov/species/nassau-grouper",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-PENCIL",
+    "title": "InverteBase: Pencil urchin taxon record",
+    "url": "https://invertebase.org/portal/taxa/index.php?tid=26378",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-FLAMINGO",
+    "title": "Lamar University: Flamingo tongue",
+    "url": "https://www.lamar.edu/arts-sciences/biology/study-abroad-belize/marine-critters/marine-critters-1/flamingo-tongue.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-TRITON",
+    "title": "Great Barrier Reef Foundation: Giant triton",
+    "url": "https://www.barrierreef.org/the-reef/animals/giant-triton",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-CLAM",
+    "title": "Great Barrier Reef Foundation: Giant clam",
+    "url": "https://www.barrierreef.org/the-reef/animals/giant-clam",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-HUMPBACK",
+    "title": "FishBase: Humpback grouper",
+    "url": "https://www.fishbase.se/summary/Chromileptes-altivelis.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-BUMPHEAD",
+    "title": "FishBase: Bumphead parrotfish",
+    "url": "https://www.fishbase.se/summary/Bolbometopon_muricatum",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-WRASSE",
+    "title": "FishBase: Humphead wrasse",
+    "url": "https://www.fishbase.se/summary/Cheilinus_undulatus.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-SWEETLIPS",
+    "title": "FishBase: Plectorhinchus picus",
+    "url": "https://www.fishbase.se/summary/Plectorhinchus-picus.html",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-GROUPER",
+    "title": "Florida Museum: Red grouper",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/red-grouper/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-LOBSTER",
+    "title": "Animal Diversity Web: Panulirus argus",
+    "url": "https://animaldiversity.org/accounts/Panulirus_argus/",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-COTS",
+    "title": "Great Barrier Reef Marine Park Authority: Crown-of-thorns coral predator outbreaks",
+    "url": "https://www.gbrmpa.gov.au/our-work/programs-and-projects/crown-thorns-starfish/coral-predator-outbreaks",
+    "accessed_date": "2026-11-17"
+  },
+  {
+    "id": "BIO-SNAPPER-CUBERA",
+    "title": "Florida Museum: Cubera snapper",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/cubera-snapper/",
+    "accessed_date": "2026-11-18"
+  },
+  {
+    "id": "BIO-SNAPPER-BLUESTRIPE",
+    "title": "Australian Museum: Bluestripe seaperch",
+    "url": "https://australian.museum/learn/animals/fishes/bluestripe-seaperch-lutjanus-kasmira-forsskal-1775/",
+    "accessed_date": "2026-11-18"
+  },
+  {
+    "id": "BIO-SWEETLIPS-JUVENILE",
+    "title": "Australian Museum: Spotted sweetlips",
+    "url": "https://australian.museum/learn/animals/fishes/spotted-sweetlips-plectorhinchus-chaetodonoides/",
+    "accessed_date": "2026-11-18"
+  },
+  {
+    "id": "E14",
+    "title": "NOAA Ocean Exploration: How far does light travel in the ocean?",
+    "url": "https://oceanexplorer.noaa.gov/ocean-fact/light-distributed/",
+    "accessed_date": "2026-11-19"
+  },
+  {
+    "id": "E15",
+    "title": "NOAA Coral Reef Watch: Florida Keys Regional Virtual Station daily observations",
+    "url": "https://coralreefwatch.noaa.gov/product/vs/data/florida_keys.txt",
+    "accessed_date": "2026-11-19"
+  },
+  {
+    "id": "E16",
+    "title": "NOAA Coral Reef Watch: 5 km methodology and Regional Virtual Stations",
+    "url": "https://coralreefwatch.noaa.gov/product/5km/methodology.php",
+    "accessed_date": "2026-11-19"
+  },
+  {
+    "id": "E17",
+    "title": "Too hot to handle? The impact of the 2023 marine heatwave on Florida Keys coral",
+    "url": "https://doi.org/10.3389/fmars.2024.1489273",
+    "accessed_date": "2026-11-19"
+  },
+  {
+    "id": "E18",
+    "title": "NOAA CBIBS: Sharps Island hypoxia station and 2025 observations",
+    "url": "https://buoybay.noaa.gov/locations/sharps-island",
+    "accessed_date": "2026-11-20",
+    "verification_note": "2025 archive; matched 2, 5 and 11 m rows at 2025-07-23 00:00 UTC. Temperature and salinity-adjusted oxygen both GOOD Value. 8 m adjusted oxygen flagged BAD at that timestamp, so not used."
+  },
+  {
+    "id": "E19",
+    "title": "NOAA CBIBS: Summer 2026 water temperature and striped-bass habitat screening",
+    "url": "https://content.buoybay.noaa.gov/web/news/summer-2026-water-temperature-status-its-complicated",
+    "accessed_date": "2026-11-20",
+    "verification_note": "Uses 28 °C (82.4 °F) as onset of temperature stress and dissolved oxygen >4 mg/L; applied here as a screen, not a universal fish tolerance or result for a different date."
+  },
+  {
+    "id": "E20",
+    "title": "Archer et al. (2012): Patterns of color phase indicate spawn timing at a Nassau grouper spawning aggregation",
+    "url": "https://www.reef.org/sites/default/files/currentzoology_NGcolorphase_0112.pdf",
+    "accessed_date": "2026-11-22",
+    "verification_note": "Figure 1, methods and discussion: four phases; larger-fish means 0.05 and 0.40 at the Little Cayman aggregation. No photographs reproduced from the paper."
+  },
+  {
+    "id": "E21",
+    "title": "NOAA Fisheries: Critical habitat for Nassau grouper",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2024-01-02/pdf/2023-28483.pdf",
+    "accessed_date": "2026-11-22",
+    "verification_note": "Spawning-behavior section describes bicolor appearance and temporary loss of typical stripes during aggregation behavior."
+  },
+  {
+    "id": "M-SATURATION-EPA",
+    "title": "Volunteer Estuary Monitoring: A Methods Manual, second edition",
+    "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1007NHX.TXT",
+    "author": "U.S. Environmental Protection Agency",
+    "locator": "Chapter 9, Table 9-2: 18 ppt, 20 °C and 30 °C",
+    "note": "Sea-level dissolved oxygen saturation references used in this exercise."
+  },
+  {
+    "id": "S-BRINE-DENSITY",
+    "title": "ASHRAE Handbook: Physical Properties of Sodium Chloride Brines",
+    "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch31/F25_Ch31_si.aspx",
+    "locator": "Chapter 31, Table 2A, density of 9% NaCl by mass at 20 °C",
+    "accessed_date": "2026-11-29"
+  },
+  {
+    "id": "M-CHOPTANK-OYSTERS",
+    "title": "Gawde et al. (2024): Modeling oyster filtration and water quality in the Choptank",
+    "url": "https://repository.library.noaa.gov/view/noaa/71688",
+    "locator": "Section 3.2.1, Figure 10a–b, and discussion of suspended solids",
+    "accessed_date": "2026-11-29"
+  },
+  {
+    "id": "R06",
+    "title": "2026 Science Olympiad Division B rules, Water Quality B59–B60",
+    "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "R07",
+    "title": "Science Olympiad 2027 Marine and Estuaries Sample Tournament with answers",
+    "url": "https://www.soinc.org/sites/default/files/uploaded_files/8-27-WQ-SAMPLE_MARINE-ESTUARYdocx.pdf",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "R08",
+    "title": "Science Olympiad 2027 Water Quality supervisor guide",
+    "url": "https://www.soinc.org/sites/default/files/uploaded_files/9-WQ_EVENT%20SUPERVISOR_GUIDE.pdf",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "S-SAWADA-HYDROMETER",
+    "title": "Sawada, Fushimi and Hagiwara (2000), Making a Hydrometer Using a Straw, Fig. 5",
+    "url": "https://www.jstage.jst.go.jp/article/pesj/48/1/48_KJ00005897385/_pdf/-char/ja",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "S-DFO-HYDROMETER-FIELD",
+    "title": "Analysis of Lighthouse Oceanographic Data – Phase III",
+    "author": "Associated Engineering Services Ltd. for the Institute of Ocean Sciences, Patricia Bay",
+    "publication_date": "1977-11",
+    "url": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/52707.pdf#page=21",
+    "locator": "Contract Report 77-5, §4, Table IV, printed page 12",
+    "note": "Selected station summaries of paired glass hydrometer and laboratory salinometer estimates on the same seawater samples. The seven-day scatter is estimated from daily error series.",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "S-REISER-NACL-DENSITY",
+    "title": "Temperature Dependence of the Density of Aqueous Alkali Halide Salt Solutions by Experiment and Molecular Simulation",
+    "author": "Steffen Reiser, Martin Horsch and Hans Hasse",
+    "publication_date": "2014",
+    "url": "https://trc.nist.gov/ThermoML/10.1021/je500420g.html",
+    "locator": "ThermoML data set 5, NaCl and water, 100 kPa, 293.15 and 303.15 K",
+    "note": "Measured liquid densities from vibrating-tube measurements. Concentrations and float bias are derived in the guide.",
+    "accessed_date": "2026-11-30"
+  }
+]

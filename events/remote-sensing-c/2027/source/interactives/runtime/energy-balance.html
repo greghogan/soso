@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planetary energy balance · Remote Sensing C</title>
+<link rel="stylesheet" href="balance.css">
+<script src="energy-balance.js" defer></script>
+</head>
+<body>
+<header class="model-header"></header>
+<main id="main">
+<h1>How albedo and infrared absorption change equilibrium</h1>
+<p>Model a planet receiving 1,361 W/m² of sunlight on a surface facing the Sun. The global mean incident flux is 340.25 W/m². Find where absorbed sunlight and outgoing thermal radiation balance.</p>
+<form id="parameters">
+<fieldset>
+<legend>Model controls</legend>
+<label for="albedo">Planetary albedo <output id="albedo-value" for="albedo">0.30</output></label>
+<input id="albedo" name="albedo" type="range" min="0" max=".8" step=".01" value=".30">
+<label for="opacity">Fraction of surface infrared absorbed by the layer <output id="opacity-value" for="opacity">0.00</output></label>
+<input id="opacity" name="opacity" type="range" min="0" max="1" step=".01" value="0">
+<button type="reset">Reset to the starting planet</button>
+</fieldset>
+</form>
+<section aria-labelledby="balance-title">
+<h2 id="balance-title">Top-of-atmosphere budget</h2>
+<table>
+<thead><tr><th scope="col">Flux</th><th scope="col">W/m²</th><th scope="col">Relative to 340.25 W/m²</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reflected shortwave</th><td id="reflected">102.1</td><td><meter id="reflected-bar" aria-label="Reflected shortwave fraction" min="0" max="340.25" value="102.075">30%</meter></td></tr>
+<tr><th scope="row">Absorbed shortwave</th><td id="absorbed">238.2</td><td><meter id="absorbed-bar" aria-label="Absorbed shortwave fraction" min="0" max="340.25" value="238.175">70%</meter></td></tr>
+<tr><th scope="row">Longwave from the surface to space</th><td id="direct">238.2</td><td><meter id="direct-bar" aria-label="Direct longwave fraction" min="0" max="340.25" value="238.175">70%</meter></td></tr>
+<tr><th scope="row">Longwave from the layer to space</th><td id="layer">0.0</td><td><meter id="layer-bar" aria-label="Layer longwave fraction" min="0" max="340.25" value="0">0%</meter></td></tr>
+</tbody>
+</table>
+<p class="result" role="status">Surface <strong id="surface">254.6 K</strong> · Top-of-atmosphere net <strong id="net">0.0 W/m²</strong></p>
+</section>
+<section aria-labelledby="practice-title">
+<h2 id="practice-title">What changes at the same net flux?</h2>
+<p>Hold albedo at 0.30. Predict how the two paths for outgoing longwave will change when the infrared-absorbing fraction rises to 1. Then set the slider to 1 and compare surface temperature and net flux.</p>
+<details><summary>Show the explanation</summary><p>At fraction 1, all surface infrared is absorbed by the layer. The layer sends about 238.2 W/m² upward and the same amount downward. The surface warms to about 303 K in the model. The top-of-atmosphere net stays at zero because the planet has reached a new radiative equilibrium.</p></details>
+<p>Now keep the layer opaque and reduce albedo to 0.25. Estimate the change in absorbed sunlight, then check the table.</p>
+<details><summary>Show the calculation</summary><p>Absorbed shortwave increases by 340.25 × 0.05 = 17.0 W/m². The outgoing longwave needs to rise by the same amount at equilibrium.</p></details>
+</section>
+<p>The layer transmits sunlight and emits infrared equally upward and downward. The model omits convection, evaporation, clouds and time to adjust.</p>
+<noscript><p>The table shows the starting planet. The two explanations and baseline calculations remain available without scripting.</p></noscript>
+</main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Four digestive mucosa patterns</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#162d39"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="0" fill="#fbfdfb" stroke="none" stroke-width="2"/>
+<rect x="22" y="60" width="190" height="220" rx="5" fill="#e5f1ef" stroke="#c9d6d8" stroke-width="2"/>
+<text x="117" y="37" font-size="23" text-anchor="middle" fill="#162d39" font-weight="700">Esophagus</text>
+<text x="117" y="318" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">Layered surface</text>
+<path d="M33 216L201 216" stroke="#c9d6d8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="243" y="60" width="190" height="220" rx="5" fill="#e5f1ef" stroke="#c9d6d8" stroke-width="2"/>
+<text x="338" y="37" font-size="23" text-anchor="middle" fill="#162d39" font-weight="700">Stomach</text>
+<text x="338" y="318" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">Pits and glands</text>
+<path d="M254 216L422 216" stroke="#c9d6d8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="464" y="60" width="190" height="220" rx="5" fill="#e5f1ef" stroke="#c9d6d8" stroke-width="2"/>
+<text x="559" y="37" font-size="23" text-anchor="middle" fill="#162d39" font-weight="700">Small intestine</text>
+<text x="559" y="318" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">Villi and crypts</text>
+<path d="M475 216L643 216" stroke="#c9d6d8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="685" y="60" width="190" height="220" rx="5" fill="#e5f1ef" stroke="#c9d6d8" stroke-width="2"/>
+<text x="780" y="37" font-size="23" text-anchor="middle" fill="#162d39" font-weight="700">Colon</text>
+<text x="780" y="318" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">Crypts, no villi</text>
+<path d="M696 216L864 216" stroke="#c9d6d8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M41 111Q75 99 116 112T193 111" stroke="#1a6470" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M41 122Q75 110 116 123T193 122" stroke="#1a6470" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M41 133Q75 121 116 134T193 133" stroke="#1a6470" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M41 144Q75 132 116 145T193 144" stroke="#1a6470" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M41 155Q75 143 116 156T193 155" stroke="#1a6470" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263 119Q270 119 270 132V176Q279 201 287 177V142Q287 119 302 119" stroke="#a84834" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 119Q325 119 325 132V176Q334 201 342 177V142Q342 119 357 119" stroke="#a84834" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M373 119Q380 119 380 132V176Q389 201 397 177V142Q397 119 412 119" stroke="#a84834" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M477 168Q485 168 487 149L492 106Q496 79 502 106L509 153Q513 170 522 170L527 188" stroke="#1a6470" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 168Q538 168 540 149L545 106Q549 79 555 106L562 153Q566 170 575 170L580 188" stroke="#1a6470" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M583 168Q591 168 593 149L598 106Q602 79 608 106L615 153Q619 170 628 170L633 188" stroke="#1a6470" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700 123H712V182Q723 202 733 182V122H746" stroke="#a84834" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="713" cy="161" r="4" fill="#f7e9df" stroke="#a84834" stroke-width="2"/>
+<circle cx="733" cy="142" r="4" fill="#f7e9df" stroke="#a84834" stroke-width="2"/>
+<path d="M751 123H763V182Q774 202 784 182V122H797" stroke="#a84834" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="764" cy="161" r="4" fill="#f7e9df" stroke="#a84834" stroke-width="2"/>
+<circle cx="784" cy="142" r="4" fill="#f7e9df" stroke="#a84834" stroke-width="2"/>
+<path d="M802 123H814V182Q825 202 835 182V122H848" stroke="#a84834" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="815" cy="161" r="4" fill="#f7e9df" stroke="#a84834" stroke-width="2"/>
+<circle cx="835" cy="142" r="4" fill="#f7e9df" stroke="#a84834" stroke-width="2"/>
+</svg>

@@ -1,0 +1,422 @@
+{
+  "title": "Water Quality C study guide",
+  "lesson_imports": {
+    "shared-water": "events/water-quality-b/2027/source/water-quality-study.json"
+  },
+  "lessons": [
+    {
+      "id": "wq-overview",
+      "chapter": "Read a changing environment",
+      "title": "Water Quality C in 2027",
+      "deck": "Connect the way water moves, the organisms it supports and the measurements that distinguish explanations.",
+      "panels": [
+        [
+          "How the score is earned",
+          "Marine and estuary ecology, reef identification, and interpretation of water monitoring data each account for 30% of the score. The salinometer contributes 5% for bringing a student-built device for testing and 5% for an accurate reading. Part III uses supplied measurements and testing information. Competitors perform the device measurement in Part IV."
+        ],
+        [
+          "From freshwater to the coast",
+          "Compared with 2026, the ecology and identification settings move from freshwater to estuaries and reefs. The November 6 correction governs the 23 reef categories, including spiny lobsters and sea fans. Aragonite saturation returns to the monitoring list. The single duplex US Letter team sheet, 1–10% mass/volume test range and the four score shares carry over."
+        ],
+        [
+          "Where Division C goes deeper",
+          "Indigenous or traditional ecological knowledge can appear at every competition level. Age structure, survivorship, life tables, succession and life-history strategies are State and National topics. The three life-history lessons develop those ideas using marine populations and attached communities."
+        ]
+      ],
+      "question": "A practice test from 2026 asks you to identify a freshwater midge larva and compare oxygen at two depths. Which task transfers directly to the 2027 event?",
+      "answer": "The oxygen comparison does. The 2027 monitoring section still asks you to compare measurements by depth and interpret the pattern. For 2027 roster practice use reef organisms and the corrected national list.",
+      "sources": [
+        "R01",
+        "R02",
+        "R03",
+        "R06"
+      ]
+    },
+    {
+      "id": "wq-estuaries",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-watershed",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-stratification",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-marine-zones",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-food-web",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-populations",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-nutrients",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-reef-health",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-acidification",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-treatment",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-contaminants",
+      "include": "shared-water"
+    },
+    {
+      "id": "wqc-clam-garden",
+      "chapter": "Ecosystems and human pressure",
+      "title": "A clam garden is an ecological and community decision",
+      "deck": "At Kukutali Preserve, Swinomish priorities shaped the choice of an intertidal site.",
+      "panels": [
+        [
+          "Knowledge changes the question",
+          "Indigenous ecological knowledge can include long-term place-based observation, stewardship practices, responsibility and relationships passed between generations. It belongs to particular communities. A decision about where to restore shellfish habitat can ask about harvest access, teaching and stewardship as well as growth or density. Ask the knowledge holders which observations and locations may be shared."
+        ],
+        [
+          "Kukutali Preserve",
+          "The Swinomish Indian Tribal Community considered environmental suitability and sought community input on candidate locations and purposes. A clam garden wall can retain sediment and form a terrace, changing the amount of intertidal area at elevations suitable for clams. Elevation controls how long the sediment is exposed at low tide. The Tribe’s public planning document describes site selection and the purposes that community members wanted the garden to serve."
+        ],
+        [
+          "A comparison the community can interpret",
+          "For a monitoring question, agree with the Tribe on measurable outcomes and access before choosing sites. Sample matched tidal elevations and sediment conditions at the garden and an agreed comparison beach before and after restoration. Record clam size classes and density per square meter. Keep community-defined outcomes such as access and opportunities for learning visible alongside ecological measurements. More clams could reflect more recruitment, higher survival or altered harvest. Repeated observations of size classes help separate those explanations."
+        ]
+      ],
+      "question": "Beach A has higher clam density. Beach B has suitable tidal elevation, safe access and stronger community support for intergenerational teaching. What evidence and decision process belong in a comparison?",
+      "answer": "Compare expected habitat performance at matched elevations using substrate and multiple density or size-class observations. Include the community’s stated priorities for access and teaching in the decision, with the Tribe determining which site and information are appropriate to use. Higher present density is one observation and does not resolve the whole choice.",
+      "sources": [
+        "R01",
+        "WQC-SWINOMISH",
+        "WQC-SALISH"
+      ]
+    },
+    {
+      "id": "wqc-life-table",
+      "chapter": "Life histories and recovery · State and Nationals",
+      "title": "A life table identifies where a cohort is lost",
+      "deck": "Use the correct denominator when recruitment and survival questions look similar.",
+      "panels": [
+        [
+          "Cohort versus snapshot",
+          "A cohort starts together and is followed across ages or stages. An age-structure sample counts several cohorts at one time. Its shape reflects birth and death as well as immigration, emigration, and how easy different sizes are to detect. Within a tracked cohort, survivorship to stage x is the number at x divided by the starting count. Conditional survival to the next stage uses only the individuals entering the current stage as its denominator."
+        ],
+        [
+          "Worked example on an oyster reef",
+          "A modeled cohort starts with 1,000 competent larvae. A survey records 200 newly settled spat, 80 first-year juveniles and 40 second-year survivors. Survivorship to year one is 80/1,000 = 8%. Survival from first-year juvenile to second-year survivor is 40/80 = 50%. Absolute losses across the first transition are largest, but larvae missing from a local survey can also have dispersed. Tracking a contained cohort or measuring larval supply and export would make a local mortality interpretation stronger."
+        ],
+        [
+          "From a table to a decision",
+          "If spat counts are low, larvae may have been scarce or unable to settle. If spat are abundant and juveniles later scarce, investigate post-settlement survival. Spat are newly settled oysters. Match the survey design to the process: settlement plates track recruits reaching a standardized surface, while repeated sampling of marked locations tracks survivors over time. A size class is useful for tracking growth but is an imperfect age class."
+        ]
+      ],
+      "question": "Reef A has 300 spat and 60 year-one juveniles from the same followed cohort. Reef B has 100 spat and 50 year-one juveniles. Classify the stronger settlement count, the stronger conditional survival, and the larger number of survivors.",
+      "answer": "Reef A starts with more recorded settlers and still has more survivors (60 versus 50). Reef B has higher conditional survival (50/100 = 50% versus 60/300 = 20%). A high final count can result from a large starting cohort even when the transition is a bottleneck.",
+      "sources": [
+        "R01",
+        "WQC-OYSTER",
+        "WQC-DEMOGRAPHY"
+      ],
+      "print_page_start": true,
+      "table": {
+        "headers": [
+          "Modeled transition",
+          "Enter",
+          "Advance",
+          "Conditional survival"
+        ],
+        "rows": [
+          [
+            "Competent larva → settled spat",
+            "1,000",
+            "200",
+            "20%"
+          ],
+          [
+            "Settled spat → first-year juvenile",
+            "200",
+            "80",
+            "40%"
+          ],
+          [
+            "First-year → second-year survivor",
+            "80",
+            "40",
+            "50%"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "wqc-survivorship",
+      "chapter": "Life histories and recovery · State and Nationals",
+      "title": "Survivorship curves show when risk changes",
+      "deck": "On a log scale, equal downward steps mean the same fraction of survivors is lost.",
+      "panels": [
+        [
+          "Read the denominator",
+          "At each age the curve shows the fraction of the initial cohort still alive. Type I has relatively little early mortality and steep late loss. Type II has roughly constant conditional mortality with age and is near-linear on a log survivorship plot. Type III loses a large fraction early, after which survivors face a lower conditional risk. An oyster cohort often illustrates high early loss. The type describes the cohort under particular conditions."
+        ],
+        [
+          "Worked example with equal intervals",
+          "Going from 1,000 to 500, then to 250, loses 500 and then 250 individuals. Both intervals lose the same fraction of those entering, 50%. The fraction alive goes 1 to 0.5 to 0.25. Its logarithm has equal steps, so the line has constant slope. Unequal intervals require accounting for how long each group was exposed to risk."
+        ],
+        [
+          "The r and K shorthand",
+          "The intrinsic growth rate r describes per-capita growth potential in favorable conditions. K is the carrying capacity imposed by a specified environment. Earlier maturity and many offspring can help exploit short-lived openings, while delayed maturation, fewer offspring and greater investment can favor persistence in stable crowded settings. Use r/K as a first-pass shorthand for trade-offs. A species can combine traits from both ends, and parental investment, lifespan or habitat can shift the prediction."
+        ]
+      ],
+      "question": "In equal age intervals, 1,000 individuals become 100, then 80, then 64. Which curve is the better fit, and what part of the sequence supports the choice?",
+      "answer": "Type III. The first interval loses 90% of the cohort. Each later interval loses 20% of those entering, so the conditional risk is much greater early. Counts alone can hide that contrast.",
+      "sources": [
+        "R01",
+        "WQC-DEMOGRAPHY",
+        "WQC-LIFE-STRATEGIES"
+      ],
+      "print_page_start": true,
+      "figure": {
+        "file": "assets/diagrams/survivorship-types.svg",
+        "alt": "Three survivorship curves on a logarithmic axis. Type I declines late, Type II has steady slope, and Type III declines early.",
+        "caption": "These conceptual curves show mortality timing. Compare the slopes where age intervals have equal width.",
+        "after_panel": 0,
+        "width_pt": 465,
+        "print_width_pt": 460
+      }
+    },
+    {
+      "id": "wqc-succession",
+      "chapter": "Life histories and recovery · State and Nationals",
+      "title": "Why recovery can take different paths",
+      "deck": "Early colonists can create habitat, take up space, or have little effect on later settlers.",
+      "panels": [
+        [
+          "Recruitment, disturbance and space",
+          "Succession is change in community composition through time. A storm can clear space on a previously occupied reef, a form of secondary succession if parts of the community or substrate remain. Early settlers can facilitate later species by adding structure, inhibit them by occupying space, or be tolerated while longer-lived competitors grow. Settlement also depends on the species supplying larvae at the time of disturbance."
+        ],
+        [
+          "Distinguish habitat effects from season",
+          "On a fouling panel or reef surface, oysters or barnacles can protrude above the surface, change local flow and provide attachment sites. To separate a substrate effect from seasonal larval supply, deploy paired tiles on each of several dates at the same depth. Give one tile structure and keep the other bare. Measure standardized area, larval supply, cover and recruitment over time. Replicate across locations and monitor panel loss."
+        ],
+        [
+          "Worked interpretation",
+          "Suppose structured tiles have more recruits than bare tiles in May, but both treatments receive very few recruits in August. Within May, the matched-tile contrast is consistent with facilitation. Across months, low recruit counts on both tile types could reflect lower larval supply. A larval sample with similar abundance in May and August would redirect attention toward settlement conditions or post-settlement loss."
+        ]
+      ],
+      "question": "After six weeks, early tube-building organisms are abundant and later settlers appear only on a nearby undisturbed reef. Which comparison would specifically test inhibition by the tubes?",
+      "answer": "Randomly remove the tubes from some colonized plots and use paired plots with the tubes retained. Include a handling control so removal disturbance alone cannot explain a difference. If settlement or early survival rises selectively on cleared plots during the same interval with the same local supply, the evidence supports inhibition.",
+      "sources": [
+        "R01",
+        "WQC-OYSTER",
+        "WQC-SUCCESSION"
+      ]
+    },
+    {
+      "id": "wq-identification",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-nassau-phase",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-indicators",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-sampling",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-salinity",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-oxygen",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-oxygen-saturation",
+      "include": "shared-water"
+    },
+    {
+      "id": "wqc-chesapeake-profile",
+      "chapter": "Water measurements as evidence",
+      "title": "How far did low oxygen rise in Chesapeake Bay?",
+      "deck": "Compare dissolved oxygen, salinity and temperature at the same mainstem station on two visits.",
+      "panels": [
+        [
+          "Work with measured depths",
+          "Maryland DNR measured vertical profiles at station CB4.3C on July 16 and August 27, 2024. The vertical dotted line marks 2 mg/L dissolved oxygen, used here to compare the profiles. Read the last measured point above 2 mg/L and the next point below it. A connecting segment suggests a crossing between the observations, with no direct measurement between those sample depths."
+        ],
+        [
+          "Worked example",
+          "In July oxygen falls from 3.3 mg/L at 12 m to 1.8 mg/L at 13 m. In August it falls from 2.3 mg/L at 9 m to 0.9 mg/L at 10 m. First sampled low oxygen is therefore 3 m shallower in August. At 15 m August is nearly as warm as at 0.5 m (25.7 °C versus 25.5 °C), but salinity has increased from 9.59 to 15.34 ppt and oxygen has fallen from 8.6 to 0.3 mg/L. A temperature-only explanation cannot account for that depth pattern."
+        ],
+        [
+          "Separate oxygen demand from restricted supply",
+          "A strong salinity gradient increases density with depth and can inhibit vertical oxygen renewal. Respiration in the water and sediment can also consume oxygen. Profiles alone leave relative contributions unresolved. Compare repeated density and oxygen profiles with wind and flow history for renewal, and use suitable oxygen-demand or respiration evidence to test consumption. One station and two dates do not give bay-wide low-oxygen volume or duration."
+        ]
+      ],
+      "question": "At 10 m, oxygen is 5.5 mg/L in July and 0.9 mg/L in August. What is the change, and what part of the profile argues against a temperature-only explanation?",
+      "answer": "Oxygen falls by 4.6 mg/L. Within August, the oxygen falls sharply despite the near-uniform temperature, while salinity rises through the same depth interval. That pattern supports a role for density stratification, but it does not quantify whether respiration increased or mixing weakened.",
+      "sources": [
+        "WQC-DATA",
+        "WQC-PROTOCOL",
+        "E01",
+        "W01"
+      ],
+      "print_page_start": true,
+      "figure": {
+        "file": "assets/diagrams/chesapeake-profiles.svg",
+        "alt": "Three plots compare dissolved oxygen, salinity and temperature by depth in July and August at CB4.3C.",
+        "caption": "Maryland DNR observations, Chesapeake Bay Program 2024 tidal workbook. Symbols mark sampled depths. The numeric salinity scale uses the workbook’s reported ppt.",
+        "after_panel": 0,
+        "width_pt": 465,
+        "print_width_pt": 460
+      }
+    },
+    {
+      "id": "wq-solids",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-choptank-oysters",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-microbes-nutrients",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-case-storm",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-case-reef-heat",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-mixed-review",
+      "include": "shared-water"
+    },
+    {
+      "id": "wqc-station-cohort",
+      "chapter": "Division C practice stations",
+      "title": "Protect settlers or adults?",
+      "deck": "State/National practice · 8 points · 6 minutes",
+      "panels": [
+        [
+          "Survey card",
+          "Two areas have similar water chemistry and receive larvae from the same inlet. In a modeled cohort, plot A begins with 240 marked spat, has 120 first-year oysters and 72 second-year survivors. Plot B begins with 360 spat, has 90 first-year oysters and 72 second-year survivors. Each stage is sampled with the same method."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate both plots’ conditional survival from spat to year one and from year one to year two. (4)",
+            "Which plot shows the stronger early bottleneck even though second-year counts match? (2)",
+            "Name one comparison that tests whether low bottom oxygen contributed to the early loss. (2)"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "A: 120/240 = 50%; 72/120 = 60%. B: 90/360 = 25%; 72/90 = 80%. One point per result.",
+            "B (1). Its early transition is 25% versus A’s 50%. Its later transition is actually stronger than A’s (1).",
+            "Track bottom oxygen at both sites through the same intervals (1); compare matched samples at the same depth, temperature or date and relate duration of exposure to the corresponding survival interval (1)."
+          ]
+        ]
+      ],
+      "question": "Which stage would you monitor most densely if you could afford only one follow-up?",
+      "answer": "Track the transition from settled spat to first-year juveniles at plot B, with repeated observations to narrow the timing of mortality.",
+      "sources": [
+        "R01",
+        "WQC-OYSTER",
+        "WQC-DEMOGRAPHY"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "wqc-station-reef",
+      "chapter": "Division C practice stations",
+      "title": "Count grazers and diagnose habitat change",
+      "deck": "All levels · 8 points · 6 minutes",
+      "panels": [
+        [
+          "Survey card",
+          "Divers checked two Atlantic reef stations using 100 m² belt transects. Station X had 12 fish with fused beaks and measured lengths above 20 cm, plus eight round urchins with very long thin dark spines. Station Y had six such fish and one such urchin. Across five photo quadrats per station, fleshy algae covered 12% at X and 36% at Y. Visibility was lower at Y after a storm."
+        ],
+        [
+          "Questions",
+          [
+            "Give the two common-name groups and a diagnostic feature for each. (4)",
+            "Find the ratio of fleshy algal cover at Y to X and the difference in percentage points. (2)",
+            "Give one competing explanation for the count contrast and an observation that tests it. (2)"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "Parrotfish (1), fused beak-like teeth (1). Long-spined black sea urchins (1), thin elongated dark spines (1). The length qualifies the parrotfish under the event roster.",
+            "Three times (36/12) (1); 24 percentage points (36 − 12) (1).",
+            "Poor visibility could lower the probability divers detect animals at Y (1). Repeat transects under comparable visibility at both stations, or use standardized close-range counting to test the difference (1). Habitat and wave exposure are also plausible if paired with a suitable test."
+          ]
+        ]
+      ],
+      "question": "Would another photograph of algal cover at Y establish that urchin loss caused the whole difference?",
+      "answer": "It would strengthen the cover estimate. To investigate the cause, measure or manipulate grazing while controlling substrate, nutrients and observation effort. The present association supports several explanations.",
+      "sources": [
+        "R01",
+        "R03",
+        "E03"
+      ]
+    },
+    {
+      "id": "wqc-station-brine",
+      "chapter": "Division C practice stations",
+      "title": "Read the float and score the error",
+      "deck": "All levels · 8 points · 6 minutes",
+      "panels": [
+        [
+          "Calibration card",
+          "A team measures exposed stem height. In modeled standards at 20 °C, 4.0% m/v reads 32.0 mm and 6.0% reads 41.0 mm. The team sees 37.5 mm in a sample at the same temperature. In an independent check, the judge reveals that the sample was 4.7% m/v."
+        ],
+        [
+          "Questions",
+          [
+            "Estimate the original sample reading to the required tenth of a percent. (3)",
+            "Compute the absolute error in percentage points and judge full accuracy credit at Regional and State/National tolerances. (3)",
+            "A repeat sticks to the beaker wall. State what it compromises and what to do. (2)"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "The fraction is (37.5 − 32.0)/(41.0 − 32.0) = 5.5/9 (1). The estimate is 4.0 + 2.0 × 5.5/9 (1), reported as 5.2% m/v (1).",
+            "The error is |5.2 − 4.7| = 0.5 percentage points (1). It is within the Regional 1-point tolerance (1) and equals the inclusive State/National tolerance of 0.5 point (1). These judgments concern the accuracy points.",
+            "Wall contact contributes a force that can shift the observed equilibrium (1). Wait for a centered, freely floating reading with no wall or bottom contact (1)."
+          ]
+        ]
+      ],
+      "question": "What effect does the exposed-height reading interval have on how precisely a team can report this result?",
+      "answer": "Nine millimeters spans 2.0 points, so 0.45 mm corresponds to 0.1 point locally. Small reading changes of that magnitude can change the reported tenth. Using tenths in the report does not establish that level of accuracy.",
+      "sources": [
+        "R01",
+        "P01"
+      ],
+      "print_page_start": true
+    }
+  ]
+}

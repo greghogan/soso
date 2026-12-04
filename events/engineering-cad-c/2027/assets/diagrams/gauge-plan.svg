@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Gauge Fixture assembled plan</title>
+<text x="22" y="27" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">ASSEMBLED PLAN · TOP VIEW</text>
+<rect x="64" y="61.0" width="365.55555555555554" height="235.0" fill="#f6f8f8" stroke="#153448" stroke-width="2"/>
+<path d="M64 320L121 320" stroke="#126365" stroke-width="1.7"/>
+<path d="M40 296L40 242" stroke="#126365" stroke-width="1.7"/>
+<text x="129" y="326" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">+X</text>
+<text x="18" y="234" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">+Y</text>
+<rect x="112.95833333333334" y="198.08333333333331" width="221.94444444444443" height="58.75" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<text x="119.48611111111111" y="211.13888888888889" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" text-anchor="start">A</text>
+<rect x="171.70833333333331" y="214.40277777777777" width="104.44444444444444" height="26.11111111111111" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<text x="178.23611111111111" y="227.45833333333331" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" text-anchor="start">C</text>
+<rect x="96.63888888888889" y="83.84722222222223" width="91.38888888888889" height="71.80555555555556" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<text x="103.16666666666666" y="96.90277777777777" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" text-anchor="start">D</text>
+<circle cx="246.77777777777777" cy="106.69444444444446" r="13.055555555555555" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M228.72222222222223 106.69444444444446L264.8333333333333 106.69444444444446" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M246.77777777777777 88.6388888888889L246.77777777777777 124.75000000000001" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="331.63888888888886" cy="136.06944444444446" r="32.638888888888886" fill="#f8e9d5" stroke="#945421" stroke-width="2"/>
+<text x="331.63888888888886" y="142.06944444444446" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" text-anchor="middle">B/E</text>
+<text x="524" y="86" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">A</text>
+<text x="555" y="86" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Guide Rail</text>
+<text x="524" y="125" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">B</text>
+<text x="555" y="125" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Flanged Bushing</text>
+<text x="524" y="164" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">C</text>
+<text x="555" y="164" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Key</text>
+<text x="524" y="203" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">D</text>
+<text x="555" y="203" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Weight Block</text>
+<text x="524" y="242" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">E</text>
+<text x="555" y="242" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Cross Pin</text>
+</svg>

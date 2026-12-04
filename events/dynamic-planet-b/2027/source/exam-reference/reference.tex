@@ -1,0 +1,237 @@
+\RequirePackage{fix-cm}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.60in,bottom=.67in,footskip=22pt]{geometry}
+\usepackage{amsmath,array,tabularx,booktabs,graphicx}
+\input{@@STYLE@@}
+\input{@@NOTICE@@}
+\examsetup{Dynamic Planet @@DIV@@}{2027}{@@COUNT@@}{dynamic-planet-@@SLUG@@}
+\hypersetup{pdftitle={Dynamic Planet @@DIV@@ 2027: Exam reference}}
+\examindexfooter
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{12pt}
+\renewcommand{\examsectionfont}{\fontsize{12}{14}\selectfont}
+\newcommand{\sectionlabel}[1]{\examsection{#1}}
+\newcommand{\cue}[2]{\par\textbf{#1.} #2\par}
+\newcommand{\plate}[4]{\clearpage\hypertarget{dp-#1}{}\pdfbookmark[0]{#3}{bookmark-dp-#1}\examheading{#2 · #3}{#4}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\begin{document}
+\raggedright
+\examheading{1 · Find the evidence}{Earth's Fresh Waters · 2027 Division @@DIV@@}
+\sectionlabel{Turn the question into a lookup}
+@@INDEX@@
+
+\sectionlabel{Three measurement lookups}
+\cue{Contour or gradient}{\hyperlink{dp-basin}{Terrain and scale bar, p.\ 3}. Compare elevations on a common datum, then use along-channel distance for gradient.}
+\cue{Well head or lake profile}{\hyperlink{dp-well-evidence}{Well head and datum, p.\ 12}. \hyperlink{dp-lake-evidence}{Temperature and dissolved oxygen by depth, p.\ 11}.}
+\cue{Gage crest or lag}{\hyperlink{dp-storm}{Rain and discharge, Dec.\ 2002, p.\ 9}. \hyperlink{dp-discharge}{Velocity area, Manning and flood frequency, p.\ 5}.}
+\cue{Paper reference}{One binder of any size per team. Keep material inside if rotating through lab stations with specimens, samples or displays. See the \href{https://www.soinc.org/rules-2027}{official rules}, @@RULEPAGES@@, §2.}
+
+\plate{budget}{2}{Water budgets and climate}{Where did the water go? Account for flux, storage and time separately.}
+\sectionlabel{Bookkeeping}
+\[
+  \Delta S=P+Q_\mathrm{in}+G_\mathrm{in}-ET-Q_\mathrm{out}-G_\mathrm{out}-W
+\]
+Use matching volumes or equivalent depths over the same boundary and interval. \(P\) is precipitation; \(ET\) is evaporation plus transpiration; \(Q\) is surface flow; \(G\) is groundwater exchange; \(W\) is net export by withdrawals not already counted. Internal exchanges cancel. A depth of \(1\,\mathrm{mm}\) over \(1\,\mathrm{km^2}\) represents \(1{,}000\,\mathrm{m^3}\). Integrate rates before adding them to volumes. Residence time is approximately storage divided by outflow for a steady, well-mixed reservoir; it is not the age of every parcel.
+
+\cue{Worked budget}{A \(10\,\mathrm{km^2}\) basin gets \(80\,\mathrm{mm}\), loses \(35\,\mathrm{mm}\) to ET and exports \(30\,\mathrm{mm}\) as streamflow. With negligible other boundary fluxes, storage rises \(15\,\mathrm{mm}\), or \(150{,}000\,\mathrm{m^3}\). Infiltration does not leave the watershed merely by crossing the ground surface.}
+\cue{Reservoir vs.\ flux}{A lake is storage; evaporation from it is a flux. A deep aquifer may store much more than it transmits in one season. The critical zone spans the living and weathered near-surface environment where water, rock, air and organisms interact.}
+
+\sectionlabel{Climate signals}
+\begin{tabularx}{\linewidth}{@{}p{.23\linewidth}YY@{}}
+\toprule Driver & Likely pattern & Check before concluding \\\midrule
+Orographic lift & Rising moist air cools; wet windward slopes and a lee rain shadow are common. & Use the actual prevailing winds and storm path. \\
+Continentality & Interiors often have larger seasonal temperature ranges. & Distance from moisture sources, wind and topography also matter. \\
+Lake effect & Cold air over warmer open water acquires moisture; downwind precipitation bands can form. & Wind fetch, ice cover and instability change outcomes. \\
+Dry vs.\ humid & Dry basins can have playas, evaporites and short runoff pulses. Humid basins more often sustain flow. & Wet/dry climate does not alone determine a reach's regime; geology and groundwater matter. \\
+Snow vs.\ rain & Snow stores winter input and can shift delivery to spring melt. & Check rain-on-snow, elevation and snow water equivalent, not snow depth alone. \\
+\bottomrule
+\end{tabularx}
+
+\plate{basin}{3}{Drainage and terrain}{Read topography, channel geometry and network scale.}
+\sectionlabel{Watershed, order and density}
+\cue{Divide}{Trace ridge crests from the chosen outlet, keeping all downhill flow paths reaching that point inside. Contour V's across a valley generally point uphill; use labeled elevations, not shape alone. Groundwater and land-surface divides need not coincide.}
+\cue{Strahler order}{Two first-order channels make a second; two seconds make a third; first plus second remains second. Use the source network as mapped; adding tiny tributaries changes results.}
+\cue{Drainage density}{Total mapped stream length divided by drainage area. \(18\,\mathrm{km}\) in \(6\,\mathrm{km^2}\) is \(3\,\mathrm{km/km^2}\). Compare only at comparable mapping scales and stream thresholds. Texture describes spacing; it is not grain size.}
+\cue{Dendritic / trellis}{Branching patterns suggest relatively uniform resistance; near-right-angle tributaries joining parallel valleys suggest alternating resistant and weaker beds. Seek a geologic map before treating a hypothesis as fact.}
+\cue{Rectangular / radial}{Right-angle bends along joints differ from flow outward from a high center. Inward flow suggests an enclosed depression. Parallel channels often indicate persistent steep slope or elongate landforms.}
+
+\sectionlabel{Meadow Mountain, Maryland}
+\par\centerline{\includegraphics[width=350pt]{meadow-mountain.pdf}}
+{\small U.S. Geological Survey, \href{https://carto.nationalmap.gov/arcgis/rest/services/contours/MapServer}{National Map 20 ft contours} and \href{https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6}{NHD flowlines}, redrawn. Grid north and horizontal scale are shown. A--B is a teaching line across the ridge crests.\par}
+\cue{Check both sides}{From A--B, flow on the northwest side can reach the upper-left drainage. Across the ridge to the southeast, terrain drops more steeply toward Meadow Mountain Run. The map ends before the two flow paths can be followed farther.}
+
+\plate{channel}{4}{Channels, sediment and landforms}{Decide whether the signal records erosion, transport, deposition or adjustment.}
+\sectionlabel{Planform and valley position}
+\begin{tabularx}{\linewidth}{@{}p{.2\linewidth}YY@{}}
+\toprule Form & Fingerprint & Mistake to avoid \\\midrule
+Meandering & Single sinuous thread, outer cut bank, inner point bar. & The deepest or fastest location may vary with stage and bend geometry. \\
+Braided & Multiple shifting shallow threads separated by active sediment bars. & Multiple channels alone cannot distinguish a braided river from an anastomosing one. \\
+Anastomosing & Multiple relatively stable branches enclosing vegetated floodplain islands. & Verify stability across dates before using one photograph as proof. \\
+Delta / fan & Delta develops into standing water; fan spreads from confined valley onto an open lower-gradient surface. & Compare the same feature with its setting, not just the triangular outline. \\
+Levee / oxbow & Overbank sediment can build a natural levee; a cutoff loop can become an oxbow. & An artificial embankment may look similar; trace the former channel and land use. \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\cue{Sinuosity and slope}{Channel length divided by straight valley distance between endpoints. \(1.8/1.2=1.5\); do not measure the straight chord as the channel. Gradient is elevation loss divided by along-profile horizontal distance; \(24\,\mathrm m/1{,}200\,\mathrm m=0.020=2\%\).}
+\cue{Knickpoint and base level}{A sharp reach-scale break in slope can mark a resistant layer or a transient adjustment. Lower base level can encourage incision and upstream knickpoint migration; local dams can raise local base level. A graded profile balances sediment supply and transport over a stated reach and time, not motionlessness. Capture reroutes headwater discharge across a former divide.}
+\cue{Competence vs.\ capacity}{Competence concerns maximum mobile size; capacity concerns total transport. Supply limits actual transport. Dissolved ions move in solution, wash and finer sediment can suspend, and coarser grains may roll, slide or saltate as bed load.}
+\cue{Clues for bedforms}{Asymmetric flow ripples commonly have steep lee slopes; symmetric ripple marks may reflect wave motion. Dunes are larger than ripples and commonly migrate downstream in subcritical flow. Antidunes couple to surface waves at near- or supercritical flow and may migrate upstream or stand in place. Bars are larger sediment bodies, not interchangeable with dunes.}
+\cue{Describe the sediment}{Size range indicates sorting; sharp versus smooth corners indicate rounding. Neither alone determines distance traveled. Hydraulic action is erosion by flowing water forces; abrasion adds impacts of moving sediment.}
+
+\plate{discharge}{5}{Streamflow, gauging and floods}{Discharge is volume per time, not depth or speed.}
+\sectionlabel{From geometry to discharge}
+\[
+Q=A\bar v,\qquad Q\approx\sum_i A_i v_i,\qquad
+R_h=\frac{A}{P_\mathrm{wet}},\qquad
+\bar v=\frac{1}{n}R_h^{2/3}S_f^{1/2}\quad\text{(Manning, SI)}.
+\]
+Use mean velocity perpendicular to the measured cross section. Wetted perimeter excludes the free surface. Manning estimates steady uniform flow; \(S_f\) is energy slope, approximated by bed slope in uniform flow. Use corresponding unit conventions if the given relation uses US customary units. Backwater, debris or a changed channel can invalidate a rating.
+\cue{Worked cross section}{Three consecutive subsections have areas \(2,3,1\,\mathrm{m^2}\) and mean speeds \(0.4,0.8,0.2\,\mathrm{m/s}\). Total \(Q=0.8+2.4+0.2=3.4\,\mathrm{m^3/s}\); mean velocity is \(3.4/6=0.57\,\mathrm{m/s}\), not the simple mean of speeds.}
+\cue{Flow regime}{Perennial reaches normally flow year-round; intermittent ones flow during part of the year; ephemeral ones typically flow only in direct response to precipitation or melt. A single dry visit is not enough to distinguish them.}
+\cue{Independent comparison}{A fixed gage measures stage above its datum, not water depth at every point. Field flow measurements fit a local stage-discharge rating. Use checks upstream/downstream or a field visit if backwater or bed changes make that conversion suspect.}
+
+\sectionlabel{Flood chance}
+\cue{Rank method}{Sort annual maximum discharge largest first. For a simple Weibull plotting position, \(T=(N+1)/m\). For \(N=49\) years and rank \(m=2\), \(T=25\) years and estimated annual exceedance \(p=1/T=4\%\). Use the method specified in the problem. This is not precise tail extrapolation.}
+\cue{Several years}{Under independent annual outcomes with constant \(p\), probability of at least one exceedance in \(n\) years is \(1-(1-p)^n\). A 1\%-annual event can occur in consecutive years; a \(100\)-year recurrence interval is not a calendar schedule. Changing climate, land use, regulation, or short records challenge constant \(p\).}
+\cue{Hydrograph volume}{Sum discharge times elapsed seconds, not daily peak times one day. If isolating event runoff, estimate and subtract baseflow before integration.}
+
+\sectionlabel{Minebank Run: which storm had the most flow?}
+Three dates at the same USGS gage near Glen Arm, Maryland (0158397967), before channel restoration.
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Date & Instantaneous peak (\(\mathrm{ft^3/s}\)) & Daily mean (\(\mathrm{ft^3/s}\)) \\\midrule
+Aug.\ 3, 2002 & 725 & 15 \\
+Feb.\ 22, 2003 & 253 & 50 \\
+June 12, 2003 & 1,390 & 42 \\
+\bottomrule
+\end{tabularx}
+\par
+{\small Doheny et al.\ (2006), USGS \href{https://archive.epa.gov/ada/web/pdf/usgs_minebank_run_sir20065179508.pdf}{Scientific Investigations Report 2006-5179}, Table 10 and Fig.\ 19.\par}
+\cue{Compare the measures}{Among these dates, June had the highest peak and February the highest daily mean. Peak divided by daily mean gives \(48.3,\ 5.1,\ 33.1\), respectively, so August had the greatest contrast. USGS recorded its rise from \(0.05\) to \(725\,\mathrm{ft^3/s}\) in under 30 minutes.}
+\cue{What averaging hides}{A daily mean gives the full day's volume when multiplied by 86,400 seconds, but hides the timing and height of short peaks. To find how long flow exceeded a threshold, read a subdaily hydrograph. The daily mean does not isolate a storm's runoff volume.}
+
+\plate{groundwater}{6}{Groundwater, wells and karst}{Compare heads at the same datum and in the same connected unit.}
+\sectionlabel{Read a well table and contour heads}
+\cue{Conversions}{Water-level elevation = casing reference elevation minus depth to water, with a documented correction if the depth reference differs. Water moves from high to low hydraulic head; a depth below ground is not a head. Draw head contours between comparable screen intervals measured at comparable times. In isotropic media flow is perpendicular to equipotential contours; anisotropy can skew the direction.}
+\cue{Worked well pair}{An upslope well has casing elevation \(112\,\mathrm m\) and depth to water \(8\,\mathrm m\), so head is \(104\,\mathrm m\). A second well \(400\,\mathrm m\) away gives head \(100\,\mathrm m\). Along their line the head drop divided by distance is \(4/400=0.010\). Two wells alone do not uniquely give map-view direction.}
+\cue{Measured example}{\hyperlink{dp-well-evidence}{Maryland wells, p.\ 12}: select the wells in one aquifer before drawing a contour.}
+\cue{Darcy}{Specific discharge magnitude \(q=Ki\); volumetric flow \(Q=qA\) across the section. Estimate seepage velocity by \(q/n_e\) in a simple saturated porous medium. Darcy flow is not a universal description of a turbulent karst conduit.}
+\cue{Porosity vs.\ permeability}{Porosity is pore volume fraction; permeability depends on connected flow paths. Clay can have high porosity and low permeability. A confined aquifer has an overlying restricting layer; artesian water rises above the top of that aquifer in a well, and flows at ground level only if head is higher than the outlet.}
+\cue{Capillary fringe}{Water can rise above the water table by surface tension. Saturation near the fringe does not mean water is at atmospheric pressure there. The unsaturated zone contains both air and water.}
+\cue{Recharge / discharge}{Infiltration replenishes groundwater where it reaches saturation. Springs, wetlands and gaining streams can receive discharge. A losing stream supplies water to adjoining aquifers. Pumping draws down head, may capture streamflow and can favor saltwater intrusion near coasts.}
+\cue{Karst}{Weakly acidic water dissolves soluble rocks such as limestone. Sinkholes, losing reaches, caves and springs suggest underground routing. Topography alone does not map conduits. A permitted tracer test with background controls and multiple monitored outlets can demonstrate connectivity; nondetection does not prove no connection.}
+
+\plate{lakes}{7}{Lakes, shores and wetlands}{Read profiles by depth and season; classify wetlands with vegetation, water source and chemistry.}
+\sectionlabel{Lake origins and budgets}
+\cue{Origin clue}{Fault-bounded elongated trough: tectonic/rift; circular depression at a volcanic center: crater or caldera; ice-scoured basin or moraine blockage: glacial; blocked valley or cutoff loop: fluvial/landslide processes. Shape suggests a mechanism, not proof.}
+\cue{Closed vs.\ open}{A lake without surface outlet may still lose water through evaporation or groundwater; dissolved salts can concentrate. For lake water budgets, multiply direct precipitation and evaporation depths by the lake area and convert inflow/outflow rates into the same interval's volumes. Use a usable mean area or a stage-area curve when shoreline shifts substantially.}
+\cue{Thermal profile}{In summer stratification, warm epilimnion lies above the steep thermocline and cooler hypolimnion. Wind mixes more of the column when density differences weaken. Temperate lakes may mix in spring and fall; not every lake turns over twice each year.}
+\cue{Oxygen profile}{A deep oxygen deficit can reflect respiration and limited replenishment; measure dissolved oxygen independently of temperature. Fresh water is densest near \(4\,^{\circ}\mathrm C\), helping explain inverse winter stratification under ice.}
+\cue{Shore change}{Wave energy can erode exposed banks; longshore transport can accumulate beach ridges and spits. Different lake levels can expose or conceal a shoreline without net sediment transport.}
+
+\cue{Measured example}{\hyperlink{dp-lake-evidence}{Deep Creek Lake, p.\ 11}: compare two stations before claiming lake-wide turnover.}
+
+\sectionlabel{Four wetland cues}
+\begin{tabularx}{\linewidth}{@{}p{.17\linewidth}YY@{}}
+\toprule Type & Evidence & Countercheck \\\midrule
+Marsh & Shallow water and emergent herbaceous plants. & Not all marshes are freshwater. \\
+Swamp & Dominant woody plants in a waterlogged site. & Seasonal dryness does not rule out wetland hydrology. \\
+Bog & Rain-fed peatland, often acidic and nutrient-poor. & Sphagnum alone does not establish water source. \\
+Fen & Peatland receiving mineral-influenced groundwater or surface water. & Not all fens are alkaline; compare water source and chemistry. \\
+\bottomrule
+\end{tabularx}
+
+\plate{record}{8}{Water in the geologic record}{Infer a process from geometry and associations, then test alternatives.}
+\sectionlabel{Structures and settings}
+\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}YY@{}}
+\toprule Observation & Plausible record & What to check \\\midrule
+Polygonal cracks & Shrinkage as wet mud was exposed and dried. & Check vertical shape, bedding surface and possible subaqueous shrinkage cracks. \\
+Small pits on layer surface & Possible raindrop impressions in soft exposed sediment. & Gas escape or other impact marks can mimic pits. Seek exposure indicators nearby. \\
+Cross-beds & Current or wave bedforms migrated. Foresets in a simple current dune can dip downstream. & Check way-up criteria, cut orientation and depositional setting; a 2-D slice can show apparent dip. \\
+Normally graded bed & Upward fining within a single event bed, often waning flow or settling. & Identify bed boundaries and look for independent signs of flow and setting. \\
+Paleochannel & Erosional channel outline and inset fill may preserve abandoned drainage. & Compare lateral continuity, basal contacts, older maps and subsurface records. \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\cue{Facies pair}{A channel body commonly cuts downward into older material and encloses cross-bedded sand/gravel. Quiet lakes often preserve fine laminated sediment. Floodplains, ponds and abandoned channels can also accumulate mud; use neighboring beds and geometry.}
+\cue{Evidence versus history}{Cross-beds at one outcrop suggest local transport direction at deposition, not necessarily the whole basin's downstream direction. Water-level reconstruction needs elevations, dating and a datum.}
+
+\sectionlabel{Human changes and monitoring}
+\cue{Dams and levees}{Reservoirs can trap sediment and reshape timing; sediment-starved released water may incise. Levees prevent ordinary overbank flow locally but can change flood heights or shift effects downstream. Channelization shortens some paths, altering velocity and habitat; compare reach slope and stage.}
+\cue{Withdrawals and pollution}{Pumping can reduce head and compact susceptible sediment, causing subsidence. Point inputs have identifiable outlets; diffuse runoff can carry sediment, nutrients and contaminants. Match storm timing, upstream controls and dissolved versus particle-bound transport before attribution.}
+\cue{Choose a tool}{Gages for discharge; observation wells for head; tracers for connectivity; repeat remote imagery for footprint or surface change. An image cannot replace field chemistry or prove contaminant source.}
+
+\plate{storm}{9}{Read a real storm hydrograph}{Peachtree Creek, Atlanta · USGS gage 02336300 · December 24, 2002.}
+\IfFileExists{peachtree.png}{%
+  \begin{center}\includegraphics[width=.94\linewidth,height=283pt,keepaspectratio]{peachtree.png}\end{center}
+  {\small \href{https://www.usgs.gov/media/images/streamflow-can-rise-quickly-during-even-modest-storm}{USGS Water Science School (public domain)}. Left and right axes are different quantities; check the source key and units before comparing curves.\par}
+}{%
+  \textbf{Observation supplied:} The gage recorded flow about \(50\,\mathrm{ft^3/s}\) before runoff arrived, followed by a crest above \(6{,}000\,\mathrm{ft^3/s}\) around 9 a.m. during the storm.\par
+}
+\sectionlabel{Work the observation, not just the label}
+\cue{Separate the signals}{Rainfall bars show depth per 15-minute interval. The discharge trace gives volume per second at the gage. The rain signal leads the rapid stream response; specify whether a lag is peak-to-peak, onset-to-rise or computed from rainfall centroid.}
+\cue{Compare peak to baseline}{Using the rounded USGS reference values (baseflow is too small to read closely from this scale), a crest above \(6{,}000\,\mathrm{ft^3/s}\) is more than 120 times the approximate \(50\,\mathrm{ft^3/s}\) baseflow. Do not quote finer precision than the graph or multiply a crest by 24 hours to estimate daily discharge volume.}
+\cue{Test the explanation}{Impervious cover and connected drainage can speed the response, but antecedent moisture, basin shape, rainfall distribution and site controls can also matter. Compare equal-area or normalized discharges after similar storms, not arbitrary peak heights.}
+\cue{Quick volume check}{If two neighboring samples are \(500\) and \(700\,\mathrm{ft^3/s}\), a 15-minute trapezoid estimates \(\tfrac{500+700}{2}\times900=540{,}000\,\mathrm{ft^3}\) for that interval. These two numbers illustrate the method; they are not read from the figure.}
+
+@@STATION@@
+\plate{lake-evidence}{11}{Deep Creek Lake: how far did fall mixing reach?}{Two stations · Garrett County, Maryland · August and October 2018}
+\par\centerline{\includegraphics[width=410pt]{deep-creek-dam.pdf}}
+{\small Maryland Department of Natural Resources, \href{https://www.eyesonthebay.dnr.maryland.gov/dcl/DeepCreekLakeReport_2009to2024.cfm}{\emph{Deep Creek Lake Water \& Habitat Quality Data}}. Dam station DPR0021. Dots and squares mark sampled depths.\par}
+
+\sectionlabel{Compare the bridge with the dam}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Date, bridge DPR0056 & Depth (m) & Water temp. (\(^{\circ}\mathrm C\)) & DO (mg/L)\\\midrule
+Aug. 7 & 1.0 & 24.6 & 7.7\\
+       & 13.0 & 12.6 & 0.4\\
+Oct. 25 & 1.0 & 13.0 & 8.6\\
+        & 12.8 & 12.8 & 8.4\\
+\bottomrule
+\end{tabularx}
+{\small Maryland DNR, \href{https://eyesonthebay.dnr.maryland.gov/dcl/documents/zebramussel__Mar2020final.pdf\#page=38}{\emph{Deep Creek Lake 2019 Summary of Findings} (2020), Appendix C, pp. 34--35}. These selected deep samples differ slightly in depth.\par}
+
+\cue{Locate the thermal gradient}{At the dam in August, \(19.1-16.5=2.6\,^{\circ}\mathrm C\) between 9 and 10 m, the steepest measured interval. In October the dam profile is nearly uniform to 15 m, then drops from 13.1 to \(11.2\,^{\circ}\mathrm C\) between 16 and 17 m.}
+\cue{Test for deep mixing}{The bridge's temperature gap narrowed from 12.0 to \(0.2\,^{\circ}\mathrm C\) and deep DO rose from 0.4 to 8.4 mg/L. At the dam in October DO stayed near 0.6 mg/L at and below 17 m. The bridge shows stronger evidence of mixing throughout its sampled column. These snapshots leave lake-wide timing unresolved.}
+
+\plate{well-evidence}{12}{Maryland wells: which head should you plot?}{Measured 2019 groundwater elevations · Lower Patapsco and Patuxent aquifer systems}
+\sectionlabel{Select wells before drawing a contour}
+\begin{tabularx}{\linewidth}{@{}llYrr@{}}
+\toprule
+Point & Well & Aquifer system & Land (ft) & Head (ft) \\\midrule
+A & AA Ad 102 & Lower Patapsco & 75.93 & 67.75 \\
+B & AA Ad 109 & Lower Patapsco & 34.99 & 39.95 \\
+C & AA Ae 47  & Lower Patapsco & 35.45 & 4.05 \\
+D & AA Ad 90  & Patuxent & 77.06 & $-88.84$ \\
+\bottomrule
+\end{tabularx}
+\par
+{\small Both elevations use NAVD 88. Source: Staley, Andreasen and Marchand (2020), Maryland Geological Survey \href{https://mgs.md.gov/reports/OFR_20-02-01.pdf\#page=24}{Open-File Report 20-02-01, appendices 1d--1e, printed pp. 21--23}.\par}
+
+\begin{center}
+\setlength{\unitlength}{1pt}
+\begin{picture}(330,104)(0,0)
+\linethickness{0.75pt}
+\qbezier(40,43)(59.5,29.5)(79,16)
+\qbezier(40,43)(164.5,67)(289,91)
+\qbezier(79,16)(184,53.5)(289,91)
+\put(40,43){\circle*{5}}\put(34,47){\makebox(0,0)[br]{A}}
+\put(79,16){\circle*{5}}\put(79,10){\makebox(0,0)[t]{B}}
+\put(289,91){\circle*{5}}\put(296,90){\makebox(0,0)[l]{C}}
+\put(42,29){\makebox(0,0)[tr]{\small D beside A}}
+\put(25,73){\vector(0,1){17}}\put(25,95){\makebox(0,0)[b]{N}}
+\put(233,12){\line(1,0){60}}
+\put(233,9){\line(0,1){6}}\put(293,9){\line(0,1){6}}
+\put(263,6){\makebox(0,0)[t]{\small 2 km}}
+\end{picture}
+\par\small Approximate local positions. A and D are about 16 m apart; D is not separately plotted.
+\end{center}
+
+\sectionlabel{Work the station}
+\cue{Prompt}{Which wells belong on a Lower Patapsco potentiometric-surface map? Mark the $+50$ ft contour on edges A--B and A--C by linear interpolation. Sketch a local flow arrow. At which well is the measured head above land elevation?}
+\cue{Plot and interpret}{Use A, B and C. On A--B the crossing is $(67.75-50)/(67.75-39.95)\approx64\%$ of the way from A. On A--C it is $(67.75-50)/(67.75-4.05)\approx28\%$. Connect the marks. Assuming isotropic horizontal conductivity, draw the arrow perpendicular to the line, from the A side toward lower head. Do not extrapolate outside the triangle.}
+\cue{Head is not depth}{D is screened in a different aquifer system. Its head is 156.59 ft below the head at A. That difference could drive flow if the units are connected, but does not establish a connection. At B, head is 4.96 ft above the land. Water could discharge if the well were open at ground level; the table does not tell us whether it did.}
+\cue{Water table versus pressure surface}{Use the same interpolation for unconfined wells to map the water table. Here the confined aquifer's contours show where water stands in wells, not the elevation of the aquifer's top.}
+
+\end{document}

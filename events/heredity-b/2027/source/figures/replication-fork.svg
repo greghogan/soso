@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="238" viewBox="0 0 700 238">
+<rect x="0" y="0" width="700" height="238" fill="white" stroke="none" rx="0"/>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#276957"/></marker></defs>
+<path d="M82 51H360L458 109H637" fill="none" stroke="#243754" stroke-width="4" />
+<path d="M82 191H360L458 137H637" fill="none" stroke="#243754" stroke-width="4" />
+<path d="M475 109V137M502 109V137M530 109V137M558 109V137M586 109V137M614 109V137" fill="none" stroke="#526271" stroke-width="1" />
+<path d="M98 75H347" fill="none" stroke="#276957" stroke-width="4" marker-end="url(#tip)"/>
+<path d="M239 165H150" fill="none" stroke="#276957" stroke-width="4" marker-end="url(#tip)"/>
+<path d="M357 165H271" fill="none" stroke="#276957" stroke-width="4" marker-end="url(#tip)"/>
+<path d="M473 166H575" fill="none" stroke="#276957" stroke-width="3" marker-end="url(#tip)"/>
+<text x="198" y="105" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="middle" font-weight="700">Leading synthesis</text>
+<text x="220" y="141" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="middle" font-weight="700">Lagging fragments</text>
+<text x="525" y="193" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="middle" font-weight="700">Fork movement</text>
+<text x="58" y="57" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="start" font-weight="400">3′</text>
+<text x="645" y="115" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="start" font-weight="400">5′</text>
+<text x="58" y="196" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="start" font-weight="400">5′</text>
+<text x="645" y="142" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243754" text-anchor="start" font-weight="400">3′</text>
+<text x="115" y="70" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">5′</text>
+<text x="351" y="78" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">3′</text>
+<text x="132" y="157" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">3′</text>
+<text x="228" y="157" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">5′</text>
+<text x="267" y="157" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">3′</text>
+<text x="346" y="157" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#243754" text-anchor="start" font-weight="400">5′</text>
+<text x="350" y="226" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#526271" text-anchor="middle" font-weight="400">Both daughter strands grow from 5′ toward 3′.</text>
+</svg>

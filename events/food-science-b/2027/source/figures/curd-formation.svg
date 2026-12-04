@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="214" viewBox="0 0 740 214" font-family="DejaVu Sans,sans-serif">
+<title>Curd formation</title>
+<rect x="0" y="0" width="740" height="214" rx="15" fill="#ecf4ef" stroke="none"/>
+<rect x="26" y="18" width="211" height="148" rx="8" fill="#fdfbf2" stroke="#718f92"/>
+<text x="131" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#102f38">Dispersed micelles</text>
+<rect x="266" y="18" width="211" height="148" rx="8" fill="#fdfbf2" stroke="#718f92"/>
+<text x="371" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#102f38">Acid aggregation</text>
+<rect x="506" y="18" width="211" height="148" rx="8" fill="#fdfbf2" stroke="#718f92"/>
+<text x="611" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#102f38">Drainage</text>
+<circle cx="63" cy="56" r="15" fill="#a6cbc5" stroke="#176463" stroke-width="2"/>
+<path d="M57 56h12" fill="none" stroke="#176463" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="104" cy="92" r="15" fill="#a6cbc5" stroke="#176463" stroke-width="2"/>
+<path d="M98 92h12" fill="none" stroke="#176463" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="76" cy="132" r="15" fill="#a6cbc5" stroke="#176463" stroke-width="2"/>
+<path d="M70 132h12" fill="none" stroke="#176463" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="156" cy="63" r="15" fill="#a6cbc5" stroke="#176463" stroke-width="2"/>
+<path d="M150 63h12" fill="none" stroke="#176463" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190" cy="93" r="15" fill="#a6cbc5" stroke="#176463" stroke-width="2"/>
+<path d="M184 93h12" fill="none" stroke="#176463" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="152" cy="132" r="15" fill="#a6cbc5" stroke="#176463" stroke-width="2"/>
+<path d="M146 132h12" fill="none" stroke="#176463" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 120Q321 56 370 86Q400 56 444 116L429 140H311Z" fill="#b0cfbd" stroke="#176463" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="317" cy="109" r="13" fill="#6b9b8f" stroke="#214c56" stroke-width="1"/>
+<circle cx="339" cy="96" r="13" fill="#6b9b8f" stroke="#214c56" stroke-width="1"/>
+<circle cx="356" cy="112" r="13" fill="#6b9b8f" stroke="#214c56" stroke-width="1"/>
+<circle cx="383" cy="99" r="13" fill="#6b9b8f" stroke="#214c56" stroke-width="1"/>
+<circle cx="403" cy="120" r="13" fill="#6b9b8f" stroke="#214c56" stroke-width="1"/>
+<circle cx="419" cy="106" r="13" fill="#6b9b8f" stroke="#214c56" stroke-width="1"/>
+<circle cx="379" cy="126" r="13" fill="#6b9b8f" stroke="#214c56" stroke-width="1"/>
+<path d="M532 99Q609 136 682 100" fill="none" stroke="#102f38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M544 98Q570 63 612 78Q655 73 669 102Q610 129 544 98Z" fill="#d59e55" stroke="#886833" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541 101L550 153h121l9-49" fill="none" stroke="#176463" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 140h119" fill="none" stroke="#477d98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M611 112L611 137 M605.5 127.5L611 137L616.5 127.5" fill="none" stroke="#477d98" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

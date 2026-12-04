@@ -1,0 +1,801 @@
+[
+  {
+    "id": "met-trial",
+    "chapter": "Read the observations",
+    "title": "Compete from a binder and supplied weather evidence",
+    "deck": "Practice choosing the observation that can answer each station question.",
+    "panels": [
+      [
+        "2027 format",
+        "A team of up to two has about 50 minutes. Bring writing utensils, up to two Class II calculators and one three-ring binder of any size with its material attached. Include a U.S. state-name map. If you rotate among timed stations, leave material in the binder. You cannot return to a previous station, but you may revise earlier answers while at another. At least half the questions ask you to interpret supplied evidence."
+      ],
+      [
+        "Returning from Everyday Weather",
+        "The 2026 event excluded severe thunderstorms, tornadoes and several other hazards. In 2027, use the same surface-observation skills to explain severe processes and evaluate cases. Stüve diagrams and hodographs are in scope at all levels. Skew-T, LCL, CAPE and rainfall intensity–duration–frequency analysis are State/National. The historical case list bounds past topics. The task supplies case data, so you do not need to memorize those events’ statistics."
+      ],
+      [
+        "Prove a conclusion with a number",
+        "Write one claim, the relevant values or pattern with time and place, and the mechanism or reason linking them. If speed is quoted from radar, say whether it is radial, storm-relative, or a tracked motion. The best-scoring inference answers the prompt at the scale its evidence supports."
+      ]
+    ],
+    "question": "A teammate has 45 seconds left at a radar station and cannot yet decide whether low correlation represents debris. What should the team record for a later revision?",
+    "answer": "Write the scan, location, measured correlation and matching velocity or reflectivity evidence before leaving. Record a provisional inference and one alternative. You can revise the answer later, but you will not be able to return to look up an omitted number.",
+    "sources": [
+      "M-RULE",
+      "M-EVENT"
+    ]
+  },
+  {
+    "id": "met-instruments",
+    "chapter": "Read the observations",
+    "title": "Match the instrument to the part of the storm it samples",
+    "deck": "An observation is evidence only for its actual place, time and measurement.",
+    "panels": [
+      [
+        "Point and moving observations",
+        "ASOS reports airport weather including surface wind, visibility, temperature, dew point, pressure and ceiling. A mesonet fills in some gaps across a region. A buoy measures a marine point and can add waves and water temperature where available. Radiosondes measure pressure, temperature and humidity as they rise and drift. Tracking the balloon yields a wind profile. Aircraft sample conditions through their flight path, and dropsondes sample toward the surface."
+      ],
+      [
+        "Remote measurements",
+        "A radar scans volumes above the ground. It measures return strength and radial velocity. Dual-polarization products say something about the scatterers. Geostationary satellites stare over a wide area and revisit often. Visible imagery depends on reflected sunlight, infrared senses emitted radiation and can trace cloud-top brightness temperature, and water-vapor channels sense emission from a range of moist atmospheric layers. A water-vapor image cannot replace a surface dew point."
+      ],
+      [
+        "Resolve a disagreement",
+        "A clear gap along a radar beam may be below the beam at long range. A clear visible scene near sunset loses detail as light fades. Match times and ask what the instrument could actually have missed. A report at a second time or a second product from the same scan has a different independence limit than a surveyed ground observation."
+      ]
+    ],
+    "question": "A radar echo crosses a distant highway while the airport reports no rain. Give two plausible reasons and the next observation you would seek.",
+    "answer": "The airport is one point that may not be under the same echo. At long range the beam can sample precipitation aloft that evaporates or falls elsewhere. Compare precise times and locations, a nearby ground report, or a radar sampling the highway at lower beam height.",
+    "sources": [
+      "M-RULE",
+      "M-NEWTON"
+    ]
+  },
+  {
+    "id": "met-metar",
+    "chapter": "Read the observations",
+    "title": "Decode a surface observation without moving the timestamp",
+    "deck": "Build one readable report from wind, visibility, weather, sky and temperature groups.",
+    "panels": [
+      [
+        "Worked read · Jacksonville, Florida",
+        "KJAX 212356Z 36014G21KT 3SM RA FEW010 BKN025 OVC036 02/01 A3028. January 21 at 23:56 UTC: wind from 360° at 14 kt with gusts to 21 kt, visibility 3 statute miles, rain, few clouds at 1000 ft, broken at 2500 ft, overcast at 3600 ft, temperature 2 °C and dew point 1 °C, altimeter 30.28 inHg. The ceiling is the lowest broken or overcast layer, here 2500 ft AGL."
+      ],
+      [
+        "Station models communicate the same evidence differently",
+        "The cloud circle represents sky cover. A wind staff extends toward the direction the wind comes from. Count a half barb as 5 kt, a full barb as 10 kt and a pennant as 50 kt. A station-model pressure code 132 is typically 1013.2 hPa at sea level. Restore the leading 9 or 10 so the decoded number is closest to 1000 hPa in the usual station-model range. Do not substitute the METAR altimeter setting for sea-level pressure."
+      ],
+      [
+        "Present weather and change",
+        "M marks a negative temperature in a METAR. RA is rain, SN snow, PL ice pellets, FZRA freezing rain and FZDZ freezing drizzle. A leading minus marks light intensity, and plus marks heavy. A station model may encode the same features with a graphical symbol. A time series can distinguish a wind shift that persists from one variable report."
+      ]
+    ],
+    "question": "The Slidell report reads 02006KT 8SM -SN OVC037 M03/M06. Decode the wind, precipitation, ceiling and temperatures.",
+    "answer": "Wind from 020° at 6 kt and light snow, with 8 statute miles visibility. OVC037 means overcast at 3700 ft AGL and is the lowest reported ceiling layer here. M03/M06 is −3 °C air temperature and −6 °C dew point.",
+    "sources": [
+      "M-SFC",
+      "M-ASOS"
+    ]
+  },
+  {
+    "id": "met-fronts",
+    "chapter": "Follow the storm environment",
+    "title": "Trace a boundary using three independent changes",
+    "deck": "A wind shift plus temperature or moisture contrast narrows the diagnosis.",
+    "panels": [
+      [
+        "Read across the boundary",
+        "A cold front marks advancing cooler air and can lift warmer air fairly abruptly. A warm front advances warm air over cooler air, often giving cloud and precipitation ahead of its surface position. A stationary front may lift or organize storms even when its position changes little. A dryline separates moist and dry air and can have a larger dew-point contrast than temperature contrast. The front symbols show movement/type when supplied, but surface observations show how the boundary is behaving."
+      ],
+      [
+        "Time and terrain matter",
+        "Check nearby stations and a sequence. Outflow from a storm can produce a brief wind shift, temperature fall and pressure rise. A mountain barrier lifts moist air on a windward slope, and descending air can warm and dry on the lee side. Downslope winds can be damaging in particular flow and stability patterns. Geographic barriers help select where lifting or rain concentrates but do not guarantee a storm."
+      ],
+      [
+        "Connect layers and transport",
+        "Surface boundaries may organize moisture convergence. Winds and temperature patterns on 850, 700, 500 and 300 hPa maps help locate the warm-moist feed, dry layers, midlevel trough and jet. A jet streak can favor ascent or descent in parts of its circulation, depending on the flow geometry. An atmospheric river transports concentrated water vapor horizontally. The lift, terrain and persistence control where that moisture becomes hazardous rain or snow."
+      ]
+    ],
+    "question": "Two stations have temperatures of 27 °C and 26 °C, and dew points of 20 °C and 3 °C. A thin radar line lies between them. What boundary is plausible, and what evidence would distinguish it from storm outflow?",
+    "answer": "A dryline is plausible from the strong moisture contrast and weak temperature contrast. Check the wind and pressure changes before arrival, time evolution and whether the line spreads from older storms. A cool pool and rapid pressure rise behind a spreading boundary support outflow.",
+    "sources": [
+      "M-SFC",
+      "M-RULE"
+    ]
+  },
+  {
+    "id": "met-forcing",
+    "chapter": "Follow the storm environment",
+    "title": "Decide which storm ingredient is missing",
+    "deck": "Moisture, buoyancy, lift and shear answer different questions.",
+    "panels": [
+      [
+        "An eruption needs a path upward",
+        "Warm moist low-level air can make a lifted parcel buoyant. A stable warm layer can still stop shallow lifting. Convergence along a front or dryline, terrain or an old outflow boundary can help parcels reach free ascent. Deep-layer vertical wind shear can separate updraft and precipitation, enabling a storm to persist. Strong low-level changes in the wind can matter for rotating updrafts if the motion and inflow align. None of these is a single-factor tornado rule."
+      ],
+      [
+        "The ocean has depth",
+        "Warm water can supply sensible and latent heat, but ocean heat content also depends on how deep warm water extends. A slowly moving storm can mix cooler water upward, leaving a cold wake. Ocean currents transport heat, and a track across warm deep water can reduce the effect of wind mixing compared with a shallow warm surface. Fetch is the distance wind blows across water, important to wave growth and to how a cold air mass acquires moisture for lake-effect snow."
+      ],
+      [
+        "Use more than a single model run",
+        "A model forecast has an initialization time and a valid time. Compare projections at the same valid time, then check later observations. A tight ensemble spread can establish agreement among members without ruling out shared error. Severe-weather threat also depends on timing and overlap of buoyancy, shear, moisture and lift."
+      ]
+    ],
+    "question": "Two modeled afternoons have the same strong shear. One has moist near-surface air and a weakening cap; the other has a dry boundary layer and a persistent cap. Which supports higher confidence in surface-based storms, and what observations would test it?",
+    "answer": "The first environment better supports surface parcels reaching buoyant ascent. Check surface dew points, a nearby sounding, scattered developing cumulus and radar trends. Strong shear in the second case alone cannot replace moisture and lift through the cap.",
+    "sources": [
+      "M-RULE",
+      "M-NEWTON",
+      "M-HELENE"
+    ]
+  },
+  {
+    "id": "met-iowa",
+    "chapter": "Follow the storm environment",
+    "title": "Read a forecaster’s hand analysis across the warm front",
+    "deck": "March 31, 2023 at 21 UTC. Locate the wind and temperature change across one drawn boundary.",
+    "panels": [
+      [
+        "Locate the warm front",
+        "Find the scalloped line running through the middle of the map. Use the lower center of the map, where several station plots are separated enough to read. The forecaster drew the semicircles on the advancing side of the boundary. The black station circles and wind stems report individual observations, while the front and contours interpolate those observations."
+      ],
+      [
+        "Worked comparison",
+        "Near the lower center, several stations south of the scalloped line report temperatures in the low to mid 70s °F and winds with a southerly component. Across the line, many sites report mid-60s °F and have winds with an easterly component. Follow the long end of a wind barb back toward where the air came from. The small arrows emphasize the flow in part of the warm sector."
+      ]
+    ],
+    "figure": {
+      "file": "assets/source/surface-analysis_21z.png",
+      "source_id": "met-nws-iowa-front",
+      "alt": "Observed surface station plots over the Midwest with a hand-drawn warm front across the center. Winds in the lower center mainly have a southerly component; on the other side, several have an easterly component.",
+      "caption": "Surface hand analysis, March 31, 2023 at 21 UTC. The warm-front line has semicircles. Use its shape and the station barbs in grayscale.",
+      "print_width_pt": 512,
+      "height_pt": 365,
+      "after_panel": 0
+    },
+    "question": "A cell near the front starts ingesting air from the cooler side. What additional observations would establish whether the air arriving at cloud base is cooler and more stable?",
+    "answer": "Check recent nearby station and balloon or wind-profile observations on both sides of the front, their times relative to the cell and the storm-relative flow at low levels. A mapped surface front alone gives no vertical depth or proof of which parcels reached cloud base.",
+    "sources": [
+      "M-SFC",
+      "M-IOWA"
+    ]
+  },
+  {
+    "id": "met-stuve",
+    "chapter": "Soundings and wind profiles",
+    "title": "Read a plotted Stüve profile at the right level",
+    "deck": "Separate observed temperature from dew point and pressure from height.",
+    "panels": [
+      [
+        "Read the axes",
+        "Temperature increases to the right. Pressure decreases upward, with the Stüve vertical coordinate proportional to pressure raised to about 0.286. Unlike a Skew-T, isotherms are vertical. The balloon’s temperature and dew point are measured traces. A parcel lifted without heat exchange follows an adiabat, which is a separate model path. Pressure increases downward because more air is above."
+      ],
+      [
+        "Worked read · KILX 00 UTC, June 22, 2026",
+        "Near the surface the observed temperature was 20.6 °C at 985 hPa. At 971 hPa the temperature was 19.0 °C. By 953 hPa it was 19.6 °C even though the balloon had risen. That local warming with height is an inversion, a stable layer for a small dry displacement. At 850 hPa the temperature and dew point were 14.6 and 13.6 °C. Their 1.0 °C separation suggests moist air near that level."
+      ],
+      [
+        "Cloud inference and data limits",
+        "Temperature and dew point close together suggest near saturation. Convergence of the observed traces at one level is evidence about the sampled environment. Cloud base for a lifted parcel is a different question. Use the pressure label to find an observational value, and height or winds at multiple levels to assess shear. A sounding can drift across a boundary or miss the storm’s inflow."
+      ]
+    ],
+    "question": "Read the two marked levels 850 and 700 hPa. At which level are the observed traces closer? Does that observation establish that a parcel lifted from the surface is buoyant?",
+    "answer": "The spread is 1.0 °C at 850 hPa and 1.3 °C at 700 hPa. Those spreads describe environmental humidity. To infer buoyancy, compare a parcel path with the environment, and use the correct parcel and layer.",
+    "sources": [
+      "M-RAOB",
+      "M-NEWTON"
+    ],
+    "figure": {
+      "file": "source/figures/met-lincoln-stuve.svg",
+      "alt": "Stüve plot with vertical temperature lines and pressure decreasing upward. Two distinct traces and labeled 850 and 700 hPa values.",
+      "caption": "Selected KILX radiosonde levels. NOAA observations via the Iowa Environmental Mesonet. Line style distinguishes temperature and dew point in grayscale. Plot by SOSO.",
+      "print_width_pt": 470,
+      "height_pt": 255,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "met-hodo",
+    "chapter": "Soundings and wind profiles",
+    "title": "Turn winds from several heights into a hodograph",
+    "deck": "The tip-to-tip difference is the bulk shear vector.",
+    "panels": [
+      [
+        "Wind from versus vector toward",
+        "A hodograph plots the eastward component u and northward component v of the wind. A wind from the east points toward the west, so it gives negative u. Convert a meteorological direction θ, clockwise from north, with u = −speed × sin θ and v = −speed × cos θ. Read the plotted height label at each tip before connecting points."
+      ],
+      [
+        "Worked read · same Lincoln launch",
+        "At the surface, wind from 100° at 9 kt points to roughly (−8.9, +1.6) kt. At 850 hPa, about 1.26 km above the launch site, wind from 260° at 21 kt points to roughly (+20.7, +3.6) kt. Subtracting tips gives about 29.6 kt of vector shear between those two sampled heights. Subtracting speeds alone would give 12 kt and miss the direction change."
+      ],
+      [
+        "A curved trace has context",
+        "Turning and changing speed with height affect how a storm’s updraft samples streamwise and crosswise vorticity. A hodograph is an environmental display. Storm-relative inflow requires storm motion, and the curve alone cannot verify rotation at a storm. Match the sounding’s time and side of the boundary to the inflow before using its shape."
+      ]
+    ],
+    "question": "At 700 hPa the plotted tip is roughly (+32.8, +8.8) kt. Does the line from the surface to that point represent storm motion or shear? Compare its direction with the surface-to-850 hPa difference.",
+    "answer": "It is layer shear between the observed heights, not storm motion. Subtract the surface tip to get about (+41.7, +7.2) kt, mostly east with a larger northward component than the surface-to-850 hPa vector.",
+    "sources": [
+      "M-RAOB",
+      "M-NEWTON",
+      "M-RULE"
+    ],
+    "figure": {
+      "file": "source/figures/met-lincoln-hodograph.svg",
+      "alt": "Hodograph in eastward and northward knots. Five tips labeled surface, 925, 850, 700 and 500 hPa show the largest low-level change toward the east.",
+      "caption": "Same observed Lincoln launch as the Stüve exercise. Heights are relative to the 178 m MSL launch level. The straight arrow connects the surface and 850 hPa tips. Plot by SOSO.",
+      "print_width_pt": 470,
+      "height_pt": 245,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "met-parcel",
+    "chapter": "Soundings and wind profiles",
+    "title": "Compare parcel choice, not just one CAPE number",
+    "deck": "State/National extension. Read LCL, CAPE and inhibition from the appropriate parcel.",
+    "panels": [
+      [
+        "LCL and plotted buoyancy",
+        "The LCL is where a lifted, initially unsaturated parcel first saturates under dry-adiabatic lift. On a Skew-T, follow a dry adiabat from the parcel temperature and the mixing-ratio line from its dew point to find their intersection. Isotherms slant on a Skew-T, unlike vertical isotherms on a Stüve. CAPE is the positive buoyant energy per unit mass integrated over positive buoyancy. CIN estimates the negative buoyancy that can inhibit surface-to-free ascent."
+      ],
+      [
+        "Worked read · Lincoln, 00 UTC June 22",
+        "The SPC sounding display lists surface CAPE 96 J/kg, mixed-layer 26 J/kg and most-unstable 167 J/kg, with LCLs 153, 534 and 717 m AGL respectively. Those rows describe different starting parcels from the same observed profile. The most-unstable parcel was based at 925 hPa. Its reported CINH was −8 J/kg, much smaller in magnitude than the mixed-layer −65 J/kg."
+      ],
+      [
+        "Reconcile with radar",
+        "Newton radar near 21:09 UTC was roughly 2 h 51 min earlier. The later Lincoln sounding was north of the warm front. It sampled a moist but different air mass from the warm-side storm inflow. Low mixed-layer CAPE at Lincoln does not settle the earlier Newton event. Seek a closer warm-side observation, and distinguish a survey from another radar-derived report."
+      ]
+    ],
+    "question": "Which parcel has both the lowest cloud-base estimate and the smallest inhibition magnitude?",
+    "answer": "They are different rows. The surface parcel has the lowest LCL at 153 m AGL. The most-unstable parcel has the smallest magnitude of reported inhibition, 8 J/kg. The same sounding supports both estimates.",
+    "sources": [
+      "M-RULE",
+      "M-NEWTON",
+      "M-KILX-PROFILE",
+      "M-RAOB"
+    ],
+    "figure": {
+      "file": "source/figures/met-surface-lcl.svg",
+      "alt": "Near-surface Skew-T with the 985 hPa temperature and dew point. The dry-adiabatic and constant mixing-ratio paths meet slightly above the surface.",
+      "caption": "Near-surface Skew-T reconstructed from the KILX launch. Colored lines extending from the two surface readings show the parcel calculation. NOAA/NWS sounding data via Iowa Environmental Mesonet. Plot by SOSO.",
+      "print_width_pt": 474,
+      "height_pt": 245,
+      "after_panel": 0
+    }
+  },
+  {
+    "id": "met-winter",
+    "chapter": "Cold-season and heavy precipitation",
+    "title": "Trace melting and refreezing in two observed columns",
+    "deck": "A surface reading alone cannot determine the precipitation that moved through it.",
+    "panels": [
+      [
+        "Follow a particle down",
+        "Snow remains frozen in a sufficiently cold column. A deep warm layer can melt it. If the melted drop encounters enough subfreezing depth to refreeze before ground, sleet or ice pellets are possible. If the cold surface layer is shallow, supercooled liquid can freeze on contact. Freezing drizzle can also form in a shallow supercooled cloud when ice crystals are scarce. Marginal cases require wet-bulb temperature, layer depth and ground reports."
+      ],
+      [
+        "Worked observation · Gulf Coast, January 22, 2025 at 00 UTC",
+        "At KLIX near Slidell, Louisiana, the sampled low and middle levels were below freezing. At KJAX, Florida, the surface was 3.6 °C and the layer near 905 hPa reached 6.2 °C. Jacksonville reported rain at 23:56 UTC. Slidell reported light snow at 22:26 UTC, then no present-weather code at 23:53 UTC. That earlier report supports snow in the local event, but the later sounding alone does not establish snow was still falling."
+      ],
+      [
+        "Move the cold layer without changing the cloud",
+        "If an initially warm surface cools below freezing while the above-freezing band persists, the resulting hazard depends on whether liquid drops refreeze aloft and whether surfaces are below freezing. Look for the thickness of the cold layer and a fresh observation. Treat reported precipitation at the airport and road icing at a nearby bridge as separate observations."
+      ]
+    ],
+    "question": "Which column shows a strong warm nose and why does that favor liquid at its nearby station despite a brief colder layer aloft?",
+    "answer": "Jacksonville has a warm layer around 905 hPa and a positive temperature at the surface. Even though a layer near 956 hPa was slightly below freezing, a shallow marginal cold layer does not guarantee complete refreezing. The near-time station reported rain.",
+    "sources": [
+      "M-WINTER",
+      "M-RAOB",
+      "M-ASOS"
+    ],
+    "figure": {
+      "file": "source/figures/met-gulf-winter.svg",
+      "alt": "Two Stüve panels show selected Slidell and Jacksonville temperatures and dew points, with a vertical freezing line in each.",
+      "caption": "NOAA KLIX and KJAX soundings, 00 UTC January 22, via Iowa Environmental Mesonet. Compare the temperature trace with the 0 °C line in each panel. Plot by SOSO.",
+      "print_width_pt": 470,
+      "height_pt": 225,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "met-microphysics",
+    "chapter": "Cold-season and heavy precipitation",
+    "title": "Identify which process grows each particle",
+    "deck": "Compare liquid growth, ice growth and the temperature layers below the cloud.",
+    "panels": [
+      [
+        "From tiny drops to rain",
+        "In warm clouds larger droplets fall faster and collide with smaller droplets. If they merge, collision–coalescence grows raindrops. In mixed-phase clouds, air can be saturated over liquid water and supersaturated over ice, so ice crystals grow by deposition while liquid droplets evaporate. This is the Bergeron process."
+      ],
+      [
+        "Riming versus aggregation",
+        "Riming occurs when supercooled droplets freeze on an ice particle. It can build graupel and hail. Aggregation joins ice crystals into larger snowflakes. Strong updrafts allow hail embryos to stay in growth regions long enough to collect water. Hail layers can show different growth conditions. They do not record a count of vertical trips through a storm."
+      ],
+      [
+        "Size and exposure",
+        "A one-inch hail report crosses the NWS severe hail threshold. Impact also depends on fall speed, wind-driven angle, duration and what is exposed. A radar core suggests large particles, but a verified ruler measurement establishes ground size better than the image alone."
+      ]
+    ],
+    "question": "An ice particle collects many small liquid droplets that freeze on impact. Later it sticks to another ice crystal. Name the two processes in order.",
+    "answer": "The first process is riming, adding frozen supercooled water to the particle. The second is aggregation, adding another ice crystal.",
+    "sources": [
+      "M-HAIL",
+      "M-SEVERE",
+      "M-RULE"
+    ]
+  },
+  {
+    "id": "met-flood",
+    "chapter": "Cold-season and heavy precipitation",
+    "title": "Separate rainfall intensity from flood response",
+    "deck": "Use the basin, antecedent conditions and repeated cell motion to explain impacts.",
+    "panels": [
+      [
+        "Intensity, duration and totals",
+        "Three inches in one hour and three inches over twelve hours are the same total with different average rates. Training occurs when multiple cells pass over the same corridor. New convection repeatedly forming upstream is back-building. Both can prolong exposure even while individual cells move quickly. Compare gauges with radar accumulations and reported impacts."
+      ],
+      [
+        "What fails first",
+        "Flash flooding is a rapid rise, often in small basins, urban drainage, steep valleys or below a breach. River flooding can develop later as upstream runoff collects in the main channel. Wet or burned ground, steep slopes and high rainfall rates can produce fast runoff and debris flows. Prolonged load, erosion or overtopping can damage roads, bridges and dams; wet snow can also overload structures."
+      ]
+    ],
+    "question": "A fast-moving storm line drops 0.5 in at each gauge in 20 minutes. A second set of cells repeats over one gauge for three more passes. Which has larger total and why might a small urban basin respond rapidly?",
+    "answer": "One pass gives 0.5 in, while four passes give about 2.0 in if each contributes a similar amount. Impervious surfaces and short flow paths route runoff quickly. The actual response also depends on prior moisture, drainage and where within the catchment the rain fell.",
+    "sources": [
+      "M-NEWTON",
+      "M-DERECHO",
+      "M-ATMR"
+    ]
+  },
+  {
+    "id": "met-idf",
+    "chapter": "Cold-season and heavy precipitation",
+    "title": "Read the storm duration on the correct rainfall curve",
+    "deck": "State/National. Use rainfall depth, duration and annual exceedance probability at a single location.",
+    "panels": [
+      [
+        "A family of design rates",
+        "At one location, an intensity–duration–frequency curve gives a design rainfall rate versus duration for a specified annual exceedance probability (AEP). Choose the duration and curve before reading the vertical axis. Rates generally fall as duration increases. For the same duration, a rarer rainfall amount has a higher rate."
+      ],
+      [
+        "Worked example · 30-minute design depth",
+        "The dashed 10% curve shows 2.4 in/h at 30 minutes. Multiply 2.4 in/h by 0.5 h for 1.2 in. A 10% AEP corresponds to a 10-year return period under the frequency model. It describes the probability of reaching or exceeding the depth in a year, and does not schedule one event per decade. Successive years can exceed the same threshold."
+      ],
+      [
+        "Choose data for the basin",
+        "The curves describe rainfall at one location. A flash-flood threshold depends on runoff, terrain and prior wetness. For a storm with irregular intensity, use the largest accumulated depth in a window matching the curve’s duration. Changing the window or moving to another location changes the appropriate comparison."
+      ]
+    ],
+    "figure": {
+      "file": "source/figures/met-idf.svg",
+      "alt": "Illustrative rainfall rate from 15 to 120 minutes. At 60 minutes the solid 1% annual probability curve is at 2.8 inches per hour, while the dashed 10% curve is at 1.6.",
+      "caption": "SOSO practice curves with synthetic rates. Dashed and solid lines distinguish probability levels in grayscale.",
+      "print_width_pt": 437,
+      "height_pt": 242,
+      "after_panel": 0
+    },
+    "question": "A one-hour accumulation is 2.8 inches. At the location modeled in the plot, what AEP threshold does it match at that duration? Could you read the same value from the 30-minute curve position?",
+    "answer": "In one hour, 2.8 inches averages 2.8 in/h and matches the 1% AEP curve at 60 minutes. At 30 minutes the same depth would average 5.6 in/h and needs a separate duration comparison.",
+    "sources": [
+      "M-IDF",
+      "M-RULE"
+    ]
+  },
+  {
+    "id": "met-winter-storms",
+    "chapter": "Cold-season and heavy precipitation",
+    "title": "Distinguish a blizzard, a narrow lake band and an ice storm",
+    "deck": "Use duration, wind, visibility and the mechanism producing the snow or ice.",
+    "panels": [
+      [
+        "A blizzard is a visibility-and-wind event",
+        "The U.S. blizzard definition includes sustained winds or frequent gusts of at least 35 mph, with considerable falling or blowing snow reducing visibility frequently below one-quarter mile for at least three hours. Snowfall need not be occurring throughout the event if existing snow is blowing. A nor’easter commonly brings strong northeasterly coastal winds and can produce heavy snow, mixed precipitation, surf and coastal flooding depending on track and temperatures."
+      ],
+      [
+        "Narrow bands and exposure",
+        "Cold air over relatively warm lake water acquires heat and moisture. A long fetch can organize persistent downwind bands. Small changes in wind direction shift the band and its hazards. An ice storm is dangerous because accreted glaze loads trees and power lines and reduces traction. It can produce major disruption with small liquid-equivalent totals."
+      ],
+      [
+        "Recover the evidence",
+        "Compare visibility and wind time series for a blizzard. Compare radar band orientation, wind and lake position for lake-effect snow. Check observed icing and vertical temperature structure for freezing rain. Official advisory or warning thresholds for accumulation can depend on locality."
+      ]
+    ],
+    "question": "A site has 0.2-mile visibility in blowing snow, 38 mph gusts for four hours and no new measured snowfall. Does no new snowfall disqualify a blizzard interpretation?",
+    "answer": "No. Existing snow can blow and reduce visibility. Check that gusts were frequent and that the reduced visibility occurred frequently for the required duration.",
+    "sources": [
+      "M-LAKE",
+      "M-SEVERE",
+      "M-SAFETY"
+    ]
+  },
+  {
+    "id": "met-radar",
+    "chapter": "Radar and convective storms",
+    "title": "Read the measurement and sign on each radar panel",
+    "deck": "Compare registered positions, elevations and time before inferring rotation.",
+    "panels": [
+      [
+        "Reflectivity and velocity have different jobs",
+        "Base reflectivity shows return strength at one tilt in dBZ. Composite reflectivity gives the largest return in a vertical scan column and may show a strong echo aloft. Base velocity measures motion along the beam. Negative radial velocity is toward the radar on the stated convention and positive is away. Motion perpendicular to the beam is not measured by that radial component."
+      ],
+      [
+        "Correlation coefficient, storm-relative and the wind profile",
+        "Correlation coefficient measures how similarly the horizontal and vertical polarized signals vary. A local reduction can come from mixed particles, hail, debris or noisy data. Storm-relative velocity removes the radial portion of an estimated storm translation, helping identify motion relative to a storm. It does not independently measure a surface wind. Radar wind profiles can estimate environmental winds with height from many radials."
+      ],
+      [
+        "Look at range, time and ambiguity",
+        "Radar beams broaden and generally gain height above the surface with distance. A nominal tilt compared across ranges samples different heights. A high-velocity gate can be aliased beyond the velocity measurement interval. Check sign and scale, neighboring gates, tilt and consecutive scans before reading a speed as a physical ground gust."
+      ]
+    ],
+    "question": "Why can a bright composite echo and near-zero base velocity coexist inside a storm?",
+    "answer": "A reflective core can exist aloft or contain many strong scatterers regardless of its radial motion. Base velocity can be small when particles move across the beam. The products can sample different heights and different properties.",
+    "sources": [
+      "M-RULE",
+      "M-NEWTON",
+      "M-RADAR"
+    ]
+  },
+  {
+    "id": "met-newton",
+    "chapter": "Radar and convective storms",
+    "title": "Locate the Newton signal in three measured products",
+    "deck": "Test the same position in reflectivity, radial velocity and correlation coefficient.",
+    "panels": [
+      [
+        "The matched plate",
+        "The KVWX volume begins June 21, 2026 at 21:08:38 UTC. Near Newton, reflectivity and correlation were sampled around 21:08:51 UTC, and velocity around 21:09:12 UTC. All views show the nominal 0.5° tilt and the beam is roughly 1 km above radar level in this area. A 21-second offset matters when interpreting a moving compact signal."
+      ],
+      [
+        "Read the co-location",
+        "Near southern Newton, correlation drops to about 0.86 within an echo amid values commonly above 0.97. Nearby marked radial gates are about −12 and +24 m/s, a difference of 36 m/s across those gates. A small area of low correlation near strong adjacent inbound and outbound returns within a storm echo supports lofted debris. The gate difference is not a tornado wind speed."
+      ],
+      [
+        "Check the evidence chain",
+        "The NWS preliminary 4:14 p.m. CDT report cited radar. Treat it as a follow-up interpretation of similar evidence. A ground observation or a verified damage survey at the same place and time adds a distinct kind of evidence. The radar plate alone cannot locate the exact touchdown or assign an EF rating."
+      ]
+    ],
+    "question": "A second low-correlation patch appears far from the couplet and outside the strong echo. Would you interpret it the same way?",
+    "answer": "No. The Newton inference uses co-location of several products. A patch without a meaningful echo and adjacent opposed radial velocities could be noisy or arise from other scatterers. Compare nearby gates, scan quality and an independent report.",
+    "sources": [
+      "M-NEWTON",
+      "M-RADAR"
+    ],
+    "figure": {
+      "file": "assets/diagrams/newton-radar.svg",
+      "alt": "Three registered Newton radar maps with reflectivity, signed velocity gates and correlation coefficient.",
+      "caption": "NOAA/NWS Level II observations, public domain. Native gates plotted by SOSO. Compare the center indicated on each panel.",
+      "print_width_pt": 470,
+      "height_pt": 219,
+      "after_panel": 0
+    },
+    "print_page_start": true
+  },
+  {
+    "id": "met-convection",
+    "chapter": "Radar and convective storms",
+    "title": "Recognize how a storm organizes its updraft",
+    "deck": "Cloud shape, radar pattern and changes over time distinguish storm structures.",
+    "panels": [
+      [
+        "From towering cumulus to a dissipating cell",
+        "A developing tower is primarily updraft. A mature cell has an updraft and a precipitation-driven downdraft. A single pulse can weaken when its rain and outflow cut off inflow. In a multicell cluster, a new cell often forms near the old cell’s outflow boundary, so the cluster persists even as individual echoes die."
+      ],
+      [
+        "Persistent rotation and larger systems",
+        "A supercell contains a persistent rotating updraft. Its visual structure may include a rain-free base, lowered wall cloud, flanking line, overshooting top and anvil. An overshooting top is a dome above the anvil where a strong updraft pushes into stable air. A satellite cold cloud shield can identify a larger mesoscale convective system. An MCC is specifically a large, long-lived, roughly circular class defined using satellite cloud-shield properties, not every thunderstorm line."
+      ],
+      [
+        "Shelf cloud and wall cloud",
+        "A shelf cloud often arcs along a leading outflow boundary, with cool rain-cooled air behind it. A wall cloud is a smaller lowering below an updraft, often near a rain-free base. Check orientation, motion, inflow and persistence. Both can look ominous in an isolated image, so use the storm’s layout and evolution."
+      ],
+      [
+        "U.S. severe criteria",
+        "Hail at least 1 inch or a gust at least 58 mph meets the severe thunderstorm hazard threshold. Tornado warnings use their own criteria. Every thunderstorm produces lightning, so lightning alone does not meet the severe hail or wind criteria."
+      ]
+    ],
+    "question": "A broad wedge-shaped cloud runs along an approaching rain curtain; surface wind shifts abruptly and air cools. Which cloud and boundary are more likely?",
+    "answer": "A shelf cloud at a gust front is consistent with a broad advancing arc and cool outflow. A wall cloud would be a more localized lowering under an updraft, interpreted using inflow context.",
+    "sources": [
+      "M-THUNDER",
+      "M-SEVERE",
+      "M-DERECHO"
+    ]
+  },
+  {
+    "id": "met-clouds",
+    "chapter": "Radar and convective storms",
+    "title": "Trace the cloud base before naming a lowering",
+    "deck": "Compare the horizontal shelf at Aberdeen with the lowering beneath a Colorado supercell.",
+    "panels": [
+      [
+        "Separate line from localization",
+        "In the Aberdeen photograph the deep, layered leading edge continues across nearly the whole horizon. In the Palmer Divide photograph the lower dark feature occupies a smaller part of the cloud base, particularly near the center. Identify the extent of the feature against its parent storm. Foreground towers, trees and apparent height alone are poor guides."
+      ],
+      [
+        "Check where the air goes",
+        "A shelf cloud moves with outflow along the storm’s leading edge. A wall cloud forms as air flows toward and rises into the updraft. A sequence showing its relation to rain and persistent rotation helps separate it from rising scud. A single frame can show the lowering but cannot demonstrate rotation or contact with the ground."
+      ]
+    ],
+    "compare_figures": "Shelf cloud and wall cloud",
+    "figures": [
+      {
+        "file": "assets/observations/aberdeen-shelf.jpg",
+        "source_id": "met-aberdeen-shelf",
+        "alt": "A broad, layered cloud shelf crosses the entire horizon past a tower and radar dome at Aberdeen.",
+        "caption": "A · Aberdeen, South Dakota, July 19, 2019. The leading cloud edge spans the panorama.",
+        "after_panel": 0
+      },
+      {
+        "file": "assets/observations/palmer-wall.jpg",
+        "source_id": "met-palmer-wall",
+        "alt": "A distinct central lowering below the broader base of a Colorado supercell.",
+        "caption": "B · Palmer Divide, Colorado, May 6, 2019. The dark downstep is localized within the larger base.",
+        "after_panel": 0
+      }
+    ],
+    "question": "In a new photograph, a finger-shaped fragment rises beneath the base. The next frames show it breaking up with no persistent rotation. A long layered arc advances outside the rain at the same time. Identify the likely features.",
+    "answer": "The fragment is consistent with scud in moist rising air. The persistent long arc advancing ahead of rain is consistent with a shelf cloud. Shape in the first frame is weak evidence for a rotating wall cloud or funnel.",
+    "sources": [
+      "M-CLOUDS"
+    ]
+  },
+  {
+    "id": "met-wind",
+    "chapter": "Radar and convective storms",
+    "title": "Separate straight-line winds from embedded rotation",
+    "deck": "A bowing line can contain damaging winds and small tornadoes at the same time.",
+    "panels": [
+      [
+        "Downdrafts and the leading edge",
+        "Evaporation, cooling and precipitation loading can enhance a downdraft. A downburst is a concentrated descent that spreads along the surface. A microburst is on the small end of downburst size, conventionally less than about 4 km across. A larger outbreak of outflow can be a macroburst. The gust front is the leading boundary of the cool outflow."
+      ],
+      [
+        "Read a line over time",
+        "A squall line is an organized band of convection. A bow echo is an outward bulge on reflectivity. Along or behind it, strong winds and a rear-inflow jet can accelerate the central line. A derecho is a widespread, long-lived damaging wind event associated with organized convection, established from a broader path and reports rather than a single bow-shaped scan."
+      ],
+      [
+        "Observed contrast · July 15, 2024",
+        "In central Illinois, NWS showed a surging KILX reflectivity line at 8:12 p.m. CDT. The 8:17 p.m. velocity image sampled winds of about 90 kt several thousand feet above ground. The 8:48 p.m. rotation and reflectivity nub near Morton were a separate localized circulation. The damage survey logged an EF1 tornado there. The broad wind event and the narrow track can coexist."
+      ]
+    ],
+    "question": "A radar beam measures 90 kt above the ground in a surging bow. Can you place an exact 90 kt gust at a house under that beam?",
+    "answer": "No. The velocity is a radar sample aloft, and may be a radial component. It supports a hazard assessment. Use surface instruments or verified reports at the house’s time and location for a surface gust estimate.",
+    "sources": [
+      "M-DERECHO",
+      "M-THUNDER",
+      "M-SEVERE"
+    ]
+  },
+  {
+    "id": "met-lightning",
+    "chapter": "Radar and convective storms",
+    "title": "Explain how a cloud separates charge",
+    "deck": "Follow small ice crystals, graupel and the electrical breakdown path.",
+    "panels": [
+      [
+        "Charge separation",
+        "Collisions among small ice crystals, graupel and supercooled water in mixed-phase regions transfer charge. Updrafts tend to carry lighter ice upward while heavier rimed particles remain lower or descend. The sign of charge transfer depends on temperature and liquid water content, but many storms develop a main negative region beneath positive charge aloft."
+      ],
+      [
+        "Paths and measurements",
+        "The field can break down air along a stepped leader. A cloud-to-ground flash can include a bright return stroke after a connection. Intracloud flashes stay within a cloud, cloud-to-cloud flashes connect regions in different clouds, and cloud-to-air flashes extend into surrounding air. Ground networks locate electrical signals from arrival times and sometimes direction; satellite lightning mappers detect optical flashes above clouds. Different networks sample different things."
+      ],
+      [
+        "Distance and safety",
+        "Thunder follows a flash because sound is much slower than light. Approximate range is about one kilometer per three seconds or one mile per five seconds. Time one flash and its thunder. If you can hear thunder, go inside a substantial building or a hard-topped enclosed vehicle and wait at least 30 minutes after the last thunder before resuming outdoor activity."
+      ]
+    ],
+    "question": "A ground network shows few cloud-to-ground returns while a satellite records many flashes. Give a plausible physical explanation.",
+    "answer": "Most flashes in that scene could be within clouds, picked up by the optical sensor without a corresponding cloud-to-ground return. Compare coverage, detection threshold and time before treating the counts as directly comparable.",
+    "sources": [
+      "M-LIGHT",
+      "M-SAFETY"
+    ]
+  },
+  {
+    "id": "met-tornado",
+    "chapter": "Radar and convective storms",
+    "title": "Classify a tornado with ground evidence and a damage indicator",
+    "deck": "Radar can support rotation; the survey supplies the damage estimate.",
+    "panels": [
+      [
+        "Formation and definitions",
+        "A tornado is rotating air connected to a thunderstorm and in contact with the ground. A funnel cloud can remain aloft, and a tornado can reach the ground without a visible continuous funnel. Many supercell tornadoes develop near organized, low-level rotation and stretch near-surface vorticity in an updraft. They can form in lines as well. Local track, direction, time of day and season vary. A waterspout is a rotating column over water; fair-weather waterspouts and tornadic waterspouts have different usual environments."
+      ],
+      [
+        "Radar clues",
+        "A hook is a reflectivity appendage that can form where precipitation wraps around a rotating updraft. A TVS represents compact strong radar-indicated rotation, not proof of touchdown. A debris ball can appear in reflectivity. Low correlation overlapping the rotation and echo strengthens a debris interpretation. A bow echo points toward an organized line, and some rotations are embedded in a line."
+      ],
+      [
+        "Worked damage indicator",
+        "Suppose an exercise supplies an expected wind of 116 mph, with an uncertainty range, for a verified degree of damage to a well-anchored building. The expected value lies in EF2 (111–135 mph). A survey checks construction quality and damage context before assigning a rating. A weakly anchored structure damaging at much lower winds cannot be treated as the same indicator. The historical Fujita scale was replaced in U.S. survey operations on February 1, 2007. Apply the scale supplied for the date."
+      ]
+    ],
+    "question": "The strongest radar gate is high, but all verified ground damage supports EF1 and trees snapped also occur in a broad straight-line swath. What ratings or claims are warranted?",
+    "answer": "Use the matched verified tornado-track indicators to support EF1 if that is the survey conclusion. Separate the widespread straight-line swath. A high radar speed does not upgrade the damage-based rating.",
+    "sources": [
+      "M-EF",
+      "M-NEWTON",
+      "M-DERECHO"
+    ]
+  },
+  {
+    "id": "met-cyclones",
+    "chapter": "Tropical systems and severe-weather decisions",
+    "title": "Identify an eye, eyewall and bands without assigning a wind speed",
+    "deck": "A thermal satellite image shows cloud structure. A wind estimate comes from other observations.",
+    "panels": [
+      [
+        "Structure and development",
+        "A tropical cyclone is a rotating low-pressure system with organized deep convection around a warm core. Weak shear, warm water and moist air support organization. An invest identifies a disturbance for monitoring; it is not an intensity category. The Atlantic and northeast Pacific use tropical depression below 34 kt, tropical storm at 34–63 kt, and hurricane from 64 kt sustained. A major hurricane starts at Category 3, 96 kt on the NHC scale. Typhoon is the regional term in the northwest Pacific."
+      ],
+      [
+        "Find the structure from the center out",
+        "The eye often has relatively warmer or clearer conditions. The eyewall is the deep ring or arc of thunderstorms next to that opening and normally contains the strongest near-surface winds. Spiral bands extend outward and can produce intense rain and embedded tornadoes far from the center. In an asymmetric storm, an incomplete cloud ring does not by itself prove a weakened surface circulation. Use aircraft data, pressure, radar and advisory observations. In the Helene image, the small central opening and the wrapping cold-cloud shield are visible. The enhancement’s numeric temperature scale is absent, so use the cloud geometry and independent winds to interpret the scene."
+      ],
+      [
+        "Track and environment",
+        "Steering winds and the placement of highs and troughs help set track and recurvature. Topography can disrupt or lift the flow, increasing local rain. Strong vertical shear tilts a developing cyclone and can displace convection from its low-level center. ENSO changes large-scale shear and favors different regional activity patterns, so its effect differs by basin and season."
+      ]
+    ],
+    "question": "The coldest cloud tops are in a band well away from a small warm center. Can their brightness temperature determine the category?",
+    "answer": "It cannot. Cloud-top temperature and shape describe convection. Use sustained storm winds from the relevant observing and analysis products to assign the category.",
+    "sources": [
+      "M-HELENE",
+      "M-TROPICAL",
+      "M-WIND"
+    ],
+    "figure": {
+      "file": "assets/observations/helene-goes16-ir.jpg",
+      "source_id": "met-helene-cover-ir",
+      "alt": "GOES-16 image of Hurricane Helene over the northeastern Gulf of Mexico. A small eye sits inside a dense cloud ring just offshore of Florida, with outer cloud bands curving across the peninsula.",
+      "caption": "GOES-16 infrared, September 27, 2024 at 02 UTC. Find the small enclosed patch west of Florida’s Big Bend, then trace the cloud ring and the outer band curving across the peninsula.",
+      "print_width_pt": 383,
+      "height_pt": 328,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "met-surge",
+    "chapter": "Tropical systems and severe-weather decisions",
+    "title": "Compare two water levels above local high tide",
+    "deck": "A wind category does not give the coastal depth at either station.",
+    "panels": [
+      [
+        "Surge, storm tide and inundation",
+        "Storm surge is the abnormal water-level rise produced by the storm above the expected astronomical tide. Storm tide combines surge and the astronomical tide. An observation above mean higher high water (MHHW) uses a datum tied to typical high tides. Inundation depth over normally dry ground requires local elevation and the correct datum. Waves can add short-period runup or damage."
+      ],
+      [
+        "Observed Helene station pair",
+        "At the 02:00 UTC September 27 update, NHC reported Clearwater Beach 6.18 ft above MHHW and Cedar Key 5.76 ft above MHHW. The values differ by 0.42 ft. These are contemporaneously reported station readings and each is relative to its local datum. They do not rank the storm’s maximum water levels or estimate water at a building. NHC best track puts landfall at 03:10 UTC and 120 kt."
+      ],
+      [
+        "Describe why stations differ",
+        "Onshore flow, size of the wind field, water depth and shelf slope, bays and inlets, angle of approach and the astronomical tide all affect the height. Inland rain flooding and surge can overlap but require different products to diagnose. Follow local storm-surge evacuation notices even well outside the eye."
+      ]
+    ],
+    "question": "Why can a lower-category but large coastal cyclone produce more surge locally than a stronger small one?",
+    "answer": "A wider or longer-lasting area of onshore winds can push water over a larger area and for longer. Shallow shelf, shoreline geometry and local tide can amplify the response. Wind category measures peak sustained wind and cannot rank local water hazards.",
+    "sources": [
+      "M-SURGE",
+      "M-HELENE",
+      "M-TROPICAL",
+      "M-WIND"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Station in NHC 02 UTC update",
+        "Water level above local MHHW"
+      ],
+      "rows": [
+        [
+          "Clearwater Beach",
+          "6.18 ft"
+        ],
+        [
+          "Cedar Key",
+          "5.76 ft"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "met-heat",
+    "chapter": "Tropical systems and severe-weather decisions",
+    "title": "Distinguish acute heat from cumulative drought",
+    "deck": "Pick the indicator that matches the impact and time scale.",
+    "panels": [
+      [
+        "Drought builds and recovers unevenly",
+        "Meteorological drought describes a precipitation shortage relative to a location and season. Agricultural drought concerns soil water and crop stress; hydrological drought appears in streamflow, reservoirs or groundwater and can lag rainfall. High temperature and high evaporative demand accelerate soil drying. A single thunderstorm may improve the upper soil layer while a reservoir stays low."
+      ],
+      [
+        "Heat wave and heat risk",
+        "A heat wave is a prolonged spell of unusually hot conditions; the threshold depends on location and duration. Persistent ridging and limited clouds can raise temperatures, dry soils can reduce evaporative cooling, and humid air impedes sweating. Warm nights limit recovery. Heat index estimates effects of air temperature and humidity in shaded light-wind conditions, and does not directly measure sun exposure."
+      ],
+      [
+        "Read trends in a supplied case",
+        "Compare temperature and overnight minima, rainfall anomalies, soil moisture and river or reservoir records. Compare each against its own normal. A high-impact day can appear in several records with different timing. The Dust Bowl case pairs repeated drought and wind erosion with agricultural land use, rather than a single hot afternoon."
+      ]
+    ],
+    "question": "A county receives one intense afternoon downpour after months of drought. Small streams rise rapidly that evening, but its reservoir hasn’t recovered. Can both be true?",
+    "answer": "Yes. Fast runoff after a short intense storm can raise streams even while the longer-term water deficit remains. Compare soil moisture, subsequent streamflow and reservoir records to evaluate recovery.",
+    "sources": [
+      "M-DROUGHT",
+      "M-SAFETY",
+      "M-RULE"
+    ]
+  },
+  {
+    "id": "met-warnings",
+    "chapter": "Tropical systems and severe-weather decisions",
+    "title": "Match the forecast product to the action and clock",
+    "deck": "An outlook describes risk, while a warning calls for a hazard-specific response.",
+    "panels": [
+      [
+        "Different clocks and places",
+        "An outlook flags a risk over a broad area and time. Watches identify an area where conditions favor a hazard; get ready and monitor updates. Warnings identify hazards occurring or imminent in a specified area; act for that hazard. Advisories communicate hazardous conditions that generally fall below warning criteria. Check official NWS and emergency-management sources, valid time, time zone and locality. Lead time compares issuance to arrival at that location."
+      ],
+      [
+        "Choose shelter for the hazard",
+        "For a tornado, move to a basement or the lowest floor in a small interior room, away from windows, and protect your head. For lightning, go into a substantial building or enclosed hard-topped vehicle. Never drive into flooded roads. For hurricane surge, follow evacuation orders and leave low coastal areas before conditions deteriorate. Winter storms can make travel dangerous and knock out power, so track official travel guidance."
+      ],
+      [
+        "Case evidence is supplied",
+        "The rules supply historic-case data. The named hurricanes are Galveston (1900), Andrew (1992), Katrina (2005), Sandy (2012), Ida (2021), Ian (2022), Hilary (2023), Helene (2024), Erin (2025) and Melissa (2025). Other named cases include the March 1888 blizzard, Dust Bowl, Xenia 1974, April 2011 tornado outbreaks, Great Flood of 1993 and March 1993 Storm of the Century. Use the exhibit to extract track, surge, damage, profile or gauge evidence as the question requires."
+      ]
+    ],
+    "question": "A watch is issued at 18:00 UTC. A local warning begins at 20:42 UTC, and the hazard reaches the town at 21:02 UTC. What is its warning lead time?",
+    "answer": "20 minutes. The watch precedes hazard arrival by more than three hours, but a warning lead-time calculation uses the applicable local warning and verified arrival.",
+    "sources": [
+      "M-SAFETY",
+      "M-SEVERE",
+      "M-RULE"
+    ]
+  },
+  {
+    "id": "met-circuit",
+    "chapter": "Timed evidence circuit",
+    "title": "Four stations in twelve minutes",
+    "deck": "Use the printed reference and write down the evidence before moving on.",
+    "panels": [
+      [
+        "Pacing",
+        "Try three minutes per station. Write quantities with units, the product or instrument, and one consequence or limitation. After leaving a station, revise only from what you recorded. Use the same pace for the printed guide or the offline edition."
+      ],
+      [
+        "Questions",
+        [
+          "Cold-season surface report: 02006KT 8SM -SN OVC037 M03/M06. Decode wind and temperature. Compare against a same-event column below freezing from launch to 700 hPa. What can you infer, and what could change your conclusion about current precipitation?",
+          "Thunderstorm interpretation: two adjacent radial gates read −18 and +22 m/s. Off to the east a low-correlation patch has no meaningful echo. Inside the storm echo a second patch lies next to the two velocity gates. Which patch deserves a debris check, and which type of follow-up would be independent?",
+          "Wind profile: compare tips (−8.9, +1.6) kt and (+20.7, +3.6) kt from the surface and about 1.26 km. Find the bulk vector change and explain why the speed change alone is different.",
+          "Tropical water: A reads 6.18 ft above local MHHW and B reads 5.76 ft above local MHHW. Which is higher relative to its datum, by how much, and what else do you need to determine street inundation?"
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "From 020° at 6 kt, −3 °C, light snow at report time. A cold column supports snow surviving. Check a recent report at the site.",
+          "Choose overlap with a storm echo and opposite radial signs. The 40 m/s contrast spans radar gates. Seek a local report or damage survey.",
+          "The shear is (+29.6, +2.0) kt, about 29.7 kt. Subtracting speed alone loses the direction change.",
+          "A is 0.42 ft higher relative to local MHHW. Compare the street elevation on a compatible datum to estimate depth."
+        ]
+      ]
+    ],
+    "question": "Which of the four stations can verify the surface phenomenon directly at the station time?",
+    "answer": "The coded surface report identifies snow at the station and time. The gauge measures local water level. Street inundation requires local elevation, and the two atmospheric profiles provide separate inference.",
+    "sources": [
+      "M-RULE",
+      "M-RAOB",
+      "M-ASOS",
+      "M-NEWTON",
+      "M-SURGE"
+    ],
+    "print_page_start": true
+  }
+]

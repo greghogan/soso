@@ -1,0 +1,577 @@
+{
+  "groups": [
+    {
+      "name": "Clear, white or cream",
+      "entries": [
+        {
+          "specimen_id": "calcite",
+          "source_id": "rm-photo-calcite-cleavage"
+        },
+        {
+          "specimen_id": "rock-crystal",
+          "source_id": "rm-photo-quartz"
+        },
+        {
+          "specimen_id": "rhyolite",
+          "source_id": "rm-photo-rhyolite"
+        },
+        {
+          "specimen_id": "pumice",
+          "source_id": "rm-photo-pumice"
+        },
+        {
+          "specimen_id": "conglomerate",
+          "source_id": "rm-photo-conglomerate"
+        },
+        {
+          "specimen_id": "coquina",
+          "source_id": "rm-photo-coquina"
+        },
+        {
+          "specimen_id": "marble",
+          "source_id": "rm-photo-marble"
+        },
+        {
+          "specimen_id": "alabaster",
+          "source_id": "rm-sheet-photo-alabaster"
+        },
+        {
+          "specimen_id": "beryl",
+          "source_id": "rm-sheet-photo-beryl"
+        },
+        {
+          "specimen_id": "diatomite",
+          "source_id": "rm-sheet-photo-diatomite"
+        },
+        {
+          "specimen_id": "selenite",
+          "source_id": "rm-sheet-photo-selenite"
+        },
+        {
+          "specimen_id": "halite",
+          "source_id": "rm-sheet-photo-halite-si-1156679"
+        },
+        {
+          "specimen_id": "talc",
+          "source_id": "rm-sheet-photo-talc-2343"
+        },
+        {
+          "specimen_id": "barite",
+          "source_id": "rm-sheet-photo-barite-geodil-572"
+        },
+        {
+          "specimen_id": "magnesite",
+          "source_id": "rm-sheet-photo-magnesite-geodil-887"
+        },
+        {
+          "specimen_id": "tremolite",
+          "source_id": "rm-sheet-photo-tremolite-geodil-1705"
+        },
+        {
+          "specimen_id": "chalk",
+          "source_id": "rm-sheet-photo-chalk-geodil-488"
+        },
+        {
+          "specimen_id": "chert-flint",
+          "source_id": "rm-sheet-photo-chert-flint-geodil-291"
+        },
+        {
+          "specimen_id": "travertine",
+          "source_id": "rm-sheet-photo-travertine-geodil-489"
+        },
+        {
+          "specimen_id": "topaz",
+          "source_id": "rm-sheet-photo-topaz-geodil-2530"
+        },
+        {
+          "specimen_id": "kaolinite",
+          "source_id": "rm-sheet-photo-kaolinite-geodil-2356"
+        },
+        {
+          "specimen_id": "wollastonite",
+          "source_id": "rm-sheet-photo-wollastonite-geodil-1634"
+        },
+        {
+          "specimen_id": "spodumene",
+          "source_id": "rm-sheet-photo-spodumene-geodil-1621"
+        },
+        {
+          "specimen_id": "albite",
+          "source_id": "rm-sheet-photo-albite-geodil-2923"
+        },
+        {
+          "specimen_id": "ulexite",
+          "source_id": "rm-sheet-photo-estonia-ulexite"
+        },
+        {
+          "specimen_id": "apophyllite",
+          "source_id": "rm-sheet-photo-apophyllite-geodil-2259"
+        },
+        {
+          "specimen_id": "stilbite",
+          "source_id": "rm-sheet-photo-stilbite-geodil-67"
+        },
+        {
+          "specimen_id": "satin-spar",
+          "source_id": "rm-sheet-photo-satin-spar-stjohn"
+        },
+        {
+          "specimen_id": "milky-quartz",
+          "source_id": "rm-sheet-photo-milky-quartz-stjohn"
+        },
+        {
+          "specimen_id": "diamond",
+          "source_id": "rm-sheet-photo-diamond-stjohn"
+        }
+      ]
+    },
+    {
+      "name": "Pink, purple or violet",
+      "entries": [
+        {
+          "specimen_id": "amethyst",
+          "source_id": "rm-photo-amethyst"
+        },
+        {
+          "specimen_id": "fluorite",
+          "source_id": "rm-photo-fluorite"
+        },
+        {
+          "specimen_id": "fluorapatite",
+          "source_id": "rm-sheet-photo-fluorapatite-vic"
+        },
+        {
+          "specimen_id": "lepidolite",
+          "source_id": "rm-sheet-photo-lepidolite-geodil-1854"
+        },
+        {
+          "specimen_id": "muscovite",
+          "source_id": "rm-sheet-photo-muscovite-geodil-7"
+        },
+        {
+          "specimen_id": "rhodonite",
+          "source_id": "rm-sheet-photo-rhodonite-geodil-1629"
+        },
+        {
+          "specimen_id": "tourmaline",
+          "source_id": "rm-sheet-photo-tourmaline-geodil-1013"
+        },
+        {
+          "specimen_id": "almandine",
+          "source_id": "rm-sheet-photo-almandine-geodil-1023"
+        },
+        {
+          "specimen_id": "rose-quartz",
+          "source_id": "rm-sheet-photo-rose-quartz-geodil-2521"
+        },
+        {
+          "specimen_id": "rhodochrosite",
+          "source_id": "rm-sheet-photo-rhodochrosite-geodil-794"
+        }
+      ]
+    },
+    {
+      "name": "Green or blue-green",
+      "entries": [
+        {
+          "specimen_id": "amazonite",
+          "source_id": "rm-photo-microcline"
+        },
+        {
+          "specimen_id": "amphibolite",
+          "source_id": "rm-sheet-photo-amphibolite"
+        },
+        {
+          "specimen_id": "serpentinite",
+          "source_id": "rm-sheet-photo-serpentinite"
+        },
+        {
+          "specimen_id": "malachite",
+          "source_id": "rm-sheet-photo-malachite-smithsonian"
+        },
+        {
+          "specimen_id": "kyanite",
+          "source_id": "rm-sheet-photo-kyanite-geodil-384"
+        },
+        {
+          "specimen_id": "peridotite",
+          "source_id": "rm-sheet-photo-peridotite-geodil-204"
+        },
+        {
+          "specimen_id": "augite",
+          "source_id": "rm-sheet-photo-augite-geodil-1620"
+        },
+        {
+          "specimen_id": "dioptase",
+          "source_id": "rm-sheet-photo-dioptase-geodil-2170"
+        },
+        {
+          "specimen_id": "grossular",
+          "source_id": "rm-sheet-photo-grossular-geodil-1029"
+        },
+        {
+          "specimen_id": "actinolite",
+          "source_id": "rm-sheet-photo-actinolite-geodil-1706"
+        },
+        {
+          "specimen_id": "olivine",
+          "source_id": "rm-sheet-photo-olivine-geodil-528"
+        },
+        {
+          "specimen_id": "labradorite",
+          "source_id": "rm-sheet-photo-labradorite-geodil-939"
+        },
+        {
+          "specimen_id": "aventurine",
+          "source_id": "rm-sheet-photo-aventurine-geodil-2517"
+        },
+        {
+          "specimen_id": "turquoise",
+          "source_id": "rm-sheet-photo-turquoise-geodil-2384"
+        },
+        {
+          "specimen_id": "chrysocolla",
+          "source_id": "rm-sheet-photo-chrysocolla-geodil-2377"
+        },
+        {
+          "specimen_id": "epidote",
+          "source_id": "rm-sheet-photo-epidote-geodil-1025"
+        },
+        {
+          "specimen_id": "prehnite",
+          "source_id": "rm-sheet-photo-prehnite-geodil-2258"
+        },
+        {
+          "specimen_id": "sodalite",
+          "source_id": "rm-sheet-photo-sodalite-geodil-2371"
+        }
+      ]
+    },
+    {
+      "name": "Yellow (nonmetallic)",
+      "entries": [
+        {
+          "specimen_id": "sulfur",
+          "source_id": "rm-sheet-photo-sulfur"
+        },
+        {
+          "specimen_id": "citrine",
+          "source_id": "rm-sheet-photo-citrine-geodil-310"
+        }
+      ]
+    },
+    {
+      "name": "Brassy yellow or bronze",
+      "entries": [
+        {
+          "specimen_id": "pyrite",
+          "source_id": "rm-photo-pyrite"
+        },
+        {
+          "specimen_id": "chalcopyrite",
+          "source_id": "rm-photo-chalcopyrite"
+        },
+        {
+          "specimen_id": "gold",
+          "source_id": "rm-sheet-photo-gold-geodil-521"
+        }
+      ]
+    },
+    {
+      "name": "Tan, brown or rusty",
+      "entries": [
+        {
+          "specimen_id": "breccia",
+          "source_id": "rm-photo-breccia"
+        },
+        {
+          "specimen_id": "coquina",
+          "source_id": "rm-photo-coquina"
+        },
+        {
+          "specimen_id": "quartzite",
+          "source_id": "rm-photo-quartzite"
+        },
+        {
+          "specimen_id": "obsidian",
+          "source_id": "rm-sheet-photo-obsidian-brown"
+        },
+        {
+          "specimen_id": "dolomite",
+          "source_id": "rm-sheet-photo-dolomite"
+        },
+        {
+          "specimen_id": "tuff",
+          "source_id": "rm-sheet-photo-tuff"
+        },
+        {
+          "specimen_id": "corundum",
+          "source_id": "rm-sheet-photo-corundum"
+        },
+        {
+          "specimen_id": "bauxite",
+          "source_id": "rm-sheet-photo-bauxite-geodil-156"
+        },
+        {
+          "specimen_id": "orthoclase-microcline",
+          "source_id": "rm-sheet-photo-orthoclase-geodil-1016"
+        },
+        {
+          "specimen_id": "goethite-limonite",
+          "source_id": "rm-sheet-photo-limonite-auckland-ge335"
+        },
+        {
+          "specimen_id": "oolitic-limestone",
+          "source_id": "rm-sheet-photo-oolitic-geodil-693"
+        },
+        {
+          "specimen_id": "quartz-sandstone",
+          "source_id": "rm-sheet-photo-quartz-sandstone-geodil-476"
+        },
+        {
+          "specimen_id": "aragonite",
+          "source_id": "rm-sheet-photo-aragonite-geodil-725"
+        },
+        {
+          "specimen_id": "copper",
+          "source_id": "rm-sheet-photo-copper-geodil-839"
+        },
+        {
+          "specimen_id": "staurolite",
+          "source_id": "rm-sheet-photo-staurolite-geodil-261"
+        },
+        {
+          "specimen_id": "pyromorphite",
+          "source_id": "rm-sheet-photo-pyromorphite-geodil-661"
+        },
+        {
+          "specimen_id": "vanadinite",
+          "source_id": "rm-sheet-photo-vanadinite-geodil-1847"
+        },
+        {
+          "specimen_id": "siderite",
+          "source_id": "rm-sheet-photo-siderite-geodil-808"
+        },
+        {
+          "specimen_id": "smoky-quartz",
+          "source_id": "rm-sheet-photo-smoky-quartz-geodil-2518"
+        },
+        {
+          "specimen_id": "tigers-eye",
+          "source_id": "rm-sheet-photo-tigers-eye-geodil-2519"
+        },
+        {
+          "specimen_id": "zircon",
+          "source_id": "rm-sheet-photo-zircon-geodil-2385"
+        },
+        {
+          "specimen_id": "arkose",
+          "source_id": "rm-sheet-photo-arkose-red-grains"
+        }
+      ]
+    },
+    {
+      "name": "Gray or black",
+      "entries": [
+        {
+          "specimen_id": "labradorite",
+          "source_id": "rm-photo-plagioclase-striations"
+        },
+        {
+          "specimen_id": "hematite",
+          "source_id": "rm-photo-hematite"
+        },
+        {
+          "specimen_id": "magnetite",
+          "source_id": "rm-photo-magnetite"
+        },
+        {
+          "specimen_id": "gabbro",
+          "source_id": "rm-photo-gabbro"
+        },
+        {
+          "specimen_id": "basalt",
+          "source_id": "rm-photo-basalt"
+        },
+        {
+          "specimen_id": "scoria",
+          "source_id": "rm-photo-scoria"
+        },
+        {
+          "specimen_id": "fossil-limestone",
+          "source_id": "rm-photo-fossiliferous-limestone"
+        },
+        {
+          "specimen_id": "slate",
+          "source_id": "rm-photo-slate"
+        },
+        {
+          "specimen_id": "garnet-schist",
+          "source_id": "rm-photo-schist"
+        },
+        {
+          "specimen_id": "andesite",
+          "source_id": "rm-sheet-photo-andesite"
+        },
+        {
+          "specimen_id": "galena",
+          "source_id": "rm-sheet-photo-galena"
+        },
+        {
+          "specimen_id": "obsidian",
+          "source_id": "rm-sheet-photo-obsidian"
+        },
+        {
+          "specimen_id": "phyllite",
+          "source_id": "rm-sheet-photo-phyllite"
+        },
+        {
+          "specimen_id": "anthracite",
+          "source_id": "rm-sheet-photo-anthracite"
+        },
+        {
+          "specimen_id": "bituminous",
+          "source_id": "rm-sheet-photo-bituminous"
+        },
+        {
+          "specimen_id": "lignite",
+          "source_id": "rm-sheet-photo-lignite"
+        },
+        {
+          "specimen_id": "sphalerite",
+          "source_id": "rm-sheet-photo-sphalerite_4"
+        },
+        {
+          "specimen_id": "stibnite",
+          "source_id": "rm-sheet-photo-stibnite-geodil-1144"
+        },
+        {
+          "specimen_id": "shale",
+          "source_id": "rm-sheet-photo-shale-geodil-478"
+        },
+        {
+          "specimen_id": "greywacke",
+          "source_id": "rm-sheet-photo-greywacke-auckland-ge15819"
+        },
+        {
+          "specimen_id": "mica-schist",
+          "source_id": "rm-sheet-photo-mica-schist-geodil-331"
+        },
+        {
+          "specimen_id": "dolostone",
+          "source_id": "rm-sheet-photo-dolostone-ohio"
+        },
+        {
+          "specimen_id": "talc-schist-soapstone",
+          "source_id": "rm-sheet-photo-talc-schist-soapstone-edge"
+        },
+        {
+          "specimen_id": "tuff-breccia",
+          "source_id": "rm-sheet-photo-tuff-breccia-iceland"
+        },
+        {
+          "specimen_id": "biotite",
+          "source_id": "rm-sheet-photo-biotite-geodil-6"
+        },
+        {
+          "specimen_id": "silver",
+          "source_id": "rm-sheet-photo-silver-geodil-852"
+        },
+        {
+          "specimen_id": "graphite",
+          "source_id": "rm-sheet-photo-graphite-geodil-913"
+        },
+        {
+          "specimen_id": "bornite",
+          "source_id": "rm-sheet-photo-bornite-geodil-1142"
+        },
+        {
+          "specimen_id": "pyrolusite",
+          "source_id": "rm-sheet-photo-usgs-pyrolusite"
+        },
+        {
+          "specimen_id": "hornblende",
+          "source_id": "rm-sheet-photo-hornblende-geodil-1709"
+        }
+      ]
+    },
+    {
+      "name": "Speckled, layered or mixed color",
+      "entries": [
+        {
+          "specimen_id": "granite",
+          "source_id": "rm-photo-granite"
+        },
+        {
+          "specimen_id": "gneiss",
+          "source_id": "rm-photo-gneiss"
+        },
+        {
+          "specimen_id": "fossil-limestone",
+          "source_id": "rm-photo-fossiliferous-limestone"
+        },
+        {
+          "specimen_id": "diorite",
+          "source_id": "rm-sheet-photo-diorite"
+        },
+        {
+          "specimen_id": "pegmatite",
+          "source_id": "rm-sheet-photo-pegmatite"
+        },
+        {
+          "specimen_id": "syenite",
+          "source_id": "rm-sheet-photo-syenite"
+        },
+        {
+          "specimen_id": "azurite",
+          "source_id": "rm-sheet-photo-azurite-geodil-441"
+        },
+        {
+          "specimen_id": "arkose",
+          "source_id": "rm-sheet-photo-arkose-geodil-473"
+        },
+        {
+          "specimen_id": "celestite-celestine",
+          "source_id": "rm-sheet-photo-celestite-vug-geodil-598"
+        },
+        {
+          "specimen_id": "banded-iron-formation",
+          "source_id": "rm-sheet-photo-banded-iron-formation-nmnh76079"
+        },
+        {
+          "specimen_id": "gypsum",
+          "source_id": "rm-sheet-photo-gypsum-geodil-623"
+        },
+        {
+          "specimen_id": "rutile",
+          "source_id": "rm-sheet-photo-rutile-geodil-1568"
+        },
+        {
+          "specimen_id": "zincite",
+          "source_id": "rm-sheet-photo-zincite-geodil-1556"
+        },
+        {
+          "specimen_id": "agate-chalcedony",
+          "source_id": "rm-sheet-photo-agate-chalcedony-stjohn"
+        },
+        {
+          "specimen_id": "jasper",
+          "source_id": "rm-sheet-photo-jasper-geodil-2520"
+        },
+        {
+          "specimen_id": "opal",
+          "source_id": "rm-sheet-photo-opal-geodil-780"
+        }
+      ]
+    },
+    {
+      "name": "Daylight and UV",
+      "entries": [
+        {
+          "specimen_id": "willemite",
+          "source_id": "rm-sheet-photo-willemite-mccranie"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixture practice scorer · Engineering CAD C</title>
+<link rel="stylesheet" href="fixture-scorer.css">
+<script src="fixture-answers.js" defer></script>
+<script src="fixture-scorer.js" defer></script>
+</head>
+<body>
+<nav aria-label="Guide navigation"><a href="../index.html">Guide home</a><a href="../study-guide.html">Study guide</a><a href="../build-guide.html">Drawing packets</a><a href="../../build-guide.pdf">Printable drawings</a></nav>
+<main>
+<header>
+<p class="event">{{event_name}} · 2027</p>
+<h1>Fixture practice scorer</h1>
+<p class="lead">Rebuild a fixture from the printed drawings. Then compare your part volumes and the assembled center of mass.</p>
+</header>
+<section class="start" aria-labelledby="start">
+<h2 id="start">Set up the independent attempt</h2>
+<div class="setup">
+<div><a class="download" href="practice-starters.zip" download="engineering-cad-starters.zip">Download both STEP starter bases</a>
+<p>Unzip the file, import the base for your case, fix it at the world origin, and use the packet to build and mate the remaining parts.</p></div>
+<div class="case"><label for="fixture">Practice fixture</label>
+<select id="fixture">
+<option>Locator Fixture</option>
+<option>Gauge Fixture</option>
+</select></div>
+</div>
+</section>
+<div class="columns">
+<form id="score-form">
+<h2 id="measurements">Record the submitted model</h2>
+<fieldset>
+<legend>Part volumes in mm³</legend>
+<div id="volume-fields"></div>
+</fieldset>
+<fieldset>
+<legend>Assembly center of mass in mm</legend>
+<div class="axes" id="center-fields">
+<label for="axis-x">X<input id="axis-x" name="x" type="number" step="any" required></label>
+<label for="axis-y">Y<input id="axis-y" name="y" type="number" step="any" required></label>
+<label for="axis-z">Z<input id="axis-z" name="z" type="number" step="any" required></label>
+</div>
+</fieldset>
+<div class="actions"><button type="submit">Score the recorded model</button><button type="reset" class="secondary">Clear measurements</button></div>
+</form>
+<section aria-labelledby="feedback">
+<h2 id="feedback">Read the score breakdown</h2>
+<p id="result" role="status" aria-live="polite">Record the part volumes and all three coordinates to score this attempt.</p>
+<div id="errors"></div>
+<details id="key">
+<summary>Show target values and solution files</summary>
+<div id="targets"></div>
+<p><a href="practice-solutions.zip" download="engineering-cad-solutions.zip">Download editable and STEP solutions</a></p>
+<p>STEP parts use local coordinates, and the assembled STEP uses global coordinates. Check assigned densities after import. The answer bundle includes the editable CadQuery source and exact numerical key.</p>
+</details>
+</section>
+</div>
+<p class="rule">Scoring basis · {{rules_reference}} · checked {{rules_checked}}. This scorer is for rehearsal.</p>
+</main>
+<noscript><p class="rule">Enable JavaScript to score inputs, or use the printed answer key in the drawing packet.</p></noscript>
+</body>
+</html>

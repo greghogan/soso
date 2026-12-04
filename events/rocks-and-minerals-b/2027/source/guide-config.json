@@ -1,0 +1,36 @@
+{
+  "name": "Rocks and Minerals B",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "rocks-and-minerals-study.json",
+      "Study guide",
+      "Identify specimens and use textures, minerals, and structures to infer how rocks formed."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/rock-cover.svg"
+  },
+  "cover_questions": {
+    "study": "What can a specimen tell you about its past?"
+  },
+  "introduction": "A pale granular rock could be marble, quartzite or sandstone. Cleavage, mineral composition and grain boundaries give you different ways to narrow the possibilities.",
+  "interactive_descriptions": {
+    "study": "Search the diagnostic specimen index or work through identification stations by comparing evidence."
+  },
+  "cover_purposes": {
+    "study": "Use mineral tests and rock textures to reconstruct how specimens formed."
+  },
+  "models": [
+    {
+      "path": "interactives/reference.html",
+      "title": "Specimen index and practice",
+      "description": "Filter the diagnostic index and compare close lookalikes in practice stations."
+    }
+  ],
+  "compact_print_sources": true,
+  "image_led_covers": [
+    "study"
+  ]
+}

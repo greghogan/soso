@@ -1,0 +1,869 @@
+{
+  "lessons": [
+    {
+      "id": "ddb-2027-format",
+      "chapter": "Disease Detectives in 2027",
+      "title": "Three parts, one team reference",
+      "deck": "Budget time for surveillance, outbreak investigation, and prevention.",
+      "panels": [
+        [
+          "Materials and timing",
+          "A team of up to two has about 50 minutes. Bring writing utensils, up to two Class II calculators and one US Letter sheet per team, usable on both faces. Lamination or a sheet protector is permitted. Affixed labels and multiple sheets are prohibited."
+        ],
+        [
+          "What gets scored",
+          "The three parts should carry approximately equal points. A question can ask for a graph, a calculation, or an interpretation of the evidence. Preselected questions resolve ties. Rules and supplied background tell you which facts to use."
+        ],
+        [
+          "Returning from 2026",
+          "Basic materials and the three-part structure carry forward. The 2027 Division B rules add State and National coverage of bias, errors, confounding, herd immunity and vaccine-effect calculations. The causal frameworks named in 2026 carry forward."
+        ]
+      ],
+      "question": "Your team has spent 22 minutes on the first third of the points in a 50-minute test. About how much time can you tentatively allocate to each remaining third before reserving a final check?",
+      "answer": "There are 28 minutes left, so start near 14 minutes per part. Shorten that allocation if you want review time, and shift minutes if the actual questions carry different point values.",
+      "sources": [
+        "DD-RULE-B"
+      ]
+    },
+    {
+      "id": "ddb-populations",
+      "chapter": "Background and surveillance",
+      "title": "From the patient to the population",
+      "deck": "Epidemiology asks how outcomes are distributed and what determines that distribution.",
+      "panels": [
+        [
+          "Two distinct decisions",
+          "A clinician identifies and treats an individual’s illness or injury. A public-health investigator defines the group at risk, measures burden and compares groups to find preventable causes. Each depends on the other. Clinical records can reveal a cluster, and population findings can change what clinicians ask."
+        ],
+        [
+          "From records to comparisons",
+          "In 1662 John Graunt analyzed London mortality records for recurring differences across populations and time. In the eighteenth century James Lind compared treatments in small groups of sailors with scurvy. Such contrasts address different questions: Graunt measured patterns, while Lind compared outcomes after an intervention."
+        ],
+        [
+          "Compare population groups",
+          "John Snow’s nineteenth-century investigations included a comparison of households served by different water suppliers. A map of case locations can locate a hotspot. A comparison of cases relative to the households served makes it possible to judge whether that hotspot reflects more residents or higher risk."
+        ],
+        [
+          "A repeatable process",
+          "Describe the distribution, propose explanations, select a comparison, interpret uncertainty, act, and measure what changes. Descriptive epidemiology clarifies who, where and when. Analytic epidemiology tests specific explanations with a comparison group."
+        ]
+      ],
+      "question": "Two schools report six wrist injuries each. One has 120 gymnasts and one has 300. What population result is worth investigating, and what detail could still make a comparison unfair?",
+      "answer": "If each report represents one person and the same time window, the observed injury proportions are 5% and 2.0%. Check differences in practice sessions, age, injury definitions and reporting completeness before attributing the contrast to a particular program.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-SNOW"
+      ]
+    },
+    {
+      "id": "ddb-natural-history",
+      "chapter": "Background and surveillance",
+      "title": "Natural history, spectrum and public-health vocabulary",
+      "deck": "Follow an outcome over time and identify which portion reaches the reporting system.",
+      "panels": [
+        [
+          "A course through time",
+          "Natural history is the course of a condition in the absence of intervention. Susceptibility can be followed by an initiating exposure or accumulation of factors, an inapparent stage, recognizable illness, and outcomes such as recovery, disability or death. The observed clinical spectrum runs across a range of severities."
+        ],
+        [
+          "Biological and nonbiological causes",
+          "Biological agents include bacteria, viruses, fungi and disease-causing protists. A prion is an abnormal form of a protein associated with certain diseases. Noninfectious causes include injuries, chemical exposures and accumulated physical or behavioral factors. A hazard is a source of potential harm. Risk quantifies the chance of an outcome in a defined group and interval."
+        ],
+        [
+          "Expected and unexpected counts",
+          "Endemic occurrence is the usual continuing level in a population. An epidemic or outbreak exceeds expectation for a defined group, place and time. Outbreak often describes a more localized event. Pandemic describes the geographic spread of an epidemic across countries or continents. A cluster is a grouping in space or time that merits checking against a baseline."
+        ]
+      ],
+      "question": "After a new reporting form is introduced, a clinic finds twice as many early cases of a chronic condition while admissions stay stable. Give two ways that could happen.",
+      "answer": "The form could improve detection of mild or inapparent cases in the same underlying population. Alternatively, early disease could truly increase while the number or share of severe cases stays stable or has yet to change. Compare the timing of the form change, matched screening records and later follow-up.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-HAND1"
+      ]
+    },
+    {
+      "id": "ddb-surveillance-cycle",
+      "chapter": "Background and surveillance",
+      "title": "How a surveillance signal leads to action",
+      "deck": "Surveillance is ongoing collection, analysis, interpretation, communication, and use.",
+      "panels": [
+        [
+          "Collection and analysis",
+          "First, obtain consistent reports, selected electronic records, surveys or registry data. Deduplicate reports and keep a denominator where possible. Second, analyze by person, place and time. Compare against a relevant historical baseline and account for the reporting calendar."
+        ],
+        [
+          "Interpretation and dissemination",
+          "Third, interpret why a signal appeared. Check for changes in coverage, definitions, delays, care-seeking and data quality. Fourth, communicate results and uncertainty promptly to the agency, clinicians, community or other people who can use them."
+        ],
+        [
+          "Link to action",
+          "Fifth, use the information for a decision, such as extending a program or investigating a district. Continue monitoring afterward. For example, a summer injury bulletin can inform where a city adds services, while later monitoring checks if the targeted injury rate falls."
+        ]
+      ],
+      "question": "A dashboard reports a surge, and the agency learns that facilities submitted a backlog of two weeks of records together. Which step uncovers the issue? What information belongs in the next communication?",
+      "answer": "Interpretation connects the surge to report timing. Compare occurrence and submission dates during analysis. The update should identify the affected period, explain the backlog and show an occurrence-date view if those dates are available.",
+      "sources": [
+        "DD-HAND1",
+        "DD-PRINCIPLES",
+        "DD-SURVEILLANCE"
+      ]
+    },
+    {
+      "id": "ddb-surveillance-systems",
+      "chapter": "Background and surveillance",
+      "title": "Choose a reporting system and measure its blind spots",
+      "deck": "Reporting methods determine which events count, how quickly, and in which populations.",
+      "panels": [
+        [
+          "Who initiates reporting?",
+          "In passive surveillance, the provider or other reporter routinely submits information. In active surveillance, the agency solicits records or looks for cases. Sentinel surveillance uses selected sites and can be active or passive. Syndromic surveillance can use early signs or provisional categories to identify changes sooner than confirmed records."
+        ],
+        [
+          "Where errors appear",
+          "Sensitivity is the share of true cases the system captures. Positive predictive value is the share of reported candidates that really meet the target definition. If independent review finds 100 true cases, and a system flags 80 including 60 verified cases, it has 60% sensitivity and 75% positive predictive value."
+        ],
+        [
+          "System attributes",
+          "Timeliness measures delay. Representativeness concerns whether the system reflects appropriate populations and patterns. Data quality includes completeness and validity. Simplicity, flexibility, acceptability and stability concern how easily a system operates, adapts, attracts participation and stays available. Optimize the attribute tied to the decision."
+        ]
+      ],
+      "question": "A smaller volunteer network submits within one day, but omits every rural clinic. Which attribute improved, and which is at risk? Could it still track a useful trend?",
+      "answer": "Timeliness improved and geographic representativeness is at risk. The network can still track a trend in its own stable catchment if coverage and the case definition remain comparable. Independent rural sources would be needed to extend that inference.",
+      "sources": [
+        "DD-HAND1",
+        "DD-SURVEILLANCE"
+      ]
+    },
+    {
+      "id": "ddb-observed-heat-ed",
+      "chapter": "Background and surveillance",
+      "title": "Heat illness in emergency department records",
+      "deck": "Compare the measured visit burden during and outside July–August.",
+      "panels": [
+        [
+          "Observed exhibit",
+          "CDC analyzed heat-related emergency department visits at reporting facilities whose weekly volume and diagnosis coding met quality criteria. The estimates show heat-related visits per 100,000 emergency department visits. Each group includes many visits for other reasons."
+        ],
+        [
+          "Work the two comparisons",
+          "For 2023, dividing the displayed estimates gives 303 ÷ 97 ≈ 3.12. The study’s fitted comparison is 3.07 with a 95% confidence interval of 2.85 to 3.30. Taking the ratio of the printed means gives a descriptive comparison. The fitted result uses the underlying data and statistical model."
+        ],
+        [
+          "Denominator check",
+          "This indicator answers how common heat illness was among the emergency department visits in the data. Attendance, care seeking and facility coverage affect the indicator. To estimate incidence among residents, measure new cases in a defined population over a specified interval and account for cases outside these records."
+        ]
+      ],
+      "question": "Compute the peak-to-other ratio from the 2018–2022 displayed means. Can you tell whether 303 people in every 100,000 residents visited an emergency department for heat illness in July–August 2023?",
+      "answer": "208 ÷ 112 ≈ 1.86, a descriptive ratio. The 303 uses all recorded emergency department visits as its denominator, so the resident-based claim is unsupported. Some people visit more than once and many residents make no visit.",
+      "sources": [
+        "DD-ED"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/heat-visits.svg",
+          "caption": "Reported heat-related emergency department visits per 100,000 emergency department visits. Original graphic from CDC, 2024, Table 1.",
+          "alt": "Grouped columns. Late spring and September versus July and August: 112 and 208 for 2018–2022; 97 and 303 for 2023.",
+          "after_panel": 0,
+          "width_pt": 445,
+          "print_width_pt": 448
+        }
+      ]
+    },
+    {
+      "id": "ddb-case-definition",
+      "chapter": "Outbreak investigation",
+      "title": "Decide which events belong in the investigation",
+      "deck": "Use person, place, time and observable criteria before testing an explanation.",
+      "panels": [
+        [
+          "Sequence of decisions",
+          "Verify the outcome and check whether the observed count exceeds expectation. Establish a case definition and systematically look for cases. Describe cases by person, place and time. Generate hypotheses, evaluate them against comparison groups and refine with further records or measurements. Apply control measures when evidence warrants action, then communicate and monitor. Some steps overlap."
+        ],
+        [
+          "Set a reproducible boundary",
+          "A park injury study could include all participants with a documented wrist fracture at Park A during the summer session. A broader probable category can include reported injuries awaiting review. Keep the same criteria across comparison groups and record uncertain data separately."
+        ],
+        [
+          "Do not code the hypothesis into the outcome",
+          "If the question is whether a surface contributed to falls, define cases before using surface type. A definition that only accepts injuries on the suspected surface prevents a fair comparison with other surfaces."
+        ]
+      ],
+      "question": "A cluster of ankle injuries occurs during one weekend with multiple field surfaces. Propose a person, place, time and outcome definition, then name a record field you would keep outside the definition.",
+      "answer": "One reasonable definition includes a registered player at the named weekend tournament, an injury occurring at its fields within the tournament dates, and a new ankle injury documented by the medical station or a clinician. Record actual surface separately as a candidate explanatory exposure.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-FIELD"
+      ]
+    },
+    {
+      "id": "ddb-line-lists-curves",
+      "chapter": "Outbreak investigation",
+      "title": "Turn a line list into a time pattern",
+      "deck": "Choose a meaningful event date and a bin width that preserves structure.",
+      "panels": [
+        [
+          "Read a line listing",
+          "Use one row per case and columns for an anonymous identifier, onset or injury time, report time, location and relevant measurements. Tag missing values explicitly. Duplicate records can inflate a peak. Report time can shift a peak later than the actual injuries."
+        ],
+        [
+          "Read an epidemic curve",
+          "An epidemic curve is a histogram of onset times. A brief common exposure can produce a compact single peak. Continued exposure can sustain an elevated period, and recurring exposure or linked waves can create several peaks. Shape suggests questions to check with exposure records and comparison groups. Different mechanisms can create similar shapes."
+        ],
+        [
+          "Worked time choice",
+          "A campus clinic receives fall reports at 16:00 Monday for injuries that occurred on Saturday and Sunday. Plot injury time to investigate the exposure pattern. Plot report time separately to assess staffing and reporting delay. Use contiguous bins and show empty intervals."
+        ]
+      ],
+      "question": "For three consecutive days, an event log gives injury onsets 1, 7, 1 and reports received 0, 1, 8. Which day does the onset curve place at the center of the investigation? What comparison tests whether the peak reflects greater attendance?",
+      "answer": "Day 2 has the onset peak. Compare injuries per comparable participant or activity session on each day. If day 2 had much greater attendance, the underlying per-participant risk might have stayed the same.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-ANALYSIS"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/injury-onset.svg",
+          "caption": "Modeled injury onset and report counts. Identical cases can produce peaks on different days when reporting is delayed.",
+          "alt": "Three days of injury onsets 1, 7, 1 compared with reports 0, 1, 8. Peaks occur on day 2 and day 3 respectively.",
+          "after_panel": 2,
+          "width_pt": 445,
+          "print_width_pt": 448
+        }
+      ]
+    },
+    {
+      "id": "ddb-maps-subgroups",
+      "chapter": "Outbreak investigation",
+      "title": "Map a cluster and compare its population",
+      "deck": "Counts locate demand. Denominators let you compare frequency.",
+      "panels": [
+        [
+          "Two useful maps",
+          "A spot map plots events at a meaningful location, such as the place of injury. A shaded area map can display age-standardized or crude rates, with the method clearly labeled. Keep case locations, population catchments and the key distinct. A spatial cluster can reflect where many people spend time."
+        ],
+        [
+          "Keep the comparison subdivided",
+          "North records 24 injuries among 1,200 visits. South records 12 among 400. North has twice the count, while South has the higher injury proportion, 3% versus 2%. If age or activity mix differs, compare those groups separately before combining."
+        ],
+        [
+          "Check unit and stability",
+          "A map by residential address answers a different question from a map by injury location. Rates based on very small populations can swing with one event. A rate map should retain denominators or uncertainty where those changes matter."
+        ]
+      ],
+      "question": "A third district shows 2 injuries per 20 visits. Which district has the highest observed proportion? What extra information would you ask for before changing all district allocations?",
+      "answer": "The third district has 10%, the highest observed proportion, with only 20 visits. Check repeated periods, uncertainty, comparable visit definitions and types of activity. Its low count can still indicate a specific hazard worthy of follow-up.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-ANALYSIS"
+      ]
+    },
+    {
+      "id": "ddb-surveillance-cluster",
+      "chapter": "Outbreak investigation",
+      "title": "Read supplied laboratory-pattern comparisons",
+      "deck": "Use an anonymized pattern match to prioritize public-health follow-up.",
+      "panels": [
+        [
+          "What a report contains",
+          "A historical PFGE display compares aligned bands in lanes. A supplied SNP distance matrix summarizes how many single-position differences were reported between pairs. PulseNet is a public-health surveillance network that compares such evidence among cases across jurisdictions. An apparent match supports investigating a link."
+        ],
+        [
+          "Anonymized exhibit",
+          "In a supplied comparison, lanes A and B have matching bands. The A–C and B–C comparisons differ. A separate matrix reports A–B at 1 difference, A–C at 19 and B–C at 18. Within the same comparison set, both summaries prioritize following up A and B."
+        ],
+        [
+          "Check the context",
+          "A similar pattern can circulate in separate settings. Ask about compatible case times, common exposures and the background frequency of the pattern. Report a suspected cluster separately from a confirmed source."
+        ]
+      ],
+      "question": "A new case D shows the same band pattern as A, but the case occurred a year earlier in another region. What does the match justify, and what question remains?",
+      "answer": "The match justifies looking for related records or a recurring shared source. Without compatible exposures and dates, the comparison does not establish that D belongs to the current event.",
+      "sources": [
+        "DD-PULSE",
+        "DD-PRINCIPLES"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/pattern-match.svg",
+          "caption": "Anonymized PFGE band patterns and supplied SNP distances for the same three report codes.",
+          "alt": "PFGE bands in A and B align. C differs. Reported SNP distances are A to B 1, A to C 19 and B to C 18.",
+          "after_panel": 1,
+          "width_pt": 445,
+          "print_width_pt": 448
+        }
+      ]
+    },
+    {
+      "id": "ddb-study-design",
+      "chapter": "Outbreak investigation",
+      "title": "Choose a study from the records you can get",
+      "deck": "Select people or groups in a way that supports the comparison you intend.",
+      "panels": [
+        [
+          "Cohort and case–control",
+          "Enumerate a cohort by roster or exposure status, then ascertain outcomes in exposed and unexposed groups. Cohorts can estimate risk if group denominators are known. A case–control study samples cases and controls from the population that produced the cases and compares prior exposure odds. It can be efficient for rare outcomes."
+        ],
+        [
+          "Cross-sectional, ecological and experimental",
+          "A cross-sectional survey measures exposure and outcome in a snapshot. It can estimate prevalence and may leave temporal order uncertain. An ecological comparison uses groups, such as district mean heat and district injury rate. A randomized experiment assigns an intervention by chance where practical and ethical, making baseline differences less systematic on average."
+        ],
+        [
+          "Design tradeoff",
+          "For a weekend tournament with a reliable participant roster, reconstruct team schedules and injury outcomes in a retrospective cohort. If records cover a large city and a rare outcome, sample diagnosed cases and controls who could have been diagnosed from the same source population."
+        ]
+      ],
+      "question": "A report concludes that students who exercised outdoors had more injuries because districts with more outdoor fields recorded more injuries. What was its actual unit of comparison? What data would support the individual claim?",
+      "answer": "The unit is the district. The report is ecological. Student-level activity and outcome data with a suitable comparison and follow-up would test whether the association holds at the individual level.",
+      "sources": [
+        "DD-DESIGN",
+        "DD-ANALYSIS"
+      ]
+    },
+    {
+      "id": "ddb-triad-prevention",
+      "chapter": "Outbreak investigation",
+      "title": "Link conditions to a prevention decision",
+      "deck": "Use the agent, host and environment model to suggest testable interventions.",
+      "panels": [
+        [
+          "Three interacting components",
+          "An agent is a causal factor, such as heat or a biological agent. Host attributes affect susceptibility or response. Environmental conditions shape opportunities for exposure. During a heat event, workload, individual susceptibility and limited cooling can all influence injury frequency."
+        ],
+        [
+          "Transmission vocabulary",
+          "A reservoir is where an infectious agent ordinarily persists. A chain of transmission distinguishes the source, exit, transfer route, entry and susceptible host, with the agent participating throughout. A vector is a living intermediary. A fomite is an inanimate object associated with transfer. Public health uses the chain to identify points where an intervention can interrupt exposure or protect people."
+        ],
+        [
+          "Protect and evaluate",
+          "A city can modify the environment by increasing access to a cooling space, reduce hazardous exposure by changing program timing, or strengthen detection and response. Track reach and injury outcomes separately. A program can be well used and still show little effect if the original causal hypothesis was wrong."
+        ]
+      ],
+      "question": "A camp changes practice time but adds no cooling breaks. Name the main component it acted on and a measurement that tests whether the change reached the intended participants.",
+      "answer": "It changed the exposure environment, especially the timing and likely heat load. Measure participation and actual activity conditions before and after, then compare injuries per activity session to see if outcome frequency changed.",
+      "sources": [
+        "DD-PRINCIPLES"
+      ]
+    },
+    {
+      "id": "ddb-frequency",
+      "chapter": "Measuring association and judging causes",
+      "title": "Choose risk, incidence rate or prevalence",
+      "deck": "The denominator tells you which question a frequency can answer.",
+      "panels": [
+        [
+          "Risk over an interval",
+          "Incidence proportion, also called risk, divides new cases by the number at risk at the start in a closed cohort with complete follow-up. An attack rate is the traditional name for this proportion over a brief outbreak. Count people with a first event when the question concerns first-event risk."
+        ],
+        [
+          "Time at risk",
+          "An incidence rate divides new events or first cases by accumulated eligible person-time. If 50 people contribute 6 months each and 20 contribute 3 months each, total eligible time is 30 person-years. Three new cases gives 0.10 case per person-year, or 10 per 100 person-years. A rate has inverse-time units."
+        ],
+        [
+          "Existing burden",
+          "Point prevalence counts people with the condition at an instant divided by the population at that instant. Period prevalence includes anyone with the condition during the window, using its specified population base. Prevalence rises if duration grows even when incidence is steady."
+        ]
+      ],
+      "question": "On October 1, 18 of 240 enrolled students have an injury. By October 31, 6 of the initially uninjured become injured and everyone is followed. Compute the October 1 prevalence and October incidence proportion.",
+      "answer": "Point prevalence is 18 ÷ 240 = 7.5%. The October risk among initially uninjured students is 6 ÷ 222 ≈ 2.70%. Including the 18 existing cases in the risk denominator understates that first-event risk.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-ANALYSIS"
+      ]
+    },
+    {
+      "id": "ddb-two-by-two",
+      "chapter": "Measuring association and judging causes",
+      "title": "Work a two-by-two table from named groups",
+      "deck": "Compare risks in a cohort and exposure odds in case–control data.",
+      "panels": [
+        [
+          "Read each cell",
+          "In this original injury example, the rows are exposed and unexposed and the columns are injured and uninjured. The counts are a, b, c and d in that order. Build labeled margins before comparing groups."
+        ],
+        [
+          "Cohort calculation",
+          "The exposed risk is 12 ÷ 60 = 20%. The unexposed risk is 4 ÷ 80 = 5%. The relative risk is 4.0 and the risk difference is 15 percentage points. The same ratio would also be possible with much lower absolute risks."
+        ],
+        [
+          "Case–control calculation",
+          "Exposure odds among cases are 12 ÷ 4 and among noncases 48 ÷ 76. Their ratio is 4.75. A conventional case–control sample fixes counts of cases and controls, so its row fractions generally do not estimate population risks. At a zero denominator, the ordinary ratio may be undefined or infinite depending on the numerator. Do not silently insert a value."
+        ]
+      ],
+      "question": "Reverse the exposed and unexposed reference groups. Give the new risk ratio and explain why the scientific observation is unchanged.",
+      "answer": "The new risk ratio is 5% ÷ 20% = 0.25. The old numerator is now the reference. The same comparison says that the original exposed group had four times the risk.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-ANALYSIS"
+      ],
+      "table": {
+        "after_panel": 0,
+        "headers": [
+          "Group",
+          "Injured",
+          "Uninjured",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Exposed",
+            "12",
+            "48",
+            "60"
+          ],
+          [
+            "Unexposed",
+            "4",
+            "76",
+            "80"
+          ]
+        ],
+        "compact": true
+      },
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "RR=\\frac{a/(a+b)}{c/(c+d)},\\qquad RD=\\frac{a}{a+b}-\\frac{c}{c+d}",
+          "mathml": "<mrow><mi>RR</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mo>/</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mrow><mi>c</mi><mo>/</mo><mo>(</mo><mi>c</mi><mo>+</mo><mi>d</mi><mo>)</mo></mrow></mfrac><mo>,</mo><mspace width=\"1em\"/><mi>RD</mi><mo>=</mo><mfrac><mi>a</mi><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow></mfrac><mo>−</mo><mfrac><mi>c</mi><mrow><mi>c</mi><mo>+</mo><mi>d</mi></mrow></mfrac></mrow>"
+        },
+        {
+          "after_panel": 2,
+          "tex": "OR=\\frac{a/c}{b/d}=\\frac{ad}{bc}",
+          "mathml": "<mrow><mi>OR</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mo>/</mo><mi>c</mi></mrow><mrow><mi>b</mi><mo>/</mo><mi>d</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>a</mi><mi>d</mi></mrow><mrow><mi>b</mi><mi>c</mi></mrow></mfrac></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "ddb-hill",
+      "chapter": "Measuring association and judging causes",
+      "title": "Use Hill’s viewpoints to weigh an explanation",
+      "deck": "Different observations address different weaknesses in a causal claim.",
+      "panels": [
+        [
+          "Order and replication",
+          "Temporality asks whether the candidate cause preceded the outcome. Strength concerns the size of an association. Consistency asks whether independent studies or settings give compatible findings. Particularly narrow pairings can support specificity, but many causes produce several outcomes and many outcomes have several possible causes."
+        ],
+        [
+          "Fit and intervention",
+          "Biological gradient asks whether outcomes vary over levels of exposure. Plausibility concerns a proposed mechanism. Coherence asks whether the claim fits the broader body of knowledge. Experiment asks whether a change in the proposed cause changes the outcome. Analogy compares with a sufficiently similar documented relationship."
+        ],
+        [
+          "Apply rather than tally",
+          "If injury declines after a new rule, first establish that the rule preceded the decline. An unchanged comparison group supports the intervention hypothesis. Repeat in other settings and test whether the proposed pathway was altered. Changes in reporting or weather can otherwise explain the timing."
+        ]
+      ],
+      "question": "A small study observes a strong association, but the exposure was measured after the injuries and changed as teams recovered. Which problem weakens causal interpretation regardless of effect size?",
+      "answer": "Temporality is unresolved. Exposure values measured after the outcome may be consequences of that outcome. Records collected before the injuries or an ethical prospective design would make the order testable.",
+      "sources": [
+        "DD-HILL",
+        "DD-ANALYSIS"
+      ]
+    },
+    {
+      "id": "ddb-causal-models",
+      "chapter": "Measuring association and judging causes",
+      "title": "Compare historical and modern causal frameworks",
+      "deck": "Historical postulates, causal diagrams and a certainty assessment answer different questions.",
+      "panels": [
+        [
+          "Koch and Evans",
+          "Koch’s historical postulates linked a specific biological cause to disease using multiple lines of evidence for identification and causation. A single-agent framework fits some outcomes better than multifactorial conditions or asymptomatic carriage. Evans expanded the comparison to population evidence, temporal order, patterns of response and changes under prevention."
+        ],
+        [
+          "Directed acyclic graphs",
+          "A DAG draws assumed causal arrows, with no path returning to its starting variable. Heat can affect adoption of a heat policy and injury risk. That shared cause can create a misleading association, so a relevant measured heat variable can help form comparable groups. If policy reduces exposure through shorter practice, practice duration can be a mediator. Adjusting for it changes the question."
+        ],
+        [
+          "Component causes and certainty",
+          "A sufficient cause is a complete set of components that together produce an outcome. A component can appear in several such sets. GRADE assesses certainty for a particular outcome across evidence, including risk of bias, inconsistent findings, indirectness, imprecision and publication bias. It complements a causal plan with a structured assessment of the evidence available."
+        ]
+      ],
+      "question": "An environmental injury can result from heat and strenuous activity together, or from heat and lack of cooling access together. Which framework represents those two mechanisms directly, and which component is necessary within this stated model?",
+      "answer": "The sufficient/component cause model represents the two sufficient sets. Heat is in both sets and is necessary within this particular simplified model. Evidence would be needed before treating the two modeled paths as exhaustive in a real population.",
+      "sources": [
+        "DD-EVANS",
+        "DD-DAG",
+        "DD-GRADE",
+        "DD-HILL"
+      ]
+    },
+    {
+      "id": "ddb-mortality",
+      "chapter": "Patterns, control and prevention",
+      "title": "Separate mortality, case fatality and proportionate mortality",
+      "deck": "The same deaths can enter three useful fractions with different denominators.",
+      "panels": [
+        [
+          "Population burden",
+          "Cause-specific mortality divides deaths due to the condition by the population over the window, or by the population’s person-time when a true time rate is specified. All-cause mortality uses deaths from all causes. Midperiod population is a common approximation when person-time is unavailable."
+        ],
+        [
+          "Severity and composition",
+          "Case fatality is the proportion of a defined group of cases that die from the condition with appropriate follow-up. Proportionate mortality asks what share of all deaths came from that condition. A drop in other causes of death can increase that share even if the condition causes the same number of deaths."
+        ],
+        [
+          "Worked denominator",
+          "A city of 50,000 records 20 deaths due to a condition, 400 cases with complete follow-up and 250 deaths from all causes in the comparison period. The examples give 40 per 100,000 residents for cause-specific mortality, 5% case fatality and 8% proportionate mortality."
+        ]
+      ],
+      "question": "In the next comparable period, condition deaths and population stay constant, but all deaths fall from 250 to 200. Which result rises? Can you infer that incidence rose?",
+      "answer": "Proportionate mortality rises from 8% to 10%. Cause-specific mortality stays at 40 per 100,000. Incidence needs new cases in the population and cannot be inferred from these death totals.",
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-ANALYSIS"
+      ]
+    },
+    {
+      "id": "ddb-observed-alarm",
+      "chapter": "Patterns, control and prevention",
+      "title": "Carbon monoxide alarms and who enters the case count",
+      "deck": "Read a documented storm investigation without assigning population risk from case counts.",
+      "panels": [
+        [
+          "Observed counts",
+          "Following the December 2002 ice storm in Mecklenburg County, investigators identified 124 symptomatic carbon monoxide poisonings. For 109 of the symptomatic people, the investigation found no report of a functioning alarm at home. Functioning status was assigned when response or clinical records documented alarm activation."
+        ],
+        [
+          "Worked calculation",
+          "109 ÷ 124 = 87.9% is the share of symptomatic identified cases from homes without a reported functioning alarm. Fifteen symptomatic cases were from the remaining category. Whole-population risk by category needs numbers of people at risk in homes with and without functioning alarms."
+        ],
+        [
+          "Comparisons and action",
+          "Alarm activation can affect who is detected. Alarm status can also correlate with housing or other circumstances. Investigators reported a later ordinance change requiring alarms with battery backup and described multilingual communication. Track actual alarm coverage and compare subsequent injury frequency during comparable outages."
+        ]
+      ],
+      "question": "Could an effective alarm program increase the number of mild exposures recorded? What outcome or denominator would help test whether the program still benefited residents?",
+      "answer": "Earlier alerts can make mild events more likely to be detected. Monitor severe outcomes in a defined population at risk, alongside coverage and detection measures. A matched comparison would help separate the intervention from differences in outage conditions.",
+      "sources": [
+        "DD-CO"
+      ]
+    },
+    {
+      "id": "ddb-prevention-levels",
+      "chapter": "Patterns, control and prevention",
+      "title": "Distinguish prevention by when it acts",
+      "deck": "Choose the level with respect to a named outcome.",
+      "panels": [
+        [
+          "Primary and secondary",
+          "Primary prevention keeps the target outcome from starting, such as a policy that changes an activity before injuries. Secondary prevention detects an early condition and intervenes to limit progression, such as early recognition with a defined response. Specify whether your outcome is first injury or severe progression. Some public-health frameworks also name primordial prevention, which changes the upstream conditions that allow a risk factor to develop."
+        ],
+        [
+          "Tertiary and population scope",
+          "Tertiary prevention limits disability after established disease or injury, such as a rehabilitation program. An intervention can target a high-risk group, a whole population or both. Education, environmental changes, policy and services can complement one another."
+        ],
+        [
+          "Define success and harms",
+          "For a change in practice policy, count participating teams, measure compliance and compare injuries per athlete-exposure over a matched period. Look for unintended displacement of sessions or uneven participation. A process measure such as policy adoption cannot substitute for an outcome at follow-up."
+        ]
+      ],
+      "question": "Schools introduce an alert for early warning signs during practice and a rehabilitation program for athletes with established injury. Classify both interventions with respect to progression of injury.",
+      "answer": "Early detection and response is secondary prevention. Rehabilitation after an established injury is tertiary prevention. Changing hazardous practice conditions before onset would be primary prevention.",
+      "sources": [
+        "DD-PRINCIPLES"
+      ]
+    },
+    {
+      "id": "ddb-observed-football",
+      "chapter": "Patterns, control and prevention",
+      "title": "Heat policy and high school football injuries",
+      "deck": "Compute crude rates before interpreting a published adjusted comparison.",
+      "panels": [
+        [
+          "Measured case",
+          "A multistate study compared reported exertional heat illness at preseason practices in state-years with and without a qualifying mandate. One athlete-exposure was one athlete at one practice activity. Preseason exposure totals were estimated from surveillance records. This was an observational policy comparison."
+        ],
+        [
+          "Work the crude rates",
+          "Without the mandate, 183 ÷ 2,529,671 × 100,000 ≈ 7.23 injuries per 100,000 athlete-exposures. With it, 7 ÷ 167,418 × 100,000 ≈ 4.18. Their crude ratio is about 0.58 and the crude difference is about 3.05 fewer reported illnesses per 100,000 athlete-exposures."
+        ],
+        [
+          "Interpret the fitted result",
+          "The authors estimated a rate ratio of 0.45 with a 95% confidence interval from 0.23 to 0.87 after accounting for August temperature and time trend. The fitted association differs from the crude comparison and is conditional on its model and data. Adoption, compliance and case reporting can still differ across state-years."
+        ]
+      ],
+      "question": "Explain what a rate ratio of 0.45 says in percent language. Can the value be applied directly to schools that adopted only part of the mandate?",
+      "answer": "Under the fitted comparison, the mandated state-years had a rate estimated to be 55% lower. The primary contrast uses a qualifying mandate. Partial adoption is a different exposure classification and requires its own estimate and uncertainty.",
+      "sources": [
+        "DD-FOOTBALL"
+      ],
+      "table": {
+        "after_panel": 0,
+        "headers": [
+          "State-years",
+          "Heat illness events",
+          "Estimated athlete-exposures"
+        ],
+        "rows": [
+          [
+            "Without mandate",
+            "183",
+            "2,529,671"
+          ],
+          [
+            "With mandate",
+            "7",
+            "167,418"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "ddb-bias",
+      "chapter": "State and National applications",
+      "title": "Confounding, bias and chance give different failures",
+      "deck": "Ask whether a comparison is distorted, noisy, or both.",
+      "panels": [
+        [
+          "Confounding",
+          "A confounder can create an association because it influences exposure and outcome. Hotter counties may be more likely to adopt a policy and also more likely to observe heat injuries. Compare counties with similar heat conditions or adjust across groups using a stated model. Confounding can hide, exaggerate or reverse an association."
+        ],
+        [
+          "Selection and information bias",
+          "Selection bias arises from who is included or retained, such as recruiting controls from an unrelated catchment. Information bias concerns how quantities are measured, such as asking cases detailed questions and controls only a brief one. Standardized ascertainment, matching source populations and checking missing outcomes address distinct problems."
+        ],
+        [
+          "Chance and errors",
+          "Small groups can have large random variation. More observations may improve precision while systematic bias persists. A recording or arithmetic error can sometimes be corrected from the original record. Ask which explanation would change if you collected more of the same data."
+        ]
+      ],
+      "question": "A city compares injured students referred by every hospital with controls from a private sports club. Interviews also ask cases for exact practice hours but ask controls only about activity in general. Label the two problems.",
+      "answer": "Control recruitment threatens selection from the same source population. The different interviews threaten measurement comparability and can cause information bias. Increasing sample size alone does not fix either.",
+      "sources": [
+        "DD-DESIGN",
+        "DD-ANALYSIS",
+        "DD-DAG"
+      ]
+    },
+    {
+      "id": "ddb-vaccine-impact",
+      "chapter": "State and National applications",
+      "title": "Estimate direct protection and distinguish indirect protection",
+      "deck": "Compare outcome risks in defined vaccinated and unvaccinated groups.",
+      "panels": [
+        [
+          "Efficacy and effectiveness",
+          "Vaccine efficacy commonly describes protection estimated in a controlled trial. Effectiveness concerns performance under real-world conditions and often uses observational data. Check what outcome was measured, the time window, and whether groups had comparable follow-up and exposure. Protection against one endpoint cannot determine protection against a different endpoint."
+        ],
+        [
+          "Worked calculation",
+          "For a generic preventive trial, 8 of 800 participants in the intervention group and 24 of 800 in the comparison group experienced the outcome. Risks are 1% and 3%, so relative risk is one-third. Estimated protection is about 66.7%, and risk falls by 2 percentage points. A suitable case–control design can use an odds ratio under its assumptions."
+        ],
+        [
+          "Indirect protection",
+          "Herd immunity refers to population-level protection that can reduce exposure even for people who are not themselves immune. Immunity distributed unevenly can leave clusters with limited protection despite a high overall percentage. Real-world effectiveness comparisons should consider age, time and differences in reporting or exposure."
+        ]
+      ],
+      "question": "A separate study shows risks of 0.5% and 1.5%. Compare relative and absolute protection with the worked trial.",
+      "answer": "The same risk ratio of one-third gives 66.7% relative protection. The absolute risk difference is now 1 percentage point rather than 2. Both results depend on which group and time window were studied.",
+      "sources": [
+        "DD-VE",
+        "DD-PRINCIPLES"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "VE=100\\%\\,(1-RR)",
+          "mathml": "<mrow><mi>VE</mi><mo>=</mo><mn>100</mn><mo>%</mo><mo>×</mo><mo>(</mo><mn>1</mn><mo>−</mo><mi>RR</mi><mo>)</mo></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "ddb-station-signal",
+      "chapter": "Practice · Surveillance",
+      "title": "Station 1 · Find the source of a reporting signal",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A county sees monthly bicycle injury reports rise from 18 in June to 30 in July. Two hospitals join in July. The original hospitals report 18 in June and 20 in July. Original-site emergency visits rise from 9,000 to 10,000."
+        ],
+        [
+          "Questions",
+          [
+            "Compute bicycle injuries per 10,000 emergency visits at the original sites for both months.",
+            "What feature of the reporting system changed? Can July and June county counts establish a rise in individual risk?",
+            "Choose the next analysis, identify an audience for communication, and name a program decision the revised evidence could inform."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. June is 18 ÷ 9,000 × 10,000 = 20. July is 20 ÷ 10,000 × 10,000 = 20. Use the matched facilities and visit denominators for all three points.",
+            "3 points. Coverage changed. The comparison of raw county counts cannot separate new reporting sites from true changes in resident risk. A stable facility sample or a countywide resident denominator and comparable case capture would be needed.",
+            "4 points. Compare a series of matched-site visit proportions and verify comparable case definitions. Communicate the coverage change and the matched result to the injury prevention team. Use a validated sustained change or a geographical pattern to decide where to inspect or improve a route."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-HAND1",
+        "DD-SURVEILLANCE",
+        "DD-ED"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "ddb-station-coverage",
+      "chapter": "Practice · Surveillance",
+      "title": "Station 2 · Compare sensitivity with positive predictive value",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A sleep-health screening pilot has 50 true cases among all children assessed by a separate reference review. Its original system flags 44 children, 33 of whom are true cases. A revised system flags 60, including 42 true cases."
+        ],
+        [
+          "Questions",
+          [
+            "Compute both systems’ sensitivity and positive predictive value.",
+            "Which version would you favor for initial case finding when missing cases is costly? State what needs to be available to resolve the downside.",
+            "A group of neighboring schools never joined. Is the concern mainly timeliness, geographic representativeness or positive predictive value? Explain."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Original sensitivity is 33/50 = 66% and revised sensitivity is 42/50 = 84%. Original positive predictive value is 33/44 = 75% and revised positive predictive value is 42/60 = 70%.",
+            "3 points. Favor the revised version for higher sensitivity. More flagged children need independent review, including more false positives. Ensure enough staff or a reliable follow-up assessment.",
+            "3 points. Representativeness. The data may omit a different population. Neither report speed nor the fraction of verified flags establishes coverage of the omitted schools."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-SURVEILLANCE"
+      ]
+    },
+    {
+      "id": "ddb-station-tournament",
+      "chapter": "Practice · Investigation",
+      "title": "Station 3 · Investigate an afternoon injury cluster",
+      "deck": "9 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A tournament roster lists 40 athletes who played on a wet court and 60 who did not. Eight and three athletes respectively reported an eligible injury. The counts by injury-onset hour from 12:00 to 16:59 are 0, 1, 7, 2 and 1. The court was still wet at 14:00."
+        ],
+        [
+          "Questions",
+          [
+            "Propose a case definition that leaves the wet-court hypothesis testable. Include person, place, time and outcome.",
+            "Calculate each group’s injury risk and relative risk. State the cohort’s reference group.",
+            "Which onset hour peaks? Give a denominator or exposure record that could distinguish congestion from a surface explanation."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Use rostered athletes, at the named tournament courts, during the defined tournament hours, with a new injury meeting one consistent report criterion. Wetness is recorded separately.",
+            "4 points. Wet-court group: 8/40 = 20%. Other group: 3/60 = 5%. RR = 4.0 with those who did not play on the wet court as the reference.",
+            "3 points. 14:00–14:59. Count athlete-sessions by hour and compare rates by surface within similar workloads or attendance. A shared peak cannot establish wetness as the cause."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-DESIGN",
+        "DD-PRINCIPLES",
+        "DD-ANALYSIS"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "ddb-station-controls",
+      "chapter": "Practice · Investigation",
+      "title": "Station 4 · Select controls for a rare injury",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "Researchers sample 30 injured riders at city trauma centers and 60 controls from the same riding population. Eighteen cases and 18 controls took the steep route."
+        ],
+        [
+          "Questions",
+          [
+            "Name the design, complete the four cells by injury and route, and calculate the odds ratio.",
+            "Why is 18 ÷ 36 an unsuitable estimate of injury risk for the steep route?",
+            "Name one Hill viewpoint supported by timestamped route assignment before injury and one concern that timestamps alone cannot resolve."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Case–control. Exposed cases 18, exposed controls 18, unexposed cases 12, unexposed controls 42. OR = (18 × 42)/(18 × 12) = 3.5.",
+            "3 points. The study selected numbers of cases and controls. Its proportion reflects that sampling as well as the association. Estimating population risk requires a source denominator across exposed riders.",
+            "3 points. Temporality is supported. Timestamps do not rule out group differences such as rider experience or explain why rates differ."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-DESIGN",
+        "DD-ANALYSIS",
+        "DD-HILL"
+      ]
+    },
+    {
+      "id": "ddb-station-prevention",
+      "chapter": "Practice · Prevention",
+      "title": "Station 5 · Judge a preventive change with comparable units",
+      "deck": "9 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A district records 18 practice injuries over 30,000 athlete-exposures before a rule and 12 over 20,000 afterward. Rehabilitation and early injury checks were also introduced. The district reports that compliance with the rule was 82%."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate both injury rates per 10,000 athlete-exposures and say what the comparison supports.",
+            "Assign the rule, rehabilitation and early checks to prevention levels if the rule is intended to prevent injuries from starting.",
+            "Is 82% compliance a process or outcome measure? Name one additional measurement that would help interpret the policy’s effect."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Both rates are 6 per 10,000. The count fell with exposure totals. These crude rates do not show an apparent improvement in injury frequency per athlete-exposure.",
+            "3 points. The rule is primary, early detection is secondary and rehabilitation is tertiary.",
+            "3 points. It measures implementation. Compare rates for matched activity and weather conditions, track standardized severity, or retain a similar contemporaneous district for comparison."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-FOOTBALL"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "ddb-station-burden",
+      "chapter": "Practice · Prevention",
+      "title": "Station 6 · Explain how prevalence can rise as incidence falls",
+      "deck": "6 minutes · 10 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A stable cohort contains 1,000 people. In two successive years the point-prevalence counts are 70 and 100. The counts of new cases are 40 and 30. The initially at-risk counts are 930 and 900. Five hundred person-years are accumulated in a different study, with two new cases."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate the second year’s prevalence and both years’ incidence proportions.",
+            "Give one mechanism that can explain the pattern and a follow-up measure to test your explanation.",
+            "Compute the separate study’s incidence rate per 1,000 person-years. Could this rate be used directly as a probability?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Prevalence is 100/1,000 = 10%. Risks are 40/930 ≈ 4.30% and 30/900 ≈ 3.33%.",
+            "3 points. Cases could remain prevalent longer. Track duration or follow initially affected individuals to estimate recovery and retention.",
+            "3 points. 2/500 × 1,000 = 4 cases per 1,000 person-years. A rate uses person-time. A probability requires a specified time window and assumptions about risk over time."
+          ]
+        ]
+      ],
+      "sources": [
+        "DD-PRINCIPLES",
+        "DD-ANALYSIS"
+      ]
+    }
+  ]
+}

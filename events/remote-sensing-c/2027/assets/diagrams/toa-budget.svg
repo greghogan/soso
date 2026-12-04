@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 365" font-family="DejaVu Sans, sans-serif">
+<defs>
+  <marker id="right" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+    <path d="M0 0L9 4L0 8Z" fill="#203944"/>
+  </marker>
+</defs>
+<rect width="920" height="365" rx="16" fill="#f3f7f4"/>
+<path d="M52 162H868" stroke="#63777b" stroke-width="2.3" stroke-dasharray="9 7"/>
+<path d="M244 338Q460 193 678 338" fill="#83b2b7" stroke="#245867" stroke-width="3"/>
+<g stroke-width="6" fill="none" marker-end="url(#right)">
+  <path d="M250 46L342 216" stroke="#a86416"/>
+  <path d="M372 203L444 53" stroke="#496f7b"/>
+  <path d="M610 243L697 53" stroke="#a03e31"/>
+</g>
+<g font-size="20" fill="#203944" font-weight="bold">
+  <text x="48" y="46">Incoming sunlight</text>
+  <text x="48" y="76">Interception: disk area</text>
+  <text x="52" y="144">Top of atmosphere</text>
+  <text x="438" y="44">Reflected shortwave</text>
+  <text x="876" y="43" text-anchor="end">Emitted longwave</text>
+  <text x="464" y="316" text-anchor="middle">Averaged over the whole sphere</text>
+</g>
+</svg>

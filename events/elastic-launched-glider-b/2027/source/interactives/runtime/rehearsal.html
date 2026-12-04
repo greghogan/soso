@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glider rehearsal · {{event_name}}</title>
+  <meta name="description" content="Record official flight times, compare ranked flights under the national FAQ, and estimate the rate of descent from a steady glide.">
+  <link rel="stylesheet" href="rehearsal.css">
+  <script defer src="flight.js"></script>
+  <script defer src="rehearsal.js"></script>
+</head>
+<body>
+<main>
+  <h1>Score a flight set and read the glide</h1>
+  <p class="lead">Use the up-to-five official flight times and the November 5 national ruling. Separate the climb and transition from steady descent.</p>
+
+  <section aria-labelledby="flight-title">
+    <h2 id="flight-title">Score the official flights</h2>
+    <p>Enter the timer’s official median and any flight-specific competition penalty declared by the supervisor. Keep trim flights and flights replaced after a collision off this record.</p>
+    <form id="score" hidden>
+      <label class="log">Flight log
+        <select id="log">
+          <option value="complete">Complete · ×1.2</option>
+          <option value="partial">Partial · ×1.1</option>
+          <option value="absent">Absent · ×1.0</option>
+        </select>
+      </label>
+      <div class="run-grid" id="runs"></div>
+      <div class="actions"><button type="submit">Calculate score</button><button type="reset">Reset example</button></div>
+      <output id="score-result" role="status"></output>
+    </form>
+    <p class="note">{{rules_reference}}. With three or more legal flights, use the best three of those. If a penalized flight is needed among the three, this flight-specific scenario is Tier 2. The published workbook has team-wide and glider-level checks, so resolve any wider violation with the supervisor.</p>
+    <p class="note"><a href="https://www.soinc.org/book/export/html/222">November 5 national FAQ</a> · <a href="https://www.soinc.org/events/rules-corrections">Six-minute Flight Period correction</a></p>
+  </section>
+
+  <section aria-labelledby="median-title">
+    <h2 id="median-title">Find the official median</h2>
+    <p>Use three times from the same flight, at the precision of the timing device.</p>
+    <form id="median" hidden>
+      <div class="fields">
+        <label>Timer 1 (s) <input type="number" id="timer-1" required min="0" step="any" value="15.10"></label>
+        <label>Timer 2 (s) <input type="number" id="timer-2" required min="0" step="any" value="14.91"></label>
+        <label>Timer 3 (s) <input type="number" id="timer-3" required min="0" step="any" value="15.04"></label>
+      </div>
+      <div class="actions"><button type="submit">Find median</button><button type="reset">Reset timers</button></div>
+      <output id="median-result" role="status"></output>
+    </form>
+  </section>
+
+  <section aria-labelledby="glide-title">
+    <h2 id="glide-title">Estimate steady descent</h2>
+    <p>Use two height readings taken after the transition. Watch a few turns and choose the part where the height drops steadily.</p>
+    <form id="glide" hidden>
+      <div class="fields">
+        <label>First height (m) <input type="number" id="first-height" required min="0.1" step="any" value="5.4"></label>
+        <label>Later height (m) <input type="number" id="later-height" required min="0" step="any" value="3.6"></label>
+        <label>Elapsed during glide (s) <input type="number" id="glide-time" required min="0.1" step="any" value="6"></label>
+      </div>
+      <div class="actions"><button type="submit">Estimate descent</button><button type="reset">Reset readings</button></div>
+      <output id="glide-result" role="status"></output>
+    </form>
+    <p class="note">The estimate extends the measured descent rate to the floor. It excludes the climb and transition and assumes still air and comparable trim.</p>
+  </section>
+  <noscript>Enable JavaScript for these calculators. The build guide has worked examples.</noscript>
+</main>
+<template id="flight">
+  <fieldset>
+    <legend></legend>
+    <label>Official time (s) <input type="number" data-time min="0" step="any" placeholder="No flight"></label>
+    <label class="check"><input type="checkbox" data-penalty> Competition penalty</label>
+  </fieldset>
+</template>
+</body>
+</html>

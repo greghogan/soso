@@ -1,0 +1,102 @@
+{
+  "sources": [
+    {
+      "id": "H-RULES",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B31–B34, §§1–7"
+    },
+    {
+      "id": "H-HISTORY",
+      "title": "2026 Division B Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "B30–B32, prior target, bonus and run order"
+    },
+    {
+      "id": "H-BOOK",
+      "title": "2027 Hovercraft B/C workbook",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027HovercraftBC_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "Scoring row 11 and Constants B16–B35"
+    },
+    {
+      "id": "H-CHECK",
+      "title": "2027 team checklist",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027HovercraftBC_checklist.pdf",
+      "author": "Science Olympiad",
+      "locator": "Safety, three run columns, retained loads and distance measurement"
+    },
+    {
+      "id": "H-ELECTRIC",
+      "title": "2027 Hovercraft electronics requirements",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/2027_Electronic_Components_.pdf",
+      "author": "Science Olympiad",
+      "locator": "pp. 2–5, allowed components and example circuits"
+    },
+    {
+      "id": "H-TRACK",
+      "title": "Building a Hovercraft track and ramp",
+      "url": "https://drive.google.com/file/d/1hmbMmzEc-5yf_Ca8fgNU0uuQa4VpH2bN/view",
+      "author": "Ian Emmons and Carl Minton",
+      "locator": "Sections 2–4, workshop and tournament geometry"
+    },
+    {
+      "id": "H-MINT",
+      "title": "U.S. nickel dimensions and mass",
+      "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/nickel",
+      "author": "U.S. Mint",
+      "locator": "Specifications"
+    },
+    {
+      "id": "H-THRUST",
+      "title": "Propeller thrust",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/propeller-thrust/",
+      "author": "NASA Glenn",
+      "locator": "Momentum and pressure through a propeller disk"
+    },
+    {
+      "id": "H-DELTA",
+      "title": "PFR0812DHE-F00 fan data",
+      "url": "https://www.delta-fan.com/products/pfr0812dhe-f00.html",
+      "author": "Delta Electronics",
+      "locator": "80 × 80 × 38 mm one-motor fan, pressure endpoint, mass and voltage range"
+    },
+    {
+      "id": "H-CLINIC",
+      "title": "2026 Hovercraft bootcamp",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Hovercraft%20Bootcamp%202025.pdf",
+      "author": "Science Olympiad",
+      "locator": "Lift and static pressure example"
+    },
+    {
+      "id": "H-VIDEO",
+      "title": "2026 Hovercraft event demonstration",
+      "url": "https://www.youtube.com/watch?v=Q9TRndGMcdU&t=123s",
+      "author": "Science Olympiad TV",
+      "locator": "Approx. 2:03 hardware and dowel, 2:50–3:15 guided launch and barrier"
+    },
+    {
+      "id": "H-WEBINAR",
+      "title": "Hovercraft advice and tips",
+      "url": "https://www.youtube.com/watch?v=xFrV-6y9uLU&t=1960s",
+      "author": "Karen Emmons, Science Olympiad",
+      "locator": "32:40 pressure estimate; later skirt, adjustment and heading considerations"
+    },
+    {
+      "id": "H-FAQ",
+      "title": "National Hovercraft B/C clarifications",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Rotor shielding, wheel-supported weight and powered wheels, November 30 and December 1, 2026"
+    },
+    {
+      "id": "H-EYE",
+      "title": "Eye protection policy",
+      "url": "https://www.soinc.org/eye-protection",
+      "author": "Science Olympiad",
+      "locator": "Category B"
+    }
+  ]
+}

@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "envelope",
+    "title": "Draw the space that counts",
+    "chapter": "Build the track",
+    "deck": "Draw the whole device before cutting parts.",
+    "panels": [
+      [
+        "",
+        "Build a tabletop track that sends one visible ball from a fixed start to a fixed finish. It coasts on gravity outside the permitted elevator mechanisms. Leave springs, rubber bands, magnets and electronics out of the device. The interesting challenge isn't making the ball go fast. It is choosing a setting for a surprise target between 30 and 60 seconds and having the ball finish twice in much the same way. A ball stuck a centimeter short can lose the whole time score. Wear Category B eye protection throughout the event."
+      ],
+      [
+        "",
+        "On graph paper draw a plan view and a separate side elevation. The entire device except the ball must stay within <b>30.0 cm wide × 80.0 cm long × 60.0 cm high</b>, sitting flat, throughout the competition. Include sidewalls, braces, the catcher and the full sweep of moving parts. As an example, sketch a 28 × 74 cm base and a frame at most 54 cm tall; these are design choices, not new rules. For the size score, those measured dimensions would give (30 – 28) + (80 – 74) + (60 – 54) = <b>14 points</b>. If the catcher's lip projects farther than the base, measure the lip. Use two straight upright boards and a ruler as a simple outside gauge; test both elevator endpoints and the positions in between."
+      ],
+      [
+        "",
+        "Clearly label exactly one START and one FINISH on sections fixed to the frame before learning the target. Draw each line across the track at right angles to travel. Build your adjustments into the <b>middle</b>: you can change track sections, level the apparatus or change balls between runs, but the lines' relative positions cannot change after impound. Leave room for the whole ball to sit behind the start line, a hand to withdraw the supervisor's pencil, and the entire ball to pass the finish line before it meets the catcher. Use a stable open tray with a yielding stop beyond the line; test that a fast ball cannot bounce out. Check ball visibility from a judge's practical viewing position, not just above an empty frame."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "FAQ"
+    ],
+    "figures": [
+      {
+        "file": "figures/device-envelope.svg",
+        "caption": "Plan and side views distinguish the official maximum dimensions from the proposed example and show a clearance past Finish.",
+        "alt": "Plan and side views distinguish the official maximum dimensions from the proposed example and show a clearance past Finish.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 2
+      }
+    ],
+    "question": "A base measures 29.0 × 77.0 cm. The catcher protrudes 2.0 cm past one long side and the frame is 43.0 cm tall. Will the setup fit the width gauge?",
+    "answer": "No. The total width is 31.0 cm, which exceeds the 30.0 cm limit. Moving or shortening the projecting lip is a width fix. Reducing the frame height would leave the same violation."
+  },
+  {
+    "id": "choose-track",
+    "chapter": "Build the track",
+    "title": "Choose the surface, not just the shape",
+    "deck": "The same path behaves differently when you change what the ball touches.",
+    "panels": [
+      [
+        "Run a fit coupon first",
+        "With the same ball and release, try a straight section and a supported joint before buying or printing enough for the whole course. The ball must be at least 1 cm in diameter and stay visible. Check last-lane visibility from the timing position, especially near the finish."
+      ],
+      [
+        "A. Folded trough",
+        "Start with folded stiff card, thin plastic or a hand-formed channel for a broad, supported rolling floor. It is quick to cut and shim; it is also easy to inspect and reset. Soft floors sag, folds can buckle in tight turns, and tall walls can hide the ball from a low viewing angle. A short printed bend with the same ends can make a repeatable swap without printing the full route."
+      ],
+      [
+        "B. Two open rails",
+        "Paired rods or strips leave the ball visible and can bend smoothly into a loop. Use a spacing jig and brace each joint: a gauge change can make the ball rub, drop or bounce, and contact spacing changes rolling behavior. Recheck with every ball size you plan to use."
+      ],
+      [
+        "C. Clear tube, outside the loop only",
+        "A clear tube can confine the ball in a crowded return. It makes seam inspection and clearing a jam harder, and glare, labels or supports can interrupt visibility. Use it only where the ball stays visible from start to finish; the loop itself must be open for easy removal at every point."
+      ],
+      [
+        "Compare on the same bench",
+        "Run the same ball through each supported coupon with the same drop and entry direction. Then detach, reinstall and repeat. Record fit, first stall or impact, finish count, time spread, and how quickly the team can replace a damaged section. The best result is the section you can remake and return to the same behavior."
+      ]
+    ],
+    "figures": [
+      {
+        "file": "figures/roller-track-choices.svg",
+        "caption": "The trough and rails are open; the clear tube captures the ball but does not belong in the loop.",
+        "alt": "Side-by-side track cross-sections with contact dots: one at the bottom of the open trough, two on the rails, and one at the base of a clear tube.",
+        "after_panel": 0,
+        "width_pt": 435,
+        "height_pt": 218,
+        "print_width_pt": 350
+      }
+    ],
+    "question": "A rail coupon works until you replace the ball with a slightly smaller one. Why might the same gap now cause problems?",
+    "answer": "The smaller ball sits lower on the rails. The two contact points and effective rolling radius move. A gap, step or sag that cleared the first ball might now cause rubbing or let the smaller ball drop. Test the new ball at the worst joint and fastest bend before trying it in a full run.",
+    "sources": [
+      "R1",
+      "R2",
+      "FAQ"
+    ]
+  },
+  {
+    "id": "base-leveling",
+    "title": "Make the coaster sit still",
+    "chapter": "Build the track",
+    "deck": "",
+    "panels": [
+      [
+        "",
+        "If the whole base rocks when you gently press a corner, don't try to fix the timing with track adjustments. Stabilize the base first. If a continuous base already sits steadily on the table, keep it and use the same two-axis level check."
+      ],
+      [
+        "Lay out the pads",
+        "For this example, mark a 760 × 270 mm rigid base. Measure x from the end with two pads and y from the centerline. Mark the pad centers at A = (60, −115), B = (60, +115), and C = (700, 0) mm. Cut three matching flat pads, about 30 × 30 mm, from a single piece of hardboard or thin plywood. Check that they're the same thickness before attaching them. Reinforce the base if it bends. Put heavier hardware toward the two-pad end and keep it low where the track layout allows. Leave clearance for everything that moves."
+      ],
+      [
+        "Check both directions",
+        "On the practice bench, with the ball removed and the complete device assembled, check for flex, rocking or sliding under gentle pressure. Set a spirit level on a rigid part of the base across A and B. Shim the low side with a flat piece that supports the full pad. Then level along the centerline toward C. If the two-pad end is low in that second check, raise A and B by the same amount. Recheck both directions and stability. With the timing insert fully seated, try the previously practiced setting before changing it."
+      ],
+      [
+        "If you print a part:",
+        "A small PLA holder can label and locate a known shim so it goes back under the same pad after transport. Keep the load on the broad, flat shim rather than on a thin printed clip. Check that the shim sits flush and cannot slide before using it. A labeled shim cut from flat stock works without a printer."
+      ],
+      [
+        "Try it",
+        "The tabletop under A, B and C is at 0, +1.5 and −2.0 mm, respectively, relative to A. In a rigid point-contact model, shims of 1.5, 0 and 3.5 mm bring all three contacts to +1.5 mm. On an actual base use the level, not these example thicknesses."
+      ],
+      [
+        "Why the narrow end matters",
+        "In the point-contact model, the line from each wide pad to C bounds the support triangle. At x = 380 mm the boundary is 57.5 mm to either side; at x = 650 mm it is only about 9 mm away. A projected <i>total</i> center of mass 20 mm off the centerline at x = 650 mm would lie outside that triangle. That's a warning about placing a heavy module there, not a way to certify the device. Check the loaded base with the modules in their relevant positions on a clear bench. If it tends to tip, change the layout rather than trusting the model or pushing harder on the device."
+      ],
+      [
+        "Check the configured size separately",
+        "The 2027 Division B rules, Roller Coaster §§3.b, 3.g, 4.e, 4.l and 5.d allow leveling before runs, but don't allow moving the Start and Finish lines relative to one another after impound. Check the complete configured device against the 30.0 cm width, 80.0 cm length and 60.0 cm height limits, including its supports. Confirm with the event supervisor how a proposed removable shim is treated before relying on it. Officials measure height after each scorable run. If the measured width and length stay at 27.0 and 76.0 cm, a measured height of 54.0 cm gives 13.0 size points, while 54.4 cm gives 12.6. Measure actual height: the change at the highest point need not equal a shim's thickness."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "FAQ"
+    ],
+    "figures": [
+      {
+        "file": "figures/three-pad-leveling.svg",
+        "caption": "Top view of a three-pad base, and a side detail showing a flat shim under one pad.",
+        "alt": "Top view of a three-pad base, and a side detail showing a flat shim under one pad.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 0
+      }
+    ],
+    "question": "The base is level front to back but a loaded support rocks when the counterweight moves. What would a second reading of the level miss?",
+    "answer": "A bubble reading measures angle at rest. It cannot show whether the projected center of mass moves outside the support triangle. With the drive restrained, check the end and middle of the sweep. Reposition or widen the support pattern within the envelope if a pad unloads."
+  },
+  {
+    "id": "baseline-route",
+    "chapter": "Build the track",
+    "title": "Lay out a three-pass baseline",
+    "deck": "Build a fixed start and finish with two open returns. Use the middle of the route for tuning.",
+    "panels": [
+      [
+        "Materials",
+        "Use a flat 760 × 270 mm sheet of 9 mm plywood, straight scrap strips for feet and crosspieces, short wood screws, stiff smooth card, removable tape, shims, a ruler, a square and a level. Select one round ball around 16 mm in diameter and measure it. Make a 22 mm inside-width trough with 18 mm walls first. The approximate 3 mm of side clearance around a centered 16 mm ball is a fit target for this build. Check the actual trough and every ball choice."
+      ],
+      [
+        "Plot three lanes",
+        "Measure x from the left end of the base. Measure y from its longitudinal centerline, positive toward the finish lane, and z upward from the top of the base to the rolling floor. Mark the six stations shown and make the straight sections along y = −86, 0 and +86 mm. Use a compass to draw two semicircles of 43 mm centerline radius. The right turn is centered at (690, −43) and connects B to C. The left turn is centered at (70, +43) and connects D to E. Allow room behind A for the stationary ball and the hand holding the supplied pencil."
+      ],
+      [
+        "Cut and support the rolling surfaces",
+        "Score folds on the straight strips to leave a smooth floor. Make each curved floor as one annular strip with 32 and 54 mm radii. Cut tabs into separate wall flanges and tape those flanges to the underside so neither tape edges nor relief cuts cross the running surface. Support the ends and middle of each turn. Set the midpoint floor heights to 128 mm on the right turn and 97 mm on the left. Shim the supported seams until the downstream lip does not stand above the approaching floor. Check every 150–200 mm along each straight for sag, especially before the first trial at low speed."
+      ],
+      [
+        "Fasten in trial order",
+        "Level the bare base first. Temporarily fasten each lane and set a straightedge on its rolling floor. Roll from A through the right turn into the middle lane. Then test D through the left turn, and E through F into the catch tray. Next connect the sections and try the complete route from A. Mark the support feet and shim positions once the full route can finish. Screw braces to the base outside the ball path and recheck the floor heights. Let the track continue from F to x = 655 mm before the catch tray begins. Keep walls and overhangs clear until the ball has passed completely beyond F."
+      ],
+      [
+        "Worked example · a sag can use the whole drop",
+        "Between B and C the 6 mm drop is spread over about 135 mm of track. An unsupported joint that puts the floor 4 mm below its intended height halfway through can create an uphill stretch on its exit. Inspect the path with a straightedge and test the turn from its real entry speed after you move the support. Taller walls would address a different failure."
+      ]
+    ],
+    "figure": {
+      "file": "figures/baseline-plan.svg",
+      "caption": "The plan fixes both turns on the same base. A–F mark the actual station heights to set with a ruler. The route gives teams a first full-run check before timing changes.",
+      "alt": "A three-lane path crosses the board right, left, and right again. Start is at A, and the ball passes F before reaching the catcher. A height chart gives the six rolling-floor targets.",
+      "after_panel": 1,
+      "width_pt": 470,
+      "height_pt": 234,
+      "print_width_pt": 410
+    },
+    "table": {
+      "compact": true,
+      "headers": [
+        "Station",
+        "x (mm)",
+        "y (mm)",
+        "Floor z (mm)"
+      ],
+      "rows": [
+        [
+          "A · Start",
+          "38",
+          "−86",
+          "155"
+        ],
+        [
+          "B · Right turn in",
+          "690",
+          "−86",
+          "131"
+        ],
+        [
+          "C · Right turn out",
+          "690",
+          "0",
+          "125"
+        ],
+        [
+          "D · Left turn in",
+          "70",
+          "0",
+          "100"
+        ],
+        [
+          "E · Left turn out",
+          "70",
+          "+86",
+          "94"
+        ],
+        [
+          "F · Finish",
+          "620",
+          "+86",
+          "71"
+        ]
+      ]
+    },
+    "question": "A ball clears the right turn when released at A, but stalls before C when released 10 cm upstream of B. Which test is more relevant to the assembled baseline, and what should you check before using this turn with a longer timing insert?",
+    "answer": "The release at A gives the assembled baseline's actual approach. The short release shows that the turn needs a minimum usable entry speed. Check for a raised seam or sag and repeat with the actual timing insert in place. A longer entry route can slow the ball enough to reveal the same failure.",
+    "sources": [
+      "R1",
+      "FAQ",
+      "R6"
+    ]
+  },
+  {
+    "id": "track-joints",
+    "title": "Build the joint before the coaster",
+    "chapter": "Build the track",
+    "deck": "Make a smooth, repeatable connection.",
+    "panels": [
+      [
+        "",
+        "Start with two strips of stiff card, scrap corrugated card for supports, masking tape, a ruler, and a sphere at least 1 cm in diameter. Check the actual diameter: “marble” is not a measurement. These materials are examples, not requirements. Adult supervision, appropriate eye protection and a clear bench are essential; use scissors and pre-scored folds where practical and reserve knife work for a supervised cutting station. The device must be the students' work."
+      ],
+      [
+        "",
+        "Fold up the long edges of each strip to form an open channel. Make one channel first, then use it as the folding gauge for the next. Leave enough play that a slightly skewed ball cannot wedge between sidewalls. Support each strip near the joint, not just at its far end. Butt the rolling surfaces together; secure an external sleeve beneath them. A tape edge across the floor becomes a little uphill step."
+      ],
+      [
+        "",
+        "Sight along the seam and gently run a fingertip in the direction of travel: a projecting downstream lip or a sidewall corner facing the incoming ball deserves attention."
+      ],
+      [
+        "",
+        "Prop the first section on a short stack and the second on a lower one. Release the same ball from the same pencil gate five times. Record clean passage, audible click, sideways hop, and stop/exit, not just the stopwatch reading on the best pass. Change only the seam support, repeat, and keep the setting that still behaves after you lift and replace both sections. Five passes are a quick screen, not evidence of tournament reliability. <b>Try it:</b> if a fast release passes but a slower release repeatedly hops left at the seam, where would you look first? Check for an uphill lip, crooked sidewall or sagging support at that exact location before adding height to the entire device."
+      ],
+      [
+        "Optional print: joint alignment saddle",
+        "Make the hand jig from a straight scrap with two taped side fences, or print a short PLA saddle with both fences made in one piece. Measure the outside width of the folded tracks and try a short fit coupon before printing a full saddle. The saddle supports the floor from below without adding a lip and stops either sidewall from stepping into the incoming ball. Use it as a shop jig, or secure it to the frame and count it in the device dimensions if it goes to competition. Compare slow seam passes before printing several copies."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R5",
+      "R7"
+    ],
+    "figures": [
+      {
+        "file": "figures/track-joint.svg",
+        "caption": "An uphill lip catches a slow ball; a flush butt joint has continuous rolling surfaces and support underneath.",
+        "alt": "An uphill lip catches a slow ball; a flush butt joint has continuous rolling surfaces and support underneath.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 1
+      }
+    ],
+    "question": "A practice ball crosses the seam when you release it from 20 cm upstream. It clicks, hops and often stops when released 5 cm upstream. What will you change first?",
+    "answer": "Inspect the downstream edge under load for a step or loose joint. Shim and fasten the support so the ball enters a continuous rolling surface, then repeat both releases. More approach speed masks the seam and may increase the hop."
+  },
+  {
+    "id": "finish",
+    "title": "Build a finish you can trust",
+    "chapter": "Build the track",
+    "deck": "Catch the ball only after it clears the line.",
+    "panels": [
+      [
+        "",
+        "Make a short route with no bonus elements first. Anchor the start and catch tray to the base. Place a fixed finish just upstream of the tray. Add open channels and broad return bends supported on crosspieces. Temporarily clamp or tape supports outside the ball path. Set a small downhill grade along <b>each</b> lane with a ruler and shims; a tilted tabletop can undo that grade on one lane while steepening its neighbor. Mark support feet and shim stacks so the same layout can be recreated after transport. Remove any temporary release fixture: Hold the supervisor’s unsharpened #2 pencil at the start line by hand alone, not with a clamp. On “Go,” withdraw without pushing the ball or starting another mechanism."
+      ],
+      [
+        "",
+        "Inspect from the inside of each return bend. An abrupt turn must supply a large sideways acceleration (v²/r): twice the speed at the same bend demands four times as much. A wider radius and smoother approach are often more effective than a taller wall; a high wall can stop a ball from escaping but still leave it bouncing and losing time unpredictably. Dry-fit a bend around a jar or round form, remove the form, then roll-test. Stiffen soft bends from the outside. A folded channel tends to buckle if forced around a tight curve; short relief cuts in an outside flange, not steps in the rolling floor, can help it bend. Mark what you changed and test all ball choices."
+      ],
+      [
+        "Optional print: open bend and short transition",
+        "Start with a hand-formed broad turn or model the same turn with a swept U-channel in CAD. Parameterize the ball diameter, open width, bend radius, wall height, entry/exit headings and mounting holes. For a 16 mm ball, a 20 mm open width is a first fit trial, not a recommended clearance for every bend. Print the constant-section fit coupon before the whole curve. PLA is a practical first material for a rigid track indoors. Orient the part so supports stay out of the rolling surface when possible; check layer seams, warping and entry steps with the actual slow ball. PETG is an alternative where clips need more toughness, not a requirement for the whole track. Compare active assembly time, elapsed print time, fit and repeatability with the card version. Small repeated pieces can be faster and more exact to print, particularly when a first part already fits."
+      ],
+      [
+        "What to observe:",
+        "For an escape, note the first impact or loss of contact; where the ball finally lands may be several joints downstream of the cause. For a stall, inspect the stretch just before it: a seam or rubbing wall may already have consumed the energy it needed."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "R5",
+      "R7",
+      "FAQ"
+    ],
+    "question": "The front of the ball crosses Finish at 45.80 s, then the ball stops with its back edge still behind the line. What should you write on your practice log?",
+    "answer": "This is a partial crossing, not a finish. Mark where the ball stopped and check catcher clearance before retuning the insert."
+  },
+  {
+    "id": "timing-insert",
+    "title": "Get time without gambling on a stall",
+    "chapter": "Build the track",
+    "deck": "Change the run time without disturbing the fixed ends.",
+    "panels": [
+      [
+        "",
+        "Ignoring losses, a uniform solid sphere rolling without slipping on a broad plane converts a vertical drop h to speed v² = 10gh/7. The mass cancels because the translational and rotational energies and the gravitational energy all scale with mass. A grooved two-rail track has a different effective rolling radius; a hollow sphere has different rotational inertia. Impacts, rolling resistance and flexible card also remove useful energy. Use this relation to reason about changes, <b>not</b> to set the tournament time."
+      ],
+      [
+        "",
+        "To stretch the time, add distance or distribute the drop over several stable passes. At a very shallow slope, a tiny imperfection competes with the whole downhill driving force; runs can split into “very slow” and “never finishes.” That is not precise control. Try interchangeable detour sections of different lengths between two fixed sockets, all with the same entrance and exit positions. Keep both endpoints' heights, headings, and sidewall spacing consistent. Each detour then trades distance, turning losses and average grade without moving the start or finish. Confirm the joint alignment on every insertion. Alternatives to compare: a simple cascade of lanes, or a visible funnel with a reliable entry and exit. Funnels, holes, and airborne travel between sections are permitted under the national FAQ, but they do not earn separate gap points. Transparent enclosures may be used outside the loop only while the ball remains visible. A funnel can magnify small changes in how the ball enters; film varied approaches at home before trusting it."
+      ],
+      [
+        "Bench check: does this section actually buy time?",
+        "Tape two open track sockets to one board: an entry at the higher end and an exit at the lower end. Mark their heights and approach directions. Make a short, straight folded-card channel as the control. Then try a longer open trough bending gently between the same sockets. For the curve, cut a one-piece floor to the plan shape. Use a separate flexible strip for each wall; slit its mounting flange into tabs and fold them outward so the rolling floor stays continuous. Fasten the channel from the outside. Keep the same ball, release and catch; compare the sections in alternating order so gradual sag or a drifting release doesn't favor one setting. Record individual finish times and where any stall or escape first occurred. The bends and length change together in this first comparison, so it compares two designs rather than isolating a physical cause. If the longer section gains useful time but sometimes fails, fix the first failure and repeat after removing and refitting the section. Only then test it with the rest of the course, including different entry speeds. This is a shop experiment, not evidence that either design reaches a 30–60 s target."
+      ],
+      [
+        "Optional print: matched sockets or a short detour",
+        "Draw one interface for both versions: the same floor heights, wall spacing, end headings and locating holes. An indexed printed block can replace taped card stops; a short printed insert can replace a curved card segment. Keep a positive locator instead of relying on a friction fit that loosens between attempts. For a tall loop, try printing a forming jig or just the entry/exit transitions before printing the entire track. The card route works without a printer. If you use CAD, choose your own channel and mating dimensions for the ball and fixed sockets. Be ready to explain your choices and show how you checked the fit. Science Olympiad counts modeling a printed part as part of building the device. The FAQ does not decide who may operate a printer for a specific team arrangement; check before relying on a staff-run print."
+      ],
+      [
+        "Check the actual joint before printing the whole insert",
+        "Print just the two mating ends, with their full engagement depth and a short straight rolling surface on each side. Use the intended filament, print orientation and slicer settings. Seat the pieces by hand, check the floor with a straightedge along the ball path, then gently roll the intended ball across the supported straight joint both ways. If only the bed-facing edge binds, inspect for first-layer spread before widening the whole fit. If it binds through the joint, adjust the mating clearance and repeat the short print. If it seats but rocks or leaves a step, correct the seat or support rather than forcing the fit. Use the same straightedge and roll check on a hand-built joint. A straight coupon tests the connection, not the curved insert's timing."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "R6",
+      "R5",
+      "R7",
+      "R9",
+      "R8",
+      "FAQ",
+      "rolling-openstax"
+    ],
+    "figures": [
+      {
+        "file": "figures/timing-insert.svg",
+        "caption": "Straight control and curved timing insert with the same fixed sockets; folded sidewall tabs leave the rolling floor continuous.",
+        "alt": "Straight control and curved timing insert with the same fixed sockets; folded sidewall tabs leave the rolling floor continuous.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 2
+      }
+    ],
+    "question": "On the coupon the longer insert adds 4.5 s at a slow approach but adds only 1.2 s at a faster approach. Which time belongs on a competition tuning card?",
+    "answer": "Measure the complete course with the insert, the actual ball and the competition release. Neither coupon change transfers automatically. Use the coupon to confirm both joints run cleanly, then record actual whole-run times and failures together."
+  },
+  {
+    "id": "calibration",
+    "title": "Build a calibration map",
+    "chapter": "Tune and score",
+    "deck": "Find a setting you can reproduce.",
+    "panels": [
+      [
+        "",
+        "Label the adjustable parts so both teammates can reconstruct a setting: “B, shim 2, blue ball” beats “medium.” Use the same start, finish criterion and gate motion as competition. Try targets near <b>30 and 60 s early</b>, not just a comfortable 45 s. A timing mechanism that can hit only 42–48 seconds has not solved the whole problem. Regional targets step by 5 s, State by 2 s, and National by 1 s. Interpolation is a hypothesis; check a middle setting on a fresh run."
+      ],
+      [
+        "Worked example: the median can hide a stall",
+        "At a 45 s target, alternate six attempts of A and B with the same ball and release. These invented results are shown in sorted order for reading. A finishes at 44.60, 45.15, 45.50, 45.72 and 46.20 s and stalls once. B finishes at 44.90, 44.95, 45.35, 45.65, 45.75 and 46.10 s. Both have a 45.50 s median among finishes and three finishes in the full-credit band. A finishes 5/6 and averages 185.83 time points across attempts; B finishes 6/6 and averages 222.50. The stall counts as zero time points. With other scoring components equal, B is the better-supported first setting on this small sample. The tournament doesn't average attempts. At hundredth-second readings the 45.00–45.99 band earns 225 points; if the track reliably finishes, about 45.5 s centers the setting in that band. Use your actual instrument precision. Keep failure counts separate from the median of actual finishes. Turn these notes into a one-page lookup sheet to take to impound. Start with targets for your competition level; for each, put the best tested setting and a fallback side by side. Write “estimate” beside any untested interpolation. A fallback that resets quickly and has finished reliably is more useful than a one-off time close to target."
+      ]
+    ],
+    "sources": ["R1", "R3"],
+    "worksheet": {
+      "id": "calibration-1",
+      "title": "Calibration and target-time worksheet",
+      "purpose": "Record results from the same setup so you can tell timing misses from stalls and failed handoffs.",
+      "sections": [
+        {
+          "kind": "table",
+          "title": "Run notes",
+          "columns": [
+            "Setting / ball",
+            "Fixed geometry or shim",
+            "Runs started / finished",
+            "Times of finishes (s)",
+            "Median and range (s)",
+            "Failure: first location / symptom"
+          ],
+          "rows": 5
+        },
+        {
+          "kind": "table",
+          "title": "Pick a first setting and fallback",
+          "columns": [
+            "Target (s)",
+            "First setting / ball",
+            "Finish median / range (s)",
+            "Finishes / starts",
+            "Reset (s)",
+            "Fallback and when to use it"
+          ],
+          "rows": 5
+        }
+      ]
+    },
+    "question": "One setting has a better median among its finishes but stalls twice in five runs. What other result would you check before choosing the first official setting?",
+    "answer": "Record finishes over starts and the location of each failure, alongside time and spread among finishes. Compare settings with the same ball and release; failed runs should not disappear into a median."
+  },
+  {
+    "id": "scoring",
+    "title": "Score the complete crossing",
+    "chapter": "Tune and score",
+    "deck": "Measure what the rules actually score.",
+    "panels": [
+      [
+        "",
+        "Within a tier the higher of the two run scores counts. The four terms below are added for a single run. The official workbook selects the better tier first, then the higher run score within that tier. The workbook scores <b>full</b> seconds approaching the target and <b>full</b> seconds beyond it separately. At target 45, a legal complete crossing at 44.9 s earns 220 time points; at 45.1 s it earns 225; at 46.0 s it earns 220. Both 42.0 and 48.0 earn 210. With the 14-point device from lesson 1, one successful lift, and a completed legal 12.9 cm loop (36 points), a 45.9 s finish earns 325 total and a 46.0 s finish earns 320. A team should not count on a tenth-second “sweet spot”: real release and timing scatter are usually larger. If three timekeepers are used as recommended, use the median reading at the instrument's precision, not the mean or an early rounded value."
+      ],
+      [
+        "",
+        "A ball stalled at 44 without fully crossing earns <b>0 time points</b>, not 220. Timing starts at Go and ends upon complete crossing, leaving the bounds, twice the target, or a stop with no renewed motion within three seconds. A qualifying feature must be completed before timing ends. An unfinished run can still earn eligible size and feature points. If that same device earns both bonuses but stalls before the finish, it gets 100 points: 14 size + 50 elevator + 36 loop, with zero for time. If the ball breaks the finish plane with its nose then stops astride it, it has <b>not</b> completely crossed. Write “outside” or “stalled,” with elapsed time, instead of silently dropping the row. At ties the order is loop score, size score, time score, then longer run before leaving or stopping. A higher raw score does not override a worse tier: clean runs rank ahead of violations; failure to impound device or ball is Tier 3, and no start within eight minutes or unresolved safety earns participation only."
+      ],
+      [
+        "Worked example: where do you stop the clock?",
+        "In this invented example (not a test run), a 16 mm ball travels about 5 cm/s as it crosses. The leading and trailing edges cross in different scoring seconds. If your teammate says “45.80,” point to what is still behind the line. At a 45 s target, the full crossing at 46.12 s costs five points. In practice away from competition, a fixed side-on camera can help you see the trailing edge and check that the catcher stops the ball after the line. A finish close-up can diagnose the endpoint; to time the whole run from video, record “Go” and the finish in the same recording and use capture timestamps, not slow-motion playback duration."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R3"
+    ],
+    "figures": [
+      {
+        "file": "figures/finish-crossing.svg",
+        "caption": "Side views of the same finish: the front edge reaches the line at 45.80 s, but the trailing edge clears at 46.12 s.",
+        "alt": "Side views of the same finish: the front edge reaches the line at 45.80 s, but the trailing edge clears at 46.12 s.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 1
+      }
+    ],
+    "question": "Both runs have 20 size points with no loop or lift. At target 45 s, the ball in Run A fully crosses at 44.9 s. In Run B it stops at 45.0 s just astride Finish. What scores does each one earn?",
+    "answer": "Run A gets 20 size and 220 time for 240 points. Run B keeps 20 size and receives zero time because part of the ball is still behind the line. It cannot beat Run A by stopping nearer the target.",
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\text{Run score}=\\text{size}+\\text{time}+\\text{elevators}+\\text{loop}",
+        "mathml": "<mrow><mtext>Run score</mtext><mo>=</mo><mtext>size</mtext><mo>+</mo><mtext>time</mtext><mo>+</mo><mtext>elevators</mtext><mo>+</mo><mtext>loop</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "timing-margin",
+    "chapter": "Tune and score",
+    "title": "Equal points, different timing margins",
+    "deck": "Keep individual readings long enough to see what the median hides.",
+    "panels": [
+      [
+        "Practice setup",
+        "The target is 45 s. These sample stopwatch readings are for six complete finishes. Other scoring components are equal. Take the middle of the three timer readings for each run. Then compare the middle run median for each setting and how often all three readings stay in the 45.00–45.99 s band."
+      ]
+    ],
+    "tables": [
+      {
+        "compact": true,
+        "headers": [
+          "Setting and run",
+          "Timer 1 (s)",
+          "Timer 2 (s)",
+          "Timer 3 (s)"
+        ],
+        "rows": [
+          [
+            "A, run 1",
+            "45.31",
+            "44.88",
+            "45.10"
+          ],
+          [
+            "A, run 2",
+            "45.40",
+            "45.89",
+            "45.02"
+          ],
+          [
+            "A, run 3",
+            "46.11",
+            "45.83",
+            "45.44"
+          ],
+          [
+            "B, run 1",
+            "45.12",
+            "45.26",
+            "45.44"
+          ],
+          [
+            "B, run 2",
+            "45.61",
+            "45.21",
+            "45.40"
+          ],
+          [
+            "B, run 3",
+            "45.57",
+            "45.81",
+            "45.35"
+          ]
+        ]
+      }
+    ],
+    "question": "Which setting would you put on the tuning card first? Explain what the individual readings tell you that the run scores do not.",
+    "answer": [
+      "A’s run medians are 45.10, 45.40 and 45.83 s; B’s are 45.26, 45.40 and 45.57 s. Both have a middle run median of 45.40 s. All six runs earn 225 time points. Their individual stopwatch readings are not separate scores.",
+      "Start with B on this evidence. All three timers stayed inside the top band on all three B runs, but only one A run. At least one timer on an A run read below 45.00 s and one on another read at or above 46.00 s. This is a reason to check B again, not proof it will finish more reliably.",
+      "Alternate settings while holding the ball, start, release and finish-line view constant. Record each reading from Go through the full crossing. Track stalls separately from the times of successful finishes. With just three runs per setting, you cannot reliably separate variation between timers from variation between runs."
+    ],
+    "sources": [
+      "R1"
+    ]
+  },
+  {
+    "id": "type1-elevator",
+    "title": "Build and check a lever-and-drum lift",
+    "chapter": "Add scoring features",
+    "deck": "Design for reliable entry, lift and exit.",
+    "panels": [
+      [
+        "",
+        "Build a removable bench module beside a vertical ruler. Make three marks: center of ball before lift, center after lift, and the horizontal level of the receiving track. The first two measure vertical gain; the third catches a frequent failure: the ball rises the required distance but cannot roll out. Set a margin above 10 cm and repeat with the tournament ball and a small tilt of the base. Stop a falling counterweight within the frame. Keep hands away from moving links. The start pencil must release only the ball; it cannot release a counterweight. Introduce the elevator after the ball is rolling. Demonstrate that the ball rolls onward along the continuation track. Use the lever and its partner to lift it, not a third machine to fix a weak prototype. Mark each installed elevator clearly as Type 1 or Type 2. Each successful type earns 50 once. Eye protection B is required at competition. Practice with eye protection and keep the moving parts and falling weight contained."
+      ],
+      [
+        "Type 1: candidate competition module",
+        "Build the no-lift route first. For an optional upgrade, use a lever with the fulcrum between the effort and load, and a two-radius drum on one axle. A counterweight pulls one lever end down; the other end pulls an input cord up off the small drum. Wind the carrier cord on the large drum so the same axle rotation takes it up. For a side view with the rising cord on the left of the drum, run both cords from the left tangents, in separate axial lanes: the input exits up toward the lever, the output hangs down toward the carrier. Pulling the input up turns that face of the drum clockwise and winds the lower cord. Use separate single-layer grooves. Turn the axle by hand once before connecting the carrier to verify directions. Do not add a redirect pulley."
+      ],
+      [
+        "Worked example: a little slack can cost the lift",
+        "Suppose the drum <i>surfaces</i> are 10 and 25 mm in radius, the cord is 1 mm thick, and the lever pulls along an input path that changes by 48 mm. In this simplified model, 4 mm disappears taking up slack, leaving 44 mm to turn the drum. With a single layer on each groove, the working radii are 10.5 and 25.5 mm, so the ideal rise is 44 × 25.5 / 10.5 ≈ <b>107 mm</b>. If the input cord rides one layer higher for the entire stroke, the input working radius becomes 11.5 mm and the same 44 mm yields only <b>98 mm</b>. The drum's ideal force advantage is still below 1, but the modeled rise no longer reaches 100 mm. An actual overlap partway through the stroke changes the radius during the pull. Check under load rather than treating either value as a predicted result."
+      ],
+      [
+        "",
+        "Place the drum over the vertical guide and below the lever's cord end. For a fit sketch, set the fulcrum about 45 cm above the base, the axle about 40 cm high and the ball center about 14 cm at entry and 26 cm at exit. Put the small-drum tangent under the rising lever end at rest. Allow roughly a 28 × 12 cm floor bay for both lever ends and the proposed guides and weight chute; place them in different lanes across the bay so guides, travel stops and supports don't collide. Draw a top view, and verify the actual bay and its attachments fit inside the complete 30 × 80 × 60 cm device before cutting. These are starter coordinates, not a full fabrication drawing."
+      ],
+      [
+        "Release and handoff",
+        "Use a directly pushed sliding gate as the starting concept, not an additional pivoted trigger. Keep the START pencil upstream and disconnected from the elevator. Draw the carrier mouth, the full ball diameter, the sliding tab, and the bottom catch together: the ball must be fully on the carrier before the catch clears. Use the shortest useful gate stroke and check that the tab is out of the ball path after release. A load on the catch can make a slider bind even when it moves easily by hand with no load. Draw the contact and test later with the mechanism loaded and the slowest expected arriving ball. The rules permit elevator gates, but the national FAQ limits the machine combination; the published answers do not classify this particular trigger. Don't treat the module as legal merely because the sketch calls the latch a gate."
+      ],
+      [
+        "",
+        "Use a short carrier floor sloped toward the exit and a fixed fence across its low end while it rises. At the upper stop, the fence ends at the receiving opening; show the ball clearing it at full diameter and rolling downhill onto the receiver, without a powered release. Align the <b>rolling surfaces</b> at the joint, not the bottoms of the troughs. Keep the ball visible and check that neither the receiver lip nor the tab traps it against a fixed edge during travel. Contain the weight in its own lane and restrain it for reset before putting hands into the module."
+      ],
+      [
+        "Build it by hand or print the tricky small parts",
+        "Make the concentric drum from two plywood disks plus flanges and a shared straight axle, or model a single concentric spool with two single-layer grooves, a keyed hub and distinct cord anchors. A hand-made carrier can use a card trough on a wood slider. An optional printed carrier can integrate a shallow pocket and attachment eye, and a printed spacer can hold both guide rails parallel. Use PLA for an indoor setup jig or fit check; consider PETG for a repeatedly handled clip. Neither material substitutes for a straight axle, sound supports or a smooth guide. Before making the whole drum, print a hub/axle tolerance coupon; orient load-bearing tabs so the pull doesn't peel them apart at a layer line. Measure the shaft and test the hub fit before printing the drum. Mark shop aids separately from installed parts."
+      ],
+      [
+        "Practice sequence for later",
+        "First check cord directions unloaded. With the full moving load, measure input-cord travel, rotation of a witness mark on the drum against a fixed index, and vertical ball-center rise separately. Too little rotation directs you to the input stroke and slack. Enough rotation but too little rise directs you to the output winding, slack, slip, or a carrier that binds. Do not count a handoff from rise alone. At capture, check the ball is aboard before the carrier moves; at handoff, check that it leaves the carrier and rolls along the continuation track. Log the longest stationary interval at each transition separately, as well as stalls, derailments and reset failures. Under §4.j.iv, if the ball stops and does not move again within three seconds, timing ends; design for prompt motion rather than trying to use that limit as a delay. If the module cannot consistently start, rise with margin, hand off and finish, use the no-lift route."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "R5",
+      "R7",
+      "FAQ"
+    ],
+    "tables": [
+      {
+        "headers": [
+          "Starting dimension",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Drum radii 10 mm input, 25 mm output, measured to the cord center",
+            "The wheel and axle alone has ideal force advantage 10/25 = 0.40. Radius ratio gives travel amplification, not a force gain."
+          ],
+          [
+            "90 mm lever arm on the input-cord side and 140 mm on the weight side",
+            "A sweep of about 34° from level raises the cord end about 50 mm and drops the weight about 78 mm. The input cord runs straight to the drum and tilts slightly as the end swings."
+          ],
+          [
+            "Example 48 mm of taut input cord actually pulled off the drum",
+            "At fixed working radii, this turns the drum 4.8 rad and takes up 120 mm on the output. The lever tip travels on an arc; its vertical rise is not a substitute for measuring input-cord travel."
+          ],
+          [
+            "Example 40 g moving load, including the ball, with a captured 90–120 g trial weight",
+            "A 90 g weight falling 78 mm supplies about 0.069 J; the 40 g load gains about 0.047 J over 120 mm. That leaves about 0.022 J on paper for losses, acceleration and the rest of the mechanism. It is not proof of enough torque throughout the stroke. Start with a restrained bench check and adjust only after finding the cause of any drag."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "file": "figures/type1-drum.svg",
+        "caption": "The two end views represent separate cord lanes on the same shaft. Working radius is measured from the axle center to the centerline of the taut cord.",
+        "alt": "Figure: One shaft, two working radii",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 1
+      }
+    ],
+    "question": "A spool pays out 45 mm of taut cord from its 10 mm input radius. Its working output radius is 24 mm. What rise do you predict before guide friction and slack, and which measurement would confirm the vertical minimum?",
+    "answer": "The spool turns 4.5 radians and the ideal output travel is 108 mm. Measure the ball center before and after the real lift to check the 100 mm requirement. The predicted geometry has only 8 mm of travel to spare before accounting for slack or a tilted path."
+  },
+  {
+    "id": "lift-handoff",
+    "title": "Check the lift handoff",
+    "chapter": "Add scoring features",
+    "deck": "",
+    "panels": [
+      [
+        "",
+        "Follow the ball from the entry lip to the receiving track. At capture, confirm the trailing edge clears the lip. At release, check that the carrier floor lines up with the top track and the ball continues downhill."
+      ],
+      [
+        "A useful capture sketch:",
+        "If the widest ball you actually plan to use measures 16.0 mm, draw its full 16.0 mm circle. For a first sketch, put the ball’s center at least 10 mm beyond the entry lip before the tab can release. With an 8 mm radius this gives <b>2 mm of horizontal clearance on paper</b>. Additional clearance may be needed for alignment, a taller lip, hardware tolerances, or a tilted frame. Measure center travel relative to the lip; the tab’s short mechanical stroke is not the same distance. Check the release and fence profile with a full-size paper circle before cutting parts."
+      ],
+      [
+        "Later verification:",
+        "With the bench frame secured, first move the carrier by hand with the drive restrained; observe clearances in all four states. Only then try the loaded drive with the moving weight contained. Test with the slowest expected arrival, and record completed roll-outs separately from measured rises. Include the unchanged no-lift track as the fallback. No hardware trial has been run for this sketch."
+      ],
+      [
+        "Rule check:",
+        "The rules permit gates as part of the two named lift mechanisms. Check the proposed tab and catch with the supervisor before relying on them in competition."
+      ]
+    ],
+    "sources": [
+      "R1"
+    ],
+    "figures": [
+      {
+        "file": "figures/type1-handoff-states.svg",
+        "caption": "The ball enters while the carrier is held, clears the entry before release, rises behind a fixed retaining fence, then rolls down onto the receiver above the fence.",
+        "alt": "The ball enters while the carrier is held, clears the entry before release, rises behind a fixed retaining fence, then rolls down onto the receiver above the fence.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 0
+      }
+    ],
+    "tables": [
+      {
+        "headers": [
+          "State",
+          "What to observe",
+          "If it fails"
+        ],
+        "rows": [
+          [
+            "1. Entry",
+            "The incoming ball rolls onto a carrier at rest. The starting pencil is elsewhere and releases only the ball.",
+            "If the joint clips or deflects the ball, align the rolling surfaces and remove burrs before adjusting the latch."
+          ],
+          [
+            "2. Capture",
+            "The whole ball clears the entry lip before the catch releases. The ball pushes the proposed tab directly; it does not have to propel the carrier upward.",
+            "If the carrier starts early, move the tab farther into the pocket. If it stalls against the tab, check loaded catch friction and the tab’s stroke. Do not add a third lifting machine as a remedy."
+          ],
+          [
+            "3. Rise",
+            "The fixed fence holds the ball inside the carrier during vertical travel. The carrier and fence do not pinch the ball or drag against each other.",
+            "A rub mark suggests interference. Check with the full ball diameter at the closest approach, not just a centerline on a drawing."
+          ],
+          [
+            "4. Exit",
+            "The top stop aligns the carrier’s rolling surface to the receiver. The fence ends below the rolling exit so the ball can continue downhill.",
+            "If the ball reaches height but stays put, look for a lip, a flat spot or a shallow pocket that still traps it. Do not score a lift based on rise alone."
+          ]
+        ]
+      }
+    ],
+    "question": "The carrier lifts the ball 12 cm, but the ball still rests on it at the upper stop. Do you count the elevator?",
+    "answer": "No. The lift height alone is not enough. Watch whether the ball rolls onto and continues along the receiving track. Check the rolling surfaces at the joint and the gate clearance."
+  },
+  {
+    "id": "type2-elevator",
+    "title": "Trace the lever and traveling pulley",
+    "chapter": "Add scoring features",
+    "deck": "Trace the rope travel and the force direction separately.",
+    "panels": [
+      [
+        "Type 2",
+        "Mark the second-class lever's load between its fulcrum and effort. The pulley itself must have ideal mechanical advantage below one, not the product of both machines. Put one traveling pulley <b>above both rope ends</b>. Secure one end low on the frame and attach the other to the ball carrier. The lever drives the pulley upward at its axle. If the rope is taut and both strands are nearly vertical, raising the pulley 6 cm lengthens the anchor-side strand by about 6 cm. With fixed total rope length, the carrier-side strand shortens by about 6 cm while the pulley itself rises, so the carrier rises about 12 cm. Tension pulls the carrier upward. The axle must oppose tension from both strands, giving ideal force advantage 1/2. Sketch both ends of the stroke: putting the ends above the pulley can preserve the travel ratio on paper while pulling the carrier down. An ordinary fixed pulley changing direction alone has advantage 1; a free-end input driving a traveling pulley reverses the force ratio. Test without, then with, the loaded carrier; drag, bending or a binding guide can consume the available force."
+      ],
+      [
+        "Check the lift direction on the bench",
+        "Push up on the outer effort point to check the axle and carrier motion, with the frame secured. A hanging weight on that same effort point pulls down; it does not reproduce this lift. Do not assume that an added direction-changing pulley is allowed by the two-mechanism rule. Before building this into the track, demonstrate an in-frame drive with a permitted actuation starting after the ball rolls, sufficient lift energy, clearance through the full sweep and a return to the running track. A counterweight must release more gravitational energy than the ball and carrier gain because real guides and joints dissipate some. A separate offset-sheave sketch explores a hanging weight that lowers the axle while still lifting the carrier. Its ideal rise is about 11.5 cm, but near the stop the tilted strand pulls sideways much harder than it lifts. Keep the complete no-elevator track as your fallback."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "FAQ"
+    ],
+    "figures": [
+      {
+        "file": "figures/roller-type2-travel.svg",
+        "caption": "In this ideal straight-rope example the axle rises about 6 cm, the fixed anchor stays put and the carrier rises about 12 cm. The drawing explains travel, not the drive or latch.",
+        "alt": "Two states of the same rope: the pulley rises six centimeters, the fixed left end does not move, and the right end lifts its carrier approximately twelve centimeters.",
+        "after_panel": 0,
+        "width_pt": 424,
+        "height_pt": 217,
+        "print_width_pt": 350
+      }
+    ],
+    "question": "The lever alone has ideal force advantage 3. The pulley uses the two near-vertical strands in the drawing and needs 6 cm of axle rise. What rise do you expect at the carrier, and which advantage is checked against the below-one rule?",
+    "answer": "Expect about 12 cm at the carrier if the cord remains taut and the strands stay nearly vertical. The pulley alone has ideal force advantage about 1/2. Multiplying by 3 is relevant to the ideal combined force ratio, but the rule tests only the pulley."
+  },
+  {
+    "id": "module-strategy",
+    "chapter": "Add scoring features",
+    "title": "Choose what to put on your scoring run",
+    "deck": "A part earns its place only if the whole device can finish and reset.",
+    "panels": [
+      [
+        "Start with the legal baseline",
+        "Build and time a dependable route with no score features and keep its mounts available. Each added centimeter of outside height, width or length costs one size point. A successful 15 cm loop adds 45 points; if it adds 8 cm of height and nothing else changes, its net gain is 37 points, before any timing changes."
+      ],
+      [
+        "Give each option one clear job",
+        "Use a longer detour to add time, not a wall that makes the ball rattle. Pick an open loop if the release height leaves enough speed for continuous contact at the top. Pick a lift if its complete capture, rise and top-track departure are reliable and the mechanism still leaves time to reset. A second lift is not a repeat of the same type for more points; it adds another independent qualifying mechanism and another handoff."
+      ],
+      [
+        "Keep the comparison honest",
+        "At home run each configuration at the same target, with the same ball first. Log total score, finish count, time spread, first failure location and reset time; note legal features that completed before a stall. Vary ball or target only after the first comparison. A stalled run can keep completed feature points but loses the entire time score. Do not read these bench scores across violation tiers as if the tiers were equal."
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Route",
+        "Why choose it?",
+        "What to verify first"
+      ],
+      "rows": [
+        [
+          "Plain route or detour",
+          "Simpler reset; more ways to tune time.",
+          "Repeatable whole-ball finish at target."
+        ],
+        [
+          "Loop only",
+          "3 points per whole cm; no lift handoff.",
+          "Top contact, easy access and legal POI."
+        ],
+        [
+          "Type 1 lift",
+          "50 points; short cord travel becomes greater rise.",
+          "Drum slip, slack and release at the top."
+        ],
+        [
+          "Type 2 lift",
+          "50 points; traveling pulley buys carrier travel.",
+          "Upward pull, loaded force and reliable actuation."
+        ],
+        [
+          "Combined route",
+          "Possible lift and loop points together.",
+          "Overall envelope, speed at the loop, handoffs and reset."
+        ]
+      ]
+    },
+    "question": "Your no-bonus route finishes near the target. The loop route finishes just as close when it works but stalls enough that you cannot predict run one. Which route should you declare first?",
+    "answer": "Bank the reliable route first, if both are legal and can use the same start and finish. Only attempt the higher-upside route if the swap and reset have been rehearsed and you can declare and start it in time. If the loop is never reliable in practice, redesign at home rather than betting the only usable result on it.",
+    "sources": [
+      "R1",
+      "R3"
+    ]
+  },
+  {
+    "id": "lift-or-bypass",
+    "title": "Decide when to bypass a lift",
+    "chapter": "Add scoring features",
+    "deck": "",
+    "panels": [
+      [
+        "",
+        "Read the four-state handoff check before trying this scoring exercise. Scoring a successful lift is separate from checking whether its design meets the rules."
+      ],
+      [
+        "",
+        "Assume the target is <b>45 s</b>, both routes are in the same tier and earn <b>14 size points</b>, and neither earns loop points. A finish means the whole ball crossed the line. For this exercise the lift is assumed to conform, raise the ball by the required amount, and count only if the ball rolls onward along the top track."
+      ],
+      [
+        "",
+        "Predict each total, then check with the run scorer. In the scorer, set height to 55 cm, width to 26 cm, and length to 75 cm to get the example’s size points. For the stalls, use elapsed times of 16 s before handoff and 29 s after it."
+      ],
+      [
+        "",
+        "The 50.5 s run is scored at 50 whole seconds. The five seconds over target cost 25 time points, so half the lift’s 50-point gain disappears. A stall after a qualifying handoff keeps the lift points; it does not recover any time points. A ball that rises but never rolls onward does not earn the lift points."
+      ],
+      [
+        "",
+        "Finish a reliable legal bypass first if the team has not banked a score. Once that result is recorded, a second legal attempt at the lift can improve the counted score without replacing a better result in the same tier. Try the lift only if you have rehearsed the swap and reset, can preserve the start and finish lines, and have time to declare and start it. If run one stalled or the lift takes too long to reset, favor the route you can finish. Do not introduce an unreviewed mechanism at the tournament."
+      ],
+      [
+        "Worked comparison · reliability needed to tie the bypass",
+        "Suppose you had only one run and the bypass were certain to earn 239. With a retuned lift that finishes for 289, how often would it need to succeed to tie that bypass in expected points? If all failures are before handoff, solve p × 289 + (1 − p) × 14 = 239, giving <b>81.8%</b>. If every failure leaves the lift points, substitute 64 for 14: <b>77.8%</b>. With the untuned 264-point finish these thresholds rise to <b>90.0%</b> and <b>87.5%</b>, respectively. These are examples for one run, with fixed scores and simplified failure cases. They are not pass/fail targets or measured reliability."
+      ],
+      [
+        "",
+        "Use the same geometric point on the ball at capture and release to measure rise. Record top-track continuation independently; a ruler alone cannot establish it. Classify a failure as before capture, during rise, at exit, or after handoff instead of just marking “did not finish.” Practice with safe containment and do not tune to the threshold for either lift height or the no-motion cutoff."
+      ]
+    ],
+    "sources": [
+      "R1"
+    ],
+    "tables": [
+      {
+        "headers": [
+          "Example run",
+          "Finish?",
+          "Lift credit?",
+          "Time points",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Bypass at 45.5 s",
+            "Yes",
+            "No lift",
+            "225",
+            "239"
+          ],
+          [
+            "Retuned lift at 45.5 s",
+            "Yes",
+            "Yes",
+            "225",
+            "289"
+          ],
+          [
+            "Untuned lift at 50.5 s",
+            "Yes",
+            "Yes",
+            "200",
+            "264"
+          ],
+          [
+            "Stall before handoff",
+            "No",
+            "No",
+            "0",
+            "14"
+          ],
+          [
+            "Stall after handoff",
+            "No",
+            "Yes",
+            "0",
+            "64"
+          ]
+        ],
+        "compact": true
+      }
+    ],
+    "worksheet": {
+      "id": "lift-or-bypass-1",
+      "title": "Lift and bypass run log",
+      "purpose": "Record results from the same setup so you can tell timing misses from stalls and failed handoffs.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Setup kept constant",
+          "fields": [
+            {
+              "label": "Target (s), ball, Start setting and base shims",
+              "lines": 1
+            },
+            {
+              "label": "What changes between lift and bypass",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Run notes",
+          "columns": [
+            "Route and setting",
+            "Rise (cm)",
+            "Handoff?",
+            "Longest pause (s)",
+            "Finish or first failure",
+            "Elapsed (s)"
+          ],
+          "rows": 8,
+          "widths": [
+            0.19,
+            0.12,
+            0.14,
+            0.15,
+            0.25,
+            0.15
+          ],
+          "row_height_pt": 33
+        },
+        {
+          "kind": "fields",
+          "title": "First scored run",
+          "fields": [
+            {
+              "label": "Preferred route and setting. Give its finish count and weakest measured margin.",
+              "lines": 2
+            },
+            {
+              "label": "Fallback and measured time to reset (s)",
+              "lines": 1
+            }
+          ]
+        }
+      ]
+    },
+    "question": "The lift finishes four times for 289 each and fails once before handoff for 14. A bypass reliably scores 239. What average did the lift earn, and how would a stall after handoff instead change the comparison?",
+    "answer": "The four finishes and failed handoff total 1,170, an average of 234. If the single failure happens after handoff, its score rises by 50 and the average becomes 244. Failure location changes the decision even with the same finish count. Five attempts give little evidence about performance on a different table."
+  },
+  {
+    "id": "loop",
+    "title": "Build the loop to a measurable definition",
+    "chapter": "Add scoring features",
+    "deck": "Keep the scoring height separate from the physics radius.",
+    "panels": [
+      [
+        "",
+        "First form a smooth open loop on a separate board. The loop must be continuously concave from the point of intersection (POI) back to that point. Viewed side-on, the track appears to cross itself; the two track sections must physically touch there. Label the POI and label the measured <b>vertical</b> separation from it to the highest inside point with the value in centimeters. It is not track length, outside diameter or the starting hill height. A successful 12.8 cm loop earns 3 × 12 = 36 points. The ball must stay in contact around the loop while unsupported from below at the top. Before fixing the track in place, move the stopped ball from the first pass at the point of intersection to the return pass. Check that a supervisor could easily lift it out anywhere along that path, including the lower half. An enclosed approach or exit outside the loop can be used if the ball stays visible. Only the first loop attempt can count."
+      ],
+      [
+        "",
+        "What sets the release height? At the top of an ideal circular path of ball-center radius R, gravity and the track's downward push provide centripetal acceleration. At the contact threshold the track’s push is zero, and the squared speed equals gR. On one smooth rolling surface, a solid sphere rolling without slipping has kinetic energy 0.7mv². Its center rises 2R from bottom to top, so an ideal release from rest needs to start at least 2.7R above the bottom of that path. For a ball riding on two rails, use the next lesson’s contact-spacing calculation. Real joints, rolling losses, noncircular loops and lateral motion change the result. This estimate is a starting point, <b>not</b> the official scoring measurement. If the ball falls inward near the top, try more entry speed or a smaller top radius; if it leaves sideways at entry, inspect alignment before increasing height. Changing an upstream time-delay section can affect both."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "R3",
+      "FAQ"
+    ],
+    "figures": [
+      {
+        "file": "figures/loop-height.svg",
+        "caption": "Separate diagrams for the track height that earns points, the ball-center radius, and the forces at the top.",
+        "alt": "Separate diagrams for the track height that earns points, the ball-center radius, and the forces at the top.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 1
+      }
+    ],
+    "question": "Your first loop is 18.8 cm high and the ball skips off its track just before the top. The ball stays inside the device, finishes a second higher loop and crosses Finish. How many loop points do you record?",
+    "answer": "Zero. The first loop is the one eligible for scoring and the ball must remain in contact. A successful later loop does not replace it. The finish can still earn its usual points if the other requirements were met."
+  },
+  {
+    "id": "two-rail-loop",
+    "title": "Estimate release height for two rails",
+    "chapter": "Add scoring features",
+    "deck": "",
+    "panels": [
+      [
+        "Why contact spacing changes the calculation",
+        "A ball that rolls on two edges touches the track higher on its sides than it would on a smooth channel. The ball can spin faster at the same forward speed. This matters when a short ramp has to supply enough energy for the ball to stay against the track at the top of a loop."
+      ],
+      [
+        "",
+        "Keep four measurements separate:"
+      ],
+      [
+        "Measure the ball and the contact chord",
+        [
+          "<b>Ball radius, r:</b> center to the surface of the ball. For a 16 mm ball, r = 8 mm.",
+          "<b>Effective rolling radius, ρ:</b> center to the midpoint of the contact chord. If the actual contact points are 2b apart, then ρ² = r² − b². Use the contact spacing, not the outer width of the rails.",
+          "<b>Ball-center loop radius, R:</b> radius of the path followed by the center. In this ideal symmetric circular loop, the contact midpoint is on a concentric circle of radius R₀, so R = R₀ − ρ.",
+          "<b>Scored loop height:</b> an event measurement from the marked point of intersection to the highest inside point of the loop. This is not a diameter taken from the ball-center path. Check the current rules for the full measurement and contact conditions."
+        ]
+      ],
+      [
+        "",
+        "At the top, the track is just about to lose contact in the ideal model when the required inward acceleration equals gravity: v²/R = g. The ball has climbed 2R from the bottom, and it still needs energy for both forward motion and spin. It is a uniform solid sphere, so its rotational inertia uses the full ball radius r, while its angular speed is v/ρ for ideal rolling at both contacts. With no energy loss, the release height above the bottom-center position is <b>h = [2.5 + 0.2(r/ρ)²] R</b>."
+      ],
+      [
+        "",
+        "Both rows use an 80 mm contact midpoint path radius. The <b>14.2 mm difference</b> is not a recommended ramp margin. It is an ideal comparison at this geometry. Slipping, an imperfect entry seam, and flexing supports all change the real result. At b = r, the effective rolling radius becomes zero and the no-slip formula breaks down; the formula is not an argument for widening the gap."
+      ],
+      [
+        "",
+        "Use the same ball, release method, entry alignment, and support plane. Swap only the prepared loop cross-section; check the actual contact geometry of each. Keep the test area clear and catch failed runs. At a few marked release heights, repeat releases without a push. Record three observations separately: <b>top contact</b>, <b>clean exit</b>, and <b>finish-line crossing</b>. Then compare repeatable runs with the ideal center height. Keep that measurement separate from the official POI-to-top scoring measurement."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "UCSB"
+    ],
+    "figures": [
+      {
+        "file": "figures/two-rail-contact.svg",
+        "caption": "Track cross-sections at the bottom of the loop. One continuous surface touches the sphere directly below its center. Two symmetric rails touch the same sphere at two higher points. Half the distance between those points is b. The line from the center to either point has length r; perpendicular distance to the chord is ρ.",
+        "alt": "Track cross-sections at the bottom of the loop. One continuous surface touches the sphere directly below its center. Two symmetric rails touch the same sphere at two higher points. Half the distance between those points is b. The line from the center to either point has length r; perpendicular distance to the chord is ρ.",
+        "width_pt": 445,
+        "height_pt": 220,
+        "after_panel": 0
+      }
+    ],
+    "tables": [
+      {
+        "headers": [
+          "Contact geometry for a 16 mm ball",
+          "Effective rolling radius ρ",
+          "Center path radius R",
+          "Ideal release height h",
+          "Ideal top speed"
+        ],
+        "rows": [
+          [
+            "Continuous surface, b = 0",
+            "8.00 mm",
+            "72.00 mm",
+            "194.4 mm",
+            "0.840 m/s"
+          ],
+          [
+            "Two contacts 10 mm apart, b = 5 mm",
+            "6.24 mm",
+            "73.76 mm",
+            "208.6 mm",
+            "0.851 m/s"
+          ]
+        ]
+      }
+    ],
+    "question": "Which number belongs on the competition loop label: the vertical distance from the POI to the highest inside point, or the ball-center radius?",
+    "answer": "Use the measured vertical distance. The ball-center path radius belongs in the release model, not on the event label."
+  },
+  {
+    "id": "rehearsal",
+    "title": "Rehearse the eight minutes",
+    "chapter": "Prepare to compete",
+    "deck": "Practice setup, reset, and the two official runs.",
+    "panels": [
+      [
+        "",
+        "Impound the device, balls, non-electronic tools, spares and calibration notes. Rehearse on a different table without the shop jig. One teammate handles the track and reset. The other records the target and checks legality. Swap roles once. Regionals use 5 s target steps, states 2 s and nationals 1 s. The FAQ allows a separate electronic practice stopwatch during setup. Declare each scorable run before releasing the ball and keep hands off the device during it."
+      ],
+      [
+        "",
+        "Bank the setting most likely to finish. At a 45 s target a stall can cost 225 time points, more than any single lift bonus. Use a previously calibrated shorter route for a completed run that was too slow. After a stall, inspect the first failure before changing other settings. Have the second run ready before eight minutes expire. A scorable run started in time can finish afterward, and official measurement time is excluded. Review the recorded results with the supervisor. Leave all impounded materials with the supervisor if filing an appeal."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R2",
+      "FAQ"
+    ],
+    "question": "At 6:40 of your setup window, the first official run has stalled and the previous tested route takes 45 s. Switching and resetting take 48 s together. Can you start a second scorable run before time expires?",
+    "answer": "Yes in this example. A 48 s reset takes you to 7:28, leaving 32 s to declare and start the run. A scorable run begun in time can finish after 8:00. Leave time for the supervisor to call the start."
+  },
+  {
+    "id": "previous-seasons",
+    "title": "Read old designs like an engineer",
+    "chapter": "Prepare to compete",
+    "deck": "Reuse old ideas that solve this year’s problems.",
+    "panels": [
+      [
+        "",
+        "For a 2024 coaster, keep the track and reset techniques that worked. Recheck the loop across its whole path for easy ball removal. Gaps and logs have no separate points in 2027. The size score now uses all three dimensions, and an incomplete finish gets zero time points. The event’s season comparison documents changes back to 2018."
+      ],
+      [
+        "",
+        "The 2023 National Tournament photo shows stacked straights sharing uprights. Try two switchbacks on common supports, then measure whether adjusting one changes the other’s slope."
+      ],
+      [
+        "Watch the transfer and reset",
+        "The organizer’s current video shows a handheld pencil release and access to the stacked runs. Andrew Gatt’s 2024 card prototype shows a ball moving from a sloped deck into a narrow channel. Test your own transfer at two entry speeds and again after refitting it."
+      ]
+    ],
+    "sources": [
+      "R1",
+      "R4",
+      "R2",
+      "FAQ",
+      "PHOTO",
+      "video-current",
+      "video-card"
+    ],
+    "question": "An old device has a reliable route and gains extra seconds through a short airborne gap. What evidence would make you retain that gap for 2027?",
+    "answer": "Only a repeatable timing or fit benefit is worth the extra joint and landing. Run the gap against a continuous route at the same target, then compare finish count, spread and reset time. The gap itself adds no points and the ball must stay visible."
+  }
+]

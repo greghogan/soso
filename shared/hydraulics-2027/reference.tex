@@ -1,0 +1,154 @@
+\RequirePackage{fix-cm}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.62in,top=.52in,bottom=.65in,footskip=23pt]{geometry}
+\usepackage{amsmath,array,tabularx,multicol,enumitem,tikz}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Hydraulics @@DIVISION@@}{2027}{@@PAGES@@}{hydraulics-@@SLUG_DIVISION@@}
+\examindexfooter
+\hypersetup{pdftitle={Hydraulics @@DIVISION@@: 2027 featured trial reference}}
+\setlength{\parskip}{4pt}
+\setlength{\columnsep}{24pt}
+\setlength{\emergencystretch}{12pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\newcommand{\entry}[2]{\textbf{#1}\enspace #2\par}
+\newcommand{\formula}[1]{\par\(\displaystyle #1\)\par}
+\newcommand{\lec}[2]{\hyperlink{exam-page-#1}{\textbf{#1. #2}}}
+\begin{document}
+\fontsize{11.2}{14}\selectfont
+\raggedright
+\examheading{1 · Density, static pressure and flotation}{Featured trial · Choose the quantity before substituting the numbers}
+\begin{tabularx}{\linewidth}{@{}p{.37\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{Question}&\textbf{Find it here}\\\hline
+How much sinks? Does a deeper point feel more pressure?& Below: buoyancy, stability, gauge pressure and depth.\\
+Force and stroke through a syringe pair?& \lec{2}{Gas laws and syringe tradeoffs}.\\
+Has the battery finished? Should we use an adjustment?& \lec{3}{Run procedure and scoring}.\\
+@@FLOW_INDEX@@
+\end{tabularx}
+\begin{multicols}{2}
+\examsection{\href{https://openstax.org/books/college-physics-2e/pages/11-introduction-to-fluid-statics}{Density and pressure}}
+\entry{Choose denominator}{Mass density $\rho=m/V$. Number density uses count per volume. Areal density uses a per-area denominator. Relative density divides by a stated reference and has no units.}
+\formula{1\,\mathrm{g/cm^3}=1000\,\mathrm{kg/m^3}}
+\entry{Hollow or mixed object}{For overall flotation use mass divided by external displaced volume at full immersion; do not confuse that with the density of the constituent material.}
+\formula{p=p_{\mathrm{surface}}+\rho gh}
+\entry{Depth sign}{Use depth downward from the liquid surface, absolute pressure for a gas law, and a pressure difference for an unbalanced force. At the same height in one connected liquid at rest, pressure is the same regardless of container shape.}
+\entry{Force from pressure}{For a uniform net pressure perpendicular to the face, $F=\Delta p\,A$. Same pressure on different face areas gives different forces.}
+\columnbreak
+\examsection{Buoyancy and stability}
+\formula{F_b=\rho_{\rm fluid}gV_{\rm displaced}}
+\entry{Floating}{At equilibrium without other vertical forces, the weight of displaced fluid equals the object weight. Floating does not necessarily mean displacing the object's entire volume.}
+\entry{Worked example}{A closed solid body of mean density $650\,\mathrm{kg/m^3}$ floats in $1000\,\mathrm{kg/m^3}$ water. Force balance gives $65\%$ of its total external volume submerged. If forced fully under while held still, extra force must point downward.}
+\entry{Tipping}{Weight acts through the center of mass. Buoyancy acts through the center of displaced volume. Check how the buoyancy line shifts as the body tilts: a righting moment opposes a small tilt. Upright equilibrium alone does not guarantee stability.}
+\examsection{Read the units}
+\entry{Pressure}{One pascal is one newton per square meter; $1\,\mathrm{kPa}=1000\,\mathrm{Pa}$.}
+\entry{Volumes}{One mL is one cm$^3$; $1\,\mathrm L=10^{-3}\,\mathrm{m^3}$.}
+\end{multicols}
+\clearpage
+\examheading{2 · Gas laws and syringe tradeoffs}{Absolute kelvin for gas laws; gauge difference for net mechanical force}
+\begin{multicols}{2}
+\examsection{Look up the constraints first}
+\formula{pV=nRT}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\textbf{Held fixed}&\textbf{Relationship}\\\hline
+$n,T$ & Boyle: $pV$ constant.\\
+$n,p$ & Charles: $V/T$ constant.\\
+$n,V$ & Gay-Lussac: $p/T$ constant.\\
+$p,T$ & Avogadro: $V/n$ constant.\\\hline
+\end{tabularx}
+\entry{\href{https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law}{Absolute values}}{Use absolute pressures and kelvin; match pressure and volume units to $R$. Gauge pressure of zero does not mean no gas.}
+\entry{Example}{Constant-volume gas warmed from 300 K to 330 K: absolute pressure goes up 10\%; the gauge value increases by the same absolute pressure increment, not necessarily by 10\%.}
+\examsection{Viscosity is not density}
+\entry{Viscosity}{Resistance to shearing. Denser does not necessarily mean more viscous. Narrow passages can take considerable pressure to sustain flow.}
+\entry{Bernoulli intuition}{Along a level ideal streamline, faster flow trades with lower static pressure at fixed total head. A real restriction also dissipates energy. Don't infer a static syringe's force from flow speed.}
+\columnbreak
+\examsection{What travels down the tube?}
+For an ideal incompressible pair at the same height, a pressure increment is transmitted through the liquid. With area $A=\pi d^2/4$:
+\formula{\frac{F_{\rm out}}{F_{\rm in}}=\frac{A_{\rm out}}{A_{\rm in}},\quad
+\frac{x_{\rm out}}{x_{\rm in}}=\frac{A_{\rm in}}{A_{\rm out}}}
+\entry{Tradeoff}{A 10 mm driver and 20 mm follower give 4 times the force and a quarter of the stroke. If the input is 8 N through 36 mm, output is ideally 32 N through 9 mm. A linkage needing 12 mm can't use that stroke as-is.}
+\entry{Geometry}{Use piston inside diameters, not tube diameter or syringe capacity. Piston travel and horizontal pusher travel need not match. Evaluate available stroke before making a force claim.}
+\entry{Springy, then moves}{Trapped air or elastic tubing can consume initial stroke.}
+\entry{Stalls under load}{Check stiction, linkage angle, available force and hard stops. Slow in both directions can come from a small or kinked tube.}
+\entry{Energy sanity check}{Ideal input and output work match for a complete force/displacement pair; real seals and fluid resistance dissipate energy.}
+\end{multicols}
+\examsection{Force and stroke change together}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small]
+  \fill[SOSOExamAccent!15] (-2.6,0) rectangle (-1.50,.45);
+  \fill[SOSOExamAccent!15] (1.50,0) rectangle (2.75,.85);
+  \draw[thick] (-2.70,.46)--(-1.50,.46)--(-1.50,0)--(-2.70,0);
+  \draw[thick] (2.85,.85)--(1.50,.85)--(1.50,0)--(2.85,0);
+  \draw[very thick] (-2.57,.02)--(-2.57,.44) (2.70,.02)--(2.70,.83);
+  \draw[very thick] (-3.10,.23)--(-2.57,.23) (2.70,.43)--(3.15,.43);
+  \draw[line width=4pt,SOSOExamAccent!33] (-1.5,.23) .. controls (-.4,.23) and (-.7,-.65) .. (0,-.65) .. controls (.7,-.65) and (.4,.43) .. (1.5,.43);
+  \draw[->] (-3.30,.63)--(-2.27,.63);
+  \draw[->] (2.70,1.02)--(3.14,1.02);
+  \node[align=center] at (-2.1,-.54){small driver\\longer stroke};
+  \node[align=center] at (2.2,-.54){large follower\\shorter stroke};
+  \node[align=center] at (0,-.97){flexible tubing};
+\end{tikzpicture}
+\end{center}
+The driver moves by hand; fluid-volume displacement moves the follower. For the same input force, a larger follower raises output force while reducing travel.
+\clearpage
+\examheading{3 · Battery decisions and scoring}{Featured trial · \href{https://www.soinc.org/rules-2027}{Supplied 2027 rules @@RULE_PAGES@@}; confirm your tournament offers this event}
+\begin{multicols}{2}
+\examsection{Before and during the run}
+\begin{itemize}[leftmargin=1em,itemsep=2pt,topsep=2pt]
+\item Water must already be sealed. Impound the device, tools and spares. Use only permitted manual hydraulic actuation, no batteries, springs, or rubber bands for stored energy.
+\item After seeing the layout, do not swap parts expected to contact the batteries. Setup is 1 minute; batteries are placed afterward.
+\item Start hands-off, with contact part aligned with or past the finish line and required base contact inside its box. Normal run: only control syringes touched.
+\item Up to 3 minutes run. A leak stops the run; a leak before it prevents testing. At most two penalized adjustments for a jam/failure, with no batteries moved by the adjustment. Timer keeps running.
+\end{itemize}
+\examsection{Read the finish right}
+\entry{Finish zone}{A movable battery must pass the finish line without touching that line or the device box.}
+\entry{Goal box}{To earn bonus the battery must be fully within the goal box.}
+\entry{Unmovable battery}{Keep it upright and touching the start line.}
+\entry{Worked position}{Three finish, two entirely in goal, two upright, no unmovable displacement, one adjustment: battery subtotal $9+4+4-4=13$.}
+\columnbreak
+\examsection{Score table}
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{Battery component}&\textbf{Points}\\\hline
+Movable battery in finish zone, each&$+3$\\
+Movable battery entirely in goal box, each&$+2$\\
+Movable battery upright in finish zone, each&$+2$\\
+Displaced unmovable battery&$-7$\\
+Adjustment, each&$-4$\\\hline
+\end{tabularx}
+Floor net battery subtotal at zero. Finish all three with no leak to earn time score. An incomplete run or leak gets a 4-minute record and zero time points.
+\formula{\mathrm{ES}=40\,E/E_{\rm best}}
+\formula{\mathrm{TS}=9\,t_{\min}/t_{\rm team}\quad\text{if qualifying}}
+\entry{Worked timing}{A valid 75 s run against a fastest time of 60 s gives 7.2 before any device penalties. One movable battery still touching the finish line changes both the battery tally and time eligibility.}
+\entry{Device multipliers}{Remaining construction violations: $0.7$ each, except prohibited stored-energy violation zeros BS/TS. Competition violations: $0.9$ each. Missing impound: $0.5$. Apply to BS and TS, not ES.}
+\entry{Farthest-battery wording}{The run procedure mentions a farthest-battery bonus, but the scoring section specifies none. Confirm with the supervisor rather than assuming extra points.}
+\entry{Review before leaving}{Read back finish, orientation, goal, displacement, adjustments and run time before signing off on Part II data.}
+\end{multicols}
+\examsection{Read the floor marks before counting points}
+\begin{center}
+\begin{tikzpicture}[x=.95cm,y=.95cm,>=stealth,font=\small]
+\fill[SOSOExamAccent!10] (0,0)--(64:3.15)--(3.35,2.83)--(3.35,.16)--cycle;
+\draw[semithick] (-1.70,-1.65) rectangle (1.70,0);
+\node at (0,-1.02){25 cm device box};
+\fill (0,0) circle (1.4pt) node[below=.13cm,fill=white,inner sep=1pt]{front midpoint};
+\draw[very thick] (0,0)--(124:3.15) node[above]{start line};
+\draw[very thick] (0,0)--(64:3.15) node[above]{finish line};
+\draw (64:.91) arc[start angle=64,end angle=124,radius=.91];
+\node at (94:1.21) {\scriptsize \(60^\circ\)};
+\begin{scope}[rotate=64]
+\draw[thick] (1.05,0) rectangle (2.10,-1.05);
+\node[rotate=-26] at (1.54,-.51) {goal};
+\end{scope}
+\foreach \r in {.64,1.30,2.00,2.75}{\fill[white] (124:\r) circle (2.7pt);\draw[semithick] (124:\r) circle (2.7pt);}
+\fill (124:2.00) circle (1.3pt);
+\node[align=left,anchor=east] at (-1.65,2.05){marked\\unmovable};
+\draw[->] (-1.60,1.91)--(124:2.00);
+\node[align=left,anchor=west] at (2.7,1.08){finish\\zone};
+\draw[->] (2.35,1.29)--(1.72,1.45);
+\node[anchor=west,align=left] at (-4.70,-.72){Nationals example\\not to scale};
+\end{tikzpicture}
+\end{center}
+Measure from the marked midpoint along the finish line. One side of the 10 cm goal box spans the 10 cm and 20 cm marks. The travel wedge is \(45^\circ\) at Regionals/States and \(60^\circ\) at Nationals.
+@@FLOW_PAGE@@
+\end{document}
+
+

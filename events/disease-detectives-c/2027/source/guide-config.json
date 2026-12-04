@@ -1,0 +1,62 @@
+{
+  "name": "Disease Detectives C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "disease-detectives-study.json",
+      "Study guide",
+      "Interpret population patterns, test hypotheses and evaluate prevention."
+    ]
+  ],
+  "compact_print_sources": true,
+  "covers": {
+    "study": "../../disease-detectives-b/2027/source/figures/disease-detectives-cover.svg"
+  },
+  "cover_purposes": {
+    "study": "Build a case from surveillance records, study comparisons and evidence of prevention."
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "source_imports": [
+    {
+      "file": "events/disease-detectives-b/2027/source/source-registry.json",
+      "ids": [
+        "DD-HAND1",
+        "DD-FIELD",
+        "DD-DESIGN",
+        "DD-ANALYSIS",
+        "DD-PRINCIPLES",
+        "DD-SURVEILLANCE",
+        "DD-ED",
+        "DD-FOOTBALL",
+        "DD-CO",
+        "DD-HILL",
+        "DD-EVANS",
+        "DD-DAG",
+        "DD-GRADE",
+        "DD-PULSE",
+        "DD-SNOW",
+        "DD-VE"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "path": "interactives/compare-risks.html",
+      "title": "Who was in each group?",
+      "description": "Change the mix of hot and cool practice. Compare crude, stratified and standardized injury risks."
+    }
+  ],
+  "interactive_rules_reference": "Division C manual, printed C22–C23",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "The offline activity varies group composition so you can compare crude and standardized injury risks."
+  },
+  "interactive_runtime": "../../disease-detectives-b/2027/source/interactives/runtime",
+  "cover_questions": {
+    "study": "What explains the pattern of cases?"
+  }
+}

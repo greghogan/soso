@@ -1,0 +1,32 @@
+{
+  "name": "Dynamic Planet B",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "dynamic-planet-study.json",
+      "Study guide",
+      "Use real maps, gages, and lake profiles to explain how fresh water moves."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/freshwater-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Where will the water go?"
+  },
+  "cover_purposes": {
+    "study": "Trace water from ridgeline to river, then work out what happens beneath the surface."
+  },
+  "compact_print_sources": true,
+  "models": [
+    {
+      "path": "interactives/lake-profiles.html",
+      "title": "Deep Creek Lake profile station",
+      "description": "Compare measured temperatures and oxygen by depth at two sites, then defend a claim about turnover."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "The offline reader includes a station that calculates temperature and oxygen changes between measured depths."
+  }
+}

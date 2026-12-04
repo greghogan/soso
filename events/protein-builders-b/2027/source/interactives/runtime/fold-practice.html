@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protein fold rehearsal · {{event_name}}</title>
+<link rel="stylesheet" href="fold-practice.css">
+<script src="fold-data.js" defer></script>
+<script src="fold-practice.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to rehearsal</a>
+<nav aria-label="Guide navigation"><a href="../index.html">Guide home</a><a href="../study-guide.html">Study guide</a><a href="../build-guide.html">Build guide</a><a href="../../exam-reference.pdf">Exam reference PDF</a></nav>
+<main id="main">
+<header class="hero">
+<p class="edition">{{event_name}} · 2027</p>
+<h1>Protein fold rehearsal</h1>
+<p>Build the sequence on a practice tie. Check where the clips go, which contacts the chemistry supports, and how to explain the fold in writing.</p>
+</header>
+<nav class="jump" aria-label="Practice sections"><a href="#case">Choose a case</a><a href="#position">Check spacing</a><a href="#contact">Check a contact</a><a href="#coordinate">Compare measured atoms</a><a href="#practice">Time a rehearsal</a></nav>
+
+<section class="card" id="case" aria-labelledby="case-title">
+<h2 id="case-title">Choose the structural context</h2>
+<label for="case-select">Practice case</label>
+<select id="case-select"></select>
+<p id="context"></p>
+<div class="legend"><strong>N-terminus</strong><span>Read in numbered order</span><strong>C-terminus</strong></div>
+<ol id="sequence" class="sequence" aria-label="Sequence from N to C"></ol>
+<label class="toggle"><input id="properties" type="checkbox"> Reveal side-chain properties</label>
+<details id="fold-key"><summary>See one acceptable arrangement</summary><p id="case-key"></p></details>
+</section>
+
+<div class="grid">
+<section class="card" id="position" aria-labelledby="spacing-title">
+<h2 id="spacing-title">Measure clip centers along the tie</h2>
+<form id="spacing">
+<label for="first">Start from the N end (cm)</label>
+<input id="first" type="number" step="any" min="0" max="100" required>
+<label for="position-pick">Clip position</label>
+<select id="position-pick"></select>
+<button type="submit">Check positions</button>
+</form>
+<p id="spacing-result" role="status"></p>
+</section>
+
+<section class="card" id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">Test a proposed contact</h2>
+<p>Assume conditions near neutral pH. Check both chemistry and placement before you flag it.</p>
+<form id="contact-form">
+<div class="fields">
+<div><label for="side-a">First residue</label><select id="side-a"></select></div>
+<div><label for="side-b">Second residue</label><select id="side-b"></select></div>
+</div>
+<label for="kind">Proposed interaction</label>
+<select id="kind"><option value="salt">Salt bridge</option><option value="ss">Disulfide</option><option value="pack">Nonpolar packing</option></select>
+<button type="submit">Check chemistry</button>
+</form>
+<p id="contact-result" role="status"></p>
+</section>
+</div>
+
+<div class="grid">
+<section class="card" id="coordinate" aria-labelledby="coordinate-title">
+<h2 id="coordinate-title">Compare measured cysteine positions</h2>
+<p>Both distances use hen egg-white lysozyme, PDB 1LYZ. The sequence count and both 3D measurements describe the same pair.</p>
+<label for="pair">Chain A cysteine pair</label>
+<select id="pair"></select>
+<dl class="measurements">
+<div><dt>Sequence steps</dt><dd id="steps"></dd></div>
+<div><dt>Alpha carbons</dt><dd id="alpha"></dd></div>
+<div><dt>Sulfur atoms</dt><dd id="sulfur"></dd></div>
+</dl>
+<details id="measurement"><summary>Check the archive annotation</summary><p id="bond"></p></details>
+<p class="fine"><a href="https://doi.org/10.2210/pdb1LYZ/pdb">Diamond and colleagues, PDB 1LYZ</a>. The coordinate file is CC0. Distances are calculated from chain A atom positions.</p>
+</section>
+
+<section class="card" id="practice" aria-labelledby="practice-title">
+<h2 id="practice-title">Rehearse in two stages</h2>
+<p>Set the physical model aside when the build stage ends. Answer without altering it. Use this for home practice.</p>
+<label for="phase">Practice stage</label>
+<select id="phase"><option value="30">Modeling · 30 minutes</option><option value="20">Written · 20 minutes</option></select>
+<p id="clock" aria-label="Time remaining">30:00</p>
+<div class="controls"><button id="run" type="button">Start timer</button><button id="reset" type="button" class="secondary">Reset</button></div>
+<p id="timer-status" role="status">Ready</p>
+<fieldset id="checklist"><legend>Self-check the build</legend>
+<label class="toggle"><input type="checkbox"> Sequence and spacing checked along the tie</label>
+<label class="toggle"><input type="checkbox"> N- and C-termini visible on the table</label>
+<label class="toggle"><input type="checkbox"> Wet and nonpolar regions suit the prompt</label>
+<label class="toggle"><input type="checkbox"> Flagged contact has the right chemical partners</label>
+</fieldset>
+</section>
+</div>
+<p class="fine">Rehearsal resource · {{rules_reference}} · checked {{rules_checked}}.</p>
+</main>
+</body>
+</html>

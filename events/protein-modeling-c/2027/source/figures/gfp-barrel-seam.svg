@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 370" role="img" aria-labelledby="title desc">
+<title id="title">The closing seam of an eleven-strand barrel</title>
+<desc id="desc">Viewed from the top, dot means toward you and cross means away. A and K are neighbors and both have dots. Their join is parallel.</desc>
+<rect width="700" height="370" rx="16" fill="white"/>
+<g font-family="sans-serif" fill="#142332">
+<text x="28" y="36" font-size="23" font-weight="700">GFP barrel: schematic end view</text>
+<circle cx="190" cy="206" r="101" fill="none" stroke="#88939b" stroke-width="2"/>
+<text x="190" y="202" font-size="16" text-anchor="middle">barrel</text><text x="190" y="223" font-size="16" text-anchor="middle">interior</text>
+<path d="M190 105 A101 101 0 0 0 135.4 121" fill="none" stroke="#142332" stroke-width="7"/>
+<circle cx="377" cy="153" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<circle cx="377" cy="153" r="4" fill="#142332"/>
+<text x="405" y="159" font-size="19">Points toward you</text>
+<circle cx="377" cy="198" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<path d="m372 193 10 10m0-10-10 10" fill="none" stroke="#142332" stroke-width="2"/>
+<text x="405" y="204" font-size="19">Points away from you</text>
+<path d="M362 247h30" stroke="#142332" stroke-width="7"/>
+<text x="405" y="254" font-size="19">K–A closing seam</text>
+<text x="405" y="280" font-size="17">Both point toward you: parallel.</text>
+<circle cx="190.00" cy="105.00" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<circle cx="190.00" cy="105.00" r="4"/>
+<text x="190.00" y="77.00" font-weight="700" font-size="18" text-anchor="middle">A</text>
+<circle cx="244.60" cy="121.03" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<path d="M239.60 116.03l10 10m0-10-10 10" fill="none" stroke="#142332" stroke-width="2"/>
+<text x="262.99" y="98.43" font-weight="700" font-size="18" text-anchor="middle">B</text>
+<circle cx="281.87" cy="164.04" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<circle cx="281.87" cy="164.04" r="4"/>
+<text x="312.80" y="155.92" font-weight="700" font-size="18" text-anchor="middle">C</text>
+<circle cx="289.97" cy="220.37" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<path d="M284.97 215.37l10 10m0-10-10 10" fill="none" stroke="#142332" stroke-width="2"/>
+<text x="323.63" y="231.21" font-weight="700" font-size="18" text-anchor="middle">D</text>
+<circle cx="266.33" cy="272.14" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<circle cx="266.33" cy="272.14" r="4"/>
+<text x="292.03" y="300.41" font-weight="700" font-size="18" text-anchor="middle">E</text>
+<circle cx="218.45" cy="302.91" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<path d="M213.45 297.91l10 10m0-10-10 10" fill="none" stroke="#142332" stroke-width="2"/>
+<text x="228.03" y="341.53" font-weight="700" font-size="18" text-anchor="middle">F</text>
+<circle cx="161.55" cy="302.91" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<circle cx="161.55" cy="302.91" r="4"/>
+<text x="151.97" y="341.53" font-weight="700" font-size="18" text-anchor="middle">G</text>
+<circle cx="113.67" cy="272.14" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<path d="M108.67 267.14l10 10m0-10-10 10" fill="none" stroke="#142332" stroke-width="2"/>
+<text x="87.97" y="300.41" font-weight="700" font-size="18" text-anchor="middle">H</text>
+<circle cx="90.03" cy="220.37" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<circle cx="90.03" cy="220.37" r="4"/>
+<text x="56.37" y="231.21" font-weight="700" font-size="18" text-anchor="middle">I</text>
+<circle cx="98.13" cy="164.04" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<path d="M93.13 159.04l10 10m0-10-10 10" fill="none" stroke="#142332" stroke-width="2"/>
+<text x="67.20" y="155.92" font-weight="700" font-size="18" text-anchor="middle">J</text>
+<circle cx="135.40" cy="121.03" r="15" fill="white" stroke="#142332" stroke-width="2"/>
+<circle cx="135.40" cy="121.03" r="4"/>
+<text x="117.01" y="98.43" font-weight="700" font-size="18" text-anchor="middle">K</text>
+</g></svg>

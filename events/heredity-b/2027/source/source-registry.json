@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "id": "GEN-RULE-B",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B29–B30"
+    },
+    {
+      "id": "GEN-MENDEL",
+      "title": "Experiments in Plant Hybridization",
+      "author": "Gregor Mendel",
+      "url": "https://cs.brown.edu/people/rblumber/MendelWeb/archive/Mendel.Experiments.html",
+      "locator": "Published 1866, first-generation hybrid variation and combinations of two traits"
+    },
+    {
+      "id": "GEN-PEA-R",
+      "title": "The wrinkled-seed character of pea",
+      "author": "M. K. Bhattacharyya and colleagues",
+      "url": "https://doi.org/10.1016/0092-8674(90)90721-P",
+      "locator": "Starch-branching enzyme and seed texture"
+    },
+    {
+      "id": "GEN-NHGRI",
+      "title": "Talking Glossary of Genomic and Genetic Terms",
+      "author": "National Human Genome Research Institute",
+      "url": "https://www.genome.gov/genetics-glossary"
+    },
+    {
+      "id": "GEN-CELLS",
+      "title": "Molecular Biology of the Cell",
+      "author": "Bruce Alberts and colleagues",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK21054/",
+      "locator": "The cell cycle, DNA maintenance and gene expression"
+    },
+    {
+      "id": "GEN-HWE",
+      "title": "Mendelian Proportions in a Mixed Population",
+      "author": "G. H. Hardy",
+      "url": "https://doi.org/10.1126/science.28.706.49"
+    },
+    {
+      "id": "GEN-MAIZE",
+      "title": "The Genetic Architecture of Response to Long-Term Artificial Selection for Oil Concentration in the Maize Kernel",
+      "author": "Cathy C. Laurie and colleagues",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1448749/",
+      "locator": "Abstract and study design"
+    },
+    {
+      "id": "GEN-SANGER",
+      "title": "DNA sequencing with chain-terminating inhibitors",
+      "author": "Frederick Sanger, Steven Nicklen and Alan Coulson",
+      "url": "https://doi.org/10.1073/pnas.74.12.5463"
+    },
+    {
+      "id": "GEN-MES",
+      "title": "The Meselson–Stahl Experiment",
+      "author": "Matthew Meselson and Franklin W. Stahl",
+      "url": "https://doi.org/10.1073/pnas.44.7.671",
+      "locator": "Density-shift experiment and predicted band patterns"
+    }
+  ]
+}

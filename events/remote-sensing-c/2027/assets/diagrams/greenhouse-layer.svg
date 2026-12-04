@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#234854"/>
+    </marker>
+  </defs>
+  <rect width="960" height="426" rx="16" fill="#f4f8f5"/>
+  <text x="39" y="44" fill="#223c47" font-weight="bold" font-size="23">Space</text>
+  <rect x="38" y="166" width="881" height="51" rx="7" fill="#c5dce0"/>
+  <rect x="38" y="350" width="881" height="46" rx="7" fill="#e7cfac"/>
+  <g fill="#223c47" font-size="23" font-weight="bold">
+    <text x="55" y="198">Infrared-absorbing layer</text>
+    <text x="55" y="379">Surface</text>
+  </g>
+  <g stroke="#234854" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M210 67V328" stroke-dasharray="8 7"/>
+    <path d="M499 329V236"/>
+    <path d="M690 238V327"/>
+    <path d="M690 150V65"/>
+  </g>
+  <g fill="#223c47" font-size="21">
+    <text x="224" y="88">238 W/m² absorbed solar</text>
+    <text x="475" y="293" text-anchor="end">476 W/m²</text>
+    <text x="475" y="320" text-anchor="end">surface infrared</text>
+    <text x="714" y="279">238 W/m²</text>
+    <text x="714" y="307">downward infrared</text>
+    <text x="714" y="94">238 W/m²</text>
+    <text x="714" y="121">outgoing infrared</text>
+  </g>
+</svg>

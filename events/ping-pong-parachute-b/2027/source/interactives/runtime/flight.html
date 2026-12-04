@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{event_name}} · Flight scoring and canopy descent</title>
+  <link rel="stylesheet" href="flight.css">
+  <script defer src="flight.js"></script>
+</head>
+<body>
+<main>
+  <h1>Flight scoring and canopy descent</h1>
+  <p class="lede">{{event_name}} · 2027</p>
+  <section>
+    <h2>Score two recorded flights</h2>
+    <p>Use the three timers’ readings from the applicable stop. Leave every timer blank for a flight that never occurred. Leave a restart from a launcher fault blank until there is a recorded flight.</p>
+    <form id="score-form" hidden>
+      <label class="single">Practice log
+        <select id="log">
+          <option value="complete">Complete</option>
+          <option value="incomplete" selected>Incomplete</option>
+          <option value="missing">Missing</option>
+        </select>
+      </label>
+      <div class="compare">
+        <fieldset data-flight="1">
+          <legend>Flight 1</legend>
+          <div class="timers">
+            <label>Timer 1 (s)<input class="timer" type="number" min="0" step="0.01" value="10.01"></label>
+            <label>Timer 2 (s)<input class="timer" type="number" min="0" step="0.01" value="9.84"></label>
+            <label>Timer 3 (s)<input class="timer" type="number" min="0" step="0.01" value="9.70"></label>
+          </div>
+          <label class="flag"><input type="checkbox" id="separated-1" checked> Payload separates</label>
+          <label class="flag"><input type="checkbox" id="ceiling-1"> Hits ceiling or attached object on ascent</label>
+        </fieldset>
+        <fieldset data-flight="2">
+          <legend>Flight 2</legend>
+          <div class="timers">
+            <label>Timer 1 (s)<input class="timer" type="number" min="0" step="0.01" value="8.84"></label>
+            <label>Timer 2 (s)<input class="timer" type="number" min="0" step="0.01" value="8.95"></label>
+            <label>Timer 3 (s)<input class="timer" type="number" min="0" step="0.01" value="9.10"></label>
+          </div>
+          <label class="flag"><input type="checkbox" id="separated-2"> Payload separates</label>
+          <label class="flag"><input type="checkbox" id="ceiling-2"> Hits ceiling or attached object on ascent</label>
+        </fieldset>
+      </div>
+      <button type="submit">Calculate score</button>
+      <output id="score-output" role="status"></output>
+    </form>
+    <p class="note">An ascending ceiling strike stops the timers immediately. On descent, timing stops when the separated payload comes to rest, including on a fixture. The other-flight tiebreak uses its adjusted score in the national workbook.</p>
+    <p class="source">Rules {{rules_reference}} · <a href="https://www.soinc.org/scoresheets">National scoresheet</a></p>
+  </section>
+  <section>
+    <h2>Compare descent after opening</h2>
+    <p>Enter the measured combined mass of the ball, tape, lines and canopy. This still-air model uses the octagon’s flat cut area and 1.20 kg/m³ air density. The chosen drag coefficient stands in for canopy shape and airflow. Compare cases with the same assumptions.</p>
+    <form id="descent-form" hidden>
+      <div class="dimensions">
+        <label>Octagon across flats (cm)<input required id="widthCm" type="number" min="0.01" step="any" value="36"></label>
+        <label>Center vent diameter (cm)<input required id="ventCm" type="number" min="0" step="any" value="0"></label>
+        <label>Payload mass (g)<input required id="massGrams" type="number" min="0.01" step="any" value="5.8"></label>
+        <label>Assumed drag coefficient<input required id="drag" type="number" min="0.01" step="any" value="0.9"></label>
+        <label>Height when fully open (m)<input required id="openingHeight" type="number" min="0.01" step="any" value="3.5"></label>
+      </div>
+      <button type="submit">Compare descent</button>
+      <output id="descent-output" role="status"></output>
+    </form>
+    <p class="note">The estimate uses steady descent from the opening height. Deployment delay, initial speed, swing and drafts require measurements. Use supervised flight records for launch decisions.</p>
+    <p class="source"><a href="https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv">NASA Glenn’s recovery model</a></p>
+  </section>
+  <noscript><p>Enable JavaScript to calculate the examples. The build guide explains both methods on paper.</p></noscript>
+</main>
+</body>
+</html>

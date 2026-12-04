@@ -1,0 +1,56 @@
+{
+  "name": "Experimental Design C",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "experimental-design-study.json",
+      "Study guide",
+      "Design a fair test, collect honest data, and make a claim you can defend."
+    ]
+  ],
+  "covers": {
+    "study": "../../experimental-design-b/2027/assets/diagrams/ed-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Can your design separate the effect you’re testing?"
+  },
+  "cover_purposes": {
+    "study": "Set repeatable conditions, trace each measurement and defend the result."
+  },
+  "introduction": "Design an on-site experiment and carry the same evidence through the report.",
+  "models": [
+    {
+      "path": "interactives/practice.html",
+      "title": "Timed cantilever investigation",
+      "description": "Plan four levels, open the raw records at the timed handoff, and evaluate a documented clamp slip."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "The offline cantilever practice opens the 16 training records at the 20-minute handoff. A five-minute practice mode uses the same sequence."
+  },
+  "compact_print_sources": true,
+  "division": "C",
+  "interactive_runtime": [
+    "../../experimental-design-b/2027/source/interactives/runtime",
+    "source/interactives/runtime"
+  ],
+  "interactive_assets": [
+    "assets/diagrams/ed-c-beam-setup.svg",
+    "assets/diagrams/ed-c-beam-graph.svg"
+  ],
+  "source_imports": [
+    {
+      "file": "events/experimental-design-b/2027/source/source-registry.json",
+      "ids": [
+        "E-CER",
+        "E-NIST-UNIT",
+        "E-JPL-PAPER",
+        "E07",
+        "E08",
+        "E09",
+        "E10"
+      ]
+    }
+  ]
+}

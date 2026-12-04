@@ -1,0 +1,446 @@
+{
+  "lesson_imports": {
+    "shared": "events/boomilever-b/2027/source/boomilever-build.json"
+  },
+  "lessons": [
+    {
+      "id": "boom-mission",
+      "chapter": "Competition geometry",
+      "title": "Build around the two outboard bearings",
+      "deck": "Learn the force path, check the actual fixture, then use repeated loads to choose a design.",
+      "panels": [
+        [
+          "What the team brings",
+          "Up to two competitors bring one joined wooden structure and Category B protective eyewear with the required Z87+ marking. There is no impound. Teams must explain how they designed and built the device. At an in-person tournament the supervisor supplies the apparatus, and teams may neither bring measurement or setup equipment nor measure or adjust that apparatus."
+        ],
+        [
+          "Which 2026 ideas carry forward",
+          "The chain-reach interval and outboard contact requirement carry forward. The 2027 empty loading block starts above the mounting-bolt centerline plane, replacing the old contact-depth height references. Division C can earn a 7,500 g scoring bonus. Test a prior design against the current block height and contact requirements. The order of the 2027 tiebreaks matters when structures score alike."
+        ],
+        [
+          "An efficient preparation sequence",
+          "Build an unloaded mockup on a supervised practice fixture first. Check the wall pads, central bolt saddle, seat and hanging assembly. Pick a base or bonus candidate after checking reaction loads and likely weak points. Rehearse the six-minute setup and load window with the exact division limits. Once check-in begins, keep the structure as presented and finish without outside assistance."
+        ]
+      ],
+      "question": "Your Division C design from 2026 contacts the wall legally but starts the block 8 mm below the bolt centerline. Which clearance should you change before a 2027 trial?",
+      "answer": "Raise the loading-block support enough that the bottom is above the bolt centerline with the complete empty assembly installed. Dry-fit the bolt and outboard feet again. Starting height is checked before sand; the block may descend below the plane during loading.",
+      "sources": [
+        "R01",
+        "R04",
+        "R05",
+        "R-2026"
+      ]
+    },
+    {
+      "id": "boom-fit",
+      "chapter": "Competition geometry",
+      "title": "Locate contact in three directions",
+      "deck": "The chain is near the centerline while the wall-bearing wood stays outside the central band.",
+      "panels": [
+        [
+          "Chain position and block support",
+          "Measure chain reach from the wall face to the chain centerline on your practice fixture. It must be 40–45 cm. The chain may be offset at most 2.5 cm to either side of center. The structure supports only the square loading block. Check that the eyebolt, wing nut, hook, chain and bucket can hang freely in the permitted assembly, with nothing else providing support."
+        ],
+        [
+          "Wall contact and the empty assembly",
+          "The two vertical width lines are 4 cm to either side of the bolt center. Every wood contact on the wall face during testing must remain outside the central band. The wood may rest on the prescribed bolt assembly near the middle. Keep it clear of the actual wall face there, and clear of the wall’s edges. The empty assembly’s block underside must start above the bolt centerline plane before any sand is added."
+        ],
+        [
+          "Base and bonus zones",
+          "With an otherwise compliant test, keep every wall contact clearly above the 15 cm line for the base geometry. For the bonus use only contacts clearly above the 10 cm line and hold 15,000 g total. A foot that reaches into the lower base zone loses the bonus opportunity. Contact below the base line puts a loadable entry in Tier 2. Choose measurable margins instead of locating the edge of a pad on a line."
+        ]
+      ],
+      "question": "A 12 mm-high pad is centered 95 mm below the bolt and has a square face. Does its center position establish the bonus geometry?",
+      "answer": "No. The lower edge is 101 mm below the bolt, past the 100 mm bonus line even before deflection. Check the entire contact patch during testing. The geometry may still satisfy the base boundary and the other requirements.",
+      "sources": [
+        "R01",
+        "R04",
+        "R07"
+      ],
+      "figure": {
+        "file": "assets/diagrams/boom-c-fit.svg",
+        "alt": "The outboard pads sit outside the center width band and above the base boundary. The shallower allowance is above the 10 cm line.",
+        "caption": "The drawing shows a base contact arrangement. Verify every bearing patch at the wall surface during a supervised test.",
+        "width_pt": 468,
+        "print_width_pt": 468,
+        "after_panel": 1
+      },
+      "worksheet": {
+        "id": "boomc-clearance",
+        "title": "Division C fit and reaction record",
+        "purpose": "Use on the practice bench with the empty loading assembly. Record actual dimensions before any supervised sand test.",
+        "paragraph_gap_pt": 2,
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Record the reference setup",
+            "fields": [
+              {
+                "label": "Frame ID, stock, structure mass (g), and practice wall ID",
+                "lines": 2
+              },
+              {
+                "label": "Head face clearance, chain reach and lateral offset (all mm)",
+                "lines": 2
+              },
+              {
+                "label": "Empty loading-block bottom relative to bolt plane (mm) and bucket floor clearance (mm)",
+                "lines": 2
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Wall bearing in millimeters",
+            "columns": [
+              "Contact",
+              "Closest edge to center",
+              "Lowest edge below bolt",
+              "Load at check (g)"
+            ],
+            "widths": [
+              0.17,
+              0.29,
+              0.3,
+              0.24
+            ],
+            "rows": 3,
+            "row_height_pt": 21
+          },
+          {
+            "kind": "fields",
+            "title": "Choose the next test",
+            "fields": [
+              {
+                "label": "Intended base or bonus zone, smallest clearance and any change under load",
+                "lines": 2
+              },
+              {
+                "label": "Expected first motion and one comparison to test it",
+                "lines": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "boom-fixture",
+      "chapter": "Competition geometry",
+      "include": "shared",
+      "print_page_start": false
+    },
+    {
+      "id": "boom-path",
+      "chapter": "Forces in a wide frame",
+      "title": "Balance reach against bearing depth",
+      "deck": "The shorter bonus depth increases the total horizontal reaction for an equal load.",
+      "panels": [
+        [
+          "Trace the forces through the frame",
+          "At the nose, the square block loads the seat. The compression legs push toward the wall pads, and the tension members pull against the bolt connection. The bolt supplies the upward reaction. The two outboard pads press horizontally against the wall. If the hook has lateral offset, it can also twist the frame and distribute unequal forces to the legs."
+        ],
+        [
+          "Derive the wall reaction",
+          "Take moments about the bolt’s vertical reaction line. The suspended weight W acts at horizontal distance L from that line. The combined horizontal reaction H of both bearing pads acts at vertical separation h below it. Neglecting frame weight, friction and torsion, balancing moments gives Hh = WL. The reach for the score is measured from the wall. In this calculation use the distance from the bolt reaction to the chain."
+        ],
+        [
+          "Worked comparison at full permitted load",
+          "Fifteen kilograms of total supported mass weighs about 147 N. For a chain at x = 425 mm and an assumed bolt reaction at x = 27 mm, the effective lever arm is 398 mm. With pad centers 125 mm below the bolt, H is about 468 N. Bringing the centers up to 82 mm raises H to about 713 N. Two equally loaded pads each see about half the total horizontal reaction. Do not assume equal sharing if the pads or frame twist."
+        ]
+      ],
+      "question": "At the same weight and reach, a team moves the pad centers from 125 mm below the bolt to 100 mm below. What is the modeled force ratio, and does 100 mm center depth satisfy the bonus geometry?",
+      "answer": "The force ratio is 125/100 = 1.25, a 25% increase. A finite-height pad centered on the line can contact below it, so the center dimension alone is not enough. Judge the entire patch and leave headroom for deformation.",
+      "sources": [
+        "R01",
+        "S03"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "H=\\frac{W\\,L}{h}",
+          "mathml": "<mi>H</mi><mo>=</mo><mfrac><mrow><mi>W</mi><mi>L</mi></mrow><mi>h</mi></mfrac>"
+        }
+      ],
+      "figure": {
+        "file": "assets/diagrams/boom-c-options.svg",
+        "alt": "At 147 N suspended weight and a 398 mm lever arm the two diagrams show 468 N combined reaction for 125 mm separation and 713 N for 82 mm separation.",
+        "caption": "These idealized loads help diagnose which connection needs testing. They give no load rating for the wood or a practice wall.",
+        "width_pt": 468,
+        "print_width_pt": 468,
+        "after_panel": 2
+      }
+    },
+    {
+      "id": "boom-stability",
+      "chapter": "Forces in a wide frame",
+      "include": "shared",
+      "print_page_start": false
+    },
+    {
+      "id": "boom-wood",
+      "chapter": "Build and compare two layouts",
+      "title": "Match wood stock to tension, compression and joints",
+      "deck": "Strength matters most at the rails and joints where the load changes direction.",
+      "panels": [
+        [
+          "Entry materials",
+          "Use solid wood and adhesive, with no loose or detachable pieces. Team-made wood laminations are allowed. Commercial plywood, composites, bamboo, paper, tape, paint or glue coatings are outside the wood rules. Use the adhesive to join fitted pieces. The October 1 Division C clarification permits laser-cut wood parts, subject to the same material rules."
+        ],
+        [
+          "Sort stock by job",
+          "Choose straight grain for the tension members and avoid short grain at their ends. Compare equal-length compression blanks of the same section by mass and straightness. A light stick that bends noticeably or has grain runout should not replace a straighter matched partner without a controlled test. Inspect the shoe and saddle wood for crushing or splitting at the bearing surfaces."
+        ],
+        [
+          "Make the joint test answer one question",
+          "Make two identical coupons with a measured overlap and the same wood lot and cure. Change only the adhesive or the overlap length. Prefer fit and clean surfaces to filling a gap. After supervised trials distinguish wood fiber tear from a clean bond separation. Save the failed specimen and label which side faced load."
+        ]
+      ],
+      "question": "The lightest compression stock curves across its narrow face. Why could it make the overall design less efficient?",
+      "answer": "An initial curve adds bending as axial compression grows. Early bowing can reduce supported load by more than the mass saved. Compare a matched straight pair and look for the first motion, not only the final fracture.",
+      "sources": [
+        "R01",
+        "R02",
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "id": "boom-baseline-datums",
+      "chapter": "Build and compare two layouts",
+      "title": "Lay out the wide ladder from fixed datums",
+      "deck": "The first build uses wide pads, a level seat and a braced pair of compression legs.",
+      "panels": [
+        [
+          "Draw a side view and a plan",
+          "Use x measured out from the wall, y left or right of center and z up from the bolt centerline. Set the chain at x = 425 mm, y = 0. Set the two rail tops 10 mm above the bolt plane and draw 4 mm-wide rails at y = ±18 mm from x = 405 to 445 mm. A 50 mm square block spans both rails. Confirm the centerline, seat overlap and hardware clearance with the actual block and full empty assembly."
+        ],
+        [
+          "Make the bearing faces wide and repeatable",
+          "For the base starting layout, set 10 mm-wide and 12 mm-high pad faces at y = ±56 mm and z = −125 mm. The nearest face edge is 51 mm from center and the lowest face edge 131 mm below the bolt, leaving nominal margins of 11 and 19 mm. Make both contact faces flat and square to the wall. The wood shoulders, diagonals and bolt saddle must not touch the wall inside the center band."
+        ],
+        [
+          "Transfer the paired member paths",
+          "Use 6 × 6 mm straight-grained compression stock and a trial pair of 3 × 5 mm tension strips. Draw the compression centerlines between the pads and a nose node near x = 408 mm, y = ±18 mm and z = +10 mm. The base projected center-to-center length is about 431 mm in three dimensions. Start with 460 mm blanks and fit the ends at the actual fixture. Tension blanks of 420 mm allow working stock for a centerline of about 381 mm from the saddle to the nose. Fit the member ends to the nose block below the rail tops rather than cutting from the centerline lengths alone. These are practice starting sections, not load-rated members."
+        ]
+      ],
+      "question": "A paper template gets 0.98 times smaller in both directions. What happens to the nominal reach and the pad’s lateral distance?",
+      "answer": "The reach becomes about 416.5 mm, but all contact margins also shrink and the jig may no longer match actual hardware. Measure a known length in both directions before cutting. Fabricate from the dimensions rather than relying on a shrunken print.",
+      "sources": [
+        "R01",
+        "R06",
+        "R07",
+        "S03"
+      ],
+      "figure": {
+        "file": "assets/diagrams/boom-c-baseline.svg",
+        "alt": "Side and plan views show the 425 mm chain reach, wide pads, level narrow loading seat, and lower compression members braced by cross ties.",
+        "caption": "The wide baseline uses 10 mm of nominal block-height margin and places pad centers 125 mm below the bolt. Recheck with the empty assembly installed.",
+        "width_pt": 468,
+        "print_width_pt": 468,
+        "after_panel": 0
+      }
+    },
+    {
+      "id": "boomc-saddle",
+      "chapter": "Build and compare two layouts",
+      "title": "Fit the bolt saddle and the loading seat",
+      "deck": "The saddle bears on the shaft while the head captures it as the tension members pull.",
+      "panels": [
+        [
+          "Make an open-bottom wooden saddle",
+          "On the unloaded practice wall, mark where the front nut and washer end and where the bolt head begins. As a first mockup, use a saddle about 6 mm thick in x, with its outer face bearing on the inside of the head in the settled position. On the nominal fixture that puts the saddle between x = 24 and 30 mm. Cut a centered 7–7.5 mm open-bottom slot for the nominal 6.35 mm shaft. Cut a rounded slot roof that bears on the shaft. The 17 mm nominal head overlaps the slot sides. Keep useful wood shoulders on both sides, check the grain at each side of the slot, and make the head’s bearing face fit without jamming."
+        ],
+        [
+          "Dry-fit at both fixture limits",
+          "The allowable head’s nearest face is 29–31 mm out from the wall. Dry-fit on a practice fixture set by an adult at each end of that interval. Make sure the saddle can be lowered onto the shaft, clear of the front nut and washer, and captured by the head without needing the wall for support. Set the jig’s stop from the seated saddle position so both outboard pads touch when the empty assembly draws the saddle against the head. Give the tension strips clean fitted lap surfaces on the saddle shoulders and bond them symmetrically. Mark the head contact location and look for compression or splitting after a supervised test."
+        ],
+        [
+          "Support only the loading block",
+          "The 4 mm rail pair on 36 mm centers gives a nominal 32 mm clear gap. Fit the actual 50 mm block and its centered hardware. The load should sit flat with both rail faces supporting the block. Confirm that the 1-inch nominal eye, chain and hook can move clear of the seat without bearing on a rail or brace. With the empty assembly hanging, check the block’s underside again."
+        ]
+      ],
+      "question": "The saddle fits the shaft without load, but it rests against the front washer when the structure is seated. What should the team check on the bench?",
+      "answer": "Check whether its slot roof truly bears on the shaft and whether the saddle sits between the front hardware and head without binding. Recheck in both permitted head positions. A hidden rubbing contact can move the apparent load path and mask a fit error.",
+      "sources": [
+        "R01",
+        "R06",
+        "S01",
+        "S02"
+      ],
+      "figure": {
+        "file": "assets/diagrams/boom-c-yoke.svg",
+        "alt": "Three views show the side of the bolt, the saddle slot that rests over the shaft, and the loading block spanning two rails that clear the eyebolt.",
+        "caption": "Start with an unloaded fitting piece. Check the real washer, head, block and eye instead of taking manufacturing tolerances from the schematic.",
+        "width_pt": 468,
+        "print_width_pt": 468,
+        "after_panel": 0
+      }
+    },
+    {
+      "id": "boom-jig",
+      "chapter": "Build and compare two layouts",
+      "title": "Assemble paired paths from the same stops",
+      "deck": "Brace the sides against lateral bowing and check the joint geometry before the adhesive cures.",
+      "panels": [
+        [
+          "Set up a full-scale practice jig",
+          "Draw both legs on a flat board with the actual wall and seat datums. Use wood blocks or removable PLA stops to check the paired parts against the same geometry. At the seat a 32 mm scrap spacer fits between the two rail faces. Print a single spacer or cut one from scrap, then measure it before making a pair. Jig pieces come off before the fit and load tests."
+        ],
+        [
+          "Construction sequence",
+          "1. Cut and mark paired compression legs and tension strips. Dry-fit their end angles with the saddle and pad shoes. 2. Join the lower legs with wood cross ties near x = 70, 125, 180, 235, 290, 345 and 385 mm. Cut each tie to actual gap and keep the ladder square to the plan. 3. Add wood diagonals across successive bays, alternating sides. Use fitted side triangles near x = 125, 235 and 345 mm to tie lower and upper paths where they need lateral restraint. 4. Fit the wood nose and rails so they are level and both contact the loading block. Leave the center hardware corridor open. 5. Check opposite diagonals, pad faces, saddle symmetry and nose height against the empty apparatus before a supervised load."
+        ],
+        [
+          "Read fit error before treating it as weak wood",
+          "On the jig, aim for the same paired dimensions and within 1 mm from the drawing at the rail-width checks. A twisted joint can leave one bearing pad unseated at a light load. Correct skew in the unloaded build. Follow the adhesive instructions during cure. Move to the empty assembly before any sand, and validate clearance and load sharing at a supervised fixture."
+        ]
+      ],
+      "question": "A completed frame touches on only one pad and the seat tilts. Which checks distinguish a short pad from a twisted frame?",
+      "answer": "Set it on the jig without force and compare both compression paths, diagonal lengths and pad-face angles against the datum. A localized pad-height error leaves the frame diagonals consistent. Diagonal and rail-height differences point toward twist or uneven joints.",
+      "sources": [
+        "R01",
+        "R06",
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "id": "boom-compare-baselines",
+      "chapter": "Build and compare two layouts",
+      "title": "Choose between base efficiency and bonus risk",
+      "deck": "Use equal-reach frames to separate a depth decision from a mass or joinery decision.",
+      "panels": [
+        [
+          "Build a shallower candidate after the base fit works",
+          "Keep the same nominal chain center, seat, left and right pad positions and central saddle. Move both pad centers to z = −82 mm for a bonus candidate. The lower edges of 12 mm-high pads are then 88 mm below the bolt. Redraw the compression path to the same nose, yielding about 420 mm center to center. Use the same stock lot and bracing stations to isolate depth. Use a second dry fixture check to verify the new brace angles and wall clearances."
+        ],
+        [
+          "Calculate the useful payoff",
+          "A hypothetical 18 g base holds 15,000 g and scores 833.3. A 22 g bonus candidate at the same supported load scores 1,022.7 with bonus. If the 22 g frame holds 14,000 g, it scores 636.4. With those masses it cannot match the base at any load short of bonus. The extra 4 g pays only if the shallower design reliably earns the bonus and remains in the same tier."
+        ],
+        [
+          "Look for a change you can measure",
+          "In the shallow design the compression assembly and bolt connection see higher horizontal reaction. Start by comparing measured pad contact, bracing deflection, first-motion location and structure mass under the same supervised load progression. If the foot rotates early, test the pad connection before adding mass throughout both rails. If the seat yields first, use the evidence to compare nose details in a separate trial."
+        ]
+      ],
+      "question": "A 20 g base and a 28 g bonus candidate both hold 15,000 g and fit their intended zones. What can you conclude from scoring, and what is still missing?",
+      "answer": "The base scores 750 and the bonus candidate about 803.6 if both are Tier 1. That shows a scoring opportunity in those cases. Repeated contact checks and separately built trials are needed to learn which result is repeatable.",
+      "sources": [
+        "R01",
+        "R06",
+        "R07",
+        "S03"
+      ],
+      "table": {
+        "headers": [
+          "Compare",
+          "Base starter",
+          "Bonus candidate"
+        ],
+        "rows": [
+          [
+            "Pad center depth",
+            "125 mm",
+            "82 mm"
+          ],
+          [
+            "Nominal lowest edge",
+            "131 mm",
+            "88 mm"
+          ],
+          [
+            "Full-load horizontal reaction",
+            "About 468 N",
+            "About 713 N"
+          ],
+          [
+            "Advantage",
+            "Greater leverage and initial fit margin",
+            "Can earn additional 7,500 g with a full hold"
+          ],
+          [
+            "Priority check",
+            "Twist or mid-bay bowing",
+            "Saddle bearing, pad roll and brace stiffness"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "boom-test",
+      "chapter": "Test, score, and revise",
+      "include": "shared",
+      "print_page_start": false
+    },
+    {
+      "id": "boom-score",
+      "chapter": "Test, score, and revise",
+      "title": "Score the hold, then check the tier",
+      "deck": "The bonus changes the numerator. The tier decides which set of entries the score ranks within.",
+      "panels": [
+        [
+          "Record the supported mass in grams",
+          "Record the combined loading assembly and sand, less any structure fragments, up to 15,000 g. The empty assembly itself can weigh up to 1,500 g. An entry unable to hold that assembly, able to be tested only unsafely, unable to fit or load, or missing proper eye protection receives participation scoring."
+        ],
+        [
+          "Apply the bonus and tier separately",
+          "A structure earns 7,500 g when wall contact stays above the 10 cm C bonus line and the supported load reaches 15,000 g. A loadable entry can receive the bonus despite a Tier 2 violation other than missing the base contact depth requirement. If a bonus-geometry structure holds less than 15 kg, record the supported mass with no bonus. It does not change tier solely because it failed to reach 15 kg."
+        ],
+        [
+          "Worked score and tiebreak",
+          "An 18.00 g structure that holds 15,000 g and meets the bonus geometry scores 22,500 ÷ 18.00 = 1,250. With base-only wall contacts, the same structure mass and hold score 15,000 ÷ 18.00 ≈ 833.3. Tier 1 ranks above Tier 2. For a scoring tie, use the lower structure mass first, then the closer check-in estimate of supported load."
+        ]
+      ],
+      "question": "One 15.00 g entry holds 15,000 g and stays above the bonus line but has an unrelated Tier 2 issue. A second 15.00 g entry with only base contacts is Tier 1 and holds 14,000 g. Which ranks first?",
+      "answer": "The second ranks first because it is Tier 1. The first could score 1,500 within Tier 2. The second scores about 933.3 within Tier 1. The bonus does not move an entry into the higher tier.",
+      "sources": [
+        "R01",
+        "R07",
+        "R-C-WORKBOOK"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "\\text{score}=\\frac{\\text{supported load}+\\text{earned bonus}}{\\text{structure mass}}",
+          "mathml": "<mtext>score</mtext><mo>=</mo><mfrac><mrow><mtext>supported load</mtext><mo>+</mo><mtext>earned bonus</mtext></mrow><mtext>structure mass</mtext></mfrac>"
+        }
+      ]
+    },
+    {
+      "id": "boomc-measured-case",
+      "chapter": "Test, score, and revise",
+      "title": "Read one measured failure and a tournament result",
+      "deck": "A strong efficiency score can coexist with an unproven bonus route.",
+      "panels": [
+        [
+          "The 2027 benchmark frame",
+          "In the published Balsa Engineering Division C bench trial, the result card at 4:24 reports 14.457 kg supported by a 9.411 g ladder frame. Dividing 14,457 by 9.411 gives about 1,536.2 with no bonus. The slow-motion view shows the frame still in place at 4:47. By 4:49 the lower ladder has rotated and wood near the wall end has opened. This view shows the progression without resolving which specific fiber or glue line initiated the failure."
+        ],
+        [
+          "The 2026 national result",
+          "Science Olympiad’s Division C results card at 2:18 reports 57 entries. Five held 15,000 g without a bonus and neither of the two bonus attempts earned it. The winner held 13,600 g with a 5.71 g structure, for the reported score of 2,382 without a bonus. The prior season used different starting block geometry and bonus values. Compare the measured mass and load as evidence of how a tight mass budget can affect the score."
+        ],
+        [
+          "Design a diagnostic comparison",
+          "The bench frame’s large supported mass does not tell us how often that design would repeat the result. Build two otherwise matched frames and change only the brace detail nearest the outboard pads. With a supervised rig, record overhead and side views from outside the exclusion area to distinguish contact lift, brace release and whole-frame twist. Keep the two raw results independently identified."
+        ]
+      ],
+      "question": "A builder proposes adding 1.0 g to the benchmark frame. What supported mass would restore its 1,536.2 no-bonus score, and what does that tell you about the upgrade?",
+      "answer": "A 10.411 g frame would need about 15,993 g to reach the same no-bonus ratio, beyond the 15,000 g score cap. That much added mass would require a different objective, such as a higher probability of a legal full-load bonus. The one trial gives no repeat rate or tested bonus geometry for that modified design.",
+      "sources": [
+        "R01",
+        "R-C-BENCH",
+        "R-C-NATIONAL",
+        "S01"
+      ]
+    },
+    {
+      "id": "boom-revise",
+      "chapter": "Test, score, and revise",
+      "include": "shared",
+      "print_page_start": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 352" role="img" aria-labelledby="title desc">
+  <title id="title">Match the breadboard holes to the schematic nodes</title>
+  <desc id="desc">Three rows on the left bank are P, M and N. R1 runs from A8 to A9. R2 runs from B9 to A10. The right bank is separated by a gap. The schematic uses the same three nodes.</desc>
+  <defs>
+    <g id="bank">
+      <rect x="0" y="-14" width="166" height="28" rx="12" fill="#dbe9e5" stroke="#7c9088"/>
+      <path d="M17 0h132" stroke="#6d807a" stroke-width="1.8"/>
+      <g fill="#fff" stroke="#213b36" stroke-width="2">
+        <circle cx="17" r="5"/><circle cx="50" r="5"/><circle cx="83" r="5"/><circle cx="116" r="5"/><circle cx="149" r="5"/>
+      </g>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="878" height="350" rx="12" fill="#fbfdfb" stroke="#bbc9c3"/>
+  <path d="M575 22v307" stroke="#bbc9c3"/>
+  <g fill="#172f2c" font-family="DejaVu Sans,sans-serif" font-size="17">
+    <text x="23" y="34" font-size="21" font-weight="bold">Breadboard · top view</text>
+    <text x="600" y="34" font-size="21" font-weight="bold">Schematic</text>
+    <g text-anchor="middle" font-size="16">
+      <text x="107" y="77">A</text><text x="140" y="77">B</text><text x="173" y="77">C</text><text x="206" y="77">D</text><text x="239" y="77">E</text>
+      <text x="342" y="77">F</text><text x="375" y="77">G</text><text x="408" y="77">H</text><text x="441" y="77">I</text><text x="474" y="77">J</text>
+      <text x="291" y="318">Center gap</text>
+    </g>
+    <use href="#bank" x="90" y="111"/><use href="#bank" x="325" y="111"/>
+    <use href="#bank" x="90" y="197"/><use href="#bank" x="325" y="197"/>
+    <use href="#bank" x="90" y="283"/><use href="#bank" x="325" y="283"/>
+    <path d="M291 89v208" stroke="#86968c" stroke-width="1.7" stroke-dasharray="5 6"/>
+    <text x="27" y="117">8</text><text x="27" y="203">9</text><text x="23" y="289">10</text>
+    <g fill="none" stroke="#784923" stroke-width="3">
+      <path d="M107 111v30m0 27v29M140 197v30m0 27v12h-33v17"/>
+      <rect x="99" y="141" width="16" height="27" fill="#f6dfbd"/>
+      <rect x="132" y="227" width="16" height="27" fill="#f6dfbd"/>
+    </g>
+    <text x="129" y="161">R1</text><text x="163" y="247">R2</text>
+    <g fill="#176b64" stroke="#164a44" stroke-width="1.5">
+      <circle cx="107" cy="111" r="5"/><circle cx="107" cy="197" r="5"/><circle cx="140" cy="197" r="5"/><circle cx="107" cy="283" r="5"/>
+    </g>
+    <text x="266" y="117">P</text><text x="266" y="203">M</text><text x="266" y="289">N</text>
+    <path d="M674 111v30m0 27v59m0 27v29" fill="none" stroke="#213b36" stroke-width="3"/>
+    <g fill="#f6dfbd" stroke="#784923" stroke-width="3">
+      <rect x="665" y="141" width="18" height="27"/><rect x="665" y="227" width="18" height="27"/>
+    </g>
+    <g fill="#176b64" stroke="#164a44" stroke-width="1.5">
+      <circle cx="674" cy="111" r="5"/><circle cx="674" cy="197" r="5"/><circle cx="674" cy="283" r="5"/>
+    </g>
+    <text x="697" y="117">P · Row 8</text><text x="697" y="203">M · Row 9</text><text x="697" y="289">N · Row 10</text>
+    <text x="697" y="161">R1</text><text x="697" y="247">R2</text>
+    <text x="23" y="336" font-size="15">Shaded strips connect the holes along each row.</text>
+  </g>
+</svg>

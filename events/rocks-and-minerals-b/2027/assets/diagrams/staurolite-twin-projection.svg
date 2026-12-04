@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 255" role="img" aria-labelledby="title description">
+  <title id="title">The same right-angle cross from two viewpoints</title>
+  <desc id="description">At left, a face-on cross has an angle of 90 degrees. At right, an oblique view compresses its height, so the acute angle in the image is 60 degrees. The physical angle remains 90 degrees.</desc>
+  <rect x="2" y="2" width="260" height="251" rx="16" fill="#f0f6f5" stroke="#aac2bd" stroke-width="2"/>
+  <rect x="278" y="2" width="260" height="251" rx="16" fill="#f0f6f5" stroke="#aac2bd" stroke-width="2"/>
+  <g fill="#163748" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="25" font-weight="bold">
+    <text x="132" y="37">Face-on</text>
+    <text x="408" y="37">Tilted</text>
+  </g>
+  <g fill="none" stroke="#163748" stroke-width="9" stroke-linecap="round">
+    <path d="M66 61l132 132M66 193L198 61"/>
+    <path d="M342 88.895l132 76.21M342 165.105l132 -76.21"/>
+  </g>
+  <g fill="none" stroke="#2b6b67" stroke-width="4">
+    <path d="M162.406 96.594A43 43 0 0 1 162.406 157.406"/>
+    <path d="M445.239 105.5A43 43 0 0 1 445.239 148.5"/>
+  </g>
+  <g fill="#163748" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="24">
+    <text x="132" y="229">90° in the image</text>
+    <text x="408" y="229">60° in the image</text>
+  </g>
+</svg>

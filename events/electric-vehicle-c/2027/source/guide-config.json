@@ -1,0 +1,39 @@
+{
+  "name": "Electric Vehicle C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "build",
+      "electric-vehicle-build.json",
+      "Build guide",
+      "Build a precise push-and-return vehicle and rehearse both attempts."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/vehicle-cover.svg"
+  },
+  "image_led_covers": [
+    "build"
+  ],
+  "cover_questions": {
+    "build": "How precisely can you push and return?"
+  },
+  "cover_purposes": {
+    "build": "Build a bidirectional car, measure the bottle margin and rehearse two runs."
+  },
+  "introduction": "Build a rigid bidirectional vehicle, calibrate the rear point and compare bottle clearance with stopping precision.",
+  "models": [
+    {
+      "path": "interactives/rehearsal.html",
+      "title": "Run score and bottle route",
+      "description": "Plan the push and return, then compare two official-style run scores."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Plan the push and return, then compare two official-style run scores."
+  },
+  "interactive_rules_reference": "2027 Division C manual, C26–C31, the team checklist and national clarifications",
+  "interactive_rules_checked": "30 November 2026",
+  "compact_print_sources": true
+}

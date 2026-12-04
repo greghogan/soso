@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img">
+  <title>A shaped practice backbone with two reference views</title>
+  <rect x="1" y="1" width="798" height="428" rx="18" fill="#122d3d"/>
+  <g fill="none" stroke="#51707b" stroke-width="2">
+    <path d="M82 300H465V88M82 300 184 351H567V138L465 88H82Z"/>
+    <path d="M530 78H728V181H530ZM530 217H728V320H530Z"/>
+    <path d="M630 78v103m0 36v103m-100-52h198m-198-139h198" stroke-dasharray="5 8"/>
+  </g>
+  <g fill="none" stroke="#a3dae1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 257H270L357 302V164H199L288 208" stroke-width="12"/>
+    <path d="M558 151h70v-50h-70M558 288h57v-50h84" stroke-width="5"/>
+  </g>
+  <path d="M270 257 199 164" stroke="#f3c676" stroke-width="4" stroke-dasharray="8 7"/>
+  <g fill="#f3c676" stroke="#122d3d" stroke-width="2">
+    <circle cx="110" cy="257" r="8"/><circle cx="270" cy="257" r="8"/>
+    <circle cx="357" cy="302" r="8"/><circle cx="357" cy="164" r="8"/>
+    <circle cx="199" cy="164" r="8"/><circle cx="288" cy="208" r="8"/>
+  </g>
+  <g fill="#f5f8f7" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-size="24" font-weight="bold">
+    <text x="229" y="398">Practice backbone</text><text x="630" y="398">Two reference views</text>
+  </g>
+</svg>

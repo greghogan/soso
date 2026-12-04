@@ -1,0 +1,1485 @@
+[
+  {
+    "id": "rocks-start",
+    "chapter": "Mineral properties and identification",
+    "title": "Distinguish a mineral from a rock",
+    "deck": "A specimen might be one crystal, several minerals together, or a rock with no crystals at all.",
+    "kind": "text",
+    "panels": [
+      [
+        "From observation to history",
+        "A mineral is a naturally occurring inorganic solid with an ordered internal structure and a characteristic composition, which can vary within limits. A rock is a natural solid, often a mixture of minerals or other materials; some rocks consist largely of one mineral, volcanic glass, or organic material."
+      ],
+      [
+        "What to expect",
+        "The event can use stations or an exam. Identification accounts for 30–50% of available points; the whole assessment should balance rock and mineral topics. If a sample cannot be identified by observation, the station will provide diagnostic characteristics. You cannot return to an earlier station in timed rotations, but you may revise earlier answers while elsewhere. A team of up to two has about 50 minutes and may bring one magnifier, one Class II calculator, and writing tools."
+      ],
+      [
+        "Changes for 2027",
+        "Siltstone can illustrate a process but is off this year’s identification list. Willemite and Tuff Breccia now carry a supplied-clue mark. Definitions of rock and mineral are explicit topics, and the listed set of metamorphic index minerals is now a limit. For roster names joined by a slash, either name is accepted for identification. Follow-up content questions can distinguish the materials."
+      ],
+      [
+        "Worked example: rough white specimen",
+        "When color fits both calcite and quartz, it does little to separate them. Flat surfaces in three slanted directions and a reported acid reaction support calcite. A specimen that scratches glass and breaks in curved surfaces instead supports quartz."
+      ]
+    ],
+    "question": "A smooth black specimen could be glassy volcanic rock or a dark mineral. What details would help separate those possibilities?",
+    "answer": "Look for glassy flow or curved breaks, crystal faces or repeated cleavage, and any grains or inclusions. No single observation in this prompt proves the name; ask for evidence such as streak, hardness or context as appropriate.",
+    "sources": [
+      "R01",
+      "R02",
+      "R03",
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "rocks-tests",
+    "chapter": "Mineral properties and identification",
+    "title": "Compare hardness, streak and density",
+    "deck": "Hardness, streak and density tell different stories. Get the most discriminating observation first.",
+    "kind": "text",
+    "panels": [
+      [
+        "Scratch hardness is a comparison",
+        "Mohs ranks the ability to scratch. Familiar standards are talc 1, gypsum 2, calcite 3, fluorite 4, apatite 5, orthoclase 6, quartz 7, topaz 8, corundum 9 and diamond 10. A fingernail is near 2.5; ordinary glass around 5.5, with variation. Verify a scratch rather than loose powder or a transferred mark. Use only supplied or permitted observations and tests."
+      ],
+      [
+        "Color, streak, luster and light",
+        "Streak is the color of a powder, often more stable than body color. An especially hard specimen may scratch an unglazed plate instead of depositing usable powder. Luster describes how light reflects: metallic, glassy, pearly or earthy, for example. Transparency describes light passing through a specimen, not how shiny it is. Diaphaneity is another name for how much light passes through: transparent, translucent, or opaque."
+      ],
+      [
+        "Where minerals bend or break",
+        "Tenacity describes a response to force. A brittle grain breaks, a malleable one deforms, and an elastic flake bends and springs back. Hardness measures resistance to scratching. Use supplied evidence for tenacity."
+      ],
+      [
+        "Heft and specific gravity",
+        "For similarly sized specimens, heft screens for unusually dense material. Specific gravity is density relative to water; take an actual value from supplied mass and volume when possible. A dry specimen of 72 g displacing 24 mL has density 3.0 g/mL and specific gravity about 3.0. Inclusions and pores can affect a sample value."
+      ]
+    ],
+    "question": "A grain scratches fluorite but an apatite standard scratches the grain. Is the best hardness estimate 4.5 exactly?",
+    "answer": "Report greater than 4 and less than 5 in these observations. Mohs is ordinal, not a linear measure or a high-precision instrument.",
+    "sources": [
+      "R01",
+      "S02",
+      "S03"
+    ]
+  },
+  {
+    "id": "rocks-test-data",
+    "chapter": "Mineral properties and identification",
+    "title": "Bracket hardness; calculate density",
+    "deck": "Turn observations into two different constraints. An interval is not a measured midpoint.",
+    "kind": "text",
+    "panels": [
+      [
+        "Bracket with two standards",
+        "Read the direction of each scratch. If a specimen makes a permanent groove in a Mohs 4 standard but a Mohs 5 standard grooves the specimen, its hardness lies between 4 and 5. A powder line that wipes away does not count. If the specimen fails to scratch either standard and the softer standard does scratch it, you have an upper bound rather than an interval. Hardness and density need not rise together."
+      ],
+      [
+        "Worked example: a small piece can be denser",
+        "A weighs 81 g and displaces 30 mL; B weighs 44 g and displaces 10 mL. Divide mass by displaced volume: A has density 2.7 g/mL; B has 4.4 g/mL. The piece that weighs less is actually denser. For these units, the numerical specific gravity is close to the density because liquid water is near 1 g/mL. Specific gravity has no units."
+      ],
+      [
+        "Use a second, independent clue",
+        "A dense pale mineral could be barite; a sample near 2.7 g/mL could instead be calcite or a feldspar. Density narrows the search; it does not assign a name on its own. Assume displacement data are for a clean sample that stays intact in water. For a porous, mixed or water-soluble specimen, read supplied data cautiously rather than putting it in water yourself."
+      ]
+    ],
+    "question": "From supplied tests, C has mass 90 g and displaces 20 mL; D has mass 78 g and displaces 30 mL. D scratches apatite but quartz scratches D, and C does not scratch fluorite. Which has higher density? Which is harder? What exact Mohs number can you report?",
+    "answer": "C is denser (4.5 vs. 2.6 g/mL), but D is harder: greater than 5 and less than 7 from apatite and quartz. C did not scratch fluorite in the stated test; that observation suggests hardness at most about 4 if the test was effective, not an exact number. Neither exact Mohs hardness was measured.",
+    "sources": [
+      "R01",
+      "S02",
+      "S03"
+    ]
+  },
+  {
+    "id": "rocks-break",
+    "chapter": "Mineral properties and identification",
+    "title": "Read cleavage before counting crystal faces",
+    "deck": "A flat growth face and a flat break are not the same evidence.",
+    "kind": "text",
+    "panels": [
+      [
+        "Find repeated directions",
+        "Cleavage is a tendency to break along planes set by the structure. Parallel terraces are one direction, not many. Mica peels along one direction. Feldspars show two directions near 90°. Calcite shows three not at 90°, whereas halite shows three at 90°. Fluorite has four cleavage directions that can make an octahedron; do not confuse number of faces with number of orientations."
+      ],
+      [
+        "Look for fracture where cleavage fails",
+        "Conchoidal fracture curves like a shell; quartz, chert and obsidian can show it. Hackly fracture has jagged points, as native copper can show. Uneven and splintery breaks have rough or elongated fragments. Growth faces outline a crystal that formed, even if it breaks differently."
+      ],
+      [
+        "Worked example: a misleading cube",
+        "A cubic crystal might be halite, pyrite or fluorite. If new breaks form sharp 90° corners and the material is soft, halite is plausible. If a purple cubic crystal breaks into triangular facets and is around Mohs 4, fluorite is plausible."
+      ]
+    ],
+    "question": "If a mica flake splits into 20 thin sheets, how many cleavage directions did you observe?",
+    "answer": "One: all those sheets are parallel to the same cleavage-plane orientation.",
+    "sources": [
+      "S02",
+      "S03"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/cleavage.svg",
+        "caption": "Count plane orientations, not the number of visible faces or sheets.",
+        "alt": "Three diagrams compare sheet, right-angle cubic, and slanted rhombohedral breaks.",
+        "width_pt": 425,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-fluorite-faces",
+    "chapter": "Mineral properties and identification",
+    "title": "One outline, two ways to make a face",
+    "deck": "Fluorite can grow as an octahedron. It can also break into one.",
+    "kind": "text",
+    "panels": [
+      [
+        "Compare how the surfaces formed",
+        "The small pale fluorite crystal at left grew on quartz; the loose fragment at right broke from a larger piece. Faces on the first formed as material was added to the crystal. On the second, cleavage exposed planes along which the mineral readily parts. Notice the host crystal on the left and the stepped edges on the right. Neither clue will be visible in every specimen."
+      ],
+      [
+        "Eight faces, four orientations",
+        "An ideal octahedron has eight triangular faces. The opposite faces are parallel, so there are four orientations, not eight. Fluorite can also grow cubes, but their square outer faces are not evidence of cubic cleavage. Halite both grows cubes and has three cleavage directions that meet at right angles."
+      ]
+    ],
+    "compare_figures": "Fluorite: a grown octahedron and a broken one",
+    "figures": [
+      {
+        "file": "assets/specimens/fluorite-grown-octahedron.jpg",
+        "source_id": "rm-sheet-photo-fluorite-grown-octahedron",
+        "caption": "A · Grown fluorite octahedron on a long quartz crystal.",
+        "alt": "A pale, angular fluorite crystal attached to a dark elongated quartz crystal.",
+        "width_pt": 260,
+        "height_pt": 174,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/fluorite-cleavage.jpg",
+        "source_id": "rm-sheet-photo-fluorite-cleavage",
+        "caption": "B · Detached fluorite cleavage fragment, about 6.5 cm across.",
+        "alt": "A loose pale fluorite fragment with several triangular faces and small steps along the edges.",
+        "width_pt": 260,
+        "height_pt": 174,
+        "after_panel": 0
+      }
+    ],
+    "question": "A third loose fluorite specimen has an octahedral outline. Can that outline tell you how the faces formed? Then suppose two cubelike specimens show three right-angle versus four octahedral cleavage directions in supplied observations. Which favors halite and which favors fluorite?",
+    "answer": "No: both growth and cleavage can produce the same outline. Look for an attached crystal, repeated cleavage steps, or documented specimen history, but be willing to leave the origin unresolved. Three right-angle cleavage directions favor halite; four octahedral directions favor fluorite. Use cleavage observations, not the original cube faces.",
+    "sources": [
+      "S03",
+      "S20",
+      "S21"
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rocks-staurolite-twin-view",
+    "chapter": "Mineral properties and identification",
+    "title": "A tilted twin can fool your protractor",
+    "deck": "Tell the angle between the crystals from the angle their photograph shows.",
+    "kind": "text",
+    "panels": [
+      [
+        "Find the long directions",
+        "A twin consists of crystals joined in a definite orientation. Staurolite commonly forms twins with crystal lengths crossing at about 60°, or less commonly about 90°. Look along the long directions of the crystals, not along any two convenient edges. Some staurolite does not show a cross at all."
+      ],
+      [
+        "Worked example: one cross, two views",
+        "Tilt a right-angle cross around a horizontal line through its center. The horizontal distances are unchanged, but the vertical distances shrink in the image. At a tilt of about 55° the two diagonals look 60° apart. The crystals themselves have not moved relative to each other."
+      ]
+    ],
+    "question": "A photo shows two long crystal directions meeting at about 60°. Can you use that alone to classify a staurolite twin as the 60° form? What second view would help?",
+    "answer": "No. The 60° angle in the image could be a tilted view of a 90° twin. Ask for a view perpendicular to the plane of the two long crystal directions, with both directions visible. If permitted, turn the specimen; if part of a crystal is buried, use a supplied measurement or leave the twin form undetermined.",
+    "sources": [
+      "S03",
+      {
+        "id": "S-staurolite-twins",
+        "title": "Staurolite",
+        "author": "Handbook of Mineralogy (Mineral Data Publishing)",
+        "url": "https://www.handbookofmineralogy.org/pdfs/staurolite.pdf",
+        "locator": "Crystal Data: Twinning",
+        "note": "Documents 60° and 90° twin forms; the projected-angle drawing is original."
+      }
+    ],
+    "compare_figures": "A diagram and a real specimen",
+    "figures": [
+      {
+        "file": "assets/diagrams/staurolite-twin-projection.svg",
+        "caption": "Same cross, two views. The angle between the arms stays 90°.",
+        "alt": "Two drawings of the same cross. Its front view shows 90 degrees and its tilted view shows 60 degrees.",
+        "width_pt": 235,
+        "height_pt": 139,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/staurolite-geodil-261.jpg",
+        "source_id": "rm-sheet-photo-staurolite-geodil-261",
+        "caption": "Staurolite: trace the two long directions of the cross at upper left. This photo is not a measured angle.",
+        "alt": "Several brown staurolite crystals with a prominent cross at upper left.",
+        "width_pt": 235,
+        "height_pt": 139,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-special",
+    "chapter": "Mineral properties and identification",
+    "title": "Use special properties as extra evidence",
+    "deck": "A spectacular clue can be decisive when present and uninformative when absent.",
+    "kind": "text",
+    "panels": [
+      [
+        "Station safety first",
+        "Hydrochloric acid is not supplied or used at this event. Read any described acid result rather than doing a reaction yourself. Do not taste any specimen. Treat odor, fluorescence under UV, piezoelectricity and radioactivity as provided observations when not safely demonstrated by organizers. Do not grind, scratch, break or handle potentially hazardous material as a DIY test."
+      ],
+      [
+        "Strong clues from reported tests",
+        "A conspicuous magnetic response favors magnetite over similar dark ores; very weak response can vary with impurities. Calcite usually reacts readily in a reported dilute-acid test; dolomite generally reacts much less on an intact surface than calcite. Clear calcite may visibly produce two images through double refraction. UV fluorescence depends on specimen chemistry and exposure conditions."
+      ],
+      [
+        "Instrument observations and supplied clues",
+        "Quartz can show piezoelectric response when mechanically stressed and measured, not from its shape alone. Radioactivity requires a detector, not a color judgment. Use supplied descriptions for historical taste and odor clues; no specimen should be tasted or deliberately sniffed."
+      ],
+      [
+        "Worked example · compare a glowing spot with its host",
+        "An ordinary-light photograph shows a dull grain in a pale host. Under a UV lamp the grain glows green and a nearby white patch glows red. Match the two views by their edges before using those observations. Different patches may be different minerals. With this pair of images you can map where light came from, but the station’s supplied chemistry is still needed to distinguish a green-fluorescing mineral from other sources of a similar glow."
+      ]
+    ],
+    "question": "A station describes strong fizz, while a crystal feels heavy and looks white. Which evidence should carry more weight when choosing calcite versus barite?",
+    "answer": "Strong reported dilute-acid reaction favors calcite. Heavy feel is compatible with barite but could be confounded by size; verify with reported density or cleavage before deciding.",
+    "sources": [
+      "R01",
+      "R02",
+      "S02",
+      "S03"
+    ],
+    "compare_figures": "Look at surface shape; verify with a test",
+    "figures": [
+      {
+        "file": "assets/specimens/hematite.jxl",
+        "source_id": "rm-photo-hematite",
+        "caption": "Hematite with rounded lobes. The shine and dark surface cannot show the red-brown streak.",
+        "alt": "Dark shiny specimen with smooth, rounded lobes.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 1
+      },
+      {
+        "file": "assets/specimens/magnetite.jxl",
+        "source_id": "rm-photo-magnetite",
+        "caption": "Magnetite with visible crystal shapes. Magnetism needs an actual observation.",
+        "alt": "Dark gray crystals with triangular faces on a rough matrix.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 1
+      }
+    ]
+  },
+  {
+    "id": "rocks-fibrous-light",
+    "chapter": "Mineral properties and identification",
+    "title": "Distinguish an image from a sheen",
+    "deck": "Ulexite and satin-spar gypsum can both look white and silky. Watch what the light does, then check a different property.",
+    "kind": "text",
+    "panels": [
+      [
+        "Follow the fibers",
+        "In some ulexite, parallel fibers guide light along their lengths. A slice cut across the fibers and polished on the two cut faces can relay an image from one face to the other. In fibrous gypsum, a silky band of reflected light can move as the specimen turns. Compare a recognizable pattern with a band that does not carry the pattern."
+      ],
+      [
+        "Confirm with a different property",
+        "Both can be soft, pale and fibrous. Use supplied hardness (ulexite about 2.5; gypsum 1.5–2 depending on direction) or measured density (about 1.96 versus 2.32 g/cm³). Unequal pieces can feel misleadingly heavy or light. Ask for measured values rather than weighing by hand."
+      ]
+    ],
+    "compare_figures": "Two ways a fibrous specimen interacts with light",
+    "figures": [
+      {
+        "file": "assets/specimens/ulexite-ucl-polished.jpg",
+        "source_id": "rm-sheet-photo-ulexite-ucl-polished",
+        "caption": "Polished ulexite: recognizable letters from the print beneath the specimen appear on the upper face.",
+        "alt": "Large black letters are recognizable on the upper face of pale polished ulexite.",
+        "width_pt": 170,
+        "height_pt": 178,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/gypsum-satin-spar.jpg",
+        "source_id": "rm-sheet-photo-gypsum-satin-spar",
+        "caption": "Satin-spar gypsum: reflected bands cross the rods (top). An electron micrograph (bottom) looks into the cut ends at a damaged edge. Most fibers there are 5–50 µm across.",
+        "alt": "Stacked gypsum rods show a bright diagonal band; beneath them, an electron micrograph shows fiber cross-sections and a 50-micrometer scale bar.",
+        "width_pt": 150,
+        "height_pt": 255,
+        "after_panel": 0
+      }
+    ],
+    "question": "Sample A relays legible letters onto a polished face. Sample B shows a bright band in reflected light. Which identification is more likely for each? Would either observation settle it? Name one separate check.",
+    "answer": "A favors ulexite and B is consistent with satin-spar gypsum. A clear image is useful but not exclusive to ulexite; some other aligned fibrous minerals can relay an image, and the effect depends on the cut and viewing direction. The reflection band is not exclusive to gypsum either. Supplied hardness near 2.5 versus 1.5–2 or density near 1.96 versus 2.32 g/cm³ can corroborate the two identifications.",
+    "sources": [
+      "R01",
+      "S03",
+      "S17",
+      "S18",
+      "S19"
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rocks-habits",
+    "chapter": "Mineral properties and identification",
+    "title": "Describe shape without guessing the name",
+    "deck": "Crystal habit gives a search term, not a verdict.",
+    "kind": "text",
+    "panels": [
+      [
+        "Individual crystals",
+        "Acicular = needlelike; bladed = flattened and elongated; prismatic = elongated with prism faces; tabular = plate-like. Cubic, octahedral and dodecahedral describe characteristic shapes; hexagonal suggests sixfold outline; doubly terminated has developed ends; a hopper crystal has stepped hollow-looking faces. Twinning is a repeat orientation relationship between crystal parts."
+      ],
+      [
+        "Growth in clusters",
+        "Botryoidal looks like grape clusters; dendritic branches; a rosette has petal-like blades. Radiating crystals spread from a center. Micaceous material looks flaky. Druzy is a coating of tiny crystals; geodic refers to crystal growth lining a cavity. Stalactitic forms hang or resemble pendants; pisolitic texture consists of rounded, relatively coarse coated grains; massive lacks obvious separate crystal shapes."
+      ],
+      [
+        "What shape cannot tell you",
+        "A crystal face records growth conditions and lattice geometry, but a lump or small grain can hide its habit completely. Mineral species, individual crystal habit, and aggregate habit are different ideas. Quartz may be hexagonal-prismatic, line a cavity as druze, or appear as cryptocrystalline chalcedony."
+      ]
+    ],
+    "question": "Small sparkly crystals line a hollow, rounded specimen. Which two terms describe different scales?",
+    "answer": "Geodic for the hollow crystal-lined form; druzy for the coating of many tiny crystals on the inner surface.",
+    "sources": [
+      "R01",
+      "S02",
+      "S03"
+    ]
+  },
+  {
+    "id": "rocks-growth-photos",
+    "chapter": "Mineral properties and identification",
+    "title": "See the difference between growth and breakage",
+    "deck": "Follow a repeated plane across the broken material. Do not name a crystal from one flat face.",
+    "kind": "text",
+    "panels": [
+      [
+        "Begin with two different histories",
+        "A growth crystal can end in smooth faces where material accumulated. A cleavage fragment records the direction in which material separated. To decide which you are seeing, a single face is weak evidence. Look for the same orientations on more than one naturally broken piece, or stepped terraces continuing across a broken surface."
+      ],
+      [
+        "Worked example: two looks, one mineral",
+        "Calcite can form outward-pointing or tabular crystals, but a break that follows its three cleavage directions makes slanted blocks. Three slanted directions can produce a six-faced fragment because opposite faces are parallel. Compare the overall shape and any repeated terraces; do not count each visible patch as another direction."
+      ],
+      [
+        "Look again when color changes",
+        "Crystal habit is a useful description, but it need not appear on every piece of a mineral. A natural point can have smooth faces, and a broken quartz surface can be curved. Check whether the surface is original, broken, polished, or too weathered to tell."
+      ]
+    ],
+    "question": "A clear specimen is pictured on a stand with a pointed end. A separate report says its freshly broken fragments have smooth curved ripples and the specimen scratches ordinary glass. Which evidence is about growth; which favors quartz over calcite?",
+    "answer": "The outer point can show crystal growth, but does not tell you how the crystal breaks. The curved fresh breaks and ability to scratch glass jointly favor quartz over calcite. A manufactured point alone would not even establish original growth.",
+    "sources": [
+      "S02",
+      "S03"
+    ],
+    "compare_figures": "Compare growth faces and cleavage surfaces",
+    "figures": [
+      {
+        "file": "assets/specimens/calcite.jxl",
+        "source_id": "rm-photo-calcite",
+        "caption": "Calcite growth. Look at the exterior faces of the crystals, not at a broken interior.",
+        "alt": "Colorless to pale flat crystals with visible growth faces.",
+        "width_pt": 245,
+        "height_pt": 157,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/calcite-cleavage.jxl",
+        "source_id": "rm-photo-calcite-cleavage",
+        "caption": "Broken calcite. Look for the inclined faces and small, parallel steps near the lower-right edge.",
+        "alt": "Transparent angular fragment with inclined faces and narrow steps near the bottom right.",
+        "width_pt": 245,
+        "height_pt": 157,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-quartz-variants",
+    "chapter": "Mineral properties and identification",
+    "title": "Recognize quartz across different appearances",
+    "deck": "One mineral can change color or grow as a cluster without changing its essential properties.",
+    "kind": "text",
+    "panels": [
+      [
+        "What changes and what persists",
+        "Clear quartz, smoky quartz, and amethyst differ in color; their quartz structure and silica composition are the same. That does not mean colored crystals are always quartz. Look for independent evidence such as reported Mohs hardness near 7 and conchoidal fracture, with crystal habit as a supporting clue."
+      ],
+      [
+        "Worked example: a whole crystal and a small fragment",
+        "A cluster and a single prism may look unlike each other. Crystal faces are easier to see on a well-formed crystal than on quartz intergrown with other minerals. A chip without faces could still be quartz. On photos, describe faces and general form before relying on provided hardness or breakage."
+      ]
+    ],
+    "question": "A pink translucent specimen has no visible faces. It is reported to scratch glass, and its broken surfaces are curved. Does the lack of a crystal point rule out rose quartz? Is pink alone enough to choose it?",
+    "answer": "No to both. Quartz often lacks visible crystal faces, especially in massive pieces. High hardness and curved fracture support quartz; the pink tint can support a variety name only after other evidence. Compare mineral candidates with similar color.",
+    "sources": [
+      "S02",
+      "S03"
+    ],
+    "compare_figures": "Compare two kinds of quartz",
+    "figures": [
+      {
+        "file": "assets/specimens/quartz.jxl",
+        "source_id": "rm-photo-quartz",
+        "caption": "Clear quartz, called rock crystal. The point is a growth form.",
+        "alt": "Clear elongated crystal with a pointed termination.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/amethyst.jxl",
+        "source_id": "rm-photo-amethyst",
+        "caption": "Amethyst is purple quartz. Some crystals end in points, even though the cluster looks unlike the single clear crystal.",
+        "alt": "Purple cluster of many partly overlapping crystals.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-families",
+    "chapter": "Mineral structure and resources",
+    "title": "Link mineral groups to chemistry",
+    "deck": "Start from the chemical group, then use a test to separate members.",
+    "kind": "text",
+    "panels": [
+      [
+        "Non-silicate families",
+        "Native elements have essentially one element (graphite C, copper Cu). Sulfides combine sulfur with metals (pyrite FeS₂, galena PbS). Oxides contain oxygen bonded to other elements (hematite Fe₂O₃); goethite is an oxyhydroxide. Halides include fluorite CaF₂ and halite NaCl. Sulfate includes gypsum, CaSO₄·2H₂O; carbonate includes calcite, CaCO₃; phosphate includes apatite-group minerals."
+      ],
+      [
+        "Silicates share a tetrahedron",
+        "Silicon and oxygen form tetrahedra. Olivine has largely isolated tetrahedra; pyroxenes single chains; amphiboles double chains; micas sheets; feldspars and quartz three-dimensional frameworks. Mineral groups can include many related compositions; color alone often cannot choose which member is present. Garnets share a structure but differ in composition (iron-rich almandine versus magnesium-rich pyrope, for example). Tourmalines are boron-bearing silicates with varied colors and compositions; an elongate striated prism is a clue to the group, not enough to name a member."
+      ],
+      [
+        "Worked example: two nearly black silicates",
+        "Pyroxene and amphibole can both look dark and elongate. Breaks close to right angles favor pyroxene; two cleavages near 60° and 120° favor amphibole. A reported structural or chemical clue is stronger than guessing from a dark photograph."
+      ]
+    ],
+    "question": "Why is gypsum a sulfate but pyrite a sulfide, even though both contain sulfur?",
+    "answer": "Gypsum contains sulfate groups with sulfur and oxygen, as well as calcium and water. Pyrite contains sulfur bonded within an iron sulfide structure; no sulfate group is present.",
+    "sources": [
+      "R01",
+      "S02",
+      "S03"
+    ]
+  },
+  {
+    "id": "rocks-polymorphs",
+    "chapter": "Mineral structure and resources",
+    "title": "Same chemistry need not mean same mineral",
+    "deck": "Atomic arrangements and substitutions explain why similar specimens behave differently.",
+    "kind": "text",
+    "panels": [
+      [
+        "Polymorphs share composition",
+        "Calcite and aragonite are CaCO₃ with different structures. Diamond and graphite are C; strong bonds in all directions make diamond hard, while weak links between graphite sheets let them slide. Orthoclase and microcline (ideal KAlSi₃O₈) differ in structural order and symmetry; amazonite is a green to blue-green microcline variety."
+      ],
+      [
+        "Conditions matter",
+        "Andalusite, kyanite and sillimanite (Al₂SiO₅) are stable over different pressure–temperature ranges. In suitable rocks, kyanite commonly points toward relatively higher pressure; andalusite toward lower pressure; sillimanite generally toward higher temperature. Bulk chemistry, reaction history and coexistence constrain interpretation; one grain is not a universal thermometer."
+      ],
+      [
+        "Variety is not a new species",
+        "Color varieties can differ through trace elements, defects or inclusions. Purple amethyst is a quartz variety; opal is hydrated, noncrystalline silica even when taught near quartz. A solid-solution series changes composition within a structural family: sodium–calcium plagioclase is a helpful example."
+      ]
+    ],
+    "question": "A chemical test identifies two differently shaped specimens as CaCO₃. Does that decide calcite versus aragonite?",
+    "answer": "No. Chemical formula alone cannot separate those polymorphs. Compare habit and cleavage only if diagnostic, or rely on structural evidence supplied by the station.",
+    "sources": [
+      "R01",
+      "R02",
+      "S02",
+      "S03"
+    ]
+  },
+  {
+    "id": "rocks-feldspar-photos",
+    "chapter": "Mineral structure and resources",
+    "title": "Tell a feldspar group from a color guess",
+    "deck": "Start with the feldspar clues. Use twinning or composition to go further.",
+    "kind": "text",
+    "panels": [
+      [
+        "Ask what the mineral actually does",
+        "Feldspars typically show two nearly perpendicular cleavage directions and Mohs hardness near 6. Quartz is harder and has no cleavage. Blocky feldspar can be pink, white, cream, gray or green. A reflected glint is not a cleavage face unless the surface actually lies in the expected orientation."
+      ],
+      [
+        "What fine parallel lines can mean",
+        "Closely spaced straight lines on an appropriate plagioclase cleavage face can reflect repeated crystal twinning. Rotate the specimen under light or use other supplied views. Scratches may only cross one worn surface; a cleavage step is an actual change in height. Missing visible striations in a photo does not rule out plagioclase. In contrast, some potassium feldspars show perthite: thicker, irregular bands of sodium-rich feldspar inside a potassium-rich host. These intergrowths often form when an initially mixed feldspar separates as it cools (exsolution). The two patterns are different clues, not names you can assign from color."
+      ],
+      [
+        "Worked example: match the name to the evidence",
+        "A white specimen at about Mohs 6 with two near-right-angle cleavages is a feldspar candidate. If the reported face has repeated parallel twinning striations, plagioclase is better supported. If the station instead reports potassium aluminum silicate composition and appropriate crystallography, potassium feldspar is better supported. Green color alone cannot decide microcline."
+      ]
+    ],
+    "question": "On one photograph you can see a white, blocky mineral. You cannot resolve any fine lines. Which is stronger: ruling out plagioclase, or asking to see an oblique-lit cleavage face and an additional property?",
+    "answer": "Ask for the face and another clue. White blocky shape fits multiple feldspars and other minerals, while missing lines in this view are not evidence that suitably oriented plagioclase faces lack twinning.",
+    "sources": [
+      "R01",
+      "S02",
+      "S03",
+      "S15"
+    ],
+    "compare_figures": "Compare face geometry and fine lines",
+    "figures": [
+      {
+        "file": "assets/specimens/microcline.jxl",
+        "source_id": "rm-photo-microcline",
+        "caption": "Amazonite is a green-to-blue-green microcline variety. Color alone does not identify the group.",
+        "alt": "Blue-green, blocky specimen with angular flat faces.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 1
+      },
+      {
+        "file": "assets/specimens/plagioclase-striations.jxl",
+        "source_id": "rm-photo-plagioclase-striations",
+        "caption": "Labradorite, a plagioclase feldspar. The bright face shows closely spaced parallel lines from repeated twinning.",
+        "alt": "Dark blocky specimen with fine parallel lines on a shiny face.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 1
+      }
+    ]
+  },
+  {
+    "id": "rocks-formation",
+    "chapter": "Mineral structure and resources",
+    "title": "Connect a mineral to a plausible setting",
+    "deck": "A mineral association tells you more about its origins than a color does.",
+    "kind": "text",
+    "panels": [
+      [
+        "Four routes to growth",
+        "Magma cools and crystallizes minerals; hot circulating fluids can deposit minerals in veins or alter earlier rocks; dissolved material can precipitate from water as conditions change; heat, pressure and fluids in solid rock promote metamorphic reactions. Minerals can also form when organisms make shells or when existing minerals weather."
+      ],
+      [
+        "Look for supporting features",
+        "Coarse interlocking crystals suggest slow enough growth, often in intrusive igneous rocks. Vein minerals fill cracks and may crosscut older rock. Bedded halite and gypsum can be evaporites. Serpentine commonly forms when water alters suitable magnesium-rich rocks. Mineral bands alone are not conclusive; distinguish original bedding from later foliation. Weathering can transform feldspar into clay such as kaolinite. Basalt and gabbro in oceanic crust commonly contain mafic minerals such as pyroxene and may contain olivine."
+      ],
+      [
+        "Work from association",
+        "Superheated fluid is not the only way to get quartz, but quartz with sulfides in a fracture vein makes fluid deposition plausible. An evaporite setting becomes more plausible if soluble salts occur in repeated beds with independent evidence of restriction and evaporation."
+      ]
+    ],
+    "question": "Quartz occurs in both a white crosscutting vein and an interlocking granitic rock. Why need they not share the same origin?",
+    "answer": "Mineral identity does not determine process. Quartz can grow as magma crystallizes or precipitate from circulating fluids; crosscutting geometry and grain relationships distinguish the two settings.",
+    "sources": [
+      "R01",
+      "S03",
+      "S04",
+      "S07"
+    ]
+  },
+  {
+    "id": "rocks-bowen",
+    "chapter": "Mineral structure and resources",
+    "title": "Track crystallization as magma cools",
+    "deck": "Bowen's reaction series helps explain mineral associations, not every magma's full history.",
+    "kind": "text",
+    "panels": [
+      [
+        "Two high-temperature branches",
+        "A typical discontinuous ferromagnesian branch progresses olivine → pyroxene → amphibole → biotite as conditions allow. A continuous plagioclase branch changes from more Ca-rich at higher temperature toward more Na-rich at lower temperature. Early minerals may react with melt or be physically removed."
+      ],
+      [
+        "Later minerals in an evolved melt",
+        "Potassium feldspar, muscovite and quartz can crystallize at lower temperatures from suitable evolved melts. Earlier crystallization can change the residual melt because the crystals take selected elements out of it. The outcome also depends on starting composition, water, pressure and cooling history."
+      ],
+      [
+        "Use the pattern without forcing it",
+        "Olivine and Ca-rich plagioclase fit a mafic interpretation; abundant quartz and K-feldspar fit many felsic rocks. A mixed mineral assemblage, xenocryst, or intrusive contact can record a process beyond simple equilibrium cooling."
+      ]
+    ],
+    "question": "If early olivine crystals settle out, is the remaining molten part chemically unchanged?",
+    "answer": "No. The removed crystals take their constituents out of the liquid. The residual melt evolves; it is not just a colder copy of the original magma.",
+    "sources": [
+      "R01",
+      "S03",
+      "S04"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/bowen.svg",
+        "caption": "The two branches illustrate relative cooling order, not fixed temperature boundaries.",
+        "alt": "A vertical cooling diagram shows a discontinuous sequence opposite Ca-rich to Na-rich plagioclase, above evolved melt minerals.",
+        "width_pt": 425,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-uses",
+    "chapter": "Mineral structure and resources",
+    "title": "Explain a mineral's use from a property",
+    "deck": "Distinguish attractive gems, useful physical materials and sources of metals.",
+    "kind": "text",
+    "panels": [
+      [
+        "From property to use",
+        "Gypsum's dehydration and rehydration make plaster possible; quartz's hardness makes it useful in abrasives and its piezoelectric response in timing; graphite's easy-sliding layers suit dry lubricants and its electrical conductivity suits electrodes. Ore use names the extracted element: galena is a lead ore, sphalerite zinc, chalcopyrite copper, hematite and magnetite iron."
+      ],
+      [
+        "Color varieties and gems",
+        "Beryl includes emerald, aquamarine and morganite; spodumene includes kunzite and hiddenite; gem olivine is peridot. Red corundum is ruby; gem corundum of most other colors is sapphire. Pearl is a biogenic layered material, often rich in aragonite, and amber is fossil resin. Neither is an independent crystal species."
+      ],
+      [
+        "Occurrence and economics",
+        "An ore is material from which something valuable can be recovered economically, not simply any hand sample with a useful element. Ore grade, processing and costs matter. Many rocks have aggregate, building or decorative uses because of strength, abrasion resistance, foliation, appearance or abundance. Limestone can be used as aggregate or agricultural lime; slate can split into roofing sheets; coal has historically been burned as fuel. Zircon can date rock formation using uranium decay to lead, and apatite-group materials are relevant to bone and teeth."
+      ]
+    ],
+    "question": "Why can two blue stones need different names even when sold as gems?",
+    "answer": "Color is not species. Blue corundum is sapphire; blue beryl can be aquamarine. Check physical properties or composition before using the variety name.",
+    "sources": [
+      "R01",
+      "S03",
+      "S07",
+      "S08"
+    ]
+  },
+  {
+    "id": "rocks-cycle",
+    "chapter": "How rocks form",
+    "title": "Read the rock cycle as multiple routes",
+    "deck": "Rocks can be weathered, buried, melted or uplifted without following a fixed loop.",
+    "kind": "text",
+    "panels": [
+      [
+        "Recognize material-changing processes",
+        "Melting followed by cooling and solidification can make igneous rock. Weathering, erosion, transport, deposition and lithification can make sedimentary rock; some sedimentary rocks form from chemical or biological precipitation. Heat, stress and fluids can change solid rock into metamorphic rock without wholesale melting."
+      ],
+      [
+        "Follow a sample in either direction",
+        "A granite exposed by uplift can weather into quartz-rich sand, which can be cemented into sandstone. The sandstone can recrystallize to quartzite if sufficiently metamorphosed. Metamorphic rocks can also be uplifted, weathered and redeposited directly."
+      ],
+      [
+        "Look for sequences in a field view",
+        "An igneous dike cutting sandstone is younger than the sandstone it cuts. Metamorphic reaction near the contact may be related to the intrusion; a fault offsetting both is later than the features it offsets, assuming the observations belong to the same recorded events."
+      ]
+    ],
+    "question": "Does a granite have to turn into sediment before it can become a gneiss?",
+    "answer": "No. Deep burial and deformation can metamorphose granite directly. The rock cycle supplies possible paths, not an ordered checklist.",
+    "sources": [
+      "R01",
+      "S04",
+      "S05",
+      "S06"
+    ]
+  },
+  {
+    "id": "rocks-igneous",
+    "chapter": "How rocks form",
+    "title": "Use texture and composition together",
+    "deck": "Compare grain relationships first. Then use minerals or reported composition to locate the name.",
+    "kind": "text",
+    "panels": [
+      [
+        "Grain size and eruption clues",
+        "Phaneritic rocks have grains large enough to see; aphanitic rocks have a groundmass too fine to resolve easily. Very coarse pegmatitic texture can reflect growth conditions such as late, water-rich melts. Porphyritic rocks contain larger crystals in a finer groundmass, often recording more than one cooling condition. Glassy texture reflects little crystal development; vesicles mark bubbles; pyroclastic rocks contain erupted fragments."
+      ],
+      [
+        "Four composition bands",
+        "Felsic granite and rhyolite; intermediate diorite and andesite; mafic gabbro and basalt. In each pair, the first is typically coarse intrusive and the second fine volcanic. Ultramafic peridotite is commonly coarse and olivine-rich. Mineral proportions and chemistry matter more than overall shades."
+      ],
+      [
+        "Boundary context",
+        "Basalt is common at seafloor spreading and many hotspots. Water and other volatiles released from a subducting slab can help generate magma in a mantle wedge; evolved arc magmas can erupt andesite or other compositions. Intrusive rocks cool below the surface. A particular composition does not prove a plate setting by itself. A batholith is a large body of intrusive igneous rock, often assembled from multiple intrusions and exposed later by erosion. It is not a lava flow or a deposit of volcanic fragments."
+      ]
+    ],
+    "question": "A dark rock has a coarse interlocking matrix rich in pyroxene and plagioclase. Would you favor basalt or gabbro?",
+    "answer": "Favor gabbro: both can be mafic, but the coarse visible crystals point to intrusive gabbro rather than a fine volcanic basalt.",
+    "sources": [
+      "R01",
+      "S04",
+      "S05"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/igneous.svg",
+        "caption": "Texture and composition are independent axes of classification.",
+        "alt": "A grid pairs granite/rhyolite, diorite/andesite, and gabbro/basalt by mineral composition and intrusive or volcanic texture.",
+        "width_pt": 425,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/pumice.jxl",
+        "source_id": "rm-photo-pumice",
+        "caption": "Pumice: many fine cavities give a foamy texture in this example. Use supplied density and composition to support the name.",
+        "alt": "Tan frothy sample with a closely spaced network of small cavities.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 2
+      },
+      {
+        "file": "assets/specimens/scoria.jxl",
+        "source_id": "rm-photo-scoria",
+        "caption": "Scoria: some holes have round walls and rims. A dark porous sample alone need not be scoria.",
+        "alt": "Dark rock with separated rounded holes.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 2
+      }
+    ],
+    "compare_figures": "Look at how the cavities are arranged"
+  },
+  {
+    "id": "rocks-cooling-photos",
+    "chapter": "How rocks form",
+    "title": "Read two igneous textures side by side",
+    "deck": "Compare the largest grains with the background, then ask a separate question about composition.",
+    "kind": "text",
+    "panels": [
+      [
+        "Texture starts with the groundmass",
+        "A handful of big crystals surrounded by fine material is not a uniformly coarse rock. They are phenocrysts; the background is the groundmass. In an igneous setting, the contrast is consistent with some crystals forming before the remaining material solidified more quickly. More than one process can produce a size contrast; a photograph alone cannot time cooling stages."
+      ],
+      [
+        "Worked example: name by two lines of evidence",
+        "One hand sample is coarse with pale feldspar and clear-looking quartz among darker grains. A second has fine groundmass and known felsic chemistry. Granite is a good candidate for the first and rhyolite for the second. The eye can compare whether grains are resolvable; a fine sample's composition may need to be supplied. These images are not a shared scale for measuring grain sizes. A coarse/fine pair is not proof that the samples came from the same magma."
+      ],
+      [
+        "Try the same logic on a mafic pair",
+        "A coarse gabbro and a fine basalt can contain related compositions. Weathering can make a dark fine rock rusty or brown, so look at a fresh face if a source view includes one. Neither visible vesicles nor a dark shade places a sample in one named tectonic setting."
+      ]
+    ],
+    "question": "The groundmass is too fine to resolve, with four large white crystals. The source reports abundant plagioclase and pyroxene in an overall mafic rock. Is the specimen better described as a porphyritic basalt or a uniformly coarse granite? Explain both the texture and composition evidence.",
+    "answer": "A porphyritic basalt fits a fine groundmass with larger crystals and reported mafic composition. Uniformly coarse granite fails both tests: visible grains would be common across its groundmass and the rock would be felsic.",
+    "sources": [
+      "R01",
+      "S04",
+      "S12"
+    ],
+    "compare_figures": "Felsic examples: visible grains and fine background",
+    "figures": [
+      {
+        "file": "assets/specimens/granite.jxl",
+        "source_id": "rm-photo-granite",
+        "caption": "Granite: pick out separate light and dark grains across the background. Look for fitted boundaries, not solid patches of one color.",
+        "alt": "Rough tan slab made up of separate tan, pale and dark fitted grains.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/rhyolite.jxl",
+        "source_id": "rm-photo-rhyolite",
+        "caption": "Rhyolite: most grains in the fine background cannot be resolved here. Do not read mineral composition from that image alone.",
+        "alt": "Light tan fractured block with mostly uniform matrix and scattered small flecks.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-mafic-photos",
+    "chapter": "How rocks form",
+    "title": "Use a second coarse and fine igneous pair",
+    "deck": "A fresh surface can reveal grains that weathering or glare hides.",
+    "kind": "text",
+    "panels": [
+      [
+        "Distinguish visible grains from a stain",
+        "Pick one discrete grain and follow its boundary. A new hue with an irregular edge can be a stain or alteration, not a separate mineral. Coarse gabbro commonly has dark pyroxene and lighter plagioclase, but basalt of similar overall composition can hide most grains in a fine matrix. The photo supplies texture; the known rock names supply contextual information."
+      ],
+      [
+        "Worked example: compare dark rocks at two scales",
+        "In a hand sample, the background of one rock has many distinct crystals, whereas the other remains mostly uniform. Under a microscope the fine rock may still contain many crystals. “Too small to resolve here” does not mean “no crystals,” and we do not measure absolute grain sizes from these photos without a shared scale."
+      ]
+    ],
+    "question": "A photo shows a dark rock with a rusty rim and a dark interior. If you need to distinguish a fine basalt from a weathered coarse rock, what additional observation matters most?",
+    "answer": "Ask for a sufficiently close view of a documented fresh face. Resolvable crystals throughout that background support coarse texture. If no crystals resolve, fine texture becomes more plausible, but you still need composition evidence for basalt.",
+    "sources": [
+      "R01",
+      "S04",
+      "S12"
+    ],
+    "compare_figures": "Mafic examples: visible grains and fine background",
+    "figures": [
+      {
+        "file": "assets/specimens/gabbro.jxl",
+        "source_id": "rm-photo-gabbro",
+        "caption": "Gabbro: pale and dark grains remain distinguishable across the surface.",
+        "alt": "Dark rock with several discrete lighter grains within the surface.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/basalt.jxl",
+        "source_id": "rm-photo-basalt",
+        "caption": "Basalt: the background is fine compared with the visible grains in the gabbro. The photos are not a common scale.",
+        "alt": "Dark fractured hand specimen with sharp edges and a finely speckled surface.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-sediments",
+    "chapter": "How rocks form",
+    "title": "Use grains to infer transport and deposition",
+    "deck": "Identify grain material and size; explain the process without assuming a single environment.",
+    "kind": "text",
+    "panels": [
+      [
+        "Clastic clues",
+        "More than 2 mm: coarse gravel; about 0.0625–2 mm: sand; smaller: silt or clay, subject to the resolution of the evidence. Conglomerate contains rounded gravel; breccia angular gravel. Sandstone is dominated by sand-size grains; siltstone contains mostly silt; shale splits along thin bedding or fissility, whereas mudstone need not."
+      ],
+      [
+        "What sorting and rounding constrain",
+        "A well-sorted sand has grains mostly of similar size; rounding describes corners and edges. Both may reflect transport, reworking and mineral durability, but sediment supply also matters. Fine mud can settle in quiet water; fine grain size by itself does not tell lake from deep sea or floodplain."
+      ],
+      [
+        "Chemical, biochemical or organic routes",
+        "Rock salt and rock gypsum often record evaporation; limestone can be a precipitate or contain shell debris, with chalk and coquina as distinct textures. Chert consists of very fine silica; it can have biogenic or chemical origins. Coal is mainly compacted altered organic matter, not a carbonate."
+      ]
+    ],
+    "question": "Two gravels are deposited in the same flood. One has angular clasts and one rounded. Which must have traveled more during this specific flood?",
+    "answer": "Neither necessarily. The rounded gravel may have been reworked from an older deposit, while angular pieces could originate nearby. Rounding constrains history, not a single trip length.",
+    "sources": [
+      "R01",
+      "S03",
+      "S05",
+      "S06"
+    ],
+    "compare_figures": "Compare clast outlines",
+    "figures": [
+      {
+        "file": "assets/specimens/breccia.jxl",
+        "source_id": "rm-photo-breccia",
+        "caption": "Breccia: several large clasts have sharp corners. Follow a clast edge instead of judging the matrix.",
+        "alt": "Cross-section showing angular rock fragments in a contrasting matrix.",
+        "width_pt": 245,
+        "height_pt": 150,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/conglomerate.jxl",
+        "source_id": "rm-photo-conglomerate",
+        "caption": "Conglomerate: larger clasts have visibly rounder outlines. Confirm their gravel size from a scale or the provided measurement.",
+        "alt": "Coarse rock with rounded pebbles and a fine matrix.",
+        "width_pt": 245,
+        "height_pt": 150,
+        "after_panel": 0
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rocks-sand-grains-matrix",
+    "chapter": "How rocks form",
+    "title": "Separate sand grains from their matrix",
+    "deck": "Two cores recovered from the Ross Sea contain sandstone clasts with different grains and amounts of fine material.",
+    "kind": "text",
+    "panels": [
+      [
+        "Sand grains, matrix and cement",
+        "Sand-sized framework grains carry most of the shape you see. Matrix is finer sediment among the larger grains. Cement is mineral material that grew in the pore space after deposition. Fine particles and cement can both occupy the gaps. A hand lens can reveal grain sizes and boundaries. The thin sections below magnify that distinction."
+      ],
+      [
+        "Worked comparison · two Ross Sea specimens",
+        "The 1 mm bars are drawn at the same scale. Compare the size of separate grains and the fine material between them. The researchers reported over 20% mud-sized matrix plus volcanic rock fragments in the Greywacke, and about 10–15% mud-sized matrix plus abundant potassium feldspar in the Arkose. The images help you see the texture. The reported mineral and matrix observations carry the classification."
+      ],
+      [
+        "What the rock can record",
+        "These are small older rock fragments recovered in sediment cores. Their grain material may record earlier sources and transport, while their location in a core records a later place of deposition. A single dark patch does not measure matrix, and neither sample sets a universal numerical cutoff for a rock name."
+      ]
+    ],
+    "question": "An unknown sandstone has rounded quartz-rich grains, sparse fine matrix and a hard silica cement. Does the hard cement make it quartzite? What extra feature would support that interpretation?",
+    "answer": "Rounded detrital grains with separate cement support a well-cemented quartz sandstone. Interlocking recrystallized quartz boundaries and independent field evidence of metamorphism would support quartzite. Very strong silica cement can also make a sedimentary sandstone break across some grains, so use texture and context together.",
+    "sources": [
+      "R01",
+      "S-ROSS-SEA-SANDSTONE",
+      "S-SANDSTONE-FRACTURE"
+    ],
+    "compare_figures": "Two samples at the same scale",
+    "figures": [
+      {
+        "file": "assets/specimens/iodp-374-s11-greywacke-ppl.png",
+        "source_id": "rm-study-photo-iodp-374-s11-greywacke",
+        "caption": "Greywacke. Pick two larger pale grains and trace the much finer material between them. The investigators also identified felsic volcanic fragments.",
+        "alt": "Microscope view of numerous small pale angular grains surrounded by a finely mottled matrix. The scale bar is 1 mm.",
+        "width_pt": 245,
+        "height_pt": 155,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/iodp-374-s26-arkose-ppl.png",
+        "source_id": "rm-study-photo-iodp-374-s26-arkose",
+        "caption": "Arkose. Several large grains nearly span the 1 mm bar. The authors identified abundant potassium feldspar. One dark-looking patch does not measure the fine matrix fraction.",
+        "alt": "Microscope view with larger pale grains and a conspicuous dark-granular patch. The scale bar is 1 mm.",
+        "width_pt": 245,
+        "height_pt": 155,
+        "after_panel": 0
+      }
+    ],
+    "print_page_start": true
+  },
+  {
+    "id": "rocks-fracture-routes",
+    "chapter": "How rocks form",
+    "title": "Follow a crack around and through sand grains",
+    "deck": "A grain cut in two can look like evidence for quartzite. A controlled experiment shows where that clue can lead you astray.",
+    "kind": "text",
+    "panels": [
+      [
+        "Where a crack can travel",
+        "A crack can follow a relatively weak contact along the edge of a grain (intergranular) or run through a grain (transgranular). The preferred route depends on the strength of the grain and its contacts and on how the load reaches them. A crack can change routes within a single rock."
+      ],
+      [
+        "Worked example · a tested sandstone",
+        "Chen, Xu and Li exposed feldspathic sandstone cores to an impact and examined thin sections cut afterward. In (a), white trace 1 follows contacts above grain C before entering grain A near B. In (b), trace 2 cuts grain D. Both views come from tested sandstone. The 100 µm bars show that each field is about 1.3 mm across."
+      ],
+      [
+        "Transfer the clue to a hand specimen",
+        "On an unknown break, compare several areas with a hand lens. Granular relief and grains that retain their individual outlines can support sandstone. A break that often crosses grains can support quartzite when an interlocking recrystallized texture or evidence of metamorphism agrees. Keep hardness separate. Quartz makes both rock types capable of scratching glass."
+      ]
+    ],
+    "question": "A pale sample scratches glass and has a glossy fracture that cuts several grains. A separate interior view shows rounded detrital grains outlined by cement. Which rock is better supported? Name one observation that would strengthen the other interpretation.",
+    "answer": "Well-cemented quartz sandstone is better supported. Rounded grains with distinguishable cement preserve a sedimentary texture even where a crack crossed them. An interlocking mosaic of recrystallized quartz or supporting metamorphic field context would strengthen a quartzite interpretation.",
+    "sources": [
+      "S-SANDSTONE-FRACTURE"
+    ],
+    "figure": {
+      "file": "assets/specimens/chen-sandstone-microcracks-fig15.png",
+      "source_id": "rm-study-photo-chen-sandstone-microcracks",
+      "caption": "Thin sections after an impact test. White paths 1 and 2 were marked by the researchers. Follow each line relative to the outlines of grains A, C and D. Each scale bar is 100 µm.",
+      "alt": "Two marked thin sections of sandstone. In panel A white line 1 follows a boundary above grain C and meets grain A at B. In panel B white line 2 cuts across grain D. Each image has a 100 micrometer scale bar.",
+      "width_pt": 494,
+      "print_width_pt": 494,
+      "height_pt": 194,
+      "after_panel": 0
+    },
+    "print_page_start": true
+  },
+  {
+    "id": "rocks-carbonate-photos",
+    "chapter": "How rocks form",
+    "title": "Separate shell debris, carbonate and silica",
+    "deck": "Carbonate is a composition; shell debris is a texture. Read them as separate clues.",
+    "kind": "text",
+    "panels": [
+      [
+        "Decide what the fragments are",
+        "A rock crowded with recognizable skeletal fragments records organisms and reworking of their hard parts. Coquina is a limestone largely made of shell fragments, commonly coarse and loosely cemented; fossiliferous limestone can hold fossils in a more continuous carbonate matrix. Not every fossil-rich rock is carbonate; a sediment can also be composed of silica skeletons or have fossils preserved in another matrix."
+      ],
+      [
+        "Worked example: two pale fine rocks",
+        "Consider known alternatives chalk and diatomite. Both may appear light, powdery, and fine. Chalk is a fine carbonate deposit commonly derived from microscopic marine organisms. Diatomite is rich in the silica remains of diatoms. In the supplied record, a clear dilute-acid reaction supports chalk, while microscopy showing patterned diatom remains and no carbonate reaction supports diatomite. Do not perform the acid test."
+      ],
+      [
+        "When tiny grains are almost invisible",
+        "A hard fine silica rock with a curved break may be chert. A rock with rounded sand grains stuck together might instead be quartz sandstone, even though both are rich in silica. Use magnified grain boundaries, a fresh face, and reported properties. Neither color nor a carbonate result alone identifies the depositional environment."
+      ]
+    ],
+    "question": "A pale porous rock shows abundant shell fragments, and a reported test confirms carbonate. Can you support a name? Can you decide if the deposit formed on a beach, a shallow shelf, or somewhere else?",
+    "answer": "Coquina is well supported if shell fragments dominate the rock. The data alone do not determine the environment; inspect surrounding material, grain sorting, bedding and whether fossils are preserved in place or mixed and broken.",
+    "sources": [
+      "R01",
+      "S05",
+      "S13"
+    ],
+    "compare_figures": "Shell pieces alone or shells within a matrix?",
+    "figures": [
+      {
+        "file": "assets/specimens/coquina.jxl",
+        "source_id": "rm-photo-coquina",
+        "caption": "Coquina: shell pieces make up most of the rock; look for how little continuous background lies between the pieces.",
+        "alt": "Rough pale rock filled with visible shell fragments.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/fossiliferous-limestone.jxl",
+        "source_id": "rm-photo-fossiliferous-limestone",
+        "caption": "Fossil limestone: a conspicuous light fossil section sits within a dark fine matrix. Look at both, and ignore the blue material outside the specimen.",
+        "alt": "Rounded pale fossil section and smaller light fragments in dark fine rock.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-environments",
+    "chapter": "How rocks form",
+    "title": "Read a landscape from multiple deposits",
+    "deck": "Use material, bedding, and associated features to test competing environments.",
+    "kind": "text",
+    "panels": [
+      [
+        "Use velocity as a relationship",
+        "Stronger flow can move larger particles, all else equal; settling velocity and bed erosion are different questions. Grain shape, density, bed conditions and cohesive mud also matter. Gravel includes pebbles (about 4–64 mm), cobbles (64–256 mm), and boulders (larger). Floodplain overbank deposits are commonly muddy, while active river (fluvial) channels can carry sand and gravel."
+      ],
+      [
+        "From land to coast",
+        "An alluvial fan often has coarse angular sediment near a slope break. A delta forms at a river mouth where flow enters standing water, producing an assemblage of channels, sand bodies and finer deposits. Beaches often have reworked sand or gravel. Wind-blown (aeolian) dunes can preserve well-sorted sand and cross-beds. Lake (lacustrine) centers may accumulate mud. A waterlogged swamp can preserve plant matter."
+      ],
+      [
+        "From shelf to deep sea",
+        "Shallow shelf deposits can preserve fossils, waves, bioturbation or carbonate material, depending on conditions. Deep-water mud may collect fine particles; turbidity currents can suddenly carry sand downslope and leave graded beds. An environment is stronger if it explains two independent clues, not just one aspect of a hand sample."
+      ],
+      [
+        "Worked example: read a small table",
+        "Upstream station: gravel with aligned clasts. Overbank pit: fine mud above roots. River mouth core: upward-coarsening mud and sand, with a river channel nearby. A single flood can transport coarse particles in the channel and leave fine floodplain mud. At the mouth, repeated coarsening toward shallower settings helps support an advancing delta, though other coastal settings can also coarsen upward."
+      ]
+    ],
+    "question": "You see well-sorted sand with cross-bedding. What extra observation would help distinguish beach, dune and river, and why?",
+    "answer": "Use features such as marine fossils and wave indicators (beach), large dry avalanche slipfaces with appropriate surrounding deposits (dune), or channel geometry and neighboring overbank mud (river). Cross-bedding and sorting alone could fit more than one setting.",
+    "sources": [
+      "R01",
+      "S05",
+      "S06",
+      "S09"
+    ]
+  },
+  {
+    "id": "rocks-strata",
+    "chapter": "How rocks form",
+    "title": "Read bedding like a sequence of events",
+    "deck": "Structures preserve how sediment moved, but always check orientation and context.",
+    "kind": "text",
+    "panels": [
+      [
+        "Run the orientation check",
+        "In an undisturbed sedimentary series, younger layers generally overlie older ones. Graded beds may fine upward as a current wanes. Cross-bedding forms as ripples or dunes migrate; inclined layers truncated by overlying beds can indicate ancient transport directions when correctly oriented. Overturning can reverse apparent “up.”"
+      ],
+      [
+        "Compare kinds of motion",
+        "Asymmetric current ripples indicate directional flow; symmetric profiles can reflect oscillating waves. Mud cracks typically record wet fine sediment drying and shrinking; cracks are typically wider at the original top and taper downward in section. Sedimentary structures support a process, not automatically a named environment. Plane bedding can occur when grains accumulate in roughly flat layers; tracks and trails are records of activity at or in the sediment, not body fossils."
+      ],
+      [
+        "Combine independent clues",
+        "Alternating sand and mud with bidirectional current indicators and marine fossils supports a tidal interpretation more than one mud crack alone. Rounded gravel and inclined beds can fit a river but can also occur in other high-energy settings; look for associated beds and fossils."
+      ]
+    ],
+    "question": "A bed fines upward and is overlain by an erosive sandy layer. Did transport energy necessarily decrease throughout the entire section?",
+    "answer": "No. Fining can record waning flow within the first bed; the erosive sandy layer can signal a later pulse that renewed erosion and transport.",
+    "sources": [
+      "R01",
+      "S05",
+      "S06",
+      "S11"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/strata.svg",
+        "caption": "These clues record different sediment movements and times; use them together.",
+        "alt": "Cross-sections show inclined cross-bedding, upward fining, and surface mud cracks.",
+        "width_pt": 425,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/ripple-marks.jxl",
+        "source_id": "rm-photo-ripple-marks",
+        "caption": "Separate repeated ripple crests from random cracks. This angled view does not resolve an across-ripple profile for diagnosing wave or current motion.",
+        "alt": "Repeated curved ridges on a sandstone surface beside small flowers.",
+        "width_pt": 360,
+        "print_width_pt": 315,
+        "height_pt": 154,
+        "after_panel": 1
+      }
+    ]
+  },
+  {
+    "id": "rocks-outcrop-photos",
+    "chapter": "How rocks form",
+    "title": "Trace the evidence from a hand sample to an outcrop",
+    "deck": "At field scale, trace contacts through the whole rock face before interpreting the small patterns.",
+    "kind": "text",
+    "panels": [
+      [
+        "Find the top and the edges of one set",
+        "Cross-bedding is an inclined internal pattern bounded by other surfaces. Inclined layers commonly approach the lower bounding surface and end abruptly against an overlying erosional boundary. Trace several laminae, not a single shadow or crack. The apparent dip on one face generally gives only part of the three-dimensional direction."
+      ],
+      [
+        "Worked example: ripples and cracks",
+        "A photograph from above can show a repeating pattern but cannot show ripple asymmetry unless the profile or another view is visible. Polygonal cracks with downward taper in section support drying and shrinking of mud. A raised cast on the underside of an overlying bed is not the original crack surface, so an overhead view alone cannot decide which way was up."
+      ],
+      [
+        "Use structures to order events",
+        "Cross-bedding records moving sediment, so use the pattern to infer a process before naming river, beach or dune. If younger sand fills cracks in older mud, mud deposition came first, then cracking, then sand infill. Regional tilt or an oblique camera view can turn ordinary beds into apparent sloping streaks."
+      ]
+    ],
+    "question": "A photograph shows small inclined lines ending against a nearly horizontal surface. What feature would support cross-bedding rather than an unrelated fracture? What can that pattern alone not prove?",
+    "answer": "Look for repeated layers contained within sets, with truncation of several inclined laminae by the bounding surface rather than one line cutting across everything. This supports migrating sediment bedforms, but it does not uniquely identify an environment or true transport bearing.",
+    "sources": [
+      "R01",
+      "S11",
+      "S13",
+      "S16"
+    ],
+    "compare_figures": "Find a boundary; then find a repeated pattern",
+    "figures": [
+      {
+        "file": "assets/specimens/cross-bedding.jxl",
+        "source_id": "rm-photo-cross-bedding",
+        "caption": "Cross-bedding: halfway up the slope above the trees, find inclined layers that end against a boundary. The trees give field context, not a measured scale.",
+        "alt": "Sandstone hill with stacks of sloping layers meeting other surfaces above trees.",
+        "width_pt": 245,
+        "height_pt": 153,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/mud-cracks.jxl",
+        "source_id": "rm-photo-mud-cracks",
+        "caption": "Mud-crack casts on the underside of sandstone near Moab: look for joined polygons formed by sand filling older cracks. These ridges are not the original open grooves.",
+        "alt": "Rock surface with raised polygon outlines highlighted by shadows.",
+        "width_pt": 245,
+        "height_pt": 153,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-metamorphic",
+    "chapter": "How rocks form",
+    "title": "Separate metamorphic texture from parent rock",
+    "deck": "Recrystallization changes mineral size and arrangement; directed stress can align minerals.",
+    "kind": "text",
+    "panels": [
+      [
+        "Foliated vs. nonfoliated",
+        "A mud-rich protolith can progress slate (fine cleavage) → phyllite (fine wavy sheen) → schist (visible platy minerals) → gneiss (mineral segregation into bands) as grade generally increases. The sequence is useful, not a universal path. Gneiss can also form from other protoliths."
+      ],
+      [
+        "Use minerals to test likely parents",
+        "Limestone or dolostone can yield marble, a carbonate rock with interlocking crystals. Quartz-rich sandstone can yield quartzite; quartz grains generally interlock and a fresh break may cut across grains instead of just around them. Mafic basalt or gabbro can yield amphibolite under appropriate conditions. Serpentinite reflects alteration of ultramafic material."
+      ],
+      [
+        "Put heat and pressure in context",
+        "Contact metamorphism near an intrusion is driven largely by heating, and may form hornfels. Regional metamorphism during mountain building can reflect burial, heating and directed deformation over large areas. Index minerals indicate a range of conditions only in rocks of suitable composition. In suitable mud-derived rocks, chlorite and fine muscovite often occur at lower grades; biotite, garnet and staurolite span increasing grade in some regional sequences; kyanite can reflect higher pressure and sillimanite higher temperature. Epidote, andalusite or corundum can form in suitable compositions under metamorphic conditions but are not all interchangeable grade indicators."
+      ]
+    ],
+    "question": "A rock is shiny and folded. Does that prove schist?",
+    "answer": "No. Phyllite can have a sheen from tiny aligned minerals; schist typically has visible platy grains. Check grain scale, continuity of foliation and mineral composition.",
+    "sources": [
+      "R01",
+      "S03",
+      "S05",
+      "S06"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/metamorphic.svg",
+        "caption": "Common textures in a mud-rich sequence are useful comparisons, not universal stages.",
+        "alt": "Four drawings show closely spaced cleavage, a crinkled sheen, visible aligned mica, and light-dark gneissic banding.",
+        "width_pt": 425,
+        "after_panel": 1
+      },
+      {
+        "file": "assets/specimens/schist.jxl",
+        "source_id": "rm-photo-schist",
+        "caption": "Schist: reflective mica and some garnets are visible. The garnets are not required for the name; check alignment of flakes on an edge.",
+        "alt": "Rock surface with reflective mica and dark garnet crystals.",
+        "width_pt": 245,
+        "height_pt": 150,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/gneiss.jxl",
+        "source_id": "rm-photo-gneiss",
+        "caption": "Gneiss: light and dark mineral bands are visible next to a 5 cm scale. Inspect a fresh edge to confirm that the bands differ in composition.",
+        "alt": "Hand specimen with distinct pale and dark bands next to a five-centimeter scale.",
+        "width_pt": 245,
+        "height_pt": 150,
+        "after_panel": 0
+      }
+    ],
+    "compare_figures": "Compare flakes and bands"
+  },
+  {
+    "id": "rocks-grade-zones",
+    "chapter": "How rocks form",
+    "title": "Compare metamorphic grade across a region",
+    "deck": "A new mineral can mark a change in grade when nearby rocks began with comparable chemistry.",
+    "kind": "text",
+    "panels": [
+      [
+        "How an index mineral appears",
+        "During metamorphism, minerals can react in the solid rock. At higher temperature or different pressure, the old mineral assemblage can give way to a new one. An index mineral helps identify a range of conditions in a rock of suitable composition. The boundary across which it first appears in comparable rocks is called an isograd."
+      ],
+      [
+        "Worked example · the Scottish Highlands",
+        "In mud-derived rocks around Aboyne, the British Geological Survey describes zones in this order of increasing grade: chlorite, biotite, garnet, staurolite, kyanite, sillimanite. Muscovite can be present across more than one zone. A schist with staurolite and biotite can therefore record a higher grade than a comparable rock with biotite alone. The occurrence of multiple index minerals is normal."
+      ],
+      [
+        "Different parents and different pressures",
+        "Nearby quartzite has a quartz-rich parent and may lack those index minerals under the same conditions. Elsewhere in the Highlands, metamorphism at lower pressure yielded a different sequence. Use a local sequence and comparable protoliths before ranking grade. Grain size and foliation can reinforce the interpretation when composition and setting agree."
+      ]
+    ],
+    "question": "Along one transect, three mud-derived rocks contain chlorite, biotite with garnet, and biotite with staurolite, respectively. A nearby quartzite contains no named index mineral. Rank the three comparable rocks in a Barrovian sequence. Can you rank the quartzite with them from this evidence?",
+    "answer": "Chlorite, then garnet, then staurolite. Older-stability minerals can remain in a higher-grade assemblage. The quartzite’s starting composition differs substantially, so absence of those index minerals does not establish lower grade.",
+    "sources": [
+      "R01",
+      "S-BGS-INDEX-ZONES"
+    ]
+  },
+  {
+    "id": "rocks-nonfoliated-photos",
+    "chapter": "How rocks form",
+    "title": "Separate marble and quartzite without guessing from white",
+    "deck": "In a metamorphic lookalike, crystal arrangement narrows the options; mineral evidence chooses among them.",
+    "kind": "text",
+    "panels": [
+      [
+        "Recognize a recrystallized mosaic",
+        "A crystalline rock with little obvious foliation can still be metamorphic. Interlocking crystal boundaries can develop as mineral grains grow in solid rock. Fresh marble can have a sugary sparkle from carbonate crystals, and quartzite can also be pale, glassy or sugary-looking. Marble can be colored by impurities; quartzite can be red, orange, gray or white."
+      ],
+      [
+        "Compare the intact and powdered results",
+        "A strong reaction on an intact, soft rock matrix favors calcite; a weak intact response can still be consistent with dolomite if the supplied powder result shows clearer fizzing. Maryland’s Cockeysville Marble includes coarse white calcite marble and finer gray or tan dolomite marble. Sugarloaf Mountain Quartzite can also be pale. Use the supplied acid and hardness results; do not test with acid or powder a specimen yourself."
+      ],
+      [
+        "Compare each likely parent",
+        "Limestone can retain fossil shape until recrystallization erases much of it; sandstone can retain bedding or outlines of earlier grains after some metamorphism. A cross-grain fracture is a useful clue when compared with many less strongly cemented sandstones, which tend to break around grains. It is not a universal texture rule, so use mineralogy and other observations too."
+      ]
+    ],
+    "question": "Identify three pale recrystallized rocks from supplied observations, not from the photos. A: soft matrix, strong intact-face fizz. B: soft matrix, little intact fizz but clearer powder fizz. C: the matrix scratches glass at several spots and does not fizz. Choose calcite-rich marble, dolomite-rich marble, or quartzite for each. What if only a narrow vein in C fizzes?",
+    "answer": "A is calcite-rich marble, B is dolomite-rich marble, and C is quartzite among these choices. The texture supports recrystallization; color does not distinguish the three. In C, a fizzing vein shows carbonate may be present in the vein, not that the hard host rock is marble. The vein’s exact mineral needs separate evidence.",
+    "sources": [
+      "R01",
+      "S03",
+      "S05",
+      "S14",
+      "S-MD-MARBLE",
+      "S-MD-QUARTZITE",
+      "S-DOLOMITE-REACTION"
+    ],
+    "compare_figures": "Compare two pale crystalline rocks",
+    "figures": [
+      {
+        "file": "assets/specimens/marble.jxl",
+        "source_id": "rm-photo-marble",
+        "caption": "Marble: fine glitter and an irregular edge are visible. Neither is a carbonate test.",
+        "alt": "Pale finely sparkling slab with a rough edge against a dark background.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/quartzite.jxl",
+        "source_id": "rm-photo-quartzite",
+        "caption": "Quartzite: the pale, granular appearance can resemble marble. Use supplied hardness and carbonate-response information to separate them.",
+        "alt": "Pale gray to buff rock with subtle pink and granular sparkling patches.",
+        "width_pt": 245,
+        "height_pt": 147,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-bedding-survives",
+    "chapter": "How rocks form",
+    "title": "Layers can survive metamorphism",
+    "deck": "Separate the history recorded by a structure from the way the rock is classified today.",
+    "kind": "text",
+    "panels": [
+      [
+        "Compare two scales",
+        "The quartzite photograph shows part of an outcrop. Near the middle, multiple sloping layers meet a flatter boundary. The sandstone photograph shows a separate hand specimen. Iron staining makes the bedding easier to follow near its base."
+      ],
+      [
+        "Ask for grain-scale evidence",
+        "In a fresh-face close-up, distinct sand grains joined by cement favor sandstone. A mosaic of recrystallized quartz grains that interlock favors quartzite. Strong cement and weathering can blur the difference, so a thin section or supplied field context may be more informative. A quartz-rich sandstone and a quartzite can both be hard."
+      ]
+    ],
+    "question": "Both photos show layers. Is that enough to tell which rock is sandstone today? What observation would help separate the two if the samples arrived at a station without labels?",
+    "answer": "No. Bedding can survive the metamorphism of sandstone into quartzite. Look for separate cemented sand grains versus an interlocking recrystallized quartz fabric on a supplied fresh-face close-up. If the grain boundaries are still unclear, ask for a thin-section view or other supplied evidence. Neither of these photos resolves that texture well enough.",
+    "sources": [
+      "S22"
+    ],
+    "compare_figures": "Bedding in two different rocks",
+    "figures": [
+      {
+        "file": "assets/specimens/baraboo-cross-bedded-quartzite.jpg",
+        "source_id": "rm-study-photo-baraboo-cross-bedded-quartzite",
+        "caption": "A. Baraboo Quartzite outcrop: sloping laminae at lower right meet a flatter boundary near mid-image. No measured scale.",
+        "alt": "Gray outcrop with thin sloping bands in the lower right meeting a flatter band boundary near the middle.",
+        "width_pt": 235,
+        "height_pt": 154,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/bedded-sandstone-geodil-11.jpg",
+        "source_id": "rm-study-photo-bedded-sandstone-geodil-11",
+        "caption": "B. Sandstone hand specimen, about 10 cm tall. Iron staining helps bring out bedding near the base.",
+        "alt": "Buff sandstone hand specimen with a darker band across its base.",
+        "width_pt": 235,
+        "height_pt": 154,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-confusions",
+    "chapter": "Read a station",
+    "title": "Practice diagnosing plausible lookalikes",
+    "deck": "Decide which observed property would change your answer. A photo shows habit, not a scratch test.",
+    "kind": "text",
+    "panels": [
+      [
+        "Gold-colored grains",
+        "Pyrite often has a pale brassy color and cubic faces, is relatively hard and brittle, and has a dark streak. Chalcopyrite is more golden brass, softer (around 3.5–4) and often tarnished. Native gold is very dense and malleable with yellow streak, using supplied properties rather than striking a specimen."
+      ],
+      [
+        "Light, dense or glassy?",
+        "A pale clear specimen could be quartz, calcite, gypsum, halite or fluorite. Hardness and the geometry of cleavage will usually eliminate candidates faster than hue. Very dense pale specimens prompt a comparison of barite and celestine; both may require supplied clues."
+      ],
+      [
+        "Hands-on drill without unapproved testing",
+        "Give a partner two possible identifications and one permitted observation at a time. They say “A over B because…” or “I still need…”. Incorporate a close-up and a full view where available. Avoid guessing a mineral species from a rock texture or turning a single color into an ID rule."
+      ]
+    ],
+    "question": "Two dark specimens have similar octahedral outlines. One has a red-brown streak; the other has a black streak and is strongly attracted to a magnet. Identify each and explain why shape alone could mislead.",
+    "answer": "The red-brown streak supports hematite; strong attraction with a black streak supports magnetite. Hematite can replace magnetite without changing the original crystal outline, forming martite. Identical outlines need not mean the same composition. Use observations from the part tested if minerals are mixed.",
+    "sources": [
+      "R01",
+      "S02",
+      "S03"
+    ],
+    "compare_figures": "Compare shape and reflectance",
+    "figures": [
+      {
+        "file": "assets/specimens/pyrite.jxl",
+        "source_id": "rm-photo-pyrite",
+        "caption": "Pyrite: brassy stacked cubes show growth faces. Cubes are a useful clue, not a hardness measurement.",
+        "alt": "Brass-colored metallic cubes with flat faces.",
+        "width_pt": 245,
+        "height_pt": 150,
+        "after_panel": 0
+      },
+      {
+        "file": "assets/specimens/chalcopyrite.jxl",
+        "source_id": "rm-photo-chalcopyrite",
+        "caption": "Chalcopyrite: look at the brassy grains, not the dark base or its reflection. Reported hardness separates these two better than color.",
+        "alt": "Brassy patches on pale material with a reflective dark support.",
+        "width_pt": 245,
+        "height_pt": 150,
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "rocks-bornite-surface",
+    "chapter": "Read a station",
+    "title": "Tell surface tarnish from a different mineral",
+    "deck": "Compare the surface you actually see, not the color you expect from a mineral name.",
+    "kind": "text",
+    "panels": [
+      [
+        "Fresh break versus exposed face",
+        "A fresh broken surface of bornite can look pinkish bronze. An older surface may turn blue or violet. Tarnish develops as the surface reacts with its surroundings, changing how it reflects light without necessarily changing the material beneath. R. Weller’s Cochise College photograph shows a documented fresh break."
+      ],
+      [
+        "Worked example: the same patch",
+        "A station gives two photographs of a marked patch of bornite. It looks orange-bronze just after a break and pink in the later view. First check that both pictures show the same patch under comparable light and at the same angle. If those conditions hold, an early surface change is plausible; the photos do not show that the interior has changed composition."
+      ]
+    ],
+    "question": "An unknown ore has a violet metallic face. Another photograph shows a brass-yellow patch but does not say where it was taken. What would you ask the supervisor for next, and could you already rule out chalcopyrite?",
+    "answer": "Ask for an older face and a documented fresh interior of the same grain, viewed under comparable light. A yellow patch from a different grain or a different angle is not a controlled comparison. Violet tarnish alone does not rule out chalcopyrite. A fresh brassy versus pinkish-bronze color helps, but use independent evidence such as supplied composition if the appearance remains ambiguous.",
+    "sources": [
+      "S-BORNITE-FRACTURE",
+      "S-BORNITE-TARNISH"
+    ]
+  },
+  {
+    "id": "rocks-data",
+    "chapter": "Read a station",
+    "title": "Distinguish a specimen name from a likely process",
+    "deck": "Write your best answer with one observation and one reason it matters.",
+    "kind": "text",
+    "panels": [
+      [
+        "ID names and follow-up questions",
+        "The searchable index groups the contest targets by practical families and rock origins. An official slash pair can accept either named alternative for identification, but an attached question can still distinguish the materials. Other listed varieties may have their own entry. A State+ or supplied-clue label is about competition scope, not scientific rank."
+      ],
+      [
+        "Worked example: six clues in a rush",
+        "Sample A: gray, fine matrix; scattered large pale crystals; no visible layering. Sample B: gray, dark-light bands; grains visible throughout; thin platy minerals aligned. Interpret A as a porphyritic igneous candidate but reserve a rock name without composition. Interpret B as a likely foliated metamorphic rock; compositional banding supports gneiss over schist."
+      ],
+      [
+        "Plan the reference as a tool",
+        "The event permits one three-ring binder per team; secure the pages according to the rules. A separately permitted commercial field guide and a separate annotated official list supplement it; they do not replace the rulebook. Use searchable web practice before competition, not as authorization to bring a device. Check national rules and local tournament directions. Keep pages in the binder at stations with specimens or displays, except for the separate permitted copy of the official list. The team cannot bring its own specimens."
+      ]
+    ],
+    "question": "A fine dark rock has holes, but a photo has no scale or fresh surface. What can you report confidently?",
+    "answer": "Report apparent cavities and a fine-looking matrix. If evidence confirms vesicles, volcanic gas bubbles become plausible, but dark color and holes alone do not prove scoria; ask about texture, density, and structure.",
+    "sources": [
+      "R01",
+      "R02",
+      "S04",
+      "S05"
+    ]
+  },
+  {
+    "id": "rocks-mixed-stations",
+    "chapter": "Read a station",
+    "title": "Four timed specimen and process stations",
+    "deck": "Score identification, calculation and geological interpretation separately.",
+    "kind": "text",
+    "panels": [
+      [
+        "Practice timing and scoring",
+        "Allow 3 minutes per station for this 20-point practice circuit. Use your exam binder, magnifier if a specimen is available, and a Class II calculator. Cover the other stations while working. Move on when time expires. Two partners can split interpretation and binder lookup, then check each other’s evidence. Actual station time is set by the supervisor."
+      ],
+      [
+        "A · Mineral tests [5 points]",
+        "A clear grain has three directions of oblique cleavage and a reported strong reaction with dilute acid. A second clear grain scratches glass and has curved breaks. Name both minerals, give a different distinguishing observation for each and explain why clear appearance alone leaves the question open."
+      ],
+      [
+        "B · Fault, intrusion and sediment [5 points]",
+        "Use the cross-section below. The dotted zone records recrystallization beside the dike. Order the older sediment beds, dike emplacement, nearby recrystallization, the offset shown, and deposition of the gravel cap. Give two cross-cutting relationships and name the type of metamorphism."
+      ],
+      [
+        "C · Compare the break [5 points]",
+        "A pale rock from a stream cut has a gritty face and well-rounded quartz grains with separate visible rims. A pale rock from an adjacent ridge has quartz grains joined into a tight interlocking mosaic. The second specimen’s fresh break crosses multiple grains. Both scratch glass. Name both, give the useful texture for each, and explain why the hardness result does not separate them."
+      ],
+      [
+        "D · Measure a dense specimen [5 points]",
+        "The supervisor reports that a homogeneous pale mineral appears in tabular plates, has hardness about 3 to 3.5 and has a mass of 67.5 g. Water volume rose from 31.0 mL to 46.0 mL during the supplied test. Use the binder to compare Barite and Celestite/Celestine. Calculate the sample’s density and approximate specific gravity, then support one name with two observations."
+      ]
+    ],
+    "question": "Which station would you revisit in practice based on the points you missed?",
+    "answer": [
+      "A [5]. Calcite and quartz (1 each). Oblique cleavage or the reported strong acid reaction supports calcite (1). A curved break or the reported ability to scratch glass supports quartz (1). Both minerals can transmit light in clear samples (1).",
+      "B [5]. Deposition of the older beds before the dike cut them (1). Recrystallization accompanied or followed emplacement (1); this is contact metamorphism (1). The fault offsets the dike and its margins, so the shown offset is younger (1). The gravel cap crosses without offset, so it came after that movement (1).",
+      "C [5]. Quartz Sandstone and Quartzite (1 each). Separate rounded grains support the sandstone (1). Interlocking grains and breaks crossing those grains support quartzite (1). The quartz in both can scratch glass (1).",
+      "D [5]. Barite (2). Displaced volume = 15.0 mL, so the density is 67.5 g ÷ 15.0 mL = 4.50 g/mL (1), giving specific gravity about 4.50 with no units (1). The measured density is close to barite’s and higher than typical celestine. The tabular habit is consistent with barite (1 for both observations); hardness overlaps."
+    ],
+    "sources": [
+      "R01",
+      "S02",
+      "S04",
+      "S13",
+      "S14",
+      "S-USGS-RELATIVE-TIME",
+      "S-SAMPLE-ACTIVITY"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/stations-section.svg",
+        "width_pt": 472,
+        "height_pt": 176,
+        "after_panel": 2,
+        "caption": "Station B. Trace a sandstone–shale contact and both margins of the dike to see what the fault offsets. The dotted zone follows the dike. The gravel bed spans the entire section.",
+        "alt": "A layered cross-section. A dike with a dotted margin crosses sandstone and shale. A diagonal fault offsets both the lower beds and the dike. The gravel layer at the top continues across the fault."
+      }
+    ]
+  }
+]

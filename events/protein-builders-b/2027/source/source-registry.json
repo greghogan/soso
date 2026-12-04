@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "id": "PB-RULES",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B67–B68, published event rules"
+    },
+    {
+      "id": "PB-TRIAL",
+      "title": "National featured trial listing",
+      "url": "https://www.soinc.org/learn/trial-events",
+      "author": "Science Olympiad",
+      "locator": "Division B Protein Builders"
+    },
+    {
+      "id": "PB-SPONSOR",
+      "title": "Protein Builders B student training",
+      "url": "https://learn.3dmoleculardesigns.com/science-olympiad-student-team-training-resources-about-b",
+      "author": "3D Molecular Designs",
+      "locator": "Current B event resource and practice kit"
+    },
+    {
+      "id": "PB-KIT",
+      "title": "Amino Acid Starter Kit resources",
+      "url": "https://learn.3dmoleculardesigns.com/amino-acid-starter-kit-resources",
+      "author": "3D Molecular Designs",
+      "locator": "Metric tie, chart, folding and model-interpretation handouts"
+    },
+    {
+      "id": "PB-HANDOUT",
+      "title": "Secondary structure with a 1-meter Modeling Tie",
+      "url": "https://learn.3dmoleculardesigns.com/hubfs/Classroom%20Resources%20Files/Amino%20Acid%20Starter%20Kit%20Classroom%20Resources/Secondary%20Structure%201%20Meter%20MT.pdf",
+      "author": "3D Molecular Designs",
+      "locator": "Student Handout 2"
+    },
+    {
+      "id": "PB-PDB",
+      "title": "What is a protein?",
+      "url": "https://cdn.rcsb.org/pdb101/learn/resources/what_is_a_protein.pdf",
+      "author": "RCSB Protein Data Bank",
+      "locator": "Backbone, side chains and levels of structure"
+    },
+    {
+      "id": "PB-LYZ",
+      "title": "1LYZ · Hen egg-white lysozyme",
+      "url": "https://doi.org/10.2210/pdb1LYZ/pdb",
+      "author": "Diamond, Phillips, Blake and North",
+      "locator": "X-ray coordinates, chain A and SSBOND annotation"
+    },
+    {
+      "id": "PB-UBQ",
+      "title": "1UBQ · Ubiquitin",
+      "url": "https://doi.org/10.2210/pdb1UBQ/pdb",
+      "author": "Vijay-Kumar, Bugg and Cook",
+      "locator": "Beta sheet and alpha helix in one chain"
+    },
+    {
+      "id": "PB-SOLVENT",
+      "title": "Computed structure models",
+      "url": "https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/computed-structure-models",
+      "author": "RCSB PDB-101",
+      "locator": "Solvent, burial and interpretation"
+    }
+  ]
+}

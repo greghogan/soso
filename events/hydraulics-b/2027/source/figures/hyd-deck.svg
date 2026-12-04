@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 244" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="244" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<line x1="33" y1="200" x2="765" y2="200" stroke="#20363b" stroke-width="3" />
+<rect x="60" y="182" width="296" height="18" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
+<rect x="151" y="98" width="35" height="84" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
+<rect x="317" y="98" width="28" height="84" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
+<rect x="126" y="90" width="248" height="12" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
+<rect x="321" y="69" width="319" height="20" fill="#d9eaed" stroke="#20363b" stroke-width="2" rx="0" />
+<line x1="342" y1="53" x2="342" y2="105" stroke="#20363b" stroke-width="4" />
+<rect x="611" y="53" width="33" height="16" fill="#f6f4ee" stroke="#20363b" stroke-width="2" rx="0" />
+<line x1="627" y1="68" x2="627" y2="180" stroke="#20363b" stroke-width="7" />
+<rect x="661" y="140" width="26" height="59" fill="#d6bb9a" stroke="#20363b" stroke-width="2" rx="0" />
+<rect x="671" y="134" width="9" height="6" fill="#d6bb9a" stroke="#20363b" stroke-width="2" rx="0" />
+<text x="257" y="39" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Pivot</text>
+<line x1="285" y1="35" x2="340" y2="58" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="476" y="56" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Boom and slider</text>
+<text x="455" y="112" font-size="21" font-weight="400" text-anchor="middle" fill="#20363b">Overhead clearance</text>
+<text x="455" y="139" font-size="21" font-weight="400" text-anchor="middle" fill="#20363b">≥65 mm</text>
+<text x="719" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#20363b">Tip</text>
+<line x1="700" y1="177" x2="634" y2="180" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="209" y="227" font-size="21" font-weight="700" text-anchor="middle" fill="#20363b">240 mm base</text>
+</svg>

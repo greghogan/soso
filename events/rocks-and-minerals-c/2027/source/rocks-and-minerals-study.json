@@ -1,0 +1,1065 @@
+{
+  "title": "Study guide",
+  "description": "Identify specimens, read phase and facies diagrams, and reconstruct a rock’s history from evidence at several scales.",
+  "lesson_imports": {
+    "specimens": "events/rocks-and-minerals-b/2027/source/rocks-and-minerals-study.json"
+  },
+  "lessons": [
+    {
+      "id": "rocks-c-season",
+      "chapter": "Specimens and station evidence",
+      "title": "Rocks and Minerals C in 2027",
+      "deck": "The specimen list is shared across divisions. The analysis extends from hand samples to phase diagrams and photomicrographs.",
+      "panels": [
+        [
+          "What changed from 2026",
+          "The seven crystal systems are now in scope at every level. The solid-solution examples are now specified. Igneous differentiation appears explicitly, and its incompatible-element and pegmatite topic is State and National only. Thin-section photographs remain State and National only. The named igneous formations are batholiths, lava flows and pyroclastic deposits."
+        ],
+        [
+          "Materials and scoring",
+          "A team of up to two has about 50 minutes. A team may bring writing utensils, one Class II calculator, one magnifying glass, and one three-ring binder. Put the shared specimen reference and C addendum in that binder. One annotated commercial field guide and one annotated printout of the official list may be separate. At a rotating lab station, keep binder pages attached, with the separately permitted list as the exception. Teams bring no specimens."
+        ],
+        [
+          "Evidence and names",
+          "Identification accounts for 30–50% of available points. Content questions can use examples outside the official roster. If visible clues are insufficient to identify a specimen, additional diagnostic information is supplied. The October clarification accepts either name in a slash pair for identification and allows content questions about the individual minerals. State and National scope markers apply to the starred specimen entries."
+        ],
+        [
+          "Station timing",
+          "The supervisor sets station intervals. Teams do not return to previous stations, although they may revise a recorded response from another station. HCl and taste results can be described in the prompt. Neither HCl nor a taste test is used."
+        ]
+      ],
+      "question": "A station labels its pink feldspar “A.” Can “microcline” earn the identification point for the official slash entry? What evidence would a separate optics question need to justify microcline rather than orthoclase?",
+      "answer": "For the roster identification, either accepted slash name works under the clarification. For separate mineralogy content, a visible cross-hatched twin pattern in an appropriate XPL section supports microcline. Pink color is compatible with more than one feldspar and cannot settle that content question.",
+      "sources": [
+        "R01",
+        "R02",
+        "C-SAMPLE",
+        "C-BULLSO",
+        "R03"
+      ]
+    },
+    {
+      "id": "rocks-c-definition",
+      "chapter": "Specimens and station evidence",
+      "title": "Mineral, rock or mineraloid?",
+      "deck": "Order within a solid and the way components are assembled answer different classification questions.",
+      "panels": [
+        [
+          "Mineral and rock criteria",
+          "A mineral is a naturally occurring inorganic solid with a definite composition or composition range and ordered crystal structure. A rock is a natural solid mass made of minerals, mineraloids or organic matter. Quartz is one mineral. Quartzite is a rock even when almost every grain is quartz, because the texture records aggregates recrystallizing and interlocking. Granite has several mineral kinds."
+        ],
+        [
+          "Glasses and organic matter",
+          "Atoms lack long-range crystal order in natural volcanic glass. Obsidian is a rock rich in that glass. Opal is a hydrated, poorly ordered silica mineraloid placed with quartz varieties for the roster. Coal is a sedimentary rock rich in altered plant matter, and mineral ash content can vary. Pearl and amber appear in the gemstone content without sharing the crystal chemistry of a beryl or corundum gem."
+        ],
+        [
+          "Worked example",
+          "A dense pale hand sample consists almost entirely of calcite. Regular rhombohedral cleavage in one continuous crystal supports calcite as the identification. A mosaic of calcite grains, some with separate cleavage orientations, supports marble when the texture and geologic evidence indicate recrystallization. A supplied acid response establishes carbonate here but does not determine the scale of organization."
+        ]
+      ],
+      "question": "Two pieces have identical silica bulk composition. One is a single ordered grain with hexagonal prism faces. The other is a rapidly quenched glass. What can composition establish, and which observation determines whether either is a mineral?",
+      "answer": "Both are silica-rich, yet only the naturally occurring ordered crystal is a mineral example, quartz. Rapidly quenched glass lacks the required long-range order. The habit is useful evidence for an ordered crystal, while composition alone cannot establish its structure.",
+      "sources": [
+        "R01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "id": "rocks-tests",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-test-data",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-break",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-habits",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-fluorite-faces",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-special",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-fibrous-light",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-staurolite-twin-view",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-quartz-variants",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-confusions",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-bornite-surface",
+      "include": "specimens",
+      "chapter": "Specimens and station evidence"
+    },
+    {
+      "id": "rocks-c-independent",
+      "chapter": "Specimens and station evidence",
+      "title": "Separate independent clues from repeated color observations",
+      "deck": "Compare what each separate test measures before assigning a specimen name.",
+      "panels": [
+        [
+          "Worked example",
+          "A brass-colored metallic material gives a dark streak and scratches a glass plate. A second brass-colored metallic material fails the glass test, even when a fresh small edge is used. Pyrite commonly exceeds glass hardness and chalcopyrite does not. Two descriptions of the yellow luster follow from the same surface; the scratch result adds independent evidence. A chip smearing along a plate can look like a scratch. Wipe the line and check for a groove."
+        ],
+        [
+          "Record uncertain or mixed specimens",
+          "Hardness brackets depend on the particular test objects and the surface tested. Streak can expose a different powder color, whereas density compares mass with displaced volume. Test a consistent grain or use the supplied measurements when several minerals occur in the same sample. Oxidized coatings and polishing change appearance first. Never handle an unsafe specimen or assume every station allows a destructive test."
+        ],
+        [
+          "Two carbonate look-alikes",
+          "Calcite and dolomite can both be pale and show rhombohedral cleavage. A prompt can report that a drop reacts rapidly on a fresh calcite face, while a dolomite surface reacts much more strongly when powdered. That contrast has stronger discriminatory value than hand-sample color. Marble and limestone can have similar composition and reaction but differ in crystal mosaics, fossils and bedding."
+        ]
+      ],
+      "question": "An unknown is dark and metallic. A teacher-supplied card says the specimen is weakly attracted to a magnet and leaves a reddish-brown streak. Which identification is best, what is a plausible source of the other cue, and what observation would help?",
+      "answer": "The red-brown streak supports hematite. A magnetite-bearing intergrowth or contaminant could explain weak attraction. Compare streak and magnetism on two separated regions, or inspect grains for distinct components. A bulk magnetic response does not require every grain to be magnetite.",
+      "sources": [
+        "R01",
+        "C-BULLSO",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "id": "rocks-families",
+      "include": "specimens",
+      "chapter": "Crystal structure and composition"
+    },
+    {
+      "id": "rocks-polymorphs",
+      "include": "specimens",
+      "chapter": "Crystal structure and composition"
+    },
+    {
+      "id": "rocks-feldspar-photos",
+      "include": "specimens",
+      "chapter": "Crystal structure and composition"
+    },
+    {
+      "id": "rocks-c-tetrahedra",
+      "chapter": "Crystal structure and composition",
+      "title": "Count shared corners in silicate structures",
+      "deck": "One oxygen shared between tetrahedra contributes one-half oxygen to each tetrahedron’s accounting.",
+      "panels": [
+        [
+          "From tetrahedron to ideal backbone",
+          "Silicon sits inside four oxygens. Sharing none gives SiO₄, a nesosilicate group in olivine and garnet. Join two tetrahedra at one corner and the pair has seven oxygens, Si₂O₇. Epidote contains both isolated tetrahedra and Si₂O₇ groups, a useful reason its total formula is more complex than the pair alone."
+        ],
+        [
+          "Chains, rings, sheets and frameworks",
+          "An ideal single chain or ring averages two shared corners per silicon, giving an O:Si ratio of 3:1. Augite forms single chains, and beryl and tourmaline contain rings. Double-chain amphiboles have a more connected backbone exemplified by Si₄O₁₁. Three shared corners give a sheet with Si₂O₅, as in mica and clay sheets. Sharing all four gives a framework ratio of 2:1, as in quartz. In feldspar, aluminum replaces part of the silicon and Na, K or Ca balances charge."
+        ],
+        [
+          "Structure and cleavage",
+          "Cleavage follows directions of relatively weak bonding. Mica cleaves along broad sheets. Pyroxene cleavages meet close to 90° in useful end views, while amphibole angles are near 56° and 124°. Oblique sections distort the apparent angles. Silicate connectivity alone cannot predict hardness or every cleavage direction."
+        ]
+      ],
+      "question": "An unknown and a beryl crystal both have an idealized O:Si ratio of 3:1 in the silicate unit. Can that ratio distinguish a ring from a single chain? Which physical observations would help separate augite from beryl?",
+      "answer": "The ring and ideal single chain have the same corner count per Si, so the ratio is insufficient. Two strong near-right-angle cleavage directions favor augite. A hard hexagonal prism with poorly developed cleavage supports beryl when color and composition are compatible. Compare shape and cleavage on separate faces.",
+      "sources": [
+        "R01",
+        "C-MIN",
+        "C-SILICATES"
+      ],
+      "figure": {
+        "file": "assets/diagrams/tetrahedra.svg",
+        "layout": "wide",
+        "width_pt": 470,
+        "height_pt": 200,
+        "after_panel": 1,
+        "caption": "Shared corners link tetrahedra into groups. The drawing shows connectivity, with ideal oxygen counts that omit cations and hydroxyl groups.",
+        "alt": "Six schematic structures compare isolated and paired tetrahedra, a chain, a ring, a sheet and a framework.",
+        "print_width_pt": 470
+      }
+    },
+    {
+      "id": "rocks-c-crystal-systems",
+      "chapter": "Crystal structure and composition",
+      "title": "Use symmetry to distinguish seven crystal systems",
+      "deck": "Symmetry is a property of the repeating crystal lattice. External habits and broken pieces expose different parts of that symmetry.",
+      "panels": [
+        [
+          "Cells and symmetry",
+          "In cubic crystals the three cell axes are equal and perpendicular, with several equivalent threefold directions. Tetragonal has two equal perpendicular axes and one different perpendicular axis with a fourfold direction. Orthorhombic has three unequal axes at right angles. Monoclinic has two right-angle interaxial relationships and one oblique angle in its conventional setting. Triclinic generally has three unequal axes and no angles constrained to be right."
+        ],
+        [
+          "Sixfold and threefold",
+          "Hexagonal crystals have a sixfold principal symmetry direction. Trigonal crystals have a threefold principal direction. The two can share a hexagonal coordinate setting with a 120° basal angle, and quartz can show a six-sided prism even though its symmetry is trigonal. Inspect end faces and repeated angles where possible, and distinguish an actual symmetry observation from a silhouette."
+        ],
+        [
+          "Worked example",
+          "Both halite and fluorite are cubic. Halite commonly breaks into rectangular fragments with three perpendicular cleavages. Fluorite can grow as a cube and break along four cleavage directions to yield octahedral pieces. Minerals in the same crystal system need not have the same habit, fracture or cleavage."
+        ]
+      ],
+      "question": "A complete prismatic crystal has a six-sided outline, while its termination contains a repeating arrangement every 120° and no equivalent arrangement on a 60° rotation. Which symmetry does the termination favor, and what remains uncertain?",
+      "answer": "The 120° repeat favors a threefold rotation, consistent with a trigonal crystal. A poorly expressed face can hide symmetry, and an outline by itself is insufficient. Establish the symmetry from several well-developed faces or additional crystallographic evidence before assigning a system.",
+      "sources": [
+        "R01",
+        "C-MIN",
+        "S03"
+      ]
+    },
+    {
+      "id": "rocks-c-substitution",
+      "chapter": "Crystal structure and composition",
+      "title": "Balance charge across a solid solution",
+      "deck": "A solid solution is one crystal phase with variable occupancy of lattice sites. A mixture of separate phases can have the same bulk composition.",
+      "panels": [
+        [
+          "Equivalent and coupled ions",
+          "Olivine accommodates Mg²⁺ and Fe²⁺ within its sites, from forsterite Mg₂SiO₄ to fayalite Fe₂SiO₄. Tremolite and actinolite are calcic amphiboles in which Fe²⁺ substitutes for Mg²⁺. In carbonates, calcite, siderite and rhodochrosite have Ca²⁺, Fe²⁺ and Mn²⁺ endmembers. Barite and celestite pair Ba²⁺ or Sr²⁺ with sulfate. Structure, size, temperature and ordering control how far substitution extends. Several related endmembers do not imply continuous mixing at all conditions."
+        ],
+        [
+          "Feldspar’s coupled substitution",
+          "Albite NaAlSi₃O₈ and anorthite CaAl₂Si₂O₈ differ in two sites. Na⁺ plus Si⁴⁺ contributes +5, as does Ca²⁺ plus Al³⁺. Replacing only Na with Ca would leave a one-charge excess. Alkali feldspar compares a Na-rich endmember Ab and a K-rich component Or, KAlSi₃O₈. Temperature and ordering control how much Na and K mix in one phase."
+        ],
+        [
+          "Worked example",
+          "In an ideal binary olivine, 1.6 of the two metal sites per formula unit are occupied by Mg and 0.4 by Fe. The molar Mg fraction is 1.6 ÷ 2.0 = 0.80, written Fo80. This is an endmember proportion, not a mass fraction of loose forsterite grains."
+        ]
+      ],
+      "question": "An ideal binary plagioclase contains 0.6 Na and 0.4 Ca atoms per formula unit. Determine the An proportion and balance aluminum and silicon in its framework.",
+      "answer": "An40 on a mole basis. Relative to albite, 0.4 Al replaces 0.4 Si. The formula unit contains 1.4 Al, 2.6 Si and eight O. Total positive charge is 0.6 + 2 × 0.4 + 3 × 1.4 + 4 × 2.6 = 16, balancing eight O²⁻.",
+      "sources": [
+        "R01",
+        "C-MIN",
+        "C-BINARY"
+      ]
+    },
+    {
+      "id": "rocks-c-feldspar",
+      "chapter": "Crystal structure and composition",
+      "title": "Locate Ab, An and Or on a ternary diagram",
+      "deck": "Read each endmember’s fraction along lines parallel to the opposite side.",
+      "panels": [
+        [
+          "Geometry of three components",
+          "Every point in the triangle is a composition whose percent Ab (albite), An (anorthite) and Or (K-feldspar endmember) sum to 100 on one chosen basis. A corner is 100% of its own component. The opposite edge is 0% of that component. Plagioclase compositions usually lie near the Ab–An side; alkali feldspars usually lie toward Ab–Or."
+        ],
+        [
+          "Worked example",
+          "A plotted point lies on the 45% An and 5% Or lines. Its Ab fraction is 50%, so report Ab50 An45 Or5. That point is plagioclase-like. The ternary plot reports composition. An equilibrium interpretation needs a stated temperature, pressure, curve or tie line and relevant phase labels."
+        ],
+        [
+          "Exsolution or twins?",
+          "On cooling, a homogeneous alkali feldspar can enter a solvus and split into K-rich and Na-rich feldspar. Fine albite-rich domains within a K-rich host make perthitic textures. Twin lamellae instead track crystallographic orientation; their boundaries do not by themselves establish two compositions. The bands in real alkali feldspars can also be modified or formed by fluid-assisted replacement."
+        ]
+      ],
+      "question": "The nominal bulk analysis gives Ab43 An5 Or52. Place it relative to the triangle edges. Can you tell from that point alone whether a photo’s stripe contains a second composition?",
+      "answer": "It lies near Ab–Or, five percent of the way from that edge toward An. The point gives bulk composition only. Test for separate phase compositions or an appropriate tie line. Changes in brightness with stage rotation support an orientation contrast but do not measure composition.",
+      "sources": [
+        "R01",
+        "C-BINARY",
+        "C-PERTHITE"
+      ],
+      "figure": {
+        "file": "assets/diagrams/feldspar-ternary.svg",
+        "layout": "wide",
+        "width_pt": 440,
+        "height_pt": 225,
+        "after_panel": 1,
+        "caption": "Ab50 An45 Or5 lies just inside the Ab–An edge. Dashed guide lines mark its three component proportions.",
+        "alt": "Ternary diagram with Or at upper tip, albite lower left and anorthite lower right. A point near the base has 50 percent Ab, 45 percent An and 5 percent Or.",
+        "print_width_pt": 440
+      }
+    },
+    {
+      "id": "rocks-c-binary",
+      "chapter": "Crystal structure and composition",
+      "title": "Read a liquidus, solidus and tie line",
+      "deck": "A bulk composition locates the starting material. A horizontal tie line at one temperature locates coexisting phases.",
+      "panels": [
+        [
+          "Field and boundary",
+          "A binary temperature–composition diagram is drawn for a stated pressure or other fixed conditions. Above the liquidus the system is all liquid. In the illustrated solid-solution system, below the solidus there is one solid phase. Between the curves, liquid plus solid can coexist. At a given temperature, project each end of the horizontal line to composition; the bulk point generally lies between the ends."
+        ],
+        [
+          "Why the lever rule works",
+          "Suppose X is the fraction of component B and f is the solid fraction. Use the same mole or mass basis for all terms. Conservation of B sets the weighted sum of liquid and solid compositions equal to bulk composition. Solving gives the solid fraction. Its numerator is the arm opposite the solid end. When the bulk point meets the liquid composition the solid fraction falls to zero."
+        ],
+        [
+          "Worked example",
+          "At the marked temperature of the model, liquid holds 30% B, solid holds 70% B and the bulk is 45% B. The solid fraction is (45 − 30) ÷ (70 − 30) = 0.375, or 37.5%. Liquid is 62.5%. Check the balance by weighting the two compositions; 0.375 × 70 + 0.625 × 30 = 45."
+        ]
+      ],
+      "question": "At this same tie line a different sample has 60% B overall. Give both phase compositions and proportions. How can the phase proportions change while the end compositions stay fixed?",
+      "answer": "At the same temperature and pressure the two phase compositions remain liquid at 30% B and solid at 70% B. The solid fraction is 30/40 = 75%, leaving 25% liquid. The bulk shifts toward the solid end because more of the rich phase is present.",
+      "sources": [
+        "R01",
+        "C-BINARY"
+      ],
+      "figure": {
+        "file": "assets/diagrams/binary-solid-solution.svg",
+        "layout": "wide",
+        "width_pt": 470,
+        "height_pt": 224,
+        "after_panel": 0,
+        "caption": "Modeled binary solid solution. At the chosen isotherm, the liquid contains 30% B and the solid 70% B. Bulk composition need not equal either.",
+        "alt": "Lens-shaped liquid-plus-solid field between liquidus and solidus; horizontal line intersects liquid at 30 percent and solid at 70 percent B, crossing the bulk point at 45 percent.",
+        "print_width_pt": 470
+      },
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "X_{\\mathrm{bulk}}=f_{\\mathrm{s}}X_{\\mathrm{s}}+(1-f_{\\mathrm{s}})X_{\\mathrm{l}},\\qquad f_{\\mathrm{s}}=\\frac{X_{\\mathrm{bulk}}-X_{\\mathrm{l}}}{X_{\\mathrm{s}}-X_{\\mathrm{l}}}.",
+          "mathml": "<mrow><msub><mi>X</mi><mtext>bulk</mtext></msub><mo>=</mo><msub><mi>f</mi><mi>s</mi></msub><msub><mi>X</mi><mi>s</mi></msub><mo>+</mo><mo>(</mo><mn>1</mn><mo>−</mo><msub><mi>f</mi><mi>s</mi></msub><mo>)</mo><msub><mi>X</mi><mi>l</mi></msub><mo>,</mo><mspace width=\"1em\"/><msub><mi>f</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>X</mi><mtext>bulk</mtext></msub><mo>−</mo><msub><mi>X</mi><mi>l</mi></msub></mrow><mrow><msub><mi>X</mi><mi>s</mi></msub><mo>−</mo><msub><mi>X</mi><mi>l</mi></msub></mrow></mfrac></mrow>"
+        }
+      ],
+      "model": {
+        "path": "interactives/phase-lab.html",
+        "label": "Adjust the bulk composition and predict the solid fraction."
+      }
+    },
+    {
+      "id": "rocks-c-eutectic",
+      "chapter": "Crystal structure and composition",
+      "title": "Read a eutectic and distinguish it from a solvus",
+      "deck": "The invariant point in the fixed-pressure binary eutectic relates one liquid to two solids.",
+      "panels": [
+        [
+          "Cooling an off-eutectic liquid",
+          "In a simple eutectic with negligible solid solubility, the first solid is the one on the side where the cooling path crosses the liquidus. As crystals appear, the remaining liquid moves along that liquidus toward the minimum. At the eutectic, two solids crystallize together while liquid remains. The full solid sample reflects the bulk composition if neither component escaped."
+        ],
+        [
+          "Melting in reverse",
+          "Heating a mixture of the two solids produces its first liquid at the eutectic. With an off-eutectic bulk composition, one solid is used up first. Remaining solid then melts over a further temperature range. A solvus instead separates one solid solution from two solid solutions. Exsolution across a solvus occurs without needing a melt."
+        ],
+        [
+          "Worked example",
+          "In a stylized binary with pure A and pure B solids and an eutectic at 60 mass% B, a 30 mass% B liquid first deposits A. Just before the eutectic reaction, 50% of the mass remains liquid because all the original B is still in liquid of composition 60% B. The remaining liquid then crystallizes both A and B."
+        ]
+      ],
+      "question": "A cooled 80% B bulk sample has two solids below the eutectic. Which solid appears first, and what fraction of the original mass is liquid immediately above the eutectic if its liquid is 60% B?",
+      "answer": "Pure B forms first on the B-rich branch. Use the A balance: all 20% bulk A is in liquid at 40% A, so the liquid fraction is 20/40 = 50%. The rest is pure B solid. The bulk point remains 80% B unless some material leaves.",
+      "sources": [
+        "R01",
+        "C-BINARY"
+      ],
+      "figure": {
+        "file": "assets/diagrams/binary-eutectic.svg",
+        "layout": "wide",
+        "width_pt": 470,
+        "height_pt": 215,
+        "after_panel": 1,
+        "caption": "Modeled fixed-pressure eutectic with negligible solid solubility. Both liquidus branches meet at 60 mass% B. The gray dotted path starts with 30% B bulk composition.",
+        "alt": "Temperature-composition chart with two liquidus curves meeting at a eutectic at 60 percent B and a horizontal eutectic isotherm.",
+        "print_width_pt": 470
+      }
+    },
+    {
+      "id": "rocks-c-pressure-diagram",
+      "chapter": "Crystal structure and composition",
+      "title": "Trace pressure and temperature across a phase boundary",
+      "deck": "Compare both coordinates and preserve the sequence of crossings.",
+      "panels": [
+        [
+          "A pressure–temperature plot",
+          "Composition can remain fixed while pressure and temperature change. In the Al₂SiO₅ example, kyanite, andalusite and sillimanite share a composition but have different stable fields. Kyanite generally marks higher pressure, andalusite lower pressure and sillimanite higher temperature. Two phases can coexist along a boundary at equilibrium. The three fields meet at a triple point."
+        ],
+        [
+          "A history has arrows",
+          "Increasing temperature at nearly constant pressure moves right. Burial that primarily increases pressure first moves up. Mark where each path meets a line, then identify the new stability field. Mineral reactions can lag if fluids or time for recrystallization are limited. A relic mineral, overgrowth and replacement rim can preserve evidence for several steps in one rock."
+        ],
+        [
+          "Worked example",
+          "Start at the shown high-pressure point K, move right at constant pressure across the kyanite–sillimanite boundary, then decompress while hot within sillimanite. The order is kyanite stability followed by sillimanite stability. A kyanite inclusion inside younger sillimanite can preserve timing evidence. One isolated grain does not specify an exact formation pressure."
+        ]
+      ],
+      "question": "A sample follows the dotted low-pressure path on the model and crosses from the andalusite field into sillimanite. Did its path require burial? What additional texture would demonstrate one mineral preceded the other?",
+      "answer": "In the diagram the horizontal path crosses the boundary at fixed pressure, so heating is sufficient. Andalusite cores or inclusions enclosed by demonstrably later sillimanite, or sillimanite replacing andalusite along its margins, would support the relative order. The path is a modeled example.",
+      "sources": [
+        "R01",
+        "C-ALUM",
+        "C-MIN"
+      ],
+      "figure": {
+        "file": "assets/diagrams/aluminosilicate-pt.svg",
+        "layout": "wide",
+        "width_pt": 470,
+        "height_pt": 216,
+        "after_panel": 1,
+        "caption": "Schematic Al₂SiO₅ stability fields. Read the arrow directions and boundary crossings. Axes have no pressure or temperature calibration.",
+        "alt": "Pressure increases up and temperature right. High-pressure and low-pressure starting points reach the sillimanite field on separate rightward paths.",
+        "print_width_pt": 470
+      }
+    },
+    {
+      "id": "rocks-formation",
+      "include": "specimens",
+      "chapter": "Igneous histories and resources"
+    },
+    {
+      "id": "rocks-bowen",
+      "include": "specimens",
+      "chapter": "Igneous histories and resources"
+    },
+    {
+      "id": "rocks-cooling-photos",
+      "include": "specimens",
+      "chapter": "Igneous histories and resources"
+    },
+    {
+      "id": "rocks-mafic-photos",
+      "include": "specimens",
+      "chapter": "Igneous histories and resources"
+    },
+    {
+      "id": "rocks-c-igneous-settings",
+      "chapter": "Igneous histories and resources",
+      "title": "Connect crystallization texture to an emplacement setting",
+      "deck": "Compare grain size, composition, and contacts before naming a setting.",
+      "panels": [
+        [
+          "Slow and fast growth",
+          "Phaneritic granite and gabbro contain visible crystals that commonly grew after emplacement at depth. Rhyolite and basalt have comparable felsic and mafic compositions, respectively, but their groundmass commonly cooled faster. An aphanitic specimen can contain a few large phenocrysts. Glass freezes before crystal networks develop. Vesicles are former gas bubbles. Tuff preserves volcanic ash; larger angular fragments may occur in tuff breccia. Pegmatitic crystals reflect growth in an evolved melt where transport of material can be efficient."
+        ],
+        [
+          "Bodies and deposits",
+          "A batholith is a large composite body of intrusions and can occupy the deep root of an arc. A lava flow can develop a fine interior, glassy margins and a vesicular upper region as bubbles rise and lava chills. Pyroclastic deposits contain fragmented volcanic products and may show ash, pumice, lithic fragments, welding or bedding. Field position and contacts distinguish many of these cases."
+        ],
+        [
+          "Plate context",
+          "Decompression melting supplies much of the basalt along divergent ridges. Subducting slabs release water into hot overlying mantle; the resulting magmas can evolve into the basalt–andesite–dacite suites seen in many arcs. Diorite and granite can crystallize within convergent margins. Rock type alone is not a unique plate setting."
+        ]
+      ],
+      "question": "An unknown mafic outcrop has broad fine crystalline interiors and glassy, vesicular tops, repeated above several baked contacts. A coarse mafic rock occurs in the same belt. Interpret the two observations and name a way to check whether the fine body erupted under water.",
+      "answer": "The repeated tops and baked contacts support stacked basaltic flows. The coarse companion could be gabbro crystallized at depth. Look for pillow geometry, chilled glassy rims, or marine sediment between flows before assigning an underwater setting.",
+      "sources": [
+        "R01",
+        "S04",
+        "S05",
+        "C-ST-HELENS"
+      ]
+    },
+    {
+      "id": "rocks-c-melt-evolution",
+      "chapter": "Igneous histories and resources",
+      "title": "Diagnose fractional crystallization, assimilation and mixing",
+      "deck": "Each process changes the melt in a different way and leaves different evidence.",
+      "panels": [
+        [
+          "Fractional crystallization",
+          "Early crystals remove components favored by their structure. The separated crystal mush may accumulate olivine, pyroxene or Ca-rich plagioclase while the remaining melt becomes richer in other constituents. Fractionation requires the crystals to lose chemical communication with the melt through settling, filter pressing, storage or limited reaction. Crystals retained in mutual equilibrium follow a different compositional path."
+        ],
+        [
+          "Assimilation",
+          "Heat from magma can melt or react with wall rock and incorporate some of it. A xenolith documents entrainment; it does not give the assimilated fraction. With a known source, shifts in isotope ratios or trace-element patterns can support incorporation. The available heat limits how much wall rock can be melted."
+        ],
+        [
+          "Mixing",
+          "Two distinct magmas can blend, mingle incompletely, or both. Rounded mafic enclaves, sharp compositional zones in crystals and crystals unstable in their new host can support recharge or mixing. A trend confined to the two endmember compositions is consistent with mixing. Fractionation and assimilation can overprint it. At Mount St. Helens, Streck and colleagues found plagioclase bands separated by dissolution surfaces. Some bands began abruptly with more Ca-rich feldspar after dissolution. They considered heating and recharge together, with pressure changes as another influence."
+        ],
+        [
+          "Worked example",
+          "Mix 3 kg of magma with 50 mass% SiO₂ and 1 kg with 70% SiO₂. Without crystal loss or reaction, the mixture contains (3 × 0.50 + 1 × 0.70) ÷ 4 = 55 mass% SiO₂. Intermediate silica alone cannot identify the process. Mafic enclaves and chemically distinct crystal populations provide additional support."
+        ]
+      ],
+      "question": "A parent magma has 10 mass% MgO. It loses 20% of its starting mass as crystals that contain 30 mass% MgO. What is the residual MgO, and which process is modeled?",
+      "answer": "From a 100 g starting mass, the crystals remove 6 g of the original 10 g MgO. The remaining 4 g lies in 80 g of melt, so the melt has 5 mass% MgO. The model represents fractional crystallization. A rock with 5% MgO can be produced other ways, so a real interpretation needs more evidence.",
+      "sources": [
+        "R01",
+        "C-BOWEN",
+        "C-BINARY",
+        "C-RECHARGE"
+      ]
+    },
+    {
+      "id": "rocks-c-trace",
+      "chapter": "Igneous histories and resources",
+      "title": "Estimate trace-element enrichment in residual melt",
+      "deck": "State and National. Partition coefficients compare the concentration in crystals with that in the melt.",
+      "panels": [
+        [
+          "Read the coefficient",
+          "For a specified solid and melt at equilibrium, D is concentration in solid divided by concentration in liquid. When D < 1, the element prefers liquid. Relative size, charge and bonding make insertion into available sites unfavorable. A low value for one early mineral does not guarantee a low value for every later mineral."
+        ],
+        [
+          "Worked limiting case",
+          "Take a starting melt at 24 ppm of an element and suppose only one-quarter of the starting melt mass remains. If essentially none of the element enters the removed crystals, the remaining liquid holds the same amount in one-quarter of the mass and reaches 96 ppm. This is a mass-balance limit. Some early uptake, fluid loss, or a late mineral that captures the element changes the trend."
+        ],
+        [
+          "Why pegmatites can matter",
+          "Late melt and fluids can be rich in volatile components and rare elements. In suitable granitic pegmatite systems this concentrates Li, Cs and Ta and can yield spodumene, beryl or tourmaline. Low nucleation density and efficient transport can allow individual crystals to grow large. Large grain size alone is no guarantee of rare-metal ore. Hiddenite and kunzite are green and pink-to-lilac spodumene varieties, respectively."
+        ]
+      ],
+      "question": "A melt starts with 18 ppm Li. A sixth of the liquid remains under the negligible-uptake model. Predict its Li concentration, then explain how early retention of 25% of the original Li in removed solids changes the answer.",
+      "answer": "The ideal limit is 18 × 6 = 108 ppm. If only 75% of the original Li remains, the final liquid contains 0.75 × 108 = 81 ppm. The model explains concentration by loss of solvent mass. It does not determine whether a particular rock is an economic ore.",
+      "sources": [
+        "R01",
+        "C-PEGMATITE",
+        "C-BOWEN",
+        "S03"
+      ]
+    },
+    {
+      "id": "rocks-uses",
+      "include": "specimens",
+      "chapter": "Igneous histories and resources"
+    },
+    {
+      "id": "rocks-c-gems",
+      "chapter": "Igneous histories and resources",
+      "title": "Connect gem names, trace chemistry and mineral uses",
+      "deck": "Separate a crystal species, a variety name, and a commercial use.",
+      "panels": [
+        [
+          "Beryl and corundum",
+          "Emerald, aquamarine and morganite are green, blue to blue-green and pink beryl varieties. Chromium or vanadium can cause emerald color, iron is important in aquamarine color, and manganese is associated with morganite color. Ruby and sapphire are corundum varieties. Chromium helps produce ruby red; paired Fe and Ti can contribute to blue sapphire. A variety name never replaces composition when the question asks for the mineral species."
+        ],
+        [
+          "Olivine, spodumene and organic gems",
+          "Peridot is the gem variety of olivine. Kunzite and hiddenite are spodumene varieties. A genuine pearl grows in a mollusk and often consists of aragonite layers and organic material. Amber is fossilized resin. Both are gem materials despite differing fundamentally from a transparent single crystal."
+        ],
+        [
+          "Other pathways to value",
+          "Quartz’s piezoelectric response makes it useful in oscillators. Zircon can incorporate uranium during growth and often retains daughter products under suitable conditions, making it useful for age dating. Bauxite is the usual ore for primary aluminum and the event classifies it as a sedimentary rock. Building stone requires strength, durability, workable block sizes and resistance to the intended exposure. Crushed limestone can neutralize acidic soil; quality, processing or setting determine the utility of an actual source."
+        ]
+      ],
+      "question": "A drilled core contains dispersed chalcopyrite. A second core contains a near-surface sedimentary bauxite layer. Identify the potential commodities, and explain why mineral identity alone cannot show either is an ore deposit.",
+      "answer": "Chalcopyrite is a copper-bearing mineral and bauxite is a major aluminum ore rock. Grade, tonnage, continuity, access, costs and effects of extraction matter. A promising mineral occurrence can be too dilute or impractical to mine.",
+      "sources": [
+        "R01",
+        "C-GEMS",
+        "S07",
+        "S08",
+        "C-SPODUMENE"
+      ]
+    },
+    {
+      "id": "rocks-cycle",
+      "include": "specimens",
+      "chapter": "Sedimentary signals and geologic sequence"
+    },
+    {
+      "id": "rocks-c-stream",
+      "chapter": "Sedimentary signals and geologic sequence",
+      "title": "Separate entrainment, transport and deposition",
+      "deck": "Grain size, sorting, shape and the order of beds describe different parts of a deposit’s history.",
+      "panels": [
+        [
+          "Entrainment vs settling",
+          "A faster current can transport coarser material if that material is available. Quartz sand has a relatively low entrainment threshold compared with much coarser grains. Cohesion can make a clay-rich bed harder to erode than loose sand. Once lifted, clay particles can stay suspended long after larger grains settle. Water depth, turbulence and bed properties affect the thresholds."
+        ],
+        [
+          "Read a bed as a history",
+          "A layer grading upward from coarse sand to mud often records waning transport in one flow, provided way up is established. Cross-beds preserve migration of dunes or ripples; asymmetry can give a transport direction whereas oscillatory ripples reflect reversing motions. Mud cracks record shrinkage of wet sediment and commonly support intermittent exposure. Cracks widen toward the original surface when their profile is preserved. Tracks, trails and burrows indicate activity and can predate compaction."
+        ],
+        [
+          "Test rival environments",
+          "Mud, salt, fossils or pebble beds each admit several settings. A distributary-delta model gains support when river channels feed a water body and mouth bars or prodelta beds stack together. A submarine turbidity current also transports coarse grains far offshore down a slope. Repetition, fossils, adjacent beds and outcrop geometry constrain the possibilities."
+        ]
+      ],
+      "question": "A core has repeated sharp-based beds that grade from granules to mud, separated by slowly accumulated marine mud. Could grain size alone require a shallow current? Which observation most strongly favors a submarine gravity-flow interpretation?",
+      "answer": "Coarse grains require capacity to transport and deposit them, not shallow water. The association of repeated normal-graded beds with marine background mud supports discrete sediment gravity flows followed by quiet settling. A mapped slope, deep-water fauna or marine context across several sections would strengthen the interpretation.",
+      "sources": [
+        "R01",
+        "C-SEDIMENT",
+        "S05",
+        "S06",
+        "S11"
+      ]
+    },
+    {
+      "id": "rocks-sediments",
+      "include": "specimens",
+      "chapter": "Sedimentary signals and geologic sequence",
+      "print_page_start": false
+    },
+    {
+      "id": "rocks-environments",
+      "include": "specimens",
+      "chapter": "Sedimentary signals and geologic sequence"
+    },
+    {
+      "id": "rocks-strata",
+      "include": "specimens",
+      "chapter": "Sedimentary signals and geologic sequence"
+    },
+    {
+      "id": "rocks-outcrop-photos",
+      "include": "specimens",
+      "chapter": "Sedimentary signals and geologic sequence"
+    },
+    {
+      "id": "rocks-carbonate-photos",
+      "include": "specimens",
+      "chapter": "Sedimentary signals and geologic sequence"
+    },
+    {
+      "id": "rocks-bedding-survives",
+      "include": "specimens",
+      "chapter": "Sedimentary signals and geologic sequence"
+    },
+    {
+      "id": "rocks-metamorphic",
+      "include": "specimens",
+      "chapter": "Metamorphism, pressure and tectonics"
+    },
+    {
+      "id": "rocks-grade-zones",
+      "include": "specimens",
+      "chapter": "Metamorphism, pressure and tectonics"
+    },
+    {
+      "id": "rocks-nonfoliated-photos",
+      "include": "specimens",
+      "chapter": "Metamorphism, pressure and tectonics"
+    },
+    {
+      "id": "rocks-c-parent",
+      "chapter": "Metamorphism, pressure and tectonics",
+      "title": "Infer protolith from mineral assemblage and inherited texture",
+      "deck": "Different starting compositions subjected to the same physical conditions can form different rocks.",
+      "panels": [
+        [
+          "What survives heat and pressure",
+          "A protolith is the original rock before metamorphism. Quartz grains in quartz sandstone can recrystallize as an interlocking quartzite. Limestone can form a calcite marble, or dolostone a dolomitic marble. Shale and mudstone can develop slaty cleavage, silky phyllitic sheen, coarse schistosity or gneissic banding as temperature and deformation change. Relic bedding may cross the new fabric."
+        ],
+        [
+          "Mafic and ultramafic routes",
+          "Hydration of peridotite can form serpentinite. Mafic basalt or gabbro can form amphibolite rich in amphibole and plagioclase under suitable conditions. A former ultramafic rock may develop talc-rich assemblages if fluids and chemistry allow. A mineral such as corundum can grow in suitable Al-rich, silica-poor rocks; it is a composition clue and is outside the rule’s specified index-mineral list."
+        ],
+        [
+          "Regional and contact clues",
+          "A wide belt of deformation and mineral zones through comparable shale-derived rocks supports regional metamorphism. A narrow thermal aureole following an intrusive contact, with effects that decline outward, supports contact metamorphism. Both can occur in one region. Orientations, folds, intrusion geometry and mineral ages can order the events."
+        ]
+      ],
+      "question": "A rock contains aligned amphibole and plagioclase and no quartz veins. A nearby slate has a heat-altered, fine hard rim where a granite body touches it. What explains each rock, and what can be inferred about the first protolith?",
+      "answer": "The aligned amphibole and plagioclase support amphibolite with a plausible mafic protolith such as basalt or gabbro. Those minerals alone seldom distinguish intrusive from extrusive parentage. The location of the slate’s altered rim supports a local contact aureole, superimposed on the pre-existing slaty fabric.",
+      "sources": [
+        "R01",
+        "C-FACIES",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "rocks-c-facies",
+      "chapter": "Metamorphism, pressure and tectonics",
+      "title": "Read facies from pressure, temperature and minerals",
+      "deck": "A facies is a range of metamorphic conditions recognized through stable assemblages of appropriate rock composition.",
+      "panels": [
+        [
+          "Use both coordinates",
+          "For the same mafic starting rock, zeolite minerals can record low-temperature alteration. Chlorite + actinolite + epidote commonly characterize greenschist facies. Amphibole + plagioclase can indicate amphibolite facies, and high-temperature pyroxene assemblages can indicate granulite facies. Hornfels is associated with stronger heating at relatively low pressure near intrusions."
+        ],
+        [
+          "Cold subduction and deep reworking",
+          "A cold descending slab can reach pressure appropriate for blueschist while remaining cool enough to stabilize glaucophane. Garnet and omphacite together, typically without stable plagioclase in an appropriate mafic rock, support eclogite. A warmer continental collision can produce a regional grade progression through schist and gneiss. Near ocean ridges, water and heat can alter basalt and gabbro into greenstones with greenschist mineral assemblages."
+        ],
+        [
+          "From pressure to depth",
+          "For a simple lithostatic estimate, pressure is density times gravitational acceleration times depth. With density near 2,800 kg/m³ and g near 10 m/s², 1.4 GPa corresponds to about 50 km. Density layers, stress and fluid conditions affect interpretation; exact depth does not follow from one index mineral."
+        ],
+        [
+          "Index minerals describe grade in context",
+          "In comparable metapelites, chlorite, biotite, garnet, staurolite, kyanite and sillimanite can mark successively different zones on particular regional traverses. Muscovite occurs over a broader range, so interpret its appearance or reaction with other minerals in the given diagram. An index mineral absent from the wrong protolith gives little information about grade."
+        ]
+      ],
+      "question": "The model shows two mafic rocks holding 0.9 GPa. One is at 370 °C and carries glaucophane, while the other is at 640 °C with hornblende and plagioclase. Explain the contrast and the tectonic evidence that would strengthen an inferred origin for the cooler rock.",
+      "answer": "The cooler rock is consistent with blueschist facies and the hotter one with amphibolite on the schematic. Their equal pressure cannot explain the contrasting assemblages on its own. Associated oceanic protoliths, high-pressure blocks in a mélange and regional subduction geology would strengthen the colder-path interpretation.",
+      "sources": [
+        "R01",
+        "C-FACIES",
+        "C-GARNET",
+        "S-BGS-INDEX-ZONES"
+      ],
+      "figure": {
+        "file": "assets/diagrams/facies.svg",
+        "layout": "wide",
+        "width_pt": 480,
+        "height_pt": 242,
+        "after_panel": 1,
+        "caption": "Schematic P–T regions for common facies. The dashed paths emphasize a cold subduction route and heating near an intrusion. Actual boundaries depend on bulk chemistry and reactions.",
+        "alt": "Temperature and pressure plot shows hornfels on the low pressure high temperature side, blueschist at high pressure and relatively low temperature, and eclogite at higher pressure.",
+        "print_width_pt": 480
+      }
+    },
+    {
+      "id": "rocks-c-catalina",
+      "chapter": "Metamorphism, pressure and tectonics",
+      "title": "Santa Catalina Island: read two growth zones in one garnet",
+      "deck": "Quartz inclusions support a pressure comparison inside a single eclogite sample.",
+      "panels": [
+        [
+          "What was measured",
+          "Cisneros and colleagues measured Raman shifts of quartz inclusions trapped by garnet in Catalina sample PG10. An inclusion can retain elastic strain after the host returns to the surface. The researchers combined the residual signal with an elastic model and an assumed trapping temperature to estimate pressure when garnet enclosed each inclusion. X-ray maps and textures identify the grain’s growth zones."
+        ],
+        [
+          "Published selected estimates",
+          "At an assumed 650 °C, the paper reports 1.27 GPa for the core mean and 1.53 GPa for the highest inner-rim result. At 750 °C, those values rise to 1.44 and 1.69 GPa. The different summary types and the lack of suitable quartz inclusions in the outer rim limit what those numbers establish."
+        ],
+        [
+          "Worked interpretation",
+          "The contrast at 650 °C is 0.26 GPa. At 750 °C it is 0.25 GPa. Comparing the 750 °C core mean against the 650 °C inner-rim maximum still gives a 0.09 GPa difference. Together with zoning and petrography, the authors interpreted growth from core to inner rim during subduction. These numbers cannot place the final outer rim on the same pressure path."
+        ]
+      ],
+      "question": "A report calls 1.53 GPa the outer rim pressure and converts it into the only possible burial depth. Identify two errors, then name the evidence that could support a pressure for the outer rim.",
+      "answer": "The figure is a maximum from the inner rim for a selected trapping temperature. No suitable outer-rim inclusions were available, and a pressure-to-depth conversion needs a density and stress model. A zone-resolved independent barometer or suitable outer-rim inclusions with a temperature constraint could test its pressure.",
+      "sources": [
+        "C-GARNET",
+        "C-FACIES"
+      ],
+      "table": {
+        "headers": [
+          "Zone statistic",
+          "650 °C assumption",
+          "750 °C assumption"
+        ],
+        "rows": [
+          [
+            "Core mean",
+            "1.27 GPa",
+            "1.44 GPa"
+          ],
+          [
+            "Inner-rim maximum",
+            "1.53 GPa",
+            "1.69 GPa"
+          ],
+          [
+            "Outer rim",
+            "Unavailable",
+            "Unavailable"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "rocks-c-optics",
+      "chapter": "Thin sections at State and National",
+      "title": "Separate extinction, relief and interference color",
+      "deck": "State and National. Read the same feature under plane- and cross-polarized light before naming it.",
+      "panels": [
+        [
+          "Plane-polarized light (PPL)",
+          "One polarizer remains in the light path. Observe intrinsic color, pleochroism during rotation, outlines, cleavage traces and relief, the contrast in refractive index against the mounting medium or neighboring grains. A cleavage trace is a straight cut through repeated break planes. A crack can be irregular and cross regions with different crystal orientations."
+        ],
+        [
+          "Cross-polarized light (XPL)",
+          "A second polarizer crosses the first. A birefringent crystal splits light into two components with different speeds. On recombination, the delay yields an interference color. The retardation also depends on thickness and crystal orientation. During stage rotation an anisotropic grain generally goes dark every 90° at extinction. An isotropic grain such as unstrained garnet or glass stays dark in XPL. Opaque phases and empty areas can also appear dark, so check PPL and the grain boundary."
+        ],
+        [
+          "Three frames can carry more evidence than one",
+          "To test isotropy, compare the same grain in PPL, XPL and rotated XPL. If other grains change when rotated but the target stays dark, an isotropic or opaque phase is plausible. If it transmits light in PPL, opacity is less likely. A randomly oriented anisotropic grain can appear weak or dark in one special orientation. Use its repeated behavior, relief and texture together."
+        ]
+      ],
+      "question": "A high-relief grain transmits light in PPL and is black in one XPL frame. A second frame rotated 35° shows bright interference colors in that grain. What caused its first appearance? Would the two frames alone support isotropic garnet?",
+      "answer": "The grain was near extinction in the first XPL frame and is anisotropic. Ordinary isotropic garnet stays dark through rotation. Its high relief alone does not override changing interference colors.",
+      "sources": [
+        "R01",
+        "C-OPTICS",
+        "C-MIN"
+      ]
+    },
+    {
+      "id": "rocks-c-feldspar-optics",
+      "chapter": "Thin sections at State and National",
+      "title": "Read three patterns of twinning",
+      "deck": "State and National. Trace bands within one crystal boundary rather than counting every stripe in the field.",
+      "panels": [
+        [
+          "Worked comparison",
+          "Microcline commonly shows two crossing sets of twin lamellae under XPL. Plagioclase commonly shows repeated straight, parallel albite twin bands. In crossed light, individual domains go into extinction at different stage angles. Trace a single grain outline and confirm that the stripes share crystal boundaries. Some orientations hide the pattern."
+        ],
+        [
+          "Calcite alongside feldspar",
+          "Calcite can also show straight twin lamellae. Its strong birefringence often gives very high-order washed-out or pastel colors in standard sections, and its cleavage can leave intersecting traces. Geometry alone cannot distinguish calcite from plagioclase. Check the host’s interference colors, its relief in PPL, and whether the texture is a carbonate or igneous mineral assemblage."
+        ],
+        [
+          "Variation in two potassium feldspars",
+          "A visible grid supports microcline where alternatives are plausible. An untwinned appearance in one view does not identify orthoclase. Alkali-feldspar exsolution may produce bands of a different composition and can coexist with twins in the same grain. In a study section, the same images as the binder support a new comparison with an independent calcite view."
+        ]
+      ],
+      "question": "An unknown XPL grain has one parallel set of stripes, bright high-order pastel colors and cleavage traces. A second grain has much lower-order gray interference colors and repeated gray/dark stripes. Which interpretation is best and what observation would you request?",
+      "answer": "The first combination favors calcite twinning, and the second favors plagioclase. Check the same grains in PPL and when the stage rotates. Relief, cleavage, assemblage and changing extinction behavior test the proposal. Parallel bands by themselves could represent either one.",
+      "sources": [
+        "R01",
+        "C-OPTICS",
+        "C-PERTHITE"
+      ],
+      "compare_figures": "Two feldspars in crossed light",
+      "figures": [
+        {
+          "file": "assets/thin-sections/microcline-xpl.jpg",
+          "source_id": "rm-c-thin-microcline-xpl",
+          "width_pt": 258,
+          "height_pt": 190,
+          "after_panel": 0,
+          "caption": "Microcline, XPL. Follow both sets of crossing bands through the central grain.",
+          "alt": "Central mineral grain shows intersecting pale and dark bands."
+        },
+        {
+          "file": "assets/thin-sections/plagioclase-xpl.jpg",
+          "source_id": "rm-c-thin-plagioclase-xpl",
+          "width_pt": 258,
+          "height_pt": 190,
+          "after_panel": 0,
+          "caption": "Plagioclase, XPL. Trace a family of parallel stripes across one grain.",
+          "alt": "Several straight parallel alternating bands cross a single gray grain."
+        },
+        {
+          "file": "assets/thin-sections/calcite-xpl.jpg",
+          "source_id": "rm-c-thin-calcite-xpl",
+          "layout": "wide",
+          "width_pt": 350,
+          "height_pt": 190,
+          "after_panel": 1,
+          "caption": "Calcite, XPL, 2 mm field width. Bright intersecting bands cross the dark host in this orientation. Trace each set separately.",
+          "alt": "Calcite photomicrograph shows narrow bright bands intersecting across a dark field."
+        }
+      ]
+    },
+    {
+      "id": "rocks-c-garnet-augite",
+      "chapter": "Thin sections at State and National",
+      "title": "Check a garnet interior and an augite rim",
+      "deck": "State and National. One snapshot can show a useful texture, while a mineral identification may require different optical conditions.",
+      "panels": [
+        [
+          "Garnet in mica schist",
+          "The grain marked by its position and dark relief in PPL remains dark in the matched XPL view while adjacent mica changes appearance. Rotation is still needed to verify that a grain stays extinct. Mica alignment outlines schistosity and can bend around a garnet porphyroblast, a larger mineral grown during metamorphism. The occurrence of one porphyroblast cannot assign the whole rock a tectonic setting."
+        ],
+        [
+          "Augite in a suitable orientation",
+          "Positive relief and two near-perpendicular cleavages can support clinopyroxene in a basal section. Under XPL a suitably oriented augite grain can show inclined extinction relative to its length or cleavage and moderate interference colors. A single section may hide one trace or show nearly parallel extinction. Many clinopyroxenes share these clues."
+        ],
+        [
+          "Comparison with an independent identification",
+          "The Apollo 15 researchers identified the outer zone of the pictured clinopyroxene as augite and the interior as pigeonite. The photo shows boundaries and texture; relying on relative brightness alone would overinterpret it. The core and rim composition differ because the mineral continued to grow while conditions or melt composition changed. An opaque grain such as ilmenite must be distinguished from a transparent grain in extinction."
+        ]
+      ],
+      "question": "At an optical station a transparent mineral with high relief and near-right-angle cleavage goes bright at 30° stage rotation. A light-transmitting adjacent grain remains dark through rotation. Which in-scope mineral is best supported for each, and what part of the first identification remains uncertain?",
+      "answer": "The first is consistent with augite as the expected clinopyroxene choice. Cleavage and optical behavior cannot rule out every other clinopyroxene in nature. The second supports garnet when its relief and habit match, because persistent extinction with PPL transmission supports isotropy rather than opacity.",
+      "sources": [
+        "R01",
+        "C-OPTICS",
+        "C-AUGITE",
+        "C-APOLLO"
+      ],
+      "compare_figures": "One garnet-mica schist field under two light modes",
+      "figures": [
+        {
+          "file": "assets/thin-sections/garnet-ppl.jpg",
+          "source_id": "rm-c-thin-garnet-ppl",
+          "width_pt": 255,
+          "height_pt": 160,
+          "after_panel": 0,
+          "caption": "PPL. Match the irregular central garnet outline. The surrounding thin brown and pale flakes are micas.",
+          "alt": "The central garnet in plane light is dark gray and outlined by thin brown elongated mica flakes."
+        },
+        {
+          "file": "assets/thin-sections/garnet-xpl.jpg",
+          "source_id": "rm-c-thin-garnet-xpl",
+          "width_pt": 255,
+          "height_pt": 160,
+          "after_panel": 0,
+          "caption": "XPL. The same large garnet is dark, while nearby mica and quartz show contrasting interference colors.",
+          "alt": "The same central grain appears black while orange, gray and pale grains are visible around it."
+        },
+        {
+          "file": "assets/thin-sections/augite-apollo.jpg",
+          "source_id": "rm-c-thin-augite-apollo",
+          "layout": "wide",
+          "width_pt": 335,
+          "height_pt": 212,
+          "after_panel": 2,
+          "caption": "Lunar basalt 15076,12 in XPL. NASA identified the outer clinopyroxene zone as augite and its core as pigeonite. The scale bar is 1 mm.",
+          "alt": "Grayscale photomicrograph of zoned clinopyroxene, light feldspar and opaque ilmenite with a one millimeter bar."
+        }
+      ]
+    },
+    {
+      "id": "rocks-c-volcanic-optics",
+      "chapter": "Thin sections at State and National",
+      "title": "Trace microlites, phenocrysts and vesicles",
+      "deck": "State and National. A thin section can reveal which parts grew as crystals and which record bubbles or glass.",
+      "panels": [
+        [
+          "Basalt",
+          "The pictured terrestrial basalt is mostly very fine crystals. Pale plagioclase microlites and colored clinopyroxene lie around larger crystals. When large crystals sit within a finer groundmass, the rock is porphyritic. The size contrast supports different growth histories. Cooling rate, conditions for nucleation and magma composition can all influence crystal size."
+        ],
+        [
+          "Pumice",
+          "Elongate and rounded vesicles reveal former bubbles. Curved walls and thin glassy partitions can be more useful than any one dark region. Pumice can include isolated crystals within its glassy framework. Mount St. Helens pumice, for example, combined a glass-rich matrix with phenocrysts. A rounded hole can also occur in basalt, so use the groundmass and full texture. A published May 18, 1980 sample contained about 60% glass by mass. Its plagioclase averaged An57 at the cores and An49 at the rims, an independently measured record of a compositional change during crystal growth."
+        ],
+        [
+          "Four independent descriptions",
+          "Holocrystalline reports that the solid material is crystalline. Glassy describes glass abundance, vesicular describes pores, and porphyritic describes contrasting crystal sizes. More than one term can apply. When black regions might be glass, opaque crystals or empty holes, inspect their boundaries and obtain PPL or a second XPL orientation."
+        ],
+        [
+          "Worked example · sample the field",
+          "Imagine a 25-point grid on each image. In a hypothetical basalt view, 4 points fall in recognizable holes, giving 4 ÷ 25 = 16% void area. In a pumice view, 15 points fall in holes, giving 60% void area. Repeat with a grid shifted from the first, and compare several fields. The difference suggests very different vesiculation. A cut away from a bubble’s center or later infilling can change the estimate. Area fraction in one field cannot establish whole-rock porosity."
+        ]
+      ],
+      "question": "A volcanic thin section has sparse large crystals, small dark rounded openings and a continuous population of pale laths and colored crystals between them. Is “vesicular” enough to classify it as pumice? Give two additional descriptors supported by the field. How would you use a repeat grid to check the void-area estimate?",
+      "answer": "No. The holes support vesicular texture, while the crystalline interspace and larger crystals support a fine crystalline groundmass and a porphyritic texture. A vesicular porphyritic basalt remains possible given mafic mineral evidence. Pumice would be supported by many thin glassy walls and high void abundance. Shift the grid or select another field and use the same counting rule. Compare the results and report their spread rather than using one tile as the whole rock.",
+      "sources": [
+        "R01",
+        "C-OPTICS",
+        "C-ST-HELENS",
+        "C-MSH-PUMICE"
+      ],
+      "compare_figures": "Fine crystalline groundmass and glassy bubble walls",
+      "figures": [
+        {
+          "file": "assets/thin-sections/basalt-xpl.jpg",
+          "source_id": "rm-c-thin-basalt-xpl",
+          "print_max_edge_px": 1000,
+          "width_pt": 255,
+          "height_pt": 192,
+          "after_panel": 1,
+          "caption": "Basalt, XPL, 25 mm field width. Compare the many small laths with the larger clinopyroxene low at right and feldspar crystals elsewhere. Use the enlarged web view to resolve the groundmass.",
+          "alt": "Densely crystalline basalt section with a field of fine grains and several large colored crystals."
+        },
+        {
+          "file": "assets/thin-sections/pumice.png",
+          "source_id": "rm-c-thin-pumice",
+          "width_pt": 255,
+          "height_pt": 192,
+          "after_panel": 1,
+          "caption": "Pumice thin section. Trace the numerous elongate or curved cavities and the narrow walls between them. Field width is unavailable.",
+          "alt": "Numerous light cavities of several shapes are separated by narrow, branching walls."
+        }
+      ]
+    },
+    {
+      "id": "rocks-sand-grains-matrix",
+      "include": "specimens",
+      "chapter": "Thin sections at State and National",
+      "print_page_start": false
+    },
+    {
+      "id": "rocks-fracture-routes",
+      "include": "specimens",
+      "chapter": "Thin sections at State and National"
+    },
+    {
+      "id": "rocks-c-carbonate-optics",
+      "chapter": "Thin sections at State and National",
+      "title": "Distinguish coated grains from shell material",
+      "deck": "State and National. Identify the origin of carbonate grains before inferring energy or environment.",
+      "panels": [
+        [
+          "Compare the grain interiors",
+          "An ooid commonly grows as concentric carbonate layers around a nucleus in agitated water. A skeletal fragment may preserve cellular pores, spines, chambers, wall layering or curved shell surfaces. Rounding can affect either type. Identify whether rings surround a nucleus or reflect the internal anatomy of an organism."
+        ],
+        [
+          "Compare the spaces between grains",
+          "Sorting is how similar the grain sizes are. Roundness is how worn the outlines are. Cement grows between grains and can form clear sparry calcite crystals. Fine mud or tiny particles make matrix. Ooids in cross section can look smaller than their true diameter when the cut misses the center. Replicate grain measurements across the field."
+        ],
+        [
+          "Apply to limestone and sandstone",
+          "Rounded quartz grains with a few feldspars and little fine matrix differ from a feldspar-rich arkose. An oolite can be similarly well sorted yet shows carbonate coats and cement. Shell fragments can occur among ooids. Grain type, proportions and supporting bedding or sedimentary structures improve the environmental inference."
+        ]
+      ],
+      "question": "In the first photo, many well-rounded grains contain repeated concentric rims. In the second, several fragments preserve asymmetric chamber walls. Both are calcite cemented. Which observations discriminate their grain origins, and does roundness establish a beach?",
+      "answer": "Concentric coats surrounding a nucleus support ooids. Irregular anatomical walls or chambers support skeletal fragments. The common cement does not distinguish grain origins, and rounding can occur in several agitated settings. Use facies associations or bedding to constrain the location.",
+      "sources": [
+        "R01",
+        "C-CARBONATE",
+        "S-ROSS-SEA-SANDSTONE"
+      ],
+      "compare_figures": "Coated grains and skeletal grains in plane light",
+      "figures": [
+        {
+          "file": "assets/thin-sections/ooids-ppl.jpg",
+          "source_id": "rm-c-thin-ooids",
+          "width_pt": 255,
+          "height_pt": 165,
+          "after_panel": 0,
+          "caption": "Silurian Keel Limestone, PPL. Compare concentric grain interiors with pale material between grains.",
+          "alt": "A closely packed population of oval and round grains, some with concentric rims."
+        },
+        {
+          "file": "assets/thin-sections/skeletal-ppl.jpg",
+          "source_id": "rm-c-thin-skeletal",
+          "width_pt": 255,
+          "height_pt": 165,
+          "after_panel": 0,
+          "caption": "Skeletal grainstone, PPL. Trace a curved or chambered fragment rather than using its overall outline.",
+          "alt": "Uneven pieces of carbonate skeletons with rounded or curved outlines and preserved internal features."
+        }
+      ]
+    },
+    {
+      "id": "rocks-c-round",
+      "chapter": "Mixed stations and binder practice",
+      "title": "Five timed stations across scales",
+      "deck": "Use the shared binder for identification and the C addendum for interpretation. Station E is State and National practice.",
+      "panels": [
+        [
+          "Format and points",
+          "Set four minutes per station for this rehearsal. Keep any binder pages attached, record visible evidence before changing stations, and answer on separate paper. The four regular-level stations score 24 points and the optics extension scores 6. Identification accounts for 10 of 24 points without the extension, and 12 of 30 with it. Each item specifies its own evidence or identification points."
+        ],
+        [
+          "Specimen clues for Stations A and C",
+          "A: Two brass-colored grains look similar. A1 makes a true scratch on a glass plate; A2 leaves a mark that wipes off and fails to scratch. A separate card reports a dark streak and states the comparison is limited to pyrite and chalcopyrite. C: A coarse rock contains quartz and potassium feldspar. The nearby fine, pale rock has compatible bulk composition. Both lack foliation."
+        ],
+        [
+          "Practice diagrams and data",
+          "Station B uses the displayed eutectic in “Read a eutectic and distinguish it from a solvus” with a new bulk composition of 45 mass% B. Station D uses the Catalina estimates in “Santa Catalina Island: read two growth zones in one garnet.” Station E supplies optical observations without mineral names. During a group drill, copy or bookmark the references ahead of time."
+        ],
+        [
+          "Questions",
+          [
+            "A, 6 points. Identify A1 and A2 (2), describe the diagnostic hardness evidence (2), and give another independent property you could request if the two grains were oxidized and poorly exposed (2).",
+            "B, 6 points. Name the first phase that crystallizes on equilibrium cooling (2), calculate the fraction of liquid just above the eutectic (2), and explain how the two phases appear at the eutectic (2).",
+            "C, 6 points. Identify the coarse and fine rocks (4), and use texture and composition to explain how the two products could differ despite the similar bulk analysis (2).",
+            "D, 6 points. Name the likely metamorphic rock from a card reporting garnet and omphacite in a mafic rock without stable plagioclase (2), identify the alternate high-pressure rock favored by glaucophane (2), and explain why the Catalina outer-rim pressure stays unknown (2).",
+            "E, 6 points. Identify the likely mineral in a grain with a well-developed cross-hatched pattern (1) and in a second grain that transmits light with high relief in PPL and stays dark in rotated XPL (1). Explain how to rule out a dark ordinary feldspar grain in extinction (2) and why parallel bands in a third grain need another observation (2)."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "A. One point each for pyrite A1 and chalcopyrite A2. Two points for evidence of a real groove from A1 and no scratch by A2. For two more, explain an additional independent test such as comparing retested fresh-surface streak character or measured density against reference values. If both fall in a common range, they remain inconclusive.",
+            "B. Two points for A. At 60 mass% B in the remaining liquid all 45 g B per 100 g starting material is in 75 g liquid, or 75% (2 points). At the invariant point both A and B crystallize while liquid remains (2).",
+            "C. Two points each for granite and rhyolite from the supplied cues. Two more for explaining that crystal size reflects different cooling or growth histories while similar bulk composition permits both felsic names.",
+            "D. Eclogite (2), blueschist (2), and no suitable quartz inclusions in the late outer rim for the method used (2). An inner-rim estimate gives no direct outer-rim measurement.",
+            "E. Microcline (1) and garnet (1). Stage rotation distinguishes transient extinction from persistent dark behavior (2). Parallel bands could be plagioclase or calcite twins, or related to other textures. A host’s interference colors, relief or response under rotation add information (2)."
+          ]
+        ]
+      ],
+      "question": "Which section or tab gave you the most direct route for each station? Mark one lookup that required an unnecessary page turn.",
+      "answer": "A can start at the shared mineral comparisons, B at the C phase page, C at the shared textures, D at the C facies and garnet pages, and E at the C thin-section page. If the index sent you straight to a close specimen pair, the property sheets may be enough. The addendum’s opening lookup row links directly to the C topics. The key below awards points for both decisions and their reasons.",
+      "sources": [
+        "R01",
+        "C-SAMPLE",
+        "C-BULLSO",
+        "C-BINARY",
+        "C-GARNET",
+        "C-OPTICS"
+      ]
+    }
+  ]
+}

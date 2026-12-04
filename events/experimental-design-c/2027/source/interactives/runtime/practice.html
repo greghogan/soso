@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timed cantilever investigation | {{event_name}}</title>
+  <link rel="stylesheet" href="practice.css">
+  <link rel="stylesheet" href="practice-c.css">
+  <script src="practice.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="../index.html">{{event_name}}</a></header>
+<main>
+  <h1>How does free length change tip drop?</h1>
+  <p class="intro">Plan a cantilever test before the handoff opens the trial record. Use the worksheet or a separate page for your plan, graph and written argument.</p>
+  <section class="timing" id="clock-controls" hidden aria-label="Practice timing">
+    <label for="duration">Practice length</label>
+    <select id="duration">
+      <option value="full">50 minutes · handoff at 20 minutes</option>
+      <option value="quick">5 minutes · handoff at 2 minutes</option>
+    </select>
+    <div class="clock" id="clock-display" role="timer">50:00</div>
+    <p id="phase" role="status">Ready.</p>
+    <div class="controls">
+      <button type="button" id="clock-toggle">Start</button>
+      <button type="button" id="clock-reset">Reset</button>
+    </div>
+  </section>
+  <section>
+    <h2>Part I · Plan the fair test</h2>
+    <div class="beam-design">
+      <div>
+        <p><strong>Assigned relationship.</strong> Investigate how the unsupported length of a cardstock strip changes its downward tip drop under a fixed load.</p>
+        <p><strong>Kit.</strong> A raised rigid board with a fixed edge, one binder clip, 20 equal-width cardstock strips, a small paper-clip bundle for the load, and a ruler and timepiece to take readings.</p>
+        <ol>
+          <li>Choose four usable lengths and define both variables with units.</li>
+          <li>Name a baseline condition, three features you will control and one relevant constant.</li>
+          <li>Sketch two setup views. Explain how you measure, record and repeat with independent strips.</li>
+        </ol>
+      </div>
+      <figure>
+        <img src="../assets/diagrams/ed-c-beam-setup.svg" alt="Side and top views of the clamped strip show the reference edge, tip load, free length, and the drop between unloaded and loaded tip heights.">
+        <figcaption>Use the same tip mark for both measurements.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section aria-labelledby="analysis-title">
+    <h2 id="analysis-title">Part II · Analyze the recorded trials</h2>
+    <p class="handoff-wait" id="handoff-wait" hidden>The table opens at the handoff. Finish the procedure and note the first complication you would look for.</p>
+    <details id="analysis">
+      <summary>Open the modeled trial record</summary>
+      <div class="transfer-body">
+        <p>One independent strip per row. All tip heights are measured from one plane. The clamp shifted in trial 100-4 while the load was held.</p>
+        <details>
+          <summary>View all 16 raw and derived records</summary>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Cantilever trial measurements">
+            <table id="beam-trials">
+              <caption>Modeled heights, all values in millimeters</caption>
+              <thead><tr><th scope="col">Trial ID</th><th scope="col">Length</th><th scope="col">Unloaded</th><th scope="col">Loaded</th><th scope="col">Drop</th></tr></thead>
+              <tbody>
+            <tr><th scope="row">40-1</th><td>40</td><td>92</td><td>90</td><td>2</td></tr>
+            <tr><th scope="row">40-2</th><td>40</td><td>93</td><td>90</td><td>3</td></tr>
+            <tr><th scope="row">40-3</th><td>40</td><td>92</td><td>89</td><td>3</td></tr>
+            <tr><th scope="row">40-4</th><td>40</td><td>92</td><td>90</td><td>2</td></tr>
+            <tr><th scope="row">60-1</th><td>60</td><td>90</td><td>83</td><td>7</td></tr>
+            <tr><th scope="row">60-2</th><td>60</td><td>91</td><td>83</td><td>8</td></tr>
+            <tr><th scope="row">60-3</th><td>60</td><td>89</td><td>81</td><td>8</td></tr>
+            <tr><th scope="row">60-4</th><td>60</td><td>90</td><td>81</td><td>9</td></tr>
+            <tr><th scope="row">80-1</th><td>80</td><td>86</td><td>69</td><td>17</td></tr>
+            <tr><th scope="row">80-2</th><td>80</td><td>85</td><td>67</td><td>18</td></tr>
+            <tr><th scope="row">80-3</th><td>80</td><td>86</td><td>68</td><td>18</td></tr>
+            <tr><th scope="row">80-4</th><td>80</td><td>85</td><td>66</td><td>19</td></tr>
+            <tr><th scope="row">100-1</th><td>100</td><td>80</td><td>48</td><td>32</td></tr>
+            <tr><th scope="row">100-2</th><td>100</td><td>81</td><td>47</td><td>34</td></tr>
+            <tr><th scope="row">100-3</th><td>100</td><td>80</td><td>45</td><td>35</td></tr>
+            <tr><th scope="row">100-4</th><td>100</td><td>80</td><td>30</td><td>50</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <form class="compare" id="check-work" hidden>
+          <label for="mean-drop">Mean drop for all four 100 mm runs (mm)</label>
+          <input id="mean-drop" type="number" inputmode="decimal" min="0" step="any" required>
+          <label for="anomaly">What should the team do with the recorded clamp slip?</label>
+          <select id="anomaly" required>
+            <option value="">Choose a response</option>
+            <option value="keep">Keep both heights, annotate the event, and gather another independent trial.</option>
+            <option value="replace">Replace the loaded reading with the group median.</option>
+            <option value="ignore">Pool the four lengths and use the pooled mean to hide the anomaly.</option>
+          </select>
+          <div class="controls"><button type="submit">Check the calculation and decision</button></div>
+          <p id="results" role="status"></p>
+        </form>
+        <details>
+          <summary>Check the plot and variation argument</summary>
+          <div class="transfer-body">
+            <figure>
+              <img src="../assets/diagrams/ed-c-beam-graph.svg" alt="Grouped trial dots and mean bars rise with greater free length. A diamond shows the 50 mm drop after the clamp slipped.">
+              <figcaption>Trial values are spread sideways to prevent overlap. The bars are mean values.</figcaption>
+            </figure>
+            <p>The 100 mm group mean is 37.75 mm before rounding and its range is 18 mm. A labeled sensitivity check without the slipped run gives 101/3, about 33.7 mm. Both means exceed the 18 mm mean at 80 mm.</p>
+            <p><strong>State and Nationals.</strong> Compare the 60 and 100 mm ranges and explain a plausible cause for the larger spread. Draft an abstract with the relationship, hypothesis, repeat method, quantitative trend, practical use, and a specific improvement.</p>
+          </div>
+        </details>
+      </div>
+    </details>
+  </section>
+</main>
+</body>
+</html>

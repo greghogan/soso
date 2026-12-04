@@ -1,0 +1,81 @@
+\RequirePackage{fix-cm}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.56in,top=.50in,bottom=.61in,footskip=22pt]{geometry}
+\usepackage{amsmath,array,tabularx,multicol}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Protein Builders B}{2027}{2}{protein-builders-b}
+\hypersetup{pdftitle={Protein Builders B 2027: Exam reference}}
+\setlength{\parskip}{5pt}
+\setlength{\columnsep}{24pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\newcommand{\entry}[2]{\par\textbf{#1}\enspace #2\par}
+\begin{document}
+\raggedright\fontsize{11}{13.8}\selectfont
+\examheading{1 · Read structure and contacts}{Identify the chain, group and environment before assigning an interaction.}
+\begin{multicols}{2}
+\examsection{\href{https://cdn.rcsb.org/pdb101/learn/resources/what_is_a_protein.pdf}{Trace the backbone}}
+\entry{Primary}{Residue order from N-terminus to C-terminus. A peptide bond connects one residue's carbonyl carbon to the next residue's backbone nitrogen.}
+\entry{Secondary}{Recurring local backbone geometry. An alpha helix has about 3.6 residues per turn. The backbone carbonyl at \(i\) often accepts a hydrogen bond from N--H at \(i+4\).}
+\entry{Beta sheet}{Adjacent extended strands are held by backbone hydrogen bonds. Arrows point N to C. Same direction means parallel. Opposite means antiparallel. Multiple arrows can belong to one chain.}
+\entry{Loop or turn}{Trace the path that joins organized elements. An irregular loop may position important groups in space.}
+\entry{Tertiary}{Three-dimensional fold of one chain. Positions far apart in sequence can touch through their side chains.}
+\examsection{Use the given context}
+\entry{Soluble in water}{Suggest a nonpolar cluster and a wet-facing polar surface. Exposed binding patches or buried satisfied polar contacts can be reasonable.}
+\entry{Surface segment}{Identify the wet face and any face packed against a larger fold. Keep both accessible in the practice view.}
+\entry{Buried core or interface}{Apply the given surroundings. A residue near lipid tails or a nonpolar interface can face outward from the chain and still have favorable surroundings.}
+\examsection{Compare two measurements}
+\entry{Sequence separation}{For positions 4 and 11, seven steps along the chain and six intervening residues.}
+\entry{Spatial distance}{Measure the relevant pair of atoms. Nearness in one projection can hide depth. A clip marks a position along the backbone.}
+\columnbreak
+\examsection{Identify the side chain}
+\begin{tabularx}{\linewidth}{@{}p{.29\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{Tendency} & \textbf{Three-letter and one-letter codes} \\\hline
+Often nonpolar & Ala A, Ile I, Leu L, Met M, Phe F, Trp W, Val V \\
+Polar uncharged & Asn N, Gln Q, Ser S, Thr T, Tyr Y \\
+Usually negative & Asp D, Glu E \\
+Basic & His H, Lys K, Arg R \\
+Special cases & Cys C, Gly G, Pro P \\\hline
+\end{tabularx}
+\entry{Gly and Pro}{Gly's side chain is H, allowing tight conformations. Pro limits backbone angles and lacks a backbone N--H donor at an internal position.}
+\entry{Cys and Met}{Cys has a sulfur-bearing thiol and can make a disulfide with another Cys. Met's sulfur is in a thioether.}
+\entry{Tyr and His}{Tyr can pack its aromatic ring while its hydroxyl makes a polar contact. His is sensitive to pH and neighbors.}
+\examsection{Name the interaction}
+\entry{Hydrogen bond}{Find a donor bearing H and an acceptor in plausible geometry. Repeated helix and sheet contacts use the backbone.}
+\entry{Salt bridge}{Find two side-chain charges of opposite sign and a geometry that brings their charged groups near one another.}
+\entry{Hydrophobic effect}{Burying nonpolar area in a watery setting can favor a fold. Describe a cluster or interface exposure.}
+\entry{Disulfide}{Covalent bond between two Cys sulfur atoms. Check both identities and their relative orientation.}
+\entry{Measured example}{In \href{https://doi.org/10.2210/pdb1LYZ/pdb}{PDB 1LYZ}, Cys6--Cys127 spans 121 sequence steps, with an S--S distance of 2.06~\AA. The deposit annotates this as a bond.}
+\end{multicols}
+\clearpage
+\examheading{2 · Set up, fold and explain a change}{Keep the chain order, judgeable display and written reasoning aligned.}
+\begin{multicols}{2}
+\examsection{\href{https://learn.3dmoleculardesigns.com/hubfs/Classroom\%20Resources\%20Files/Amino\%20Acid\%20Starter\%20Kit\%20Classroom\%20Resources/Secondary\%20Structure\%201\%20Meter\%20MT.pdf}{Before the first bend}}
+\entry{Bring}{One ruler or meterstick per team. Writing utensils are permitted. Each participant may bring one duplex US Letter sheet, laminated or in a sheet protector sealed with tape if desired, with no affixed labels.}
+\entry{\href{https://learn.3dmoleculardesigns.com/amino-acid-starter-kit-resources}{Use the supplied materials}}{One 1.0~m Modeling Tie, side chains and clips, chart, sequence, judging flags and written exam. Match piece identity to the supplied chart.}
+\entry{Build N to C}{Sort pieces in order, read back the sequence and check the terminal labels. Place clip centers approximately 5~cm apart along the tie.}
+\[
+  x_i=x_1+(i-1)(5\ \mathrm{cm})
+\]
+\entry{Example}{Fifteen centers starting at 15~cm end at 85~cm. Fourteen intervals use 70~cm. Check a long span to catch drift.}
+\examsection{Check the chosen display}
+\entry{Context}{Point selected nonpolar groups together or toward the specified interface. Keep wet-facing polar groups visible.}
+\entry{Flags}{Use supplied flags as directed. Name the position or pair, indicate the type and check that the groups face appropriately.}
+\entry{Table view}{Set the model in a stable chosen orientation with N and C and the requested features readable. Judge can look from any angle. The model is photographed before handling. The fold and interactions are assessed before order and spacing are checked during possible straightening.}
+\entry{Time and score}{About 30~minutes model and 20~minutes written. Approximate weights 60\% and 40\%. Preselected written responses break ties. Use B67--B68 and current directions.}
+\columnbreak
+\examsection{Predict the local consequence}
+\entry{Remove a charge}{Asp\(\to\)Asn can keep polarity but remove its negative charge. A salt bridge to Lys can weaken while a hydrogen bond may remain.}
+\entry{Introduce a charge in the core}{Leu\(\to\)Asp can place a charged polar group in a nonpolar region. Check solvent access, partner groups and protonation before predicting stability.}
+\entry{Exposed hydrophobic site}{Val\(\to\)Ser can add a water contact. If Val packs against a partner, the same change may disrupt that interface.}
+\entry{Lower pH}{Acidic groups can become protonated and lose negative charge. His can gain positive charge. The same sequence can form a different contact pattern.}
+\entry{Remove a thiol}{Cys\(\to\)Ser eliminates one sulfur partner in the specified disulfide. Other contacts can help preserve the fold.}
+\entry{Introduce Pro}{Internal Pro restricts backbone angles and removes a donor. Check the proposed \(i\) to \(i+4\) helix contact or the turn position.}
+\examsection{Write the explanation}
+\entry{Identify}{Cite the original residue number, group or diagram feature.}
+\entry{Explain}{Connect its property to the interaction and the concrete structural result. State the relevant pH or solvent if given.}
+\entry{Limit}{Predict a likely local change. A claim about whole-protein stability or function needs additional evidence. Write the answer without changing the submitted model.}
+\entry{Rules and sources}{\href{https://www.soinc.org/rules-2027}{National rules B67--B68}. \href{https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/computed-structure-models}{RCSB PDB-101} for solvent and fold context.}
+\end{multicols}
+\end{document}

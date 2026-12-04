@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Boomilever C rules",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C7–C12, §§1–7"
+    },
+    {
+      "id": "R02",
+      "title": "Boomilever C clarification on laser cutting",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "October 1, 2026, Boomilever Division C"
+    },
+    {
+      "id": "R04",
+      "title": "Boomilever C event resources",
+      "url": "https://www.soinc.org/boomilever-c",
+      "author": "Science Olympiad",
+      "locator": "2027 overview, fixture guidance and build materials"
+    },
+    {
+      "id": "R07",
+      "title": "2027 Boomilever B/C checklist",
+      "url": "https://www.soinc.org/scoresheets",
+      "author": "Science Olympiad",
+      "locator": "Boomilever Division C listing, October 20, 2026"
+    },
+    {
+      "id": "R-C-WORKBOOK",
+      "title": "2027 Boomilever C official scoresheet",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027BoomileverC_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "C workbook, Scoring and Constants tabs"
+    },
+    {
+      "id": "R-2026",
+      "title": "2026 Boomilever C rules",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "C7–C11, starting block height and score bonus"
+    },
+    {
+      "id": "R-C-BENCH",
+      "title": "2027 Division C benchmark test",
+      "url": "https://www.youtube.com/watch?v=mRT4vC1SJcU&t=264s",
+      "author": "Balsa Engineering",
+      "locator": "4:24 measurement card and 4:47–4:49 visible failure"
+    },
+    {
+      "id": "R-C-NATIONAL",
+      "title": "2026 National Tournament Boomilever results",
+      "url": "https://www.youtube.com/watch?v=g0625pELHio&t=138s",
+      "author": "Science Olympiad TV",
+      "locator": "2:18 Division C result card"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 986" width="720" height="986" role="img"><title>A framed mechanical chain with a visible gum drop and water timer</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<defs><linearGradient id="field" x2=".8" y2="1"><stop stop-color="#122932"/><stop offset="1" stop-color="#284e51"/></linearGradient></defs>
+<rect width="720" height="986" fill="url(#field)"/>
+<path d="M0 634L720 443V986H0Z" fill="#1b4448"/>
+<path d="M0 765L720 567M0 823L720 629M0 880L720 686M5 978L720 782" stroke="#8ab0a9" stroke-width="2" opacity=".27"/>
+<path d="M120 807L363 927L695 746L453 646Z" fill="#102c35" opacity=".6"/>
+<path d="M99 807L346 895L639 724L412 638L99 789Z" fill="#74573f" stroke="#22313a" stroke-width="4"/>
+<path d="M99 786L346 874L639 705L412 621Z" fill="#b58a52" stroke="#352f2c" stroke-width="4"/>
+<path d="M128 777L128 399L412 269L412 635M128 399L343 477L629 348L412 269M629 348L629 701M343 477L343 861" stroke="#b98b57" stroke-width="12" fill="none" stroke-linejoin="round"/>
+<path d="M129 406L345 486L627 353M345 488V847M413 280V622" stroke="#e0b783" stroke-width="3" fill="none" opacity=".8"/>
+<path d="M131 660L332 699L504 508L292 470Z" fill="#688c8b" opacity=".14"/>
+<path d="M148 600L308 654L448 548L288 494L148 591Z" fill="#345a56" stroke="#7dac9e" stroke-width="3"/>
+<path d="M148 591L300 643L448 542L288 487Z" fill="#8ab7ad" stroke="#27474a" stroke-width="3"/>
+<path d="M166 590L298 637L431 544" stroke="#dbdaba" stroke-width="3" fill="none"/>
+<path d="M259 577L281 562L307 570L287 585Z" fill="#d8b26d" stroke="#614c3a" stroke-width="2"/>
+<path d="M429 417L473 436L473 500L429 481Z" fill="#b1ddd3" stroke="#608f89" stroke-width="3"/>
+<path d="M432 454L469 469V495L431 482Z" fill="#347d7c" opacity=".75"/>
+<path d="M449 475V528Q463 541 501 542M484 438L548 412V501M487 438L514 512" fill="none" stroke="#80b9ae" stroke-width="5"/>
+<ellipse cx="548" cy="414" rx="17" ry="10" transform="rotate(-22 548 414)" fill="#dabe84" stroke="#294348" stroke-width="3"/>
+<path d="M538 426V606M555 426V558" stroke="#d7c694" stroke-width="3"/>
+<path d="M522 606l23-11 17 8-22 13Z" fill="#c2ad80" stroke="#35404a" stroke-width="3"/>
+<path d="M133 472L174 486L196 474L154 459Z" fill="#b99559" stroke="#477678" stroke-width="4"/>
+<path d="M138 472L169 482" stroke="#203a3d" stroke-width="4"/>
+<path d="M475 728L538 752L585 728L522 704Z" fill="#dcdfbd" stroke="#375959" stroke-width="3"/>
+<path d="M507 716L531 725L545 717L519 707Z" fill="#d2a15a" stroke="#785b38" stroke-width="2"/>
+<path d="M513 513L535 522L549 515L526 505Z" fill="#d2a15a" stroke="#785b38" stroke-width="2"/>
+<path d="M533 533V698" stroke="#e0cba0" stroke-width="3" stroke-dasharray="8 6" opacity=".8"/>
+</svg>

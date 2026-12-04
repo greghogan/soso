@@ -1,0 +1,757 @@
+[
+  {
+    "id": "wsc-envelope",
+    "chapter": "Build the airplane and measurement box",
+    "title": "Build a lidless box around an assembled airplane",
+    "deck": "The box has an external limit. Wing tips, propeller and tail must all clear its usable opening in flight configuration.",
+    "panels": [
+      [
+        "Give each dimension clearance",
+        "Build a smooth rigid lidless box about 466 mm long × 316 mm wide × 235 mm high outside. Measure the actual 5 mm foam board or thin plywood stock. For walls closing flush at the outer edges and a 5 mm base, the intended inside dimensions are about 456 × 306 × 230 mm. Cut a 466 × 316 mm floor, two 466 × 230 mm long walls and two 306 × 230 mm end walls between them. Join with tight square corners and keep hardware and reinforcement within the outside envelope."
+      ],
+      [
+        "Size the airplane from inside",
+        "The proposed monoplane is at most about 432 mm long assembled, with 286 mm projected wing span and maximum wing-tip height under about 75 mm above the motor-stick baseline. Check the actual propeller and fin heights too. A horizontal, fixed-pitch 190–203 mm propeller can be oriented for fit. Rotate it by hand as needed. Turn it horizontal if that increases clearance. Wing, tail and mount stay at their flight dimensions. The inspection lid stays off."
+      ],
+      [
+        "Practice lift-out and recheck",
+        "Line the transport case with removable supports. Keep the surfaces clear of supports during the inspection demonstration. Hold a fuselage region that does not twist the plane. Pull it straight up without touching ends or squeezing the wing. Check the box with a square and a straightedge across its maximum outside dimensions. A transport lid can be separate. The 2024 Flight box allowed 230 mm in the middle dimension. Wright Stuff C now allows 240 mm there and uses a lidless box. Recheck fit and mass for older plans."
+      ]
+    ],
+    "question": "A rigid box is 316 mm wide outside and its walls are 5 mm. Its internal braces protrude 4 mm on each side along the wing path. How much side clearance remains around a 286 mm wing centered in the opening?",
+    "answer": "The useful width is 316 − 10 − 8 = 298 mm. A 286 mm wing leaves 12 mm total, or 6 mm on each side if perfectly centered. Check the narrowest opening and build in repeatable handling clearance.",
+    "sources": [
+      "WS-RULES",
+      "WS-CHECK",
+      "WS-NFFS-BUILD",
+      "WS-BUILD-VIDEO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/envelope.svg",
+      "alt": "The external box dimensions and projected wing span are marked in plan with clearance for a lift-out.",
+      "caption": "Exterior features count toward the box limit. Measure the narrowest path the assembled airplane follows.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    }
+  },
+  {
+    "id": "wsc-airframe",
+    "chapter": "Build the airplane and measurement box",
+    "title": "Lay out the datum, wing and tail together",
+    "deck": "A single x datum lets you recover the same trim after transport. Measure all x positions back from the propeller nose.",
+    "panels": [
+      [
+        "Mark the fixed assembly coordinates",
+        "Use a balsa motor stick with a starting cross section of about 8 × 6 mm from x = 12 to 246 mm. Use straight medium-density stock, about 120–160 kg/m³, and select it for compression and twist resistance. Set the propeller bearing at the front and place the front motor hook near x = 19 mm. Fit the rear hook near x = 222 mm. Reinforce the hook seats locally with light hardwood or a small binding and verify grain is uncrushed."
+      ],
+      [
+        "Mount a stiff tail boom",
+        "Use a straight 4 × 4 mm light balsa tail boom tapered toward 3 × 3 mm. Overlap the rear of the motor stick across roughly x = 216–240 mm. Extend the boom to x ≈ 427 mm with the stabilizer leading edge at x = 351 mm. Start with a 178 × 65 mm flat horizontal stabilizer and a vertical fin about 50 mm long at root and 32 mm tall. Use 1.5 × 2 mm balsa outlines with a center rib. Separate the propeller disc and rotating shaft from the wing mount and rubber path."
+      ],
+      [
+        "Reserve alignment and adjustment",
+        "Mark the wing leading edge at x = 100 mm and trailing edge at x = 200 mm. Use paired wing posts near x = 109 and 189 mm with close-fitting paper tubes or balsa sockets. Begin with the front post slightly higher, keeping both mechanically captured. Align the wing and stabilizer by measuring from both tips to the centerline datum. Compare diagonals on a flat board before glue sets."
+      ],
+      [
+        "Track component masses before joining",
+        "Use a 0.01 g scale for bare frame, propeller assembly, covered wing, covered tail and ballast. A shop allocation might be 3.0 g for the propeller and bearing, 1.6 g fuselage and hooks, 1.75 g wing and posts, and 0.9 g tail and joint allowance. These estimates total 7.25 g before ballast. Weigh actual parts and use secure ballast to reach roughly 8.10–8.25 g airframe mass. Fit through the box after placing ballast."
+      ]
+    ],
+    "question": "Your assembled airframe is 7.78 g without its motor and balances at the desired point with the motor installed. How can you add about 0.4 g with minimal CG shift?",
+    "answer": "Put secure ballast at the existing balance point and reweigh the airframe alone. Then remount the intended motor and recheck balance. The motor and any attachments are weighed separately for the 1.5 g limit.",
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-BUILD",
+      "WS-NFFS-TRIM"
+    ],
+    "figure": {
+      "file": "assets/diagrams/airframe.svg",
+      "alt": "Top and side assembly views show the x datum, wing stations, hook spacing and tail position.",
+      "caption": "Dimensions are starting shop values. Mark the datums on the actual airplane before trimming.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    }
+  },
+  {
+    "id": "wsc-wing",
+    "chapter": "Build the airplane and measurement box",
+    "title": "Build a light cambered wing with repeatable dihedral",
+    "deck": "A straight center panel and symmetric raised tips give a starting roll response. The measured projected span is smaller than the length along the wing surface.",
+    "panels": [
+      [
+        "Cut the panel members",
+        "Make the rectangular center panel 206 mm wide by 100 mm chord. Each tip extends 40 mm in projection and rises 18 mm, giving about 44 mm length along the panel. Use a 2 × 2 mm leading edge, 1.5 × 2 mm trailing edge and about 2.5 × 2.5 mm main spar near the forward third. Cut center, root and tip ribs to a common camber profile. The starter rib has about 3.5 mm maximum camber near 40 mm from the leading edge."
+      ],
+      [
+        "Build flat and join on blocks",
+        "Trace the full center outline and both tip outlines onto paper, then cover the drawing with wax paper. Fit ribs and spars flush and glue with small measured drops. Assemble all three panels flat before joining. Use a pair of 18 mm height blocks beneath the tips to set both joint angles. Add light gussets at the spar joints and verify the tips have the same twist. Check wing span as projected onto the building plane."
+      ],
+      [
+        "Make a removable checking jig",
+        "Cut the blocks and a right-angle rib card from scraps, or print two identical blocks and use them as removable shop tools. Verify the rise of both blocks against a ruler. A pilot print with a single datum face is enough to check the fit. A hand-cut template is quicker for one plane and a repeated jig helps when comparing later wings. Keep heavy fixtures on the bench."
+      ],
+      [
+        "Separate dihedral from asymmetric trim",
+        "Measure the left and right chord line against a flat reference after joining and after covering. Unintended tip twist changes angle of attack from side to side. Begin with symmetric panels and retain the drawing and measured heights. A later turn correction should have a measured cause and a documented change."
+      ]
+    ],
+    "question": "A spar set measures 206 + 44 + 44 = 294 mm along all three panels. Why is the wing’s projected span close to 286 mm?",
+    "answer": "Each 44 mm tip loses about 4 mm of projected width when raised 18 mm. Its planar contribution is about 40 mm. The box restriction uses the real assembled fit, including any side protrusion.",
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-BUILD",
+      "WS-NFFS-TRIM",
+      "WS-NFFS-FORCES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/wing.svg",
+      "alt": "Plan view and front elevation show center panel, 40 mm projected tips, 18 mm rise and a rib datum.",
+      "caption": "Check the projected span, both tip heights and twist after covering.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    }
+  },
+  {
+    "id": "wsc-covering",
+    "chapter": "Build the airplane and measurement box",
+    "title": "Cover without twisting the wing or tail",
+    "deck": "A loose wrinkle and a warped frame can both spoil trim. Check geometry before and after film tension is applied.",
+    "panels": [
+      [
+        "Test film and adhesive on a small frame",
+        "Make two spare rib bays with the same balsa sticks. Compare light film and a small amount of compatible adhesive using the same attachment width. Test wrinkles, bond strength and weight. Use smooth thin film such as the kind sold for indoor models. Confirm the glue recommendation for the film and practice with ventilation and adult shop supervision. A light tissue covering is a useful comparison if preferred, but moisture and tension change the geometry."
+      ],
+      [
+        "Apply the covering on the jig",
+        "Support the assembly on the flat center and tip-height blocks. Fix the leading and trailing edges lightly without stretching the film hard. Support each panel as you work and trim the excess at the perimeter with a fresh blade. Keep relief at the dihedral fold. Avoid sealing a joint over a distortion. Let the adhesive fully bond and recheck chord lines and tip height."
+      ],
+      [
+        "Store the airplane without applying load to the film",
+        "Support only the airframe at known hard points and keep spacing around the fin and tips. Recheck x locations and lateral alignment after transport. The organizer permits legal kits with no pre-glued joints or pre-covered surfaces and prohibits boron filaments. A purchased preassembled fixed-pitch propeller assembly is allowed."
+      ]
+    ],
+    "question": "One wing flies steadily before recovering its film. The left tip is then lower and its trailing edge is higher than recorded. What should you measure before changing fin angle?",
+    "answer": "Measure both tip heights and each section’s chord-line angle under the same setup. The covering likely changed dihedral, twist or both. Restore the known geometry and retest before adding a separate yaw adjustment.",
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-BUILD",
+      "WS-BUILD-VIDEO"
+    ]
+  },
+  {
+    "id": "wsc-powertrain",
+    "chapter": "Build the airplane and measurement box",
+    "title": "Install a free-running fixed-pitch propeller",
+    "deck": "The motor turns the propeller through the bearing. Shaft friction, hook motion and thrust angle appear in the same early flight where torque is highest.",
+    "panels": [
+      [
+        "Align bearing and hooks under tension",
+        "Begin with a commercial fixed-pitch free-flight propeller around 190–203 mm and its matching hanger, shaft and thrust bearing. Put its axis parallel to the motor-stick datum or use the hanger’s neutral setting. Make an unobstructed rear hook with a smooth contact surface. Slip the propeller shaft through its bearing and turn it slowly by hand while applying moderate tension. Watch for rubbing, shaft wobble and motor-stick bending."
+      ],
+      [
+        "Set the unloaded and loaded clearances",
+        "In the box rotate the propeller to fit without moving the bearing or other parts. In the air all propulsion comes from the attached rubber motor. Keep O-rings and attachments in that 1.5 g motor mass. Mark both hook faces so a bending hook is distinguishable from an intentional thrust adjustment. Verify that the relaxed motor cannot catch a brace or wing post."
+      ],
+      [
+        "Compare two approaches on the same rubber",
+        "A standard fixed propeller is the starting choice. A team-built fixed propeller offers pitch and blade-area control, but requires matched blades and a balance check. Compare duration, first-turn climb, peak and turns remaining using identical rubber preparations and matched launch torque. Use a hand protractor at the same radius on each blade if measuring pitch. No active-variable diameter or blade-angle assembly is allowed."
+      ]
+    ],
+    "question": "The propeller spins smoothly with the rubber off, but rubs the hanger at a fresh launch wind. What do you inspect before adding lubricant to the shaft?",
+    "answer": "Watch the thrust bearing, hook positions and stick deflection under load. The rubber may pull a bent shaft or flexible frame into contact. Correct the alignment and retest the loaded path before changing trim.",
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-BUILD",
+      "WS-NFFS-ADVANCED"
+    ],
+    "figure": {
+      "file": "assets/diagrams/drive.svg",
+      "alt": "The fixed propeller, thrust bearing, smooth hooks and attached motor show where force enters the airplane.",
+      "caption": "The motor can be wound separately and transferred without twisting the airframe.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    }
+  },
+  {
+    "id": "wsc-pitch",
+    "chapter": "Trim the launch, circle and descent",
+    "title": "Set incidence, decalage and balance as separate measurements",
+    "deck": "Record the position of the center of gravity and the angle of each lifting surface. A rising nose can come from more than one mechanism.",
+    "panels": [
+      [
+        "Pick a reversible starting trim",
+        "Define incidence from the chord line relative to the level motor stick. The aircraft has a 100 mm wing chord and 65 mm stabilizer chord. Try about +1.5° wing and −1.0° tail as a starting geometry. The wing is about 2.6 mm higher at its leading edge than trailing edge. The tail leading edge is about 1.1 mm lower. These settings give 2.5° positive decalage, the difference between the two incidence angles."
+      ],
+      [
+        "Balance with the intended motor installed",
+        "Use a level stand or inverted balance on a rounded ruler edge. Start with a measured balance point near x = 145 mm, or 45% of the wing chord from its leading edge. Use a fitted unwound motor of the planned mass. Move ballast in small reversible increments. A ballasted airframe must pass its separate minimum with the motor removed. Keep geometry and box fit stable across adjustments."
+      ],
+      [
+        "Connect balance to pitching moment",
+        "At steady trim, pitching moments nearly balance around the center of gravity. A small nose-up disturbance should produce a restoring nose-down moment. A more aft balance can reduce trim force requirements, yet it reduces the margin before the neutral balance point. Change one setting at a time and observe the recovery over several circuits. A stall can reflect excess starting incidence or thrust as well as CG."
+      ]
+    ],
+    "question": "The wing incidence is +1.5°, and the tail incidence changes from −1.0° to −0.2° with the tape mark held fixed. What changed about decalage?",
+    "answer": "Decalage decreased from 2.5° to 1.7°. Measure follow-up pitch behavior at low power with the same balance location. Mark the old setting so you can recover the baseline.",
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-TRIM",
+      "WS-NFFS-FORCES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/trim.svg",
+      "alt": "Side view identifies separate chord angles, motor-stick reference and the center of gravity measured with the motor installed.",
+      "caption": "Record incidence and balance under the same loading and datum conditions.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    }
+  },
+  {
+    "id": "wsc-lift",
+    "chapter": "Trim the launch, circle and descent",
+    "title": "Estimate the speed cost of wing loading and bank",
+    "deck": "A turn tilts the lift vector. A tightly banked airplane needs more lift or loses height.",
+    "panels": [
+      [
+        "Calculate the baseline loading",
+        "A 286 × 100 mm projected rectangle has 2.86 dm² area, before small corner changes. An 8.15 g airframe and 1.45 g motor total 9.60 g, for about 3.36 g/dm². Compare wing loading across legal candidates before searching for a trim change. For a given density and lift coefficient, level speed rises with the square root of weight per area."
+      ],
+      [
+        "Relate bank to vertical lift",
+        "Lift acts approximately perpendicular to flight through the air. In a steady level bank its vertical component is total lift times the cosine of bank angle. At 25°, the required total lift is about 1.10 times weight. At 45° it is about 1.41 times. A turn can fit a narrow footprint at the cost of higher induced drag and possibly faster descent. Near-stall trim can aggravate that loss."
+      ],
+      [
+        "Use the hall to choose circle size",
+        "To encourage a gentle left circle, try a small fixed test setting with the fin trailing edge about 1 mm left of its zero reference. Use small reversible changes and secure each setting before launch. Measure the open width below lights, girders and basketball equipment. Set a tested circle diameter with room for drift. A modest broad arc can be better than a steep circle if the room allows it. When changing a fin setting or wing tilt, log both the first and final circuit and check whether only high torque causes the bank."
+      ]
+    ],
+    "question": "Two equally heavy planes have measured projected wing areas of 2.86 and 2.50 dm². With the same coefficient of lift, which needs greater speed and by how much?",
+    "answer": "The 2.50 dm² wing needs about 7% greater speed because the ratio is the square root of 2.86/2.50. It may also fit a narrow box more readily, but compare actual flight and damage tolerance before adopting it.",
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-FORCES",
+      "WS-NFFS-TRIM"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\frac{9.60}{2.86}\\approx 3.36\\,\\mathrm{g/dm^2}",
+        "mathml": "<mrow><mfrac><mn>9.60</mn><mn>2.86</mn></mfrac><mo>≈</mo><mn>3.36</mn><mtext> g/dm²</mtext></mrow>"
+      }
+    ],
+    "figure": {
+      "file": "assets/diagrams/bank.svg",
+      "alt": "Bank angle tilts the lift vector and reduces its upward share at the same total lift.",
+      "caption": "Use bank, circle and room drift together. The diagrams assume a level, coordinated turn.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    }
+  },
+  {
+    "id": "wsc-trim-sequence",
+    "chapter": "Trim the launch, circle and descent",
+    "title": "Diagnose a flight by the phase where it fails",
+    "deck": "Record when a fault begins. A stall near release, an early ceiling hit and a tight circling descent call for different experiments.",
+    "panels": [
+      [
+        "Build a repeatable low-power launch first",
+        "Mark CG, incidence, tail offset and propeller. Use a modest partial wind selected from your own motor tests and hand launch near the expected flight speed, level and from the floor. Release the propeller and then the airplane without throwing it. Establish a broad pattern over two or more circuits. For an immediate dive check the as-built incidences, CG and launch angle before adding power."
+      ],
+      [
+        "Watch climb, transition and descent separately",
+        "If two similar winds produce a steep initial climb and strong ceiling contact but lower torque restores the pattern, preserve the useful base trim and test a lower launch torque. A repeating nose-up and drop at modest torque suggests longitudinal trim. Tightening only as power drops calls for checking fin and wing asymmetry at that part of flight. Log time and maximum observed height from the same measuring method."
+      ],
+      [
+        "Use a conservative first official setting",
+        "Pick a tested flight recipe that leaves clearance below the lowest obstruction and lands without too many turns unused. Retain a separate lower-torque choice or different motor for a cramped hall. Change wing and tail settings only to a tested trim change while preserving flight configuration and fit. Keep the adjustment history on a card."
+      ]
+    ],
+    "question": "Several flights follow the same smooth arc early but drop rapidly after the prop nearly stops. Landing turns are close to zero. Which comparison would you run after verifying nothing is broken?",
+    "answer": "Hold geometry and venue fixed and compare similar-mass motors with different cross section, using matched launch torque where possible. A longer thinner loop can deliver more turns at lower torque. Verify its early climb and later support rather than assuming it suits the propeller.",
+    "sources": [
+      "WS-NFFS-TRIM",
+      "WS-NFFS-ADVANCED",
+      "WS-NFFS-FORCES"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Observation",
+        "First controlled change",
+        "What to keep fixed"
+      ],
+      "rows": [
+        [
+          "Repeated stall at low power",
+          "Small balance or decalage adjustment",
+          "Motor and release"
+        ],
+        [
+          "High-power ceiling contact",
+          "Lower launch torque",
+          "Geometry and hall"
+        ],
+        [
+          "Late tight turn",
+          "Check fin and wing asymmetry",
+          "Launch setting and loading"
+        ],
+        [
+          "Short flight with unused turns",
+          "Compare fixed propeller load and motor size",
+          "Airframe and safe peak height"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wsc-motor",
+    "chapter": "Measure the rubber motor and flights",
+    "title": "Tie and label motors by mass, width and loop length",
+    "deck": "Rubber width and length change the shape of the torque curve. A matching mass alone leaves many possible motors.",
+    "panels": [
+      [
+        "Select two test widths",
+        "Cut model-airplane rubber from one recorded batch, for example nominal 3/32 in strip for the first candidate and a slightly narrower strip for an extended-turn comparison. Record thickness or batch when possible. Determine actual grams per meter by weighing an unwound straight sample over a known length. Reserve mass for knots, lubricant and O-rings. Use a repeatable knot and leave smooth end hardware."
+      ],
+      [
+        "Work a loop mass estimate",
+        "At 3.55 g/m straight linear density, 1.40 g of rubber uses about 394 mm of strip. Fold it into a loop with roughly half that relaxed laid-flat length before accounting for knot. Set 1.40 g as a rubber-only example and weigh the completed loop and attachments, including lubricant if already applied. Choose a target such as 1.44–1.47 g to leave scale margin."
+      ],
+      [
+        "Control the variables a student can reproduce",
+        "Mark motor ID, unstretched loop length, width, assembled mass and how many flights it has seen. Inspect nicks, splits and knots. Store bands out of heat and sunlight. Each team can check in a total of six motors or matched sets. For a multi-motor plane record every set as a unit and keep its original members together. Use only the checked motors or sets during the official window."
+      ]
+    ],
+    "question": "Two loops are both 1.46 g with hardware, but one is narrower and longer. Why is “1.46 g” insufficient to reproduce its performance?",
+    "answer": "Equal mass says little about the strip cross section, relaxed turns per length or torque history. Record strip width, laid-flat loop length and batch, along with mass and previous winds. Compare with identical propeller and launch conditions.",
+    "sources": [
+      "WS-RULES",
+      "WS-FAQ",
+      "WS-NFFS-ADVANCED",
+      "WS-NFFS-LOG"
+    ]
+  },
+  {
+    "id": "wsc-wind",
+    "chapter": "Measure the rubber motor and flights",
+    "title": "Control launch torque with a measured backoff",
+    "deck": "Turns estimate stored winding. Torque at launch governs the propeller’s initial load. Measuring both helps you reproduce a low or high ceiling recipe.",
+    "panels": [
+      [
+        "Wind off the airframe",
+        "Anchor the rubber on a firmly clamped stooge and use a protective sleeve or shield. Wear eye protection during winding and keep others clear of the stretched loop. Verify the winder count ratio and zero the torque meter. Use rubber-compatible lubricant and a smooth transfer from the winder with tension controlled. Begin with partial winds and stop if the rubber or attachments show damage."
+      ],
+      [
+        "Separate wind-in from launch",
+        "NFFS describes stretch winding, gradually moving inward as torque rises, and unwinding a small number of turns to a measured launch torque. Set the peak wind conservatively from measured samples of your own rubber. Keep a preflight reserve rather than relying on a generic claim about break turns. Any quoted break estimate depends on rubber dimensions, batch and prior stretch cycles."
+      ],
+      [
+        "Use a torque meter as a comparator",
+        "A torque meter may use arbitrary units in the required flight log if the units column identifies them. On the same scale, repeat equal launch readings while changing one trim setting. When calibrating a meter, a 10 g mass acting at a horizontal 30 mm lever arm applies about 2.94 mN·m. Record fixture zero and arm distance, and hang the test mass at a right angle."
+      ],
+      [
+        "Reconcile gearing and landing turns",
+        "For a 15:1 winder, 53 handle turns give 795 motor turns. Back off five handle turns to 720 motor turns at launch. After landing, safely let the propeller unwind under control while counting rotations, or transfer to a winder and count the backoff with your logged method. Keep flight turns separate from the launch and landing estimates."
+      ]
+    ],
+    "question": "A 15:1 winder shows 60 forward handle turns, then seven backoff turns. How many launch turns should you enter in a motor-turn column?",
+    "answer": "Enter 795 motor turns, from (60 − 7) × 15. Record launch torque separately if measured. Leave a consistent procedure for comparing rounds or a different winder.",
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-TRIM",
+      "WS-NFFS-ADVANCED",
+      "WS-NFFS-LOG"
+    ],
+    "figure": {
+      "file": "assets/diagrams/winding.svg",
+      "alt": "A clamped stooge, protected rubber and geared winder are separate from the airplane, with a graph of the wind and backoff steps.",
+      "caption": "Begin with measured low-load practice. The curve shows the sequence, and measured torque sets actual limits.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    }
+  },
+  {
+    "id": "wsc-experiment",
+    "chapter": "Measure the rubber motor and flights",
+    "title": "Make the required flight log a diagnosis tool",
+    "deck": "A complete log can earn 20%. The same record should tell you whether duration is limited by altitude, motor use or trim.",
+    "panels": [
+      [
+        "Put all six kinds of data on the page",
+        "Record motor size before winding, turns at launch or launch torque, and flight time. Add at least three choices such as peak height, turns remaining and wing leading-edge incidence. The guide worksheet records all of these, plus room and qualitative outcome. Record numeric units in column headers, including arbitrary torque unit if that is the meter scale. Enter real precompetition data for at least ten test flights."
+      ],
+      [
+        "Use paired repeats instead of a single best lap",
+        "Choose settings A and B and test A–B–B–A, then repeat on another day if possible. Use the same airframe, launch style, motor condition and free-air space. Write down the failed or contact-heavy flights rather than quietly dropping them. Compare median duration, range and first onset of trouble. Test peak height with a repeatable scale such as known wall or balcony landmarks."
+      ],
+      [
+        "Translate unused turns into a testable proposal",
+        "For a pair of modeled runs at equal mass, suppose the thicker motor gives 78 s with 25 turns left and the thinner gives 92 s with 140 turns left but a lower peak. These data suggest trying a different fixed propeller load or a slightly different launch torque with the thinner motor. The continued turn reserve alone does not guarantee enough power to sustain flight. Keep both actual durations in the comparison."
+      ]
+    ],
+    "question": "Ten rows have real times, torque and three additional observations, but the motor is entered simply as “blue.” How do you make this reproducible?",
+    "answer": "Tie “blue” to an unambiguous motor card with size before wind-up and units, preferably width, relaxed loop length and mass. Include the motor identifier on each row and bring the card with the flight log.",
+    "sources": [
+      "WS-RULES",
+      "WS-CHECK",
+      "WS-NFFS-LOG",
+      "WS-NFFS-ADVANCED"
+    ],
+    "worksheet": {
+      "id": "wsc-flight-log",
+      "title": "Precompetition flight log",
+      "purpose": "Use the motor dimensions before winding. Record actual data for ten or more test flights and keep the motor card with the log.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Airplane and venue",
+          "fields": [
+            {
+              "label": "Airframe, propeller, room height and airflow",
+              "lines": 1
+            },
+            {
+              "label": "Motor size by ID, rubber batch and torque units if used",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Flight data",
+          "columns": [
+            "ID",
+            "Width (mm)",
+            "Loop (mm)",
+            "Launch (turns)",
+            "Aloft (s)",
+            "Peak (m)",
+            "Left (turns)",
+            "Wing LE−TE (mm)"
+          ],
+          "widths": [
+            0.08,
+            0.11,
+            0.13,
+            0.15,
+            0.11,
+            0.11,
+            0.13,
+            0.18
+          ],
+          "rows": 10,
+          "row_height_pt": 25
+        },
+        {
+          "kind": "fields",
+          "title": "Observations",
+          "fields": [
+            {
+              "label": "Contact, drift, trim changes and the next control trial",
+              "lines": 1
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 5
+    }
+  },
+  {
+    "id": "wsc-observed",
+    "chapter": "Measure the rubber motor and flights",
+    "title": "Read a filmed flight without inventing its settings",
+    "deck": "Brian Turnbull’s historical demonstration shows a low early pass, repeated high circuits and a descending final pass. Use the landmarks to plan what your team will measure.",
+    "panels": [
+      [
+        "Identify observations in the recorded clip",
+        "At about 0:01 the plane is already in view off the floor near the dark wall padding. Around 0:06 and 0:18 it is visible against the higher roof area as the camera pans. Around 1:48–1:54 it descends across the dark wall and toward the court. The camera follows the airplane, so its position inside each video frame by itself is not an altitude. Use the fixed wall and roof landmarks as ordinal references."
+      ],
+      [
+        "Distinguish an observed interval from a run result",
+        "The clip shows the airplane airborne early and descending late. It does not document the measured time from release to first contact, actual remaining turns, tournament scoring or our baseline performance. Treat the duration claim and the depicted sequence separately. Derive a tournament duration from the official timing protocol."
+      ],
+      [
+        "Adapt a technique and recheck the hull",
+        "The companion construction clinic shows work over a plan near 3:20 and supported wing joints near 16:40. Its current description proposes about 368 mm projected wing span. Even a thin 368 mm flat span placed at 35° roll projects to about 301 mm width and 211 mm height. That leaves little height for dihedral, fuselage, tail or propeller in the proposed 230 mm inside box. Build and measure the complete fit or choose the narrower flat fit in this guide. Test the wider design as a different aircraft."
+      ]
+    ],
+    "question": "At 0:18 the plane appears high in the picture, and at 1:48 it appears closer to the picture center. What additional evidence would justify a physical height comparison?",
+    "answer": "Locate the model against the same fixed wall reference or use a calibrated side view with known distance and parallax. A panning camera changes the image position, so image height alone cannot establish a flight height.",
+    "sources": [
+      "WS-FLIGHT-VIDEO",
+      "WS-BUILD-VIDEO",
+      "WS-NFFS-BUILD"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Clip interval",
+        "Visible reference",
+        "What to record in your gym"
+      ],
+      "rows": [
+        [
+          "Near 0:01",
+          "Model over the floor at the wall",
+          "Release time and height"
+        ],
+        [
+          "Near 0:06 and 0:18",
+          "Plane among the roof structures",
+          "Peak estimate and any ceiling contact"
+        ],
+        [
+          "About 1:48–1:54",
+          "Descending passes approaching court",
+          "First contact and unused turns"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wsc-lineup",
+    "chapter": "Rehearse inspection and scoring",
+    "title": "Practice the full ten-minute flight window",
+    "deck": "Start the clock at motor return. Plan two official attempts and make any trim launch explicit.",
+    "panels": [
+      [
+        "Set up with the real check-in kit",
+        "Bring up to two airplanes, a suitable lidless Measurement Box for each demonstration, up to six checked motors total, the log, repair parts and winder. Same-school teams may share a Measurement Box. Present both aircraft with their flight configuration and be ready to demonstrate lift-out and separate airframe and motor masses. Bring secured ballast if a scale difference puts the airframe under the minimum."
+      ],
+      [
+        "Work the roles from the first minute",
+        "At motor return one student reads the written setup and situational ceiling, the other readies the first aircraft and winding fixture. Follow the permitted floor and outside-assistance rules. State “trim” or “official” to the timer before every launch. A launch without declaration is official. Set a practiced deadline for switching to the backup aircraft or motor if the first needs repair."
+      ],
+      [
+        "Start from the floor and avoid steering",
+        "Launch by hand while on the floor, without a height aid. A flight launched in the window may finish after it. Two official attempts total are allowed, even with two airplanes. No extra time is added for repairs or retrieval. After a collision with another airplane the team may elect a re-flight after landing, and the ordinary time window does not apply to that re-flight. Follow the timer’s directions and leave the airplane, motors, boxes and log with the supervisor for any appeal."
+      ]
+    ],
+    "question": "At 9:45 the second airplane is checked and ready but a practice launch would consume the last seconds. How should the team handle that launch if it wants a scored backup?",
+    "answer": "Declare it official before release and launch inside the period. A flight may then finish outside the period. Use a tested conservative configuration and stay within supervisor instructions. A prior trim does not earn score.",
+    "sources": [
+      "WS-RULES",
+      "WS-FAQ",
+      "WS-CHECK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/window.svg",
+      "alt": "The time window begins with motor return and allows two official launches, including one that finishes after ten minutes.",
+      "caption": "Mark when you need to commit to the backup so it can start before the deadline.",
+      "after_panel": 0,
+      "width_pt": 455,
+      "print_width_pt": 455
+    },
+    "worksheet": {
+      "id": "wsc-dual-flight",
+      "title": "Two-flight tournament rehearsal",
+      "purpose": "Assign roles and record a tested fallback before the practice.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Inspection and first setup",
+          "fields": [
+            {
+              "label": "Airplanes, box, motors, log completeness and obstructions",
+              "lines": 2
+            },
+            {
+              "label": "First motor, launch torque or turns, and launch location",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Timed decisions",
+          "columns": [
+            "Flight",
+            "Launch at",
+            "Aloft (s)",
+            "Height (m)",
+            "Contact / choice"
+          ],
+          "widths": [
+            0.1,
+            0.18,
+            0.16,
+            0.16,
+            0.4
+          ],
+          "rows": 2,
+          "row_height_pt": 48
+        },
+        {
+          "kind": "fields",
+          "title": "Fallback and checkout",
+          "fields": [
+            {
+              "label": "Time to switch, tested backup and final score or violation",
+              "lines": 3
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 5
+    }
+  },
+  {
+    "id": "wsc-scoring",
+    "chapter": "Rehearse inspection and scoring",
+    "title": "Apply the flight-log multiplier and the second-flight tie",
+    "deck": "The score uses the better official duration. The other official score can still determine rank within a tier.",
+    "panels": [
+      [
+        "Record elapsed time from hand release",
+        "Stop timing at floor contact, when the airplane is supported by an obstacle rather than its lifting surfaces, or when the supervisor declares the flight over. A brief collision with a girder that leaves it flying is different from landing on a girder. The median of three timers is encouraged. Enter the device precision and keep non-official trim out of the score."
+      ],
+      [
+        "Apply the team flight-log decision",
+        "Use 1.20 for a complete log, 1.10 for a partial log, and 1.00 for no log. Multiply each official duration by the same team factor. The official example is 68.00 s × 1.20 = 81.60 points. The better multiplied score is final. For equal final scores in the same tier compare the other multiplied official score. The workbook uses zero in that comparison if no second official flight is recorded."
+      ],
+      [
+        "Check the tier before comparing durations",
+        "The current workbook checks general competition status and any out-of-spec airplane used for an official flight. A no-specific-penalty construction or competition violation drops an affected team behind compliant teams. Keep measurements and aircraft identifiers on each scored flight. The check-in sheet’s generic wording about steering applies to this airplane event as described by the manual."
+      ]
+    ],
+    "question": "Team A has 66.00 and 63.50 official seconds with a complete log. Team B has 72.00 and 61.00 official seconds with a partial log. Both leaders score 79.20. Who ranks first within their common tier?",
+    "answer": "A’s second score is 76.20 and B’s is 67.10, so A leads on the official tiebreaker. In real results the recorder compares the full recorded values and applies tier first.",
+    "sources": [
+      "WS-RULES",
+      "WS-SCORES",
+      "WS-CHECK"
+    ]
+  },
+  {
+    "id": "wsc-readiness",
+    "chapter": "Rehearse inspection and scoring",
+    "title": "Choose an airplane and motor for an unfamiliar hall",
+    "deck": "Prepare several measured launch recipes for known hazards. Base the first official flight on the most repeatable one that fits.",
+    "panels": [
+      [
+        "Use a low-ceiling recipe and a backup",
+        "Translate the available clearance into a peak height target below the lowest obstruction along the intended circle. Start from your gym evidence for the same propeller, rubber and trim. A lower launch torque on a fully wound and backed-off motor can reduce part of the initial climb while retaining turns for later. Verify the complete path and a safe recovery in the lower hall."
+      ],
+      [
+        "Protect the legal geometry after repairs",
+        "If covering or a wingtip is damaged, use a tested repair that restores dimensions, then check fit, mass and alignment. A second legal airplane can give a lower-variance backup. Use only the checked motors or sets for both attempts and make any required demonstration after flight."
+      ],
+      [
+        "Decide with evidence from three tested settings",
+        "The table gives modeled practice results for the same airplane and propeller under different winds. Suppose the new room has a 5.5 m ceiling and obstructions down to 5.1 m, with about 0.20 m uncertainty in your peak estimate. Setting B has a worst observed peak plus uncertainty of 4.96 m. A and C give better best times but a credible collision risk. Start with B and confirm which part of the circle approaches the obstruction."
+      ],
+      [
+        "Translate the first result into a second decision",
+        "If B finishes cleanly, keep its score and compare the next change with the measured peaks and available room. The table does not support moving C under the same obstruction. A marked launch position can be a better controlled change than a new motor. If the room moves the circle enough that your peak estimate or path is uncertain, repeat B or switch to a tested lower backup."
+      ],
+      [
+        "Budget the last minutes for the actual task",
+        "Time a full motor transfer and safe walk to the launch spot during practice. Include the release declaration. If the measured sequence normally takes 75 seconds, a decision at 8:30 leaves only 15 seconds extra. A reset, collision delay or last-minute airframe adjustment consumes that margin quickly. The deadline is for the launch, so do not rush the first safe transfer merely to finish in the window."
+      ]
+    ],
+    "question": [
+      "The first official run touched a girder without getting supported and then landed normally. The flight measured 78 s. What is a better change for attempt two than immediately moving ballast forward?",
+      "In the modeled venue, setting B lands at 82 s without contact but has moved about 0.4 m laterally under a lower beam. If that beam is 4.85 m above the floor, how would you choose a second-flight setting and location?"
+    ],
+    "answer": [
+      "Use a lower launch torque or a tested starting location that preserves ceiling margin. Check which phase the contact occurred in. A smooth climb and descent away from the obstruction give little evidence that pitch stability needs correction. Record what the flight actually did at contact and the full official time.",
+      "The modeled upper peak for B is 4.96 m including measurement allowance, so there is a plausible overlap with the lower beam. Shift to a marked position where the measured projected circle and drift margin clear it. If that is unavailable, select the lower tested backup rather than raising torque. Keep the same geometry and release routine. Compare the first scored duration with any improvement in expected clearance before deciding."
+    ],
+    "sources": [
+      "WS-RULES",
+      "WS-NFFS-TRIM",
+      "WS-NFFS-ADVANCED"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Setting",
+        "Practice times (s)",
+        "Peak range (m)",
+        "Observed issue"
+      ],
+      "rows": [
+        [
+          "A · high wind",
+          "92, 100, 103",
+          "6.4–7.1",
+          "Outside lower hall clearance"
+        ],
+        [
+          "B · lower launch torque",
+          "82, 84, 87",
+          "4.55–4.76",
+          "Lateral drift"
+        ],
+        [
+          "C · intermediate",
+          "89, 91, 94",
+          "4.95–5.13",
+          "Near obstructed ceiling"
+        ]
+      ]
+    },
+    "worksheet": {
+      "id": "wsc-fit-and-trim",
+      "title": "Build, fit and trim record",
+      "purpose": "Carry the known airframe and trim measurements to every test.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Fit and mass",
+          "fields": [
+            {
+              "label": "Box exterior and internal clearance at narrow spots",
+              "lines": 2
+            },
+            {
+              "label": "Airframe and propeller specification, empty mass, motor IDs",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Trim adjustments",
+          "columns": [
+            "Setting",
+            "CG (mm)",
+            "Wing (°)",
+            "Tail (°)",
+            "Circle (m)",
+            "Observed result"
+          ],
+          "widths": [
+            0.13,
+            0.14,
+            0.14,
+            0.13,
+            0.14,
+            0.32
+          ],
+          "rows": 5,
+          "row_height_pt": 34
+        },
+        {
+          "kind": "fields",
+          "title": "Keep or reverse",
+          "fields": [
+            {
+              "label": "Conditions for switching to the tested setting",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 5
+    }
+  }
+]

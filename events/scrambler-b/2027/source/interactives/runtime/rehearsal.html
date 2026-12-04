@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scrambler rehearsal · {{event_name}}</title>
+  <meta name="description" content="Compare two Scrambler runs, estimate angles for the two-can route, and estimate brake travel from measured wheel circumference.">
+  <link rel="stylesheet" href="rehearsal.css">
+  <script defer src="scrambler.js"></script>
+  <script defer src="rehearsal.js"></script>
+</head>
+<body>
+<main>
+  <h1>Score the runs and set the route</h1>
+  <p class="lead">Compare the two official outcomes. Use the geometry and brake estimates to choose starting settings for practice.</p>
+  <section aria-labelledby="score-title">
+    <h2 id="score-title">Compare two official runs</h2>
+    <p>Enter the endpoint, official time and any awarded can gap. Leave gap blank for zero bonus.</p>
+    <form id="score" hidden>
+      <div class="options">
+        <label class="check"><input id="impounded" type="checkbox" checked> Vehicle impounded</label>
+        <label class="check"><input id="kit" type="checkbox"> Kit modification penalty</label>
+        <label class="check"><input id="broken" type="checkbox"> Egg broke during run 1</label>
+      </div>
+      <div class="run-grid" id="runs"></div>
+      <div class="actions"><button type="submit">Compare runs</button><button type="reset">Reset example</button></div>
+      <output id="score-result" role="status"></output>
+    </form>
+    <p class="note">{{rules_reference}}. Use the supervisor’s call for run status and penalties. The workbook handles participation and other administrative statuses separately.</p>
+    <p class="note"><a href="https://www.soinc.org/book/export/html/222">National Scrambler FAQ</a> · <a href="https://www.soinc.org/scoresheets">Official workbook and checklist</a></p>
+  </section>
+  <section aria-labelledby="route-title">
+    <h2 id="route-title">Estimate a circular can route</h2>
+    <p>Put the middle of the arc at the center of the adjustable gap. This idealized curve excludes the vehicle’s width, tire slip and pusher release.</p>
+    <form id="route" hidden>
+      <div class="fields">
+        <label>Target distance (m) <input id="target" type="number" required min="7" max="10" step=".01" value="8.00"></label>
+        <label>Gap (cm) <input id="gap" type="number" required min="0" max="100" step="any" value="52"></label>
+        <label>Wheelbase (mm) <input id="wheelbase" type="number" required min="1" max="1000" step="any" value="240"></label>
+      </div>
+      <div class="actions"><button type="submit">Estimate the route</button><button type="reset">Reset route</button></div>
+      <output id="route-result" role="status"></output>
+      <svg id="route-plot" class="plot" hidden viewBox="0 0 600 200" role="img" aria-labelledby="plot-title plot-description">
+        <title id="plot-title">Ideal path between the starting and target points</title>
+        <desc id="plot-description">A curved path goes through an adjustable can gap at midfield. The lateral scale is exaggerated.</desc>
+        <path class="reference" d="M45 151H554 M300 20V151"></path>
+        <path id="trace" class="trajectory"></path>
+        <circle class="can" cx="300" cy="30.5" r="4.5"></circle>
+        <circle id="inside-can" class="can" cx="300" r="4.5"></circle>
+        <circle class="datum" cx="45" cy="151" r="4"></circle>
+        <circle class="datum" cx="554" cy="151" r="4"></circle>
+        <text x="45" y="177" text-anchor="middle">Start</text>
+        <text x="300" y="177" text-anchor="middle">Bonus line</text>
+        <text x="554" y="177" text-anchor="middle">Target</text>
+      </svg>
+      <p class="note" id="plot-limit" hidden>Plan view with sideways distance exaggerated. The circles show the can positions.</p>
+    </form>
+  </section>
+  <section aria-labelledby="brake-title">
+    <h2 id="brake-title">Estimate brake engagement</h2>
+    <p>Use the loaded rolling circumference and thread pitch. Enter a desired engagement distance before the final stopping point.</p>
+    <form id="brake" hidden>
+      <div class="fields">
+        <label>Engagement distance (m) <input id="engage" type="number" required min=".01" step="any" value="7.85"></label>
+        <label>Wheel circumference (mm) <input id="circumference" type="number" required min="1" step="any" value="251.3"></label>
+        <label>Thread pitch (mm/turn) <input id="pitch" type="number" required min=".1" step="any" value="1"></label>
+      </div>
+      <div class="actions"><button type="submit">Estimate nut travel</button><button type="reset">Reset brake</button></div>
+      <output id="brake-result" role="status"></output>
+    </form>
+  </section>
+  <noscript>Enable JavaScript to run the practice calculators. The build guide has worked examples.</noscript>
+</main>
+<template id="run">
+  <fieldset>
+    <legend></legend>
+    <div class="fields">
+      <label>Outcome <select data-status><option value="success">Successful</option><option value="failed">Failed or absent</option></select></label>
+      <label>Distance (cm) <input data-distance type="number" required min="0" step=".1"></label>
+      <label>Time (s) <input data-time type="number" required min="0" step="any"></label>
+      <label>Awarded gap (cm) <input data-gap type="number" min="0" max="100" step="any" placeholder="No bonus"></label>
+    </div>
+    <label class="check"><input data-competition type="checkbox"> Competition violation</label>
+    <label class="check"><input data-construction type="checkbox"> Construction violation</label>
+  </fieldset>
+</template>
+</body>
+</html>

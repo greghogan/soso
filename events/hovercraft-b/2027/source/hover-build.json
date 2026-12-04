@@ -1,0 +1,695 @@
+[
+  {
+    "id": "hover-event",
+    "chapter": "Design for the track and inspection",
+    "title": "Carry nickels through a timed lane",
+    "deck": "Choose a load and speed that your craft can repeat after impound.",
+    "panels": [
+      [
+        "Competition task",
+        "Two teammates prepare one self-propelled, air-levitated device. The supervisor supplies a 185 cm timed segment and announces one target time for everyone. In Division B it is 6.0–18.0 s, with 1.0 s steps at Regionals and 0.5 s at State and National tournaments. Teams may adjust and run their device during an eight-minute window."
+      ],
+      [
+        "What changed since 2026",
+        "The event now scores distance out of 40, time out of 40 and retained nickels out of 20. The 2026 bonus-target decision is gone. Division B moves from a 10–20 s range to 6–18 s. The time increments are finer at Regionals and States. A ramp halves the distance component and removes all mass credit on its run."
+      ],
+      [
+        "What enters the event area",
+        "Impound the vehicle, spares, and all notes or calibration sheets you will use. Keep the batteries stored separately for inspection. Tools and up to two Class III calculators need not be impounded. Tools do not ride on a run and cannot use lasers. Bring Category B eye protection. The supervisor supplies the masses, track, and ramp."
+      ]
+    ],
+    "question": "You have a 2026 bonus-target prediction chart and a 2027 table of speed and load settings. Which helps you choose the run after impound?",
+    "answer": "Use the impounded 2027 table. The current score uses the best single run, including mass, with no separate bonus target. A useful table predicts the whole run and records finish reliability at each load.",
+    "sources": [
+      "H-RULES",
+      "H-HISTORY",
+      "H-CHECK",
+      "H-EYE"
+    ]
+  },
+  {
+    "id": "hover-envelope",
+    "chapter": "Design for the track and inspection",
+    "title": "Fit the levitated envelope and timing dowel",
+    "deck": "Use the fully loaded, powered configuration to prove fit and beam order.",
+    "panels": [
+      [
+        "Check a 400 mm cube",
+        "Measure with the skirt inflated, the longest hardware installed and the craft ready to run. Include the dowel, battery retainers, guards, and any flexible skirt that balloons past the deck. A 340 × 260 mm deck allows room to stay inside the box. Measure the real assembly before relying on that margin."
+      ],
+      [
+        "Make the dowel visible first",
+        "Use a vertical wooden dowel at least 1/4 inch (6.35 mm) in diameter, mounted within 30 mm of the front edge with its top at least 200 mm above the track in the levitated condition. Our design sets its center 12 mm aft of the nose and uses an 8 mm dowel measured 225 mm above the deck. Keep every structure forward of it below the full 150–190 mm possible beam band."
+      ],
+      [
+        "Simulate the track interface",
+        "Use a taut string or a horizontal straightedge at 150, 170 and 190 mm. Move the unpowered craft on blocks at its observed lift height. Look for the first obstruction with the skirt inflated or accounted for and the vehicle slightly angled. Rail contact is allowed at the inner face, not on the top or outside. No part may damage the track."
+      ]
+    ],
+    "question": "The dowel top is 204 mm above the floor. A 155 mm guard projects ahead of it. Could the vehicle trigger a compliant photogate out of order?",
+    "answer": "Yes. A 150 mm beam is within the allowed band and could strike the guard first. Shorten or relocate the forward guard without weakening it. Recheck the full band from both sides.",
+    "sources": [
+      "H-RULES",
+      "H-CHECK",
+      "H-TRACK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/track.svg",
+      "alt": "A plan and enlarged ramp view show the rail distance, timed segment and beam height.",
+      "caption": "The start and finish use the same dowel reference. A barrier stops the vehicle after the finish. The ramp dimensions describe the tournament option.",
+      "after_panel": 1,
+      "width_pt": 446,
+      "print_width_pt": 446
+    }
+  },
+  {
+    "id": "hover-safety",
+    "chapter": "Design for the track and inspection",
+    "title": "Probe both sides of each rotor guard",
+    "deck": "Treat shielding, battery labels and motor shutoff as pass-or-stop checks.",
+    "panels": [
+      [
+        "Use a physical probe",
+        "Disconnect both motors and remove power before probing. Try a 3/8 inch (9.53 mm) dowel at the intake, exhaust, corners, sides and underside. It must never touch any propeller or impeller, including a rotor exposed when the bag moves. A rigid guard with nominal 6 mm openings and about 10 mm clearance to the swept blade is a starting geometry. Test the installed guard. The flexible plastic skirt alone is insufficient shielding."
+      ],
+      [
+        "Use commercial cells as labeled",
+        "No lithium or lead battery is allowed. Keep the original manufacturer’s marks visible and total the expected label voltages across possible circuit points. Fit an accessible manually operated mechanical switch for each motor circuit, or one that safely switches both. Operators must start and stop motors without inserting cells or handling bare conductors. Air pressure must supply all lift and thrust. A wheel may neither carry weight nor drive or brake the craft against the track. Rule 3.d allows non-electric energy for other functions such as timing."
+      ],
+      [
+        "Prove shutoff before a run",
+        "Keep hands out of each intake. After inspection, exercise each switch with the vehicle restrained and eye protection on. A failure of the safety parameters or other unsafe condition blocks runs until repaired. Participation points apply if compliance cannot be restored."
+      ]
+    ],
+    "question": "Both guards pass the probe from the outside. Removing a corner of the skirt for service exposes a gap to a rotor below the deck. Is the installed arrangement ready to run?",
+    "answer": "Only after testing the final configuration and any skirt movement that can open that gap. A fixed underside screen must keep the probe off the blades from that direction as well. Confirm the screen still protects the rotor when the craft is lifted and during shutoff.",
+    "sources": [
+      "H-RULES",
+      "H-ELECTRIC",
+      "H-FAQ",
+      "H-CHECK",
+      "H-EYE"
+    ]
+  },
+  {
+    "id": "hover-pressure",
+    "chapter": "Build the lift and propulsion systems",
+    "title": "Size the air cushion by total mass",
+    "deck": "Weight sets the pressure scale. A guarded fan must also deliver airflow at that pressure.",
+    "panels": [
+      [
+        "Estimate the footprint under load",
+        "Use the area inside the actual skirt contact line, with a consistent length and width. The plan’s nominal 0.32 m × 0.23 m footprint is about 0.0736 m². Rounded corners, folds, and tilt change effective area. If the empty craft is 0.65 kg and it carries 0.60 kg, its weight is about 12.3 N."
+      ],
+      [
+        "Worked example",
+        "Divide 12.26 N by 0.0736 m² to get about 167 Pa, or 17 mm of water. A 1.00 kg load on the same craft raises that ideal mean to about 220 Pa, or 22 mm of water. The national bootcamp’s example uses the same force balance."
+      ],
+      [
+        "Use the pressure–flow curve",
+        "Free-air flow is the zero-back-pressure end of a fan curve. Shutoff pressure is the zero-flow end. The craft must sustain pressure and replace air escaping past the skirt, so compare at a nonzero flow. A worn seam can raise airflow demand without changing the required pressure. Record actual pack voltage because a published 12 V curve may overstate performance at your running voltage."
+      ]
+    ],
+    "question": "The same 1.25 kg total mass sits on a footprint measured at 0.062 m². Estimate the new pressure and identify one possible design response.",
+    "answer": "About 198 Pa, a rise of about 31 Pa from the 0.0736 m² case. Restore the contact footprint or reduce leakage, load or empty mass before replacing a fan. A pressure reading combined with clearance at each corner helps tell the choices apart.",
+    "sources": [
+      "H-CLINIC",
+      "H-DELTA",
+      "H-RULES"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\Delta p \\approx \\frac{(m_{\\mathrm{craft}}+m_{\\mathrm{cargo}})g}{A}",
+        "mathml": "<mrow><mi>Δp</mi><mo>≈</mo><mfrac><mrow><mo>(</mo><msub><mi>m</mi><mtext>craft</mtext></msub><mo>+</mo><msub><mi>m</mi><mtext>cargo</mtext></msub><mo>)</mo><mi>g</mi></mrow><mi>A</mi></mfrac></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "hover-plan",
+    "chapter": "Build the lift and propulsion systems",
+    "title": "Lay out a 340 × 260 mm deck",
+    "deck": "Use one centerline for lift, load centering and rear thrust.",
+    "panels": [
+      [
+        "Transfer the dimensions to the deck",
+        "Cut a 340 × 260 mm blank in stiff 6 mm foam board or similar lightweight stock. Mark x = 0 along the centerline and y = 0 along the nose, increasing toward the stern. Place the dowel on the centerline at y = 12 mm. Put the lift unit over the hole at x = 0, y = 168 mm. Start with a 72 mm deck hole and check that it suits the unobstructed outlet of the actual fan."
+      ],
+      [
+        "Separate cargo space from the airflow",
+        "Reserve four full-roll bays centered at x = ±75 mm and y = 114 or 222 mm. Their internal openings are 28 mm wide and 96 mm long. Add a half-roll bay across the centerline near y = 90 mm and a loose-coin recess near y = 235 mm. Keep all cargo out of the fan inlet, even if it shifts."
+      ],
+      [
+        "Brace and compare before cutting another deck",
+        "Bond reinforcement strips along the deck sides when the deck twists under load, keeping the underside flush for the skirt. Set the thrust frame on the centerline near y = 295 mm. Dry-fit the guarded fan, batteries, switch access and coin bays together. Mark their measured mass and position before gluing. Move the battery holder a small distance to balance the empty craft."
+      ]
+    ],
+    "question": "A rear fan bracket moves 15 mm left so a battery can fit. In long runs the craft yaws. What change isolates that bracket’s contribution?",
+    "answer": "Restore the thrust line to the centerline while holding the cargo and battery positions fixed, then compare both orientations of the same course. If heading changes with the shifted thrust bracket, its torque contributed. Check the skirt and the floor separately.",
+    "sources": [
+      "H-RULES",
+      "H-TRACK",
+      "H-THRUST",
+      "H-CLINIC"
+    ],
+    "figure": {
+      "file": "assets/diagrams/deck.svg",
+      "alt": "Plan view marks the lift center, four roll bays, half roll, loose-coin tray and rear thrust bracket.",
+      "caption": "Positions are measured from the nose and centerline. Check the actual fans, battery holders and labeled switch clearances before drilling.",
+      "after_panel": 0,
+      "width_pt": 446,
+      "print_width_pt": 446
+    }
+  },
+  {
+    "id": "hover-skirt",
+    "chapter": "Build the lift and propulsion systems",
+    "title": "Make a removable vented bag",
+    "deck": "Seal the perimeter and feed a cushion inside the contact line.",
+    "panels": [
+      [
+        "Cut and seal the pouch",
+        "Cut two 344 × 254 mm pieces of light polyethylene film, approximately 75 μm thick if available. Mark a 324 × 234 mm outside seam and use the extra perimeter as a continuous taped flange. Cut the top inlet at the lift hole center to match the deck. Cut twelve 8 mm circular vents in the bottom sheet before joining it: two rows at x = ±80 mm and y = 48, 96, 144, 192, 240 and 288 mm each. Reinforce around the inlet without covering it."
+      ],
+      [
+        "Keep the center controlled",
+        "Patch four low-profile flexible ties inside the pouch to limit the center drop to roughly 15–20 mm. Place them well inside the perimeter, clear of the inlet and vent positions. Embed each tie under a wide film patch. Seal the pouch edges, aim for even slack, and attach the top face flat to the deck with a removable perimeter seam and an airtight inlet gasket."
+      ],
+      [
+        "Inflate and inspect",
+        "Hang the craft just clear of a smooth surface for the first guarded test. Check that the inlet stays open, the pouch inflates evenly, and the jets discharge into the underside cushion. Then lower it vertically with thrust off. If one side drags, look for one-sided leaks, sag or misalignment before raising fan speed. Stop before undoing any seal."
+      ]
+    ],
+    "question": "The bag inflates, but a left corner drags every time and leak noise increases there. What are the first two independent checks?",
+    "answer": "Inspect the corner and its seam for a local tear with power off. Then test lateral balance with unchanged vent holes and adjust only the cargo or battery position. Do not enlarge the vents before establishing whether the corner is leaking or carrying excess weight.",
+    "sources": [
+      "H-RULES",
+      "H-CLINIC",
+      "H-WEBINAR"
+    ],
+    "figure": {
+      "file": "assets/diagrams/skirt.svg",
+      "alt": "Two-panel sketch shows bag cross section, the lift guard, inlet, internal ties, skirt vents and cushion.",
+      "caption": "Air fills the bag first and exits the interior vents. The floor then limits leakage at the skirt edge. This section exaggerates the gap for visibility.",
+      "after_panel": 1,
+      "width_pt": 446,
+      "print_width_pt": 446
+    }
+  },
+  {
+    "id": "hover-current",
+    "chapter": "Build the lift and propulsion systems",
+    "title": "Feed lift and thrust through mechanical switches",
+    "deck": "A voltage-compliant label does not establish motor starting voltage, connector current rating or endurance.",
+    "panels": [
+      [
+        "Select a testable pair of motors",
+        "A high-pressure 80 mm single-motor lift unit and a smaller independently switched thrust unit separate levitation from speed. A published reference, Delta’s PFR0812DHE-F00, has a 7.0–13.2 V operating range and a 12 V rating of 2.10 A, 260 g and about 545 Pa maximum static pressure. It is a heavy, high-current candidate. Those outputs describe the manufacturer’s test, and motors must be inspected against §3.b. Leave an unused tach lead insulated and unconnected."
+      ],
+      [
+        "Use rated parts and ordinary switches",
+        "A possible pack uses eight labeled 1.2 V NiMH cells in series for 9.6 V nominal. Parallel motor branches must both match the pack’s loaded voltage and have accessible manual switches. Use wiring, holders and switches rated above the sum of measured currents and expected startup peaks for their branch. A commercial pack or holder must keep its original labels visible."
+      ],
+      [
+        "Test for sag and heat",
+        "Measure with a meter used as a bench tool. Log loaded pack voltage with lift alone, then both motors. A voltage drop can make the fan fail the pressure test even if the pack read well at rest. Disconnect power between wiring changes. If a thinner connector heats rapidly or fails to hold a secure connection, change it before further runs."
+      ]
+    ],
+    "question": "Eight 1.2 V cells give 9.6 V on the labels. The measured supply falls to 6.5 V when both motors start. Is it a workable supply for the cited Delta fan?",
+    "answer": "The circuit can satisfy the label-voltage cap, but 6.5 V is below the fan’s specified operating range. Check cell discharge capability and contact or switch resistance, and retest the start with the real two-branch load. Raising the labeled pack voltage is only one possible change.",
+    "sources": [
+      "H-RULES",
+      "H-ELECTRIC",
+      "H-DELTA",
+      "H-CHECK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/circuit.svg",
+      "alt": "One labeled pack powers two independently switched motor branches. Separate fan guards and a bench meter are indicated.",
+      "caption": "Parallel branches see the same battery voltage. Their currents add in the common supply lead.",
+      "after_panel": 1,
+      "width_pt": 446,
+      "print_width_pt": 446
+    }
+  },
+  {
+    "id": "hover-bays",
+    "chapter": "Build the lift and propulsion systems",
+    "title": "Retain the load through the barrier stop",
+    "deck": "The score uses nickel counts that remain on the vehicle through the supervisor’s release to switch off.",
+    "panels": [
+      [
+        "Fit actual wrapped rolls",
+        "A U.S. nickel is 5.00 g, 21.21 mm across and 1.95 mm thick. Forty bare nickels make a stack approximately 78 mm long and 200 g. Wrappers, folded ends and real coin variation require clearance. Our initial bay is 28 × 96 mm inside with 13–18 mm walls. Size the half-roll slot initially 55 × 28 mm and the loose-coin recess 65 × 49 mm with a deep lip. Check both using intact local bank-wrapped samples."
+      ],
+      [
+        "Keep the cargo low and balanced",
+        "Make the full bays as two symmetric pairs so a one-pair load stays balanced when the two occupied positions oppose each other diagonally. Bond rails or partitions to the bare deck. Use a removable nonadhesive lid or mechanical keeper only if needed and if it leaves rapid access for loading. No adhesive or tape may affix the supplied rolls or coins, and their packaging stays intact."
+      ],
+      [
+        "Test the late stop",
+        "With a low thrust setting, watch the cargo from the side over the final 10 cm and the cushion. Then test a harder stop comparable to the actual lane under adult supervision. If coins jump when the nose touches the barrier, revise the lip or keeper. Repeat with a half-full recess because loose coins can rebound differently when there is room to move."
+      ]
+    ],
+    "question": "One full roll and ten loose nickels slide forward at the barrier. The roll stays onboard and four nickels fall off before shutoff is authorized. How does this change your mass entry?",
+    "answer": "Count the retained full roll and six retained loose nickels. A fall during the run is one construction violation for that run, even if several items fall. Tell the supervisor when the loss happened. The mass removal applies to nickels falling before authorization to shut off.",
+    "sources": [
+      "H-RULES",
+      "H-MINT",
+      "H-BOOK",
+      "H-CHECK"
+    ]
+  },
+  {
+    "id": "hover-choices",
+    "chapter": "Build the lift and propulsion systems",
+    "title": "Compare lift and speed adjustments",
+    "deck": "Choose a layout by launch reliability, time range, and load margin.",
+    "panels": [
+      [
+        "Use separated airflow in the baseline",
+        "The vertical motor supplies lift and the rear one supplies thrust. A small notched mechanical shutter behind the guarded thrust fan can change the exit condition without an electronic controller. Try fully open and three marked positions. Avoid assuming equal shutter steps produce equal changes in thrust."
+      ],
+      [
+        "Test alternatives with the same load",
+        "A mechanically stiffer shallow skirt can reduce the bag’s rub and shape variation on a flat lane but leak more over a seam. A single blower with a rear branch takes less motor and battery mass, and adjusting its split may change both speed and lift. Use the same guarded test setup and compare both unloaded and at the selected load."
+      ],
+      [
+        "Make adjustment reversible",
+        "For a standard hand-built shutter, make a 70 × 85 mm sliding card guide with two retaining rails and a hard stop preventing contact with the outer guard. A printed guide can index the same four positions at 5 mm intervals. Keep it outside the probe barrier and within the cube. Compare its stiction, repeatability and mass with the card guide before keeping it."
+      ]
+    ],
+    "question": "A faster shutter setting repeatedly flips one corner into the track. What experiment distinguishes increased thrust-induced tilt from insufficient lift already present at that cargo load?",
+    "answer": "With the same load and deck balance, record all four corner gaps with lift on and thrust off, then repeat with each guarded thrust setting. A gap that collapses only as thrust rises suggests pitch from the thrust line or a change in flow. A low gap before thrust starts points to lift, balance or skirt geometry.",
+    "sources": [
+      "H-RULES",
+      "H-ELECTRIC",
+      "H-THRUST",
+      "H-CLINIC"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Layout",
+        "Benefit",
+        "Tradeoff"
+      ],
+      "rows": [
+        [
+          "Two motors",
+          "Lift and speed can be tuned separately",
+          "Two current draws and added hardware"
+        ],
+        [
+          "One blower with an outlet split",
+          "Fewer components and lower empty mass",
+          "Speed adjustment can lower cushion pressure"
+        ],
+        [
+          "Rigid lip in place of a bag",
+          "Repeatable shape on a flat course",
+          "Air leaks more at bumps or cracks"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hover-observed",
+    "chapter": "Calibrate load, heading and runtime",
+    "title": "Read a real build’s pressure margin",
+    "deck": "A published build can anchor a calculation without predicting a different craft’s performance.",
+    "panels": [
+      [
+        "Inspect the historical hardware",
+        "In the official 2026 demonstration, a foam deck carries a vertical wooden timing dowel near the nose, a battery holder on top and a separate rear propulsion unit. At around 2:03 the deck is held up to show the layout; later the craft reaches the padded finish of the floor track. That sequence demonstrates the fixture and placement under the previous rules."
+      ],
+      [
+        "Recompute the webinar’s case",
+        "At 32:40 in the national webinar, Karen Emmons gives a 22.5 × 15 cm footprint and an expected assembled mass of about 450 g. The nominal area is 0.03375 m². Using 9.81 m/s² gives 130.8 Pa, close to the 131 Pa on the slide. The fan rating on the slide is 167 Pa static."
+      ],
+      [
+        "Carry forward the right quantity",
+        "Adding two full nickel rolls to that small example would bring the ideal pressure requirement to approximately 247 Pa, already above that fan’s stated static rating at its rated setting. That is a limiting estimate. A larger deck, a lighter design or less cargo could change the choice. The webinar does not supply a loaded pressure–flow curve or a 2027 payload test."
+      ]
+    ],
+    "question": "How much total mass would 167 Pa support over 0.03375 m² if the pressure were uniform at the rated static endpoint? Why should your test stop below that theoretical limit?",
+    "answer": "About 0.575 kg from 167 × 0.03375 ÷ 9.81. At a static endpoint flow is essentially zero, so the fan cannot replenish a real leak at that pressure. Fit a guarded fan with nonzero flow above your required pressure and measure the real condition.",
+    "sources": [
+      "H-VIDEO",
+      "H-WEBINAR",
+      "H-CLINIC",
+      "H-MINT"
+    ]
+  },
+  {
+    "id": "hover-yaw",
+    "chapter": "Calibrate load, heading and runtime",
+    "title": "Separate floor slope, thrust and skirt rub",
+    "deck": "The slowest settings leave little forward force to overcome a slight slope or a dragging corner.",
+    "panels": [
+      [
+        "Use a direction reversal",
+        "Set the craft on the same surface with the same mass and battery state in both headings. Record which physical rail it first touches and where. A fault that follows the craft suggests its thrust line, cargo balance or skirt. A fault that flags the same physical side of the lane in both directions suggests a track effect."
+      ],
+      [
+        "Check the scale of the slope",
+        "A rise of 1 mm over 1.85 m causes about 0.0066 N of opposing force on a 1.25 kg vehicle at small angle. With a long target, a modest net force may already be of that order. Record the level of your test surface, then test across a measured slight uphill direction rather than tuning one flat lane only."
+      ],
+      [
+        "Rule out speed adjustment by deliberate drag",
+        "If the guard, uneven seam, or protruding rim brushes the lane, raising or lowering the propeller setting may hide its impact on only one floor. Try timing separate segments and checking clearance at four corners. A stall at the same seam suggests a mechanical cause even if the course average looks slow enough."
+      ]
+    ],
+    "question": "A prototype drifts toward the physical west rail heading north and south. It reverses which side of its own deck touches first. What should you test next?",
+    "answer": "Check floor cross slope, skewed rails and airflow across the room before moving the onboard mass. Lift-test on a second surface with the same load. A defect tied to the room remains plausible because the side of the deck changed.",
+    "sources": [
+      "H-RULES",
+      "H-TRACK",
+      "H-THRUST",
+      "H-WEBINAR"
+    ]
+  },
+  {
+    "id": "hover-fixture",
+    "chapter": "Calibrate load, heading and runtime",
+    "title": "Build a measured calibration lane",
+    "deck": "The endpoints of the timer and the vehicle’s release position are separate marks.",
+    "panels": [
+      [
+        "Lay out a reproducible practice track",
+        "On a smooth firm surface, secure two straight rails with at least 30 mm exposed height at 450 ± 5 mm inside separation. For a 250 cm practice lane, put the start 45 cm from the entry end, the finish at 230 cm and the cushioned barrier at 236 cm. Use a wood block for release and mark at least one repeatable setback for the dowel."
+      ],
+      [
+        "Use the tournament timing geometry",
+        "The timed span is 185 ± 0.5 cm. A tournament photogate uses a 17 ± 2 cm beam height. A three-stopwatch crew uses the middle of three times and records tenths of a second when gates are absent. In practice, an aligned camera or training photogates can capture start, midpoint and finish to detect changes after startup. Measure launch delay separately."
+      ],
+      [
+        "Measure lift before chase timing",
+        "For the bench, tape a clear U-tube to a vertical board, zero both water levels with both ends at room pressure, then connect one leg to an underside static pressure port through a dry trap. Keep liquids and tubes away from the drive. The vertical difference between the two water levels gives millimetres of water. Never carry this measurement rig on the device during timing."
+      ]
+    ],
+    "question": "The three manual timers read 13.1, 12.6 and 12.9 s. The block to start crossing takes 0.9 s. What time goes in each practice log field?",
+    "answer": "Record 12.9 s as the median competition-style runtime. Enter 0.9 s separately for launch delay. The timer starts when the dowel crosses the starting line, and no launch delay is added to it.",
+    "sources": [
+      "H-RULES",
+      "H-CHECK",
+      "H-TRACK",
+      "H-CLINIC"
+    ]
+  },
+  {
+    "id": "hover-calibrate",
+    "chapter": "Calibrate load, heading and runtime",
+    "title": "Bracket the target with repeatable settings",
+    "deck": "A calibration table should reveal missed starts, stalling, and shifts across batteries and surfaces.",
+    "panels": [
+      [
+        "Calibrate two controls in order",
+        "Use the lift-only balance procedure at low, medium and high payload. Retain only packages that lift and start reliably, including under a battery that has already completed several runs. At each retained load, bracket the target with two or more thrust settings or repeatable setbacks. Record three launches for each pair before estimating a median."
+      ],
+      [
+        "Find the slow range without relying on a stall",
+        "On 1.85 m, 6 s corresponds to 0.308 m/s mean speed and 18 s to 0.103 m/s. Tune for consistent motion at the long endpoint. Do not use rail binding as a brake. Log the interval from launch to start and the timed halves separately, and discard no stalls from a reliability estimate."
+      ],
+      [
+        "Model an interpolation locally",
+        "At one load and unchanged setback, suppose detent 2 takes 10.6 s and detent 3 takes 13.8 s. A 12.0 s target lies 1.4 s into the 3.2 s interval, or about 44% of the way from detent 2 to 3 if the response is locally linear. With discrete clicks, score both adjacent settings and select using completion history. Do not extrapolate from the fast end to a slow unseen target."
+      ]
+    ],
+    "question": "At the same load, detent 2 completes in 10.6, 10.8, 11.0 s. Detent 3 completes in 12.0 and 12.4 s but stalls once. The target is 12 s. What should you record before selecting your first setting?",
+    "answer": "Record all three outcomes per detent and the time deviations among completions. Detent 3 gets closer when it finishes and has one demonstrated stall. Detent 2 has the better observed finish record in this small sample. A repeated target-oriented calibration on a second surface helps distinguish an occasional rail event from a marginal low-thrust condition.",
+    "sources": [
+      "H-RULES",
+      "H-TRACK",
+      "H-WEBINAR",
+      "H-BOOK"
+    ],
+    "worksheet": {
+      "id": "hover-test-log",
+      "title": "Calibration trial log",
+      "purpose": "Use one copy per surface and battery state. Enter stalls and no-starts as well as completions.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Setup",
+          "fields": [
+            {
+              "label": "Track surface, lane slope and battery ID",
+              "lines": 1
+            },
+            {
+              "label": "Cushion setup, estimated tare and start setback",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Trials",
+          "columns": [
+            "Cargo (g)",
+            "Setting",
+            "Launch delay (s)",
+            "Run time or stop",
+            "Short (cm)",
+            "Retained coins / rolls"
+          ],
+          "widths": [
+            0.13,
+            0.12,
+            0.16,
+            0.22,
+            0.14,
+            0.23
+          ],
+          "rows": 6,
+          "row_height_pt": 35
+        },
+        {
+          "kind": "fields",
+          "title": "Compare",
+          "fields": [
+            {
+              "label": "Repeat the bracketing settings and record what changed",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 5
+    }
+  },
+  {
+    "id": "hover-walk",
+    "chapter": "Rehearse the event and choose a run",
+    "title": "Run the eight-minute sequence",
+    "deck": "Know what the supervisor records and when a launch becomes a run.",
+    "panels": [
+      [
+        "Set up with the supplied equipment",
+        "Check the target and surface. Choose a previously tested load and setting from your impounded notes. The craft starts fully behind the line against the supervisor’s block. Switch on with eye protection. Withdraw hands, count down aloud, and let the supervisor release the block. Use the same setback measured during practice."
+      ],
+      [
+        "Track run status correctly",
+        "If the dowel fails to cross the start within three seconds of launch, that launch does not count. After the start, a three-second stop or failure to cross the finish in twice the target time makes the run incomplete. The supervisor decides when a run is incomplete. Do not interrupt a run. A touch or interference before permission produces a complete run with all three components zero."
+      ],
+      [
+        "Know when a third run can count",
+        "The event ends after two completes, two incompletes, or eight minutes, whichever comes first. If the first two official runs have opposite outcomes, the checklist and workbook allow a third before time expires. A run started within the window may finish after it. The official measurement pause after an incomplete run stops the event clock."
+      ]
+    ],
+    "question": "First the craft never crosses the start. It next stalls after passing the start, then your partner touches it during the following attempt. With time remaining, may you start another scored run?",
+    "answer": "Yes. The first launch did not become a run. The stall was an incomplete run. Interference made the next a complete run with zero points. Those are opposite outcomes. The next official run may count if begun within the event window.",
+    "sources": [
+      "H-RULES",
+      "H-BOOK",
+      "H-CHECK",
+      "H-VIDEO"
+    ]
+  },
+  {
+    "id": "hover-complete",
+    "chapter": "Rehearse the event and choose a run",
+    "title": "Score a complete flat run",
+    "deck": "A run with an excellent time can lose to a slightly slower run carrying more retained nickels.",
+    "panels": [
+      [
+        "Compute the components",
+        "For a complete flat run, distance gives 40. Time gives 40 times one minus the absolute fractional timing error, with a minimum of zero. Mass awards 4 per full roll, 2 per half roll and 0.1 per loose nickel, to a maximum of 20. Use only retained masses."
+      ],
+      [
+        "Worked example",
+        "With a 12.0 s target, a 12.9 s run with 3 rolls and 8 loose nickels earns 40 distance, 37 time and 12.8 mass for 89.8 before penalties. A second complete 11.9 s run with 2 rolls earns about 39.67 time and 8 mass, or 87.67. Use the 89.8 run as the final score."
+      ],
+      [
+        "Compare the size of a choice",
+        "At a 12 s target, one extra full roll earns 4 if retained through a complete flat run. An extra 1.2 s of absolute timing error costs the same 4. This tradeoff is useful only when the craft still levitates, starts and finishes dependably."
+      ]
+    ],
+    "question": "A complete flat run at 10.8 s carries 3 full rolls, 1 half roll and 6 loose nickels. The target is 12.0 s. What is the unadjusted score?",
+    "answer": "Distance is 40. Time is 36 because 1.2 s is 10% of the target. Mass is 14.6. The run total is 90.6.",
+    "sources": [
+      "H-RULES",
+      "H-BOOK",
+      "H-CHECK"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\mathrm{TS}=\\max\\left(0,\\;40\\left(1-\\frac{|t-T|}{T}\\right)\\right)",
+        "mathml": "<mrow><mtext>TS</mtext><mo>=</mo><mi>max</mi><mo>(</mo><mn>0</mn><mo>,</mo><mn>40</mn><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mo>|</mo><mi>t</mi><mo>−</mo><mi>T</mi><mo>|</mo></mrow><mi>T</mi></mfrac><mo>)</mo><mo>)</mo></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "hover-partial",
+    "chapter": "Rehearse the event and choose a run",
+    "title": "Compare distance, mass and the ramp",
+    "deck": "When a run is incomplete, score the fraction completed and zero the time score.",
+    "panels": [
+      [
+        "Use distance short of the finish",
+        "After an incomplete run the supervisor stops the vehicle and measures from the dowel back to the finish line. A 45 cm shortfall over 185 cm means 140 cm traveled, about 75.68% of the timed lane. In a flat run with four full rolls and ten loose nickels, distance is about 30.27 and mass is about 12.86. Time is zero, for about 43.14 total before penalties."
+      ],
+      [
+        "Know what the ramp costs",
+        "On a ramp run distance points are halved and mass points zero, even if rolls remain on board. Time can still earn up to 40 on a complete ramp run. With exact timing, an unpenalized complete ramp run can reach 60. A reliable flat run with no cargo and the same time gets 80. The ramp can be valuable when the flat launch often fails to start or the craft consistently stalls early."
+      ],
+      [
+        "Read the real decision table",
+        "Use the measured flat completion rates and runtime distributions. Compare a conservative flat launch with a backed-up ramp choice. Using the ramp consumes some of the eight-minute window for placement. The supervisor supplies and positions it."
+      ]
+    ],
+    "question": "A flat run with the full set of nickels stops 92.5 cm short. A ramp run completes two seconds away from a 10.0 s target. Compare both scores with no other penalties.",
+    "answer": "The flat run earns 20 distance and 10 mass because it travels half the timed lane. Its total is 30. The complete ramp gives 20 distance, 32 time and no mass. Its total is 52.",
+    "sources": [
+      "H-RULES",
+      "H-BOOK",
+      "H-CHECK"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "f=\\frac{185\\;\\mathrm{cm}-d_{\\mathrm{short}}}{185\\;\\mathrm{cm}},\\qquad \\mathrm{MS}=(4R+0.1N)f",
+        "mathml": "<mrow><mi>f</mi><mo>=</mo><mfrac><mrow><mn>185</mn><mtext> cm</mtext><mo>−</mo><msub><mi>d</mi><mtext>short</mtext></msub></mrow><mrow><mn>185</mn><mtext> cm</mtext></mrow></mfrac><mo>,</mo><mtext> MS </mtext><mo>=</mo><mo>(</mo><mn>4</mn><mi>R</mi><mo>+</mo><mn>0.1</mn><mi>N</mi><mo>)</mo><mi>f</mi></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "hover-penalty",
+    "chapter": "Rehearse the event and choose a run",
+    "title": "Apply run-specific multipliers before ranking",
+    "deck": "Inspection failures, ordinary violations and interference have different consequences.",
+    "panels": [
+      [
+        "Keep safety separate",
+        "An unsafe vehicle cannot run until repaired. A missed impound multiplies each scored component by 0.7. Apply 0.8 for each construction violation and 0.9 for each competition violation during the run. Apply each occurrence as recorded by the official, including the one construction penalty for items falling off during a run."
+      ],
+      [
+        "Worked example",
+        "A raw total of 90 with two construction violations and one competition violation scores 90 × 0.8² × 0.9 = 51.84. Missed impound would make it 36.288. Repairing one construction issue changes the multiplier on a later run. The old run keeps the violations present when it happened."
+      ],
+      [
+        "Read ties across the full record",
+        "If best totals tie, compare the best adjusted time score across all runs. Next compare each team’s largest construction-violation count and favor the smaller count. Then compare best adjusted mass score and second-best total. The no-run construction count comes from the inspection. Do not combine good components from different runs to invent a total."
+      ]
+    ],
+    "question": "One team scores 88.0 with a best adjusted time score of 36.0. Another scores 88.0 with best adjusted time 38.0 from its lower-total run. Both passed safety and had legal runs. Which takes the first tiebreak?",
+    "answer": "The second team. The rules compare best time score across the run history, and that score may belong to the lower-total run. There is no need to compare later criteria.",
+    "sources": [
+      "H-RULES",
+      "H-BOOK",
+      "H-CHECK"
+    ]
+  },
+  {
+    "id": "hover-choice",
+    "chapter": "Rehearse the event and choose a run",
+    "title": "Choose a reliable first run and a useful second",
+    "deck": "Use paired objectives. Put a solid run on the sheet before spending your remaining time chasing a narrower time error.",
+    "panels": [
+      [
+        "Compare a modeled rehearsal record",
+        "At a 12 s target a two-roll setting finishes five times out of five, within 0.4–1.1 s. A four-roll setting finishes three times out of five, with two stalls 96 and 88 cm short. A flat first run with two rolls can score about 84.3–86.7. The four-roll setting could reach the mid-90s if it finishes near the target."
+      ],
+      [
+        "Decide using the cause of the stalls",
+        "If both heavy stalls occur at the same surface seam where clearance fell, compare a stronger lift setting with that load and check battery sag. If the stalls occur at different points but nearly the same slow speed, bracket two safer thrust settings. Carry a no-ramp fallback and a tested conservative load."
+      ],
+      [
+        "Prepare the on-site note",
+        "On the calibration sheet, record course orientation, surface notes, actual retained load, paired times and number of stalls. In a short tournament decision card, include only the two or three setups you can actually execute cleanly. Keep the test log at impound if you will consult it later."
+      ]
+    ],
+    "question": "At competition the lane is rougher than your workshop lane. With the higher load the craft lifts only at the center, and one corner stays on the surface during the static check. What would justify selecting the heavy setting?",
+    "answer": "A previously measured setting on a comparably rough surface that raises all four corners, starts consistently and finishes under that load. Without that evidence, the observed loaded contact suggests choosing a lighter, proven plan for the first run.",
+    "sources": [
+      "H-RULES",
+      "H-BOOK",
+      "H-CHECK",
+      "H-WEBINAR"
+    ],
+    "figure": {
+      "file": "assets/diagrams/decision.svg",
+      "alt": "A dot chart compares five modeled trials for two rolls and four rolls. The two-roll setting finishes all trials; the four-roll setting has three high totals and two incomplete trials.",
+      "caption": "Each symbol is a hypothetical 2027 score. The heavy setting can score higher on completion and also has two incomplete runs.",
+      "after_panel": 0,
+      "width_pt": 446,
+      "print_width_pt": 446
+    },
+    "worksheet": {
+      "id": "hover-run-plan",
+      "title": "Two- or three-run decision sheet",
+      "purpose": "Plan the first run before switching on. Record a third only under the mixed-outcome rule with time available.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Known conditions",
+          "fields": [
+            {
+              "label": "Target time, surface, and chosen starting setback",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Official outcomes",
+          "columns": [
+            "Run",
+            "Load & ramp",
+            "Outcome",
+            "Time / shortfall",
+            "DS + TS + MS",
+            "Violations"
+          ],
+          "widths": [
+            0.1,
+            0.17,
+            0.16,
+            0.22,
+            0.19,
+            0.16
+          ],
+          "rows": 3,
+          "row_height_pt": 38
+        },
+        {
+          "kind": "fields",
+          "title": "After inspection",
+          "fields": [
+            {
+              "label": "Safest tested fallback and change trigger",
+              "lines": 2
+            },
+            {
+              "label": "Best total and the run that earned it",
+              "lines": 1
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 5
+    }
+  }
+]

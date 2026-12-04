@@ -1,0 +1,628 @@
+[
+  {
+    "id": "ppp-mission",
+    "chapter": "Fit the carrier at inspection",
+    "title": "Separate height, deployment and descent",
+    "deck": "Two launches give a team two chances. The higher adjusted flight score wins.",
+    "panels": [
+      [
+        "Decide what a faster test should reveal",
+        "The bottle carries a ping-pong ball and canopy up, then releases that payload. A good flight leaves overhead clearance, sheds the carrier, opens promptly and spends much of the remaining height descending under drag. Look at where the time went before deciding which part to rebuild."
+      ],
+      [
+        "Returning from 2026",
+        "The 2027 rules use numerical multipliers for nonseparation and an ascending ceiling strike. Both divisions use the same format. Each team now brings at least ten recorded practice flights with five data fields. Supervisors can set venue-specific pressure limits. The rules and current clarifications govern checkout, launcher fit and the materials allowed on both assemblies."
+      ],
+      [
+        "Bring the two assemblies",
+        "A team of up to two brings up to two bottle rockets, unaltered commercial table-tennis balls and parachutes, with Category B eye protection. The clarification describes a standard ball as approximately 40 mm and 2.7 g. Use only tape to attach the suspension system to the ball. The launcher, gauge and timers are supplied. A compatible manual bicycle pump with a gauge is optional."
+      ]
+    ],
+    "question": "One design reaches the higher peak but opens several feet lower. Which measurements distinguish poor release from slow inflation?",
+    "answer": "Compare the instant and height when the payload first clears the bottle with those when the film opens and the lines are taut. A late first event implicates the cradle or packing. A long interval between the two points implicates line routing, sticking film or inflation. Control height and compare several flights.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-HISTORY",
+      "R-CHECK"
+    ]
+  },
+  {
+    "id": "ppp-fit",
+    "chapter": "Fit the carrier at inspection",
+    "title": "Check the pressure vessel, nose and clearance",
+    "deck": "Use the real bottle, cap and launcher interface before committing to a carrier.",
+    "panels": [
+      [
+        "Select an intact carbonated-drink bottle",
+        "Use a single plastic carbonated-drink bottle, at most 1 L, with an internal nozzle around 22 mm and a neck height under 16 mm measured flange to opening. Keep the label for inspection. Supervisors are encouraged to offer launcher connections from 21.5 to 22.0 mm. Have the coach check the unpressurized fit on the approved equipment. Keep the bottle unchanged and retire damaged bottles."
+      ],
+      [
+        "Gauge the complete nose",
+        "Measure all add-ons from the opening. The closest tape tab, fin or other part must be at least 50 mm above the opening. A standard cap of roughly 31 mm diameter and 12.5 mm height should rest on the rounded or blunt nose without the nose reaching the cap’s inner top. Check with an actual cap. Leave a usable margin in the workshop."
+      ],
+      [
+        "Resolve materials first",
+        "Attach each bottle component with tape. The FAQ disallows gluing onto a tape layer over the bottle. Skip metal on the rocket and payload. All BoPET-type films covered by the Mylar/ultrafilm clarification are excluded, including clear ones. Use a conventional parachute with known permitted stock. A Rogallo wing is excluded. The supervisor guide shows visual comparisons, and material documentation is more useful than sheen alone."
+      ]
+    ],
+    "question": "The closest fin starts 57 mm above the mouth. Its tab extends 11 mm toward the mouth. Does the fin assembly clear the boundary?",
+    "answer": "No. The tape tab reaches 46 mm above the opening. Move or trim the fitting on the unpressurized bench so the closest point remains at least 50 mm high. Keep enough tab area for the fin to sit flat.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-CHECK",
+      "R-NOZZLE",
+      "R-MYLAR"
+    ],
+    "figure": {
+      "file": "assets/diagrams/parachute-fit.svg",
+      "alt": "Side view of a bottle and side cradle with the opening, clearance line and cap cross-section labeled.",
+      "caption": "The sketch shows the opening datum and the inner cap clearance. Measure the real geometry and include tape edges.",
+      "after_panel": 1,
+      "width_pt": 449,
+      "print_width_pt": 449
+    }
+  },
+  {
+    "id": "ppp-carrier",
+    "chapter": "Fit the carrier at inspection",
+    "title": "Tape straight fins and a shallow cradle",
+    "deck": "Build the working parts around an undamaged bottle whose broad closed end passes the cap test.",
+    "panels": [
+      [
+        "Lay out the tail and forebody",
+        "Use a coach-checked carbonated-drink bottle with enough straight side for the fins. Let the broad closed end serve as the nose if the cap check passes. Wrap a removable paper strip around the bottle, divide the measured circumference into thirds and transfer the three axial lines to tape flags. Draw a separate height strip from the opening datum."
+      ],
+      [
+        "Make three matching fins",
+        "On stiff paperboard cut three matching trapezoids with a 60 mm root, about 32 mm span and a 26 mm outer chord. Fold a strip of tape along each side of the fin root, leaving an 8 mm foot against the bottle. Start with the root from 65 to 125 mm above the lip. Check that no tab or tape reaches below 50 mm. Dry-fit from the opening end and keep the fins parallel to the body axis so a built-in twist does not obscure your comparison."
+      ],
+      [
+        "Fit a passive side cradle",
+        "Fold the long edges of a 62 × 64 mm card blank back as two 8 mm lips, leaving a 46 mm internal floor width. Fold an 8 mm aft stop on the short edge. Tape the cradle high to one side with fore edge open toward the nose, behind the plane of the blunt end. Rest the ball and folded canopy together in the cradle. Keep adhesive outside the opening and no line between the cradle and bottle. Check the opening against the actual 40 mm ball and sheet bundle. If either snags, correct the clearance on the bench."
+      ],
+      [
+        "Check symmetry and handling before launch",
+        "Hold the unpressurized assembly over a padded tray. Slowly tilt it nose down and check that the payload can leave in one piece under gravity, without a spring or tether. Repeat with the same pack at least five times. Record the angle and any hang-up. A cradled payload off the centerline can encourage a turn. Watch the attitude from the guarded practice area before changing fin area, cradle position or canopy."
+      ]
+    ],
+    "question": "The payload releases reliably in a slow bench tilt, but during ascent the loaded rocket rolls and veers. Which change gives an interpretable first test?",
+    "answer": "Check and correct the fin cant or uneven tape first, and keep both canopy and cradle fixed. Compare otherwise matched flights at the same supervisor-approved condition. If the veer tracks a measured center-of-mass offset instead, move the cradle slightly toward the centerline on a matched carrier and repeat the fit checks.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-VIDEO",
+      "R-WEBINAR"
+    ]
+  },
+  {
+    "id": "ppp-pattern",
+    "chapter": "Build a canopy that opens",
+    "title": "Cut an octagon and match its lines",
+    "deck": "A flat pattern gives a reproducible starting area, while the inflated canopy determines drag.",
+    "panels": [
+      [
+        "Make the baseline pattern",
+        "Start with a 360 mm square of documented lightweight polyethylene film. Mark 105 mm in from each square corner along both edges, then join the two marks at each corner to cut an approximately regular octagon. The flat-to-flat width stays 360 mm. Avoid joining film with bulky seams in the first build. Cut an optional paper or printed shop template. Remove it before flight."
+      ],
+      [
+        "Assemble the suspension",
+        "Use eight 15 mm square tape tabs, one near each original octagon corner. On a flat board make an alignment gauge with two reference marks 280 mm apart. Cut the nonelastic fine line long enough for the tab and ball ends, then adjust to 280 mm working lengths with a roughly 3 mm pairing tolerance. Fold tape over each line end and tab. Lay the four opposed line pairs in order. Center the gathered ends on the unaltered ball and use tape as the only fastener to the ball."
+      ],
+      [
+        "Check the unloaded canopy",
+        "Suspend it by the outer edge and apply a gentle pull to the ball. Compare line sag and tab attachment. Weigh the complete payload. Measure the width and photograph the flat pattern for your records. Use a short drop from a fixed hand height onto a clear padded area to expose tangles. Record inflation and swing. Keep hands and bystanders out of the descent area."
+      ]
+    ],
+    "question": "One side hangs 15 mm lower with the canopy held level. What do you measure before changing the pattern?",
+    "answer": "Find the effective free length from each tape tab to the ball. Check for unequal capture under the tape, an off-center bundle or a shifted tab. Correct the line geometry and repeat the same drop before attributing the tilt to the canopy shape.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-WEBINAR",
+      "S-NASA"
+    ],
+    "figure": {
+      "file": "assets/diagrams/parachute-pattern.svg",
+      "alt": "Regular octagon with eight tape tabs and matched 280 mm lines leading to the ball.",
+      "caption": "Match line lengths between attachment points. The 360 mm dimension runs between two parallel flats.",
+      "after_panel": 1,
+      "width_pt": 449,
+      "print_width_pt": 449
+    }
+  },
+  {
+    "id": "ppp-pack",
+    "chapter": "Build a canopy that opens",
+    "title": "Fold the film so the lines clear first",
+    "deck": "A bigger canopy gains drag only if the whole bundle exits and opens.",
+    "panels": [
+      [
+        "Repeat one fold sequence",
+        "Lay the canopy on a clean table and bring the eight tabs together without twisting the suspension lines. Accordion the film with three or four loose folds, keeping the edges free. Lay the ball beside the fold and put the lines alongside in one broad S. Keep the leading bight clear of the ball and the front rim. Stow the bundle lightly, so gravity can pull it forward as the carrier rotates."
+      ],
+      [
+        "Try a compact alternative",
+        "Cut a 300 mm across-flats octagon from the same film with corner cutoffs of about 88 mm. Keep the eight tab layout and begin with 280 mm lines and the same cradle. First compare width alone. If the compact canopy opens but oscillates, try a 30 mm central vent in a matched copy and compare swing and steady descent at the same opening height. Prepare the hole on the bench, keep its edge smooth and measure the mass after every change."
+      ],
+      [
+        "Locate failures by phase",
+        "A bundle that never leaves calls for a cradle and routing check. A separate bundle with loose lines calls for fold and stow evidence. Taut lines with a collapsed canopy suggest line twist, sticking film, a torn tab or a canopy that never catching clean air. Check traceable stock and inspect over several guarded drops before repeating a flight."
+      ]
+    ],
+    "question": "In four drops the smaller canopy opens sooner on every trial. It also falls faster once open. Which measurement makes the comparison useful to a team?",
+    "answer": "Record the drop distance used before full opening and the payload’s remaining descent separately. A faster steady descent can still win if the setup that falls more slowly loses too much height during release or inflation. Compare complete flight time and success count at matched conditions.",
+    "sources": [
+      "R01",
+      "R-WEBINAR",
+      "S-NASA"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Layout",
+        "Expected benefit",
+        "Likely cost",
+        "First comparison"
+      ],
+      "rows": [
+        [
+          "360 mm, closed",
+          "Larger nominal area",
+          "More film to stow",
+          "Five matched tilt and drop trials"
+        ],
+        [
+          "300 mm, closed",
+          "Smaller folded bundle",
+          "Less nominal area",
+          "Same cradle and line geometry"
+        ],
+        [
+          "300 mm, vented",
+          "May reduce swing",
+          "Venting changes drag",
+          "Match the unvented 300 mm control"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ppp-drag",
+    "chapter": "Build a canopy that opens",
+    "title": "Compare mass and area after opening",
+    "deck": "At steady speed, upward drag balances the payload’s weight.",
+    "panels": [
+      [
+        "Model the open canopy",
+        "Set weight equal to one-half the air density times the drag coefficient, reference area and speed squared. Solve for the terminal speed. Let m be the mass of the ball, tape, lines and canopy together. Use the flat cut area as a comparison area and treat the drag coefficient as an assumption tied to that convention. For an octagon across flats d, the apothem is d/2 and its area is 2d² tan 22.5°. Subtract the area of a circular center vent if comparing vented shapes."
+      ],
+      [
+        "Worked comparison at the same opening height",
+        "At 1.20 kg/m³ and assumed drag coefficient 0.90, a 5.8 g payload with 360 mm across-flat width and no vent has 0.1074 m² nominal area. Its modeled steady speed is 0.99 m/s, giving about 3.53 s for 3.5 m. A 5.0 g, 300 mm canopy with a 30 mm vent has 0.0739 m², giving 1.11 m/s and 3.16 s from the same height. The values estimate only the final part of the flight."
+      ],
+      [
+        "Measure a test segment",
+        "Use a background scale in the same plane and track the ball over two equal intervals after it opens. Report speed relative to the building. In still air, matching successive intervals supports using a steady speed. Note sideways drift, unequal segments, or a changing canopy shape. A different effective drag coefficient can reverse the modeled comparison."
+      ]
+    ],
+    "question": "One canopy doubles the nominal area but also increases total payload mass by 25%. If the drag coefficient and air density stay the same, what is the terminal speed ratio?",
+    "answer": "The speed scales with the square root of mass divided by area. The square root of 1.25 ÷ 2 is about 0.79, so the larger canopy falls at about 79% of the first speed. Compare the whole flight before selecting it, because packing and opening might change.",
+    "sources": [
+      "R01",
+      "S-NASA"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "v_{\\mathrm t}=\\sqrt{\\frac{2mg}{\\rho C_{\\mathrm D}A}}",
+        "mathml": "<msub><mi>v</mi><mi>t</mi></msub><mo>=</mo><msqrt><mfrac><mrow><mn>2</mn><mi>m</mi><mi>g</mi></mrow><mrow><mi>ρ</mi><msub><mi>C</mi><mi>D</mi></msub><mi>A</mi></mrow></mfrac></msqrt>"
+      }
+    ],
+    "model": {
+      "path": "interactives/flight.html",
+      "label": "Compare two octagon sizes and masses in the descent model."
+    }
+  },
+  {
+    "id": "ppp-observed",
+    "chapter": "Measure launch and deployment",
+    "title": "Read the separation and inflation on video",
+    "deck": "Two objects moving apart establish separation before the canopy is fully open.",
+    "panels": [
+      [
+        "Read the published clip",
+        "In the historical gym clip linked by North Carolina Science Olympiad, the carrier is still seated at about 6.16 s and visible upward motion begins around 6.20–6.24 s. By 7.60 s two objects follow distinct paths. A spread canopy is visible by about 8.50 s, with the carrier much lower. The camera moves and the end of the descent has an ambiguous floor contact. Use these frames to distinguish events."
+      ],
+      [
+        "Extract a bounded statement",
+        "The two paths are visible roughly 1.4 s after lift-off. This puts an upper limit on the observed time to visible separation. The first instant of separation may be earlier, and inflation takes a separate amount of time. The clip has no verified peak scale or pressure reading. It supplies neither a competition time nor a calibration for another rocket."
+      ],
+      [
+        "Transfer the method",
+        "Mark the first frame after the pad is clear, the first with a visible gap to the payload, the first with film spread and lines taut, and the first when descent stops. If an event is between sample frames, keep its interval. Film from outside the flight area using the venue’s permission and a fixed, protected position. Do not put a device or tether on the rocket for observation."
+      ]
+    ],
+    "question": "A 60 frame/s replay shows a gap by frame 102 and a taut canopy by frame 138. What elapsed time can you claim, and which uncertainty remains?",
+    "answer": "The first visible statements are 36 frames apart, or 0.60 s at 60 frame/s. True separation or full inflation may occur between frames or when the objects are occluded. Save the framing and specify the criteria before comparing designs.",
+    "sources": [
+      "R01",
+      "P-NC",
+      "R-VIDEO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/parachute-phases.svg",
+      "alt": "Four stages with the carrier and payload paths distinguished from the launch and stop.",
+      "caption": "Track the carrier and the separate payload. A late release and a later opening cost different parts of the flight.",
+      "after_panel": 1,
+      "width_pt": 449,
+      "print_width_pt": 449
+    }
+  },
+  {
+    "id": "ppp-height",
+    "chapter": "Measure launch and deployment",
+    "title": "Bracket peak height before choosing clearance",
+    "deck": "A camera or sightline estimates altitude only if its horizontal distance matches the plane of flight.",
+    "panels": [
+      [
+        "Set an independent scale",
+        "Use a coach-approved camera position outside the flight area with known lens height and horizontal distance to the vertical launch plane. Fix the camera and note level. Read the angle above horizontal to the highest part of the assembly. If the position moves toward or away from your camera, bracket that distance or use a second view. Measure relative to the floor and use the same reference for overhead structures."
+      ],
+      [
+        "Worked sightline",
+        "The horizontal baseline is 18 ft, lens height 4.5 ft and observed angle 41°. Height is 4.5 + 18 tan 41°, about 20.1 ft. If the distance could be 17–19 ft and the angle 39–43°, the limits under this geometry are about 18.3–22.2 ft. A lower beam at 22 ft overlaps the estimate. Choose a supervised setting with evidence of clearance rather than targeting 22 ft from the central reading."
+      ]
+    ],
+    "question": "A different venue announces a 26 ft ceiling, and a light over the launch lane hangs at 22 ft. Which measurement governs your clearance check and what is still needed?",
+    "answer": "Use the lowest overhead surface reachable by the expected trajectories, including the light. Verify its height and positions and the spread of flight paths. Compare the upper height estimate against that lower limit and leave a margin for other variation.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-WEBINAR"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "h=h_0+d\\tan\\theta",
+        "mathml": "<mi>h</mi><mo>=</mo><msub><mi>h</mi><mn>0</mn></msub><mo>+</mo><mi>d</mi><mi>tan</mi><mi>θ</mi>"
+      }
+    ],
+    "figure": {
+      "file": "assets/diagrams/parachute-sightline.svg",
+      "alt": "Triangle showing an angle above horizontal from a fixed camera to an airborne peak.",
+      "caption": "Add camera height to the measured vertical rise. Depth drift changes the horizontal leg.",
+      "after_panel": 0,
+      "width_pt": 449,
+      "print_width_pt": 449
+    }
+  },
+  {
+    "id": "ppp-trial",
+    "chapter": "Measure launch and deployment",
+    "title": "Plan ten comparable physical flights",
+    "deck": "Record failures and change one variable at a time.",
+    "panels": [
+      [
+        "Choose the first comparison",
+        "Start with unpressurized fit and release trials before any flight. At a coach-approved site use a supervisor-approved launcher, a clear flight area, good sightlines and limits for this venue. Under adult direction, compare two payload layouts at a common approved setting. Alternate A–B–B–A, then repeat across the session so changing airflow or wear cannot explain every difference."
+      ],
+      [
+        "Measure the same things each time",
+        "Log pressure in psi, estimated peak flight height in feet and time aloft in seconds. Choose at least two further fields, such as canopy width in cm and number of fins. Also keep a short note on release, inflation and overhead contact. Identify each rocket and payload. A physical launch failure belongs in the notes with what you could measure. Use enough complete records to meet the ten-flight requirement."
+      ],
+      [
+        "Make a robust selection",
+        "Review successful releases out of attempts, the observed range of peak heights and the spread of adjusted times. Three repeat fits at one setting say more about reliability than one high launch. Keep the other launch plan grounded in a tested combination. Record repairs separately so they do not silently change which design a data point describes."
+      ]
+    ],
+    "question": "Five wide-canopy flights produced the best time once and failed to open twice. All five smaller-canopy flights opened with slightly shorter steady descent. What is the next efficient comparison?",
+    "answer": "Start with the smaller canopy for the repeatable launch plan. Compare a single change to the wide bundle’s packing at a common, approved setting, with both layouts interleaved. Record the release and inflation milestones along with total time. Do not treat five runs as a precise probability.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-CHECK",
+      "R-WEBINAR"
+    ],
+    "worksheet": {
+      "id": "ppp-flight-log",
+      "title": "Physical practice flight log",
+      "purpose": "Use one row for each actual flight. Continue on another copy as needed. Record pressure, peak height, time and both added variables.",
+      "paragraph_gap_pt": 3,
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Setup held constant",
+          "fields": [
+            {
+              "label": "Team, date, site, launcher ID and verified overhead limit (ft)",
+              "lines": 1
+            },
+            {
+              "label": "Height method, pressure gauge ID, rocket and payload codes",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Record 10 or more flights",
+          "columns": [
+            "Run / ID",
+            "Pressure (psi)",
+            "Peak (ft)",
+            "Time (s)",
+            "Canopy (cm)",
+            "Fins (count)",
+            "Release / opening note"
+          ],
+          "widths": [
+            0.11,
+            0.12,
+            0.11,
+            0.1,
+            0.15,
+            0.12,
+            0.29
+          ],
+          "rows": 10,
+          "row_height_pt": 22
+        },
+        {
+          "kind": "fields",
+          "title": "Practice conclusion",
+          "fields": [
+            {
+              "label": "Selected tested configuration, pressure and clearance evidence",
+              "lines": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ppp-margin",
+    "chapter": "Measure launch and deployment",
+    "title": "Use the upper height bound and repeatability",
+    "deck": "A safe decision uses observed ranges, measurement uncertainty and the supervisor’s limit.",
+    "panels": [
+      [
+        "Compare two candidate settings",
+        "The practice values in this example are modeled records. For a venue with an obstacle 23 ft above floor, setting A had peaks 17.2, 18.4 and 18.0 ft. Setting B had 19.4, 21.4 and 20.0 ft. A and B have similar release rates. Height uncertainty is roughly ±1.0 ft for each reading. The maximum plus that error reaches 19.4 ft for A and 22.4 ft for B."
+      ],
+      [
+        "Work above the data rather than the mean",
+        "Estimate clearance with the greatest credible height, account for drift and leave a reserve for day-to-day variation. A leaves 3.6 ft before any extra reserve, B only 0.6 ft. A coach may still reject either based on fixture condition, clearance or local rules. Data from a different bottle, load, gauge or restricted facility cannot establish safe operation on the day."
+      ],
+      [
+        "Separate a settings limit from a scoring factor",
+        "The supervisor can impose a site-dependent limit even when the log is complete. Without a complete log the rules impose the supervisor’s common safe cap for incomplete or absent logs. An incomplete log also earns a 0.85 score multiplier; an absent log earns 0.70. The national rules give no universal 2027 limit."
+      ]
+    ],
+    "question": "A venue change reduces the controlling clearance to 20 ft. Is A established as suitable by the example alone?",
+    "answer": "No. Its 19.4 ft bound leaves only 0.6 ft before additional reserve, and the venue or launcher may differ. Document the uncertainty and seek an approved, lower tested condition or choose a more conservative plan after the supervisor’s assessment.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-BOOK",
+      "R-CHECK"
+    ],
+    "worksheet": {
+      "id": "ppp-launch-choice",
+      "title": "Launch choice and score check",
+      "purpose": "Use actual measurements from the relevant configuration. Confirm the permitted setting with the event supervisor.",
+      "paragraph_gap_pt": 3,
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Before launch",
+          "fields": [
+            {
+              "label": "Lowest overhead structure, height above floor (ft) and supervisor limit (psi)",
+              "lines": 2
+            },
+            {
+              "label": "Chosen bottle and canopy codes; log pages or run IDs",
+              "lines": 1
+            },
+            {
+              "label": "Greatest observed peak, height uncertainty and remaining clearance (ft)",
+              "lines": 2
+            },
+            {
+              "label": "Pressure justified by the log (psi) and approved second launch plan",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Official time and score rehearsal",
+          "columns": [
+            "Flight",
+            "Timer A (s)",
+            "Timer B (s)",
+            "Timer C (s)",
+            "Median (s)",
+            "Flags / factor",
+            "Adjusted score"
+          ],
+          "widths": [
+            0.12,
+            0.13,
+            0.13,
+            0.13,
+            0.13,
+            0.18,
+            0.18
+          ],
+          "rows": 2,
+          "row_height_pt": 22
+        },
+        {
+          "kind": "fields",
+          "title": "Debrief",
+          "fields": [
+            {
+              "label": "First useful observation and the single change to test next",
+              "lines": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ppp-sequence",
+    "chapter": "Run and score the two launches",
+    "title": "Rehearse the two-person launch handoff",
+    "deck": "Complete mechanical fit first. Load the payload with the system unpressurized.",
+    "panels": [
+      [
+        "Check in with the actual parts",
+        "Present the bottle labels and flight log, and be ready to explain the build and testing choices. Wear compliant Category B eyewear throughout. Confirm launch-line locations, overhead objects, permitted pressure and release signal with the event supervisor. A noncompliant rocket or payload under the construction and attachment rules cannot launch."
+      ],
+      [
+        "Set the first launch",
+        "Complete the required launcher connections before timing begins. Once the rocket is seated and unpressurized, place the payload on or in the carrier. Leave it untouched after loading. The supervisor checks the gauge for the selected approved pressure. Keep clear of the launch path and never adjust or approach a pressurized setup. A helper can watch the clock while one teammate handles the supervised station actions."
+      ],
+      [
+        "Run within the announced window",
+        "Teams have five minutes for up to two launches, using the same rocket or two. Wait until three timers are ready and the supervisor signals the spoken countdown. Follow the supervisor’s direction if a bottle does not maintain pressure. An available launcher can be substituted with timing stopped. If the supplied launcher causes a failure to disengage, the launch can restart because no flight occurred."
+      ]
+    ],
+    "question": "A team has connected the launcher but notices that a canopy line is trapped after pressure is applied. What should it do?",
+    "answer": "Stop and notify the supervisor from the safe position. Do not adjust the payload or touch the pressurized rocket. The supervisor handles the safe response. A later retry must follow the station process and the five-minute rule.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-CHECK",
+      "R-VIDEO",
+      "R-EYE"
+    ]
+  },
+  {
+    "id": "ppp-score",
+    "chapter": "Run and score the two launches",
+    "title": "Use the median and apply every relevant factor",
+    "deck": "The stop, adjustment and second-flight comparison are different decisions.",
+    "panels": [
+      [
+        "Name the official stop",
+        "Start timing as the carrier leaves the launcher. With separation, stop when the payload stops descending. On descent that can be the floor or an object on which it comes to rest. Without separation, use first ground contact by the carrier. An ascending ceiling or ceiling-connected strike stops timing at impact. Record each of the three readings in hundredths and use the middle value."
+      ],
+      [
+        "Worked example · two flights and an incomplete log",
+        "At launch one the payload separates with no strike. The timers read 10.01, 9.84 and 9.70 s. Median 9.84 × 0.85 = 8.364. Launch two does not separate, with times 8.84, 8.95 and 9.10. Median 8.95 × 0.90 × 0.85 = 6.84675. The better flight gives 8.364 points, and 6.84675 is the other-flight tiebreak in the national workbook."
+      ],
+      [
+        "Read the workbook’s branch",
+        "The official sheet multiplies log, separation and ascent-contact factors independently. For a flagged 2.76 s ceiling strike with nonseparation and an incomplete log, the product is 2.76 × 0.25 × 0.90 × 0.85 = 0.52785. Keep the raw readings and avoid rounding intermediate scores. A missing other flight contributes zero in the workbook tiebreak. Teams unable to launch receive participation only. Retain parts and the log in the event area if appealing."
+      ]
+    ],
+    "question": "Two teams each earn 8.00 on their best flight. The first team’s second raw median is 7.00 with nonseparation and a complete log. The second team’s other flight scores 6.40 without a penalty. Who ranks higher?",
+    "answer": "The first team’s other flight scores 7.00 × 0.90 = 6.30. The second team wins the tiebreak with 6.40. Comparing raw medians would reverse the answer.",
+    "sources": [
+      "R01",
+      "R02",
+      "R-BOOK",
+      "R-CHECK"
+    ],
+    "model": {
+      "path": "interactives/flight.html",
+      "label": "Compare the two example flights in the offline explorer."
+    },
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\text{launch score}=t_{\\mathrm{median}}\\,M_{\\mathrm{log}}\\,M_{\\mathrm{sep}}\\,M_{\\mathrm{ceil}}",
+        "mathml": "<mtext>launch score</mtext><mo>=</mo><msub><mi>t</mi><mtext>median</mtext></msub><msub><mi>M</mi><mtext>log</mtext></msub><msub><mi>M</mi><mtext>sep</mtext></msub><msub><mi>M</mi><mtext>ceil</mtext></msub>"
+      }
+    ]
+  },
+  {
+    "id": "ppp-revise",
+    "chapter": "Run and score the two launches",
+    "title": "Choose the next change from the flight record",
+    "deck": "Decide whether the next test needs a new cradle, a different canopy or a better measurement.",
+    "panels": [
+      [
+        "Read a competing explanation",
+        "A crooked ascent can bring otherwise adequate height too close to rafters and shift the time when the payload slides out. If a clip shows a veer before any payload motion, check carrier balance, fin alignment and launcher fit first. If the track stays vertical but the package takes time to clear, repeat bench-release geometry and changed packing."
+      ],
+      [
+        "Work with meaningful repeats",
+        "Write down the observation that would support the change. For example, a larger free opening should shorten the interval from tip-over to clear separation over several otherwise matched trials. An improvement should not reduce clearance or lead to a worse release rate. Retest a previous configuration alongside a promising revision before claiming a gain."
+      ],
+      [
+        "Bring the plan to check-in",
+        "Record the unaltered condition of both bottles, actual cap fit and visible stock label. Keep the build log and physical flight log alongside the gear. Decide who answers construction questions and who recites the tested conditions for the proposed launch."
+      ]
+    ],
+    "question": "Two attempts with a new pack were long, but the previous pack was tested earlier with the gym ventilation on. What comparison would help?",
+    "answer": "Interleave both packs under the same permitted conditions and repeat in paired order. Record when the canopy opens and the air movement. Separate the package effect from changes between sessions before choosing the new pack.",
+    "sources": [
+      "R01",
+      "R-CHECK",
+      "R-WEBINAR"
+    ]
+  },
+  {
+    "id": "ppp-paired-decision",
+    "chapter": "Run and score the two launches",
+    "title": "Trade a longer best flight against a failed release",
+    "deck": "A two-launch plan needs evidence about the likely result and the failure mode.",
+    "panels": [
+      [
+        "Compare matched trials",
+        "The table is an authored practice example at one approved setting with a complete log. A uses a 300 mm canopy. B uses a 360 mm canopy with the same cradle, line layout and film. All observed peaks are between 17.8 and 18.4 ft. The wide layout has two longer flights, and fails to separate on a third."
+      ],
+      [
+        "Identify the cost and the next experiment",
+        "A averages about 7.72 adjusted seconds across the three rows. B averages about 6.74, including the 0.90 penalty for a 4.06 s carrier flight. B also has the higher best time. That can justify more packing trials, while A gives a more repeatable plan on this evidence. Keep the permitted setting fixed and change one feature of B’s fold or cradle clearance."
+      ]
+    ],
+    "question": "A teammate says the wide layout should be used twice because the scoring rule takes only the better launch. What must be true for that plan to make sense, and what should you compare first?",
+    "answer": "Two attempts help only if the same cause is unlikely to spoil both. A persistent snag or a changed venue can affect both trials, so the successes are not independent evidence of reliability. First verify B’s improved packing in repeated matched tests, keep its height clear and compare how often it exceeds A’s adjusted times. Either configuration used on the day needs its own relevant supporting logs and approval.",
+    "sources": [
+      "R01",
+      "R-CHECK",
+      "R-BOOK"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Pair",
+        "A adjusted (s)",
+        "B raw (s)",
+        "B release",
+        "B adjusted (s)"
+      ],
+      "rows": [
+        [
+          "1",
+          "7.75",
+          "8.21",
+          "Separate",
+          "8.21"
+        ],
+        [
+          "2",
+          "7.61",
+          "4.06",
+          "Together",
+          "3.654"
+        ],
+        [
+          "3",
+          "7.79",
+          "8.35",
+          "Separate",
+          "8.35"
+        ]
+      ]
+    }
+  }
+]

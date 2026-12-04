@@ -1,0 +1,34 @@
+{
+  "name": "Astronomy C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "astronomy-study.json",
+      "Study guide",
+      "Read the evidence for stellar evolution in galaxies."
+    ]
+  ],
+  "covers": {
+    "study": "assets/observations/heic0604a.jpg"
+  },
+  "image_led_covers": ["study"],
+  "cover_questions": {
+    "study": "What can a galaxy’s light tell us about the lives of its stars?"
+  },
+  "cover_purposes": {
+    "study": "Measure light, motion, and time. Use those measurements to test what happened."
+  },
+  "interactive_descriptions": {
+    "study": "Try the offline Andromeda V1 station to compare trial periods with measured brightness values."
+  },
+  "models": [
+    {
+      "path": "interactives/phase.html",
+      "title": "Andromeda V1 phase-folding station",
+      "description": "Fold 152 measured brightness values on different trial periods and compare how well the cycles align."
+    }
+  ],
+  "compact_print_sources": true
+}

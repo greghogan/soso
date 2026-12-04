@@ -1,0 +1,33 @@
+{
+  "name": "Boomilever B",
+  "year": 2027,
+  "guides": [
+    [
+      "build",
+      "boomilever-build.json",
+      "Build guide",
+      "Build a light wood cantilever, test it safely, and use the evidence to revise it."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/boom-cover.svg"
+  },
+  "cover_questions": {
+    "build": "How can a light frame carry a heavy load?"
+  },
+  "cover_purposes": {
+    "build": "Follow the load to the wall. Find the weak link, then change one thing and test again."
+  },
+  "introduction": "Learn to trace forces, build identical side frames, and revise a design using evidence.",
+  "models": [
+    {
+      "path": "interactives/score.html",
+      "title": "Scoring and design explorer",
+      "description": "Compare rule-based scoring cases and predict the effect of a shorter wall-contact depth."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Use the offline explorer to check your reasoning about load scored, tier, and a simple force model."
+  },
+  "compact_print_sources": true
+}

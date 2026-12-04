@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tube loss comparison | Hydraulics C</title>
+  <link rel="stylesheet" href="tube-losses.css">
+  <script defer src="tube-losses.js"></script>
+</head>
+<body>
+  <header class="model-header"></header>
+  <main id="main">
+    <h1>What changes when the tube narrows?</h1>
+    <p>Compare two straight, horizontal water tubes of equal length. Predict which result changes more when you hold the flow rate or the pressure drop constant.</p>
+    <div class="comparison">
+      <section aria-labelledby="settings">
+        <h2 id="settings">Set the test</h2>
+        <p>Both tubes are 0.50 m long between taps. Use water at 1000 kg/m³ and dynamic viscosity 0.0010 Pa·s.</p>
+        <form id="test-settings" hidden>
+          <fieldset>
+            <legend>Hold constant</legend>
+            <label><input type="radio" name="constraint" value="flow" checked> Flow rate</label>
+            <label><input type="radio" name="constraint" value="pressure"> Pressure drop</label>
+          </fieldset>
+          <div id="flow-setting">
+            <label for="flow">Volume flow rate</label>
+            <select id="flow">
+              <option value="0.8">0.8 mL/s</option>
+              <option value="2" selected>2.0 mL/s</option>
+              <option value="6">6.0 mL/s</option>
+            </select>
+          </div>
+          <div id="pressure-setting" hidden>
+            <label for="pressure">Pressure drop</label>
+            <select id="pressure">
+              <option value="160" selected>160 Pa</option>
+              <option value="500">500 Pa</option>
+              <option value="1600">1600 Pa</option>
+            </select>
+          </div>
+          <button type="reset">Reset settings</button>
+        </form>
+      </section>
+      <section aria-labelledby="results">
+        <h2 id="results">Compare the tubes</h2>
+        <table>
+          <caption id="run-caption">Equal flow at 2.0 mL/s</caption>
+          <thead><tr><th scope="col">Inside diameter</th><th id="result-heading" scope="col">Pressure drop</th><th scope="col">Reynolds number</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">4.0 mm</th><td id="result-wide">159 Pa</td><td id="re-wide">637</td></tr>
+            <tr><th scope="row">2.0 mm</th><td id="result-narrow">2546 Pa</td><td id="re-narrow">1273</td></tr>
+          </tbody>
+        </table>
+        <p id="verdict" role="status">At equal flow, the narrow tube needs 16 times the modeled pressure drop.</p>
+        <p class="assumptions">The calculation assumes steady, fully developed laminar flow in smooth, circular tubes. A modeled Reynolds number of 2300 or higher flags a result for which this tool withholds the laminar output. In a pressure-controlled case the Reynolds number itself uses the provisional laminar flow estimate.</p>
+      </section>
+    </div>
+    <section aria-labelledby="reason">
+      <h2 id="reason">Test your prediction</h2>
+      <ol>
+        <li>At equal flow, predict what a diameter reduction by half does to the pressure drop and to Reynolds number.</li>
+        <li>At equal pressure drop, predict which tube has the higher Reynolds number. Try 160 Pa and then 1600 Pa.</li>
+      </ol>
+      <details>
+        <summary>Check the reasoning</summary>
+        <p>At equal flow, the radius-to-the-fourth term makes the narrower tube cost 16 times as much pressure. Re scales as flow divided by diameter and doubles. At equal pressure, the wider tube is predicted to carry 16 times the flow, so its predicted Re is eight times as large. At sufficiently high pressure, the laminar model predicts its own limit.</p>
+      </details>
+      <p><a href="../study-guide.html#hydc-poiseuille">Return to the straight-tube lesson</a> · <a href="../build-guide.html#hydc-routing">Compare the device routes</a></p>
+    </section>
+  </main>
+</body>
+</html>

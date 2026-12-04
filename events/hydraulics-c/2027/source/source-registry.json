@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "id": "HY-RULES",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Hydraulics, C67–C69",
+      "note": "Featured-trial written and device rules."
+    },
+    {
+      "id": "HYC-RE",
+      "title": "An experimental investigation of the motion of water in parallel channels",
+      "author": "Osborne Reynolds",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/fluids/Reynolds.pdf",
+      "locator": "§§1 and 7–11",
+      "note": "Original dye observation and sensitivity of transition to disturbances. DOI 10.1098/rstl.1883.0029.",
+      "publication_date": "1883"
+    },
+    {
+      "id": "HYC-MELT",
+      "title": "Viscosity Measurements at High Pressures: A Critical Appraisal of Corrections to Stokes’ Law",
+      "author": "Ashley et al.",
+      "url": "https://doi.org/10.1029/2023JB028489",
+      "locator": "Table 5 and Fig. 2",
+      "note": "Measured fall speeds and reported wall and end corrections for rhenium spheres in albite melt.",
+      "publication_date": "2024"
+    }
+  ]
+}

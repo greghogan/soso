@@ -1,0 +1,383 @@
+{
+  "lessons": [
+    {
+      "id": "pbb-gear",
+      "chapter": "Set up and label the chain",
+      "title": "Prepare for the supplied Modeling Tie",
+      "deck": "At the tournament the supervisor supplies the backbone, all side-chain pieces, the chart, the sequence, and any judging flags.",
+      "panels": [
+        [
+          "Bring the team’s measuring tool",
+          "The event is about 50 minutes for up to two participants. The team must bring one ruler or one meterstick. Writing utensils are permitted. Each participant may bring one duplex US Letter sheet, optionally laminated or in a sheet protector sealed with tape, with no affixed labels. The model is built on site with the materials supplied by the supervisor."
+        ],
+        [
+          "Build a low-cost rehearsal set",
+          "For home practice, use a 1 m reusable twist tie or a flexible, shape-holding classroom backbone. Fold removable paper tabs around it and write the residue and position on each tab. Use tab outlines and initials for nonpolar, polar, positive, negative and Cys so color is optional. Wrap practice paper so tabs can be removed and repositioned without tearing. Compare against the supplied kit chart when practicing with a kit."
+        ],
+        [
+          "Compare attachment options",
+          "The sponsor’s kit has shaped side-chain pieces and clip colors worth learning. Paper tabs make an inexpensive portable rehearsal and can be laid beside a sequence card before placement. A paper strip with printed marks works for order checks but cannot hold a three-dimensional fold by itself. Check whether your practice material holds shape and keeps markers fixed when gently bent."
+        ]
+      ],
+      "question": "Which should you bring to the event yourself, and who supplies the flags that can appear on the scored model?",
+      "answer": "The team must bring one ruler or meterstick. Writing utensils and the allowed personal sheets are optional. The supervisor supplies the modeled parts and any flags used for judging.",
+      "sources": [
+        "PB-RULES",
+        "PB-TRIAL",
+        "PB-SPONSOR",
+        "PB-KIT"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Practice method",
+          "What it teaches",
+          "What to check"
+        ],
+        "rows": [
+          [
+            "Supplied-style kit",
+            "Actual pieces and spacing",
+            "Use kit chart and test clip grip"
+          ],
+          [
+            "Shape-holding tie + paper tabs",
+            "Order, fold and visibility",
+            "Tabs can move during bending"
+          ],
+          [
+            "Flat paper strip",
+            "Sequence sorting and labels",
+            "Use a bendable option for the 3D round"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pbb-spacing",
+      "chapter": "Set up and label the chain",
+      "title": "Place clips at intervals along the straight tie",
+      "deck": "Use one datum and read the position of the clip center. The spacing is measured along the backbone.",
+      "panels": [
+        [
+          "Sort by position before committing",
+          "Read the supplied three-letter sequence N to C. One student calls position and code while the other lays the corresponding piece in order beside the tie. Read every third position back to catch drift, and check repeated codes remain separate positions."
+        ],
+        [
+          "Work a 15-position example",
+          "With an allowed practice start at 15 cm, the second center is at 20 cm and the last at 85 cm. The 15 centers span 14 intervals, or 70 cm, leaving 15 cm at each end. Put the ruler alongside the straight tie and reference an end consistently. Use any datum directed in the supplied task. Allow enough space for endpoints."
+        ],
+        [
+          "Audit before folding",
+          "Park both ends in view. Read N, each labeled position and C without moving to a different chain segment. Measure selected long spans, such as 1 to 6, rather than checking only the nearest pair. Five intervals should cover approximately 25 cm. After bending, measure distances along the tie if checking spacing. A straight chord between two clipped sites can be shorter."
+        ]
+      ],
+      "question": "A chain has 12 sites and its first is at 20 cm. Where is site 8, where is the final site, and how long is the modeled span?",
+      "answer": "Site 8 is at 55 cm. Site 12 is at 75 cm. The modeled span is 11 intervals × 5 cm = 55 cm, leaving unused tail length for end identification, subject to the supervisor’s instructions.",
+      "sources": [
+        "PB-RULES",
+        "PB-KIT"
+      ],
+      "figure": {
+        "file": "assets/diagrams/spacing.svg",
+        "alt": "A tape datum and the clip centers establish consecutive 5 cm intervals.",
+        "caption": "A tape datum and the clip centers establish consecutive 5 cm intervals.",
+        "after_panel": 1,
+        "width_pt": 480,
+        "print_width_pt": 480
+      },
+      "model": {
+        "path": "interactives/fold-practice.html#position",
+        "label": "Check site positions in the offline model lab"
+      }
+    },
+    {
+      "id": "pbb-callout",
+      "chapter": "Set up and label the chain",
+      "title": "Treat a feature label as a short explanation",
+      "deck": "A flag identifies a location. A useful label also lets the judge tell the interaction partners and why they belong together.",
+      "panels": [
+        [
+          "Translate the context into a small target list",
+          "For a soluble globular case, choose several hydrophobic residues to cluster, several polar residues to reveal, and one pair with complementary chemistry. If the supervisor supplies a specific label list, use it first. Position ends and labels so their text can be read on the table."
+        ],
+        [
+          "Distinguish three kinds of support",
+          "For a plausible salt bridge, identify the acid and base by number and show their tips oriented toward one another. For a disulfide, identify two Cys positions and bring their sulfur-bearing side chains into compatible positions. For a hydrogen-bond label, name a plausible donor and acceptor. A tie cannot display atomic orientation by itself, so mark a proposed pattern only where justified."
+        ],
+        [
+          "Use competing constraints to decide what to move",
+          "If adding a pair buries all of an intended wet-facing segment, compare a smaller turn or another eligible pair. Keep primary sequence and clip intervals fixed. For the practice sketches, arrows indicate side-chain orientation and broken connectors indicate proposed contacts, with labels naming the group."
+        ]
+      ],
+      "question": "A visible pair is Asp5–Lys8 and a second pair is Gly6–Pro9. Which one supports an ionic label at near-neutral pH, assuming compatible geometry?",
+      "answer": "Asp5–Lys8 is the ionic candidate because the usual side-chain charges are opposite. Gly and Pro lack that opposite-charge pair. Their roles may instead involve backbone geometry.",
+      "sources": [
+        "PB-RULES",
+        "PB-KIT",
+        "PB-PDB"
+      ]
+    },
+    {
+      "id": "pbb-aqueous-case",
+      "chapter": "Fold two different structural contexts",
+      "title": "Build a compact aqueous model",
+      "deck": "Original 15-site rehearsal. Read from N to C. Ser · Leu · Cys · Val · Asp · Gly · Thr · Lys · Pro · Ile · Phe · Cys · Asn · Glu · Gln.",
+      "panels": [
+        [
+          "Set the testable goals",
+          "The prompt describes a soluble model with water around it. Bring several nonpolar side chains together while exposing several polar groups. Consider an Asp–Lys salt bridge and, since the only two Cys positions are 3 and 12, test a plausible disulfide. Assign an N-end reader and a second student to place and verify the clips."
+        ],
+        [
+          "Worked example · use two offset layers",
+          "Start with clip centers at 15 through 85 cm. Lay residues 1–8 in a compact zigzag in the lower layer. At site 8 bend toward an upper layer for sites 9–15. Follow the numbered route in the drawing and use smooth bends that preserve marker spacing. The route brings Cys3 and Cys12 across layers and Asp5 near Lys8. Point Leu2, Val4, Ile10 and Phe11 inward as the material permits. Face several polar groups outward."
+        ],
+        [
+          "Choose an alternative when a bend crowds a label",
+          "A curved double-back with a raised middle loop can bring the same two anchor regions close and leave space for the C-end tag. Compare which design shows 3–12 and 5–8 clearly while the tie remains stable. The diagram is one template for a hypothesis, and the supplied material determines practical turn radii."
+        ]
+      ],
+      "question": [
+        "Which two labeled contacts does the two-layer example support, and what chemical information distinguishes them?",
+        "Suppose the top layer covers Asp5 and Lys8 from every accessible table view. Which layout change would keep their attempted contact visible?"
+      ],
+      "answer": [
+        "Cys3–Cys12 is a possible covalent disulfide if the two sulfur-bearing side chains are oriented compatibly. Asp5–Lys8 is a possible ionic interaction between negative and positive side chains.",
+        "Lift or offset an adjacent loop and orient the proposed pair toward an open edge. Keep the clip spacing and the acid and base identities unchanged. Another fold is acceptable if it displays the same chemical reasoning."
+      ],
+      "sources": [
+        "PB-RULES",
+        "PB-KIT",
+        "PB-PDB"
+      ],
+      "figure": {
+        "file": "assets/diagrams/aqueous-fold.svg",
+        "alt": "One practice route in two layers. Cross-layer Cys3–Cys12 and lower-layer Asp5–Lys8 are labeled; all positions follow one chain.",
+        "caption": "One practice route in two layers. Cross-layer Cys3–Cys12 and lower-layer Asp5–Lys8 are labeled; all positions follow one chain.",
+        "after_panel": 1,
+        "width_pt": 512,
+        "print_width_pt": 512
+      },
+      "model": {
+        "path": "interactives/fold-practice.html#contact",
+        "label": "Check the candidate contacts in the case lab"
+      }
+    },
+    {
+      "id": "pbb-surface-case",
+      "chapter": "Fold two different structural contexts",
+      "title": "Model a wet face and an interior-facing patch",
+      "deck": "Original 12-site rehearsal. Read from N to C. Gln · Ala · Ser · Phe · Gly · Thr · Asp · Tyr · Pro · Arg · Ile · Asn.",
+      "panels": [
+        [
+          "Place the first and last markers",
+          "Use the 20 cm starting mark in this practice case. Place the last at 75 cm. Keep both ends identifiable above the table. The brief says the modeled segment has a water-facing side and a reverse surface contacting a larger protein interior."
+        ],
+        [
+          "Give each face a coherent orientation",
+          "Use a broad return bend with enough opening to show both faces by turning your head, or use two shallow runs linked by a turn. Favor several Gln, Ser, Thr and Asn side chains facing the wet side. Try directing Phe4 and Ile11 toward the packing side. Tyr’s ring and hydroxyl can face different neighborhoods when the side-chain orientation supports it."
+        ],
+        [
+          "Keep the contact chemically possible",
+          "Asp7 and Arg10 can make a salt bridge if their positions and charge state are compatible. This sequence contains no cysteine. Read the supplied list of features and choose an interaction this sequence can support. A borrowed flag from the globular case would be misleading if the partner residues are absent."
+        ]
+      ],
+      "question": "Why is a closed ball a less useful display for this particular prompt than an open bent ribbon? Which exact residues could be used for one plausible ionic flag?",
+      "answer": "A ball hides the prescribed wet and packing faces. A broad bent route can keep both faces distinguishable. Asp7 and Arg10 form a plausible candidate if their charge and placement support it.",
+      "sources": [
+        "PB-RULES",
+        "PB-SOLVENT"
+      ],
+      "figure": {
+        "file": "assets/diagrams/surface-fold.svg",
+        "alt": "The wet side and the packing side remain visible in this schematic surface-segment plan.",
+        "caption": "The wet side and the packing side remain visible in this schematic surface-segment plan.",
+        "after_panel": 1,
+        "width_pt": 485,
+        "print_width_pt": 485
+      },
+      "model": {
+        "path": "interactives/fold-practice.html#case",
+        "label": "Switch to the surface-exposed case"
+      }
+    },
+    {
+      "id": "pbb-handoff",
+      "chapter": "Rehearse submission and written transfer",
+      "title": "Make the first judging view readable",
+      "deck": "The judge first assesses the original shape on the table and may look around it. Put the features you want scored where those views can reveal them.",
+      "panels": [
+        [
+          "Budget time for the last inspection",
+          "A practical 30-minute rehearsal uses about 6 minutes to read and sort, 9 to measure and clip, 10 to fold and test a second orientation, and 5 to flag and inspect. Try one student following the paper sequence and one measuring from the marked datum, then switch roles for the final audit. These are practice checkpoints."
+        ],
+        [
+          "Walk through the actual assessment sequence",
+          "Present the finished model on the table in your chosen orientation and leave the assessment area. The supervisor photographs it before manipulation, then assesses the tertiary arrangement and interactions. The backbone may then be straightened to check sequence and spacing. Sound original construction is not penalized for disassembly during that straightening."
+        ],
+        [
+          "Inspect without picking it up",
+          "Check both terminal labels from an accessible viewing angle. Follow the order through the upper and lower layers. Read the flag positions without moving the model. Look from two adjacent sides so apparent crossings do not hide attachments. Once submitted, leave it where directed until the supervisor releases it."
+        ]
+      ],
+      "question": "Your original model is stable but a clip comes off during the supervisor’s later straightening. What is checked before this happens and how do the rules treat the disassembly?",
+      "answer": "The original photographed model is assessed for its tertiary structure and contacts first. Later straightening can check order and spacing. Disassembly during straightening is not penalized when initial construction was sound.",
+      "sources": [
+        "PB-RULES"
+      ],
+      "worksheet": {
+        "id": "pbb-build-log",
+        "title": "Model and judging log",
+        "purpose": "Use one copy for each practice case. Write the predictions and clip checks before you turn to the key.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Case and layout",
+            "fields": [
+              {
+                "label": "Case and environmental context",
+                "lines": 2
+              },
+              {
+                "label": "Start position, expected end and one measured span",
+                "lines": 2
+              },
+              {
+                "label": "N-to-C route and one chosen model orientation",
+                "lines": 3
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Contacts you want visible",
+            "columns": [
+              "Feature",
+              "Position or atoms",
+              "Why plausible",
+              "Visible from"
+            ],
+            "widths": [
+              0.21,
+              0.24,
+              0.3,
+              0.25
+            ],
+            "rows": 4,
+            "row_height_pt": 36
+          },
+          {
+            "kind": "fields",
+            "title": "After judging",
+            "fields": [
+              {
+                "label": "One change to test in the next run",
+                "lines": 2
+              }
+            ]
+          }
+        ],
+        "paragraph_gap_pt": 4
+      }
+    },
+    {
+      "id": "pbb-written-transfer",
+      "chapter": "Rehearse submission and written transfer",
+      "title": "Explain a substitution without moving the model",
+      "deck": "When you move to the written task, refer to the structure by residue and environment. Leave the model submitted.",
+      "panels": [
+        [
+          "Write from the given case",
+          "A useful sentence identifies the old interaction, the new chemistry and the likely local consequence. If a feature was uncertain in your physical layout, state the assumption rather than revising the model. Predictions can refer to order, geometry and the environment in words alone."
+        ],
+        [
+          "Work two alternative explanations",
+          "For the aqueous example, Cys12→Ser removes the specified sulfur partner and may loosen the cross-layer connection. If the prompt instead changes Val4 to Asp, test the hypothesis that a charged side chain is unfavorable in the nonpolar cluster. That is a different mechanism, even if both substitutions lower stability."
+        ],
+        [
+          "Use an original 20-minute mock",
+          "For practice, spend 5 minutes on structure diagrams, 5 on identifying contacts, and 10 on two explanation questions. Use the stage timer before the model session and conduct the written work after the fold is set aside. For a self-check, score each explanation for the affected position or atom, an interaction or chemistry statement, and a conditional consequence. The tournament determines its rubric."
+        ]
+      ],
+      "question": [
+        "Surface case Asp7 changes to Asn. Predict one effect on the proposed Asp7–Arg10 contact at near-neutral pH.",
+        "If a specimen shows two Cys clips side by side, what else would you inspect before describing a disulfide?",
+        "A loop label faces the table. Describe a display decision you could use during your next practice and explain why."
+      ],
+      "answer": [
+        "An uncharged amide replaces the usual negative Asp group. The ionic attraction to Arg weakens or disappears, and a hydrogen bond might remain if geometry allows.",
+        "Check that the bridge refers to distinct cysteines and that both sulfur-bearing groups face an appropriate contact. In coordinate evidence, test sulfur-to-sulfur proximity and consult the bond annotation.",
+        "Rotate the model into a stable orientation or relocate the flag while retaining its target. A clear original table view lets the judge assess tertiary features before moving the backbone."
+      ],
+      "sources": [
+        "PB-RULES",
+        "PB-PDB",
+        "PB-LYZ"
+      ],
+      "model": {
+        "path": "interactives/fold-practice.html#practice",
+        "label": "Use the offline rehearsal timer and self-check"
+      }
+    },
+    {
+      "id": "pbb-practice-scoring",
+      "chapter": "Rehearse submission and written transfer",
+      "title": "Score a complete rehearsal on two parts",
+      "deck": "Score the original model before inspecting sequence and spacing. Use a separate answer sheet for the written task.",
+      "panels": [
+        [
+          "Use a reproducible practice rubric",
+          "Out of 24 build points, give up to 8 for order and spacing, 4 for visible termini, 6 for fit to the stated environment, 4 for requested contacts, and 2 for a self-supporting display. Reserve 5 of the order and spacing points for complete, correctly ordered pieces and 3 for ruler checks along the backbone. Give 2 points for each terminus that is identified and visible."
+        ],
+        [
+          "Decide what evidence earns the remaining points",
+          "For environmental placement, award up to 3 points for nonpolar orientation and up to 3 for polar exposure on the specified face. Score 2 for identifying the correct partners of a requested contact and 2 for a convincing relative placement. Where two contacts are requested, award one point per identity and one per placement. Use the last 2 points for a stable layout whose key flags can be read without lifting. Accept different folds that meet the same evidence goals."
+        ],
+        [
+          "Score four written answers separately",
+          "Use the four questions in the study guide lesson Write an answer that a judge can score. On each, mark 1 point for identifying the requested feature, 1 for the appropriate atoms or residues, 1 for linking chemistry to a consequence, and 1 for completing the specific comparison or qualification asked. The practice total is 40, with 24 for the build and 16 for writing. The tournament sets its own exact points and tiebreak questions."
+        ]
+      ],
+      "question": "A practice team earns 8 for order and spacing, 4 for termini, 5 for environment, 2 for contacts and 2 for the display. Their written answers earn 3, 4, 3 and 4. Find the total and the largest individual build-point loss.",
+      "answer": "The model earns 21 of 24 and the written work 14 of 16, for 35 of 40. The largest single build loss is 2 points for the requested contacts. Inspect both the named partners and whether their side-chain groups can plausibly face one another.",
+      "sources": [
+        "PB-RULES"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Build item",
+          "Points",
+          "Evidence to record"
+        ],
+        "rows": [
+          [
+            "Sequence and spacing",
+            "8",
+            "Full order and sampled spans"
+          ],
+          [
+            "N and C termini",
+            "4",
+            "Labels legible in the chosen view"
+          ],
+          [
+            "Structural context",
+            "6",
+            "Wet face and nonpolar grouping"
+          ],
+          [
+            "Allowed contact",
+            "4",
+            "Partners and geometry"
+          ],
+          [
+            "Display",
+            "2",
+            "Stable and readable without handling"
+          ]
+        ]
+      }
+    }
+  ]
+}

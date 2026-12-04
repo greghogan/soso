@@ -1,0 +1,670 @@
+{
+  "malachite": {
+    "color": "Bright to dark green, often banded",
+    "hardness": "3.5–4",
+    "streak": "Pale green",
+    "luster": "Silky fibers; glassy crystals; earthy masses",
+    "cleavage_fracture": "One perfect, another fair; curved to uneven break",
+    "heft": "About 4.0; heavy",
+    "transparency": "Translucent to opaque",
+    "tenacity": "Brittle",
+    "habit": "Botryoidal, fibrous, stalactitic; rare prisms",
+    "composition": "Cu₂(CO₃)(OH)₂",
+    "special": "Green streak can separate it from green silicates",
+    "formation": "Secondary mineral in oxidized copper deposits",
+    "uses": "Copper ore and ornamental stone",
+    "best_clue": "Green banding plus pale-green streak",
+    "lookalike": "Azurite is blue; turquoise is generally harder",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Malachite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/malachite.pdf"
+      }
+    ]
+  },
+  "magnesite": {
+    "color": "White, gray, yellowish to brown",
+    "hardness": "3.5–4.5",
+    "streak": "White",
+    "luster": "Glassy; dull in fine masses",
+    "cleavage_fracture": "Perfect rhombohedral cleavage; conchoidal break",
+    "heft": "About 3.0",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Rhombohedra or chalky massive material",
+    "composition": "MgCO₃",
+    "special": "Often little visible reaction in a supplied cold dilute acid description",
+    "formation": "Alteration of magnesium-rich rocks and sedimentary or vein deposits",
+    "uses": "Source of magnesia for refractories",
+    "best_clue": "White carbonate with weak reported reaction; use additional clues against dolomite",
+    "lookalike": "Calcite reacts more strongly; dolomite may need chemistry or other evidence",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Magnesite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/magnesite.pdf"
+      }
+    ]
+  },
+  "rhodochrosite": {
+    "color": "Rose or pink, also yellow to brown; sometimes banded",
+    "hardness": "3.5–4",
+    "streak": "White",
+    "luster": "Glassy; pearly aggregates",
+    "cleavage_fracture": "Perfect rhombohedral cleavage; uneven to conchoidal break",
+    "heft": "About 3.7; moderately heavy",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Rhombohedra and banded, botryoidal or massive material",
+    "composition": "MnCO₃",
+    "special": "Reported carbonate response may be slow; do not identify on color alone",
+    "formation": "Hydrothermal veins and manganese deposits",
+    "uses": "Manganese ore, ornamental material",
+    "best_clue": "Pink carbonate with rhombohedral cleavage and low hardness",
+    "lookalike": "Rhodonite is harder and may show black manganese oxide veins",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Rhodochrosite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/rhodochrosite.pdf"
+      }
+    ]
+  },
+  "siderite": {
+    "color": "Brown or yellow-brown; gray or white possible",
+    "hardness": "3.75–4.25",
+    "streak": "White",
+    "luster": "Glassy to pearly",
+    "cleavage_fracture": "Perfect rhombohedral cleavage; uneven to curved break",
+    "heft": "About 4.0; heavy for a carbonate",
+    "transparency": "Mostly translucent",
+    "tenacity": "Brittle",
+    "habit": "Rhombohedra; granular masses or concretions",
+    "composition": "FeCO₃",
+    "special": "Weathering can leave an iron-oxide coating; reported acid response is often weak",
+    "formation": "Iron-rich sedimentary deposits and hydrothermal veins",
+    "uses": "Iron ore in some deposits",
+    "best_clue": "Brownish carbonate with rhombohedral cleavage and notable heft",
+    "lookalike": "Calcite typically reacts more strongly and feels lighter; weathered goethite streaks yellow-brown",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Siderite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/siderite.pdf"
+      }
+    ]
+  },
+  "copper": {
+    "color": "Copper-red on fresh surfaces; may tarnish brown, black or green",
+    "hardness": "2.5–3",
+    "streak": "Copper-red",
+    "luster": "Metallic",
+    "cleavage_fracture": "No cleavage; jagged, hackly break",
+    "heft": "About 8.9; very heavy",
+    "transparency": "Opaque",
+    "tenacity": "Malleable and ductile",
+    "habit": "Wires, branching masses, plates, rare cubes",
+    "composition": "Cu",
+    "special": "Fresh metal is the best color clue; weathering products can hide it",
+    "formation": "Oxidized copper deposits and some basalt cavities",
+    "uses": "Electrical conductors and alloys",
+    "best_clue": "Reddish metallic interior and deformation rather than brittle fracture",
+    "lookalike": "Copper-colored coating can disguise another mineral; chalcopyrite is brassy and brittle",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Copper",
+        "url": "https://www.handbookofmineralogy.org/pdfs/copper.pdf"
+      }
+    ]
+  },
+  "diamond": {
+    "color": "Usually colorless, yellowish, or brown; other hues possible",
+    "hardness": "10",
+    "streak": "Ordinary streak plate is too soft; no useful result",
+    "luster": "Adamantine to greasy",
+    "cleavage_fracture": "Perfect octahedral cleavage; conchoidal break",
+    "heft": "About 3.5",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Often octahedra; some cubes and rounded crystals",
+    "composition": "C",
+    "special": "Fluorescence varies; unusually high thermal conductivity",
+    "formation": "Deep mantle origin; carried upward in some kimberlites and lamproites; also placers",
+    "uses": "Gemstone, abrasive and cutting tools",
+    "best_clue": "Extreme hardness combined with strong luster or octahedral form",
+    "lookalike": "Corundum is Mohs 9 and lacks perfect octahedral cleavage; graphite is the soft carbon polymorph",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Diamond",
+        "url": "https://www.handbookofmineralogy.org/pdfs/diamond.pdf"
+      }
+    ]
+  },
+  "gold": {
+    "color": "Golden yellow; can be paler with silver",
+    "hardness": "2.5–3",
+    "streak": "Golden yellow",
+    "luster": "Metallic",
+    "cleavage_fracture": "No cleavage; hackly break",
+    "heft": "Pure gold about 19.3; natural alloys can be lighter",
+    "transparency": "Opaque",
+    "tenacity": "Malleable, ductile and sectile",
+    "habit": "Flakes, nuggets, wires, rare crystals",
+    "composition": "Au; commonly with Ag",
+    "special": "Very high density and persistent yellow metallic streak",
+    "formation": "Hydrothermal veins and placers",
+    "uses": "Jewelry, electronics and bullion",
+    "best_clue": "Very high heft and malleability, not just yellow shine",
+    "lookalike": "Pyrite is hard and brittle, with a dark streak; chalcopyrite is also brittle",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Gold",
+        "url": "https://www.handbookofmineralogy.org/pdfs/gold.pdf"
+      }
+    ]
+  },
+  "graphite": {
+    "color": "Steel gray to black",
+    "hardness": "1–2",
+    "streak": "Dark gray to black",
+    "luster": "Metallic to earthy",
+    "cleavage_fracture": "Perfect basal cleavage; thin flakes",
+    "heft": "About 2.1–2.3; relatively light",
+    "transparency": "Opaque",
+    "tenacity": "Thin flakes flexible but not elastic",
+    "habit": "Flakes, plates, earthy masses",
+    "composition": "C",
+    "special": "Greasy feel and a dark marking trace; use observations when supplied",
+    "formation": "Metamorphism of carbon-rich rocks; also some igneous or hydrothermal settings",
+    "uses": "Pencil cores, electrodes, lubricants and battery anodes",
+    "best_clue": "Soft, dark-marking flakes with perfect basal cleavage",
+    "lookalike": "Molybdenite can also mark and flake; graphite is much lighter",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Graphite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/graphite.pdf"
+      }
+    ]
+  },
+  "silver": {
+    "color": "Silver-white when fresh; gray to black tarnish",
+    "hardness": "2.5–3",
+    "streak": "Silver-white",
+    "luster": "Metallic",
+    "cleavage_fracture": "No cleavage; hackly break",
+    "heft": "About 10.1–11.1; very heavy",
+    "transparency": "Opaque",
+    "tenacity": "Malleable and ductile",
+    "habit": "Wires, branches, plates and rare cubes",
+    "composition": "Ag",
+    "special": "A dark surface can hide fresh silver-white metal",
+    "formation": "Hydrothermal ore veins and secondary enrichment zones",
+    "uses": "Jewelry, electronics and other conductive applications",
+    "best_clue": "Malleable silver-white wire or metal with high heft",
+    "lookalike": "Galena is brittle and has cubic cleavage; copper is reddish when fresh",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Silver",
+        "url": "https://www.handbookofmineralogy.org/pdfs/silver.pdf"
+      }
+    ]
+  },
+  "sulfur": {
+    "color": "Usually yellow; can be yellow-brown or nearly colorless",
+    "hardness": "1.5–2.5",
+    "streak": "White",
+    "luster": "Resinous to greasy",
+    "cleavage_fracture": "Weak cleavage; uneven or conchoidal break",
+    "heft": "About 2.1; light",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Rather brittle to somewhat sectile",
+    "habit": "Dipyramidal or tabular crystals; powder and masses",
+    "composition": "S",
+    "special": "Elemental sulfur is not the same as sulfur-bearing gases; do not test by burning or smelling",
+    "formation": "Volcanic fumaroles and some evaporite-associated deposits",
+    "uses": "Feedstock for sulfuric acid and fertilizers",
+    "best_clue": "Distinctive yellow plus low hardness and low heft",
+    "lookalike": "Orpiment can be similarly yellow; do not handle unknown suspected arsenic minerals",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Sulfur",
+        "url": "https://www.handbookofmineralogy.org/pdfs/sulphur.pdf"
+      }
+    ]
+  },
+  "fluorite": {
+    "color": "Colorless, purple, green, yellow, blue or zoned",
+    "hardness": "4",
+    "streak": "White",
+    "luster": "Glassy; may be dull in masses",
+    "cleavage_fracture": "Four perfect directions; cleavage pieces can form octahedra",
+    "heft": "About 3.18",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Common cubes and octahedra; massive forms too",
+    "composition": "CaF₂",
+    "special": "Some specimens fluoresce; a negative UV result is not diagnostic",
+    "formation": "Hydrothermal veins; some sedimentary deposits",
+    "uses": "Fluorine feedstock and metallurgical flux",
+    "best_clue": "Mohs 4 with octahedral cleavage even when growth is cubic",
+    "lookalike": "Halite has cubic cleavage and is softer; quartz is harder and has no cleavage",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Fluorite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/fluorite.pdf"
+      }
+    ]
+  },
+  "halite": {
+    "color": "Colorless or white; impurities can add pink, red, blue or other colors",
+    "hardness": "2–2.5",
+    "streak": "White",
+    "luster": "Glassy",
+    "cleavage_fracture": "Three perfect directions at 90°; cubes",
+    "heft": "About 2.17; light",
+    "transparency": "Clear crystals transparent; aggregates can be cloudy",
+    "tenacity": "Brittle",
+    "habit": "Cubes, hopper crystals and granular masses",
+    "composition": "NaCl",
+    "special": "Water-soluble as a supplied property; never identify by tasting",
+    "formation": "Evaporation of saline waters or some saline deposits",
+    "uses": "Salt, deicing and chemical feedstock",
+    "best_clue": "Soft mineral with cubic cleavage and relatively low heft",
+    "lookalike": "Fluorite has octahedral cleavage and is harder; galena is metallic and far heavier",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Halite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/halite.pdf"
+      }
+    ]
+  },
+  "corundum": {
+    "color": "Gray, brown, colorless, blue, red and other hues",
+    "hardness": "9",
+    "streak": "White as powder; ordinary streak plate is too soft",
+    "luster": "Glassy to adamantine",
+    "cleavage_fracture": "No true cleavage; possible parting; uneven to conchoidal break",
+    "heft": "About 4.0",
+    "transparency": "Transparent to translucent; cloudy massive material possible",
+    "tenacity": "Brittle; compact masses can be tough",
+    "habit": "Often six-sided barrel-like prisms, tabular crystals or grains",
+    "composition": "Al₂O₃",
+    "special": "Ruby is red corundum; sapphire represents other gem colors",
+    "formation": "Metamorphic rocks, some silica-poor igneous settings, and placers",
+    "uses": "Abrasive; ruby and sapphire gemstones",
+    "best_clue": "Very high hardness plus characteristic six-sided crystals where visible",
+    "lookalike": "Quartz is softer and often has pointed prisms; diamond is harder",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Corundum",
+        "url": "https://www.handbookofmineralogy.org/pdfs/corundum.pdf"
+      }
+    ]
+  },
+  "goethite-limonite": {
+    "color": "Goethite dark brown to black; limonitic material yellow-brown to dark brown",
+    "hardness": "5–5.5 for crystalline goethite; mixtures vary and can be earthy",
+    "streak": "Yellow-brown to ocher for goethite; mixture varies",
+    "luster": "Metallic, silky or earthy depending on habit",
+    "cleavage_fracture": "Goethite has one perfect cleavage, rarely visible in masses; uneven break",
+    "heft": "Goethite about 4.3; porous mixtures vary",
+    "transparency": "Mostly opaque",
+    "tenacity": "Goethite brittle; earthy mixtures may crumble",
+    "habit": "Botryoidal, fibrous, stalactitic or earthy",
+    "composition": "Goethite FeO(OH); limonite is a mixture of iron oxyhydroxides, not a species",
+    "special": "Streak may reveal an earthy component, but it cannot determine mixture proportions",
+    "formation": "Weathering and oxidation of iron-bearing material",
+    "uses": "Iron ore in some deposits and ocher pigments",
+    "best_clue": "Yellow-brown streak versus hematite’s red-brown",
+    "lookalike": "Dark hematite is easily confused by body color; compare supplied streak",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Goethite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/goethite.pdf"
+      },
+      {
+        "title": "USGS: Goethite WS219 (Limonite)",
+        "url": "https://pubs.usgs.gov/of/1993/0592/report.pdf"
+      }
+    ]
+  },
+  "hematite": {
+    "color": "Steel gray to blackish, or dull to bright red",
+    "hardness": "5–6 for compact crystals; earthy masses may crumble",
+    "streak": "Red to red-brown",
+    "luster": "Metallic to earthy",
+    "cleavage_fracture": "No true cleavage; possible parting, uneven to curved break",
+    "heft": "About 5.3 in compact material",
+    "transparency": "Opaque except very thin edges",
+    "tenacity": "Brittle; thin plates may be elastic",
+    "habit": "Plates, botryoidal or reniform masses, and earthy aggregates",
+    "composition": "Fe₂O₃",
+    "special": "Generally not strongly attracted to a hand magnet unless mixed with magnetic minerals",
+    "formation": "Iron-rich sediments, oxidation zones and other iron-bearing settings",
+    "uses": "Major iron ore; red pigment",
+    "best_clue": "Red-brown streak even on a metallic gray specimen",
+    "lookalike": "Magnetite usually has black streak and strong magnetism; goethite typically yellow-brown streak",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Hematite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/hematite.pdf"
+      }
+    ]
+  },
+  "magnetite": {
+    "color": "Black",
+    "hardness": "5.5–6.5",
+    "streak": "Black",
+    "luster": "Metallic to dull",
+    "cleavage_fracture": "No true cleavage; may show octahedral parting; uneven break",
+    "heft": "About 5.2; heavy",
+    "transparency": "Opaque except very thin edges",
+    "tenacity": "Brittle",
+    "habit": "Commonly octahedral; granular or massive",
+    "composition": "Fe₃O₄",
+    "special": "Strong magnetic response; lodestone is naturally magnetized magnetite",
+    "formation": "Igneous, metamorphic and some placer or iron deposits",
+    "uses": "Iron ore; mineral separation media",
+    "best_clue": "Black streak plus strong attraction to a magnet",
+    "lookalike": "Hematite may look similar but generally has a red-brown streak",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Magnetite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/magnetite.pdf"
+      }
+    ]
+  },
+  "pyrolusite": {
+    "color": "Steel gray to black, sometimes bluish black",
+    "hardness": "6–6.5 for crystals; soft massive material can be near 2",
+    "streak": "Black to bluish black",
+    "luster": "Metallic on crystals; earthy in powdery masses",
+    "cleavage_fracture": "Perfect prismatic cleavage in crystals; uneven break",
+    "heft": "About 5.1 for compact material",
+    "transparency": "Opaque",
+    "tenacity": "Brittle; massive material may crumble.",
+    "habit": "Prismatic or fibrous crystals and powdery masses",
+    "composition": "MnO₂",
+    "special": "A black dendritic coating is not sufficient to assign the mineral species",
+    "formation": "Manganese deposits, including oxidized near-surface zones and sedimentary ores",
+    "uses": "Manganese ore and source of manganese compounds",
+    "best_clue": "Black streak; hardness changes strongly with texture",
+    "lookalike": "Magnetite also has a black streak but is strongly magnetic; oxide coatings may contain several species",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Pyrolusite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/pyrolusite.pdf"
+      },
+      {
+        "title": "Potter and Rossman: Mineralogy of manganese dendrites and coatings",
+        "url": "https://authors.library.caltech.edu/records/7yq9y-t1s04"
+      },
+      {
+        "title": "Wyoming State Geological Survey: Wyoming’s Mineral Resources",
+        "url": "https://www.wsgs.wyo.gov/products/wsgs-1965-b-51.pdf"
+      }
+    ]
+  },
+  "rutile": {
+    "color": "Red-brown, dark red or black; other colors possible",
+    "hardness": "6–6.5",
+    "streak": "Pale yellow-brown",
+    "luster": "Adamantine to submetallic",
+    "cleavage_fracture": "Good prismatic cleavage; conchoidal or uneven break",
+    "heft": "About 4.2; some substitutions raise density",
+    "transparency": "Usually opaque in thick pieces; thin fragments can transmit light",
+    "tenacity": "Brittle",
+    "habit": "Striated prisms, needles or elbow twins",
+    "composition": "TiO₂",
+    "special": "May occur as fine golden needles in quartz; do not infer identity from color alone",
+    "formation": "Igneous and metamorphic rocks; concentrated in some heavy-mineral sands",
+    "uses": "Titanium feedstock and source of titanium dioxide",
+    "best_clue": "Shiny striated prisms or characteristic elbow twins, often red-brown",
+    "lookalike": "Zircon can appear similar but is usually harder and denser",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Rutile",
+        "url": "https://www.handbookofmineralogy.org/pdfs/rutile.pdf"
+      }
+    ]
+  },
+  "zincite": {
+    "color": "Yellow-orange to deep red; rarer other colors",
+    "hardness": "4",
+    "streak": "Yellow-orange",
+    "luster": "Resinous to subadamantine",
+    "cleavage_fracture": "Perfect prismatic cleavage; some basal parting; curved break",
+    "heft": "About 5.7; heavy",
+    "transparency": "Translucent; thin fragments can be clear",
+    "tenacity": "Brittle",
+    "habit": "Usually granular or massive; crystals rare",
+    "composition": "ZnO; natural samples may contain Mn",
+    "special": "Rare pale yellow UV fluorescence; not required for identification",
+    "formation": "Rare natural zinc ore mineral, notably in metamorphosed zinc deposits",
+    "uses": "Zinc ore in a few deposits; crystal specimens",
+    "best_clue": "Orange streak and high heft despite moderate hardness",
+    "lookalike": "Sphalerite may have a resinous luster but usually gives a lighter streak and is less dense",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Zincite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/zincite.pdf"
+      }
+    ]
+  },
+  "ulexite": {
+    "color": "Colorless crystals; white to gray fibrous masses",
+    "hardness": "2.5",
+    "streak": "White",
+    "luster": "Glassy on crystals, silky in fibers",
+    "cleavage_fracture": "One perfect cleavage and weaker additional directions; uneven break across fibers",
+    "heft": "About 1.96; light",
+    "transparency": "Transparent to opaque depending on texture",
+    "tenacity": "Brittle",
+    "habit": "Parallel fibers or radiating, cottony nodules",
+    "composition": "NaCaB₅O₆(OH)₆·5H₂O",
+    "special": "Parallel fibers in a suited cut can relay an image; not every specimen does this",
+    "formation": "Evaporitic borate deposits in arid basins",
+    "uses": "Source of boron compounds",
+    "best_clue": "White soft fibers plus reported image transmission where available",
+    "lookalike": "Satin-spar gypsum can look the same. Check supplied hardness (2.5 vs. 1.5–2) or density (1.96 vs. 2.32 g/cm³).",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Ulexite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/ulexite.pdf"
+      },
+      {
+        "title": "UCL: Polished ulexite demonstration",
+        "url": "https://open-education-repository.ucl.ac.uk/308/"
+      }
+    ]
+  },
+  "turquoise": {
+    "color": "Sky blue to green, often with matrix veins",
+    "hardness": "5–6",
+    "streak": "White to pale green-blue",
+    "luster": "Waxy or dull in masses; glassy in rare crystals",
+    "cleavage_fracture": "Cleavage usually unobservable in common masses; small conchoidal or smooth break",
+    "heft": "About 2.9, often lower when porous",
+    "transparency": "Rare crystals transparent; masses translucent to opaque",
+    "tenacity": "Usually brittle",
+    "habit": "Nodules, crusts, veinlets or compact masses",
+    "composition": "CuAl₆(PO₄)₄(OH)₈·4H₂O",
+    "special": "Porosity and matrix are variable; color alone is unreliable",
+    "formation": "Secondary mineral in weathered copper-bearing rocks",
+    "uses": "Jewelry and ornamental inlay",
+    "best_clue": "Blue-green waxy compact mass with reported hardness around 5–6",
+    "lookalike": "Chrysocolla is commonly softer, but silica-enriched material can overlap",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Turquoise",
+        "url": "https://www.handbookofmineralogy.org/pdfs/turquoise.pdf"
+      }
+    ]
+  },
+  "fluorapatite": {
+    "color": "Green, blue, purple, pink, yellow, brown, white or colorless",
+    "hardness": "5",
+    "streak": "White",
+    "luster": "Glassy to slightly resinous",
+    "cleavage_fracture": "Poor cleavage; conchoidal to uneven break",
+    "heft": "About 3.1–3.25",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Hexagonal prisms, tabular crystals, or nodular masses",
+    "composition": "Ca₅(PO₄)₃F",
+    "special": "Some specimens fluoresce; hardness is more consistently useful",
+    "formation": "Igneous and metamorphic rocks, veins, and phosphate-rich sediments",
+    "uses": "Phosphate feedstock",
+    "best_clue": "Hardness 5 with poor cleavage and a possible six-sided prism",
+    "lookalike": "Fluorite is Mohs 4 and has perfect octahedral cleavage; beryl is harder",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Fluorapatite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/fluorapatite.pdf"
+      }
+    ]
+  },
+  "pyromorphite": {
+    "color": "Green, yellow, orange-brown or brown",
+    "hardness": "3.5–4",
+    "streak": "White",
+    "luster": "Resinous to subadamantine",
+    "cleavage_fracture": "Interrupted cleavage; uneven to subconchoidal break",
+    "heft": "About 7.0; very heavy",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Short barrel-like prisms, needle sprays, or botryoidal masses",
+    "composition": "Pb₅(PO₄)₃Cl",
+    "special": "Lead-bearing: use observation or supplied property results; do not generate dust",
+    "formation": "Secondary mineral in oxidized lead deposits",
+    "uses": "Specimens; minor lead ore",
+    "best_clue": "Heavy short hexagonal prisms, often green, with resinous luster",
+    "lookalike": "Vanadinite can have very similar habit and heft; color only suggests, it does not confirm",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Pyromorphite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/pyromorphite.pdf"
+      }
+    ]
+  },
+  "vanadinite": {
+    "color": "Red, orange-red or brown; yellow variants occur",
+    "hardness": "2.5–3",
+    "streak": "White to faintly yellow or red",
+    "luster": "Resinous to subadamantine",
+    "cleavage_fracture": "No useful cleavage; uneven to conchoidal break",
+    "heft": "About 6.9; very heavy",
+    "transparency": "Subtransparent to opaque",
+    "tenacity": "Brittle",
+    "habit": "Short to long hexagonal prisms, sometimes hollow",
+    "composition": "Pb₅(VO₄)₃Cl",
+    "special": "Lead-bearing: use observation or supplied evidence; do not generate dust",
+    "formation": "Oxidized lead deposits, commonly in arid regions",
+    "uses": "Vanadium ore in some deposits and specimens",
+    "best_clue": "Very heavy red-orange hexagonal barrels, where present",
+    "lookalike": "Green or yellow pyromorphite overlaps in habit; use supplied hardness or chemistry",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Vanadinite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/vanadinite.pdf"
+      }
+    ]
+  },
+  "barite": {
+    "color": "White or colorless, also pale yellow, blue, gray or brown",
+    "hardness": "3–3.5",
+    "streak": "White",
+    "luster": "Glassy; pearly cleavage faces",
+    "cleavage_fracture": "Perfect basal cleavage plus other directions; uneven break",
+    "heft": "About 4.5; conspicuously heavy",
+    "transparency": "Transparent to translucent; thick masses may look opaque",
+    "tenacity": "Brittle",
+    "habit": "Tabular or bladed crystals, rosettes, granular masses",
+    "composition": "BaSO₄",
+    "special": "Unusually high density among familiar white, nonmetallic minerals",
+    "formation": "Hydrothermal veins and some sedimentary deposits",
+    "uses": "Weighting agent in drilling fluids",
+    "best_clue": "Soft pale blades with conspicuous heft",
+    "lookalike": "Celestine is typically lighter, near 4.0; color is not enough",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Baryte",
+        "url": "https://www.handbookofmineralogy.org/pdfs/baryte.pdf"
+      }
+    ]
+  },
+  "celestite-celestine": {
+    "color": "Often pale blue, also clear, white, pink or brown",
+    "hardness": "3–3.5",
+    "streak": "White",
+    "luster": "Glassy, pearly along cleavage",
+    "cleavage_fracture": "One perfect direction, others weaker; uneven break",
+    "heft": "About 4.0; heavy",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Tabular to prismatic crystals; geodes and granular masses",
+    "composition": "SrSO₄",
+    "special": "Celestite is an alternative name for celestine",
+    "formation": "Forms in some sedimentary or evaporite-associated deposits and cavities",
+    "uses": "Principal strontium ore",
+    "best_clue": "Pale-blue crystal clusters suggest celestine; confirm with supplied evidence",
+    "lookalike": "Barite has comparable hardness and form but is usually denser; fluorite has octahedral cleavage",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Celestine",
+        "url": "https://www.handbookofmineralogy.org/pdfs/celestine.pdf"
+      }
+    ]
+  },
+  "gypsum": {
+    "color": "Colorless or white; impurities can make it tan, gray or pink",
+    "hardness": "1.5–2, depending on direction",
+    "streak": "White",
+    "luster": "Glassy to pearly; silky in fibrous material",
+    "cleavage_fracture": "One perfect cleavage plus weaker directions; splintery or curved break",
+    "heft": "About 2.3; light",
+    "transparency": "Transparent to translucent; fine masses may look opaque",
+    "tenacity": "Thin cleavage sheets flexible but not elastic",
+    "habit": "Tabular or prismatic crystals, rosettes, fibers or massive grains",
+    "composition": "CaSO₄·2H₂O",
+    "special": "Selenite, satin spar and alabaster are forms of gypsum in this event",
+    "formation": "Common evaporite; some secondary veins, cavities and alteration zones",
+    "uses": "Plaster, drywall, and cement manufacture",
+    "best_clue": "Low hardness, white streak, and often good cleavage",
+    "lookalike": "Halite has cubic cleavage; calcite is harder. Against fibrous ulexite, use supplied hardness or density.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Gypsum",
+        "url": "https://www.handbookofmineralogy.org/pdfs/gypsum.pdf"
+      },
+      {
+        "title": "USGS: Gypsum and anhydrite in the United States",
+        "url": "https://pubs.usgs.gov/mr/33/report.pdf"
+      }
+    ]
+  },
+  "alabaster": {
+    "color": "Usually white; cream, gray or pink impurities possible",
+    "hardness": "About 2 for gypsum alabaster",
+    "streak": "White",
+    "luster": "Dull to waxy in fine masses",
+    "cleavage_fracture": "Individual crystal cleavage rarely apparent; irregular break in the aggregate",
+    "heft": "About 2.3 for gypsum; impurity and porosity vary",
+    "transparency": "Usually translucent at thin edges; thick material may be opaque",
+    "tenacity": "Compact aggregate; sheet-flex behavior is not a useful clue here",
+    "habit": "Fine-grained compact massive gypsum, not obvious sheets or fibers",
+    "composition": "CaSO₄·2H₂O for the gypsum variety",
+    "special": "Historical labels can also use alabaster for calcite stone; this entry is the gypsum form",
+    "formation": "Fine compact masses in gypsum deposits",
+    "uses": "Carving and ornamental objects",
+    "best_clue": "Soft compact fine-grained gypsum, without satin spar’s parallel fibers",
+    "lookalike": "Calcitic alabaster is harder; satin spar is fibrous and selenite is clearly crystalline",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Gypsum",
+        "url": "https://www.handbookofmineralogy.org/pdfs/gypsum.pdf"
+      },
+      {
+        "title": "USGS: Gypsum and anhydrite in the United States",
+        "url": "https://pubs.usgs.gov/mr/33/report.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 336" role="img" aria-labelledby="title">
+  <title id="title">Binary eutectic at sixty mass percent B</title>
+  <style>
+    text {font-family: 'DejaVu Sans', sans-serif; fill:#172e3c; font-size:19px}
+    .axis {fill:none; stroke:#263e4b; stroke-width:2.5}
+    .grid {fill:none; stroke:#b2c2c8; stroke-width:1; stroke-dasharray:5 5}
+    .guide {fill:none; stroke:#365d68; stroke-width:1.6; stroke-dasharray:5 4}
+    .line {fill:none; stroke:#153e4d; stroke-width:3; stroke-linejoin:round}
+    .field {font-weight:700}
+    .small {font-size:16px}
+    .path {fill:none; stroke:#116d70; stroke-width:3.5; stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#116d70"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+<path d="M90 62Q202 108 390 208Q527 123 590 33V208H90Z" fill="#e3eef0"/>
+<rect x="90" y="208" width="500" height="57" fill="#f3efda"/>
+<path d="M90 62Q202 108 390 208Q527 123 590 33M90 208H590" class="line"/>
+<path d="M83 20V265H620" class="axis"/>
+<path d="M240 27V137" class="guide"/>
+<path d="M239 131Q297 157 386 205" class="path" marker-end="url(#arrow)"/>
+<path d="M240 139V265M390 210V265" class="grid"/>
+<circle cx="390" cy="208" r="6" fill="#153e4d"/>
+<text x="20" y="154" transform="rotate(-90 20 154)" text-anchor="middle">Temperature</text>
+<text x="366" y="83" text-anchor="middle" class="field">Liquid</text>
+<text x="153" y="173" text-anchor="middle" class="field">A + liquid</text>
+<text x="544" y="173" text-anchor="middle" class="field">B + liquid</text>
+<text x="172" y="245" text-anchor="middle" class="field">A + B</text>
+<text x="408" y="232" class="small">Eutectic</text>
+<g text-anchor="middle">
+  <text x="90" y="288">0</text><text x="240" y="288">30</text><text x="390" y="288">60</text>
+  <text x="590" y="288">100</text><text x="340" y="320">Component B (mass %)</text>
+</g>
+</svg>

@@ -1,0 +1,270 @@
+{
+  "sources": [
+    {
+      "id": "FS-RULE",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B27–B28, B69"
+    },
+    {
+      "id": "FS-FAQ",
+      "title": "Food Science B official clarifications",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "October 22, 28, 30 and November 2 and 30, 2026"
+    },
+    {
+      "id": "FS-FORM",
+      "title": "2027 Food Science Experiment Form",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Food_Science_Experiment_Form_2027_Fillable.pdf",
+      "locator": "One-page dairy notebook entry form"
+    },
+    {
+      "id": "FS-GOFF",
+      "title": "Composition and Structure: Overview",
+      "author": "Goff, Hill and Ferrer, University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/composition-and-structure-overview/",
+      "locator": "Fat dispersion and milk composition"
+    },
+    {
+      "id": "FS-DAIRY-PHYSICS",
+      "title": "Dairy Chemistry and Physics",
+      "author": "University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/part/dairy-chemistry-and-physics/",
+      "locator": "Composition, heat and physical properties"
+    },
+    {
+      "id": "FS-PROTEINS",
+      "title": "Milk Proteins and Casein Micelles",
+      "author": "University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/milk-proteins-caseins-casein-micelles-whey-proteins-enzymes/",
+      "locator": "Casein aggregation, whey proteins and heat"
+    },
+    {
+      "id": "FS-LACTOSE",
+      "title": "Lactose",
+      "author": "University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/lactose/",
+      "locator": "Disaccharide structure, hydrolysis and freezing"
+    },
+    {
+      "id": "FS-BUTTER",
+      "title": "Butter Manufacture",
+      "author": "University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/butter-manufacture/",
+      "locator": "Emulsion inversion, crystallization and churning"
+    },
+    {
+      "id": "FS-CULTURE",
+      "title": "Cultured Dairy Products and Cheese",
+      "author": "University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/cultured-dairy-products-and-cheese/",
+      "locator": "Acid, rennet and yogurt"
+    },
+    {
+      "id": "FS-ICE",
+      "title": "Structure from the Ice Crystals",
+      "author": "Douglas Goff, University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/icecreamtechnologyebook/chapter/structure-from-the-ice-crystals/",
+      "locator": "Ice crystals and freeze concentration"
+    },
+    {
+      "id": "FS-FREEZE",
+      "title": "Theoretical Aspects of the Freezing Process",
+      "author": "Douglas Goff, University of Guelph",
+      "url": "https://books.lib.uoguelph.ca/icecreamtechnologyebook/chapter/theoretical-aspects-of-the-freezing-process/",
+      "locator": "Freezing curves, nucleation and crystal growth"
+    },
+    {
+      "id": "FS-OPENSTAX",
+      "title": "Chemistry 2e: Colligative Properties",
+      "author": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+      "locator": "Dilute freezing point model"
+    },
+    {
+      "id": "FS-BIOMOLECULES",
+      "title": "Biology 2e · Biological macromolecules",
+      "author": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/biology-2e/pages/3-introduction",
+      "locator": "Carbohydrates, lipids and proteins"
+    },
+    {
+      "id": "FS-ESTERS",
+      "title": "Organic Chemistry · Carboxylic acid derivatives",
+      "author": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/organic-chemistry/pages/21-3-reactions-of-carboxylic-acids",
+      "locator": "Fischer esterification"
+    },
+    {
+      "id": "FS-OMEGA",
+      "title": "Omega-3 Fatty Acids",
+      "author": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+      "locator": "Linoleic and alpha-linolenic acids"
+    },
+    {
+      "id": "FS-MAILLARD",
+      "title": "Effect of heating on Maillard reactions in milk",
+      "author": "M. A. J. S. van Boekel",
+      "url": "https://doi.org/10.1016/S0308-8146(98)00075-2",
+      "locator": "Lactose and lysine reaction partners"
+    },
+    {
+      "id": "FS-MUN",
+      "title": "Characterization of premium soft ice creams produced from Jersey and Holstein milk",
+      "author": "Ji-Woo Mun and colleagues",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12995000/",
+      "locator": "Meltdown methods and Table 4, 2026"
+    },
+    {
+      "id": "FS-MUSE",
+      "title": "Ice Cream Structural Elements that Affect Melting Rate and Hardness",
+      "author": "M. R. Muse and R. W. Hartel",
+      "url": "https://doi.org/10.3168/jds.S0022-0302(04)73135-5",
+      "locator": "Ice structure, air and fat comparisons"
+    },
+    {
+      "id": "FS-MILK",
+      "title": "21 CFR 131.110 · Milk",
+      "author": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-131/subpart-B/section-131.110",
+      "locator": "Milkfat and nonfat solids minima"
+    },
+    {
+      "id": "FS-CREAM",
+      "title": "21 CFR 131.150 · Heavy cream",
+      "author": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-131/subpart-B/section-131.150",
+      "locator": "Minimum milkfat"
+    },
+    {
+      "id": "FS-HALF",
+      "title": "21 CFR 131.180 · Half-and-half",
+      "author": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-131/subpart-B/section-131.180",
+      "locator": "Milkfat interval"
+    },
+    {
+      "id": "FS-BUTTER-US",
+      "title": "21 U.S.C. 321a · Butter",
+      "author": "Office of the Law Revision Counsel",
+      "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title21-section321a&num=0&edition=prelim",
+      "locator": "Minimum milkfat"
+    },
+    {
+      "id": "FS-ICE-US",
+      "title": "21 CFR 135.110 · Ice cream and frozen custard",
+      "author": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-135/subpart-B/section-135.110",
+      "locator": "Plain milkfat minimum and flavor provisions"
+    },
+    {
+      "id": "FS-CLAIMS",
+      "title": "21 CFR 101.62 · Nutrient content claims",
+      "author": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-D/section-101.62",
+      "locator": "Fat-free and reduced-fat conditions"
+    },
+    {
+      "id": "FS-LABEL-ORDER",
+      "title": "21 CFR 101.4 · Food designation of ingredients",
+      "author": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
+      "locator": "Paragraph a, ingredient order"
+    },
+    {
+      "id": "FS-FDA-LABEL",
+      "title": "Changes to the Nutrition Facts Label",
+      "author": "Food and Drug Administration",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/changes-nutrition-facts-label",
+      "locator": "Serving size, added sugar and required nutrients"
+    },
+    {
+      "id": "FS-FDA-DV",
+      "title": "Nutrition and Supplement Facts Labels",
+      "author": "Food and Drug Administration",
+      "url": "https://www.fda.gov/media/117402/download",
+      "locator": "p. 29, daily reference amounts"
+    },
+    {
+      "id": "FS-FDA-ALLERGY",
+      "title": "Food allergen labeling questions and answers",
+      "author": "Food and Drug Administration",
+      "url": "https://www.fda.gov/food/food-allergensgluten-free-guidance-documents-regulatory-information/frequently-asked-questions-food-allergen-labeling-guidance-industry",
+      "locator": "Milk ingredient and allergen labeling"
+    },
+    {
+      "id": "FS-FDA-PLANT",
+      "title": "Plant-Based Milk and Animal Food Alternatives",
+      "author": "Food and Drug Administration",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/plant-based-milk-alternatives-pbma",
+      "locator": "Draft plant milk naming guidance status"
+    },
+    {
+      "id": "FS-ODS-CAL",
+      "title": "Calcium fact sheet",
+      "author": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/",
+      "locator": "Table 1, ages 9–18"
+    },
+    {
+      "id": "FS-ODS-D",
+      "title": "Vitamin D fact sheet",
+      "author": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+      "locator": "Table 2, ages 9–18"
+    },
+    {
+      "id": "FS-ODS-P",
+      "title": "Phosphorus fact sheet",
+      "author": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/",
+      "locator": "Table 1, ages 9–18"
+    },
+    {
+      "id": "FS-ODS-B12",
+      "title": "Vitamin B12 fact sheet",
+      "author": "NIH Office of Dietary Supplements",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "locator": "Physiologic roles and food sources"
+    },
+    {
+      "id": "FS-NIDDK",
+      "title": "Symptoms & Causes of Lactose Intolerance",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes",
+      "locator": "Intolerance mechanism versus allergy"
+    },
+    {
+      "id": "FS-PMO",
+      "title": "Grade A Pasteurized Milk Ordinance, 2023 revision",
+      "author": "Food and Drug Administration",
+      "url": "https://www.fda.gov/media/180975/download",
+      "locator": "Item 16p, dairy heat treatment"
+    },
+    {
+      "id": "FS-FDA-METHOD",
+      "title": "Dairy product manufacturers, attachment 1-4",
+      "author": "Food and Drug Administration",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/dairy-product-manufacturers-attachment-1-4",
+      "locator": "Pasteurization time–temperature example"
+    },
+    {
+      "id": "FS-NCCIH",
+      "title": "Probiotics: Usefulness and Safety",
+      "author": "National Center for Complementary and Integrative Health",
+      "url": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety",
+      "locator": "Viability, product differences and evidence"
+    },
+    {
+      "id": "FS-USDA",
+      "title": "Labeling Organic Products",
+      "author": "USDA Agricultural Marketing Service",
+      "url": "https://www.ams.usda.gov/rules-regulations/organic/labeling",
+      "locator": "95 percent organic category"
+    }
+  ]
+}

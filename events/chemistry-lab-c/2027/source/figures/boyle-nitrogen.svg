@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="284" viewBox="0 0 760 284" role="img" aria-labelledby="title description">
+  <title id="title">Nitrogen pressure times volume at each syringe setting</title>
+  <desc id="description">Eleven pressure–volume products from John Eix’s student data. The full volume keeps PV near 6.44 kPa·L for ten settings, but the last point at 30 mL departs from the group.</desc>
+  <rect width="760" height="284" fill="#f4f8f7" />
+  <circle cx="100" cy="20" r="4.50" fill="#006b69" />
+  <text x="112" y="25" text-anchor="start" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">Syringe plus gauge</text>
+  <polygon points="307.00,15.00 312.00,20.00 307.00,25.00 302.00,20.00" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <text x="320" y="25" text-anchor="start" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">Syringe only</text>
+  <line x1="491" y1="20" x2="527" y2="20" stroke="#006b69" stroke-width="1.90" stroke-dasharray="6 4" />
+  <text x="535" y="25" text-anchor="start" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">First ten corrected, mean</text>
+  <text x="85" y="51" text-anchor="start" font-size="18" fill="#153440" font-family="DejaVu Sans, sans-serif">PV (kPa·L)</text>
+  <line x1="85" y1="216.69" x2="736" y2="216.69" stroke="#afc4c5" stroke-width="1.40" />
+  <text x="72" y="221.69" text-anchor="end" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">5.2</text>
+  <line x1="85" y1="175.44" x2="736" y2="175.44" stroke="#afc4c5" stroke-width="1.40" />
+  <text x="72" y="180.44" text-anchor="end" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">5.6</text>
+  <line x1="85" y1="134.19" x2="736" y2="134.19" stroke="#afc4c5" stroke-width="1.40" />
+  <text x="72" y="139.19" text-anchor="end" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">6.0</text>
+  <line x1="85" y1="92.94" x2="736" y2="92.94" stroke="#afc4c5" stroke-width="1.40" />
+  <text x="72" y="97.94" text-anchor="end" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">6.4</text>
+  <line x1="85" y1="72.31" x2="736" y2="72.31" stroke="#afc4c5" stroke-width="1.40" />
+  <text x="72" y="77.31" text-anchor="end" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">6.6</text>
+  <line x1="102.00" y1="227" x2="102.00" y2="233" stroke="#153440" stroke-width="1.40" />
+  <text x="102.00" y="250" text-anchor="middle" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">30</text>
+  <line x1="225.40" y1="227" x2="225.40" y2="233" stroke="#153440" stroke-width="1.40" />
+  <text x="225.40" y="250" text-anchor="middle" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">36</text>
+  <line x1="348.80" y1="227" x2="348.80" y2="233" stroke="#153440" stroke-width="1.40" />
+  <text x="348.80" y="250" text-anchor="middle" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">42</text>
+  <line x1="472.20" y1="227" x2="472.20" y2="233" stroke="#153440" stroke-width="1.40" />
+  <text x="472.20" y="250" text-anchor="middle" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">48</text>
+  <line x1="595.60" y1="227" x2="595.60" y2="233" stroke="#153440" stroke-width="1.40" />
+  <text x="595.60" y="250" text-anchor="middle" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">54</text>
+  <line x1="719.00" y1="227" x2="719.00" y2="233" stroke="#153440" stroke-width="1.40" />
+  <text x="719.00" y="250" text-anchor="middle" font-size="16" fill="#153440" font-family="DejaVu Sans, sans-serif">60</text>
+  <line x1="85" y1="62" x2="85" y2="227" stroke="#153440" stroke-width="1.80" />
+  <line x1="85" y1="227" x2="736" y2="227" stroke="#153440" stroke-width="1.80" />
+  <line x1="85" y1="88.50" x2="736" y2="88.50" stroke="#006b69" stroke-width="1.90" stroke-dasharray="6 4" />
+  <circle cx="719.00" cy="82.55" r="4.50" fill="#006b69" />
+  <polygon points="719.00,122.38 724.00,127.38 719.00,132.38 714.00,127.38" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="657.30" cy="91.70" r="4.50" fill="#006b69" />
+  <polygon points="657.30,133.09 662.30,138.09 657.30,143.09 652.30,138.09" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="595.60" cy="91.00" r="4.50" fill="#006b69" />
+  <polygon points="595.60,134.82 600.60,139.82 595.60,144.82 590.60,139.82" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="533.90" cy="96.54" r="4.50" fill="#006b69" />
+  <polygon points="533.90,142.58 538.90,147.58 533.90,152.58 528.90,147.58" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="472.20" cy="86.31" r="4.50" fill="#006b69" />
+  <polygon points="472.20,136.12 477.20,141.12 472.20,146.12 467.20,141.12" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="410.50" cy="86.42" r="4.50" fill="#006b69" />
+  <polygon points="410.50,139.55 415.50,144.55 410.50,149.55 405.50,144.55" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="348.80" cy="88.78" r="4.50" fill="#006b69" />
+  <polygon points="348.80,145.46 353.80,150.46 348.80,155.46 343.80,150.46" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="287.10" cy="87.16" r="4.50" fill="#006b69" />
+  <polygon points="287.10,148.28 292.10,153.28 287.10,158.28 282.10,153.28" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="225.40" cy="85.49" r="4.50" fill="#006b69" />
+  <polygon points="225.40,151.71 230.40,156.71 225.40,161.71 220.40,156.71" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="163.70" cy="89.02" r="4.50" fill="#006b69" />
+  <polygon points="163.70,160.56 168.70,165.56 163.70,170.56 158.70,165.56" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <circle cx="102.00" cy="136.23" r="4.50" fill="#006b69" />
+  <polygon points="102.00,208.54 107.00,213.54 102.00,218.54 97.00,213.54" fill="#f4f8f7" stroke="#a54029" stroke-width="2.30" />
+  <text x="410" y="274" text-anchor="middle" font-size="18" fill="#153440" font-family="DejaVu Sans, sans-serif">Indicated syringe volume (mL)</text>
+</svg>

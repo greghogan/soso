@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img"><title>Three positions of the bottle footprint</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="326" y="26" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#a45522" text-anchor="start" font-weight="normal">Near tape edge</text>
+<line x1="314" y1="31" x2="314" y2="249" stroke="#a45522" stroke-width="2"/>
+<line x1="136" y1="69" x2="441" y2="69" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="314" y="42" width="10" height="54" rx="0" fill="#f3d3a0" stroke="none" stroke-width="1.8"/>
+<circle cx="238" cy="69" r="20" fill="#e8f3ef" stroke="#176c6c" stroke-width="2"/>
+<line x1="314" y1="42" x2="314" y2="96" stroke="#a45522" stroke-width="2"/>
+<text x="16" y="74" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="bold">Short</text>
+<text x="462" y="74" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Front side controls</text>
+<line x1="314" y1="97" x2="258" y2="97" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="136" y1="143" x2="441" y2="143" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="314" y="116" width="10" height="54" rx="0" fill="#f3d3a0" stroke="none" stroke-width="1.8"/>
+<circle cx="319" cy="143" r="20" fill="#e8f3ef" stroke="#176c6c" stroke-width="2"/>
+<line x1="314" y1="116" x2="314" y2="170" stroke="#a45522" stroke-width="2"/>
+<text x="16" y="148" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="bold">Straddling</text>
+<text x="462" y="148" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Use the smaller of the two gaps</text>
+<line x1="314" y1="171" x2="299" y2="171" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="314" y1="115" x2="339" y2="115" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="136" y1="217" x2="441" y2="217" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="314" y="190" width="10" height="54" rx="0" fill="#f3d3a0" stroke="none" stroke-width="1.8"/>
+<circle cx="395" cy="217" r="20" fill="#e8f3ef" stroke="#176c6c" stroke-width="2"/>
+<line x1="314" y1="190" x2="314" y2="244" stroke="#a45522" stroke-width="2"/>
+<text x="16" y="222" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="bold">Fully beyond</text>
+<text x="462" y="222" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Rear side controls and earns −20</text>
+<line x1="314" y1="245" x2="375" y2="245" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

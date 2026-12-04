@@ -1,0 +1,3211 @@
+{
+  "published_year": 2027,
+  "events": [
+    {
+      "slug": "anatomy-and-physiology-b",
+      "year": 2027,
+      "name": "Anatomy & Physiology B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/anatomy-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/figures/adaptive-branches.svg",
+        "source/figures/airway-route.svg",
+        "source/figures/anatomy-cover.svg",
+        "source/figures/breathing-pressure.svg",
+        "source/figures/digestive-routes.svg",
+        "source/figures/immune-routes.svg",
+        "source/figures/lining-comparison.svg",
+        "source/figures/lung-volumes.svg",
+        "source/figures/observed-spirometry.svg",
+        "source/figures/oxygen-binding.svg"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual, B3, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      },
+      "photo_asset_globs": [
+        "assets/observations/*.jpg"
+      ]
+    },
+    {
+      "slug": "anatomy-and-physiology-c",
+      "year": 2027,
+      "name": "Anatomy & Physiology C",
+      "division": "C",
+      "build_dependencies": [
+        "events/anatomy-and-physiology-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/anatomy-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/reference.tex",
+        "source/figures/flow-volume-models.svg",
+        "source/figures/peritoneal-section.svg",
+        "source/figures/biliary-locations.svg"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C manual, C3, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      }
+    },
+    {
+      "slug": "botany-b",
+      "year": 2027,
+      "name": "Botany B",
+      "division": "B",
+      "build_dependencies": [
+        "events/anatomy-and-physiology-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/botany-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/reference.tex",
+        "source/figures/botany-cover.svg",
+        "source/figures/land-plant-tree.svg"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual, B11, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      },
+      "photo_asset_globs": [
+        "assets/specimens/*.jpg"
+      ]
+    },
+    {
+      "slug": "botany-c",
+      "year": 2027,
+      "name": "Botany C",
+      "division": "C",
+      "build_dependencies": [
+        "events/anatomy-and-physiology-b/2027",
+        "events/botany-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/botany-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/reference.tex"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C manual, C13, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      }
+    },
+    {
+      "slug": "solar-system-b",
+      "year": 2027,
+      "name": "Solar System B",
+      "division": "B",
+      "build": [
+        [
+          "source/build_study.py"
+        ],
+        [
+          "source/build_web.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "source/build_web.py"
+      ],
+      "required_inputs": [
+        "source/reader-metadata/README.txt",
+        "source/reader-metadata/ATTRIBUTION.txt"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/index.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 2,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual, B55, 2.b",
+        "notes": "No annotations or labels affixed. Lamination or sheet protectors sealed with tape are permitted."
+      },
+      "photo_asset_globs": [
+        "assets/illustrations/*.jxl",
+        "assets/observations/*.jpg"
+      ]
+    },
+    {
+      "slug": "thermodynamics-b",
+      "year": 2027,
+      "name": "Thermodynamics B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/interactives/runtime/geometry.html",
+        "source/interactives/runtime/heat-flow.html",
+        "source/interactives/runtime/geometry.js",
+        "source/interactives/runtime/heat-flow.js",
+        "source/interactives/runtime/model.js",
+        "source/interactives/runtime/interactive.css"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/geometry.html",
+          "title": "Apparatus geometry",
+          "description": "Adjust the collector and check fit and cup clearance."
+        },
+        {
+          "path": "web/interactives/heat-flow.html",
+          "title": "Heat flow",
+          "description": "Change energy inputs and compare heating curves."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division B manual, B56, 2.c",
+        "notes": "Paper collection; binders, books, notebooks, folders, protectors, lamination, tabs and labels permitted. Pages may be removed during the event."
+      },
+      "photo_asset_globs": [
+        "assets/illustrations/calorimetry-cover.jxl"
+      ]
+    },
+    {
+      "slug": "water-quality-b",
+      "year": 2027,
+      "name": "Water Quality B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/organisms.json",
+        "source/interactives/runtime/practice.html",
+        "source/interactives/runtime/calibration.html",
+        "source/interactives/runtime/monitoring.html"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/practice.html",
+          "title": "Reef identification practice",
+          "description": "Use diagnostic evidence before revealing each organism name."
+        },
+        {
+          "path": "web/interactives/calibration.html",
+          "title": "Calibration and uncertainty",
+          "description": "Interpolate a measured reading and test the result against a calibration curve."
+        },
+        {
+          "path": "web/interactives/monitoring.html",
+          "title": "Read a monitoring dataset",
+          "description": "Distinguish a supported inference from an untested explanation."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B Water Quality, section 2.c (B59)",
+        "notes": "One sheet per team, both sides usable. Lamination or a sheet protector is permitted. Affixed labels and extra sheets are prohibited."
+      },
+      "photo_asset_globs": [
+        "assets/illustrations/*.jxl",
+        "assets/organisms/*.jxl",
+        "assets/supplemental/*.jxl",
+        "assets/supplemental/*.jpg"
+      ]
+    },
+    {
+      "slug": "water-quality-c",
+      "year": 2027,
+      "name": "Water Quality C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/water-quality-study.json",
+        "source/water-quality-build.json",
+        "source/exam-reference/reference.tex",
+        "source/interactives/runtime/profiles.html",
+        "assets/diagrams/chesapeake-profiles.svg"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/practice.html",
+          "title": "Reef identification practice",
+          "description": "Use diagnostic evidence before revealing each organism name."
+        },
+        {
+          "path": "web/interactives/calibration.html",
+          "title": "Calibration and uncertainty",
+          "description": "Interpolate a measured reading and test the result against a calibration curve."
+        },
+        {
+          "path": "web/interactives/monitoring.html",
+          "title": "Read a monitoring dataset",
+          "description": "Distinguish a supported inference from an untested explanation."
+        },
+        {
+          "path": "web/interactives/profiles.html",
+          "title": "Compare two observed Chesapeake Bay profiles",
+          "description": "Use paired depth measurements to estimate how far low oxygen moved between two visits."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C Water Quality, section 2.c (C60)",
+        "notes": "One sheet per team, both sides usable. Lamination or a sheet protector is permitted. Affixed labels and extra sheets are prohibited."
+      },
+      "build_dependencies": [
+        "events/water-quality-b/2027"
+      ]
+    },
+    {
+      "slug": "remote-sensing-b",
+      "year": 2027,
+      "name": "Remote Sensing B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/remote-sensing-study.json",
+        "source/interactives/runtime/compare.html",
+        "source/interactives/runtime/compare.js",
+        "source/interactives/runtime/station.css",
+        "source/exam-reference/atlas.json",
+        "source/exam-reference/reference.tex",
+        "assets/observations/kellogg-west-topo.png",
+        "assets/observations/napa-afterslip.png",
+        "source/create-map-excerpts.py"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/compare.html",
+          "title": "Sacramento Valley change station",
+          "description": "Compare two Landsat views and distinguish what changed from what the imagery can prove."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division B manual, B39, §2.d",
+        "binder": {
+          "type": "three-ring",
+          "limit": 1,
+          "pages_attached": true,
+          "pages_removable_at_lab_stations": false
+        },
+        "notes": "One three-ring binder of any size per team. Protectors, lamination, tabs, and labels permitted. Do not remove pages during rotation through laboratory stations involving samples, specimens, or displays."
+      },
+      "photo_asset_globs": [
+        "assets/observations/*.jxl",
+        "assets/observations/maria-goes.png",
+        "assets/observations/mamore-*.png"
+      ]
+    },
+    {
+      "slug": "boomilever-b",
+      "year": 2027,
+      "name": "Boomilever B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/boomilever-build.json",
+        "assets/diagrams/boom-template-failures.svg",
+        "source/source-registry.json",
+        "source/interactives/runtime/score.html",
+        "source/interactives/runtime/score.js",
+        "source/interactives/runtime/score.css"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/score.html",
+          "title": "Scoring and design explorer",
+          "description": "Compare trial efficiencies and separate wall contact, held load, and bonus eligibility."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division B manual, B5–B6, §§1–2 and 4–5",
+        "notes": "Competition assesses the structure and load test; no written exam."
+      }
+    },
+    {
+      "slug": "boomilever-c",
+      "year": 2027,
+      "name": "Boomilever C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/boomilever-build.json",
+        "source/source-registry.json",
+        "source/interactives/runtime/score.html",
+        "assets/diagrams/boom-c-fit.svg",
+        "assets/diagrams/boom-c-baseline.svg",
+        "assets/diagrams/boom-c-yoke.svg",
+        "source/season-history.md"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/score.html",
+          "title": "Division C scoring and wall reactions",
+          "description": "Compare the 7,500 g bonus with the larger reaction from the shallower wall contact."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division C manual, C7–C8, §§1–2 and 4–5",
+        "notes": "Check-in and load test assess a device and construction knowledge."
+      },
+      "build_dependencies": [
+        "events/boomilever-b/2027"
+      ]
+    },
+    {
+      "slug": "experimental-design-b",
+      "year": 2027,
+      "name": "Experimental Design B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/experimental-design-study.json",
+        "source/source-registry.json",
+        "source/interactives/runtime/practice.html",
+        "source/interactives/runtime/practice.js",
+        "source/interactives/runtime/practice.css",
+        "assets/diagrams/ed-wick-setup.svg",
+        "source/season-history.md"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/practice.html",
+          "title": "Timed design and analysis practice",
+          "description": "Open the wicking records at the timed handoff, then practice reporting a lower bound and interpreting an unusual ramp result."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division B manual, B25, §§1–3",
+        "notes": "On-site experiment and supervisor-supplied student report. No team reference in the allowed-materials list."
+      }
+    },
+    {
+      "slug": "experimental-design-c",
+      "year": 2027,
+      "name": "Experimental Design C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/experimental-design-study.json",
+        "source/source-registry.json",
+        "source/interactives/runtime/practice.html",
+        "source/interactives/runtime/practice.js",
+        "source/interactives/runtime/practice-c.css",
+        "assets/diagrams/ed-c-beam-setup.svg",
+        "assets/diagrams/ed-c-beam-graph.svg",
+        "source/season-history.md"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/practice.html",
+          "title": "Timed cantilever investigation",
+          "description": "Plan four levels, open the raw records at the timed handoff, and evaluate a documented clamp slip."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division C manual, C33, §§1–3",
+        "notes": "On-site experiment and a report form supplied by the supervisor. The permitted materials list provides no team reference."
+      },
+      "build_dependencies": [
+        "events/experimental-design-b/2027"
+      ]
+    },
+    {
+      "slug": "rocks-and-minerals-b",
+      "year": 2027,
+      "name": "Rocks and Minerals B",
+      "division": "B",
+      "build": [
+        [
+          "source/build.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "source/build.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/rocks-and-minerals-study.json",
+        "assets/diagrams/stations-section.svg",
+        "assets/specimens/iodp-374-s11-greywacke-ppl.png",
+        "assets/specimens/iodp-374-s26-arkose-ppl.png",
+        "assets/specimens/chen-sandstone-microcracks-fig15.png",
+        "assets/specimens/cenieh-quartz-arenite-50x.png",
+        "assets/specimens/cenieh-quartzite-50x.png",
+        "assets/specimens/opal-gemselect-angle-a.png",
+        "assets/specimens/opal-gemselect-angle-b.png",
+        "source/specimens.json",
+        "source/practice-stations.json",
+        "source/photo-stations.json",
+        "source/interactives/runtime/reference.html",
+        "source/interactives/runtime/reference.js",
+        "source/interactives/runtime/reference.css",
+        "source/exam-reference/atlas.json",
+        "source/exam-reference/color-index.json",
+        "source/exam-reference/specimen-photo-sources.json",
+        "source/exam-reference/duplex.py",
+        "source/exam-reference/specimen-properties/minerals-a.json",
+        "source/exam-reference/specimen-properties/minerals-b.json",
+        "source/exam-reference/specimen-properties/minerals-c.json",
+        "source/exam-reference/specimen-properties/rocks.json",
+        "source/exam-reference/reference.tex"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/reference.html",
+          "title": "Specimen index and practice",
+          "description": "Find diagnostic clues and practice comparing real specimens and close lookalikes."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division B manual, B41, §§2.d–h",
+        "binder": {
+          "type": "three-ring",
+          "limit": 1,
+          "pages_attached": true,
+          "pages_removable_at_lab_stations": false
+        },
+        "notes": "A separate commercially produced field guide may be tabbed and annotated. One separately carried official 2027 list may be annotated and is the station-removal exception. No team samples."
+      },
+      "photo_asset_globs": [
+        "assets/specimens/*.jxl",
+        "assets/specimens/*.jpg"
+      ]
+    },
+    {
+      "slug": "circuit-lab-b",
+      "year": 2027,
+      "name": "Circuit Lab B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/circuit-lab-study.json",
+        "source/source-registry.json",
+        "source/figures/220-ohm-topologies.svg",
+        "source/figures/kirchhoff-bridge.svg",
+        "source/figures/matched-led-circuits.svg",
+        "source/figures/relay-two-loops.svg",
+        "source/figures/three-way-switch.svg",
+        "source/figures/nand-mux.svg",
+        "source/figures/breadboard-divider.svg",
+        "source/figures/midpoint-fields.svg",
+        "source/figures/junction-bias.svg",
+        "source/figures/led-load-line.svg",
+        "source/interactives/runtime/meter.html",
+        "source/interactives/runtime/meter.css",
+        "source/interactives/runtime/meter.js",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/figures/loaded-divider-probes.svg"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/meter.html",
+          "title": "Divider fault station",
+          "description": "Choose probe nodes, log signed readings, and separate three single faults."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "sides_per_sheet": 2,
+        "rule_source": "2027 Division B manual, Circuit Lab B, §2.c",
+        "allocation": "team",
+        "sheet_limit": null,
+        "paper_size": "any",
+        "notes": "Paper collection; tabbed, labeled, and removable pages permitted."
+      },
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      }
+    },
+    {
+      "slug": "roller-coaster-b",
+      "year": 2027,
+      "name": "Roller Coaster B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/roller-coaster-build.json",
+        "source/source-registry.json",
+        "source/interactives/runtime/run-score.html",
+        "source/interactives/runtime/run-score.js",
+        "source/figures/baseline-plan.svg",
+        "source/figures/device-envelope.svg",
+        "source/figures/finish-crossing.svg",
+        "source/figures/loop-height.svg",
+        "source/figures/roller-build-cover.svg",
+        "source/figures/roller-track-choices.svg",
+        "source/figures/roller-type2-travel.svg",
+        "source/figures/three-pad-leveling.svg",
+        "source/figures/timing-insert.svg",
+        "source/figures/track-joint.svg",
+        "source/figures/two-rail-contact.svg",
+        "source/figures/type1-drum.svg",
+        "source/figures/type1-handoff-states.svg"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/run-score.html",
+          "title": "Run scoring lab",
+          "description": "Compare a finish, a stall, and different elevator or loop results."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division B manual, B46–B48, §§1–2 and 4–5",
+        "notes": "Device testing event; no written exam."
+      }
+    },
+    {
+      "slug": "ping-pong-parachute-b",
+      "name": "Ping Pong Parachute B",
+      "year": 2027,
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/parachute-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/parachute-cover.svg",
+        "assets/diagrams/parachute-fit.svg",
+        "assets/diagrams/parachute-pattern.svg",
+        "assets/diagrams/parachute-phases.svg",
+        "assets/diagrams/parachute-sightline.svg",
+        "source/interactives/runtime/flight.css",
+        "source/interactives/runtime/flight.html",
+        "source/interactives/runtime/flight.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/flight.html",
+          "title": "Flight scoring and canopy descent",
+          "description": "Score two recorded flights and compare steady descent after a canopy opens."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division B manual, B37–B38, §§1–2 and 5–6",
+        "notes": "Flight competition. The required practice log records actual prior flights and supports the pressure decision."
+      }
+    },
+    {
+      "slug": "ping-pong-parachute-c",
+      "name": "Ping Pong Parachute C",
+      "year": 2027,
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/parachute-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/flight.html",
+          "title": "Flight scoring and canopy descent",
+          "description": "Score two recorded flights and compare steady descent after a canopy opens."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division C manual, C46–C47, §§1–2 and 5–6",
+        "notes": "Flight competition. The required practice log records actual prior flights and supports the pressure decision."
+      },
+      "build_dependencies": [
+        "events/ping-pong-parachute-b/2027"
+      ]
+    },
+    {
+      "slug": "write-it-do-it-b",
+      "name": "Write It Do It B",
+      "year": 2027,
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/widi-study.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/bridge-station.svg",
+        "assets/diagrams/clips-station.svg",
+        "assets/diagrams/connection-score.svg",
+        "assets/diagrams/frame-check.svg",
+        "assets/diagrams/widi-cover.svg",
+        "source/interactives/runtime/practice.css",
+        "source/interactives/runtime/practice.html",
+        "source/interactives/runtime/practice.js",
+        "source/interactives/runtime/stations.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Practice stations",
+      "models": [
+        {
+          "path": "web/interactives/practice.html",
+          "title": "Blind-build practice stations",
+          "description": "Prepare two timed physical builds with separate role sheets and itemized keys."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division B manual, Write It Do It B61 §2"
+      }
+    },
+    {
+      "slug": "elastic-launched-glider-b",
+      "name": "Elastic Launched Glider B",
+      "year": 2027,
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/glider-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/airframe.svg",
+        "assets/diagrams/alignment.svg",
+        "assets/diagrams/glider-cover.svg",
+        "assets/diagrams/inspection.svg",
+        "assets/diagrams/launch-hook.svg",
+        "assets/diagrams/phases.svg",
+        "source/interactives/runtime/flight.js",
+        "source/interactives/runtime/rehearsal.css",
+        "source/interactives/runtime/rehearsal.html",
+        "source/interactives/runtime/rehearsal.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Flight rehearsal",
+      "models": [
+        {
+          "path": "web/interactives/rehearsal.html",
+          "title": "Flight rehearsal",
+          "description": "Determine which three flights count, practice official timer readings and estimate steady sink rate."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division B manual, B22–B24, §§1–2 and 5",
+        "notes": "Device event. Flight logs are permitted for the scoring bonus. No written exam."
+      }
+    },
+    {
+      "slug": "scrambler-b",
+      "name": "Scrambler B",
+      "year": 2027,
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/scrambler-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/brake-travel.svg",
+        "assets/diagrams/can-plan.svg",
+        "assets/diagrams/deck.svg",
+        "assets/diagrams/egg-seat.svg",
+        "assets/diagrams/envelope.svg",
+        "assets/diagrams/launcher-drive.svg",
+        "assets/diagrams/off-center.svg",
+        "assets/diagrams/scrambler-cover.svg",
+        "source/interactives/runtime/rehearsal.css",
+        "source/interactives/runtime/rehearsal.html",
+        "source/interactives/runtime/rehearsal.js",
+        "source/interactives/runtime/scrambler.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Run score and can route",
+      "models": [
+        {
+          "path": "web/interactives/rehearsal.html",
+          "title": "Run score and can route",
+          "description": "Compare run scores, plan an initial can route and estimate the brake nut setting."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division B manual, B49–B51, §§1–2 and 4.a",
+        "notes": "Device event. Teams may consult papers they impounded. No written exam."
+      }
+    },
+    {
+      "slug": "food-science-b",
+      "year": 2027,
+      "name": "Food Science B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/figures/bag-heat.svg",
+        "source/figures/butter-inversion.svg",
+        "source/figures/curd-formation.svg",
+        "source/figures/fat-bonds.svg",
+        "source/figures/food-science-cover.svg",
+        "source/figures/height-repeat.svg",
+        "source/figures/melt-observed.svg",
+        "source/figures/milk-phases.svg",
+        "source/figures/molecule-map.svg",
+        "source/food-science-study.json",
+        "source/guide-config.json",
+        "source/interactives/runtime/bench.css",
+        "source/interactives/runtime/bench.html",
+        "source/interactives/runtime/bench.js",
+        "source/observations/mun-2026-melt.csv",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Dairy bench rehearsal",
+      "models": [
+        {
+          "path": "web/interactives/bench.html",
+          "title": "Dairy bench rehearsal",
+          "description": "Time the three tasks, evaluate modeled results, and compute the full competition score."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "participant",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual B27, §2.c, and official October 28 FAQ",
+        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two."
+      }
+    },
+    {
+      "slug": "crime-busters-b",
+      "year": 2027,
+      "name": "Crime Busters B",
+      "division": "B",
+      "build": [
+        [
+          "source/build.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "source/build.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/build.py",
+        "source/crime-busters-study.json",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/figures/bench-wells.svg",
+        "source/figures/case-chromatogram.svg",
+        "source/figures/case-shoes.svg",
+        "source/figures/chromatogram.svg",
+        "source/figures/crime-busters-cover.svg",
+        "source/figures/dna-loci.svg",
+        "source/figures/fingerprint-classes.svg",
+        "source/figures/spatter-direction.svg",
+        "source/guide-config.json",
+        "source/interactives/runtime/field-case.css",
+        "source/interactives/runtime/field-case.html",
+        "source/interactives/runtime/field-case.js",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "photo_asset_globs": ["source/photos/*"],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Timed evidence case",
+      "models": [
+        {
+          "path": "web/interactives/field-case.html",
+          "title": "The missing calibration tile",
+          "description": "Work a timed 100-point case using chemistry, trace comparisons, ink and a fresh corridor impression."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "participant",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual B16, §2.c, and official October 19 and 28 FAQs",
+        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two sheets."
+      }
+    },
+    {
+      "slug": "hovercraft-b",
+      "name": "Hovercraft B",
+      "year": 2027,
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/hover-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/circuit.svg",
+        "assets/diagrams/decision.svg",
+        "assets/diagrams/deck.svg",
+        "assets/diagrams/hover-cover.svg",
+        "assets/diagrams/skirt.svg",
+        "assets/diagrams/track.svg",
+        "source/interactives/runtime/hover.css",
+        "source/interactives/runtime/hover.html",
+        "source/interactives/runtime/hover.js",
+        "source/interactives/runtime/scoring.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Calibration and scoring",
+      "models": [
+        {
+          "path": "web/interactives/hover.html",
+          "title": "Payload and scoring explorer",
+          "description": "Score up to three eligible runs and estimate the cushion pressure for different payloads."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division B manual, B31–B34, §§1–2 and 4",
+        "notes": "Device competition. Teams may consult papers and calibration notes that were impounded. Two Class III calculators and nonlaser tools need not be impounded."
+      }
+    },
+    {
+      "slug": "hovercraft-c",
+      "name": "Hovercraft C",
+      "year": 2027,
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/hover-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Calibration and scoring",
+      "models": [
+        {
+          "path": "web/interactives/hover.html",
+          "title": "Payload and scoring explorer",
+          "description": "Score up to three eligible runs and estimate the cushion pressure for different payloads."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division C manual, C37–C40, §§1–2 and 4",
+        "notes": "Device competition. Teams may consult papers and calibration notes that were impounded. Two Class III calculators and nonlaser tools need not be impounded."
+      },
+      "build_dependencies": [
+        "events/hovercraft-b/2027"
+      ]
+    },
+    {
+      "slug": "codebusters-b",
+      "name": "Codebusters B",
+      "year": 2027,
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/codebusters-study.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/figures/substitution-grid.svg",
+        "source/interactives/runtime/baconian-24.js",
+        "source/interactives/runtime/baconian.js",
+        "source/interactives/runtime/checkerboard.js",
+        "source/interactives/runtime/classical-warmups.js",
+        "source/interactives/runtime/complete-columnar.js",
+        "source/interactives/runtime/cryptarithms.js",
+        "source/interactives/runtime/english-substitution.js",
+        "source/interactives/runtime/fractionated-morse-fixtures.js",
+        "source/interactives/runtime/fractionated-morse.js",
+        "source/interactives/runtime/full-mock.css",
+        "source/interactives/runtime/full-mock.html",
+        "source/interactives/runtime/full-mock.js",
+        "source/interactives/runtime/homophonic-mock.js",
+        "source/interactives/runtime/mock-profiles.js",
+        "source/interactives/runtime/mock-reference-data.js",
+        "source/interactives/runtime/nihilist-fixtures.js",
+        "source/interactives/runtime/nihilist-state.js",
+        "source/interactives/runtime/nihilist.js",
+        "source/interactives/runtime/porta-state.js",
+        "source/interactives/runtime/porta.js",
+        "source/interactives/runtime/practice-tests.html",
+        "source/interactives/runtime/practice-tests.js",
+        "source/interactives/runtime/regional-mock.js",
+        "source/interactives/runtime/xenocrypt.js",
+        "source/figures/nihilist-scratch.svg"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/full-mock.html",
+          "title": "Generate a full mock",
+          "description": "Build a reproducible Regional or State packet. Print student pages, reference tables and coach key separately."
+        },
+        {
+          "path": "web/interactives/practice-tests.html",
+          "title": "Quick practice",
+          "description": "Try a five-question mini-test, focus on one classical cipher, or practice the timed opener."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division B manual, Codebusters B, §2"
+      },
+      "model_heading": "Practice tests"
+    },
+    {
+      "slug": "codebusters-c",
+      "name": "Codebusters C",
+      "year": 2027,
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Practice tests",
+      "required_inputs": [
+        "source/codebusters-study.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/figures/codebusters-c-cover.svg",
+        "source/figures/column-strips.svg",
+        "source/figures/homophonic-bands.svg",
+        "source/figures/k3-ring.svg",
+        "source/figures/keyword-rows.svg",
+        "source/interactives/runtime/ciphers-c.js",
+        "source/interactives/runtime/full-mock.html",
+        "source/interactives/runtime/mock-c.js"
+      ],
+      "build_dependencies": [
+        "events/codebusters-b/2027"
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division C manual, Codebusters C, §2"
+      },
+      "models": [
+        {
+          "path": "web/interactives/full-mock.html",
+          "title": "Generate a Division C practice test",
+          "description": "Make a reproducible Regional or State/National packet with student pages, practice tables and a coach scorecard."
+        }
+      ]
+    },
+    {
+      "slug": "protein-modeling-c",
+      "year": 2027,
+      "name": "Protein Modeling C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/figures/gfp-barrel-seam.svg",
+        "source/figures/hemoglobin-assembly-practice.svg",
+        "source/figures/ubiquitin-sheet-neighbors.svg",
+        "source/guide-config.json",
+        "source/interactives/runtime/ubiquitin-distance.css",
+        "source/interactives/runtime/ubiquitin-distance.html",
+        "source/interactives/runtime/ubiquitin-distance.js",
+        "source/protein-build.json",
+        "source/protein-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/figures/ubiquitin-cover.svg",
+        "source/figures/six-landmark-views.svg",
+        "source/generate-scaffold.py",
+        "source/figures/immune-evidence.svg",
+        "source/figures/practice-build-cover.svg"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/ubiquitin-distance.html",
+          "title": "Measure a fold",
+          "description": "Compare straight-line distances with separation along the chain in human ubiquitin."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "participant",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C manual, Protein Modeling C, §2.b"
+      },
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "model_heading": "Explore the structure"
+    },
+    {
+      "slug": "circuit-lab-c",
+      "year": 2027,
+      "name": "Circuit Lab C",
+      "division": "C",
+      "build_dependencies": [
+        "events/circuit-lab-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/circuit-lab-study.json",
+        "source/source-registry.json",
+        "source/figures/cover-circuit.svg",
+        "source/figures/oblique-field.svg",
+        "source/figures/shared-mesh.svg",
+        "source/figures/timing-thresholds.svg",
+        "source/figures/bjt-bias.svg",
+        "source/figures/switch-logic.svg",
+        "source/figures/offset-opamp.svg",
+        "source/figures/transfer-practice.svg",
+        "source/interactives/runtime/timing.html",
+        "source/interactives/runtime/timing.css",
+        "source/interactives/runtime/timing.js",
+        "source/exam-reference/build.py",
+        "source/exam-reference/appendix.tex",
+        "source/exam-reference/power-devices.tex"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/timing.html",
+          "title": "Timing and sampling lab",
+          "description": "Set two propagation delays and predict what an edge-triggered flip-flop captures."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division C manual, C16, §2.c",
+        "notes": "Unrestricted collection of paper notes; binders, books, notebooks and folders permitted. Pages may be removed."
+      }
+    },
+    {
+      "slug": "thermodynamics-c",
+      "year": 2027,
+      "name": "Thermodynamics C",
+      "division": "C",
+      "build_dependencies": [
+        "events/thermodynamics-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "required_inputs": [
+        "source/exam-reference/build.py",
+        "source/exam-reference/appendix.tex",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/thermodynamics-study.json",
+        "source/thermodynamics-build.json",
+        "source/diagrams/generate.py",
+        "source/interactives/runtime/cycle.html",
+        "source/interactives/runtime/cycle.js"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division C manual, C57, §2.c",
+        "notes": "Unrestricted collection of paper notes; binders, books, notebooks and folders permitted. Pages may be removed."
+      },
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "models": [
+        {
+          "path": "web/interactives/geometry.html",
+          "title": "Apparatus geometry",
+          "description": "Change the lamp and collector dimensions and check the cup’s lift path."
+        },
+        {
+          "path": "web/interactives/heat-flow.html",
+          "title": "Heat flow",
+          "description": "Compare temperature response after changing one energy-transfer assumption."
+        },
+        {
+          "path": "web/interactives/cycle.html",
+          "title": "Work on a pressure–volume loop",
+          "description": "Set the pressure and volume limits, predict the work, then reverse the sequence."
+        }
+      ]
+    },
+    {
+      "slug": "chemistry-lab-c",
+      "year": 2027,
+      "name": "Chemistry Lab C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/chemistry-lab-study.json",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/figures/catalyst-path.svg",
+        "source/figures/chemistry-lab-cover.svg",
+        "source/figures/gas-laws.svg",
+        "source/figures/gas-particles.svg",
+        "source/figures/measured-activation.svg",
+        "source/figures/rate-curves.svg",
+        "source/figures/water-levels.svg",
+        "source/guide-config.json",
+        "source/interactives/runtime/trace.css",
+        "source/interactives/runtime/trace.html",
+        "source/interactives/runtime/trace.js",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Pressure and rate lab",
+      "models": [
+        {
+          "path": "web/interactives/trace.html",
+          "title": "Pressure and rate lab",
+          "description": "Compare pressure traces for the same reaction and infer a rate from the readings."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "participant",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C manual C14, §2.c, and official October 28 FAQ",
+        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two."
+      }
+    },
+    {
+      "slug": "code-craze-b",
+      "name": "Code Craze B",
+      "year": 2027,
+      "division": "B",
+      "trial": true,
+      "build": [
+        [
+          "@root/shared/code-craze-2027/build_guides.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/code-craze-2027/build_guides.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "assets/data/iris.csv",
+        "assets/diagrams/cover.svg",
+        "assets/diagrams/iris.svg",
+        "assets/diagrams/robot.svg",
+        "source/code-tasks.json",
+        "source/guide-config.json",
+        "source/quiz.json",
+        "source/source-registry.json",
+        "source/study.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Practice quiz and coding",
+      "models": [
+        {
+          "title": "Quiz, trace and coding lab",
+          "path": "web/interactives/practice.html",
+          "description": "Try an original timed quiz, inspect program state, and test starter Python scripts on your computer."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division B manual, B63, §2.d",
+        "notes": "Only supervisor-supplied resources may be used."
+      }
+    },
+    {
+      "slug": "code-craze-c",
+      "name": "Code Craze C",
+      "year": 2027,
+      "division": "C",
+      "trial": true,
+      "build": [
+        [
+          "@root/shared/code-craze-2027/build_guides.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/code-craze-2027/build_guides.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "assets/diagrams/cover.svg",
+        "assets/diagrams/graph.svg",
+        "assets/diagrams/qubit.svg",
+        "source/code-tasks.json",
+        "source/guide-config.json",
+        "source/quiz.json",
+        "source/source-registry.json",
+        "source/study.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Practice quiz and coding",
+      "models": [
+        {
+          "title": "Quiz, trace and coding lab",
+          "path": "web/interactives/practice.html",
+          "description": "Try an original timed quiz, inspect program state, and test starter Python scripts on your computer."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division C manual, C66, §2.d",
+        "notes": "Only supervisor-supplied resources may be used."
+      },
+      "build_dependencies": [
+        "events/code-craze-b/2027/source/study.json",
+        "events/code-craze-b/2027/source/source-registry.json",
+        "events/code-craze-b/2027/assets/diagrams/iris.svg",
+        "events/code-craze-b/2027/assets/diagrams/robot.svg",
+        "events/code-craze-b/2027/assets/data/iris.csv"
+      ]
+    },
+    {
+      "slug": "protein-builders-b",
+      "name": "Protein Builders B",
+      "year": 2027,
+      "division": "B",
+      "trial": true,
+      "build": [
+        [
+          "source/build_guides.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "source/build_guides.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "assets/data/1LYZ.pdb",
+        "assets/diagrams/aqueous-fold.svg",
+        "assets/diagrams/build-cover.svg",
+        "assets/diagrams/context.svg",
+        "assets/diagrams/helix-sheet.svg",
+        "assets/diagrams/levels.svg",
+        "assets/diagrams/lysozyme.svg",
+        "assets/diagrams/spacing.svg",
+        "assets/diagrams/study-cover.svg",
+        "assets/diagrams/surface-fold.svg",
+        "source/build_guides.py",
+        "source/diagrams/generate.py",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/guide-config.json",
+        "source/interactives/runtime/fold-practice.css",
+        "source/interactives/runtime/fold-practice.html",
+        "source/interactives/runtime/fold-practice.js",
+        "source/practice-cases.json",
+        "source/protein-build.json",
+        "source/protein-study.json",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Practice before the event",
+      "models": [
+        {
+          "title": "Protein fold rehearsal",
+          "path": "web/interactives/fold-practice.html",
+          "description": "Compare two contexts, check placement and contacts, and rehearse the 30-minute build and 20-minute written stages."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "participant",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual, Protein Builders B, B67, §2.b",
+        "notes": "Each participant may bring one duplex Letter sheet, laminated or in a sheet protector sealed with tape if desired, without affixed labels."
+      },
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      }
+    },
+    {
+      "slug": "engineering-cad-c",
+      "name": "Engineering CAD C",
+      "year": 2027,
+      "division": "C",
+      "build": [
+        [
+          "source/build_guides.py"
+        ]
+      ],
+      "web_build": [
+        "source/build_guides.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "assets/diagrams/cross-pin.svg",
+        "assets/diagrams/datum.svg",
+        "assets/diagrams/flanged-bushing.svg",
+        "assets/diagrams/gauge-plan.svg",
+        "assets/diagrams/guide-rail.svg",
+        "assets/diagrams/key.svg",
+        "assets/diagrams/locator-plan.svg",
+        "assets/diagrams/locator-plate.svg",
+        "assets/diagrams/moments.svg",
+        "assets/diagrams/packet-cover.svg",
+        "assets/diagrams/seat.svg",
+        "assets/diagrams/shoulder-pin.svg",
+        "assets/diagrams/stop-block.svg",
+        "assets/diagrams/study-cover.svg",
+        "assets/diagrams/weight-block.svg",
+        "assets/fixtures/Gauge Fixture/Cross Pin.step",
+        "assets/fixtures/Gauge Fixture/Flanged Bushing.step",
+        "assets/fixtures/Gauge Fixture/Gauge Base.step",
+        "assets/fixtures/Gauge Fixture/Gauge Fixture.step",
+        "assets/fixtures/Gauge Fixture/Guide Rail.step",
+        "assets/fixtures/Gauge Fixture/Key.step",
+        "assets/fixtures/Gauge Fixture/Weight Block.step",
+        "assets/fixtures/Locator Fixture/Fixture Base.step",
+        "assets/fixtures/Locator Fixture/Locator Fixture.step",
+        "assets/fixtures/Locator Fixture/Locator Plate.step",
+        "assets/fixtures/Locator Fixture/Shoulder Pin.step",
+        "assets/fixtures/Locator Fixture/Stop Block.step",
+        "assets/fixtures/answers.json",
+        "source/build_guides.py",
+        "source/diagrams/fixtures.py",
+        "source/diagrams/generate.py",
+        "source/engineering-cad-practice.json",
+        "source/engineering-cad-study.json",
+        "source/guide-config.json",
+        "source/interactives/runtime/fixture-scorer.css",
+        "source/interactives/runtime/fixture-scorer.html",
+        "source/interactives/runtime/fixture-scorer.js",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Practice with the fixtures",
+      "models": [
+        {
+          "title": "Fixture practice scorer",
+          "path": "web/interactives/fixture-scorer.html",
+          "description": "Download the base models, then compare your named volumes and assembly center with the answer key."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_allowed",
+        "rule_source": "2027 Division C manual, C32, §2.d",
+        "notes": "Only supervisor-provided resource materials may be used."
+      }
+    },
+    {
+      "slug": "wright-stuff-c",
+      "name": "Wright Stuff C",
+      "year": 2027,
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/wright-stuff-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/airframe.svg",
+        "assets/diagrams/airplane-cover.svg",
+        "assets/diagrams/bank.svg",
+        "assets/diagrams/drive.svg",
+        "assets/diagrams/envelope.svg",
+        "assets/diagrams/trim.svg",
+        "assets/diagrams/winding.svg",
+        "assets/diagrams/window.svg",
+        "assets/diagrams/wing.svg",
+        "source/interactives/runtime/rehearsal.css",
+        "source/interactives/runtime/rehearsal.html",
+        "source/interactives/runtime/rehearsal.js",
+        "source/interactives/runtime/wright.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Flight score and winding rehearsal",
+      "models": [
+        {
+          "path": "web/interactives/rehearsal.html",
+          "title": "Flight score and winding rehearsal",
+          "description": "Compare two official flights, check the log multiplier, and estimate motor turns and wing loading."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division C manual, C62–C64, §§1–2 and 5",
+        "notes": "Device event. Teams may submit a Flight Log for the score bonus. No written exam."
+      }
+    },
+    {
+      "slug": "mission-possible-c",
+      "name": "Mission Possible C",
+      "year": 2027,
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/mission-possible-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/chain.svg",
+        "assets/diagrams/coins.svg",
+        "assets/diagrams/finish.svg",
+        "assets/diagrams/flight.svg",
+        "assets/diagrams/frame.svg",
+        "assets/diagrams/incline.svg",
+        "assets/diagrams/levers.svg",
+        "assets/diagrams/magnet.svg",
+        "assets/diagrams/mission-cover.svg",
+        "assets/diagrams/pulley.svg",
+        "assets/diagrams/screws.svg",
+        "assets/diagrams/timer.svg",
+        "source/interactives/runtime/mission.js",
+        "source/interactives/runtime/rehearsal.css",
+        "source/interactives/runtime/rehearsal.html",
+        "source/interactives/runtime/rehearsal.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Operation score and water timer",
+      "models": [
+        {
+          "path": "web/interactives/rehearsal.html",
+          "title": "Operation score and water timer",
+          "description": "Check the official scoring fields and choose a calibrated threshold for the water timer."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division C manual, C41–C44, §§1–2 and 4.f–5",
+        "notes": "Device event with a submitted Action Sequence List. No written exam."
+      }
+    },
+    {
+      "slug": "electric-vehicle-c",
+      "name": "Electric Vehicle C",
+      "year": 2027,
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/electric-vehicle-build.json",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "assets/diagrams/belt.svg",
+        "assets/diagrams/bottle-score.svg",
+        "assets/diagrams/deck.svg",
+        "assets/diagrams/motion.svg",
+        "assets/diagrams/power.svg",
+        "assets/diagrams/pusher.svg",
+        "assets/diagrams/route.svg",
+        "assets/diagrams/track.svg",
+        "assets/diagrams/vehicle-cover.svg",
+        "source/interactives/runtime/electric-vehicle.js",
+        "source/interactives/runtime/rehearsal.css",
+        "source/interactives/runtime/rehearsal.html",
+        "source/interactives/runtime/rehearsal.js"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Run score and bottle route",
+      "models": [
+        {
+          "path": "web/interactives/rehearsal.html",
+          "title": "Run score and bottle route",
+          "description": "Plan the push and return, then compare two official-style run scores."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division C manual, C26–C27, §§1–2 and 4.a",
+        "notes": "Device event. Teams may consult papers they impounded. No written exam."
+      }
+    },
+    {
+      "slug": "forensics-c",
+      "year": 2027,
+      "name": "Forensics C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/figures/bat-cuticle.png",
+        "source/figures/case-ink.svg",
+        "source/figures/case-sill-timeline.svg",
+        "source/figures/case-treads.svg",
+        "source/figures/chrom-lanes.svg",
+        "source/figures/stained-blood-atlas.png",
+        "source/figures/forensics-cover.svg",
+        "source/figures/fox-squirrel-cuticle.png",
+        "source/figures/glass-sequence.svg",
+        "source/figures/mass-contrast.svg",
+        "source/figures/stain-angle.svg",
+        "source/figures/str-peaks.svg",
+        "source/figures/thermal-clock.svg",
+        "source/figures/whorl-delta.svg",
+        "source/forensics-study.json",
+        "source/guide-config.json",
+        "source/interactives/runtime/case.css",
+        "source/interactives/runtime/case.html",
+        "source/interactives/runtime/case.js",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "build_dependencies": [
+        "events/crime-busters-b/2027/source/photos"
+      ],
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Chromatogram comparison bench",
+      "models": [
+        {
+          "path": "web/interactives/case.html",
+          "title": "Chromatogram comparison bench",
+          "description": "Measure two bands, check your retention factors and see how a second plate changes the candidate set."
+        }
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "participant",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C manual C35, §2.c, and official October 28 FAQ",
+        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two."
+      }
+    },
+    {
+      "slug": "designer-genes-c",
+      "year": 2027,
+      "name": "Designer Genes C",
+      "division": "C",
+      "build_dependencies": [
+        "events/anatomy-and-physiology-b/2027",
+        "events/heredity-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/genetics-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/reference.tex",
+        "source/figures/designer-genes-cover.svg",
+        "source/figures/gene-tree.svg"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "model_heading": "Predict testcross progeny",
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C manual, C20–C21, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      }
+    },
+    {
+      "slug": "disease-detectives-b",
+      "year": 2027,
+      "name": "Disease Detectives B",
+      "division": "B",
+      "build_dependencies": [
+        "events/anatomy-and-physiology-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/disease-detectives-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/reference.tex",
+        "source/figures/disease-detectives-cover.svg",
+        "source/figures/heat-visits.svg",
+        "source/figures/injury-onset.svg",
+        "source/figures/pattern-match.svg",
+        "source/interactives/runtime/compare-risks.html",
+        "source/interactives/runtime/compare-risks.js"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "model_heading": "Compare injury risks",
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual, B18–B19, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      }
+    },
+    {
+      "slug": "disease-detectives-c",
+      "year": 2027,
+      "name": "Disease Detectives C",
+      "division": "C",
+      "build_dependencies": [
+        "events/anatomy-and-physiology-b/2027",
+        "events/disease-detectives-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/disease-detectives-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/reference.tex"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "model_heading": "Compare injury risks",
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division C manual, C22–C23, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      }
+    },
+    {
+      "slug": "dynamic-planet-b",
+      "year": 2027,
+      "name": "Dynamic Planet B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/dynamic-planet-b/2027/source/exam-reference/build.py",
+          "--division",
+          "B"
+        ]
+      ],
+      "required_inputs": [
+        "source/rules-and-coverage.md",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/exam-reference/station-b.tex",
+        "source/exam-reference/station-c.tex",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/dynamic-planet-study.json",
+        "source/season-history.md",
+        "source/figures/deep-creek-comparison.svg",
+        "source/figures/deep-creek-dam.svg",
+        "source/figures/freshwater-cover.svg",
+        "source/figures/groundwater-section.svg",
+        "source/figures/meadow-mountain.svg",
+        "source/figures/peachtree-hydrograph.svg",
+        "source/interactives/runtime/lake-profiles.css",
+        "source/interactives/runtime/lake-profiles.html",
+        "source/interactives/runtime/lake-profiles.js",
+        "source/interactives/runtime/profiles-data.js",
+        "assets/observations/st-louis-dunes.png"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division B manual, B20, §2.c",
+        "notes": "One binder of any size per team. Keep material in the binder during lab station rotations involving samples, specimens, or displays."
+      },
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "models": [
+        {
+          "path": "web/interactives/lake-profiles.html",
+          "title": "Deep Creek Lake profile station",
+          "description": "Compare measured temperatures and dissolved oxygen at two sites and evaluate how deeply fall mixing reached."
+        }
+      ]
+    },
+    {
+      "slug": "dynamic-planet-c",
+      "year": 2027,
+      "name": "Dynamic Planet C",
+      "division": "C",
+      "build_dependencies": [
+        "events/dynamic-planet-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/dynamic-planet-b/2027/source/exam-reference/build.py",
+          "--division",
+          "C"
+        ]
+      ],
+      "required_inputs": [
+        "source/rules-and-coverage.md",
+        "source/guide-config.json",
+        "source/dynamic-planet-study.json",
+        "source/source-registry.json",
+        "source/season-history.md",
+        "source/figures/atlanta-unit-discharge.svg",
+        "source/observations/proctor-discharge.csv"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division C manual, C24, §2.c",
+        "notes": "One binder of any size per team. Keep material in the binder during lab station rotations involving samples, specimens, or displays."
+      },
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "models": [
+        {
+          "path": "web/interactives/lake-profiles.html",
+          "title": "Deep Creek Lake profile station",
+          "description": "Compare recorded temperature and oxygen by depth at two sites and test a claim about turnover."
+        }
+      ]
+    },
+    {
+      "slug": "remote-sensing-c",
+      "year": 2027,
+      "name": "Remote Sensing C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "required_inputs": [
+        "source/exam-reference/pages.json",
+        "source/exam-reference/plates.json",
+        "assets/diagrams/altimeter-returns.svg",
+        "assets/diagrams/climate-orbit-cover.svg",
+        "assets/diagrams/spectral-ratio.svg",
+        "assets/diagrams/toa-budget.svg",
+        "assets/observations/aqua-sst-jul23.png",
+        "assets/observations/bill-cloudsat-aqua.png",
+        "assets/observations/jason3-wave-track.png",
+        "source/create-observation-plates.py",
+        "source/exam-reference/build.py",
+        "source/guide-config.json",
+        "source/remote-sensing-study.json",
+        "source/source-registry.json",
+        "assets/observations/ceres-aqua-flux-20110318.png",
+        "assets/observations/noaa20-nucaps-arctic.svg",
+        "source/plot-nucaps-profile.py",
+        "source/interactives/runtime/balance.css",
+        "source/interactives/runtime/energy-balance.html",
+        "source/interactives/runtime/energy-balance.js",
+        "assets/diagrams/greenhouse-layer.svg"
+      ],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "site_assets": [],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division C manual, C50, §2.d",
+        "binder": {
+          "type": "three-ring",
+          "limit": 1,
+          "pages_attached": true,
+          "pages_removable_at_lab_stations": false
+        },
+        "notes": "One three-ring binder of any size per team. Protectors, lamination, tabs, and labels are permitted. Keep pages attached during lab-station rotations with samples, specimens or displays."
+      },
+      "photo_asset_globs": [
+        "assets/observations/*.jpg"
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "models": [
+        {
+          "path": "web/interactives/energy-balance.html",
+          "title": "Planetary energy balance",
+          "description": "Change albedo and infrared absorption and compare the paths for outgoing radiation."
+        }
+      ]
+    },
+    {
+      "slug": "rocks-and-minerals-c",
+      "year": 2027,
+      "name": "Rocks and Minerals C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "required_inputs": [
+        "source/exam-reference/build.py",
+        "source/exam-reference/advanced-pages.tex",
+        "source/exam-reference/reference.tex",
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/rocks-and-minerals-study.json",
+        "source/interactives/runtime/phase-lab.html",
+        "source/interactives/runtime/phase-lab.css",
+        "source/interactives/runtime/phase-lab.js"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division C manual, C52, §§2.d–h",
+        "notes": "One three-ring binder of any size; commercial field guide and printed 2027 list may be carried separately. Do not remove pages during lab-station rotations except the separately permitted list. No team specimens.",
+        "binder": {
+          "type": "three-ring",
+          "limit": 1,
+          "pages_attached": true,
+          "pages_removable_at_lab_stations": false
+        }
+      },
+      "reference_companion": "rocks-and-minerals-b",
+      "photo_asset_globs": [
+        "assets/thin-sections/microcline-xpl.jpg",
+        "assets/thin-sections/plagioclase-xpl.jpg"
+      ],
+      "build_dependencies": [
+        "events/rocks-and-minerals-b/2027"
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "models": [
+        {
+          "path": "web/interactives/phase-lab.html",
+          "title": "Phase proportions on a tie line",
+          "description": "Change the bulk composition and predict how much liquid or solid remains."
+        }
+      ]
+    },
+    {
+      "slug": "meteorology-b",
+      "year": 2027,
+      "name": "Meteorology B",
+      "division": "B",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "required_inputs": [
+        "source/exam-reference/reference.tex",
+        "source/exam-reference/build.py",
+        "source/exam-reference/render-helene.py",
+        "source/exam-reference/helene-positions.csv",
+        "source/exam-reference/assets.json",
+        "source/exam-reference/render-state-map.py",
+        "assets/diagrams/newton-radar.svg",
+        "assets/observations/helene-goes16-ir.jpg",
+        "source/figures/met-cover.svg",
+        "source/figures/met-gulf-winter.svg",
+        "source/figures/met-lincoln-hodograph.svg",
+        "source/figures/met-lincoln-stuve.svg",
+        "source/figures/met-surface-lcl.svg",
+        "source/guide-config.json",
+        "source/meteorology-study.json",
+        "source/observations/gulf-metars.csv",
+        "source/observations/render-profiles.py",
+        "source/observations/selected-soundings.csv",
+        "source/source-registry.json",
+        "source/figures/met-idf.svg"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division B manual, B35, §§2.c–e",
+        "notes": "One three-ring binder, any size, pages attached. Leave material in the binder during rotations. Include a U.S. map with state names.",
+        "binder": {
+          "type": "three-ring",
+          "limit": 1,
+          "pages_attached": true,
+          "pages_removable_at_lab_stations": false
+        }
+      },
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "photo_asset_globs": [
+        "assets/observations/aberdeen-shelf.jpg",
+        "assets/observations/palmer-wall.jpg"
+      ]
+    },
+    {
+      "slug": "astronomy-c",
+      "year": 2027,
+      "name": "Astronomy C",
+      "division": "C",
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "site_assets": [],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/source-registry.json",
+        "source/astronomy-study.json",
+        "source/interactives/runtime/phase.html",
+        "source/interactives/runtime/v1-observations.js",
+        "source/interactives/runtime/phase.js",
+        "source/interactives/runtime/phase.css",
+        "source/exam-reference/build.py",
+        "source/exam-reference/reference.tex",
+        "source/exam-reference/objects.json",
+        "source/exam-reference/ngc4536-distance.tex"
+      ],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "models": [
+        {
+          "path": "web/interactives/phase.html",
+          "title": "Andromeda V1 phase-folding station",
+          "description": "Test three trial periods against 152 measured brightness values."
+        }
+      ],
+      "photo_asset_globs": [
+        "assets/observations/*.jpg",
+        "assets/observations/18072.png"
+      ],
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division C manual, C6, §2.a–c",
+        "binder": {
+          "type": "three-ring",
+          "limit": 2,
+          "pages_attached": true,
+          "pages_removable_at_lab_stations": true
+        },
+        "notes": "Two three-ring binders of any size, one three-ring binder and a computer/tablet, or two computers/tablets. Pages in binders may be removed during the event. Store computer/tablet references offline. The October 28 clarification prohibits AI tool use during competition."
+      }
+    },
+    {
+      "slug": "heredity-b",
+      "year": 2027,
+      "name": "Heredity B",
+      "division": "B",
+      "build_dependencies": [
+        "events/anatomy-and-physiology-b/2027"
+      ],
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "@root/events/anatomy-and-physiology-b/2027/source/exam-reference/build.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "source/guide-config.json",
+        "source/genetics-study.json",
+        "source/source-registry.json",
+        "source/exam-reference/reference.tex",
+        "assets/observations/cdc-karyotype-12504.png",
+        "source/figures/heredity-cover.svg",
+        "source/figures/meiosis-units.svg",
+        "source/figures/mendel-counts.svg",
+        "source/figures/pedigree.svg",
+        "source/figures/replication-fork.svg",
+        "source/interactives/runtime/testcross.html",
+        "source/interactives/runtime/testcross.js"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "model_heading": "Predict testcross progeny",
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": 1,
+        "sides_per_sheet": 2,
+        "paper_size": "US Letter",
+        "rule_source": "2027 Division B manual, B29–B30, §2.c",
+        "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
+      }
+    },
+    {
+      "slug": "hydraulics-b",
+      "year": 2027,
+      "name": "Hydraulics B",
+      "division": "B",
+      "trial": true,
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "required_inputs": [
+        "source/exam-reference/build.py",
+        "source/guide-config.json",
+        "source/hydraulics-study.json",
+        "source/hydraulics-build.json",
+        "source/source-registry.json",
+        "source/figures/hyd-architecture.svg",
+        "source/figures/hyd-build-cover.svg",
+        "source/figures/hyd-deck.svg",
+        "source/figures/hyd-depth.svg",
+        "source/figures/hyd-field.svg",
+        "source/figures/hyd-flow.svg",
+        "source/figures/hyd-manometer.svg",
+        "source/figures/hyd-pistons.svg",
+        "source/figures/hyd-reach.svg",
+        "source/figures/hyd-stability.svg",
+        "source/figures/hyd-study-cover.svg",
+        "source/figures/hyd-sweep.svg"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division B manual, B64, §2.d",
+        "notes": "Featured Trial. Unrestricted paper reference collection; pages may be removed.",
+        "pages_removable_at_lab_stations": true
+      },
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ]
+    },
+    {
+      "slug": "hydraulics-c",
+      "year": 2027,
+      "name": "Hydraulics C",
+      "division": "C",
+      "trial": true,
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ],
+        [
+          "source/exam-reference/build.py"
+        ]
+      ],
+      "required_inputs": [
+        "source/exam-reference/build.py",
+        "source/figures/hydc-dye.svg",
+        "source/figures/hydc-split.svg",
+        "source/figures/hydc-stokes.svg",
+        "source/figures/hydc-study-cover.svg",
+        "source/guide-config.json",
+        "source/hydraulics-build.json",
+        "source/hydraulics-study.json",
+        "source/interactives/runtime/tube-losses.css",
+        "source/interactives/runtime/tube-losses.html",
+        "source/interactives/runtime/tube-losses.js",
+        "source/rules-and-coverage.md",
+        "source/season-history.md",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "promote": {
+        "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
+      },
+      "documents": {
+        "study": {
+          "pdf": "study-guide.pdf",
+          "interactive": "web/study-guide.html"
+        },
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        },
+        "exam": {
+          "pdf": "exam-reference.pdf"
+        }
+      },
+      "web_landing": true,
+      "reference_constraints": {
+        "status": "allowed",
+        "medium": "paper",
+        "allocation": "team",
+        "sheet_limit": null,
+        "sides_per_sheet": 2,
+        "paper_size": "any",
+        "rule_source": "2027 Division C manual, C67, §2.d",
+        "notes": "Featured Trial. Unrestricted paper reference collection; pages may be removed.",
+        "pages_removable_at_lab_stations": true
+      },
+      "build_dependencies": [
+        "events/hydraulics-b/2027"
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "models": [
+        {
+          "path": "web/interactives/tube-losses.html",
+          "title": "Tube loss comparison",
+          "description": "Change the constraint from equal flow to equal pressure. Check the predicted flow regime before trusting the model."
+        }
+      ]
+    },
+    {
+      "slug": "junkyard-challenge-c",
+      "name": "Junkyard Challenge C",
+      "year": 2027,
+      "division": "C",
+      "trial": true,
+      "build": [
+        [
+          "@root/shared/build_thermo.py"
+        ]
+      ],
+      "web_build": [
+        "@root/shared/build_thermo.py",
+        "--web-only"
+      ],
+      "required_inputs": [
+        "assets/diagrams/build-cover.svg",
+        "assets/diagrams/coin-gates.svg",
+        "assets/diagrams/coin-track.svg",
+        "assets/diagrams/mass-frame.svg",
+        "assets/diagrams/torque.svg",
+        "source/diagrams/generate.py",
+        "source/guide-config.json",
+        "source/interactives/runtime/rehearsal.css",
+        "source/interactives/runtime/rehearsal.html",
+        "source/interactives/runtime/rehearsal.js",
+        "source/junkyard-build.json",
+        "source/rules-and-coverage.md",
+        "source/season-history.md",
+        "source/source-registry.json"
+      ],
+      "site_assets": [],
+      "documents": {
+        "build": {
+          "pdf": "build-guide.pdf",
+          "interactive": "web/build-guide.html"
+        }
+      },
+      "web_landing": true,
+      "model_heading": "Practice before the event",
+      "models": [
+        {
+          "path": "web/interactives/rehearsal.html",
+          "title": "Timed mass and coin rehearsal",
+          "description": "Read a balance, compare scoring tiers, and enter the results of a three-bin audit."
+        }
+      ],
+      "reference_constraints": {
+        "status": "not_applicable",
+        "rule_source": "2027 Division C manual, C70–C72, §§2–5",
+        "notes": "On-site build and demonstration. The supervisor supplies the Category 1 recording paper. No separate written exam."
+      }
+    }
+  ]
+}

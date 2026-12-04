@@ -1,0 +1,39 @@
+{
+  "name": "Disease Detectives B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "disease-detectives-study.json",
+      "Study guide",
+      "Interpret population patterns, test hypotheses and evaluate prevention."
+    ]
+  ],
+  "compact_print_sources": true,
+  "print_sources_in_columns": true,
+  "covers": {
+    "study": "source/figures/disease-detectives-cover.svg"
+  },
+  "cover_purposes": {
+    "study": "Build a case from surveillance records, study comparisons and evidence of prevention."
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "models": [
+    {
+      "path": "interactives/compare-risks.html",
+      "title": "Who was in each group?",
+      "description": "Change the mix of hot and cool practice. Compare crude, stratified and standardized injury risks."
+    }
+  ],
+  "interactive_rules_reference": "Division B manual, printed B18–B19",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "The offline activity varies group composition so you can compare crude and standardized injury risks."
+  },
+  "cover_questions": {
+    "study": "What explains the pattern of cases?"
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "title": "Study guide",
+  "description": "Read engineering drawings, build named parts in Onshape and diagnose volume and center-of-mass scores.",
+  "lessons": [
+    {
+      "id": "cadc-event",
+      "chapter": "Read dimensions and choose a datum",
+      "title": "Match the drawing, then assemble and submit",
+      "deck": "In about 50 minutes, two teammates turn printed drawings into named on-screen solids and a named assembly.",
+      "panels": [
+        [
+          "Know what arrives at the workstation",
+          "The 2027 paper packet supplies geometry, units and materials. The starting Onshape document includes an assembly with provided components. Teams model 3–6 parts at Regionals or 4–8 at State and Nationals. The volume of each named part and the X, Y and Z center of mass of the named assembly are the scored quantities."
+        ],
+        [
+          "Arrange access before the tournament",
+          "Provide two Onshape email addresses ahead of time. Confirm whether the supervisor uses your accounts or provides credentials. Each competitor brings a capable laptop unless the supervisor directs otherwise. Wired or wireless mice, chargers and writing utensils are permitted. The competition uses two computers with mice. The supervisor supplies all permitted resource materials. The national November 30 clarification prohibits all AI use during competition, including Onshape’s AI advisor and add-ons."
+        ],
+        [
+          "Compare the previous season",
+          "The 2026 rules had written questions plus modeled part mass and assembly center of mass. In 2027 the modeled part score uses volume, the written test is removed, and the Regional task range is larger. Density still affects where the assembly balances. Historical test packets are useful drawing drills if you score the 2027 quantities separately."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES",
+        "CAD-FAQ",
+        "CAD-STUDENT",
+        "CAD-PRACTICE"
+      ],
+      "question": "A historical question asks for the part’s moment of inertia. What determines the 2027 part score, and where does material still affect scoring?",
+      "answer": "Match the specified named part’s volume. Material determines density and therefore contributes to the assembly’s mass-weighted center of mass."
+    },
+    {
+      "id": "cadc-views",
+      "chapter": "Read dimensions and choose a datum",
+      "title": "Track the same feature across two views",
+      "deck": "The top view gives X and Y positions. A front view gives X and Z. Their shared X coordinate carries features between views.",
+      "panels": [
+        [
+          "Confirm the drawing convention",
+          "Read the projection symbol and view labels. Third-angle projection normally places the top view above the front and the right view to its right. First-angle drawings can place views differently. An isometric view helps you identify surfaces. Use stated dimensions to model them. Thin dashed lines can indicate hidden edges, and long-short lines ordinarily mark axes. A section shows hidden geometry as though the part were cut at the marked plane."
+        ],
+        [
+          "Combine what each view establishes",
+          "A top view with two concentric circular edges shows a coaxial diameter change. It leaves the depth and whether the smaller circle breaks through unresolved. Look for the hole callout or a sectional floor. The illustrated plate has a large shallow recess around one through hole. The smaller hole retains its full depth."
+        ],
+        [
+          "Read from one origin",
+          "Mark the common XY datum and one reference horizontal face. Translate any chain dimension into offsets from that datum before sketching. For a hole 8 mm from the left edge and 12 mm from the bottom edge, constrain the center to (8, 12). A second hole at (34, 22) is 26 mm farther right and 10 mm farther up."
+        ]
+      ],
+      "sources": [
+        "CAD-DRAWINGS",
+        "CAD-RULES"
+      ],
+      "figure": {
+        "file": "assets/diagrams/datum.svg",
+        "alt": "Top and front views align on X. A section or hole callout establishes the recessed depth.",
+        "caption": "Top and front views align on X. A section or hole callout establishes the recessed depth.",
+        "after_panel": 0,
+        "width_pt": 490,
+        "print_width_pt": 490
+      },
+      "question": "The right hole appears as a circle from above and as two vertical dashed edges from the front. Which three quantities still need a callout or dimension?",
+      "answer": "Determine the diameter, the center’s XY location and the end condition or depth. The projected edges help identify it as a vertical bore, but the printed values establish its size and location."
+    },
+    {
+      "id": "cadc-sketch",
+      "chapter": "Build auditable part geometry",
+      "title": "Constrain the shape you mean to model",
+      "deck": "Anchor stable geometry to the origin and give each remaining degree of freedom one design reason.",
+      "panels": [
+        [
+          "Choose the base plane",
+          "For a rectangular part given by X and Y with thickness in Z, start on the XY plane. Draw the lower-left corner coincident with the origin. Rectangles use horizontal and vertical constraints. Enter the X length and Y width explicitly. A centered cylinder can instead anchor its axis to the origin. Sketch color and the constraint status help you check whether geometry can still move."
+        ],
+        [
+          "Dimension the relationship once",
+          "Use coincident endpoints to close a profile. Use equal only where the drawing requires equal lengths or diameters. Constrain circles concentric when they share a real axis. Symmetry keeps a feature centered when the envelope changes. Drag questionable geometry gently before extruding. A stable sketch keeps intended relationships and leaves intentional variability visible."
+        ],
+        [
+          "Test a later edit",
+          "For a 42 × 30 mm plate whose first hole stays 8 mm from the left and 12 mm from the bottom, dimension that hole independently of the plate’s right edge. If the second is 8 mm in from the right edge in an unfamiliar drawing, constrain that offset to the right or express the relation from the datum. Increasing the width to 44 mm then moves only the second hole, from x = 34 to x = 36 mm."
+        ]
+      ],
+      "sources": [
+        "CAD-CONSTRAINTS",
+        "CAD-EXTRUDE"
+      ],
+      "question": "The drawing says two holes share a centerline and the line is 7 mm above the origin. The current circles can drift separately in Y. What constraint scheme expresses the drawing?",
+      "answer": "Align their centers horizontally and give one center a 7 mm vertical dimension from the datum. Locate each center in X and constrain both diameters as specified. A shared centerline then survives a single offset edit."
+    },
+    {
+      "id": "cadc-features",
+      "chapter": "Build auditable part geometry",
+      "title": "Choose the feature order from the solid",
+      "deck": "Start with a positive envelope, then decide which features add material and which remove it.",
+      "panels": [
+        [
+          "Trace a modification to the intended part",
+          "New creates a separate solid. Add joins material to the selected solid when it intersects. Remove cuts the selected solid. In a multi-part studio, check the merge scope for every later operation. Show only the intended body when inspecting a cut. If an intended Add leaves two solids, check that the two volumes meet and that the scope names the body you meant."
+        ],
+        [
+          "Preserve simple dependencies",
+          "Use a top face for a cut specified from that surface. Use an explicit plane or datum for a feature located independently of a changing face. A Through all cut must pass in the intended direction. For a blind hole, select the stated depth and account for whether the bottom is flat or has a documented drill point. The original practice drawings specify flat bottoms for blind removals."
+        ],
+        [
+          "Give repetitive geometry the right tool",
+          "A feature pattern copies a modeled cut or protrusion and its selected direction. A mirror uses a plane and preserves opposite orientation. Independently dimension two holes when their offsets do not express a pattern. For a turned part, one closed radial section revolved 360° can represent steps and bore together. Stacked coaxial extrusions offer an equally inspectable method when each ring is a separate dimension."
+        ]
+      ],
+      "sources": [
+        "CAD-CONSTRAINTS",
+        "CAD-EXTRUDE",
+        "CAD-HOLE"
+      ],
+      "question": "An 8 mm guide pin has an integral Ø12 head. Your second extrusion leaves two part names in the studio. What do you change and verify?",
+      "answer": "Make the head an Add that joins to the stem and confirm its selected merge scope. Check for one solid, the intended exterior height and both diameters. Verify mass properties on that one part."
+    },
+    {
+      "id": "cadc-subtraction",
+      "chapter": "Build auditable part geometry",
+      "title": "Account for a counterbore only once",
+      "deck": "The recess removes a ring around an existing through hole. The ring area depends on both diameters.",
+      "panels": [
+        [
+          "Use the Locator Plate as a worked cut",
+          "The solid starts as 42 × 30 × 6 mm. Two Ø8 through bores remove two cylinders of radius 4 mm. The Ø14 recess around the first bore extends 2 mm down. In that upper band, the inner radius was already removed. Subtract the extra ring with outer radius 7 mm and inner radius 4 mm."
+        ],
+        [
+          "Check the computed geometry in the model",
+          "Onshape’s counterbore strategy makes the hole and recess together when it matches the drawing. Separate a Through all Ø8 cut and a 2 mm blind Ø14 cut for the same result. Inspect the section, verify that the large recess begins on the named face and read the part volume. A model subtracts intersections once. An analytic check must also subtract each removed region once."
+        ],
+        [
+          "Watch the units on export and measurement",
+          "One cubic centimeter is 1,000 cubic millimeters. A length error caused by inch/mm confusion is cubed in a volume measurement. If a 10 mm edge was entered as 10 inches, its modeled length is 25.4 times too large. If all three lengths picked up the same scaling, the computed volume is 25.4³ times too large."
+        ]
+      ],
+      "sources": [
+        "CAD-EXTRUDE",
+        "CAD-HOLE",
+        "CAD-MASS"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "V=42(30)(6)-2\\pi(4^2)(6)-\\pi(7^2-4^2)(2)\\approx 6749.469\\,\\mathrm{mm^3}",
+          "mathml": "<mrow><mi>V</mi><mo>=</mo><mn>7560</mn><mo>−</mo><mn>192</mn><mi>π</mi><mo>−</mo><mn>66</mn><mi>π</mi><mo>≈</mo><mn>6749.469</mn><mtext> mm³</mtext></mrow>"
+        }
+      ],
+      "question": "You measure 6,850.000 mm³ on a plate with both through holes. Is the measurement closer to the 2 mm recess target or to the volume with the recess omitted?",
+      "answer": "The target is about 6,749.469 mm³. The no-recess version is about 6,956.814 mm³. The distances are about 100.531 and 106.814 mm³, so it is slightly closer to the target. The 100.531 mm³ error is consistent with one other 2 mm band of Ø8 material. Inspect the section before assuming what happened."
+    },
+    {
+      "id": "cadc-alternatives",
+      "chapter": "Build auditable part geometry",
+      "title": "Model a sloping face from its end heights",
+      "deck": "The Key gives its top in an XZ elevation. The vertical drill meets an inclined surface.",
+      "panels": [
+        [
+          "Extrude the section across Y",
+          "Sketch an XZ quadrilateral with vertices (0, 0), (32, 0), (32, 3), (0, 7) in mm. Close it and extrude 8 mm along positive Y. Verify the actual extrusion direction against the triad. Then sketch the Ø4 circle on the XY datum at (8, 4) and remove upward Through all. Offsetting a drill plane slightly below the part can make the reference direction clear during checking."
+        ],
+        [
+          "Compare with a subtractive envelope",
+          "Start with a 32 × 8 × 7 mm block and remove the upper wedge. This keeps the initial sketch rectangular. The tool surface must meet exactly at the two end heights and extend across all 8 mm of width. The XZ section requires fewer operations. The box-and-cut sequence may be quicker if the drawing already dimensions the removed wedge."
+        ],
+        [
+          "Check the volume without CAD",
+          "The XZ trapezoid has area 32 × (7 + 3) ÷ 2 = 160 mm². Extruded 8 mm it becomes 1,280 mm³. The hole spans a circle whose mean X is 8 mm. Since the top height changes linearly in X, the average depth across that circle is the center height, 6 mm. Its removed volume is therefore 24π mm³."
+        ]
+      ],
+      "sources": [
+        "CAD-DRAWINGS",
+        "CAD-EXTRUDE",
+        "CAD-MASS"
+      ],
+      "question": "An alternative Ø4 through hole lies at (24, 4). Keeping all other dimensions the same, what happens to removed volume and which feature of the drawing explains it?",
+      "answer": "At x = 24 the height is 4 mm and it is the mean depth over the circle. The removed volume drops from 24π to 16π mm³. The new part volume is about 1,229.735 mm³. The XZ elevation carries that difference."
+    },
+    {
+      "id": "cadc-mate",
+      "chapter": "Place parts and verify the mass model",
+      "title": "Mate the axis and the bearing face",
+      "deck": "The axis controls lateral alignment. A particular flat seat controls height. The mate triad controls orientation.",
+      "panels": [
+        [
+          "Define one world frame",
+          "Use the origin or the fixed provided component demanded by the packet. Insert parts into the intended Assembly tab. Ground one reference component and check its orientation. Floating the whole assembly can preserve all component fit while shifting all three reported coordinates. Keep local part origins and assembly coordinates separate."
+        ],
+        [
+          "Read the shoulder contact",
+          "The Locator Plate sits on the base at Z = 8 mm and its top is Z = 14 mm. The 2 mm counterbore floor is Z = 12 mm. The Shoulder Pin’s stem is 10 mm long. Its underside head face seats on that floor, so the pin’s bottom is at Z = 2 mm and its top at Z = 16 mm."
+        ],
+        [
+          "Choose an explicit connector when necessary",
+          "A Fastened mate removes relative motion. Use connector axes at the bore center and a known planar elevation. Create explicit mate connectors or use a reproducible offset or flip when the implicit selection points to a different plane. A cylindrical relationship can be useful during alignment while you still need axial translation or rotation. Finish with the orientation required by the drawing."
+        ]
+      ],
+      "sources": [
+        "CAD-MATE",
+        "CAD-EXTRUDE",
+        "CAD-MASS"
+      ],
+      "figure": {
+        "file": "assets/diagrams/seat.svg",
+        "alt": "The stem and holes share an axis. The head shoulder seats two millimeters below the Locator Plate’s top.",
+        "caption": "The stem and holes share an axis. The head shoulder seats two millimeters below the Locator Plate’s top.",
+        "after_panel": 1,
+        "width_pt": 490,
+        "print_width_pt": 490
+      },
+      "question": "Your Shoulder Pin sits at x = 18, y = 24 mm and Z = 4 mm at the bottom. What did you likely select and where should you reference instead?",
+      "answer": "The head underside is at 14 mm, the top of the plate. Reference the counterbore floor at 12 mm or use a −2 mm offset along global Z from the top face. Make sure the mate direction and sign place the solid above its seating plane."
+    },
+    {
+      "id": "cadc-moments",
+      "chapter": "Place parts and verify the mass model",
+      "title": "Use mass-weighted coordinates",
+      "deck": "Center of mass belongs to a stated coordinate frame. Each part’s center contributes in proportion to its mass.",
+      "panels": [
+        [
+          "Connect volume and material",
+          "Mass equals density times solid volume. At 2,700 kg/m³, a volume of 10,000 mm³ has a mass of 27 g. Onshape reports volume, mass and centroid for the selected parts. Assign the specified material or custom density and reselect the right assembly components. Check the display units and ask which origin the reported coordinate uses."
+        ],
+        [
+          "Work a first-moment balance",
+          "Two solids have centers at x = 10 and x = 50 mm. With equal mass their center is x = 30 mm. If the right part is three times as massive, the total first moment about x = 0 is m(10) + 3m(50) and the total mass is 4m. The center shifts to x = 40 mm. Repeat the calculation independently for Y and Z using the same masses."
+        ],
+        [
+          "Diagnose agreement in one quantity",
+          "A misplaced hole can remove the correct volume and still shift the part’s centroid. Turning a stepped block around its bolt can change its assembled centroid with no change to part volume. A brass component assigned aluminum also preserves volume but shifts the assembly center toward the other components. Use section views, assigned material and pose checks in addition to the numeric scores."
+        ]
+      ],
+      "sources": [
+        "CAD-DENSITY",
+        "CAD-MASS"
+      ],
+      "figure": {
+        "file": "assets/diagrams/moments.svg",
+        "alt": "Two equal volumes balance at different X positions after a density change.",
+        "caption": "Two equal volumes balance at different X positions after a density change.",
+        "after_panel": 1,
+        "width_pt": 490,
+        "print_width_pt": 490
+      },
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "x_\\mathrm{CoM}=\\frac{\\sum_i m_i x_i}{\\sum_i m_i}",
+          "mathml": "<mrow><msub><mi>x</mi><mtext>CoM</mtext></msub><mo>=</mo><mfrac><mrow><mo>∑</mo><msub><mi>m</mi><mi>i</mi></msub><msub><mi>x</mi><mi>i</mi></msub></mrow><mrow><mo>∑</mo><msub><mi>m</mi><mi>i</mi></msub></mrow></mfrac></mrow>"
+        }
+      ],
+      "question": "Two parts both have 10,000 mm³ volume. Aluminum at (10, 20, 5) has density 2,700 kg/m³ and steel at (50, 20, 15) has 7,850 kg/m³. Find the center of mass to 0.01 mm.",
+      "answer": "The masses are 27.00 and 78.50 g. The mass-weighted center is (39.76, 20.00, 12.44) mm. Y remains 20 mm because both part centers have that same Y value."
+    },
+    {
+      "id": "cadc-inspect",
+      "chapter": "Place parts and verify the mass model",
+      "title": "Separate a name, geometry, material and placement fault",
+      "deck": "The two score signals compress several modeling choices. Read the feature tree and the assembly in a deliberate order.",
+      "panels": [
+        [
+          "Look for the exact named solids",
+          "Name the actual parts in the part list, including case and spacing given in the drawing. A correct feature or Part Studio name may still leave a solid called Part 1. Check for duplicate inserts, suppressed parts and unintended extra solids. Use the organizer’s naming directions and the original tabs where requested."
+        ],
+        [
+          "Validate material and selection",
+          "Select individual parts for part volumes. Check volume on the whole named assembly only as a separate diagnostic. Assign materials before computing assembly mass properties. Onshape’s mass tool can omit parts without assigned material from mass computations and can report overlapping parts as whole separate parts. A plausible overall mass therefore does not prove there is no interference."
+        ],
+        [
+          "Use a small change to test a diagnosis",
+          "Choose a section through the suspected interference or change one material to the correct entry. Remeasure before changing the next item. A one-axis shift in a whole-assembly origin leaves absolute positions off by the same amount in that axis. If the data show mirrored centers or opposite sign, inspect the orientation of the fixed base and the coordinate reference."
+        ]
+      ],
+      "sources": [
+        "CAD-STUDENT",
+        "CAD-MATE",
+        "CAD-MASS",
+        "CAD-DENSITY"
+      ],
+      "question": "Part volumes all match. One added steel block that should sit east of the assembly center is missing its material. Which direction will assigning steel move the X center?",
+      "answer": "It moves east, toward the block. If the reported X instead moves west, verify which block was selected and where it sits in the actual coordinate frame."
+    },
+    {
+      "id": "cadc-volume-score",
+      "chapter": "Rehearse the competition and diagnose scores",
+      "title": "Estimate what a volume correction earns",
+      "deck": "Normalize by the target volume. A fixed cubic-millimeter error costs more on a small part.",
+      "panels": [
+        [
+          "Compute an individual part score",
+          "Find the absolute difference between submitted volume and target volume. Divide by the target volume. Subtract this relative error from 1 and multiply by 100. The score for an individual part has a floor of zero. Keep internal precision and check both measured and intended values use the same volume units."
+        ],
+        [
+          "Budget a final correction",
+          "On a 960 mm³ target, 1,008 mm³ gives a 5% error and 95 points. On a 9,600 mm³ target, the same 48 mm³ miss gives 99.5 points. The 4.5-point difference arises from the normalization. Check a small part’s end condition and a large part’s missing major features before treating absolute discrepancies as equally urgent."
+        ],
+        [
+          "Use section inspection for hidden mistakes",
+          "If the measured part is within 1% of the expected volume, inspect faces, positions, axes and named orientation separately. A shifted hole or rotated block may pass the volume calculation. Independently check placement and materials because they can propagate to the assembly center and later mates."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "P_V=\\max\\left(0,100\\left[1-\\left|\\frac{V_\\mathrm{team}-V_\\mathrm{target}}{V_\\mathrm{target}}\\right|\\right]\\right)",
+          "mathml": "<mrow><msub><mi>P</mi><mi>V</mi></msub><mo>=</mo><mi>max</mi><mo>(</mo><mn>0</mn><mo>,</mo><mn>100</mn><mo>[</mo><mn>1</mn><mo>−</mo><mo>|</mo><mfrac><mrow><msub><mi>V</mi><mtext>team</mtext></msub><mo>−</mo><msub><mi>V</mi><mtext>target</mtext></msub></mrow><msub><mi>V</mi><mtext>target</mtext></msub></mfrac><mo>|</mo><mo>]</mo><mo>)</mo></mrow>"
+        }
+      ],
+      "question": "Two features introduce errors of +100 and −100 mm³ in the same named part. If the target volume is 2,000 mm³, what does the volume score report and what remains to inspect?",
+      "answer": "It reports 100 points because net volume matches. Check both features against the drawing anyway, including centroid changes and fit. The combined result cannot establish that the correct material was added and removed at the correct locations."
+    },
+    {
+      "id": "cadc-assembly-score",
+      "chapter": "Rehearse the competition and diagnose scores",
+      "title": "Read three component errors independently",
+      "deck": "In assembly scoring, an axis with a small nonzero target can carry a large relative error even when its absolute displacement is small.",
+      "panels": [
+        [
+          "Compare axis by axis",
+          "For each of X, Y and Z, divide the difference by the corresponding target coordinate and take its absolute value. Average the three absolute relative errors. Subtract from 1, multiply by 100 and apply the zero floor. The rule uses three individual normalizers and their arithmetic mean."
+        ],
+        [
+          "Work a measured-position comparison",
+          "Suppose the target center is (40, 30, 5) mm and the measured center is (42, 30, 6) mm. The absolute relative errors are 0.05, 0 and 0.20. Their mean is 0.08333, giving about 91.67 assembly points. The 1 mm Z displacement has four times the score effect of the 2 mm X displacement. Check the seat and fixed base first."
+        ],
+        [
+          "Treat a zero target coordinate as a rule question",
+          "The published 2027 formula divides by that target component and gives no zero-denominator handling. Follow applicable official guidance for a tournament. The original practice fixtures were designed with three positive target coordinates. The two fixture scores can be calculated directly because each reference component is nonzero."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES",
+        "CAD-MASS"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "P_A=\\max\\left(0,100\\left[1-\\frac{e_x+e_y+e_z}{3}\\right]\\right),\\qquad e_x=\\left|\\frac{x_\\mathrm{team}-x_\\mathrm{target}}{x_\\mathrm{target}}\\right|",
+          "mathml": "<mrow><msub><mi>P</mi><mi>A</mi></msub><mo>=</mo><mi>max</mi><mo>(</mo><mn>0</mn><mo>,</mo><mn>100</mn><mo>[</mo><mn>1</mn><mo>−</mo><mfrac><mrow><msub><mi>e</mi><mi>x</mi></msub><mo>+</mo><msub><mi>e</mi><mi>y</mi></msub><mo>+</mo><msub><mi>e</mi><mi>z</mi></msub></mrow><mn>3</mn></mfrac><mo>]</mo><mo>)</mo></mrow>"
+        }
+      ],
+      "question": "Target is (50, 25, 10) mm and submission is (49, 26, 11) mm. What is the assembly score and which axis has the largest relative error?",
+      "answer": "The relative errors are 0.02, 0.04 and 0.10. The score is about 94.67. Z has the largest ratio. Compare the seating or above/below placement of components with substantial mass."
+    },
+    {
+      "id": "cadc-workflow",
+      "chapter": "Rehearse the competition and diagnose scores",
+      "title": "Divide the work and leave a submission window",
+      "deck": "Rehearse the handoff from individual parts to one checked assembly before trying to shorten the clock.",
+      "panels": [
+        [
+          "Share one editable competition document",
+          "Practice one teammate starting the assignment and then sharing edit access with the other. The official 2026 workflow describes this sequence and keeping supplied Part Studio and Assembly tab names unless directed. Use current supervisor directions. Decide who owns the assembly, who owns each named part and who presses Submit."
+        ],
+        [
+          "Work in parallel against the drawing",
+          "During the first 4 minutes, mark parts, materials, common datums and critical seating dimensions. An example plan reserves about 24 minutes for parallel modeling, 12 for mates and 8 for verification, leaving 2 minutes for submission confirmation. On a larger fixture, the partner assembling can insert and mate finished components while the other completes a remaining part."
+        ],
+        [
+          "Trade precision risks against the clock",
+          "Read out actual part names, materials and any deliberate offsets. Verify the fixed base, distinct solid count, assembly name and a stable submission. The tiebreak is measured from Start assignment to Submit. Work after the last submission is ungraded. A clean earlier submission can matter in a tie. A rushed geometry or assembly error costs score before tie time is considered."
+        ],
+        [
+          "Rehearse with the two packets",
+          "Import the case’s base STEP from the linked practice scorer. Freeze the origin, print the relevant drawing pages and set a 50-minute rehearsal. Build independently of these lessons and the answer files. Record model and assembly quantities at the end, then compare against the key. For another format, the historical Onshape practice library includes supplied starts and keys for the Caster Wheel, Jack Stand and Toggle Clamp."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES",
+        "CAD-FAQ",
+        "CAD-STUDENT",
+        "CAD-PRACTICE",
+        "CAD-IMPORT"
+      ],
+      "question": "You discover a wrong density three minutes before time and your teammate is about to submit. Who should change what and how do you verify the new state?",
+      "answer": "Fix the named solid’s material with one assigned editor and have the submission owner check that the revised value appears in the shared assembly. Recheck affected mass and center together, then submit and verify the latest submission was recorded."
+    },
+    {
+      "id": "cadc-transfer",
+      "chapter": "Rehearse the competition and diagnose scores",
+      "title": "Recover the most points from one observation",
+      "deck": "Practice diagnosing priorities when the geometry, units and team deadline all constrain the same decision.",
+      "panels": [
+        [
+          "Use modeled scores for targeted review",
+          "Log the named volumes, three global coordinates and submission time. Compare the volume error with the nearest omitted or extra feature volume. Inspect fit and assembly orientation even when the score is full. Write one proposed test before editing again so you can confirm the actual cause."
+        ],
+        [
+          "Check an asymmetric block rotated half a turn",
+          "The Locator Stop Block’s correct center at x ≈ 64.47 mm is 1.53 mm west of its bolt at x = 66 mm. If the block rotates 180° around the bolt, it reaches x ≈ 67.53 mm. At about 28.51 g of a 159.83 g assembly, it moves the assembly’s X center about 0.545 mm east. Its part volume is unchanged. Compare the position of the stepped side with the drawing."
+        ],
+        [
+          "Transfer to a different fixture",
+          "On the Gauge Fixture the Key weighs about 1.25 g, the Guide Rail about 100.97 g and the Weight Block about 80.97 g. An equal millimeter shift affects the assembly more for the heavier component. Use this reasoning to select a suspected assembly fault while still correcting the part’s independent geometry where feasible."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES",
+        "CAD-MASS"
+      ],
+      "question": "The Gauge Fixture misses Z by about 0.94 mm. Which single translation is of the same magnitude: raising the 80.97 g Weight Block by 5 mm, or raising the 1.25 g Key by 5 mm?",
+      "answer": "The 432.31 g assembly moves in Z by 5 × 80.97 / 432.31 ≈ 0.94 mm for the Weight Block. A 5 mm Key change moves it by about 0.014 mm. Use the result to inspect the block’s lower seating plane first."
+    },
+    {
+      "id": "cadc-density-transfer",
+      "chapter": "Rehearse the competition and diagnose scores",
+      "title": "Trace a material fault through all three coordinates",
+      "deck": "A density error changes the balance even when the part and assembly match the drawing in section.",
+      "panels": [
+        [
+          "Predict the sign before computing",
+          "In the Gauge Fixture, the brass bushing’s center is about (82, 49, 17.05) mm. It is beyond the original assembly CoM (50.45, 36.69, 11.24) mm in every axis. Substituting aluminum lowers that part’s density and draws the center toward the other five solids. All three coordinates should fall."
+        ],
+        [
+          "Update the total and first moments",
+          "The replacement bushing has the same 2,667.212 mm³ volume. Steel, brass and aluminum of the same shape occupy that same volume. Its mass falls from 22.67 g to 7.20 g when brass is replaced by aluminum. Remove the difference, 15.47 g, from the assembly’s 432.31 g. Remove that mass times each bushing coordinate from the corresponding first moment. The resulting assembly center is about (49.28, 36.23, 11.03) mm."
+        ],
+        [
+          "Compare diagnosis with the scores",
+          "The bushing still earns full part points if its geometry matches. The assembly score loses about 1.83 points, because the new center differs by about 2.32%, 1.25% and 1.92%. The component display and the explicit custom density are more informative than rounding the reported center early."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES",
+        "CAD-MASS",
+        "CAD-DENSITY"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Axis",
+          "Absolute movement",
+          "Relative error",
+          "Points lost"
+        ],
+        "rows": [
+          [
+            "X",
+            "1.171 mm",
+            "2.321%",
+            "0.774"
+          ],
+          [
+            "Y",
+            "0.457 mm",
+            "1.245%",
+            "0.415"
+          ],
+          [
+            "Z",
+            "0.215 mm",
+            "1.917%",
+            "0.639"
+          ]
+        ]
+      },
+      "question": "Assume the bushing is brass again. The Gauge Fixture’s entire assembled model was instead shifted +2 mm along Y with the same mates. How do the reported properties and relative axis errors change?",
+      "answer": "Part volumes and total mass stay the same. The Y coordinate increases to about 38.69 mm while X and Z stay fixed. The Y error is about 5.45%, producing an assembly deduction of about 1.82 points. The nearly identical total deduction and different component pattern point to a different diagnosis."
+    }
+  ]
+}

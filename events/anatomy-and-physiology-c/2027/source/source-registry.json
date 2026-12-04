@@ -1,0 +1,322 @@
+{
+  "sources": [
+    {
+      "id": "AP-CRULE",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "note": "Division C regulation, levels, sheet allowance and assessment format.",
+      "locator": "C3–C5"
+    },
+    {
+      "id": "AP-C-MECHANICS",
+      "title": "Airway conductance",
+      "author": "National Library of Medicine, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK606083/",
+      "note": "Conductance, resistance and mechanical factors in the airway."
+    },
+    {
+      "id": "AP-C-MANEUVER",
+      "title": "Standardization of Spirometry 2019 Update",
+      "author": "Graham and colleagues, ATS/ERS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/",
+      "note": "Measurement, start and end quality, separate checks for one-second and final volume.",
+      "locator": "Table 7"
+    },
+    {
+      "id": "AP-C-RDS",
+      "title": "Newborn respiratory distress syndrome",
+      "author": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/respiratory-distress-syndrome",
+      "note": "Surfactant deficiency and broad care principles."
+    },
+    {
+      "id": "AP-C-ARDS",
+      "title": "Acute respiratory distress syndrome",
+      "author": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/ards",
+      "note": "Alveolar injury, gas exchange and supportive care."
+    },
+    {
+      "id": "AP-C-HYPO",
+      "title": "Pulmonary hypoplasia",
+      "author": "Children’s Hospital of Philadelphia",
+      "url": "https://www.chop.edu/conditions-diseases/pulmonary-hypoplasia",
+      "note": "Associated conditions, underdevelopment and management."
+    },
+    {
+      "id": "AP-C-LUNG-STAGE",
+      "title": "Small cell lung cancer treatment",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/types/lung/patient/small-cell-lung-treatment-pdq",
+      "note": "Stage-dependent treatment and comparison with non-small-cell forms."
+    },
+    {
+      "id": "AP-C-ABDOMEN",
+      "title": "Axial muscles of the abdominal wall and thorax",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+      "note": "Abdominal muscle groups and their spatial relationships.",
+      "locator": "11.4"
+    },
+    {
+      "id": "AP-C-DIVERTICULAR",
+      "title": "Clinical guideline for colonic diverticulitis",
+      "author": "American College of Gastroenterology",
+      "url": "https://doi.org/10.14309/ajg.0000000000004047",
+      "note": "Distinguishes uncomplicated, complicated and chronic forms of diverticulitis."
+    },
+    {
+      "id": "AP-C-METABOLIC",
+      "title": "Definition and facts of NAFLD and NASH",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/definition-facts",
+      "note": "MASLD and MASH terms, metabolic associations and range of liver injury."
+    },
+    {
+      "id": "AP-C-PANCREAS",
+      "title": "Symptoms and causes of pancreatitis",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes",
+      "note": "Gallstone and other causes, damage and functional consequences."
+    },
+    {
+      "id": "AP-C-GILBERT",
+      "title": "Gilbert syndrome",
+      "author": "MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/gilbert-syndrome/",
+      "note": "Reduced activity of the bilirubin processing enzyme and mild episodic unconjugated elevation."
+    },
+    {
+      "id": "AP-C-CN",
+      "title": "Crigler–Najjar syndrome",
+      "author": "MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/crigler-najjar-syndrome/",
+      "note": "Contrasts type I and II in degree of conjugation impairment."
+    },
+    {
+      "id": "AP-C-ACHALASIA",
+      "title": "ACG clinical guidelines: diagnosis and management of achalasia",
+      "author": "American College of Gastroenterology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/",
+      "note": "Manometry, barium studies and mechanisms of treatment."
+    },
+    {
+      "id": "AP-C-HIRSCH",
+      "title": "Hirschsprung disease",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease",
+      "note": "Enteric nerve-cell loss, diagnosis and basic surgical principles."
+    },
+    {
+      "id": "AP-C-IMMUNIZATION",
+      "title": "Principles of vaccination",
+      "author": "CDC Pink Book",
+      "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-1-principles-of-vaccination.html",
+      "note": "Active and transferred immunity, timing and memory."
+    },
+    {
+      "id": "AP-C-TRANSPLANT",
+      "title": "Graft-versus-host disease",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant",
+      "note": "Donor immune cells as the effector after an allogeneic stem-cell transplant."
+    },
+    {
+      "id": "AP-C-LIVERTOX",
+      "title": "Acetaminophen",
+      "author": "NIDDK LiverTox",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548162/",
+      "note": "Acute hepatocellular injury and evidence assessment."
+    },
+    {
+      "id": "AP-C-STEROIDS",
+      "title": "Androgenic steroids",
+      "author": "NIDDK LiverTox",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548931/",
+      "note": "Cholestatic liver injury among androgen-related patterns."
+    },
+    {
+      "id": "AP-C-PCB",
+      "title": "Clinician brief: PCBs",
+      "author": "CDC and ATSDR",
+      "url": "https://www.atsdr.cdc.gov/environmental-medicine/hcp/clinician-briefs/pcbs.html",
+      "note": "Human associations with liver enzyme elevations and limits of interpreting exposure."
+    },
+    {
+      "id": "AP-C-BPA",
+      "title": "Bisphenol A",
+      "author": "National Institute of Environmental Health Sciences",
+      "url": "https://www.niehs.nih.gov/health/topics/agents/sya-bpa",
+      "note": "Environmental exposure and range of evidence."
+    },
+    {
+      "id": "AP-C-METALS",
+      "title": "Toxicological profile for cadmium",
+      "author": "Agency for Toxic Substances and Disease Registry",
+      "url": "https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=48&tid=15",
+      "note": "An element-specific reference illustrating the differences across metals."
+    },
+    {
+      "id": "AP-C-MICROBIOME",
+      "title": "Role of anaerobic bacteria in the metabolic welfare of the colonic mucosa",
+      "author": "W. E. Roediger",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7429343/",
+      "note": "Measured the use of butyrate as a fuel by human colonic epithelial cells."
+    },
+    {
+      "id": "AP-C-CHOLE",
+      "title": "Clinical practice guidelines for cholelithiasis",
+      "author": "Japanese Society of Gastroenterology guideline group",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10423145/",
+      "note": "Gallstone locations, biliary imaging, Mirizzi syndrome and cholangitis."
+    },
+    {
+      "id": "AP-C-PBC",
+      "title": "Primary biliary cholangitis",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis",
+      "note": "Affected intrahepatic ducts, clinical findings and care."
+    },
+    {
+      "id": "AP-C-PSC",
+      "title": "Primary sclerosing cholangitis",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-sclerosing-cholangitis",
+      "note": "Distribution of injured bile ducts, evaluation and care."
+    },
+    {
+      "id": "AP-C-NET",
+      "title": "Pancreatic neuroendocrine tumors",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/types/pancreatic/neuroendocrine-tumors/treatment",
+      "note": "Functional and nonfunctional tumors and classification."
+    },
+    {
+      "id": "AP-C-FEVER",
+      "title": "Energy and heat balance",
+      "author": "OpenStax Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+      "note": "Thermoregulation and physiological heat production."
+    },
+    {
+      "id": "AP-C-JAK",
+      "title": "Jak–STAT pathways and transcriptional activation",
+      "author": "Darnell, Kerr and Stark",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8197455/",
+      "note": "Foundational account of cytokine receptor signaling and transcription."
+    },
+    {
+      "id": "AP-C-CGAS",
+      "title": "Cyclic GMP-AMP synthase is a cytosolic DNA sensor",
+      "author": "Sun and colleagues",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23258413/",
+      "note": "Recognition and signaling in mammalian cells."
+    },
+    {
+      "id": "AP-C-IGGS",
+      "title": "IgG subclasses and allotypes",
+      "author": "Vidarsson, Dekkers and Rispens",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4202688/",
+      "note": "Human constant-region differences and effector functions."
+    },
+    {
+      "id": "AP-C-IGAS",
+      "title": "Structure and function of immunoglobulins",
+      "author": "Schroeder and Cavacini",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/",
+      "note": "Human IgA classes, heavy chains and secretory form."
+    },
+    {
+      "id": "AP-C-IEI",
+      "title": "Phenotypic classification of human inborn errors of immunity",
+      "author": "IUIS Expert Committee",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829316/",
+      "note": "Differential patterns of cell counts, antibody measurements and syndromic findings."
+    },
+    {
+      "id": "AP-C-DIABETES",
+      "title": "Type 1 Diabetes",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes",
+      "note": "Autoimmune beta-cell loss, diagnosis and treatment."
+    },
+    {
+      "id": "AP-C-HDFN",
+      "title": "Hemolytic disease of the newborn",
+      "author": "MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/001298.htm",
+      "note": "Maternal antibody transfer, fetal or newborn hemolysis, and preventive care."
+    },
+    {
+      "id": "AP-C-CANCER-VACCINE",
+      "title": "Cancer treatment vaccines",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/cancer-treatment-vaccines",
+      "note": "Distinguishes cancer treatment vaccines from other treatment categories."
+    },
+    {
+      "id": "AP-C-ROUTES",
+      "title": "Vaccination and immunoprophylaxis",
+      "author": "CDC Yellow Book",
+      "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/vaccination-and-immunoprophylaxis-general-principles.html",
+      "note": "Product-specific routes and immunization terminology."
+    },
+    {
+      "id": "AP-C-ADJUVANTS",
+      "title": "Common ingredients in FDA-approved vaccines",
+      "author": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/common-ingredients-fda-approved-vaccines",
+      "note": "Purpose and examples of licensed adjuvant classes."
+    },
+    {
+      "id": "AP-C-IMPRINT",
+      "title": "Vaccination and the entanglements of memory",
+      "author": "Sarah Cobey",
+      "url": "https://www.nature.com/articles/s41590-024-01970-2",
+      "note": "Effects of previous exposure and limits of interpreting antibody measures."
+    },
+    {
+      "id": "AP-C-ADE",
+      "title": "Antibody-dependent enhancement of severe disease in a human cohort",
+      "author": "Katzelnick and colleagues",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5858873/",
+      "note": "Clinical outcome evidence for specific circumstances of antibody-dependent enhancement."
+    },
+    {
+      "id": "AP-C-LEUKEMIA",
+      "title": "Leukemia",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/types/leukemia",
+      "note": "Acute and chronic categories and lineage-specific clinical references."
+    },
+    {
+      "id": "AP-C-NEUTRO",
+      "title": "Severe congenital neutropenia",
+      "author": "MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/severe-congenital-neutropenia/",
+      "note": "Chronically reduced neutrophils and associated findings."
+    },
+    {
+      "id": "AP-C-CYCLIC",
+      "title": "Cyclic neutropenia",
+      "author": "MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/cyclic-neutropenia/",
+      "note": "Repeated troughs, recovery and clinical patterns."
+    },
+    {
+      "id": "AP-C-FOODPOISON",
+      "title": "About staphylococcal food poisoning",
+      "author": "CDC",
+      "url": "https://www.cdc.gov/staph-food-poisoning/about/",
+      "note": "Clinical course, prevention and care."
+    },
+    {
+      "id": "AP-C-TOXSHOCK",
+      "title": "Toxic shock syndrome",
+      "author": "MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/000653.htm",
+      "note": "Systemic signs, urgency and clinical care."
+    }
+  ]
+}

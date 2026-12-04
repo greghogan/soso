@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="274" viewBox="0 0 720 274" role="img"><title>Typical helix and antiparallel sheet diagrams</title>
+<text x="20.00" y="24.00" text-anchor="start" fill="#163648" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="700">ALPHA HELIX</text>
+<text x="368.00" y="24.00" text-anchor="start" fill="#163648" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="700">ANTIPARALLEL BETA SHEET</text>
+<polyline points="36.00,117.00 40.70,124.66 45.40,131.87 50.10,138.22 54.80,143.34 59.50,146.92 64.20,148.77 68.90,148.77 73.60,146.92 78.30,143.34 83.00,138.22 87.70,131.87 92.40,124.66 97.10,117.00 101.80,109.34 106.50,102.13 111.20,95.78 115.90,90.66 120.60,87.08 125.30,85.23 130.00,85.23 134.70,87.08 139.40,90.66 144.10,95.78 148.80,102.13 153.50,109.34 158.20,117.00 162.90,124.66 167.60,131.87 172.30,138.22 177.00,143.34 181.70,146.92 186.40,148.77 191.10,148.77 195.80,146.92 200.50,143.34 205.20,138.22 209.90,131.87 214.60,124.66 219.30,117.00 224.00,109.34 228.70,102.13 233.40,95.78 238.10,90.66 242.80,87.08 247.50,85.23 252.20,85.23 256.90,87.08 261.60,90.66 266.30,95.78 271.00,102.13 275.70,109.34 280.40,117.00 285.10,124.66 289.80,131.87" fill="none" stroke="#18716d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M357.00 30.00L357.00 243.00" fill="none" stroke="#9eb4b4" stroke-linecap="round" stroke-width="2"/>
+<polygon points="409.00,65.00 541.00,65.00 541.00,56.00 578.00,78.00 541.00,100.00 541.00,91.00 409.00,91.00" fill="#dcefeb" stroke="#18716d" stroke-width="2"/>
+<polygon points="578.00,153.00 446.00,153.00 446.00,144.00 409.00,166.00 446.00,188.00 446.00,179.00 578.00,179.00" fill="#dcefeb" stroke="#18716d" stroke-width="2"/>
+<path d="M439.00 96.00L439.00 155.00" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M474.00 96.00L474.00 155.00" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M509.00 96.00L509.00 155.00" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M544.00 96.00L544.00 155.00" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="34.00" y="184.00" text-anchor="start" fill="#163648" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400">Backbone repeats i → i + 4.</text>
+<text x="34.00" y="216.00" text-anchor="start" fill="#163648" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400">Side chains project outward.</text>
+<text x="401.00" y="215.00" text-anchor="start" fill="#163648" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400">Opposite N-to-C directions</text>
+<text x="401.00" y="242.00" text-anchor="start" fill="#163648" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">Dashed lines · backbone H bonds</text>
+</svg>

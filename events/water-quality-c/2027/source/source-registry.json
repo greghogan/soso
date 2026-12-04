@@ -1,0 +1,115 @@
+[
+  {
+    "id": "R01",
+    "title": "2027 Division C Rules, Water Quality C60–C61",
+    "url": "https://www.soinc.org/rules-2027",
+    "locator": "§§1–4, including Division C §3.I.d–e",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "R02",
+    "title": "Official 2027 Water Quality C preparation resources",
+    "url": "https://www.soinc.org/water-quality-c",
+    "locator": "2027 Resources & Links",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "R03",
+    "title": "Official 2027 Water Quality C roster correction",
+    "url": "https://www.soinc.org/events/rules-corrections",
+    "locator": "November 6, 2026, §3.II.b",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQ-R01",
+    "title": "2027 Water Quality C reef organism identification",
+    "url": "https://www.soinc.org/rules-2027",
+    "locator": "C60–C61, §3.II regional groups, common names, ecology, life cycles and feeding habits",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQ-R02",
+    "title": "2027 Water Quality C corrected reef category names",
+    "url": "https://www.soinc.org/events/rules-corrections",
+    "locator": "November 6 correction to §3.II.b, including spiny lobsters, pencil urchins and sea fans",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "R04",
+    "title": "Official Water Quality C clarification page",
+    "url": "https://www.soinc.org/water-quality-div-c",
+    "locator": "No answers posted at the time of author review",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "R06",
+    "title": "2026 Division C Rules, Water Quality C63–C64",
+    "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf",
+    "locator": "Freshwater rotation",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-SWINOMISH",
+    "title": "Climate Adaptation Pathways: Swinomish Clam Garden Construction",
+    "author": "Swinomish Indian Tribal Community",
+    "url": "https://www.swinomish-nsn.gov/sites/g/files/vyhlif8876/files/media/fisheries/file/4541/pathwaysdocumentfeb2025_print.pdf",
+    "locator": "Clam garden chapter, site selection and community engagement",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-SALISH",
+    "title": "Swinomish clam garden to bolster littleneck clam populations",
+    "author": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/feature-story/swinomish-clam-garden-bolster-littleneck-clam-populations",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-OYSTER",
+    "title": "Eastern oyster species profile",
+    "author": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/eastern-oyster",
+    "locator": "Life history and habitat",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-DEMOGRAPHY",
+    "title": "Population demography",
+    "author": "OpenStax Biology 2e",
+    "url": "https://openstax.org/books/biology-2e/pages/45-1-population-demography",
+    "locator": "Life tables and survivorship curves",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-LIFE-STRATEGIES",
+    "title": "Environmental limits to population growth",
+    "author": "OpenStax Biology 2e",
+    "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+    "locator": "Life history strategies",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-DATA",
+    "title": "CBP Water Quality Data (1984–present), traditional tidal, 2024",
+    "author": "Chesapeake Bay Program and Maryland Department of Natural Resources",
+    "url": "https://datahub.chesapeakebay.net/Home/FileDownloads",
+    "locator": "2024 tidal file, CB4.3C mainstem, BAY868 event 691286 and BAY871 event 690652",
+    "version": "December 17, 2025 release",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-PROTOCOL",
+    "title": "Eyes on the Bay: Water quality monitoring data types",
+    "author": "Maryland Department of Natural Resources",
+    "url": "https://eyesonthebay.dnr.maryland.gov/eyesonthebay/DataInfo.cfm",
+    "locator": "Fixed Station Monthly Monitoring",
+    "accessed_date": "2026-11-30"
+  },
+  {
+    "id": "WQC-SUCCESSION",
+    "title": "Settlement patterns of species in a marine fouling community and some mechanisms of succession",
+    "url": "https://doi.org/10.1016/0022-0981(82)90098-3",
+    "publication_date": "1982",
+    "locator": "Settlement, recruitment and community interactions",
+    "accessed_date": "2026-11-30"
+  }
+]

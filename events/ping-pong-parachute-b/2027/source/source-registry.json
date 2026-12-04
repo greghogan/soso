@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "Ping Pong Parachute B37–B38, §§1–6"
+    },
+    {
+      "id": "R-HISTORY",
+      "title": "2026 Division B trial rules",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "B65–B66, older tiers and practice log"
+    },
+    {
+      "id": "R02",
+      "title": "2027 Ping Pong Parachute clarifications",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Both division entries, September 30 to November 6"
+    },
+    {
+      "id": "R-CHECK",
+      "title": "2027 B/C team checklist",
+      "url": "https://www.soinc.org/scoresheets",
+      "author": "Science Olympiad",
+      "locator": "Ping Pong Parachute construction, flight log and score inputs"
+    },
+    {
+      "id": "R-BOOK",
+      "title": "2027 B/C scoring workbook",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027PingPongParachuteBC_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "Scoring AE8–AN8 and Constants B8–B13"
+    },
+    {
+      "id": "R-NOZZLE",
+      "title": "Alternative nozzle information for supervisors",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Ping%20Pong%20Parachute%20Alternative%20Nozzle%20for%20Nerds%20Launcher.pdf",
+      "author": "Science Olympiad",
+      "locator": "Photographs and note about launcher interface fit"
+    },
+    {
+      "id": "R-MYLAR",
+      "title": "Supervisor film inspection guide",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/ES_Guide_to_Mylar_Ultrafilm_in_Parachutes_%2027.pdf",
+      "author": "Science Olympiad",
+      "locator": "Visual comparisons for Mylar and ultrafilm"
+    },
+    {
+      "id": "R-EYE",
+      "title": "Eye protection policy",
+      "url": "https://www.soinc.org/eye-protection",
+      "author": "Science Olympiad",
+      "locator": "Category B, construction and markings"
+    },
+    {
+      "id": "R-VIDEO",
+      "title": "2027 Ping Pong Parachute event guide",
+      "url": "https://www.youtube.com/watch?v=L0mDbhzRC7A&t=40s",
+      "author": "Science Olympiad TV",
+      "locator": "Launcher and example carrier at about 0:40–1:08"
+    },
+    {
+      "id": "R-WEBINAR",
+      "title": "Launching Success with Ping Pong Parachute",
+      "url": "https://www.youtube.com/watch?v=_aC5VvE54YA&t=1680s",
+      "author": "Science Olympiad TV",
+      "locator": "Suspension, stock and packing comparisons around 28:00–29:00"
+    },
+    {
+      "id": "S-NASA",
+      "title": "Velocity during recovery",
+      "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv",
+      "author": "NASA Glenn Research Center",
+      "locator": "Force balance and terminal speed equation"
+    },
+    {
+      "id": "P-NC",
+      "title": "Historical North Carolina gym flight",
+      "url": "https://drive.google.com/file/d/1OowNELEzoOot3hQLT8fmi7Gg3h3Cia18/view",
+      "author": "North Carolina Science Olympiad",
+      "locator": "20190427_093307.mp4, sampled 6.16–8.50 s"
+    }
+  ]
+}

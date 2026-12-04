@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="525" viewBox="0 0 840 525" role="img" aria-labelledby="title desc">
+<title id="title">A flared wood cantilever at the loading wall</title><desc id="desc">A wooden structure spreads its two lower bearing pads and narrows at the loading block.</desc>
+<defs>
+<marker id="dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#42616c"/></marker>
+<pattern id="striped" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v9" stroke="#a07156" stroke-opacity=".49" stroke-width="2"/></pattern>
+</defs>
+<rect width="840" height="525" rx="12" fill="#142e42"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#153746">
+<path d="M37 50H336L435 130V433L139 508L37 427Z" fill="#285062" opacity=".5"/>
+<path d="M119 65L418 81L418 420L119 500Z" fill="#2d5568" stroke="#668d99" stroke-width="2"/>
+<line x1="119" y1="140" x2="418" y2="75" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="165" x2="418" y2="100" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="190" x2="418" y2="125" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="215" x2="418" y2="150" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="240" x2="418" y2="175" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="265" x2="418" y2="200" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="290" x2="418" y2="225" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="315" x2="418" y2="250" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="340" x2="418" y2="275" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="365" x2="418" y2="300" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="390" x2="418" y2="325" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<line x1="119" y1="415" x2="418" y2="350" stroke="#719ca5" stroke-width="0.55" opacity=".35"/>
+<polyline points="270.9,353.3 706.6,309.4 343.2,217.2" fill="none" stroke="#5b3d2b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="270.9,353.3 706.6,309.4 343.2,217.2" fill="none" stroke="#d5a569" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="270.92" cy="353.32" r="9" fill="#eac895"/>
+<polyline points="375.1,300.7 741.3,291.9 356.2,210.6" fill="none" stroke="#5b3d2b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="375.1,300.7 741.3,291.9 356.2,210.6" fill="none" stroke="#d5a569" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="375.08" cy="300.68" r="9" fill="#eac895"/>
+<polyline points="352.6,345.1 443.9,299.0" fill="none" stroke="#f0c17b" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="443.9,299.0 423.6,338.0" fill="none" stroke="#c59161" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="428.9,337.5 508.1,297.4" fill="none" stroke="#f0c17b" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="508.1,297.4 499.9,330.3" fill="none" stroke="#c59161" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="506.3,329.7 573.3,295.8" fill="none" stroke="#f0c17b" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="573.3,295.8 577.3,322.6" fill="none" stroke="#c59161" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="583.7,321.9 638.4,294.3" fill="none" stroke="#f0c17b" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="638.4,294.3 654.7,314.8" fill="none" stroke="#c59161" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="657.9,314.5 700.9,292.7" fill="none" stroke="#f0c17b" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="687.4,304.0 738.9,317.3" fill="none" stroke="#f4ce97" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="720.9,287.1 772.4,300.4" fill="none" stroke="#f4ce97" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M708.8199999999999 299.99l29 -16 29 13-30 15Z" fill="#a6c7c7" stroke="#e2e8d9" stroke-width="2"/>
+<line x1="736.8199999999999" y1="311.99" x2="736.8199999999999" y2="399.99" stroke="#b8dedb" stroke-width="2.3" stroke-dasharray="5 3"/>
+<path d="M715.8199999999999 398.99h42l-8 37h-26Z" fill="#508a93" stroke="#a9d0cf" stroke-width="2"/>
+<path d="M718.8199999999999 399.99q18 -17 36 0" fill="none" stroke="#bfdad4" stroke-width="2"/>
+</g></svg>

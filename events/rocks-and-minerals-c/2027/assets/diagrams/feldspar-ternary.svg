@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 324" role="img" aria-labelledby="title">
+  <title id="title">Feldspar composition triangle</title>
+  <style>
+    text {font-family: 'DejaVu Sans', sans-serif; fill:#172e3c; font-size:19px}
+    .axis {fill:none; stroke:#263e4b; stroke-width:2.5}
+    .grid {fill:none; stroke:#b2c2c8; stroke-width:1; stroke-dasharray:5 5}
+    .guide {fill:none; stroke:#365d68; stroke-width:1.6; stroke-dasharray:5 4}
+    .line {fill:none; stroke:#153e4d; stroke-width:3; stroke-linejoin:round}
+    .field {font-weight:700}
+    .small {font-size:16px}
+    .path {fill:none; stroke:#116d70; stroke-width:3.5; stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#116d70"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+<path d="M106 259L350 45L594 259Z" fill="#eff5f6"/>
+<polyline points="496.4,259.0 301.2,87.8" class="grid"/>
+<polyline points="398.8,259.0 252.4,130.6" class="grid"/>
+<polyline points="301.2,259.0 203.6,173.4" class="grid"/>
+<polyline points="203.6,259.0 154.8,216.2" class="grid"/>
+<polyline points="398.8,87.8 203.6,259.0" class="grid"/>
+<polyline points="447.6,130.6 301.2,259.0" class="grid"/>
+<polyline points="496.4,173.4 398.8,259.0" class="grid"/>
+<polyline points="545.2,216.2 496.4,259.0" class="grid"/>
+<polyline points="154.8,216.2 545.2,216.2" class="grid"/>
+<polyline points="203.6,173.4 496.4,173.4" class="grid"/>
+<polyline points="252.4,130.6 447.6,130.6" class="grid"/>
+<polyline points="301.2,87.8 398.8,87.8" class="grid"/>
+<polyline points="350.0,259.0 228.0,152.0" class="guide"/>
+<polyline points="459.8,141.3 325.6,259.0" class="guide"/>
+<polyline points="118.2,248.3 581.8,248.3" class="guide"/>
+<path class="axis" d="M106 259L350 45L594 259Z"/>
+<circle cx="337.8" cy="248.3" r="7" fill="#13545b" stroke="white" stroke-width="2"/>
+<path d="M346.8 243.3L421 214L608 214" class="path"/>
+<rect x="424" y="185" width="230" height="43" rx="5" fill="white" stroke="#6e9299"/>
+<text x="539" y="212" text-anchor="middle" class="field">Ab 50 · An 45 · Or 5</text>
+<text x="350" y="28" text-anchor="middle" class="field">Or · K-feldspar</text>
+<text x="16" y="287" class="field">Ab · Albite</text>
+<text x="684" y="287" text-anchor="end" class="field">An · Anorthite</text>
+<text x="350" y="305" text-anchor="middle" class="small">Compositions sum to 100 mol%</text>
+</svg>

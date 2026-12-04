@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" role="img"><title>Cambered wing plan and symmetric tip lift</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="18" y="25" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Plan · rectangular panels</text>
+<rect x="45" y="48" width="453" height="91" rx="1" fill="#e8f3ef" stroke="#176c6c" stroke-width="1.8"/>
+<line x1="116" y1="48" x2="116" y2="139" stroke="#173341" stroke-width="2"/>
+<line x1="427" y1="48" x2="427" y2="139" stroke="#173341" stroke-width="2"/>
+<line x1="45" y1="77" x2="498" y2="77" stroke="#176c6c" stroke-width="2"/>
+<line x1="190" y1="48" x2="190" y2="139" stroke="#93aca9" stroke-width="2"/>
+<line x1="272" y1="48" x2="272" y2="139" stroke="#93aca9" stroke-width="2"/>
+<line x1="354" y1="48" x2="354" y2="139" stroke="#93aca9" stroke-width="2"/>
+<text x="81" y="110" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Tip</text>
+<text x="272" y="112" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="normal">206 mm center</text>
+<text x="462" y="110" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Tip</text>
+<text x="515" y="80" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">100 mm chord</text>
+<text x="18" y="177" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Front · dihedral on two blocks</text>
+<path d="M45 191L116 218H427L498 191" stroke="#176c6c" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="42" y="191" width="21" height="27" rx="1" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<rect x="485" y="191" width="21" height="27" rx="1" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<text x="521" y="203" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">18 mm tip rise</text>
+<text x="521" y="225" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">40 mm projected</text>
+<line x1="45" y1="224" x2="499" y2="224" stroke="#173341" stroke-width="2"/>
+<line x1="45" y1="218" x2="45" y2="230" stroke="#173341" stroke-width="2"/>
+<line x1="499" y1="218" x2="499" y2="230" stroke="#173341" stroke-width="2"/>
+<text x="272" y="245" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">286 mm projected span</text>
+</svg>

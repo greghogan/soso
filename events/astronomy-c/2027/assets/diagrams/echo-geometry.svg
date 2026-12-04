@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 270" role="img" aria-labelledby="title description">
+  <title id="title">Why a light echo is delayed</title>
+  <desc id="description">The direct ray goes from the supernova to the telescope. The delayed ray goes through a point in a dust sheet before reaching the telescope, making its route longer.</desc>
+  <rect width="740" height="270" rx="9" fill="#fcfdfa"/>
+  <path d="M300 51L422 164" fill="none" stroke="#a8b7af" stroke-width="18"/>
+  <path d="M142 181L349 96L625 181" fill="none" stroke="#195d54" stroke-width="4"/>
+  <path d="M142 181H625" fill="none" stroke="#725044" stroke-width="3" stroke-dasharray="11 7"/>
+  <circle cx="142" cy="181" r="9" fill="#293e39"/>
+  <circle cx="349" cy="96" r="9" fill="#293e39"/>
+  <circle cx="625" cy="181" r="9" fill="#293e39"/>
+  <g fill="#263e39" font-family="DejaVu Sans, sans-serif" font-size="19">
+    <text x="142" y="212" text-anchor="middle">Supernova</text>
+    <text x="349" y="45" text-anchor="middle">Dust sheet</text>
+    <text x="625" y="212" text-anchor="middle">Telescope</text>
+    <text x="500" y="111">Scattered path</text>
+    <text x="383" y="169" text-anchor="middle">Direct path</text>
+    <text x="370" y="251" text-anchor="middle">Delay = extra path length ÷ speed of light</text>
+  </g>
+</svg>

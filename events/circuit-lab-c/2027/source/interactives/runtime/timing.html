@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Timing and sampling lab · Circuit Lab C</title>
+  <link rel="stylesheet" href="timing.css">
+  <script defer src="timing.js"></script>
+</head>
+<body>
+  <header class="model-header">
+    <nav id="guide-return-nav" aria-label="Guide navigation"><a href="../index.html">Circuit Lab C</a></nav>
+  </header>
+  <main>
+    <h1>Can a flip-flop capture a glitch?</h1>
+    <p>A buffered copy of A and an inverted copy feed an OR gate. Make the output go low long enough for a flip-flop to capture a zero. Then move the sampling edge outside the glitch.</p>
+    <p><a href="../study-guide.html#clc-path-glitch">Timing lesson</a></p>
+    <div class="lab">
+      <fieldset>
+        <legend>Path delays and clock edge</legend>
+        <label for="edge">Input A changes at 10 ns</label>
+        <select id="edge"><option value="fall">Falls from 1 to 0</option><option value="rise">Rises from 0 to 1</option></select>
+        <label for="direct">Buffer delay <output id="direct-value" for="direct">2 ns</output></label>
+        <input id="direct" type="range" min="0" max="12" step="1" value="2">
+        <label for="inverted">Inverter delay <output id="inverted-value" for="inverted">7 ns</output></label>
+        <input id="inverted" type="range" min="0" max="12" step="1" value="7">
+        <label for="sample">Sampling edge <output id="sample-value" for="sample">16 ns</output></label>
+        <input id="sample" type="range" min="8" max="25" step="1" value="16">
+        <button type="button" id="reset">Reset</button>
+      </fieldset>
+      <section class="traces" aria-labelledby="traces-title">
+        <h2 id="traces-title">Timing diagram</h2>
+        <svg id="timeline" viewBox="0 0 680 276" role="img" aria-labelledby="trace-title trace-summary">
+          <title id="trace-title">Signals on a common time axis</title>
+          <desc id="trace-summary">Read the signal transitions in the table below.</desc>
+        </svg>
+        <p class="key">Shading shows the required stable window. The dashed line marks the sampling edge. The upper and lower trace levels represent 1 and 0.</p>
+        <p id="result" role="status"></p>
+      </section>
+    </div>
+    <details>
+      <summary>Signal transitions as a table</summary>
+      <table><thead><tr><th scope="col">Signal</th><th scope="col">Initial value</th><th scope="col">Transitions</th></tr></thead><tbody id="events"></tbody></table>
+    </details>
+    <details>
+      <summary>Model and timing assumptions</summary>
+      <p>Each path and the OR stage shift all transitions by their delays. The OR stage adds 1 ns. If D changes from 2 ns before through 1 ns after the sampling edge, inclusive, the sample is indeterminate. Otherwise Q takes the sampled value 2 ns after the edge. Q starts at 1. An indeterminate sample is shown as unknown from the sampling edge. A real device has part-specific timing limits and may suppress short pulses.</p>
+    </details>
+    <noscript>The study guide includes a worked timing diagram and the same propagation model. Enable JavaScript to adjust the traces here.</noscript>
+  </main>
+</body>
+</html>

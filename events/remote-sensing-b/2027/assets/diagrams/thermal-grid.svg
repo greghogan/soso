@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="210" viewBox="0 0 640 210">
+  <title>Two 30-meter map cells and a 100-meter reference span</title>
+  <desc>Two neighboring cells in a fine output grid show 34 and 36 degrees Celsius. A separate scale bar for 100 meters spans more than three cells. It is a length comparison, not a sensor footprint.</desc>
+  <rect width="640" height="210" fill="white"/>
+  <g font-family="sans-serif" fill="#132c42">
+    <text x="24" y="29" font-size="20" font-weight="700">30 m output grid</text>
+    <rect x="24" y="48" width="324" height="108" fill="#f8fafc"/>
+    <rect x="132" y="102" width="54" height="54" fill="#c8e3ed"/>
+    <rect x="186" y="102" width="54" height="54" fill="#f9e1b0"/>
+    <path d="M24 48H348V156H24Z M24 102H348 M78 48V156 M132 48V156 M186 48V156 M240 48V156 M294 48V156" fill="none" stroke="#778491" stroke-width="1.3"/>
+    <path d="M132 102H240V156H132Z M186 102V156" fill="none" stroke="#132c42" stroke-width="2"/>
+    <g font-size="16" font-weight="700" text-anchor="middle">
+      <text x="159" y="135">34 °C</text>
+      <text x="213" y="135">36 °C</text>
+    </g>
+    <path d="M132 173V182 M186 173V182 M132 178H186 M404 97V109 M584 97V109 M404 103H584" fill="none" stroke="#132c42" stroke-width="2"/>
+    <text x="159" y="202" font-size="16" text-anchor="middle">30 m</text>
+    <text x="404" y="72" font-size="17" font-weight="700">Native sampling interval</text>
+    <text x="494" y="131" font-size="18" text-anchor="middle">100 m</text>
+    <text x="404" y="156" font-size="15">Length, not a footprint outline</text>
+  </g>
+</svg>

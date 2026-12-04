@@ -1,0 +1,10 @@
+% Keep the project attribution and license in PDF properties, not on the page.
+\newcommand{\sosoauthor}{Science Olympiad Study Omnibrary}
+\newcommand{\sosopdfmetadata}{\hypersetup{pdfauthor={\sosoauthor},pdfsubject={Original educational content: CC BY 4.0. Licensing and exceptions: https://github.com/greghogan/soso/blob/main/LICENSE.md}}}
+\newcommand{\sosobreadcrumb}[4]{% year, slug, event label, event display style
+  \href{https://greghogan.github.io/soso/}{\textbf{SOSO}}%
+  \enspace\textgreater\enspace
+  \href{https://greghogan.github.io/soso/\#year-#1}{#1}%
+  \enspace\textgreater\enspace
+  {\href{https://greghogan.github.io/soso/events/#2/#1/}{#4{#3}}}%
+}

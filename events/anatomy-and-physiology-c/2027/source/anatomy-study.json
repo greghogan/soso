@@ -1,0 +1,1359 @@
+{
+  "lesson_imports": {
+    "shared-anatomy": "events/anatomy-and-physiology-b/2027/source/anatomy-study.json"
+  },
+  "lessons": [
+    {
+      "id": "apc-format",
+      "chapter": "Anatomy & Physiology in 2027",
+      "title": "Read the three systems at the level required in Division C",
+      "deck": "Respiratory, digestive and immune systems replace the 2026 nervous, special-senses and endocrine rotation.",
+      "panels": [
+        [
+          "Format and materials",
+          "A team of up to two has approximately 50 minutes. Teams may bring writing utensils, up to two Class II calculators and one US Letter sheet with both sides available. A sheet protector or lamination is permitted. Affixed labels and additional sheets are prohibited. The supervisor may use a written test or lab-practical stations. Preselected questions break ties."
+        ],
+        [
+          "Add the Division C depth",
+          "Study wall anatomy at tissue and cell scale, use flow–volume evidence quantitatively, trace both neural and hormonal control of the gut, and connect antibody structure to function. Some extensions in each system apply at State and National, and a separate block applies at National only."
+        ],
+        [
+          "Read the task, then take the measurement",
+          "In a paired image problem, one partner can find matching landmarks while the other checks orientation and scale. In a physiological comparison, record the value and its unit before assigning the mechanism. Show enough reasoning for a scorer to see what observation ruled out the closest competing explanation."
+        ]
+      ],
+      "question": "An older exam puts all detailed ventilation analysis in its National section. How would you prepare for a 2027 Division C regional station with a spirogram and a flow–volume loop?",
+      "answer": "Prepare to read and calculate both at every level. Label axes before comparing the traces, check whether effort and test completion support the measurements, then use the supplied reference to interpret the pattern. The tier comes from the current Division C rule.",
+      "sources": [
+        "AP-CRULE",
+        "AP-SAMPLE"
+      ]
+    },
+    {
+      "id": "ap-air-route",
+      "include": "shared-anatomy",
+      "chapter": "Airway structure and breathing mechanics"
+    },
+    {
+      "id": "apc-airway-wall",
+      "chapter": "Airway structure and breathing mechanics",
+      "title": "Identify airway walls from their structural support",
+      "deck": "Compare lining, cartilage, smooth muscle and the presence of alveoli before naming a section.",
+      "panels": [
+        [
+          "Shared opening, different stress",
+          "The nasopharynx continues the nasal air passage and predominantly uses respiratory epithelium. Areas of the oro- and laryngopharynx carrying food have more abrasion-resistant stratified squamous epithelium. The larynx combines cartilage, airway muscle and folds that regulate the opening. True vocal folds have protective stratified squamous epithelium."
+        ],
+        [
+          "From ring to plate to muscle",
+          "The trachea has C-shaped hyaline cartilage and a posterior smooth-muscle region beside the esophagus. Intrapulmonary bronchi have cartilage plates. As conducting branches become bronchioles, cartilage and submucosal glands disappear, and the epithelium gets shorter. Smooth muscle regulates their caliber. Club cells contribute protective secretions in bronchioles."
+        ],
+        [
+          "The wall becomes the exchange surface",
+          "Terminal bronchioles still conduct air. Respiratory bronchioles have alveoli opening in parts of their walls. Alveolar ducts have openings along most of their length. At the alveolus, type I cells provide most of the exchange surface and type II cells make surfactant."
+        ]
+      ],
+      "question": "Section X has interrupted plates of cartilage and many ciliated cells. Section Y has a small lumen with smooth muscle and no cartilage. Its wall still has no openings into alveoli. Identify both levels of the airway tree.",
+      "answer": "X fits an intrapulmonary bronchus, where cartilage is arranged in plates. Y fits a conducting bronchiole. If it were a respiratory bronchiole, alveoli would interrupt the wall. A single off-axis section may miss cartilage, so use the combination of features.",
+      "sources": [
+        "AP-R-AIR"
+      ]
+    },
+    {
+      "id": "ap-ventilation",
+      "include": "shared-anatomy",
+      "chapter": "Airway structure and breathing mechanics"
+    },
+    {
+      "id": "apc-mechanical-load",
+      "chapter": "Airway structure and breathing mechanics",
+      "title": "Separate elastic load from resistance to airflow",
+      "deck": "A pressure applied slowly tests expansion. Flow at a pressure difference tests resistance.",
+      "panels": [
+        [
+          "Measure the slope",
+          "Transpulmonary pressure is alveolar pressure minus pleural pressure. Lung compliance is the change in volume divided by the change in transpulmonary pressure over the relevant interval. A larger pressure to gain a fixed volume means lower compliance. Elastance is the reciprocal slope. It describes the elastic load resisting expansion."
+        ],
+        [
+          "Measure the pressure loss for a flow",
+          "Airway resistance is the pressure difference along the airway divided by airflow, evaluated under given conditions. For flow of 0.50 L/s with a 2 cm H₂O pressure drop, resistance is 4 cm H₂O per L/s. Radius strongly affects resistance in the low-flow, ideal laminar case. The branching airway changes shape and can also have nonlaminar airflow."
+        ],
+        [
+          "Two forms of breathlessness",
+          "Fibrosis can make inflation costly because stiff tissue increases the elastic load. Emphysema can reduce elastic recoil. Recoil ordinarily drives expiration and supports airway caliber, so losing it can make rapid expiration difficult even when the lung expands easily."
+        ]
+      ],
+      "question": "Two passive lung models each expand 0.40 L. One needs an additional 2 cm H₂O transpulmonary pressure and the other 5 cm H₂O. Calculate their compliances and predict which requires more pressure for the same expansion.",
+      "answer": "The values are 0.20 and 0.08 L/cm H₂O, respectively. The second model is stiffer, because it needs more pressure to reach the same change in volume. Neither measurement determines the airway resistance without a flow measurement.",
+      "sources": [
+        "AP-R-MECH",
+        "AP-C-MECHANICS"
+      ]
+    },
+    {
+      "id": "ap-breathing-patterns",
+      "include": "shared-anatomy",
+      "chapter": "Airway structure and breathing mechanics"
+    },
+    {
+      "id": "ap-spirogram",
+      "include": "shared-anatomy",
+      "chapter": "Lung function and gas transport"
+    },
+    {
+      "id": "ap-observed-spirometry",
+      "include": "shared-anatomy",
+      "chapter": "Lung function and gas transport"
+    },
+    {
+      "id": "apc-loop-reading",
+      "chapter": "Lung function and gas transport",
+      "title": "Read a flow–volume loop and a volume–time trace together",
+      "deck": "The loop shows flow at each expired volume. The tracing shows when each volume was reached.",
+      "panels": [
+        [
+          "Read the coordinate systems",
+          "A cumulative volume-time plot climbs as air leaves. Its slope is flow. A flow–volume plot pairs that flow with the simultaneous expired volume. On a common plotting convention, expiration lies above zero, the effort reaches peak expiratory flow early, and flow falls toward zero as the maneuver nears FVC. Some devices reverse the volume direction, so read axis labels."
+        ],
+        [
+          "Compute the ratio before calling a pattern",
+          "A low FEV₁/FVC compared with a supplied limit supports airflow obstruction. An expiratory limb may be concave. A preserved ratio with low FVC can indicate restriction or another cause of low measured volume. A low total lung capacity confirms a restrictive ventilatory impairment. Both ratio and TLC must be low to establish the usual mixed pattern."
+        ],
+        [
+          "Read effort and quality",
+          "A hesitant start or early cough can distort the first-second measurement. Stopping early can bias FVC downward and the ratio upward. A credible observation includes the test quality, repeatability and the convention for the reference threshold."
+        ],
+        [
+          "Worked reading from two axes",
+          "The slow trace is near 2.18 L at one second and approaches 4.40 L, giving a ratio near 0.50. The small trace is near 2.14 L at one second but approaches only 2.70 L, giving a ratio near 0.79. The two samples have similar first-second volumes and very different fractions. A separately measured total lung capacity decides whether the small-volume pattern represents restriction."
+        ]
+      ],
+      "question": "A maneuver gives FEV₁ 2.16 L, FVC 3.00 L and total lung capacity 5.80 L. Provided lower limits are 0.74 for the ratio and 5.40 L for TLC. What limitation is supported? Why can't the expiratory limb alone answer the same question?",
+      "answer": "The FEV₁/FVC ratio is 0.72, below the supplied limit. The TLC is above its lower limit, supporting airflow obstruction without measured restriction in this example. The loop shape and peak flow are useful evidence and quality checks, but they neither measure residual volume nor provide the TLC value.",
+      "sources": [
+        "AP-ATS",
+        "AP-C-MANEUVER"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/flow-volume-models.svg",
+          "caption": "Modeled traces. Circles mark one second on the volume–time curves. Positive flow is expiration and increasing expired volume goes right. Shared axes keep the three traces comparable.",
+          "alt": "Six seconds of simulated expired volume and three corresponding flow–volume loops. The slow curve ends near the reference volume. The small curve ends at about 2.7 liters.",
+          "after_panel": 0,
+          "width_pt": 430,
+          "height_pt": 177,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "apc-lung-volume-cases",
+      "chapter": "Lung function and gas transport",
+      "title": "Distinguish air trapping from reduced total volume",
+      "deck": "A low measured forced volume can coexist with a large amount of retained air.",
+      "panels": [
+        [
+          "Identify the unmeasured volume",
+          "Residual volume remains when the person can no longer exhale. Simple spirometry directly records air that moves across the flow sensor. Body plethysmography and gas dilution are methods for estimating static lung volumes. Their results can differ when gas is poorly connected to the mouth."
+        ],
+        [
+          "One number can have two stories",
+          "A small FVC may accompany lungs with a small TLC, or lungs with a relatively large residual volume. Compare the total volume with its reference and compare RV/TLC with its upper limit. If direct volume, quality and reference limits are absent, report the unresolved alternatives."
+        ],
+        [
+          "A transfer measurement adds a different coordinate",
+          "Gas transfer depends on exchange area, barrier and capillary blood. A carbon-monoxide transfer test estimates a related property. It supplies information distinct from obstruction and restriction, because those describe flow and volume, respectively."
+        ]
+      ],
+      "question": "Provided lower limits are FEV₁/FVC = 0.72 and TLC = 4.9 L. Pattern V has ratio 0.62 and TLC 6.1 L, with a high RV/TLC. Pattern W has ratio 0.81 and TLC 4.2 L. Name each pattern and interpret the high fraction in V.",
+      "answer": "V has airflow obstruction. The high RV/TLC says a larger than expected fraction of the available lung volume remains after maximal expiration, consistent with air trapping. W has restriction because TLC is low despite its preserved ratio.",
+      "sources": [
+        "AP-ATS"
+      ]
+    },
+    {
+      "id": "ap-gas-exchange",
+      "include": "shared-anatomy",
+      "chapter": "Lung function and gas transport"
+    },
+    {
+      "id": "ap-hemoglobin",
+      "include": "shared-anatomy",
+      "chapter": "Lung function and gas transport"
+    },
+    {
+      "id": "apc-oxygen-content",
+      "chapter": "Lung function and gas transport",
+      "title": "Calculate oxygen delivery when saturation is similar",
+      "deck": "Blood oxygen content depends on hemoglobin as well as saturation, and oxygen delivery depends on flow.",
+      "panels": [
+        [
+          "Binding sites and dissolved oxygen",
+          "Oxygen content is the sum of oxygen attached to hemoglobin and dissolved oxygen. Near ordinary arterial pressures, the dissolved portion is small. Hemoglobin amount sets binding capacity, and fractional saturation sets how much of that capacity is occupied."
+        ],
+        [
+          "What the tissues receive per minute",
+          "Multiply arterial oxygen content by cardiac output to find delivery to systemic circulation. Convert liters to deciliters if content is stated per deciliter. Oxygen consumption is smaller than delivery because venous blood still carries oxygen."
+        ],
+        [
+          "Match altitude to exercise",
+          "At altitude, lower inspired oxygen pressure can reduce saturation even if hemoglobin concentration initially stays the same. During exercise, circulation raises delivery and tissues can extract a larger share. Two people with the same pulse-oximeter reading can still carry different amounts of oxygen in each volume of blood."
+        ]
+      ],
+      "question": "Sample M has hemoglobin 15 g/dL at 98% saturation. Sample N has 9 g/dL at 98%. Use 1.34 mL O₂ per gram of saturated hemoglobin and ignore dissolved oxygen. Calculate both oxygen contents. Compare delivery if M pumps 5 L/min and N pumps 7 L/min.",
+      "answer": "M has 1.34 × 15 × 0.98 ≈ 19.70 mL/dL. N has 1.34 × 9 × 0.98 ≈ 11.82 mL/dL. Multiply each by flow in dL/min: M delivers about 985 mL/min and N delivers about 827 mL/min. Higher flow partly compensates for lower content in this example.",
+      "sources": [
+        "AP-R-TRANSPORT"
+      ]
+    },
+    {
+      "id": "ap-exercise-altitude",
+      "include": "shared-anatomy",
+      "chapter": "Lung function and gas transport"
+    },
+    {
+      "id": "ap-respiratory-patterns",
+      "include": "shared-anatomy",
+      "chapter": "Lung function and gas transport"
+    },
+    {
+      "id": "ap-breath-control",
+      "include": "shared-anatomy",
+      "chapter": "Respiratory control · State and National"
+    },
+    {
+      "id": "apc-respiratory-differential",
+      "chapter": "Respiratory control · State and National",
+      "title": "Distinguish a pleural, alveolar or interstitial problem",
+      "deck": "Locate the impaired structure before interpreting the shared symptom of breathlessness.",
+      "question": "One station gives pain linked to deep inspiration and a pleural rub. A second gives diffuse fluid accumulation after a rise in pulmonary venous pressure. A third gives a slow decline in compliance after years of cutting quartz-rich stone. Match each mechanism.",
+      "answer": "The first localizes to pleural inflammation. The second is consistent with hydrostatic pulmonary edema, which adds fluid to the exchange region. The third fits silicosis with interstitial scarring. The time course and affected structures distinguish the three cases.",
+      "sources": [
+        "AP-NHLBI",
+        "AP-DUST",
+        "AP-TB"
+      ],
+      "panels": [
+        [
+          "Pleura and fluid",
+          "Pleurisy irritates the moving layers lining the thorax and lung. In pulmonary edema, fluid can collect in the interstitium or air spaces. Elevated pulmonary capillary pressure can drive filtration. Damage to the alveolar–capillary barrier produces a different route to edema."
+        ],
+        [
+          "Scarring and dust",
+          "Pulmonary fibrosis increases the elastic load of inflation and can impair gas transfer. Silicosis follows respirable crystalline silica exposure, coal workers’ pneumoconiosis follows coal-mine dust exposure, and asbestosis follows asbestos exposure. These exposures can produce overlapping radiographic or physiological findings, so the source of exposure matters."
+        ],
+        [
+          "An infection with two states",
+          "Tuberculosis is a clinical and public-health diagnosis. People can have inactive infection without symptomatic disease. Symptoms, imaging and laboratory evaluation contribute to identifying active disease. A positive immune-based test can establish prior recognition without deciding whether disease is active."
+        ]
+      ]
+    },
+    {
+      "id": "apc-rds-hypoplasia",
+      "chapter": "Pulmonary injury and development · National",
+      "title": "Distinguish unstable alveoli, acute injury and hypoplasia",
+      "deck": "Three disorders can reduce oxygenation through different structure–function changes.",
+      "panels": [
+        [
+          "Immature surfactant system",
+          "In neonatal respiratory distress syndrome, often associated with prematurity, too little functional surfactant leaves higher surface tension and promotes collapse of air spaces. Clinically supplied surfactant and respiratory support can address different parts of the problem. Antenatal care for threatened preterm birth can improve maturation in some situations."
+        ],
+        [
+          "Barrier injury after birth",
+          "In acute respiratory distress syndrome (ARDS), severe injury or inflammation increases alveolar–capillary permeability. Fluid enters the interstitium and air spaces, impairing exchange and often decreasing compliance. Hypoxemia plus the timing, imaging and edema mechanism provide more evidence than one oxygen number."
+        ],
+        [
+          "Too little lung developed",
+          "Pulmonary hypoplasia is underdevelopment of lung tissue and pulmonary vessels. Conditions that restrict expansion during development, such as severe low amniotic fluid or a congenital diaphragmatic hernia, can contribute. Support depends on the degree of underdevelopment and associated condition."
+        ]
+      ],
+      "question": "Match the primary problem to the pattern. A premature newborn has increased surface tension and unstable air spaces. A second newborn has abnormally small lungs after growth was mechanically constrained. An adult develops hypoxemia and bilateral infiltrates after severe systemic inflammation.",
+      "answer": "An immature surfactant system supports neonatal respiratory distress syndrome in the first example. Too little developed lung tissue supports pulmonary hypoplasia in the second. Acute inflammatory injury with alveolar barrier leakage supports ARDS in the third, subject to the other diagnostic criteria.",
+      "sources": [
+        "AP-C-RDS",
+        "AP-C-ARDS",
+        "AP-C-HYPO"
+      ]
+    },
+    {
+      "id": "apc-lung-cancer",
+      "chapter": "Pulmonary injury and development · National",
+      "title": "Compare lung cancers by tissue, extent and treatment goal",
+      "deck": "Small-cell and non-small-cell are pathology categories. Stage describes extent within either category.",
+      "panels": [
+        [
+          "Type and subtype",
+          "Small-cell lung cancer is a high-grade neuroendocrine cancer that often spreads early. Non-small-cell lung cancers include adenocarcinoma, squamous-cell carcinoma and other categories. Tissue examination distinguishes types, and some tumors receive molecular testing that can inform targeted treatment."
+        ],
+        [
+          "Local and systemic treatment",
+          "Surgery and radiation can act on a defined site. Systemic treatment acts where drugs can reach across the body. A combination may be used, depending on disease extent and subtype. Screening recommendations depend on individual risk and published criteria."
+        ],
+        [
+          "Prevent exposures and distinguish outcomes",
+          "Reducing tobacco smoke and other harmful exposures can reduce preventable risk. Finding disease earlier, shrinking a tumor and extending survival are different outcomes and each needs its own evidence."
+        ]
+      ],
+      "question": "Two lung masses cause similar symptoms. The first has rapidly growing small-cell pathology and extensive spread. The second is a localized non-small-cell cancer in a position that can be resected. Which evidence explains why the approaches can differ?",
+      "answer": "Histology gives the type, and staging gives extent. Extensive disease generally requires a systemic approach. A localized non-small-cell cancer may be treated with local surgery or other local therapy as appropriate. Symptoms provide much weaker evidence for this decision.",
+      "sources": [
+        "AP-LUNG-CANCER",
+        "AP-C-LUNG-STAGE"
+      ]
+    },
+    {
+      "id": "apc-respiratory-care",
+      "chapter": "Pulmonary injury and development · National",
+      "title": "Match a respiratory intervention to the function it changes",
+      "deck": "Read diagnosis, treatment and prevention as three different questions about the same mechanism.",
+      "question": "A case reports variable airflow narrowing with otherwise preserved lung parenchyma. Another case shows repeated upper-airway collapse during sleep. Which general interventions work on the structures in each case, and what measurement would distinguish initial airflow improvement from improved overnight breathing?",
+      "answer": "Bronchodilation addresses variable airway narrowing in the first case, with anti-inflammatory treatment addressing a different part of asthma physiology. Positive airway pressure can splint the upper airway in obstructive sleep apnea. A repeat acceptable flow measurement tests the first change, while overnight examination of breathing and oxygenation tests the second.",
+      "sources": [
+        "AP-NHLBI",
+        "AP-LUNG-CARE",
+        "AP-CF-CARE",
+        "AP-FIBROSIS-CARE",
+        "AP-TB",
+        "AP-DUST",
+        "AP-ATS"
+      ],
+      "panels": [
+        [
+          "Flow and airway clearance",
+          "History and variable spirometric obstruction support asthma. Persistent post-treatment limitation and exposure history can support COPD. Imaging can show emphysematous tissue loss. An overnight study assesses sleep-related obstruction. Cystic fibrosis can be evaluated using sweat chloride, clinical findings and genetic testing. Clearance techniques and variant-appropriate CFTR modulators address different aspects of cystic fibrosis."
+        ],
+        [
+          "Exchange injury or infection",
+          "Pneumonia is assessed with symptoms, examination and imaging when appropriate. Treatment depends on its cause. Active tuberculosis requires specialist and public-health care. Fibrosis may be characterized by imaging, lung volumes and gas transfer. Selected medicines can slow some forms of fibrosis. Treating edema requires finding its cause, while pleuritic pain and its cause can require different interventions."
+        ],
+        [
+          "Prevention follows the source",
+          "Tobacco avoidance and controlling workplace dust exposure address preventable risk. Preventive health measures can lower the risk of some respiratory infections. Supportive oxygen or ventilation can improve delivery without removing the cause. The neonatal and adult distress syndromes require different assessments and care."
+        ]
+      ]
+    },
+    {
+      "id": "apc-peritoneum",
+      "chapter": "Digestive anatomy, movement and absorption",
+      "title": "Orient the abdominal wall and peritoneal reflections",
+      "deck": "Distinguish a layer of the abdominal wall from a fold that suspends an organ.",
+      "panels": [
+        [
+          "Approach the cavity from the front",
+          "Skin and subcutaneous tissue lie superficial to the muscular and fascial layers. The lateral muscles include external oblique, internal oblique and transversus abdominis. The rectus abdominis lies anteriorly within its sheath near the midline. Deeper structures include transversalis fascia, extraperitoneal connective tissue and parietal peritoneum."
+        ],
+        [
+          "Follow the lining onto organs",
+          "Parietal peritoneum lines the wall. Visceral peritoneum covers organ surfaces. Reflections can form mesenteries and omenta. The peritoneal cavity is the potential space between linings, and the organ body is covered or positioned adjacent to it."
+        ],
+        [
+          "Locate the fixed segments",
+          "The stomach, jejunum and ileum are intraperitoneal. Most of the duodenum, most of the pancreas, and the ascending and descending colon are secondarily retroperitoneal. The most proximal duodenum and pancreatic tail are exceptions to those broad patterns. Behind the lining does not mean outside the abdomen."
+        ]
+      ],
+      "question": "A transverse section shows the second segment of the duodenum fixed behind the peritoneum. Nearby jejunum is suspended by a structure carrying vessels. Classify both positions and name that support.",
+      "answer": "Most of the duodenum is secondarily retroperitoneal. The jejunum is intraperitoneal and suspended by mesentery, a reflection of peritoneum that conducts vessels, lymphatics and nerves. A bowel lumen does not open into the peritoneal cavity.",
+      "sources": [
+        "AP-D-INTRO",
+        "AP-C-ABDOMEN"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/peritoneal-section.svg",
+          "caption": "Axial schematic with anterior at top. The peritoneal cavity is a potential space between serosal surfaces. The mesentery is a folded continuation of the lining.",
+          "alt": "An axial schematic with anterior at top. An intraperitoneal bowel loop lies near a doubled mesentery, while the posterior pancreas is behind the lining.",
+          "after_panel": 1,
+          "width_pt": 430,
+          "height_pt": 177,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "ap-food-route",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "ap-gut-wall",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "ap-lining",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "ap-villus-sections",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "ap-gut-motion",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "apc-enteric-control",
+      "chapter": "Digestive anatomy, movement and absorption",
+      "title": "Predict the response to stretch, acid and fat",
+      "deck": "Local nerves sense contents and coordinate movement. Hormones link one organ's lumen to another organ's secretion.",
+      "panels": [
+        [
+          "Two enteric plexuses",
+          "The myenteric plexus sits between layers of muscularis externa and mainly coordinates motility. The submucosal plexus contributes to local secretion and blood flow. Local sensory circuits respond to stretch and contents, while parasympathetic and sympathetic input can alter their activity."
+        ],
+        [
+          "Stomach signaling",
+          "Gastrin released from G cells supports acid secretion during the gastric phase. Stomach distension and peptide products help stimulate secretion. Feedback from low pH helps restrain further acid production."
+        ],
+        [
+          "Duodenal coordination",
+          "Acid entering the duodenum promotes secretin release and bicarbonate delivery. Fat and protein digestion products stimulate cholecystokinin (CCK), which promotes gallbladder contraction and pancreatic enzyme release and can slow gastric emptying. Identify the sensed condition and the target that changes before assigning the hormone."
+        ]
+      ],
+      "question": "Acidic chyme reaches the duodenum, then a fatty meal follows. Predict which signal preferentially increases pancreatic bicarbonate and which increases gallbladder contraction. Name a local plexus important for muscular movement.",
+      "answer": "Secretin favors pancreatic duct bicarbonate secretion in response to acid. CCK contributes to gallbladder contraction and pancreatic enzyme secretion during exposure to fats and digestion products of proteins. The myenteric plexus coordinates muscle activity.",
+      "sources": [
+        "AP-D-MOTION",
+        "AP-D-STOMACH",
+        "AP-D-ACCESS"
+      ]
+    },
+    {
+      "id": "ap-carbohydrate",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "ap-protein",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "ap-fat",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "apc-nutrient-absorption",
+      "chapter": "Digestive anatomy, movement and absorption",
+      "title": "Find where an absorptive deficit narrows the choices",
+      "deck": "Use a nutrient's transport route and its main region of uptake to interpret the pattern.",
+      "panels": [
+        [
+          "Localize specialized transport",
+          "Much iron uptake occurs in the proximal small intestine. Calcium absorption depends partly on vitamin D. Vitamin B12 binds intrinsic factor before uptake in the terminal ileum. Many bile salts are reclaimed there and returned to the liver. Loss of one region can produce a pattern of deficits."
+        ],
+        [
+          "Common and parallel routes",
+          "Sugars and amino acids enter blood capillaries and travel by portal blood. Many long-chain lipids leave as chylomicrons through lacteals. Fat-soluble vitamins share key steps in fat absorption. Water and ions move across the small and large intestine in response to transport processes and gradients."
+        ],
+        [
+          "Fiber has several effects",
+          "Some fibers hold water or add bulk. Colonic microbes ferment some fermentable fibers, making short-chain fatty acids that can support or fuel colonic cells. Fiber properties, transit speed and microbial composition affect the outcome."
+        ]
+      ],
+      "question": "A model removes the terminal ileum but leaves the proximal small intestine functioning. Name two specific absorbed materials whose normal recycling or uptake is threatened and explain one secondary effect.",
+      "answer": "The terminal ileum normally takes up intrinsic-factor-bound vitamin B12 and reclaims most bile salts reaching it. Losing bile salts can leave fewer available for micelle formation and compromise fat absorption. Proximal absorption of many other nutrients can continue.",
+      "sources": [
+        "AP-D-CHEM",
+        "AP-D-SMALL"
+      ]
+    },
+    {
+      "id": "ap-transit-water",
+      "include": "shared-anatomy",
+      "chapter": "Digestive anatomy, movement and absorption"
+    },
+    {
+      "id": "apc-gut-differential",
+      "chapter": "Digestive anatomy, movement and absorption",
+      "title": "Compare upper-tract lesions, ileal injury and colon inflammation",
+      "deck": "Site, appearance and functional loss give a mechanism when symptoms overlap.",
+      "panels": [
+        [
+          "Upper-tract comparisons",
+          "In reflux disease, repeated exposure of the esophagus to gastric contents can injure a surface built to resist abrasion. In peptic ulcer disease, a crater forms in gastric or duodenal mucosa. Pain overlaps, while the site of visible injury and causal history distinguish them."
+        ],
+        [
+          "Layer and region help distinguish inflammation",
+          "Ulcerative colitis often starts at the rectum and extends continuously along colonic mucosa. Crohn’s disease can affect multiple separated regions and can extend through the bowel wall. Celiac disease involves an immune response to gluten and injury of small-intestinal villi."
+        ],
+        [
+          "A missing enzyme or a focal process",
+          "Low brush-border lactase reduces digestion of lactose, often leaving normal absorptive structure. Appendicitis instead involves focal inflammation of the appendix. Its evolving localization can reflect irritation extending to the nearby parietal lining."
+        ]
+      ],
+      "question": "One station shows continuous mucosal inflammation from the rectum. Another shows villus blunting after exposure to a dietary protein. A third has a normal lining but poor cleavage of a disaccharide. Match the pattern in each.",
+      "answer": "The first supports ulcerative colitis. Gluten-triggered injury of small-intestinal villi supports celiac disease. A selective enzyme deficit in an otherwise intact surface fits lactose intolerance when the disaccharide is lactose. Anatomical or functional evidence is more specific than diarrhea alone.",
+      "sources": [
+        "AP-GI",
+        "AP-D-CHEM"
+      ]
+    },
+    {
+      "id": "apc-diverticular-cases",
+      "chapter": "Digestive anatomy, movement and absorption",
+      "title": "Distinguish six diverticular presentations at a station",
+      "deck": "Check acute inflammation, complications, segmental mucosal disease and persistence separately.",
+      "panels": [
+        [
+          "Pouches, symptoms and inflammation",
+          "Diverticulosis establishes that pouches exist. Some people with pouches experience symptoms without overt acute inflammation or complications, a pattern described as symptomatic uncomplicated diverticular disease after other causes are considered. Uncomplicated diverticulitis adds focal inflammation without a major complication."
+        ],
+        [
+          "Look for the finding that changes the tier",
+          "An abscess, perforation, obstruction, fistula or similar complication shifts a diverticulitis case into a complicated group. Persistent pain and persistent objective inflammation after an episode support smoldering diverticulitis. Persistent pain alone leaves other explanations."
+        ],
+        [
+          "Read the distribution",
+          "Segmental colitis associated with diverticulosis is mainly mucosal inflammation in an affected colonic segment, commonly the sigmoid, with rectal sparing. A station can supply mucosal distribution as well as CT findings. That distinction helps separate the processes."
+        ]
+      ],
+      "question": "One study reports pouches and focal inflammation without abscess or obstruction. Another shows persistent symptoms and persistent inflammation on CT after the acute episode. A third has colitis in a diverticular sigmoid segment with the rectum spared. Match those three cases.",
+      "answer": "The first is compatible with uncomplicated diverticulitis. Persistent symptoms with continuing CT inflammation support smoldering diverticulitis. Segmental colitis associated with diverticulosis fits mucosal inflammation in the diverticular segment with rectal sparing. The same word “pain” can appear in all three descriptions.",
+      "sources": [
+        "AP-GI",
+        "AP-C-DIVERTICULAR"
+      ]
+    },
+    {
+      "id": "ap-state-liver",
+      "include": "shared-anatomy",
+      "chapter": "Liver and pancreas · State and National"
+    },
+    {
+      "id": "apc-liver-fuel",
+      "chapter": "Liver and pancreas · State and National",
+      "title": "Trace fuel and cholesterol through blood, liver and pancreas",
+      "deck": "Direction changes with feeding and fasting. The lipoprotein particle and the cholesterol it carries are different things.",
+      "panels": [
+        [
+          "Use the portal connection",
+          "Hepatocytes receive nutrient-rich portal blood. A fed liver stores glucose as glycogen and processes excess fuel. During fasting, glycogen breakdown and gluconeogenesis help support blood glucose. Pancreatic beta cells secrete insulin, and alpha cells secrete glucagon, with the relative signals changing across fed and fasted conditions."
+        ],
+        [
+          "Distinguish lipoprotein routes",
+          "Lipoproteins carry lipids through blood. LDL particles deliver cholesterol to tissues and can contribute to atherosclerosis when retained in artery walls. HDL participates in moving cholesterol away from peripheral tissues toward the liver. A cholesterol measurement in a particle class is one quantity, and the flow of lipid through the pathway is another."
+        ],
+        [
+          "From metabolic risk to organ change",
+          "Metabolic syndrome combines several risks such as central adiposity, dysregulated blood glucose, high blood pressure and altered blood lipids. Insulin resistance and altered lipid handling can accompany metabolic dysfunction-associated steatotic liver disease, or MASLD. Steatosis, inflammation and advanced scarring describe different tissue states."
+        ]
+      ],
+      "question": "After a meal, blood glucose rises. During an overnight fast it trends downward. For each interval, name the predominant pancreatic direction of change and one matching liver action.",
+      "answer": "After the meal, insulin rises and hepatic glycogen synthesis increases. During fasting, relatively more glucagon signaling favors hepatic glycogen breakdown and new glucose production. The liver can release glucose into circulation as it maintains the shared supply.",
+      "sources": [
+        "AP-D-ACCESS",
+        "AP-C-METABOLIC"
+      ]
+    },
+    {
+      "id": "apc-pancreas-liver-disorders",
+      "chapter": "Liver and pancreas · State and National",
+      "title": "Distinguish pancreatic inflammation, hepatitis and cirrhosis",
+      "deck": "Injury markers, organ function and architecture describe different aspects of disease.",
+      "panels": [
+        [
+          "What local injury changes",
+          "Pancreatitis is inflammation of the pancreas. Gallstones or alcohol exposure can be associated with it. Chronic damage can lower secretion of digestive enzymes or affect glucose regulation. Hepatitis is inflammation of liver tissue and has viral, immune, toxic and other causes."
+        ],
+        [
+          "What cumulative injury changes",
+          "Cirrhosis is advanced scarring with rearranged architecture. It can increase portal flow resistance and impair synthesis and clearance. A liver can contain excess fat without advanced scarring. Persistent inflammation or injury can increase the risk of progression and some cancers."
+        ],
+        [
+          "Compare cancer by the affected tissue",
+          "At this level, distinguish colorectal, gastric and hepatic cancers. Colon and stomach lesions may bleed or change local transit. Liver tumors can occur in a background of chronic injury. Organs, imaging, histology and local versus systemic findings help distinguish them."
+        ]
+      ],
+      "question": "One sample shows pancreatic inflammation and a markedly raised lipase value. A second shows extensive liver fibrosis, portal hypertension and impaired albumin production. Explain why these point to different mechanisms and name the structural liver pattern.",
+      "answer": "Lipase supports pancreatic injury when considered with the rest of the clinical picture. Widespread scar with disrupted architecture, altered portal flow and reduced synthesis supports cirrhosis. Scarring changes both vascular resistance and the functional tissue available.",
+      "sources": [
+        "AP-GI",
+        "AP-HEPATIC",
+        "AP-C-PANCREAS",
+        "AP-C-METABOLIC"
+      ]
+    },
+    {
+      "id": "apc-toxic-patterns",
+      "chapter": "Liver and pancreas · State and National",
+      "title": "Compare injury patterns without assuming one exposure caused them",
+      "deck": "Read a liver or pancreatic finding, the exposure history, and the evidence class separately.",
+      "question": "Patient A has marked acute aminotransferase elevation and a medication history. Patient B has high bilirubin with troublesome itching and a history of anabolic steroid use. What liver patterns do those clues suggest and why must the exposure still be evaluated?",
+      "answer": "A suggests a hepatocellular injury pattern, compatible with acetaminophen injury in an appropriate history. B suggests cholestasis, a recognizable pattern in some anabolic steroid injuries. A lab pattern locates dysfunction. It cannot identify a substance without timing, dose history from clinical care, other tests and exclusion of competing causes.",
+      "sources": [
+        "AP-C-LIVERTOX",
+        "AP-C-STEROIDS",
+        "AP-C-METABOLIC",
+        "AP-C-PANCREAS",
+        "AP-C-PCB",
+        "AP-C-BPA",
+        "AP-C-METALS"
+      ],
+      "panels": [
+        [
+          "Medication and alcohol patterns",
+          "Acetaminophen toxicity can cause acute hepatocellular injury. Some anabolic androgenic steroids can impair bile handling and produce cholestasis. Alcohol-associated injury can involve liver fat, inflammation and scarring. Alcohol is also a recognized cause of pancreatitis. The liver and pancreas need separate findings even when exposure history overlaps."
+        ],
+        [
+          "Environmental evidence has levels",
+          "Heavy metals include distinct elements and compounds. Effects depend on the metal and the exposure, so the category alone gives no unique liver or pancreas profile. Some human PCB studies show associations with liver-enzyme changes. Bisphenol studies include endocrine and metabolic effects in experimental models and human associations. Exposure biomarkers, experimental effects and diagnosed human organ disease establish different things."
+        ],
+        [
+          "Read a second line of evidence",
+          "An elevated aminotransferase supports liver-cell injury. A cholestatic pattern emphasizes impaired bile flow or handling. A pancreatic lipase finding contributes to assessment of pancreatic injury. An association with metabolic syndrome does not identify an environmental cause."
+        ]
+      ]
+    },
+    {
+      "id": "apc-microbes",
+      "chapter": "Liver and pancreas · State and National",
+      "title": "Connect normal intestinal microbes to digestion and barrier function",
+      "deck": "The colon receives material that escaped digestion upstream. Microbes and epithelial cells exchange metabolites there.",
+      "question": "A model compares equal amounts of fermentable fiber and poorly fermentable bulk fiber. Which is more likely to increase microbial short-chain fatty acid production? Why would stool bulk alone fail to establish that result?",
+      "answer": "Fermentable fiber supplies more substrate for microbial fermentation in this comparison. Short-chain fatty acid measurement would address the predicted product. Stool bulk is also affected by retained water and undigested material, which can increase without a proportional change in fermentation.",
+      "sources": [
+        "AP-D-CHEM",
+        "AP-C-MICROBIOME"
+      ],
+      "panels": [
+        [
+          "Digestion downstream of our enzymes",
+          "Microbial communities ferment some carbohydrates that human enzymes do not digest. Some products, including short-chain fatty acids, are absorbed. Butyrate can supply energy to colon epithelial cells. The organism community and the kind of fiber both matter."
+        ],
+        [
+          "Defense at the mucosal surface",
+          "Resident communities occupy space and consume nutrients, which can limit expansion of other organisms. Mucus, epithelial junctions, local immune tissue and secreted antibodies form additional layers of defense. A change in the community can accompany disease without establishing which change caused it."
+        ],
+        [
+          "Use independent evidence",
+          "A finding about community composition describes who is detected. A finding about a metabolite describes a chemical outcome. A healthy barrier is a separate functional result. Combine these measurements before inferring a change in defense."
+        ]
+      ]
+    },
+    {
+      "id": "apc-motility-disorders",
+      "chapter": "Motility, biliary disease and cancers · National",
+      "title": "Distinguish loss of relaxation in esophagus and distal bowel",
+      "deck": "Both can create poor propulsion and upstream dilation. Their site and developmental context differ.",
+      "panels": [
+        [
+          "Achalasia",
+          "The esophageal body loses normal peristalsis and the lower esophageal sphincter relaxes inadequately. A timed swallow study can show retention, and manometry measures the pressure pattern. Treatment can lower outflow resistance at the junction even though it does not restore normal neurons."
+        ],
+        [
+          "Hirschsprung disease",
+          "A distal bowel segment lacks enteric ganglion cells. Its impaired relaxation and propulsion produce obstruction, and upstream bowel can enlarge. A biopsy can demonstrate missing ganglia. Surgery removes or bypasses the affected segment so a functioning segment can reach the outlet."
+        ],
+        [
+          "Compare evidence before naming the disorder",
+          "Dilation identifies where contents are accumulating. The location of the narrow or nonrelaxing segment, pressure findings and tissue evidence identify the underlying site and mechanism."
+        ]
+      ],
+      "question": "Case X has dysphagia and impaired relaxation at the lower esophageal sphincter. Case Y shows a newborn with a narrow distal colon lacking enteric ganglion cells and a dilated segment above it. Name both disorders and explain the upstream dilation in Y.",
+      "answer": "X fits achalasia. Y fits Hirschsprung disease. The distal segment cannot coordinate normal relaxation and propulsion, so contents accumulate above a functional obstruction. Distal aganglionosis distinguishes that condition from a simple wider colon.",
+      "sources": [
+        "AP-GI",
+        "AP-C-ACHALASIA",
+        "AP-C-HIRSCH"
+      ]
+    },
+    {
+      "id": "apc-bilirubin",
+      "chapter": "Motility, biliary disease and cancers · National",
+      "title": "Distinguish problems with bilirubin processing and bile flow",
+      "deck": "An upstream processing deficit changes a different bilirubin fraction from a downstream obstruction.",
+      "panels": [
+        [
+          "Trace the normal path",
+          "Breakdown of heme yields bilirubin. Unconjugated bilirubin travels bound to albumin. Hepatocytes modify it through conjugation with glucuronic acid, then secrete it into bile. Conjugated bilirubin is water soluble."
+        ],
+        [
+          "Two levels of enzyme deficiency",
+          "Gilbert syndrome usually produces mild intermittent unconjugated elevation from reduced bilirubin conjugation. Crigler–Najjar syndrome involves much more severe impairment. Type I usually has absent or nearly absent enzyme activity, and type II retains some activity. Severity and age help distinguish them."
+        ],
+        [
+          "Downstream can change a different fraction",
+          "Obstruction after conjugation can raise the conjugated fraction. A lab result that separates the fractions, together with imaging and other liver tests, helps distinguish a conjugation problem from impaired bile drainage."
+        ]
+      ],
+      "question": "Sample A has mild intermittent unconjugated hyperbilirubinemia without duct dilation. Sample B has a common bile duct stone with conjugated bilirubin elevated. Localize each problem and give a likely named example.",
+      "answer": "In A, conversion to conjugated bilirubin is limited or bilirubin production is high. With this mild recurring pattern, Gilbert syndrome is a suitable example if other causes are excluded. In B, bilirubin can be conjugated by liver cells but obstructed bile flow limits its excretion. A common-duct stone is choledocholithiasis.",
+      "sources": [
+        "AP-D-ACCESS",
+        "AP-C-GILBERT",
+        "AP-C-CN",
+        "AP-GI"
+      ]
+    },
+    {
+      "id": "apc-biliary-location",
+      "chapter": "Motility, biliary disease and cancers · National",
+      "title": "Locate a biliary obstruction from its neighborhood",
+      "deck": "A stone can obstruct from inside a duct or press on a duct from beside it.",
+      "question": "Imaging finds a stone at the gallbladder neck pressing on the common hepatic duct from outside. A second image shows a stone within the common bile duct. Name each mechanism and explain why both can elevate conjugated bilirubin.",
+      "answer": "External compression by an impacted gallbladder-neck or cystic-duct stone is consistent with Mirizzi syndrome. The stone within the common bile duct is choledocholithiasis. Both can impede exit of already conjugated bilirubin into bile.",
+      "sources": [
+        "AP-C-CHOLE",
+        "AP-C-PSC",
+        "AP-C-PBC"
+      ],
+      "panels": [
+        [
+          "Locate the gate",
+          "A cystic-duct obstruction can inflame the gallbladder, causing cholecystitis. A stone inside the common bile duct is choledocholithiasis. An impacted stone in or near the gallbladder neck can compress the common hepatic duct, as in classic Mirizzi syndrome. Ascending cholangitis is infection in the biliary system, commonly with obstruction."
+        ],
+        [
+          "Distinguish chronic duct disease",
+          "Primary biliary cholangitis mainly injures small intrahepatic bile ducts and often has an antimitochondrial antibody finding. Primary sclerosing cholangitis produces inflammation and scarring in ducts inside or outside the liver and may coexist with inflammatory bowel disease. Identify the duct distribution and imaging pattern before using the shared word cholangitis."
+        ],
+        [
+          "Choose evidence and intervention to fit the question",
+          "Ultrasound can show gallbladder or duct changes. Magnetic resonance cholangiopancreatography maps the ducts. Endoscopic procedures can also relieve selected obstructions. Acute cholangitis may require antibiotics and drainage, while chronic immune-mediated or scarring disorders need different long-term assessment."
+        ]
+      ],
+      "figures": [
+        {
+          "file": "source/figures/biliary-locations.svg",
+          "caption": "Three numbered sites mark distinct mechanisms. The diagrams show the usual path from liver to bowel and the gallbladder branch.",
+          "alt": "A labeled bile-duct diagram contrasts an obstructed gallbladder outlet, external compression of the hepatic duct, and a stone within the lower common bile duct.",
+          "after_panel": 0,
+          "width_pt": 430,
+          "height_pt": 177,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "apc-digestive-cancer-care",
+      "chapter": "Motility, biliary disease and cancers · National",
+      "title": "Use site, pathology and stage to choose the next evidence",
+      "deck": "A lesion’s position predicts obstruction or bleeding. Tissue and extent decide how the cancer is classified.",
+      "question": "A patient has painless obstructive jaundice and a mass in the pancreatic head. A second has an esophageal lesion and progressive difficulty swallowing. Give an anatomical explanation for each and name evidence that distinguishes two tumor types from the same organ.",
+      "answer": "A pancreatic-head mass can compress the nearby common bile duct. An esophageal lesion can narrow the lumen used to swallow. Tissue examination can distinguish tumor types at one site, such as ductal and neuroendocrine tumors in the pancreas. Staging answers a separate question about extent.",
+      "sources": [
+        "AP-NCI-GI",
+        "AP-C-NET",
+        "AP-GI",
+        "AP-LIVER-CARE"
+      ],
+      "panels": [
+        [
+          "Site and cell type",
+          "Compare gastric, colorectal and liver tumors with esophageal and pancreatic cancers. In the esophagus, adenocarcinoma and squamous-cell carcinoma arise from different epithelial patterns. In the pancreas, ductal adenocarcinoma and neuroendocrine tumors differ in lineage. Some neuroendocrine tumors release hormones that cause clinical changes."
+        ],
+        [
+          "Prevention and diagnosis use different observations",
+          "Screening colonoscopy can detect relevant precancerous lesions as well as cancers. Endoscopy can sample surface lesions. Imaging evaluates location and spread. Long-term risk reduction or screening eligibility depends on the cancer type and the person's risk factors."
+        ],
+        [
+          "Treat a mechanism or a consequence",
+          "Local surgery can address some localized cancers, and systemic treatment acts more broadly. For noncancer cases, celiac care removes the gluten trigger, lactase can replace a missing digestive activity, and acid suppression addresses acid exposure. Inflammatory bowel, infectious, metabolic and toxic injury each require cause-specific evaluation and care."
+        ]
+      ]
+    },
+    {
+      "id": "ap-immune-organs",
+      "include": "shared-anatomy",
+      "chapter": "Innate and adaptive immune functions"
+    },
+    {
+      "id": "ap-innate-signals",
+      "include": "shared-anatomy",
+      "chapter": "Innate and adaptive immune functions"
+    },
+    {
+      "id": "ap-complement",
+      "include": "shared-anatomy",
+      "chapter": "Innate and adaptive immune functions"
+    },
+    {
+      "id": "ap-adaptive",
+      "include": "shared-anatomy",
+      "chapter": "Innate and adaptive immune functions"
+    },
+    {
+      "id": "apc-thymic-selection",
+      "chapter": "Innate and adaptive immune functions",
+      "title": "Explain two different failures in T-cell selection",
+      "deck": "A useful T cell must recognize self-MHC and still tolerate healthy self tissue.",
+      "panels": [
+        [
+          "Development poses two tests",
+          "A developing T cell needs enough recognition of the body's own major histocompatibility complex (MHC) to work in that person. Positive selection favors cells that can interact with self-MHC. Negative selection removes many cells that react too strongly to ordinary self components. Some self-reactive cells can instead develop into regulatory cells."
+        ],
+        [
+          "MHC class matters",
+          "MHC class I is present on almost all nucleated cells and presents to CD8 T cells. MHC class II is expressed by professional antigen-presenting cells and presents to CD4 T cells. The presentation context and helper signals influence whether responding T cells activate, remain unresponsive or become regulated."
+        ],
+        [
+          "Tolerance has a second layer",
+          "Some self-reactive lymphocytes escape central selection. Peripheral regulation, lack of appropriate activation signals and other safeguards help limit their activity. In a case, distinguish a shortage of working T cells from a shortage of regulation."
+        ]
+      ],
+      "question": "In one model, developing T cells fail to recognize the body's MHC at all. In another, a set reacts strongly to ordinary self peptides presented by MHC. Predict which stage normally removes each set and what problem the removal prevents.",
+      "answer": "Positive selection normally retains cells able to recognize self-MHC, so cells in the first set usually fail to survive it. Negative selection helps remove strongly self-reactive cells from the second set. It lowers the likelihood of immune injury to normal tissue, though tolerance also depends on processes outside the thymus.",
+      "sources": [
+        "AP-I-T",
+        "AP-I-ORGANS"
+      ]
+    },
+    {
+      "id": "apc-active-passive",
+      "chapter": "Innate and adaptive immune functions",
+      "title": "Distinguish transferred antibodies from acquired memory",
+      "deck": "The onset of protection and the persistence of immune memory describe different effects.",
+      "panels": [
+        [
+          "Active immunity",
+          "The person's own cells respond, expand and can form memory. Immunization provides a controlled exposure to antigen or a way for the body to produce an antigen, allowing this process before exposure to the corresponding disease. The onset is usually slower than receiving an already formed antibody."
+        ],
+        [
+          "Passive immunity",
+          "Transfer supplies ready-made antibodies. Maternal IgG transfer across the placenta is a natural example. Selected antibody medicines can also supply temporary protection. Their effect can begin promptly and declines as the transferred molecules are cleared."
+        ],
+        [
+          "Interpret the rising and falling parts",
+          "A single elevated antibody measurement does not establish where the antibody came from. Compare timing, documented exposure, a pre-exposure level and the response after the next exposure when such data are supplied."
+        ]
+      ],
+      "question": "Two groups show a rapid rise in the same measured antibody. In group X, supplied antibodies then fall over several weeks. In group Y, antibodies developed after immunization and rise faster after a later exposure. Classify each and explain the difference.",
+      "answer": "X illustrates passive immunity. Supplied antibodies are present promptly and then decay, without necessarily building the recipient's own specific memory. Y illustrates active immunity. The recipient's lymphocytes responded, and memory helps explain the faster later rise.",
+      "sources": [
+        "AP-I-B",
+        "AP-C-IMMUNIZATION"
+      ]
+    },
+    {
+      "id": "apc-immunoglobulins",
+      "chapter": "Innate and adaptive immune functions",
+      "title": "Identify antibody classes by location and effector function",
+      "deck": "The variable end recognizes a target. The heavy-chain constant region helps determine what binding does.",
+      "panels": [
+        [
+          "The recurring geometry",
+          "Each basic antibody unit has two heavy and two light chains. Variable domains at the tips form recognition sites. Constant domains in the stem provide interactions with host receptors and, for some classes, complement. Class switching can change the heavy-chain constant region while preserving the antigen specificity of a selected B-cell line."
+        ],
+        [
+          "IgM, IgG and IgA",
+          "Membrane IgM is a B-cell receptor. Secreted IgM commonly forms a pentamer and is prominent early in a response. IgG is a major class in blood and can provide functions such as neutralization and opsonization. IgA is prominent in mucosal secretions, where the secreted form commonly comprises two linked units."
+        ],
+        [
+          "IgE and IgD",
+          "IgE binds high-affinity receptors on mast cells and can participate in allergy as well as defense against some parasites. IgD is commonly expressed with IgM on mature naive B cells, where it can act as an antigen receptor. Location, molecular form and effector context work together in an identification."
+        ]
+      ],
+      "question": "One station shows an early pentameric antibody in blood. A second shows a dimeric antibody in a secretion. A third shows antibody already bound to mast cells. Which classes fit, and which part of the antibody accounts for these different roles?",
+      "answer": "The early pentamer is usually secreted IgM. A dimer in a mucosal secretion is typically secretory IgA. Mast-cell-bound antibody in this context is IgE. The heavy-chain constant region determines class and helps govern the molecule's interactions, while its variable parts specify antigen binding.",
+      "sources": [
+        "AP-I-B",
+        "AP-C-IMMUNIZATION"
+      ]
+    },
+    {
+      "id": "apc-innate-barriers-fever",
+      "chapter": "Innate and adaptive immune functions",
+      "title": "Distinguish fever regulation from local inflammation",
+      "deck": "A surface protein can act locally while signals from immune cells change whole-body regulation.",
+      "question": "A warm red skin lesion remains local in case A. A second case has chills while core temperature climbs in a regulated fever. Explain why case B can feel cold while its temperature is rising.",
+      "answer": "Local warmth can follow increased skin blood flow. In regulated fever inflammatory signals raise the hypothalamic temperature set point. The body can behave as though it is too cold relative to the higher set point, conserving heat and shivering while its actual temperature rises.",
+      "sources": [
+        "AP-I-INNATE",
+        "AP-C-FEVER"
+      ],
+      "panels": [
+        [
+          "Proteins at different boundaries",
+          "Lysozyme in tears and saliva acts at exposed surfaces. Defensins and other antimicrobial proteins or peptides contribute to epithelial defenses. Complement acts in extracellular fluid through pathways that can label targets and recruit cells."
+        ],
+        [
+          "Regulate temperature",
+          "Inflammation can change local perfusion without changing the whole-body temperature set point. During fever, signaling changes that set point at the hypothalamus. Heat retention and increased heat production can follow. Hyperthermia, by contrast, is elevated temperature without a regulated upward set point."
+        ],
+        [
+          "Coordinate without confusing signals and responders",
+          "Cytokines are signals, not cells. They can help recruit leukocytes and change how other cells respond. Interferons are one family of cytokines. The nature and location of the signal help explain whether effects stay local or involve the whole body."
+        ]
+      ]
+    },
+    {
+      "id": "ap-allergy",
+      "include": "shared-anatomy",
+      "chapter": "Immune disorders"
+    },
+    {
+      "id": "ap-deficiency",
+      "include": "shared-anatomy",
+      "chapter": "Immune disorders"
+    },
+    {
+      "id": "ap-autoimmune",
+      "include": "shared-anatomy",
+      "chapter": "Immune disorders"
+    },
+    {
+      "id": "apc-immune-differential",
+      "chapter": "Immune disorders",
+      "title": "Distinguish loss of secretion, variable airway flow and intestinal injury",
+      "deck": "The targeted tissue explains why overlapping immune symptoms have different consequences.",
+      "question": "Case X reports dryness of eyes and mouth with impaired tear and saliva production. Case Y has a gluten-associated small-bowel lesion. Case Z has episodic wheeze that follows an allergen exposure. What tissue or effector separates these cases?",
+      "answer": "X points to gland dysfunction consistent with Sjögren’s disease. Y points to immune-mediated injury of small-intestinal villi in celiac disease. Z can involve an immediate IgE-associated response in allergic asthma. Variable flow and exposure help identify airway involvement, while asthma as a whole has several phenotypes.",
+      "sources": [
+        "AP-AUTO",
+        "AP-GI",
+        "AP-NHLBI",
+        "AP-I-HYPER"
+      ],
+      "panels": [
+        [
+          "Glands and epithelial surfaces",
+          "Sjögren’s disease commonly affects tear- and saliva-producing glands. The anatomical pattern explains why eyes and mouth can become dry together. Celiac disease affects the small-intestinal mucosa and can impair absorption. Gluten triggers a cellular immune response and antibody findings can aid evaluation."
+        ],
+        [
+          "Timing and effector",
+          "In allergic asthma, an immediate mast-cell response can contribute to narrowing, and inflammation can persist. Other asthma patterns have different triggers or immune profiles. Celiac disease involves T-cell-mediated tissue injury. This can coexist with celiac-specific antibodies used as clinical evidence."
+        ],
+        [
+          "A diagnostic clue can differ from a damaging effector",
+          "An antibody measurement may show an associated immune response. Histology shows tissue injury and distribution. Receptor blockade or stimulation requires different evidence. A station can ask for any of these at the same moment."
+        ]
+      ]
+    },
+    {
+      "id": "ap-systemic-autoimmune",
+      "include": "shared-anatomy",
+      "chapter": "Immune signaling · State and National"
+    },
+    {
+      "id": "ap-grafts",
+      "include": "shared-anatomy",
+      "chapter": "Immune signaling · State and National"
+    },
+    {
+      "id": "apc-rejection-timing",
+      "chapter": "Immune signaling · State and National",
+      "title": "Distinguish recipient rejection from a donor-cell attack",
+      "deck": "The source of the active immune cells matters as much as the source of tissue.",
+      "panels": [
+        [
+          "Three rejection patterns",
+          "Hyperacute rejection can occur within minutes to hours if pre-existing recipient antibodies injure graft vessels. Acute rejection can arise through cellular or antibody-mediated injury and can occur beyond the early period. Chronic rejection involves progressive injury and scarring, often including narrowing or damage of vessels."
+        ],
+        [
+          "Compare direction and timing",
+          "In most solid-organ rejection, the recipient's immune response targets the graft. In graft-versus-host disease after a transplant containing immune cells, donor immune cells target recipient tissues. Timing supports the pattern, while tissue, antibody and clinical evidence identify the mechanism."
+        ],
+        [
+          "Where prevention acts",
+          "Compatibility testing and crossmatching help reduce specific mismatch risks before transplant. Post-transplant immune suppression helps limit rejection or graft-versus-host disease depending on the setting. Too little response can harm the recipient's other defenses, so transplant monitoring considers both risks."
+        ]
+      ],
+      "question": "A transplanted kidney immediately loses perfusion and has antibody-associated vascular injury. In a different case, donor lymphocytes after a stem-cell transplant attack skin and bowel in the recipient. Name both processes and identify the attacking immune system.",
+      "answer": "The rapid kidney injury fits hyperacute rejection from pre-existing recipient antibodies against the graft. The second fits graft-versus-host disease, where active donor immune cells attack recipient tissue. The direction of attack reverses between the two.",
+      "sources": [
+        "AP-I-GRAFT",
+        "AP-C-TRANSPLANT"
+      ]
+    },
+    {
+      "id": "apc-signal-relays",
+      "chapter": "Immune signaling · State and National",
+      "title": "Follow a cell’s signal from recognition to gene response",
+      "deck": "Distinguish a cell producing an alarm signal from another cell responding to it.",
+      "question": "A cell has normal recognition and secretion of a supplied cytokine. The neighboring cell receives that cytokine, but a gene-expression readout fails when its STAT is absent. Which part of the exchange failed?",
+      "answer": "The defect is in signal response at the receiving cell. Cytokine secretion and receptor binding can occur, but a STAT-dependent transcriptional response is lost. The result does not require a defect in upstream recognition or release of the signal.",
+      "sources": [
+        "AP-I-INNATE",
+        "AP-C-JAK",
+        "AP-C-CGAS"
+      ],
+      "panels": [
+        [
+          "Signals organize separate roles",
+          "Cytokines change the behavior of cells with the matching receptors. Chemokines help direct migration. Interferons influence gene expression in responsive cells. Different receptors can trigger distinct responses to signals present in the same tissue."
+        ],
+        [
+          "JAK–STAT relays from receptor to nucleus",
+          "Some cytokine receptors use associated Janus kinases (JAKs). Receptor activation leads to phosphorylation and activation of members of the STAT family. STAT proteins then participate in transcriptional regulation. Distinguish a receptor defect from a failure to carry the signal inside the cell."
+        ],
+        [
+          "cGAS–STING starts inside the sensing cell",
+          "cGAS detects misplaced DNA in the cytosol and generates a messenger that signals through STING. This host pathway can lead to interferon production and inflammation. Cytokine signaling in a responding cell is a separate direction of information flow from sensing and producing the signal."
+        ]
+      ]
+    },
+    {
+      "id": "apc-antibody-subclasses",
+      "chapter": "Immune signaling · State and National",
+      "title": "Predict what changes when antibody binding stays the same",
+      "deck": "The heavy-chain constant region can change interactions even when the variable region still binds its target.",
+      "question": "Two model antibody samples bind the same antigen with equal affinity. One sample activates the classical complement pathway strongly, while the other has little activity in that readout. Which structural region could explain the difference without changing antigen recognition?",
+      "answer": "The heavy-chain constant region, especially the Fc portion and its organization, can change interactions with complement. The variable domains can keep recognizing the same antigen. Equal binding is compatible with unequal downstream action.",
+      "sources": [
+        "AP-I-B",
+        "AP-C-IGGS",
+        "AP-C-IGAS"
+      ],
+      "panels": [
+        [
+          "Identify the structural parts",
+          "The two Fab arms give antigen recognition. The Fc region contains heavy-chain constant domains that can bind host receptors or complement components. Hinge length and flexibility vary among subclasses. Heavy chains also differ in their constant-domain structures and attached carbohydrates."
+        ],
+        [
+          "Compare IgG subclasses",
+          "IgG1 and IgG3 often engage complement and other effector pathways more strongly than IgG2 or IgG4. IgG2 commonly participates in responses to polysaccharides. IgG4 generally does not efficiently activate classical complement. The result still depends on the target and context."
+        ],
+        [
+          "Compare IgA subclasses and molecular forms",
+          "IgA1 has a longer hinge. IgA2 has a shorter hinge and is relatively enriched at some mucosal sites, including the lower gut. Serum IgA is mainly monomeric. Secretory IgA often contains a joined pair and a secretory component associated with transport across the epithelium. A monoclonal antibody’s subclass and its molecular form are distinct descriptive axes."
+        ]
+      ]
+    },
+    {
+      "id": "apc-immune-early-defects",
+      "chapter": "Immune signaling · State and National",
+      "title": "Localize an immune deficit to maturation or antigen display",
+      "deck": "Blood counts, antibody levels and surface presentation distinguish several rare disorders.",
+      "question": "Case A has very few mature B cells and low levels of all antibody classes. Case B has low MHC class II expression and fewer CD4 cells. Name the likely deficit in each and locate the primary failure.",
+      "answer": "Case A supports Bruton’s agammaglobulinemia, a defect in B-cell maturation. Case B fits MHC class II deficiency, which impairs antigen presentation and CD4 development or function. Both can weaken antibody responses, but their primary defect and cell pattern differ.",
+      "sources": [
+        "AP-INBORN",
+        "AP-C-IEI"
+      ],
+      "panels": [
+        [
+          "Cell maturation and supporting organs",
+          "DiGeorge syndrome can involve an underdeveloped thymus, with variable T-cell deficits, and may coexist with cardiac or calcium findings. In Bruton’s X-linked agammaglobulinemia, impaired B-cell development leads to very low mature B-cell numbers and immunoglobulin concentrations."
+        ],
+        [
+          "Antigen display",
+          "MHC class I deficiency impairs display to CD8 T cells and may reduce CD8 numbers. MHC class II deficiency impairs presentation to CD4 T cells and can cause a more pronounced combined problem. Read which cell population and surface molecules the test measured."
+        ],
+        [
+          "Syndromic patterns",
+          "Job syndrome, a classic hyper-IgE syndrome, can combine eczema, recurrent infections and very high IgE. Bloom syndrome combines impaired genome stability with characteristic growth and sun-sensitive skin findings, variable immune abnormalities and higher cancer risk. Wiskott–Aldrich syndrome can combine eczema, infections and low numbers of unusually small platelets."
+        ]
+      ]
+    },
+    {
+      "id": "apc-target-tissue-immune",
+      "chapter": "Immune signaling · State and National",
+      "title": "Separate autoimmune beta-cell loss from fetal red-cell injury",
+      "deck": "Both are immune injury. The target, origin of the effector, and physiological consequence differ.",
+      "question": "In case A, blood glucose rises while pancreatic beta-cell function declines. In case B, maternal IgG reacts with fetal red cells. Name the injury pattern in each and explain why the source of the second antibody matters.",
+      "answer": "A supports autoimmune type 1 diabetes when the clinical evidence fits, because beta-cell destruction reduces insulin. B supports hemolytic disease of the fetus or newborn caused by a maternal alloantibody. The maternal IgG can cross the placenta, so the target and the antibody originate in different individuals.",
+      "sources": [
+        "AP-I-GRAFT",
+        "AP-C-DIABETES",
+        "AP-C-HDFN"
+      ],
+      "panels": [
+        [
+          "Beta cells and glucose",
+          "In type 1 diabetes, autoimmune injury reduces pancreatic beta-cell output and can lead to insulin deficiency. Blood glucose tests establish abnormal glucose regulation. Islet autoantibodies can support the cause. Insulin replacement addresses the missing hormone."
+        ],
+        [
+          "A maternal antibody can cross the placenta",
+          "Hemolytic disease of the fetus or newborn can occur when maternal IgG recognizes a fetal red-cell antigen. Hemolysis can lead to fetal or newborn anemia and jaundice. Maternal antibody screening and newborn evaluation address different parts of the case."
+        ],
+        [
+          "Prevention and treatment act at different times",
+          "In appropriate pregnancies, anti-D immune globulin can reduce sensitization to RhD. Existing fetal hemolysis is a separate clinical concern. An autoimmune reaction against one’s own beta cells and an alloimmune reaction against a fetal antigen are not the same classification."
+        ]
+      ]
+    },
+    {
+      "id": "ap-cancer-immune",
+      "include": "shared-anatomy",
+      "chapter": "Tumors and immunity · National"
+    },
+    {
+      "id": "apc-tumor-immune-evidence",
+      "chapter": "Tumors and immunity · National",
+      "title": "Compare four ways of involving immunity in cancer treatment",
+      "deck": "Follow the supplied agent and name the immune response it is intended to change.",
+      "question": "In one therapy a manufactured protein recognizes a tumor-associated marker. In another therapy the clinical goal is to teach a patient’s immune system to recognize a tumor-associated antigen. Which approaches fit? What outcome would demonstrate benefit beyond immune recognition?",
+      "answer": "The first could be a therapeutic antibody. The second describes a cancer treatment vaccine. Immune recognition supports a mechanism, while outcomes such as tumor control, symptoms, survival or a comparable prespecified clinical measure are needed to show patient benefit.",
+      "sources": [
+        "AP-NCI-IMMUNE",
+        "AP-C-CANCER-VACCINE"
+      ],
+      "panels": [
+        [
+          "Surveillance and escape in cancer",
+          "Immune cells can recognize some abnormal tumor-associated features. Tumors can lose recognizable markers, inhibit local immune responses or vary from cell to cell. Detecting a marker in one tissue sample need not establish its presence throughout the tumor."
+        ],
+        [
+          "Four different agents",
+          "Therapeutic vaccines aim to strengthen recognition of cancer-related antigens. Cytokine therapies supply signals that alter immune activity. Therapeutic antibodies bind selected molecules or affect inhibitory signals. CAR T-cell therapy supplies target-recognizing immune cells. A treatment category does not by itself predict the same response across cancers."
+        ],
+        [
+          "Measure a clinical result",
+          "An antibody titer or cell-count change measures an immune response. A tumor response, symptom measure or survival comparison addresses another outcome. Both observations can matter, and neither can replace the other."
+        ]
+      ]
+    },
+    {
+      "id": "apc-route-imprinting",
+      "chapter": "Tumors and immunity · National",
+      "title": "Interpret vaccine routes and limits of antibody evidence",
+      "deck": "A route specifies where a product is delivered. A binding result describes one measurement of response.",
+      "question": "Two groups have the same measured antibody binding after a later immunization. One group’s response is dominated by previously acquired memory; the other recruits more new responses. What else would you need before claiming the two groups are equally protected?",
+      "answer": "Binding alone does not measure all relevant function. Compare an appropriate functional readout and observed protection or clinical outcomes, with comparable exposure and study design. Exposure history can shape what is recalled, while a demonstrated harmful effect would need its own clinical or functional evidence.",
+      "sources": [
+        "AP-C-IMMUNIZATION",
+        "AP-C-ROUTES",
+        "AP-C-ADJUVANTS",
+        "AP-C-IMPRINT",
+        "AP-C-ADE"
+      ],
+      "panels": [
+        [
+          "Where the product enters",
+          "Vaccines are delivered through product-specific routes, including intramuscular and subcutaneous injection and, for some vaccines, oral or intranasal delivery. The route can influence where the immune response begins. An adjuvant is a component used to strengthen or shape an immune response, and aluminum salts are one common class."
+        ],
+        [
+          "Recall can favor an earlier pattern",
+          "Immune imprinting describes how earlier exposure influences responses to later related antigens. Memory can provide a fast response while emphasizing features recognized earlier. The effect on protection depends on the clinical context and cannot be inferred from exposure order alone."
+        ],
+        [
+          "Binding and clinical outcomes",
+          "Neutralizing antibodies reduce a harmful biological effect. Binding by itself does not establish neutralization. Antibody-dependent enhancement describes situations in which existing antibodies can contribute to worse disease under specific conditions. Demonstrate that pattern with appropriate outcome evidence rather than treating every weak binding result as enhancement."
+        ]
+      ]
+    },
+    {
+      "id": "apc-leukemia-neutrophils",
+      "chapter": "Tumors and immunity · National",
+      "title": "Separate cell lineage, rate of change and a repeating count pattern",
+      "deck": "Blood findings gain meaning when compared over time and by cell population.",
+      "question": "Case X has a rapidly progressing expansion of immature myeloid cells. Case Y has a mature-appearing clonal lymphocyte population over months. Case Z has repeated low neutrophil counts separated by recoveries. What patterns are supported?",
+      "answer": "X supports acute myeloid leukemia. Y can support chronic lymphocytic leukemia when other lineage and phenotype findings fit. Z supports cyclic neutropenia. A single low count could not distinguish a recurrent trough from persistent severe neutropenia.",
+      "sources": [
+        "AP-C-LEUKEMIA",
+        "AP-C-NEUTRO",
+        "AP-C-CYCLIC"
+      ],
+      "panels": [
+        [
+          "Two axes in the leukemia names",
+          "Acute lymphoblastic leukemia involves immature lymphoid cells. Acute myeloid leukemia involves immature myeloid cells. Chronic lymphocytic leukemia usually involves mature-appearing clonal B lymphocytes. Chronic myeloid leukemia involves a myeloid lineage and usually has the BCR::ABL1 fusion. Speed, morphology and lineage together matter."
+        ],
+        [
+          "Neutrophils can be persistently low or cyclic",
+          "Severe congenital neutropenia generally causes persistently low absolute neutrophil counts from early life. Cyclic neutropenia shows repeating low counts and recoveries. Follow a series with sampling frequent enough to see the pattern. The number of circulating neutrophils answers a different question from whether an abnormal clone is present."
+        ],
+        [
+          "Match the test and treatment target",
+          "Blood counts and smears, cell-marker testing and selected genetic tests can distinguish leukemia lineages and subtypes. Treatments depend on subtype and risk. Specialist care for severe neutropenia can include a growth factor to increase production and monitoring for complications."
+        ]
+      ]
+    },
+    {
+      "id": "apc-systemic-inflammation-cases",
+      "chapter": "Tumors and immunity · National",
+      "title": "Contrast rapid gastrointestinal symptoms with shock and organ injury",
+      "deck": "The time course, exposed group and affected organs matter more than a shared symptom such as vomiting.",
+      "question": "Several people develop abrupt vomiting after a shared meal and improve within a day. Another case includes fever, hypotension, rash and impaired organ function. Explain why the second description raises a different clinical concern.",
+      "answer": "The first is consistent with toxin-mediated food poisoning, including staphylococcal food poisoning in the right setting. The second raises concern for toxic shock or another systemic emergency. Hypotension and organ dysfunction are more discriminating than vomiting or fever alone.",
+      "sources": [
+        "AP-C-FOODPOISON",
+        "AP-C-TOXSHOCK"
+      ],
+      "panels": [
+        [
+          "Gastrointestinal presentation",
+          "Staphylococcal food poisoning often causes sudden nausea, vomiting, cramps or diarrhea after a shared exposure. Fluid loss can be important. An outbreak assessment uses the time pattern and common exposures. Antibiotics do not correct the toxin-mediated gastrointestinal symptoms."
+        ],
+        [
+          "Systemic presentation",
+          "A superantigen can drive broad T-cell activation. Systemic inflammation in toxic shock can bring fever, rash, falling blood pressure and organ injury. Emergency care supports circulation and addresses the cause."
+        ],
+        [
+          "Compare prevention and care",
+          "Food hygiene reduces opportunities for foodborne illness. Shock and organ dysfunction call for urgent clinical evaluation. A shared exposure timeline, blood pressure and evidence of organ dysfunction help distinguish the two presentations."
+        ]
+      ]
+    },
+    {
+      "id": "apc-station-pft",
+      "chapter": "Five scored practice stations",
+      "title": "Station 1 · Interpret flow, volume and retained air",
+      "deck": "Nine minutes · 10 points · all levels.",
+      "sources": [
+        "AP-ATS",
+        "AP-C-MANEUVER"
+      ],
+      "panels": [
+        [
+          "Supplied evidence",
+          "Both maneuvers received an acceptable quality report. P has FEV₁ 1.76 L, FVC 3.20 L, TLC 5.90 L and RV 2.60 L. Q has FEV₁ 2.04 L, FVC 2.40 L and TLC 3.85 L. Use supplied lower limits of 0.72 for FEV₁/FVC and 4.70 L for TLC, and an upper limit of 0.38 for RV/TLC. Values are modeled."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate both FEV₁/FVC ratios and distinguish the ventilatory patterns.",
+            "Calculate P’s RV/TLC and interpret it against the provided limit.",
+            "A replacement tracing for Q stops abruptly before its plateau. Predict the likely bias in FVC and FEV₁/FVC if the first second was unaffected. What measurement still tests restriction?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. P = 1.76/3.20 = 0.55, with TLC above its limit, consistent with obstruction. Q = 2.04/2.40 = 0.85, with low TLC, supporting restriction.",
+            "3 points. P = 2.60/5.90 ≈ 0.44. More of total lung volume remains after maximal expiration than the given limit, supporting air trapping.",
+            "3 points. FVC would tend to be underestimated and the ratio overestimated. An appropriately measured TLC below the supplied lower limit establishes restriction."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "apc-station-oxygen",
+      "chapter": "Five scored practice stations",
+      "title": "Station 2 · Separate oxygen content and delivery",
+      "deck": "Eight minutes · 9 points · all levels.",
+      "sources": [
+        "AP-R-TRANSPORT",
+        "AP-R-GAS"
+      ],
+      "panels": [
+        [
+          "Supplied evidence",
+          "Blood sample R has 14 g/dL hemoglobin, 96% oxygen saturation and flow of 5.5 L/min. S has 10 g/dL hemoglobin, 96% saturation and flow of 6.0 L/min. Use an oxygen capacity of 1.34 mL per g hemoglobin at full saturation and neglect dissolved oxygen. Values are modeled."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate oxygen content in each blood sample and give the units.",
+            "Calculate oxygen delivery for each and say which is higher.",
+            "In exercising tissue, acid and heat lower saturation at the same partial pressure. Explain what changed on the saturation curve and why saturation alone does not establish delivery."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. R: 1.34 × 14 × 0.96 ≈ 18.01 mL/dL. S: 1.34 × 10 × 0.96 ≈ 12.86 mL/dL.",
+            "3 points. R: 18.01 × 55 ≈ 991 mL/min. S: 12.86 × 60 ≈ 772 mL/min. R delivers more in the model. Multiply by dL/min rather than L/min when content is in mL/dL.",
+            "3 points. The curve shifts to the right, favoring unloading at a given tissue partial pressure. Delivery also depends on total hemoglobin per volume of blood and the rate that blood moves."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "apc-station-gut",
+      "chapter": "Five scored practice stations",
+      "title": "Station 3 · Track three independent failures in digestion",
+      "deck": "Ten minutes · 11 points · includes a National extension.",
+      "sources": [
+        "AP-D-SMALL",
+        "AP-D-ACCESS",
+        "AP-D-CHEM",
+        "AP-C-CHOLE"
+      ],
+      "panels": [
+        [
+          "Supplied evidence",
+          "Specimen X lacks villi and has straight crypts with many mucus-secreting cells. Condition Y removes the terminal ileum but leaves the duodenum intact. In condition Z, bile flow falls after a stone in the gallbladder neck presses on the common hepatic duct."
+        ],
+        [
+          "Questions",
+          [
+            "Identify specimen X and explain one visible functional adaptation.",
+            "Name two normally recovered materials affected by Y and explain one possible effect on fat absorption.",
+            "Name the hormone that favors ductal bicarbonate secretion when acid reaches the duodenum, and say what the bicarbonate does.",
+            "National extension. Name the mechanism at Z. Explain how it differs anatomically from choledocholithiasis."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. X fits colon. The straight crypts and absence of villi support the location. Goblet cells produce mucus that helps protect and lubricate the surface.",
+            "3 points. The ileum normally absorbs intrinsic-factor-bound B12 and recovers bile salts. Losing bile salts can reduce the pool available to help deliver fat digestion products.",
+            "2 points. Secretin is stimulated by incoming acid and promotes bicarbonate-rich secretion. Bicarbonate helps neutralize acidic chyme.",
+            "3 points. Z is consistent with Mirizzi syndrome, where an impacted stone compresses the hepatic duct from outside. In choledocholithiasis, the stone lies within the common bile duct lumen."
+          ]
+        ]
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "apc-station-immune",
+      "chapter": "Five scored practice stations",
+      "title": "Station 4 · Compare immune memory, binding and injury",
+      "deck": "Ten minutes · 10 points · includes a State and National extension.",
+      "sources": [
+        "AP-I-B",
+        "AP-I-GRAFT",
+        "AP-C-JAK",
+        "AP-C-IGAS"
+      ],
+      "panels": [
+        [
+          "Supplied evidence",
+          "Sample J contains an early antibody that commonly forms a pentamer when secreted, and sample K contains abundant secretory dimer at a mucosal surface. An unrelated case has maternal IgG directed at a red-cell antigen found on fetal cells. In a signaling model, a receiver binds a cytokine but loses its transcriptional response after loss of STAT function."
+        ],
+        [
+          "Questions",
+          [
+            "Name the antibody class in J and K and explain one functional observation tied to the location of K.",
+            "Explain why antibodies that bind an antigen equally can differ in complement activity.",
+            "State and National extension. Classify the red-cell injury by the source of the effector and target.",
+            "State and National extension. Identify whether signal production or response failed in the signaling model."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. J fits IgM and K fits IgA. Secretory IgA can act at the epithelial boundary and neutralize material there.",
+            "3 points. Variable domains recognize antigen. Constant-region features and target arrangement can change complement engagement despite similar binding.",
+            "2 points. Maternal IgG reaches fetal cells through the placenta and can cause alloimmune hemolytic disease of the fetus or newborn.",
+            "2 points. The receiving cell binds the cytokine but loses a downstream response. STAT is involved in transcription, so the evidence supports failure of signal response."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "apc-station-measure-better",
+      "chapter": "Five scored practice stations",
+      "title": "Station 5 · Choose a measurement that separates two explanations",
+      "deck": "Nine minutes · 10 points · National synthesis.",
+      "sources": [
+        "AP-ATS",
+        "AP-C-CN",
+        "AP-C-CHOLE",
+        "AP-C-NEUTRO",
+        "AP-C-CYCLIC",
+        "AP-NCI-IMMUNE"
+      ],
+      "panels": [
+        [
+          "Supplied evidence",
+          "Four classroom cases offer competing explanations. For each, give a discriminating observation and say which result supports one explanation. In print, use the rest of the page for four numbered responses."
+        ],
+        [
+          "Questions",
+          [
+            "Low FVC with preserved FEV₁/FVC is attributed to true restriction or an early end to the maneuver. Which physiological measurement and which quality observation would help?",
+            "Elevated bilirubin is attributed to inadequate conjugation or downstream bile obstruction. Which first laboratory distinction would you request?",
+            "A low absolute neutrophil count is attributed to chronic severe or cyclic neutropenia. What pattern separates them?",
+            "A cancer immunotherapy is reported to have increased target recognition. What different outcome would you request before concluding that it benefits patients?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Compare TLC with the reference limit. Low TLC supports restriction. A premature end or no adequate endpoint calls the measured FVC into question.",
+            "3 points. Ask which bilirubin fraction rises. Unconjugated predominance can support a conjugation problem; conjugated predominance may support impaired outflow, assessed with other tests.",
+            "2 points. Obtain serial counts. Repeated troughs and recovery support a cyclic pattern; sustained severe depletion supports a persistent pattern.",
+            "2 points. Ask for a clinical endpoint such as duration of tumor control, symptoms or survival in a suitable comparison. Recognition alone is mechanistic evidence."
+          ]
+        ]
+      ],
+      "print_page_start": true
+    }
+  ]
+}

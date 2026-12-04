@@ -1,0 +1,761 @@
+[
+  {
+    "id": "cl-fields",
+    "chapter": "Charge and fields",
+    "title": "Why does charge change the force but not the field?",
+    "panels": [
+      [
+        "Charge can move without being created",
+        "Rubbing or peeling materials can move electrons from one surface to another. Each surface then has an excess or deficit of electrons, while the combined charge is conserved. Conductors allow excess charge to redistribute; insulators tend to hold it near the place where it appeared. A spark transfers charge across a gap, which can damage sensitive parts or ignite flammable vapor. A neutral object can be attracted if its charges shift so the opposite charges are closer to the charged object."
+      ],
+      [
+        "Worked example: separate size from direction",
+        "Coulomb’s law gives the magnitude for point charges as F = k × |q₁q₂| ÷ r², with k about 8.99 × 10⁹ N·m²/C² in air. A +2.0 nC charge lies 3.0 cm to the left of a −3.0 nC charge. In SI units the force magnitude is about 6.0 × 10⁻⁵ N. The force on the negative charge points left, toward the positive charge. The force on the positive charge has the same magnitude and points right."
+      ],
+      [
+        "Describe the field without the test charge",
+        "At a point, the electric field points in the direction a small positive test charge would be pushed. Its strength is force per coulomb of positive test charge. At the negative charge’s location, the field of the positive charge points right. The negative charge responds in the opposite direction. Two source charges contribute two field vectors; their magnitudes do not add unless the vectors point the same way."
+      ]
+    ],
+    "question": "Double the separation and replace the negative charge by a positive charge of the same magnitude. How do the force and the positive source’s field change at the new location?",
+    "answer": "The magnitude of the force falls to one quarter, and the new positive charge is repelled, so its force points right. The field from the left-hand source still points right and also has one-quarter the former magnitude. The test charge’s sign never decides the direction of that source field.",
+    "figure": {
+      "file": "source/figures/midpoint-fields.svg",
+      "caption": "At the midpoint, the distance to each source is the same. Reversing only the right charge reverses its field vector. Two equal contributions change from canceling to adding.",
+      "alt": "Between equal positive charges, one field vector points right and one points left. Between opposite charges of equal magnitude, both point right.",
+      "after_panel": 2,
+      "width_pt": 460,
+      "print_width_pt": 455
+    },
+    "sources": [
+      "R01",
+      "S11",
+      "S12"
+    ]
+  },
+  {
+    "id": "cl-nodes",
+    "chapter": "At the bench",
+    "title": "Which holes really share a node?",
+    "deck": "A schematic tells you what connects to what. A breadboard hides those connections under plastic.",
+    "kind": "text",
+    "panels": [
+      [
+        "Returning from 2026",
+        "Practice basic diodes, LEDs, and digital logic even for Regionals. Keep the meter, resistor, and power problems from older sets. Swap old capacitance and magnetism questions for a truth-table build or a fault-finding station. Save Kirchhoff network analysis for State and National tournaments."
+      ],
+      [
+        "Common strips and the center gap",
+        "Call each group of points joined by an uninterrupted conductor a node. A component belongs between two nodes. Draw a dot for each node and a line labeled with the component between its endpoints. Two resistors on opposite sides of a page can be parallel; two touching bodies can be electrically unrelated."
+      ],
+      [
+        "Map before you power",
+        "Start with an empty, disconnected breadboard. Use the supervisor’s wiring information if available, or the continuity function of a meter to establish which holes connect. First touch the probes together to learn its low-resistance indication. Probe two holes within one group, then across the center gap, then end-to-end along each supply rail. Rails can split halfway. Record only the links your board actually has. Do not run a continuity or resistance test on an energized board."
+      ],
+      [
+        "Worked example: a resistor with no effect",
+        "Suppose the map shows A8 through E8 are common, while A9 through E9 form a separate node. A resistor from A8 to D8 is bypassed by the hidden metal strip. Move its D8 lead to A9 to bridge nodes 8 and 9. For a series pair, connect a second resistor from B9 to A10 and the supply across rows 8 and 10. Only row 9 joins the two resistors; an extra jumper there can change the topology."
+      ]
+    ],
+    "question": "Two resistors share one node. What else must be true before you can use the same current for both?",
+    "answer": "No other current path can enter or leave their shared node. A third conducting branch can split the current, so sharing one node alone does not prove series operation.",
+    "figure": {
+      "file": "source/figures/breadboard-divider.svg",
+      "caption": "The wires under row 9 join the lower end of R1 to the upper end of R2. Use the left bank for the three nodes in the schematic; the corresponding holes across the gap form different nodes.",
+      "alt": "R1 connects A8 to A9. R2 connects B9 to A10. A9 and B9 share one strip. Rows 8, 9 and 10 are the schematic nodes P, M and N.",
+      "after_panel": 2,
+      "width_pt": 475,
+      "print_width_pt": 465
+    },
+    "sources": [
+      "R01",
+      "P01",
+      "S01",
+      "R-2026-CIRCUIT"
+    ]
+  },
+  {
+    "id": "cl-meter",
+    "chapter": "At the bench",
+    "title": "What changes when you insert a meter?",
+    "deck": "Potential difference is measured between points. Current is measured through a path.",
+    "kind": "text",
+    "panels": [
+      [
+        "Choose a connection before a setting",
+        "For a battery-powered resistor circuit, ask “voltage between which two nodes?” Place a DC voltmeter across those points, with black lead in COM and red in the voltage jack. A negative result usually means the red probe is at lower potential than the black. It does not by itself mean a bad battery."
+      ],
+      [
+        "Current measurement changes the circuit",
+        "To measure branch current, switch off or disconnect the source, open that branch, and insert the meter so all branch current must pass through it. Use the proper fused input and DC-current range for the expected current, following the meter markings and supervisor instructions. Never put a meter in current mode across a battery. Disconnect before moving leads; return the red lead to the voltage jack afterward. For resistance, de-energize the circuit and isolate at least one component lead: alternate paths can distort the result."
+      ],
+      [
+        "Worked example: infer current without opening a branch",
+        "The voltage across a known 1.00 kΩ resistor, red on its upstream end, is +1.80 V. Conventional current through that resistor runs from the red-probed end toward the black-probed end, with magnitude 1.80 mA. This method leaves the branch connected. A real voltmeter draws a small current; treating that current as negligible is reasonable only when its input resistance is much greater than the resistance it bridges."
+      ]
+    ],
+    "question": "A voltmeter reads 0.00 V across a switch. Is the branch current necessarily zero?",
+    "answer": "No. A closed, low-resistance switch can carry current with an unresolvably small voltage drop. With the source disconnected, both sides might instead be at the same potential and no current might flow. Measure the drop across a known series resistor to distinguish the two cases in a working low-voltage circuit.",
+    "sources": [
+      "R01",
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "cl-meter-loading",
+    "chapter": "At the bench",
+    "title": "How much does a voltmeter change a divider?",
+    "deck": "Compare the input resistance with the resistance of the branch being measured.",
+    "panels": [
+      [
+        "The meter adds a parallel path",
+        "Across a divider’s lower resistor, the voltmeter and resistor share both nodes. The meter draws a small current. Treat its input resistance as another lower branch to decide whether the reading differs appreciably from the undisturbed voltage. Across the terminals of an ideal regulated voltage source, the same current draw would leave the voltage fixed."
+      ],
+      [
+        "Worked example: a high-resistance divider",
+        "Start with an ideal 6.00 V source and two 1.00 MΩ resistors in series. The bare midpoint is 3.00 V. A voltmeter with a 1.00 MΩ input makes the lower equivalent 0.500 MΩ. Its display becomes 6.00 V × 0.500 ÷ 1.50 = 2.00 V. With a 10.0 MΩ input the lower equivalent is about 0.909 MΩ, so the display is 2.86 V. The source voltage was 6.00 V in both cases."
+      ],
+      [
+        "Current mode adds series resistance",
+        "An ammeter has a small internal resistance. A branch with 2.00 V across a 100 Ω load draws 20.0 mA before insertion. If the current range adds 10.0 Ω in series, the meter reads 18.2 mA and has about 0.182 V across its own terminals. This extra drop is one form of burden voltage. A DC-voltage measurement across a known resistor can avoid opening the branch."
+      ]
+    ],
+    "question": "Now put the 1.00 MΩ-input voltmeter across the upper resistor of the original 6.00 V divider, with red at the positive rail. What does it display? With the meter in place, what potential is the midpoint relative to the negative rail?",
+    "answer": "The upper equivalent becomes 0.500 MΩ. The meter displays +2.00 V across that upper pair. The lower 1.00 MΩ resistor has 4.00 V across it, so the new midpoint is +4.00 V. The two meter positions load different branches. Their readouts come from two circuits and cannot be added as if they were simultaneous drops.",
+    "sources": [
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "cl-load",
+    "chapter": "Unknowns and faults",
+    "title": "Can two different networks look like the same resistor?",
+    "deck": "The reading belongs to a pair of probe points.",
+    "panels": [
+      [
+        "Solve the smaller network first",
+        "Resistors in series share current; if their junction has no other conducting connection, add their resistances. Parallel resistors share voltage and split current. Add their conductances, the reciprocals of their resistances. A parallel equivalent is smaller than either resistor alone."
+      ],
+      [
+        "Worked example: two ways to make about 220 Ω",
+        "Network A puts 100 Ω in series with 180 Ω in parallel with 360 Ω. That parallel pair is 120 Ω, so the meter across X and Y reads 220 Ω nominally. Network B puts a 360 Ω branch across a series path of 100 Ω and 470 Ω. The two branches give about 220.65 Ω across X and Y. A meter reading at these terminals cannot by itself distinguish the two layouts."
+      ]
+    ],
+    "question": "With no power source and no external connections, move the probe from X to N in each network, leaving the other probe at Y. Find both nominal readings and identify any dead-end segment.",
+    "answer": "In A, the 100 Ω resistor leads to the open X terminal, so from N to Y the meter sees only the 120 Ω pair. In B there is a direct 470 Ω path, and another that goes from N through 100 Ω to X, then through 360 Ω to Y. The meter therefore reads 470 Ω in parallel with 460 Ω, about 232.5 Ω. Only A has a dead end in this probe arrangement.",
+    "sources": [
+      "R01",
+      "S01"
+    ],
+    "figure": {
+      "file": "figures/220-ohm-topologies.svg",
+      "width_pt": 450,
+      "height_pt": 175,
+      "after_panel": 2,
+      "caption": "Network A and B are nearly equivalent at X–Y, but not at N–Y. Trace all complete paths for the new probe positions.",
+      "alt": "Network A and B are nearly equivalent at X–Y, but not at N–Y. Trace all complete paths for the new probe positions."
+    }
+  },
+  {
+    "id": "cl-divider",
+    "chapter": "Unknowns and faults",
+    "title": "How can two voltage readings identify an unknown resistor?",
+    "deck": "Use the resistor whose value you know as a current sensor.",
+    "kind": "text",
+    "panels": [
+      [
+        "Predict the ratio",
+        "In a single path, equal current flows through the known and unknown resistors. For ohmic resistors, dividing their voltage drops cancels the common current: unknown resistance = known resistance × unknown drop ÷ known drop. Measure directly across each component with the same unsigned drop convention. A near-zero known drop makes the ratio unstable; check the circuit before trusting the quotient."
+      ],
+      [
+        "Worked station: determine R without the ohmmeter",
+        "Connect a 1.00 kΩ reference and an unknown in series with a low-voltage DC source. The reference drops 1.50 V and the unknown drops 3.00 V. A 2:1 drop ratio gives 2.00 kΩ for the unknown. The shared current is 1.50 mA. As an independent check, the two drops sum to 4.50 V, which should agree with the terminal voltage measured under load within measurement error."
+      ],
+      [
+        "What can falsify the inference?",
+        "An accidental branch across the unknown means your calculation returns the resistance of the parallel combination, not the loose component. A 2.00 kΩ unknown bypassed by another 2.00 kΩ behaves like 1.00 kΩ. A stable reading and a voltage sum that closes do not rule out a wiring mistake: check the node map."
+      ]
+    ],
+    "question": "Your teammate swaps the physical positions of the two resistors but leaves the measurement labels attached to the components. Should the inferred resistance change? What if the denominator falls below the meter’s resolution?",
+    "answer": "Their order alone changes neither series current nor their drop ratio. If the reference drop cannot be resolved, do not divide by a displayed zero. With permission, select a reference of comparable resistance or a more sensitive voltage range, and repeat both readings.",
+    "sources": [
+      "R01",
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "cl-fault",
+    "chapter": "Unknowns and faults",
+    "title": "Which single measurement separates the faults?",
+    "deck": "Name competing explanations before moving a jumper.",
+    "kind": "text",
+    "panels": [
+      [
+        "Define the healthy circuit",
+        "An ideal 4.50 V source feeds a 1.00 kΩ upper resistor from positive to node M and a 2.00 kΩ lower resistor from M to negative. A healthy circuit has 1.50 mA and M is at +3.00 V relative to negative. Mark your reference: “3 volts at M” is incomplete unless you know where the black probe was."
+      ],
+      [
+        "Worked station: M is at +4.50 V",
+        "Check the loaded source first. If it still measures 4.50 V and M measures +4.50 V, the upper resistor has nearly zero drop. An open lower leg and a wire bypassing the upper resistor are both plausible. Disconnect the source. Probe the two board nodes across the upper resistor; leave both resistor leads and the suspected bypass connected. Remove only any separate parallel path between those nodes. A low resistance near the shorted-lead reading favors a bypass; a reading near 1 kΩ favors an intact upper resistor and an open lower path. Trace that path through its return jumper, not just through the component body. Assume one fault for this exercise; the inference is not exhaustive on a real board."
+      ],
+      [
+        "Partnership under time pressure",
+        "One student calls the two probe nodes and predicts the readings under each fault. The other confirms the meter mode and takes the measurement. Record value, unit and reference before changing wiring. An exact diagnosis after random rewiring is less convincing than two competing explanations separated by one reading."
+      ]
+    ],
+    "question": "M instead measures near zero with the supply still at 4.50 V. Name two single faults before proposing a repair.",
+    "answer": "An open upper path lets the intact lower resistor pull M toward negative. A bypass across the lower resistor can place M at negative even with the upper resistor intact. Disconnect the source, then probe the two board nodes across the lower resistor with its leads and suspected bypass still in place. Remove any separate parallel path before interpreting the reading. If normal, inspect the supply-to-M path for an interruption.",
+    "sources": [
+      "R01",
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "cl-loaded-divider-diagnosis",
+    "chapter": "Unknowns and faults",
+    "title": "Same output, different fault",
+    "deck": "Use the powered rails to separate a supply problem from the effect of a load.",
+    "panels": [
+      [
+        "Set up the comparison",
+        "A 6.00 V supply feeds two dividers. Board A uses 1.00 kΩ for both the upper and lower resistors; Board B uses 10.0 kΩ for both. With just a high-resistance voltmeter connected, both read about 3.00 V from OUT to the negative rail. Predict both readings after connecting a 1.00 kΩ load. For the calculation, take the powered rail voltage as 6.00 V and ignore the meter’s small effect."
+      ],
+      [
+        "One reading, two possible states",
+        "Board A now reads 2.00 V at OUT. Your teammate offers two explanations: (1) the rail voltage is 6.00 V and the load branch is connected; (2) the rail voltage is 4.00 V and the load branch is open. In each state, the rest of the circuit works as drawn."
+      ]
+    ],
+    "figure": {
+      "file": "source/figures/loaded-divider-probes.svg",
+      "width_pt": 403,
+      "height_pt": 150,
+      "after_panel": 0,
+      "caption": "Closing the switch puts the load between OUT and the negative rail. The meter uses those same two nodes to read output.",
+      "alt": "The upper resistor joins positive rail to OUT. The lower resistor and a switchable one kiloohm load both join OUT to the negative rail."
+    },
+    "question": "What is each board’s loaded output at a 6.00 V rail? For the two explanations of Board A’s 2.00 V reading, what single probe move would distinguish them without changing the circuit?",
+    "answer": [
+      "The load shares both nodes with the lower resistor, so combine them in parallel. A: 1.00 kΩ in parallel with 1.00 kΩ gives 0.500 kΩ. Then OUT = 6.00 V × 0.500 ÷ (1.00 + 0.500) = 2.00 V. B: 10.0 kΩ in parallel with 1.00 kΩ gives about 0.909 kΩ. Then OUT is 0.500 V, using the unrounded resistance ratio. The same load has a bigger effect on B because the divider resistors are larger.",
+      "Keep the meter in DC volts and COM on the negative rail. Move only the red probe from OUT to the positive rail. A rail reading of 6.00 V supports the connected load; 4.00 V supports the stated lower supply with the branch open. A different rail reading means revisiting the two hypotheses. Do not switch to resistance mode on a powered board."
+    ],
+    "sources": [
+      "R01",
+      "S01",
+      "S02",
+      {
+        "id": "S-divider-loading",
+        "title": "Modeling measurement systems using voltage dividers",
+        "author": "University of Colorado Boulder Physics Undergraduate Labs",
+        "url": "https://physicslabs.colorado.edu/courses/phys-3330/lab-guides/lab2/",
+        "locator": "§2.4: Input and Output Impedance"
+      }
+    ]
+  },
+  {
+    "id": "cl-mixed-bench",
+    "chapter": "Unknowns and faults",
+    "title": "Bench station: diagnose a divider and build an equivalent",
+    "deck": "12-minute practice station · 14 points",
+    "panels": [
+      [
+        "Materials and setup",
+        "Use a breadboard, jumper wires, a multimeter and an adult-supplied low-voltage 4.50 V source. For the divider, install 2.20 kΩ from positive P to midpoint M and 3.30 kΩ from M to negative N. The coach introduces one fault: a jumper bypasses the upper resistor, or the lower return wire is open. A paper run can use P relative to N = +4.50 V, M relative to N = +4.50 V, and an isolated upper assembly reading of 2.18 kΩ. The readings are constructed for this exercise."
+      ],
+      [
+        "Divider diagnosis · 8 points",
+        "Calculate the healthy M-to-N voltage (2). Record the two ordered DC-voltage measurements with units (2). Explain why M near P fits both specified faults (2). Disconnect the source, then measure resistance across P and M on the board without disturbing the upper resistor or its suspected bypass. Remove any separate path between P and M first. Record the reading and identify the supported fault (2). On paper, describe both the measurement and the expected result for the other case."
+      ],
+      [
+        "Target resistance · 6 points",
+        "On a disconnected board, use each of 100 Ω, 150 Ω, 220 Ω and 330 Ω once to get close to 172 Ω across X and Y. Use two series branches in parallel. Submit a sketch labeled at X, Y and the two intermediate nodes (2), intermediate and final calculations (2), and the measured resistance or the expected range if every component is ±5% (2). Keep the two branch midpoints electrically separate."
+      ],
+      [
+        "Probe-first team handoff",
+        "In the first six minutes, one partner predicts the readings and names red and black probe positions while the other operates the meter. Switch roles for the equivalent-resistance build. Save the last minute to compare the marked nodes and units with your sketch."
+      ]
+    ],
+    "question": "Using the paper readings, submit the healthy midpoint, your diagnosis with a competing prediction, and a target-resistance sketch or description. If your built network reads 158 Ω, can the stated resistor tolerances explain the result by themselves?",
+    "answer": [
+      "The healthy midpoint is 4.50 V × 3.30 ÷ (2.20 + 3.30) = 2.70 V. A bypass ties M to P. An open lower return leaves M connected to P through the upper resistor, with almost no drop across it. In the power-off isolated upper assembly, 2.18 kΩ is consistent with the nominal 2.20 kΩ resistor. A bypass would read near shorted leads. Of the two proposed faults, the open lower return fits. A separate power-off continuity check can locate the interrupted segment.",
+      "One path is X → 100 Ω → 150 Ω → Y, and the other is X → 220 Ω → 330 Ω → Y. They reduce to 250 Ω and 550 Ω. In parallel they give 171.875 Ω, about 172 Ω. The extremes with ±5% resistors are about 163.3–180.5 Ω because changing every resistance by the same factor scales the equivalent by that factor and increasing any branch resistance increases the equivalent. A 158 Ω result calls for checking connections, part values and the meter. A film resistor’s measured tolerance is distinct from the meter’s accuracy."
+    ],
+    "worksheet": {
+      "kind": "lab-record",
+      "id": "cl-divider-station-sheet",
+      "title": "Divider and target resistance record",
+      "purpose": "Record both probe nodes for each reading. Use the figure in the circuit-node lesson to check your breadboard layout.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Divider prediction",
+          "fields": [
+            { "label": "Healthy M−N voltage and calculation", "lines": 2 }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Measurements",
+          "columns": ["Power and meter mode", "Red node", "Black node", "Reading and unit"],
+          "widths": [0.34, 0.19, 0.19, 0.28],
+          "rows": 3,
+          "row_height_pt": 27
+        },
+        {
+          "kind": "fields",
+          "title": "Diagnosis and build",
+          "fields": [
+            { "label": "Fault, supporting reading and competing prediction", "lines": 2 },
+            { "label": "Circuit sketch with X, Y and both intermediate nodes", "lines": 3 },
+            { "label": "Intermediate and final resistance, measured or expected range", "lines": 2 }
+          ]
+        }
+      ]
+    },
+    "sources": [
+      "R01",
+      "P01",
+      "S01",
+      "S02",
+      "S19"
+    ]
+  },
+  {
+    "id": "cl-current",
+    "chapter": "Charge, power and energy",
+    "title": "What stays constant, and what is flowing?",
+    "panels": [
+      [
+        "Track each quantity with its unit",
+        "Charge is measured in coulombs. Current is charge flow per time: 1 A is 1 C per second. Potential difference is energy per charge: 1 V is 1 J per coulomb. Resistance is voltage per current for an ohmic component: 1 Ω is 1 V per ampere. In a metal wire, electron drift is opposite conventional current. The charge that enters an ordinary load also leaves it in steady operation; the load receives energy, not a supply of disposable charge."
+      ],
+      [
+        "Compare sources and hazards",
+        "A battery and a DC adapter have a fixed output polarity in normal operation. The direction of current in an AC load reverses periodically, as with a bulb supplied by the power grid. Changing direction does not prevent a resistive load from heating. Both AC and DC can be hazardous; voltage, current path, exposure and source capacity all matter. Study AC here from labels and diagrams, not by making live connections."
+      ],
+      [
+        "2027 AC and DC scope",
+        "Compare sources, uses and hazards. The October clarification excludes the conductor’s circular magnetic field from the AC/DC characteristics question. Inductance and AC circuit analysis are outside this year’s written scope."
+      ],
+      [
+        "Worked example: two ways to count energy",
+        "An ideal 3.00 V source supplies 0.200 A for 60.0 s. The charge transferred is 12.0 C, and the source delivers 3.00 J for each coulomb, or 36.0 J total. The power is 0.600 W, and multiplying by 60.0 s gives the same energy. One watt-hour is 3,600 J."
+      ]
+    ],
+    "question": "An ohmic component keeps the same resistance while its DC supply voltage doubles. How do its current, input power and one-minute energy use change?",
+    "answer": "The current doubles by Ohm’s law. Power is voltage times current, so it quadruples. With the same elapsed time, the energy quadruples too. This assumes the component’s resistance does not change as it heats.",
+    "sources": [
+      "R01",
+      "R02",
+      "S07",
+      "S13",
+      "S14"
+    ]
+  },
+  {
+    "id": "cl-charger",
+    "chapter": "Charge, power and energy",
+    "title": "Why can’t you add two wattages on a charger label?",
+    "deck": "A rating is a ceiling, not a measurement.",
+    "panels": [
+      [
+        "Follow the energy across the converter",
+        "Current is the flow of charge; a 4,000 mAh rating represents 4.00 Ah of charge. The battery’s nominal voltage converts that to an approximate energy rating. Power is energy divided by time, and for steady DC input it is voltage times current. AC changes direction periodically; a USB adapter’s output label describes DC. This is a desk exercise with a printed label, not a wall-outlet measurement."
+      ],
+      [
+        "Worked example: one output setting at a time",
+        "The hypothetical label lists 5 V at up to 3 A or 9 V at up to 2.2 A for one port. Those are alternatives: the upper power limits are 15 W and 19.8 W, not 34.8 W. A 4.00 Ah battery at nominal 3.75 V stores approximately 15 Wh. If the device accepts 9 V at 2.0 A and 80% of input power reaches the battery, then 14.4 W reaches it. Charging at that constant power would take about 62.5 min."
+      ]
+    ],
+    "question": "Suppose the first 12 Wh enter at 14.4 W, but the last 3 Wh enter at 4.8 W. How long does charging take, and why not divide 4.00 Ah by the 2.0 A input rating?",
+    "answer": "The first interval takes 50 min; the second takes 37.5 min, or 87.5 min total. Average by timing each energy interval, not by adding powers. The 2.0 A is input current at 9 V, not battery current at its own voltage. Converter losses and a changing battery charge rate also prevent an exact real-world timing prediction.",
+    "sources": [
+      "R01",
+      "S07",
+      "S08"
+    ]
+  },
+  {
+    "id": "cl-junction",
+    "chapter": "Charge, power and energy",
+    "title": "How can a silicon junction favor one direction?",
+    "panels": [
+      [
+        "Make a junction",
+        "In n-type silicon, added donor atoms make electrons the dominant mobile carriers. In p-type silicon, holes are the dominant mobile carriers; a hole is a vacancy that moves as neighboring electrons fill it. The blocks are approximately neutral away from their junction. At the junction, some mobile carriers diffuse across and recombine. This exposes fixed charged dopants and creates a depletion region with an internal electric field."
+      ],
+      [
+        "Change the barrier",
+        "Forward bias makes the p-side more positive than the n-side and reduces the barrier to carrier injection. Reverse bias makes the barrier larger and widens the depleted region. An actual diode has small reverse leakage and can enter breakdown if reverse voltage is large enough. For this lesson, reason below the rated breakdown and do not treat a quoted forward drop as a sharp universal threshold. An LED uses a junction whose recombination can release light."
+      ],
+      [
+        "Worked example: protect the load",
+        "An idealized circuit has a 4.50 V battery, a 470 Ω series resistor and an ordinary silicon diode. At a modeled forward drop of 0.70 V, the resistor has 3.80 V and the branch current is about 8.09 mA. With the diode turned around and operated below breakdown, the reverse current is much smaller. The resistor then has nearly zero drop, not nearly the whole battery voltage."
+      ]
+    ],
+    "question": "The diode is in series with a resistor. You observe about 0 V across the resistor and nearly the battery voltage across the diode. Does this prove the diode is reversed?",
+    "answer": "No. It is consistent with a reverse-biased diode, but an internally open diode could also interrupt the branch. Inspect polarity and use a de-energized diode test with suitable isolation. The voltage readings tell you that very little current flows in the resistor, not exactly why.",
+    "figure": {
+      "file": "source/figures/junction-bias.svg",
+      "caption": "Relative p-side voltage changes the barrier and shifts the depletion boundaries. The sketch shows the trend in width; actual widths depend on the diode and applied voltage.",
+      "alt": "The charged depletion region is narrower under forward bias with p positive, and wider in reverse bias with n positive.",
+      "after_panel": 1,
+      "width_pt": 470,
+      "print_width_pt": 465
+    },
+    "sources": [
+      "R01",
+      "S15"
+    ]
+  },
+  {
+    "id": "cl-led",
+    "chapter": "Charge, power and energy",
+    "title": "How can you match two LEDs without assuming identical parts?",
+    "deck": "There is a difference between electrical current and apparent brightness.",
+    "panels": [
+      [
+        "Budget the voltage in each path",
+        "An ordinary LED conducts substantially in its forward direction once the bias is sufficient; its voltage is not a fixed constant. An LED branch needs a current-limiting resistor. A 3.10 V source does not have enough headroom for two red LEDs in series near 1.9 V each. With two branches, each LED and its own resistor share the 3.10 V across their branch."
+      ],
+      [
+        "Worked example: infer current and power",
+        "Use these hypothetical readings if you are working on paper. With 220 Ω in each branch and resistor drops of 1.18 V and 1.12 V, the currents are about 5.36 mA and 5.09 mA. The source supplies 3.10 V times the sum, about 32 mW. That power is not the light output. Compare at the same distance and angle, then swap LEDs with the source disconnected. If the difference follows one LED, that points toward a part or lens difference. If it stays with a position, check the wiring, resistor and orientation."
+      ]
+    ],
+    "question": "In the paper comparison, a 4.80 V source feeds a single 220 Ω resistor and two forward LEDs in series. Assume 1.92 V and 1.98 V across the LEDs. Estimate the loop current. Both LEDs are Kingbright WP7113IDs, the same distance from you. A points at you and B points 15° away. The data sheet lists a full half-intensity viewing angle of 30°. What intensity would you expect for B relative to its own straight-on intensity, and what would you check before changing the circuit?",
+    "answer": "The resistor has 4.80 − 1.92 − 1.98 = 0.90 V, giving about 4.09 mA in the entire loop. You count this current once, not twice, when calculating source power. The listed 30° spans both sides of the axis. At 15° off-axis, expect about half of B’s own straight-on intensity, not necessarily half of A’s. Aim both LEDs at the same observation point and compare again before changing the wiring. If the difference remains, tilt A instead: see whether the dimming follows the angle or stays with the part.",
+    "sources": [
+      "R01",
+      "S01",
+      "S09"
+    ],
+    "figure": {
+      "file": "figures/matched-led-circuits.svg",
+      "width_pt": 450,
+      "height_pt": 175,
+      "after_panel": 2,
+      "caption": "Two independent resistor–LED branches at left; one shared current in the written series example at right.",
+      "alt": "Two independent resistor–LED branches at left; one shared current in the written series example at right."
+    }
+  },
+  {
+    "id": "cl-led-operating-point",
+    "chapter": "Charge, power and energy",
+    "title": "Where do the LED and resistor predict the same current?",
+    "deck": "Read a typical LED curve against the voltage left for the series resistor.",
+    "panels": [
+      [
+        "The forward curve bends",
+        "At 25 °C, Kingbright’s typical curve for its WP7113ID red LED gives roughly 4 mA at 1.8 V and 20 mA near 2.0 V. A 0.2 V change therefore has a large effect on current. The data sheet gives 1.9 V as a typical forward voltage at 10 mA and 2.3 V as the maximum at that same test current. The typical curve is a prediction aid, and individual parts and temperature can shift the reading."
+      ],
+      [
+        "Worked example: find the crossing",
+        "With a 5.00 V source and a 330 Ω resistor, each candidate LED voltage leaves 5.00 V minus that voltage for the resistor. At 1.8 V, the resistor relation gives about 9.7 mA while the LED curve gives only about 4 mA. At 2.0 V, the resistor relation gives about 9.1 mA while the LED gives about 20 mA. The branch carries one current through both components. The matching point is near 1.9 V and 9.4 mA for this typical LED."
+      ]
+    ],
+    "figure": {
+      "file": "source/figures/led-load-line.svg",
+      "caption": "Typical LED points read approximately from Kingbright WP7113ID, rev. V.14A, p. 3, at 25 °C. The dashed line is calculated for an ideal 5.00 V source and 330 Ω. Straight connections between the sample points guide reading.",
+      "alt": "A rising curve through four approximate LED readings crosses the gently falling resistor line near 1.9 volts and 9.4 milliamperes.",
+      "after_panel": 1,
+      "width_pt": 475,
+      "print_width_pt": 465
+    },
+    "question": "Change the series resistor to 680 Ω. Calculate its currents at candidate LED voltages of 1.8 V and 1.9 V. Which interval contains the new operating voltage, and how would you check the actual current on a powered low-voltage board?",
+    "answer": "The resistor relation now gives 4.71 mA at 1.8 V and 4.56 mA at 1.9 V. The LED reads roughly 4 mA and 9–10 mA at those voltages on the typical curve, so the crossing is between 1.8 and 1.9 V at about 4.6–4.7 mA. With the meter set to DC volts, measure across the series resistor and divide the measured drop by its resistance. This finds current without opening the circuit.",
+    "sources": [
+      "R01",
+      "S02",
+      "S09"
+    ]
+  },
+  {
+    "id": "cl-protection",
+    "chapter": "Control and protection",
+    "title": "Which current tells you there is a fault?",
+    "deck": "A large current and an imbalance are different clues.",
+    "panels": [
+      [
+        "What each device senses",
+        "A fuse or an overcurrent breaker opens the circuit to protect conductors from excessive current. The fuse element melts and must be replaced. A resettable breaker can be reset after the fault is corrected. A ground-fault circuit interrupter (GFCI) compares currents in the intended outgoing and return conductors. If some current takes a different return path, the difference can be large enough to open the circuit even when the load current is ordinary. Some devices combine both functions."
+      ],
+      [
+        "Worked example: look at the difference",
+        "In this paper exercise, separate devices respond to an imbalance above 5 mA and to a sustained current above 15 A. A hypothetical reading reports 6.200 A out and 6.192 A back. Subtract to get 0.008 A = 8 mA. That indicates the ground-fault function, not the overcurrent function. At 6.000 A out and 6.000 A back, neither condition is indicated. These comparisons diagnose the stated conditions, not exactly when a device trips."
+      ]
+    ],
+    "question": "Compare two hypothetical pairs: (a) 18.000 A out and 18.000 A back; (b) 18.000 A out and 17.992 A back. What does each protection function see, and why can the first case still be dangerous?",
+    "answer": "In (a) the difference is 0 mA but the current is above 15 A, so the overcurrent function addresses it. Excessive balanced current can still heat wires. In (b) current exceeds 15 A and the 8 mA imbalance exceeds 5 mA, so both conditions are indicated. There is no basis here to say which actual device would open first.",
+    "sources": [
+      "R01",
+      "S04",
+      "S05"
+    ]
+  },
+  {
+    "id": "cl-fuse-windows",
+    "chapter": "Control and protection",
+    "title": "When does a fuse specification settle the question?",
+    "deck": "Use the lower and upper opening-time limits for the stated test current.",
+    "panels": [
+      [
+        "Opening time is a range",
+        "For 0.500 A Littelfuse fuses tested at 275% of their rating, the manufacturer specifies 0.050–2.000 s for the 217 fast-acting series and 0.600–10.000 s for the 218 time-lag series. Multiply 0.500 A by 2.75 to identify the test current: 1.375 A. A short duration below the minimum and a duration above the maximum give different conclusions."
+      ],
+      [
+        "Worked example: one pulse, two outcomes",
+        "At 1.375 A for 0.400 s under the specification’s test conditions, the 217 could have opened or remained closed. The 218 has a minimum opening time of 0.600 s at that current, so it would still be closed. These limits apply to the listed device and current. Test methods, starting temperature and current history matter in practice."
+      ]
+    ],
+    "question": "At the same 1.375 A, which fuse must have opened by 2.50 s? Could one tested 218 open at 0.610 s while a tested 217 takes 1.90 s? Justify both answers from the limits.",
+    "answer": "2.50 s is beyond the 217 maximum of 2.000 s, so it must have opened under the specified conditions. It falls within the 218 interval, so the 218 may still be closed. The two proposed opening times are within the separate windows, which overlap. The series labels describe different response specifications rather than an ordering guaranteed for every pair of samples.",
+    "sources": [
+      "R01",
+      "S16",
+      "S17"
+    ]
+  },
+  {
+    "id": "cl-relay",
+    "chapter": "Control and protection",
+    "title": "What actually connects inside a relay?",
+    "deck": "Follow the coil circuit and the switched circuit separately.",
+    "panels": [
+      [
+        "Normal means the coil is off",
+        "A manual switch changes a connection directly. A nonlatching electromagnetic relay moves a contact when current flows in its coil. With the coil off, the common contact (COM) touches the normally closed contact (NC) and does not touch the normally open contact (NO). The dashed mechanical link in this diagram connects their <i>motions</i>, not their wires."
+      ],
+      [
+        "Worked example: two currents, not one",
+        "Press the button in the example. The 4.50 V source drives 4.50 V ÷ 90.0 Ω = 50.0 mA through the coil. COM leaves NC and touches NO. The separate 3.00 V source now drives the LED through its 330 Ω resistor. With a 1.80 V forward drop and the idealized contacts closed, the LED current is (3.00 V − 1.80 V) ÷ 330 Ω ≈ 3.64 mA. No LED current passes through the coil."
+      ]
+    ],
+    "question": "The button stays down, but the LED lead breaks. What does the coil current do? If the lead is repaired and moved from NO to NC, when will the LED light?",
+    "answer": "With the broken lead, LED current is zero. The control loop stays closed, so the idealized coil current remains 50.0 mA. With the load on NC, the LED lights when the button is up and goes out while it is pressed.",
+    "sources": [
+      "R01",
+      "S01",
+      "S06"
+    ],
+    "figure": {
+      "file": "figures/relay-two-loops.svg",
+      "caption": "The normally closed contact is touching COM in the drawing. Dashed lines carry no current. The two batteries supply separate loops.",
+      "alt": "The normally closed contact touches COM with the coil off. In the separate load loop, battery positive runs to COM and negative runs to the LED cathode.",
+      "width_pt": 455,
+      "height_pt": 158,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "cl-travelers",
+    "chapter": "From switches to logic",
+    "title": "Why does either of two switches change the light?",
+    "panels": [
+      [
+        "Draw it as a path problem",
+        "A single-pole double-throw switch (SPDT) connects its common terminal to one of two travelers. In this low-voltage exercise, one switch connects the positive supply to a traveler. The other connects a traveler to the load, whose return is wired to the negative supply. Both switches must choose the same physical traveler for a complete path. The same handle direction does not necessarily mean the same contact on two mounted switches."
+      ],
+      [
+        "Worked example: verify all four states",
+        "If both switches select T1, the lamp is on. If both select T2, it is also on. In the other two cases the lamp is off. Changing either switch turns an agreement into a disagreement, or vice versa. With the supply disconnected, identify commons by continuity and trace the travelers before applying the low-voltage supply. The drawing is a battery circuit, not a household wiring exercise."
+      ]
+    ],
+    "question": "The lamp works when both switches select T1 but never works in the other three positions. Which wire could have opened? What makes that a stronger hypothesis than a bad lamp?",
+    "answer": "An open T2 traveler fits. T1 can still finish the path; T2 cannot. A disconnected lamp or supply common would fail even in the T1/T1 state. Disconnect the supply and test the T2 path, including both ends. A failed T2 contact could imitate the same symptoms, so the four states alone cannot locate the interruption.",
+    "sources": [
+      "R01"
+    ],
+    "figure": {
+      "file": "figures/three-way-switch.svg",
+      "caption": "Contact position 0 chooses traveler T1. Position 1 chooses T2. On a physical switch, continuity maps the terminals to the handle positions.",
+      "alt": "Both switch commons select T1 at the contacts marked 0. T2 runs between the contacts marked 1.",
+      "after_panel": 1,
+      "width_pt": 450,
+      "height_pt": 175
+    }
+  },
+  {
+    "id": "cl-logic",
+    "chapter": "From switches to logic",
+    "title": "Can one row disprove a proposed gate?",
+    "deck": "Choose the input pair where two explanations disagree.",
+    "kind": "text",
+    "panels": [
+      [
+        "Work from every possible input",
+        "Two independent binary inputs have four combinations. In row order 00, 01, 10, 11, inclusive OR gives 0,1,1,1; XOR gives 0,1,1,0. If a station reports only 01 and 10, both gates fit. Testing 11 separates them immediately. Combinational outputs depend on current inputs, not the history of earlier inputs."
+      ],
+      [
+        "Worked example: a half-adder",
+        "Add two single bits as ordinary binary numbers. In row order 00, 01, 10, 11 the sums written as two bits are 00, 01, 01, 10. The left bit carries: it is 1 only for 11, so it is AND. The right bit is XOR. The 11 case is the useful trap: decimal two is binary 10, not a single output bit of 1. A half-adder has no incoming carry input."
+      ],
+      [
+        "An equivalent implementation",
+        "For XOR, the desired output is true precisely when at least one input is true but not both. Connect OR(A,B) and NOT(AND(A,B)) to the inputs of a final AND. Test all four rows; matching a single row is not evidence of equivalence. On physical logic trainers use only the supplied logic levels and wiring guidance: an unconnected input is not a reliable zero."
+      ]
+    ],
+    "question": "A half-adder has a correct carry output but its sum output is stuck high for 11. Inputs 00, 01 and 10 give the intended sum. Which simple replacement gate would explain the complete observation?",
+    "answer": "Inclusive OR in place of XOR exactly matches those four readings. It is a candidate fault, not proof: a different wiring fault could produce the same truth table. Observe the intermediate signal or inspect the actual connection to distinguish implementations.",
+    "sources": [
+      "R01",
+      "S03"
+    ]
+  },
+  {
+    "id": "cl-nand",
+    "chapter": "From switches to logic",
+    "title": "Can the same gate select one of two signals?",
+    "panels": [
+      [
+        "Build logic from complements",
+        "NAND is NOT of AND. Tie its two inputs together to make NOT. Follow a NAND by NOT to make AND. De Morgan’s law says that A OR B equals NOT of ((NOT A) AND (NOT B)), so feeding the inverted inputs to NAND makes OR. NOR can likewise make NOT, OR and AND, so either family alone is universal for combinational logic."
+      ],
+      [
+        "Worked example: select A or B",
+        "A multiplexer returns A when select S = 0 and B when S = 1. First invert S using a NAND with tied inputs. Then gate A with the inverted S and B with S, using two NANDs. Put those two results into a final NAND. De Morgan’s law makes the output equal to (A AND NOT S) OR (B AND S). When S = 0, the second term is forced low; when S = 1, the first term is forced low."
+      ]
+    ],
+    "question": "A selector follows A for both select settings. You can test only two rows. Pick complementary A and B values so that your tests would expose this fault. Why not test A = B?",
+    "answer": "Use A = 0 and B = 1 at S = 0 and S = 1. A correct selector outputs 0 then 1, while a circuit stuck following A gives 0 twice. The opposite A/B pair works too. Equal data bits hide a select fault because both paths request the same output.",
+    "sources": [
+      "R01",
+      "S03",
+      "S20"
+    ],
+    "figure": {
+      "file": "figures/nand-mux.svg",
+      "caption": "D0 is A, selected at S = 0. D1 is B, selected at S = 1. Gate pin numbers follow the TI SN74HC00N data sheet.",
+      "alt": "A first NAND inverts S. Two NANDs select the D0 or D1 branch. A final NAND combines their outputs into Y.",
+      "after_panel": 1,
+      "width_pt": 450,
+      "height_pt": 175
+    }
+  },
+  {
+    "id": "cl-full-adder",
+    "chapter": "From switches to logic",
+    "title": "Which input rows expose a missing carry?",
+    "deck": "Account for the incoming carry and test a NOR-only carry circuit.",
+    "panels": [
+      [
+        "Count all three input bits",
+        "A full adder takes A, B and carry-in C. Add the three bits. Sum is the ones bit, so it is 1 for an odd count of high inputs. Carry-out is the twos bit, so it is 1 if at least two inputs are high. For 1, 0 and 1, the count is two and the outputs in carry–sum order are 10."
+      ],
+      [
+        "Build carry from two half-adders",
+        "Let X be A XOR B. First add A and B as a half-adder. Then add X and C as a second half-adder. This yields Sum = X XOR C; combine the carry terms as Carry = (A AND B) OR (X AND C). A useful alternative is (A AND B) OR (A AND C) OR (B AND C) because any pair of high inputs produces a carry."
+      ],
+      [
+        "Worked wiring translation: NOR only",
+        "Call NOR(A,B) the complement of A OR B. Tying both inputs to A gives NOT A. NOR of NOT A and NOT B gives A AND B. For Carry, form the three pair products AB, AC and BC this way. NOR together AB and AC, then invert that result to get their OR. Do the same with that output and BC to finish the three-way OR. On a logic trainer, wire it unpowered and identify pins from its own diagram. Leave unused outputs open and set unused inputs to a defined level per the hardware instructions."
+      ]
+    ],
+    "question": "A full adder’s sum is correct for all eight rows. Its carry output has only the first term A AND B. Which rows in A,B,C order expose the missing carry? Separately, show how two-input NOR gates can implement A AND C.",
+    "answer": "Rows 011 and 101 expose it. Each has exactly two high inputs, including C, so the expected Carry–Sum is 10. The faulty circuit returns 00. Row 111 still produces carry through A AND B, and only one high input should not carry. To implement A AND C, tie both inputs of one NOR to A and both of another to C. NOR those two inverted signals. By De Morgan’s law the result is A AND C.",
+    "sources": [
+      "R01",
+      "S03",
+      "S18"
+    ]
+  },
+  {
+    "id": "cl-history",
+    "chapter": "Discoveries and evidence",
+    "title": "Which observation points to whose work?",
+    "deck": "Match the experimental clue, not merely a unit or a date.",
+    "panels": [
+      [
+        "Keep the distinctions straight",
+        "Coulomb looked at forces between charges; Ampère studied forces between currents. A battery supplies a sustained potential difference, but it took separate work to describe what sets current in a resistor and how currents divide in a network."
+      ],
+      [
+        "Worked example: read the graph",
+        "Put voltage on the horizontal axis and current on the vertical axis. A straight line through the origin fits an ohmic resistor at a fixed temperature. A steeper line means more current at the same voltage, so the resistance is lower: the slope is I/V = 1/R. That observation points to Ohm’s work."
+      ]
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Investigator",
+        "Evidence or idea to recognize"
+      ],
+      "rows": [
+        [
+          "André-Marie Ampère",
+          "Parallel currents in the same direction attract; opposite currents repel."
+        ],
+        [
+          "Charles-Augustin de Coulomb",
+          "A torsion balance measures the force between charges. Doubling their separation quarters the force in the point-charge model."
+        ],
+        [
+          "Alessandro Volta",
+          "A stack of alternating metals with moist separators supplies sustained current through a closed external circuit: an early battery."
+        ],
+        [
+          "Georg Simon Ohm",
+          "At fixed temperature, current in an ohmic resistor is proportional to voltage."
+        ],
+        [
+          "Gustav Kirchhoff",
+          "For a network, account for current at junctions and voltage changes around loops. Formal network calculations are State/National."
+        ],
+        [
+          "Heinrich Hertz",
+          "A spark at a transmitter produces a detectable response at a separate receiver. His experiments showed the behavior of electromagnetic waves."
+        ],
+        [
+          "George Boole",
+          "Logical relations can be handled with algebra. Claude Shannon later used Boolean algebra to analyze relay and switching circuits."
+        ]
+      ]
+    },
+    "question": "A pair of parallel current-carrying wires moves together. What changes if one current reverses, and whose work fits? In a separate circuit a lamp lights only when both series switches close. What operation and whose algebra fit that second observation?",
+    "answer": "Reversing one current makes the wires repel: Ampère studied the interaction of currents. The two switches implement AND because the single current path needs both contacts closed. This models a relation in George Boole’s algebra; Shannon later used that algebra to analyze switching circuits. Two switches connected across the same pair of nodes, in parallel with each other, would instead implement OR.",
+    "sources": [
+      "R01",
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08"
+    ]
+  },
+  {
+    "id": "cl-bridge",
+    "chapter": "State and National networks",
+    "title": "What changes when a resistor bridges two dividers?",
+    "deck": "A bridge adds a branch at each of two otherwise independent nodes.",
+    "panels": [
+      [
+        "Set a reference and name both unknowns",
+        "In the diagram, the source fixes the rails at +6.00 V and 0 V. Let A and B denote the potentials at those two nodes, measured in volts relative to the lower rail. Use kΩ so each voltage difference divided by resistance is in mA. Current into a node equals current out. The sums around any closed loop must also give zero net voltage change."
+      ],
+      [
+        "Worked example: two node equations",
+        "At A, (6 − A)/1 = A/4 + (A − B)/2. At B, (6 − B)/4 + (A − B)/2 = B/1. Multiply both by 4 and rearrange to get 7A − 2B = 24 and −2A + 7B = 6. Adding the equations gives A + B = 6; subtracting gives A − B = 2. Therefore A = 4.00 V and B = 2.00 V. The bridge carries 1.00 mA from A to B. Around the upper loop, the signed changes are −2 V, −2 V, and +4 V."
+      ]
+    ],
+    "question": "On paper, replace the bridge first by an open gap and then by an ideal wire. For each replacement, find A, B and the current through the replacement. Why can a wire with no voltage drop still carry current?",
+    "answer": "The open restores two dividers: A = 4.80 V, B = 1.20 V, and no branch current. The wire merges A and B. From that common node, each rail is connected through 1 kΩ in parallel with 4 kΩ, so both potentials are 3.00 V. At A, 3.00 mA arrives from the upper rail and 0.75 mA leaves toward the lower rail. The remaining 2.25 mA travels from A to B through the ideal wire. Current balance supplies the answer; dividing zero by zero does not.",
+    "sources": [
+      "R01",
+      "S10"
+    ],
+    "figure": {
+      "file": "figures/kirchhoff-bridge.svg",
+      "width_pt": 450,
+      "height_pt": 175,
+      "after_panel": 2,
+      "caption": "The 2 kΩ link joins the middle nodes. Removing or shorting that link is a paper change, not a wiring instruction.",
+      "alt": "The 2 kΩ link joins the middle nodes. Removing or shorting that link is a paper change, not a wiring instruction."
+    }
+  }
+]

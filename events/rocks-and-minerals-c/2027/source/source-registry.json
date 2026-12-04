@@ -1,0 +1,187 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division C rules manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C52–C56"
+    },
+    {
+      "id": "R02",
+      "title": "2027 Rocks and Minerals clarification on slash names",
+      "url": "https://www.soinc.org/when-there-slash-2027-rocks-and-minerals-list-should-each-rocksminerals-be-treated-separate",
+      "author": "Science Olympiad",
+      "locator": "October 13, 2026",
+      "note": "Either printed slash name is accepted for identification. Content questions may distinguish them."
+    },
+    {
+      "id": "R03",
+      "title": "2027 national rules corrections",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "author": "Science Olympiad",
+      "locator": "",
+      "note": "Checked November 30, 2026."
+    },
+    {
+      "id": "C-SAMPLE",
+      "title": "Rocks and Minerals C sample activities, 2026",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Rocks_Minerals_C.pdf",
+      "author": "Science Olympiad",
+      "locator": "Tasks a–h"
+    },
+    {
+      "id": "C-BULLSO",
+      "title": "2026 BullSO Invitational Rocks and Minerals stations and key",
+      "url": "https://drive.google.com/drive/folders/1lRMbktxttXY38kU4IHE33y17BlwEsI_y?usp=sharing",
+      "author": "Bull Science Olympiad, University of South Florida",
+      "locator": "Stations 1, 9, 10, 16"
+    },
+    {
+      "id": "C-MIN",
+      "title": "Mineralogy",
+      "url": "https://geo.libretexts.org/Bookshelves/Geology/Mineralogy_(Perkins_et_al.)",
+      "author": "Dexter Perkins and colleagues",
+      "locator": "Mineral chemistry, crystallography and silicate descriptions",
+      "note": "Mineral and crystal-system foundations."
+    },
+    {
+      "id": "C-SILICATES",
+      "title": "High Resolution Electron Microscopy of Silicates",
+      "url": "https://msaweb.org/AmMin/AM59/AM59_1.pdf",
+      "author": "Peter R. Buseck and Sumio Iijima",
+      "locator": "American Mineralogist 59, pp. 1–21"
+    },
+    {
+      "id": "C-BINARY",
+      "title": "Two-component phase diagrams",
+      "url": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+      "author": "Stephen A. Nelson, Tulane University",
+      "locator": "",
+      "note": "Tie lines, eutectic, lever rule and alkali-feldspar exsolution. The guide figures use original practice values."
+    },
+    {
+      "id": "C-PERTHITE",
+      "title": "Diffusion-controlled and replacement microtextures in alkali feldspars from two pegmatites",
+      "url": "https://doi.org/10.1180/minmag.2015.079.7.21",
+      "author": "M. R. Lee and I. Parsons",
+      "locator": "Perth, Ontario and Keystone, South Dakota examples"
+    },
+    {
+      "id": "C-ALUM",
+      "title": "Stability of andalusite and the aluminum silicate phase diagram",
+      "url": "https://doi.org/10.2475/ajs.271.2.97",
+      "author": "M. J. Holdaway",
+      "locator": "American Journal of Science 271, pp. 97–131",
+      "note": "Experimental constraints on the stability of Al₂SiO₅ polymorphs."
+    },
+    {
+      "id": "C-BOWEN",
+      "title": "The Evolution of the Igneous Rocks",
+      "url": "https://books.google.com/books?id=ISTQAAAAMAAJ",
+      "author": "N. L. Bowen",
+      "locator": "1928",
+      "note": "Experimental and geological basis for crystal fractionation."
+    },
+    {
+      "id": "C-RECHARGE",
+      "title": "Plagioclase populations and zoning in dacite of the 2004–2005 Mount St. Helens eruption",
+      "url": "https://www.usgs.gov/publications/plagioclase-populations-and-zoning-dacite-2004-2005-mount-st-helens-eruption",
+      "author": "Martin J. Streck and colleagues, USGS",
+      "locator": "Professional Paper 1750, Chapter 34",
+      "note": "Primary example of comparing crystal populations and zoning against alternative magma histories."
+    },
+    {
+      "id": "C-PEGMATITE",
+      "title": "Mineral-deposit model for lithium-cesium-tantalum pegmatites",
+      "url": "https://pubs.usgs.gov/sir/2010/5070/o/sir20105070o.pdf",
+      "author": "D. C. Bradley, A. D. McCauley and L. M. Stillings, USGS",
+      "locator": "Scientific Investigations Report 2010–5070–O"
+    },
+    {
+      "id": "C-GEMS",
+      "title": "Micro-Features of Beryl",
+      "url": "https://www.gia.edu/gems-gemology/winter-2023-inclusions-beryl",
+      "author": "Gemological Institute of America",
+      "locator": "Winter 2023"
+    },
+    {
+      "id": "C-SPODUMENE",
+      "title": "Kunzite Description",
+      "url": "https://www.gia.edu/kunzite-description",
+      "author": "Gemological Institute of America",
+      "locator": "",
+      "note": "Spodumene gem varieties and color."
+    },
+    {
+      "id": "C-SEDIMENT",
+      "title": "Stream erosion and deposition",
+      "url": "https://opentextbc.ca/geology/chapter/13-3-stream-erosion-and-deposition/",
+      "author": "Steven Earle, Physical Geology",
+      "locator": "§13.3",
+      "note": "Entrainment, transport and deposition depend on both size and water movement."
+    },
+    {
+      "id": "C-FACIES",
+      "title": "Metamorphosed Mafic Rocks",
+      "url": "https://www.science.smith.edu/~jbrady/petrology/metrocks-topics/metRocks/metMafic-page01.php",
+      "author": "John B. Brady, Smith College",
+      "locator": ""
+    },
+    {
+      "id": "C-GARNET",
+      "title": "Quartz-in-garnet barometry constraints on formation pressures of Franciscan eclogites",
+      "url": "https://doi.org/10.1007/s00410-021-01876-4",
+      "author": "Miguel Cisneros, Whitney M. Behr, John P. Platt and Robert Anczkiewicz",
+      "locator": "Table 1, Figures 6 and 8 and Catalina results",
+      "note": "Core and inner-rim estimates for sample PG10. The outer rim lacked suitable quartz inclusions."
+    },
+    {
+      "id": "C-OPTICS",
+      "title": "Optical Mineralogy",
+      "url": "https://geo.libretexts.org/Bookshelves/Geology/Mineralogy_%28Perkins_et_al.%29/05%3A_Optical_Mineralogy",
+      "author": "Dexter Perkins and colleagues",
+      "locator": "Chapter 5"
+    },
+    {
+      "id": "C-AUGITE",
+      "title": "Petrographic Data File: Augite",
+      "url": "https://www.science.smith.edu/geosciences/petrology/petrography/augite/Augite.html",
+      "author": "Smith College",
+      "locator": "Optic properties and photomicrographs",
+      "note": "Relief, cleavage orientation, birefringence and extinction."
+    },
+    {
+      "id": "C-APOLLO",
+      "title": "Apollo 15 Preliminary Science Report",
+      "url": "https://ilrs.gsfc.nasa.gov/docs/2026/lunar/Apollo15-Preliminary_Science_Report_NASA-SP-289.pdf",
+      "author": "NASA",
+      "locator": "Lunar samples, Fig. 6–4",
+      "note": "Crossed-polars view of sample 15076,12 documents a pigeonite core and augite outer zone."
+    },
+    {
+      "id": "C-ST-HELENS",
+      "title": "Field-Trip Guide to Mount St. Helens, Washington",
+      "url": "https://pubs.usgs.gov/sir/2017/5022/d/sir20175022d.pdf",
+      "author": "U.S. Geological Survey",
+      "locator": "Scientific Investigations Report 2017–5022–D",
+      "note": "Eruptive deposits, petrology and variations in pumice texture."
+    },
+    {
+      "id": "C-MSH-PUMICE",
+      "title": "The May 18, 1980 eruption of Mount St. Helens: Melt composition and experimental phase equilibria",
+      "url": "https://doi.org/10.1029/JB090iB04p02929",
+      "author": "M. J. Rutherford, Haraldur Sigurdsson, Steven Carey and Andrew Davis",
+      "locator": "Journal of Geophysical Research 90, pp. 2929–2947",
+      "note": "Measured glass abundance and plagioclase core–rim compositions."
+    },
+    {
+      "id": "C-CARBONATE",
+      "title": "Authigenic biosignatures preserved as carbonate ooids",
+      "url": "https://doi.org/10.1130/B38526.1",
+      "author": "Dominic Papineau and colleagues",
+      "locator": "",
+      "note": "Carbonate ooid structure and cores. The practice images come from separate credited occurrences."
+    }
+  ]
+}

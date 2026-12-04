@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 530" width="920" height="530" role="img" aria-labelledby="title desc">
+<title id="title">Change the route, not the endpoints</title><desc id="desc">Two plan views on identical boards. A straight control and a sweeping curved trough share fixed inlet and outlet sockets. A construction detail shows how to fasten a curved sidewall without cutting the rolling floor.</desc>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#17252e}.title{font-weight:bold;font-size:31px}.label{font-weight:bold;font-size:22px}.body{font-size:19px}.board{fill:#f1f5f5;stroke:#87999c;stroke-width:2}.edge{fill:none;stroke:#28576b;stroke-width:22}.floor{fill:none;stroke:#fff;stroke-width:15}.socket{fill:#d4ad68;stroke:#493b2a;stroke-width:2}</style>
+<rect width="920" height="530" fill="white"/><text class="title" x="24" y="39">Change the route, not the endpoints</text>
+<text class="body" x="24" y="71">Two interchangeable sections, viewed from above. Both run from left to right.</text>
+<g id="straight"><rect class="board" x="24" y="91" width="420" height="191" rx="8"/><text class="label" x="40" y="123">A. Straight control</text>
+<path id="a" d="M53 203H415" class="edge"/><path d="M53 203H415" class="floor"/>
+<path class="socket" d="M52 187h34v32H52z M382 187h34v32h-34z"/><text class="body" x="42" y="256">Higher inlet</text><text class="body" x="316" y="256">Lower outlet</text></g>
+<g transform="translate(450 0)"><rect class="board" x="24" y="91" width="420" height="191" rx="8"/><text class="label" x="40" y="123">B. Curved candidate</text>
+<path class="edge" d="M53 203H94C148 203 142 149 204 149S260 223 320 223C350 223 343 203 376 203H415"/><path class="floor" d="M53 203H94C148 203 142 149 204 149S260 223 320 223C350 223 343 203 376 203H415"/>
+<path class="socket" d="M52 187h34v32H52z M382 187h34v32h-34z"/><text class="body" x="42" y="256">Same inlet</text><text class="body" x="318" y="256">Same outlet</text></g>
+<text class="body" x="24" y="313">Keep the sockets fixed on one board: same position, height and direction at both joints.</text>
+<path d="M24 333H896" stroke="#a5afb0"/><text class="label" x="24" y="364">Making the curve</text>
+<rect x="40" y="378" width="235" height="40" fill="#92b7c2" stroke="#344b55" stroke-width="2"/><text class="body" x="57" y="405">Sidewall, laid flat</text>
+<path d="M40 418h235v29h-41l-4-29 -4 29h-39l-4-29 -4 29h-39l-4-29 -4 29h-39l-4-29 -4 29H40Z" fill="#e7d5af" stroke="#344b55" stroke-width="1.6"/>
+<path d="M40 418H275" stroke="#344b55" stroke-dasharray="6 4" stroke-width="2"/><text class="body" x="302" y="398">Cut the floor to the curve in one piece.</text><text class="body" x="302" y="426">Cut reliefs in the sidewall’s mounting flange;</text><text class="body" x="302" y="454">fold and fasten tabs outside the rolling surface.</text>
+<text class="body" x="24" y="498">Alternate A and B. Record each finish time and the first stall or escape, not just the best run.</text></svg>

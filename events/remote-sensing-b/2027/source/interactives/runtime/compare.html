@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sacramento Valley change station | Remote Sensing B</title>
+  <link rel="stylesheet" href="station.css">
+  <script src="compare.js" defer></script>
+</head>
+<body>
+  <header class="model-header"></header>
+  <main id="main">
+    <header class="station-heading">
+      <p class="eyebrow">Remote Sensing B · Image interpretation station</p>
+      <h1>What changed after the storms?</h1>
+      <p>Compare two natural-color Landsat views of the Sacramento Valley.
+        Both put bands 4, 3, and 2 into red, green, and blue. The footprints match;
+        the dates and satellites differ.</p>
+    </header>
+    <section aria-labelledby="image-heading">
+      <h2 id="image-heading">Compare the observations</h2>
+      <figure id="observations">
+        <div class="controls" id="compare-controls" hidden>
+          <label for="boundary">Amount of December image shown from the left</label>
+          <div class="range-row">
+            <button id="all-january" type="button">Show January only</button>
+            <input id="boundary" type="range" min="0" max="100" value="50" step="1" aria-describedby="range-help">
+            <button id="all-december" type="button">Show December only</button>
+          </div>
+          <p id="range-help">Use the arrow keys to move the seam. January is on the right. Use the buttons to compare the same location on each date.</p>
+          <div class="date-key" aria-label="Image dates">
+            <span><strong>Left:</strong> Dec. 13, 2022 · Landsat 9</span>
+            <span><strong>Right:</strong> Jan. 22, 2023 · Landsat 8</span>
+          </div>
+          <label><input id="show-markers" type="checkbox"> Mark locations A and B</label>
+        </div>
+        <div class="views" id="views">
+          <figure class="image before">
+            <a href="../assets/diagrams/sacramento-before.jpg">
+              <img src="../assets/diagrams/sacramento-before.jpg" width="3150" height="3150"
+                   alt="December view. Broad bays and delta channels near the center look green-blue. West of Sacramento is a patchwork of gray, green and brown land.">
+            </a>
+            <figcaption>December 13, 2022 · Landsat 9</figcaption>
+          </figure>
+          <figure class="image after">
+            <a href="../assets/diagrams/sacramento-after.jpg">
+              <img src="../assets/diagrams/sacramento-after.jpg" width="3150" height="3150"
+                   alt="January view of the same area. Bays and delta channels near the center look tan. A broad tan strip extends south just west of Sacramento.">
+            </a>
+            <figcaption>January 22, 2023 · Landsat 8</figcaption>
+          </figure>
+          <span class="seam" aria-hidden="true"></span>
+          <span class="marker marker-a" aria-hidden="true">A</span>
+          <span class="marker marker-b" aria-hidden="true">B</span>
+          <span class="map-key" aria-label="North is up. Scale bar represents approximately 20 kilometers."><span>↑ N</span><span>20 km</span></span>
+        </div>
+        <figcaption class="attribution">Michelle Bouchard using USGS Landsat data; public domain. 
+          <a href="https://www.usgs.gov/media/before-after/and-after-landsat-89-images-showing-impacts-recent-storm-events">Source and image credits</a>.
+          A and B are SOSO overlays, not measurement boundaries. The high-contrast map key repeats the source’s north arrow and scale.</figcaption>
+      </figure>
+      <p class="original-views"><a href="../assets/diagrams/sacramento-before.jpg">Open the December image</a>
+        <span aria-hidden="true"> · </span><a href="../assets/diagrams/sacramento-after.jpg">Open the January image</a></p>
+    </section>
+    <section aria-labelledby="reasoning-heading">
+      <h2 id="reasoning-heading">Make an observation, then test an inference</h2>
+      <ol class="questions">
+        <li><h3>Where does the water change appearance?</h3>
+          <p>At A, look at the large bay west of the delta channels and the connected channel stretching east. Name the visible change, then suggest one explanation. Is a color change enough to measure water depth?</p>
+          <details><summary>Show reasoning</summary><p>The bay and connected channels shift from blue-green to tan. That pattern is consistent with greater suspended sediment after storms, which changes reflected visible light. It is not a depth measurement. For a stronger test, compare comparable imagery with water-sampling or turbidity records.</p></details>
+        </li>
+        <li><h3>What suggests water occupied more land?</h3>
+          <p>At B, look south just west of the Sacramento label. Compare the shape and width of the light-toned strip with the land pattern on the earlier date. What extra data would help you map its flooded area?</p>
+          <details><summary>Show reasoning</summary><p>A wide, continuous light-toned band is visible in January where the December image shows a more varied land pattern. In context, that is evidence consistent with inundation west of the city. It is not evidence that every pale pixel is water. A near-infrared band, radar observation, or dated flood survey could help distinguish water from bare ground. Use a georeferenced map at known scale before calculating an area.</p></details>
+        </li>
+        <li><h3>What does the comparison not tell you?</h3>
+          <p>Would you report the precise peak flooded area from these two dates?</p>
+          <details><summary>Show reasoning</summary><p>No. These are two snapshots, not a continuous record. Flood extent may have peaked between the images. More observation dates or a stream-gauge record would narrow the timing; it would still take spatial observations to map the area.</p></details>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer>Independent practice. Not affiliated with or endorsed by Science Olympiad.</footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wright Stuff rehearsal · {{event_name}}</title>
+  <meta name="description" content="Compare two official Wright Stuff flights, the flight-log multiplier, launch turns and wing loading.">
+  <link rel="stylesheet" href="rehearsal.css">
+  <script defer src="wright.js"></script>
+  <script defer src="rehearsal.js"></script>
+</head>
+<body>
+<main>
+  <h1>Plan the wind and score two flights</h1>
+  <section aria-labelledby="setup-title">
+    <h2 id="setup-title">Motor turns and wing loading</h2>
+    <p>Use a verified winder ratio and the actual projected area. The same count can produce different launch torque with different motors.</p>
+    <form id="setup" hidden>
+      <div class="fields">
+        <label>Winder ratio <input id="ratio" type="number" required min="1" step="any" value="15"></label>
+        <label>Handle turns wound <input id="wind" type="number" required min="0" step="any" value="53"></label>
+        <label>Handle turns backed off <input id="backoff" type="number" required min="0" step="any" value="5"></label>
+        <label>Airframe mass (g) <input id="airframe" type="number" required min=".01" step="any" value="8.15"></label>
+        <label>Motor with hardware (g) <input id="motor" type="number" required min=".01" step="any" value="1.45"></label>
+        <label>Wing area (cm²) <input id="area" type="number" required min=".01" step="any" value="286"></label>
+      </div>
+      <div class="actions"><button type="submit">Calculate settings</button><button type="reset">Reset settings</button></div>
+      <output id="setup-result" role="status"></output>
+    </form>
+  </section>
+  <section aria-labelledby="time-title">
+    <h2 id="time-title">Find the middle stopwatch reading</h2>
+    <p>Enter the three measured times for one flight. Record the median at the precision of your device.</p>
+    <form id="timing" hidden>
+      <div class="fields">
+        <label>Timer 1 (s) <input id="timer1" type="number" required min="0" step="any" value="67.91"></label>
+        <label>Timer 2 (s) <input id="timer2" type="number" required min="0" step="any" value="68.00"></label>
+        <label>Timer 3 (s) <input id="timer3" type="number" required min="0" step="any" value="68.12"></label>
+      </div>
+      <div class="actions"><button type="submit">Find median</button><button type="reset">Reset timers</button></div>
+      <output id="timing-result" role="status"></output>
+    </form>
+  </section>
+  <section aria-labelledby="score-title">
+    <h2 id="score-title">Compare the official attempts</h2>
+    <p>Use the supervisor’s log classification. Leave a flight blank if it never became official.</p>
+    <form id="score" hidden>
+      <div class="fields">
+        <label>Flight Log <select id="log"><option value="complete">Complete</option><option value="partial">Partial</option><option value="none">Absent</option></select></label>
+        <label>First official time (s) <input id="first" type="number" min="0" step="any" value="68"></label>
+        <label>Second official time (s) <input id="second" type="number" min="0" step="any" value="63.5"></label>
+      </div>
+      <div class="options">
+        <label class="check"><input id="build-first" type="checkbox" checked> First airplane passed construction</label>
+        <label class="check"><input id="build-second" type="checkbox" checked> Second airplane passed construction</label>
+        <label class="check"><input id="competition" type="checkbox"> General competition violation</label>
+      </div>
+      <div class="actions"><button type="submit">Calculate score</button><button type="reset">Reset score example</button></div>
+      <output id="score-result" role="status"></output>
+    </form>
+    <p class="note">{{rules_reference}}. Longest takes the final score. Compare the other official score on a tie within tier.</p>
+    <p class="note"><a href="https://www.soinc.org/wright-stuff-c">National event resources</a> · <a href="https://www.soinc.org/scoresheets">Official workbook and checklist</a></p>
+  </section>
+  <noscript>Enable JavaScript to use the rehearsal. The build guide has worked examples.</noscript>
+</main>
+</body>
+</html>

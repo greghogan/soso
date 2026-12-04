@@ -1,0 +1,1155 @@
+{
+  "andesite": {
+    "rock_class": "Igneous · volcanic",
+    "texture": "Usually aphanitic; commonly porphyritic",
+    "grain_size": "Fine groundmass; larger crystals if present",
+    "composition": "Intermediate; plagioclase with pyroxene, amphibole or both",
+    "structures": "May show flow bands; often massive in hand sample",
+    "formation": "Intermediate lava solidified at/near the surface",
+    "context": "Common at volcanic arcs; the sample alone does not identify a plate boundary",
+    "special": "Separate visible phenocrysts from the groundmass when describing grain size",
+    "uses": "Quarried andesite has been used for road surfacing in California’s Shasta Valley.",
+    "best_clue": "Pale plagioclase phenocrysts in a fine gray groundmass plus evidence for intermediate composition",
+    "lookalike": "Basalt can be porphyritic too; supplied composition is stronger than lightness",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "USGS: Shasta Valley geology, construction materials",
+        "url": "https://pubs.usgs.gov/wsp/1484/report.pdf"
+      }
+    ]
+  },
+  "basalt": {
+    "rock_class": "Igneous · volcanic",
+    "texture": "Aphanitic, sometimes porphyritic or vesicular",
+    "grain_size": "Fine groundmass; occasional larger olivine or plagioclase crystals",
+    "composition": "Mafic; chiefly calcic plagioclase and pyroxene; olivine varies",
+    "structures": "Vesicles or flow features may occur; pillows require outcrop evidence",
+    "formation": "Mafic lava solidified at/near the surface",
+    "context": "Common at mid-ocean ridges and ocean islands; not exclusive to either",
+    "special": "Dark color alone does not establish mafic composition",
+    "uses": "Crushed aggregate (suitable material)",
+    "best_clue": "A fine, commonly dark groundmass with mafic mineral/composition evidence",
+    "lookalike": "Gabbro has a corresponding mafic composition but clearly visible interlocking grains",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "USGS: Natural aggregates",
+        "url": "https://pubs.usgs.gov/bul/b1594/Bulletin1594.pdf"
+      }
+    ]
+  },
+  "diorite": {
+    "rock_class": "Igneous · plutonic",
+    "texture": "Phaneritic; interlocking pale and dark grains",
+    "grain_size": "Visible grains, usually medium to coarse",
+    "composition": "Intermediate; plagioclase with amphibole, pyroxene or biotite; quartz usually minor in diorite proper",
+    "structures": "Generally massive; dark and pale grains do not by themselves constitute banding",
+    "formation": "Intermediate magma crystallized within the crust",
+    "context": "Slow cooling permits large grains; volcanic arcs are one common setting",
+    "special": "A salt-and-pepper appearance is not proof: look for the plagioclase and check that quartz is scarce.",
+    "uses": "Dimension stone where suitable",
+    "best_clue": "Visible dark and light interlocking grains with plagioclase and little quartz",
+    "lookalike": "Granite has appreciable quartz and alkali feldspar; gabbro is more mafic",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "gabbro": {
+    "rock_class": "Igneous · plutonic",
+    "texture": "Phaneritic crystalline mosaic",
+    "grain_size": "Medium to coarse visible grains",
+    "composition": "Mafic; calcic plagioclase and pyroxene, sometimes olivine",
+    "structures": "Massive or layered in intrusions; layering is not required",
+    "formation": "Mafic magma crystallized at depth",
+    "context": "A frequent component of lower oceanic crust; flows of similar magma can become basalt",
+    "special": "Dark color is not enough; the presence of coarse plagioclase separates many gabbros from olivine-rich peridotites.",
+    "uses": "Crushed aggregate or dimension stone (suitable material)",
+    "best_clue": "Visible interlocking pyroxene and plagioclase with mafic composition",
+    "lookalike": "Basalt is fine-grained; diorite typically has more intermediate composition",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "USGS: Natural aggregates",
+        "url": "https://pubs.usgs.gov/bul/b1594/Bulletin1594.pdf"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "granite": {
+    "rock_class": "Igneous · plutonic",
+    "texture": "Phaneritic interlocking crystals",
+    "grain_size": "Visible grains; typically medium to coarse",
+    "composition": "Felsic; abundant quartz and feldspars (alkali feldspar plus plagioclase), commonly mica",
+    "structures": "Commonly massive; veins, joints or xenoliths are contextual, not required",
+    "formation": "Silica-rich magma crystallized within the crust",
+    "context": "Often forms part of large plutons; size or depth cannot be read reliably from a loose piece",
+    "special": "Pink is optional. Identify quartz separately from feldspar before classifying a light or pink coarse-grained rock.",
+    "uses": "Dimension stone, countertops and building facing",
+    "best_clue": "Glassy quartz among visibly interlocking blocky feldspars and some dark minerals",
+    "lookalike": "Syenite is similarly coarse and feldspar-rich but quartz-poor",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "obsidian": {
+    "rock_class": "Igneous · volcanic glass",
+    "texture": "Vitreous, usually nearly crystal-free at hand-sample scale",
+    "grain_size": "Glass rather than a grain-size class; tiny crystals may be present",
+    "composition": "Commonly silica-rich volcanic glass; not a single mineral",
+    "structures": "Conchoidal breaks; flow bands or small crystal clusters sometimes present",
+    "formation": "Lava cooled without enough time for widespread crystallization",
+    "context": "Many obsidians are dark despite felsic composition",
+    "special": "Broken edges may be sharp; observe only",
+    "uses": "Historically used for chipped cutting tools",
+    "best_clue": "Vitreous surface and smooth curved breaks without visible granular texture",
+    "lookalike": "Chert can fracture similarly but is microcrystalline silica, often waxier",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      }
+    ]
+  },
+  "pegmatite": {
+    "rock_class": "Igneous · very coarse crystalline",
+    "texture": "Pegmatitic; a few exceptional crystals may dominate the sample",
+    "grain_size": "Commonly centimeter-scale or larger crystals",
+    "composition": "Many are granitic (feldspar, quartz, mica), but texture does not specify composition",
+    "structures": "Often dikes or lenses; crystals and composition can be zoned",
+    "formation": "Crystallized from melt, often during late-stage igneous differentiation",
+    "context": "Water and other volatiles in residual melt can favor growth of very large crystals; not proof of exceptionally slow cooling",
+    "special": "Pegmatitic describes exceptionally coarse texture, not a fixed mineral recipe; identify the minerals separately.",
+    "uses": "Some bodies supply gemstone, feldspar or lithium minerals",
+    "best_clue": "Exceptional size of coherent interlocking crystals",
+    "lookalike": "An ordinary granite may have a few large phenocrysts; pegmatite is very coarse overall",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "USGS: Pegmatite mineral deposits",
+        "url": "https://pubs.usgs.gov/publication/sir20105070O"
+      }
+    ]
+  },
+  "peridotite": {
+    "rock_class": "Igneous · plutonic",
+    "texture": "Phaneritic ultramafic rock",
+    "grain_size": "Typically medium to coarse visible grains",
+    "composition": "Olivine-rich with one or more pyroxenes; little or no feldspar",
+    "structures": "Massive or layered; may show patchy alteration",
+    "formation": "Crystalline ultramafic rock common in the upper mantle and some igneous accumulations",
+    "context": "Mantle fragments may be brought upward as xenoliths or exposed in tectonic slices",
+    "special": "Olivine may weather brown; a fresh grain view is more reliable than exterior color",
+    "uses": "Olivine-rich varieties such as dunite can supply olivine for foundry sand.",
+    "best_clue": "Abundant granular olivine together with darker pyroxene",
+    "lookalike": "Serpentinite is altered and may appear waxy or veined without fresh granular olivine",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "NPS: Serpentinite",
+        "url": "https://www.nps.gov/goga/learn/education/serpentinite-faq.htm"
+      },
+      {
+        "title": "USGS: Magnesium and olivine resources",
+        "url": "https://pubs.usgs.gov/publication/ofr20191023D/full"
+      }
+    ]
+  },
+  "pumice": {
+    "rock_class": "Igneous · pyroclastic or volcanic glass",
+    "texture": "Extremely vesicular glassy froth",
+    "grain_size": "Many thin-walled vesicles; crystals at most subordinate in typical material",
+    "composition": "Mostly volcanic glass, frequently felsic but not invariably",
+    "structures": "Closely packed bubble cavities or tubes",
+    "formation": "Gas bubbles expanded in erupting magma and the froth solidified",
+    "context": "A loose fragment may be waterlogged; flotation is not a defining test",
+    "special": "Low apparent density comes from void space, not a low-density mineral alone",
+    "uses": "Abrasive and lightweight aggregate",
+    "best_clue": "Very light for its size, with many small cavities and thin walls",
+    "lookalike": "Scoria typically has thicker walls and feels denser; color overlaps",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "USGS: Pumice and pumicite",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/pumice-and-pumicite-statistics-and-information"
+      }
+    ]
+  },
+  "rhyolite": {
+    "rock_class": "Igneous · volcanic",
+    "texture": "Aphanitic, sometimes porphyritic",
+    "grain_size": "Fine groundmass; larger quartz or feldspar may occur",
+    "composition": "Felsic; quartz and feldspars dominate where minerals are identifiable",
+    "structures": "Sometimes flow-banded; volcanic fabric and crystal shapes can be subtle",
+    "formation": "Silica-rich lava or closely related volcanic material solidified rapidly",
+    "context": "Near-surface equivalent in composition to many granites, not in texture",
+    "special": "A pale appearance is suggestive only; correlate with minerals or supplied composition",
+    "uses": "Missouri deposits have supplied paving blocks and crushed aggregate.",
+    "best_clue": "Fine volcanic groundmass with positive felsic evidence, such as quartz plus feldspar phenocrysts",
+    "lookalike": "Andesite overlaps in color and texture; supplied mineral composition is stronger",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "Missouri Geological Survey: Rhyolite",
+        "url": "https://dnr.mo.gov/print/document-search/pub2927"
+      }
+    ]
+  },
+  "scoria": {
+    "rock_class": "Igneous · vesicular volcanic",
+    "texture": "Vesicular, commonly with comparatively thick bubble walls",
+    "grain_size": "Fine or glassy between cavities; void size is not grain size",
+    "composition": "Usually mafic to intermediate volcanic material",
+    "structures": "Abundant cavities; may show oxidized red-brown surfaces",
+    "formation": "Gas-rich lava or ejected fragments solidified while retaining cavities",
+    "context": "Common near volcanic vents; cinder-cone setting needs field context",
+    "special": "Dark or reddish colors are common, not defining",
+    "uses": "Lightweight aggregate where suitable",
+    "best_clue": "Clearly vesicular rock with relatively thick walls and appreciable heft",
+    "lookalike": "Pumice usually has more closely spaced voids, thinner walls and less heft",
+    "sources": [
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "USGS: Pumice and pumicite",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/pumice-and-pumicite-statistics-and-information"
+      }
+    ]
+  },
+  "syenite": {
+    "rock_class": "Igneous · plutonic",
+    "texture": "Phaneritic crystalline mosaic",
+    "grain_size": "Generally medium to coarse visible grains",
+    "composition": "Rich in alkali feldspar, with subordinate mafic minerals; little or no quartz in syenite proper",
+    "structures": "Usually massive; some varieties show aligned feldspars",
+    "formation": "Alkali-rich magma crystallized at depth",
+    "context": "Relationship to alkali-rich volcanic rocks is compositional, not evidence of a specific setting",
+    "special": "Do not assume that a pink, feldspar-rich coarse rock is granite. Check for abundant quartz before using that name.",
+    "uses": "Dimension or decorative stone in suitable varieties",
+    "best_clue": "Coarse blocky alkali feldspar dominates but quartz is sparse",
+    "lookalike": "Granite has more quartz; diorite is plagioclase-dominated",
+    "sources": [
+      {
+        "title": "BGS: Syenite",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=SY"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "tuff": {
+    "rock_class": "Igneous · pyroclastic",
+    "texture": "Consolidated volcanic ash; may be welded or nonwelded",
+    "grain_size": "Dominantly ash-sized particles (under 2 mm)",
+    "composition": "Glass, crystal and rock fragments in proportions that vary",
+    "structures": "Possible layers, ash shards or flattened pumice in welded examples",
+    "formation": "Ash from explosive volcanism accumulated and consolidated",
+    "context": "Ash may be deposited by fallout, currents or reworking; use deposit context to infer process",
+    "special": "Fine lava can look similar without fragment evidence",
+    "uses": "At Bandelier, relatively soft tuff was carved and shaped into building blocks.",
+    "best_clue": "Look for a fragmental fabric and ash-sized grains rather than a continuous fine lava matrix",
+    "lookalike": "Tuff breccia has much larger angular volcanic fragments in an ash-bearing framework",
+    "sources": [
+      {
+        "title": "BGS: Tuff",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=TUF"
+      },
+      {
+        "title": "NPS: Igneous rocks",
+        "url": "https://www.nps.gov/subjects/geology/igneous.htm"
+      },
+      {
+        "title": "NPS: Bandelier tuff",
+        "url": "https://www.nps.gov/band/learn/nature/tuff.htm"
+      }
+    ]
+  },
+  "tuff-breccia": {
+    "rock_class": "Igneous · coarse pyroclastic",
+    "texture": "Fragmental; angular volcanic blocks/bombs are substantial",
+    "grain_size": "Ash and smaller particles with abundant coarse clasts; blocks/bombs exceed 64 mm",
+    "composition": "Volcanic rock fragments, crystals and/or glass in ash-rich material",
+    "structures": "Angular coarse volcanic pieces in a finer fragmental matrix",
+    "formation": "Consolidated mixed-size debris from explosive volcanism or related pyroclastic processes",
+    "context": "In the BGS scheme, all three grades are substantial: ash (under 2 mm), lapilli (2–64 mm), and blocks or bombs (over 64 mm).",
+    "special": "Ask whether the station provides clast size and volcanic evidence",
+    "uses": "Selected deposits supply building stone, including Armenia’s Artik Rosa.",
+    "best_clue": "Ash-bearing rock with substantial coarse volcanic fragments",
+    "lookalike": "A fine tuff is dominated by ash-sized particles; sedimentary breccia needs nonpyroclastic evidence",
+    "sources": [
+      {
+        "title": "BGS: Tuff-breccia",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=TUFBRC"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "Pötzl et al.: Volcanic tuffs as building stone",
+        "url": "https://doi.org/10.1007/s12665-021-10114-w"
+      }
+    ]
+  },
+  "banded-iron-formation": {
+    "rock_class": "Sedimentary · chemical",
+    "texture": "Repeated bands of silica-rich and iron-rich material",
+    "grain_size": "Fine to microcrystalline bands are common; recrystallization can alter grain size",
+    "composition": "Chert plus iron minerals such as hematite or magnetite; assemblage varies",
+    "structures": "Alternating iron-rich and silica-rich bands",
+    "formation": "Chemical deposition in ancient waters; many deposits formed in Precambrian basins",
+    "context": "Banded-iron deposits record iron cycling; exact mechanism and history need data beyond one sample",
+    "special": "Some bands may show magnetism; not universal",
+    "uses": "Major iron-ore source when concentrated and processed",
+    "best_clue": "Alternation of iron-rich layers with silica-rich layers, backed by mineral evidence",
+    "lookalike": "Gneiss banding usually separates coarser silicates rather than cherty and iron-rich material",
+    "sources": [
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "USGS: Superior-type iron formations",
+        "url": "https://pubs.usgs.gov/bul/b1693/html/bull971h.htm"
+      }
+    ]
+  },
+  "bauxite": {
+    "rock_class": "Residual sedimentary material · aluminum ore",
+    "texture": "Earthy, sometimes pisolitic (pea-like grains)",
+    "grain_size": "Fine groundmass; larger pisoliths in some samples",
+    "composition": "Aluminum hydroxide minerals with iron oxides, clays or other impurities",
+    "structures": "Loose to lithified texture; pisoliths or mottled weathering colors may appear",
+    "formation": "Intense weathering concentrates relatively immobile aluminum as other material is removed",
+    "context": "Common in deeply weathered regolith; some deposits are transported or karst-associated",
+    "special": "Pisoliths support but do not prove bauxite",
+    "uses": "Principal feedstock for alumina and eventually aluminum metal; also used in refractories",
+    "best_clue": "Earthy residual material plus an aluminum-rich composition",
+    "lookalike": "Oolitic limestone or iron-rich pisolitic rock can also contain rounded grains",
+    "sources": [
+      {
+        "title": "USGS: Bauxite and alumina",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/bauxite-and-alumina-statistics-and-information"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      }
+    ]
+  },
+  "breccia": {
+    "rock_class": "Sedimentary · coarse clastic (event specimen)",
+    "texture": "Angular clasts in a finer matrix or cement",
+    "grain_size": "Gravel-size clasts (over 2 mm), often spread across several sizes",
+    "composition": "Variable; read clast and matrix compositions separately",
+    "structures": "Angular corners and commonly poor sorting",
+    "formation": "Clasts accumulated and were lithified by compaction and/or cementation",
+    "context": "Talus or debris-flow deposition is possible; volcanic and fault breccias exist outside this sedimentary example",
+    "special": "Angularity alone does not prove a particular transport distance",
+    "uses": "Decorative material when suitable",
+    "best_clue": "Dominant coarse angular clasts",
+    "lookalike": "Conglomerate is gravel-rich too but has chiefly rounded clasts",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      }
+    ]
+  },
+  "chert-flint": {
+    "rock_class": "Sedimentary · siliceous",
+    "texture": "Dense cryptocrystalline silica; fine granular texture usually invisible",
+    "grain_size": "Microcrystalline",
+    "composition": "Microcrystalline quartz and related silica; impurities affect color",
+    "structures": "Conchoidal fracture; beds or nodules in suitable contexts",
+    "formation": "Silica accumulates as sediment or replaces material during diagenesis",
+    "context": "Flint commonly means dark nodular chert; BGS restricts its formal use to nodules in Cretaceous chalk.",
+    "special": "Fresh breaks may be sharp; visual clues and supplied tests suffice",
+    "uses": "Historically chipped into tools; source of sparks with steel",
+    "best_clue": "Dense hard silica with smooth curved fracture and no visible grains",
+    "lookalike": "Obsidian is volcanic glass and can show similar fracture; context and luster help",
+    "sources": [
+      {
+        "title": "BGS: Chert",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=CHRT"
+      },
+      {
+        "title": "BGS: Flint",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=FLNT"
+      },
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      }
+    ]
+  },
+  "conglomerate": {
+    "rock_class": "Sedimentary · coarse clastic",
+    "texture": "Rounded gravel clasts in a finer matrix or cement",
+    "grain_size": "Pebble or larger clasts (over 2 mm); matrix may be sand or mud",
+    "composition": "Clast composition varies; quartz and rock fragments are common",
+    "structures": "Rounding is key; sorting and clast orientation may vary",
+    "formation": "Rounded gravel was deposited and lithified",
+    "context": "Streams, beaches and some fans deposit conglomerates; field context distinguishes them",
+    "special": "Judge rounding on several coarse clasts, not on the outer surface of the hand sample.",
+    "uses": "Aggregate where suitable",
+    "best_clue": "Most conspicuous gravel clasts have rounded outlines",
+    "lookalike": "Breccia has mostly angular gravel clasts",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "USGS: Natural aggregates",
+        "url": "https://pubs.usgs.gov/bul/b1594/Bulletin1594.pdf"
+      }
+    ]
+  },
+  "diatomite": {
+    "rock_class": "Sedimentary · biogenic silica",
+    "texture": "Very porous, soft earthy material; pale in many examples",
+    "grain_size": "Mostly microscopic diatom frustules",
+    "composition": "Predominantly biogenic silica from diatom walls",
+    "structures": "Commonly massive or faintly laminated; useful structure is microscopic",
+    "formation": "Diatom remains accumulated, compacted and became sedimentary rock",
+    "context": "Occurs in marine and lake deposits; depositional water type needs context",
+    "special": "Use supplied microscopy, composition or reaction; appearance alone is not definitive",
+    "uses": "Filtration products, absorbents and fillers",
+    "best_clue": "A light porous rock with microscopic silica diatom remains",
+    "lookalike": "Chalk can look similar but is carbonate-rich rather than diatom silica",
+    "sources": [
+      {
+        "title": "BGS: Diatomite",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=DIATOM"
+      },
+      {
+        "title": "USGS: Diatomite uses",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-diatomite.pdf"
+      }
+    ]
+  },
+  "dolostone": {
+    "rock_class": "Sedimentary · carbonate",
+    "texture": "Crystalline or fine-grained carbonate rock",
+    "grain_size": "Variable; fine to visibly crystalline",
+    "composition": "Dominantly dolomite, a calcium-magnesium carbonate mineral",
+    "structures": "May preserve bedding, fossils or earlier limestone fabrics",
+    "formation": "Often forms by dolomitization of a calcitic precursor; primary deposition can occur",
+    "context": "Fluid chemistry and replacement history need contextual evidence",
+    "special": "A supplied acid observation may report weak fizz on a fresh surface and stronger fizz on powder. Cavities alone do not distinguish dolostone from other rocks.",
+    "uses": "Crushed stone and agricultural or industrial material where suitable",
+    "best_clue": "A dolomite-rich carbonate supported by supplied mineral or reaction evidence",
+    "lookalike": "Limestone is commonly calcite-rich and often reacts more strongly if evidence is provided",
+    "sources": [
+      {
+        "title": "BGS: Dolostone",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=DOLO"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "USGS: Natural aggregates",
+        "url": "https://pubs.usgs.gov/bul/b1594/Bulletin1594.pdf"
+      },
+      {
+        "title": "Missouri Geological Survey: Limestone and dolomite reaction",
+        "url": "https://dnr.mo.gov/document-search/limestone-pub2902/pub2902"
+      }
+    ]
+  },
+  "shale": {
+    "rock_class": "Sedimentary · fine clastic",
+    "texture": "Fine fissile mudrock",
+    "grain_size": "Clay- and/or silt-sized particles; individually hard to see",
+    "composition": "Clay minerals with fine quartz, feldspar or organic matter, as present",
+    "structures": "Splits readily along thin bedding-parallel surfaces",
+    "formation": "Mud accumulated in relatively quiet settings and was compacted/lithified",
+    "context": "Lakes, floodplains and seafloors can all produce mud deposits",
+    "special": "Deep color varies with material and conditions",
+    "uses": "Raw material for brick and cement in suitable deposits",
+    "best_clue": "A fine mudrock that separates into thin bedding-parallel pieces",
+    "lookalike": "Slate's tectonic cleavage may cut original bedding; nonfissile mudstone does not split readily",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      }
+    ]
+  },
+  "anthracite": {
+    "rock_class": "Coal · high rank",
+    "texture": "Dense, typically glossy coal with limited visible banding",
+    "grain_size": "Not a clastic grain-size classification",
+    "composition": "Carbon-rich organic material; mineral impurities vary",
+    "structures": "Commonly massive; fractures can look curved",
+    "formation": "Organic-rich plant material was buried and subjected to comparatively high coalification",
+    "context": "Anthracite is the highest major coal rank; often affected by tectonic heat and pressure",
+    "special": "Rank is formally determined by measured composition/energy criteria, not sheen alone",
+    "uses": "Fuel and selected carbon applications",
+    "best_clue": "Hard glossy black coal; confirm rank with supplied properties",
+    "lookalike": "Bituminous coal commonly shows alternating bright and dull layers and is usually less hard",
+    "sources": [
+      {
+        "title": "USGS: Coal rank and classification",
+        "url": "https://pubs.usgs.gov/circ/c891/glossary.htm"
+      },
+      {
+        "title": "EIA: Coal types and uses",
+        "url": "https://www.eia.gov/energyexplained/coal/"
+      }
+    ]
+  },
+  "bituminous": {
+    "rock_class": "Coal · intermediate to high rank",
+    "texture": "Black coal commonly showing bright and dull bands",
+    "grain_size": "Not a clastic grain-size classification",
+    "composition": "Organic carbonaceous material; mineral matter and sulfur vary",
+    "structures": "Banded appearance and blocky fracture can occur",
+    "formation": "Burial, heating and time increased coal rank beyond low-rank coal",
+    "context": "Bituminous includes subranks; appearance varies substantially",
+    "special": "Do not infer coking ability from a photo",
+    "uses": "Power generation; suitable grades make metallurgical coke",
+    "best_clue": "Bright/dull bands in black coal, supported by supplied rank data",
+    "lookalike": "Anthracite tends to be harder and glossier; lignite is commonly dull brown",
+    "sources": [
+      {
+        "title": "USGS: Coal rank and classification",
+        "url": "https://pubs.usgs.gov/circ/c891/glossary.htm"
+      },
+      {
+        "title": "EIA: Coal types and uses",
+        "url": "https://www.eia.gov/energyexplained/coal/"
+      }
+    ]
+  },
+  "lignite": {
+    "rock_class": "Coal · low rank",
+    "texture": "Dull brown to brown-black; may be woody or crumbly",
+    "grain_size": "Not a clastic grain-size classification",
+    "composition": "Partly coalified plant material with relatively high moisture",
+    "structures": "Plant fibers or wood-like structures may survive",
+    "formation": "Compressed plant-rich sediment underwent relatively early coalification",
+    "context": "Buried peat can become lignite before further rank increase",
+    "special": "Appearance can overlap carbonaceous mudrock; provided rank data settle close cases",
+    "uses": "Fuel, often used near deposits",
+    "best_clue": "Dull brownish coal with a low rank or preserved woody texture",
+    "lookalike": "Bituminous coal is commonly blacker, firmer and shows brighter bands",
+    "sources": [
+      {
+        "title": "USGS: Coal rank and classification",
+        "url": "https://pubs.usgs.gov/circ/c891/glossary.htm"
+      },
+      {
+        "title": "EIA: Coal types and uses",
+        "url": "https://www.eia.gov/energyexplained/coal/"
+      }
+    ]
+  },
+  "chalk": {
+    "rock_class": "Sedimentary · biogenic limestone",
+    "texture": "Soft, fine, commonly powdery carbonate",
+    "grain_size": "Microscopic carbonate particles",
+    "composition": "Mostly calcite; commonly accumulated calcareous microfossil debris",
+    "structures": "Massive or bedded; hand lenses may not resolve particles",
+    "formation": "Calcareous remains and particles accumulated and consolidated",
+    "context": "Typical marine origin; use sediment and fossil context for facies",
+    "special": "A station may provide a strong carbonate response; no direct acid testing",
+    "uses": "Agricultural lime or industrial filler where suitable",
+    "best_clue": "Very fine soft carbonate confirmed by provided composition/reaction",
+    "lookalike": "Diatomite is also pale and light but is dominantly silica",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      }
+    ]
+  },
+  "coquina": {
+    "rock_class": "Sedimentary · bioclastic limestone",
+    "texture": "Shell-fragment-rich; typically open and porous",
+    "grain_size": "Recognizable sand- to gravel-size shell material",
+    "composition": "Carbonate shells and cement, commonly calcite in lithified samples",
+    "structures": "Shell hash, often with visible spaces between fragments",
+    "formation": "Concentrated shell fragments were weakly to moderately cemented",
+    "context": "Wave sorting or nearshore sediment transport can concentrate shells; exact setting needs context",
+    "special": "Some coquinas are more tightly cemented than others",
+    "uses": "Historic masonry in parts of the southeastern United States",
+    "best_clue": "Shell fragments make up most of the supporting framework",
+    "lookalike": "Fossil limestone commonly has discrete fossils in a more abundant carbonate matrix",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "NPS: Coquina and Fort Matanzas",
+        "url": "https://home.nps.gov/foma/learn/nature/coquina.htm"
+      }
+    ]
+  },
+  "fossil-limestone": {
+    "rock_class": "Sedimentary · bioclastic limestone",
+    "texture": "Fossils or fossil fragments set in carbonate matrix",
+    "grain_size": "Matrix may be fine; fossils vary widely in size",
+    "composition": "Carbonate matrix/cement and skeletal remains",
+    "structures": "Fossil outlines or sections visible in a bed or specimen",
+    "formation": "Carbonate sediment with incorporated skeletal debris was lithified",
+    "context": "Fossil species and bedding, not the name alone, help infer depth or depositional conditions",
+    "special": "Supplied carbonate response supports limestone but does not identify fossil type",
+    "uses": "Some fossil-rich beds supply dimension stone; local fossiliferous limestone was used at Yucca House.",
+    "best_clue": "Clear fossils in a carbonate rock, commonly set in supporting matrix",
+    "lookalike": "Coquina tends toward a framework dominated by shell fragments and open spaces",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "NPS: Yucca House geology",
+        "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-yucca-house-national-monument.htm"
+      }
+    ]
+  },
+  "oolitic-limestone": {
+    "rock_class": "Sedimentary · coated-grain limestone",
+    "texture": "Aggregates of small rounded coated grains",
+    "grain_size": "Typically sand-sized ooids; coated grains characteristically less than 2 mm",
+    "composition": "Commonly calcite in the rock; original carbonate mineralogy may differ",
+    "structures": "On a suitable cut view, individual ooids show coatings around nuclei",
+    "formation": "Carbonate coatings grew around grains, then the ooid-rich sediment lithified",
+    "context": "Common examples are agitated carbonate settings; do not infer a unique environment from round grains alone",
+    "special": "A polished section, magnified photo or supplied identification can show the coatings",
+    "uses": "Well-cemented beds can supply dimension stone; Portland Stone was used at St Paul’s Cathedral.",
+    "best_clue": "Many similar small round grains, with concentric coatings where visible",
+    "lookalike": "Pisolites are larger coated grains; shell fragments or rounded quartz sand lack the same structure",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "BGS: Ooid limestone",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=LMOOL"
+      },
+      {
+        "title": "The Open University: Portland Stone",
+        "url": "https://www.virtualmicroscope.org/content/portland-stone"
+      }
+    ]
+  },
+  "travertine": {
+    "rock_class": "Sedimentary · chemical carbonate",
+    "texture": "Crystalline, porous, laminated or fibrous; variable",
+    "grain_size": "Ranges from microcrystalline to visibly fibrous",
+    "composition": "Mostly calcium carbonate, commonly calcite; aragonite can occur",
+    "structures": "Bands, crusts, mound terraces or voids may occur",
+    "formation": "Carbonate precipitated from flowing/spring water, often as carbon dioxide escaped",
+    "context": "Hot springs are common examples; cave deposits can also form by carbonate precipitation",
+    "special": "Do not infer a hot-spring origin from holes or banding alone",
+    "uses": "Decorative and building stone where suitable",
+    "best_clue": "Chemical carbonate fabric plus supportive spring/deposit context",
+    "lookalike": "Vesicular volcanic rock can be porous but has volcanic rather than carbonate composition",
+    "sources": [
+      {
+        "title": "NPS: Mammoth Hot Springs travertine",
+        "url": "https://www.nps.gov/features/yell/ofvec/exhibits/treasures/mammoth/mammoth2.htm"
+      },
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "arkose": {
+    "rock_class": "Sedimentary · feldspar-rich sandstone",
+    "texture": "Clastic sandstone; commonly quartz plus conspicuous feldspar",
+    "grain_size": "Sand grains; sorting varies",
+    "composition": "Significant feldspar with quartz; lithic grains and cement vary",
+    "structures": "Feldspar sand may look blocky or cloudy; bedding may occur",
+    "formation": "Feldspar-rich sand deposits were compacted/cemented",
+    "context": "Nearby feldspathic sources or rapid burial can help preserve feldspar; not unique",
+    "special": "Pink color is neither necessary nor sufficient",
+    "uses": "Some beds supply building stone; Connecticut’s Portland Arkose yielded brownstone.",
+    "best_clue": "Notice abundant detrital feldspar sand alongside quartz",
+    "lookalike": "Quartz sandstone is much more quartz-dominated; greywacke has abundant fine matrix",
+    "sources": [
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "Connecticut Geological Survey: Guidebook, Portland quarries",
+        "url": "https://portal.ct.gov/-/media/deep/geology/guidebooks/guidebookno2neigc1968pdf.pdf"
+      }
+    ]
+  },
+  "greywacke": {
+    "rock_class": "Sedimentary · matrix-rich sandstone",
+    "texture": "Clastic; visible grains mixed with abundant fine matrix",
+    "grain_size": "Sand-sized grains set in silt/clay-rich matrix; commonly poorly sorted",
+    "composition": "Quartz, feldspar and rock fragments in fine matrix; proportions vary.",
+    "structures": "Can be massive or graded; outcrop geometry adds context",
+    "formation": "Poorly sorted sand and finer sediment were deposited together and lithified",
+    "context": "Often associated with sediment gravity flows, but specimen texture alone cannot establish one",
+    "special": "Gray color alone is not diagnostic; Graywacke is an alternate spelling",
+    "uses": "Some deposits supply building stone; Southern Uplands greywacke was used in traditional Scottish masonry.",
+    "best_clue": "Poor sorting and abundant fine matrix among varied sand grains",
+    "lookalike": "Arkose emphasizes feldspar abundance; quartz sandstone is quartz-dominated and commonly cleaner",
+    "sources": [
+      {
+        "title": "BGS: Wacke and matrix content",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=WACKE"
+      },
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "NPS: Geologic terms",
+        "url": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm"
+      },
+      {
+        "title": "BGS: Southern Uplands Greywacke",
+        "url": "https://webservices.bgs.ac.uk/buildingstone/buildingstones/10088"
+      }
+    ]
+  },
+  "quartz-sandstone": {
+    "rock_class": "Sedimentary · quartz-rich sandstone",
+    "texture": "Clastic; sand grains remain individually recognizable",
+    "grain_size": "Sand, about 0.0625–2 mm",
+    "composition": "Dominantly quartz sand; cement and minor components vary",
+    "structures": "Bedding, ripple marks or cross-beds may occur but are not required",
+    "formation": "Quartz-rich sand deposited, then compacted and cemented",
+    "context": "Substantial transport/reworking may enrich quartz, but source can also be quartz-rich",
+    "special": "Inspect grain boundaries rather than judging hardness alone",
+    "uses": "Aggregate or building stone where suitable",
+    "best_clue": "Quartz sand with recognizable grain boundaries and sedimentary fabric",
+    "lookalike": "Quartzite has a recrystallized interlocking mosaic and tends to break across grains",
+    "sources": [
+      {
+        "title": "BGS: Quartz arenite",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=QAREN"
+      },
+      {
+        "title": "NPS: Sedimentary rocks",
+        "url": "https://www.nps.gov/subjects/geology/sedimentary.htm"
+      },
+      {
+        "title": "USGS: Natural aggregates",
+        "url": "https://pubs.usgs.gov/bul/b1594/Bulletin1594.pdf"
+      }
+    ]
+  },
+  "amphibolite": {
+    "rock_class": "Metamorphic · amphibole-rich",
+    "texture": "Crystalline, commonly weakly foliated to massive",
+    "grain_size": "Grains often visible; medium to coarse in many samples",
+    "composition": "Amphibole (commonly hornblende) plus plagioclase",
+    "structures": "Elongate amphibole may show preferred orientation or create faint bands",
+    "formation": "Commonly forms by metamorphism of basalt or gabbro",
+    "context": "Mafic protolith is typical, not exclusive; amphibolite facies is a set of conditions, not the same as a rock name",
+    "special": "A dark amphibolite can look massive. Look for recrystallized amphibole and plagioclase rather than requiring clear banding.",
+    "uses": "Dimension or aggregate stone where suitable",
+    "best_clue": "Dark elongate amphibole with lighter plagioclase in a recrystallized fabric",
+    "lookalike": "Gabbro more commonly has blocky pyroxene and an igneous fabric",
+    "sources": [
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rock ID key",
+        "url": "https://www.nps.gov/romo/learn/education/upload/Geology-Teacher-Guide-for-web.pdf"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "gneiss": {
+    "rock_class": "Metamorphic · foliated",
+    "texture": "Coarse crystalline with compositional segregation",
+    "grain_size": "Mostly visible medium to coarse grains",
+    "composition": "Often light quartz/feldspar with darker mica or amphibole, but varies",
+    "structures": "Alternating light and dark mineral-rich domains; bands can fold or thin",
+    "formation": "Recrystallization and deformation segregate minerals under metamorphic conditions",
+    "context": "Many examples are high-grade; protolith can be igneous or sedimentary",
+    "special": "Compositional banding means alternating mineral assemblages, not simply weathering stains or a preferred splitting plane.",
+    "uses": "Dimension stone or aggregate in suitable bodies",
+    "best_clue": "Repeated coarse light/dark mineral bands rather than mere flat splitting",
+    "lookalike": "Schist has pervasive aligned flakes but generally less conspicuous coarse compositional banding",
+    "sources": [
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rock ID key",
+        "url": "https://www.nps.gov/romo/learn/education/upload/Geology-Teacher-Guide-for-web.pdf"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "marble": {
+    "rock_class": "Metamorphic · usually nonfoliated carbonate",
+    "texture": "Interlocking carbonate crystals; often sugary-looking",
+    "grain_size": "Fine to coarse; many samples show visible crystals",
+    "composition": "Calcite, dolomite or both; impurities may make color bands",
+    "structures": "Massive or veined; bands need not be foliation",
+    "formation": "Recrystallization of limestone or dolostone",
+    "context": "Forms in contact or regional settings; white color alone does not imply a pure composition",
+    "special": "Use supplied carbonate evidence; calcitic and dolomitic marble can differ",
+    "uses": "Sculpture, tiles and dimension stone",
+    "best_clue": "Recrystallized carbonate mosaic with provided carbonate evidence",
+    "lookalike": "Quartzite looks sugary too but is much harder and quartz-rich",
+    "sources": [
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rock ID key",
+        "url": "https://www.nps.gov/romo/learn/education/upload/Geology-Teacher-Guide-for-web.pdf"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  },
+  "phyllite": {
+    "rock_class": "Metamorphic · foliated",
+    "texture": "Fine, wavy sheen from aligned microscopic platy minerals",
+    "grain_size": "Mostly too fine to pick out individual mica flakes by eye",
+    "composition": "Fine mica/chlorite with variable quartz and other material",
+    "structures": "Phyllitic foliation with a silky reflection, commonly uneven",
+    "formation": "Progressive metamorphism of mudrock, often between slate and schist textures",
+    "context": "A metamorphic-grade step in many pelitic sequences, not a universal thermometer",
+    "special": "Turn the specimen under light to see the sheen; gloss alone is not proof",
+    "uses": "Selected deposits split well enough for roofing; Bernardos Phyllite is a documented example.",
+    "best_clue": "Silky, commonly wavy foliation without the distinctly visible mica flakes of schist",
+    "lookalike": "Slate is often flatter and duller; schist usually shows individual flaky grains",
+    "sources": [
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rock ID key",
+        "url": "https://www.nps.gov/romo/learn/education/upload/Geology-Teacher-Guide-for-web.pdf"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "IUGS: Bernardos Phyllite",
+        "url": "https://iugs-geoheritage.org/geoheritage_stones/bernardos-phyllite/"
+      }
+    ]
+  },
+  "quartzite": {
+    "rock_class": "Metamorphic · usually nonfoliated",
+    "texture": "Hard, interlocking quartz mosaic",
+    "grain_size": "Former sand grains may be obscured by recrystallization",
+    "composition": "Mostly quartz; accessory minerals alter color",
+    "structures": "Often massive; relict bedding is possible",
+    "formation": "Quartz-rich sandstone recrystallized in the solid state",
+    "context": "Some usages of quartzite include very strongly cemented sandstone; use supplied metamorphic evidence for this event",
+    "special": "Breaks often cross former grains rather than tracking their boundaries",
+    "uses": "Crushed stone, decorative stone and some dimension stone",
+    "best_clue": "Very hard quartz-rich mosaic, commonly breaking across grains",
+    "lookalike": "Quartz sandstone more often shows separate sand grains; marble is softer carbonate",
+    "sources": [
+      {
+        "title": "BGS: Quartzite",
+        "url": "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=QZITE"
+      },
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "USGS: Natural aggregates",
+        "url": "https://pubs.usgs.gov/bul/b1594/Bulletin1594.pdf"
+      }
+    ]
+  },
+  "garnet-schist": {
+    "rock_class": "Metamorphic · foliated",
+    "texture": "Schistose matrix containing prominent garnet crystals",
+    "grain_size": "Visible mica flakes and generally larger garnet porphyroblasts",
+    "composition": "Garnet plus mica, quartz and other metamorphic minerals as present",
+    "structures": "Aligned matrix minerals define foliation around garnets",
+    "formation": "New garnet grew in a deforming, recrystallizing rock",
+    "context": "Garnet can be a metamorphic index mineral, but pressure, temperature and bulk composition matter",
+    "special": "Look for garnet crystals within a schistose matrix. Garnet is not unique to schist.",
+    "uses": "Some deposits supply garnet for abrasives such as blasting grit and waterjet cutting.",
+    "best_clue": "Distinct garnet crystals in a visibly schistose matrix",
+    "lookalike": "Mica schist can look similar without the clearly diagnostic garnet grains; garnet can also occur in gneiss",
+    "sources": [
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rock ID key",
+        "url": "https://www.nps.gov/romo/learn/education/upload/Geology-Teacher-Guide-for-web.pdf"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "USGS: U.S. industrial garnet",
+        "url": "https://pubs.usgs.gov/publication/b2209L"
+      }
+    ]
+  },
+  "mica-schist": {
+    "rock_class": "Metamorphic · foliated",
+    "texture": "Schistose; visible mica flakes aligned in planes",
+    "grain_size": "Typically medium to coarse enough to distinguish mica flakes",
+    "composition": "Muscovite and/or biotite, often with quartz and other minerals",
+    "structures": "Pervasive shiny, commonly wavy foliation",
+    "formation": "Solid-state recrystallization and alignment of minerals during metamorphism",
+    "context": "Often forms from clay-rich sedimentary protoliths; composition and history can vary",
+    "special": "Rotate the specimen under light to see aligned individual flakes; a uniform silky sheen alone can indicate phyllite.",
+    "uses": "Some deposits are crushed into mineral granules for roofing felt.",
+    "best_clue": "Individual aligned mica flakes recognizable at hand-sample scale",
+    "lookalike": "Phyllite gives a silky sheen but mica flakes are usually too fine to resolve",
+    "sources": [
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rock ID key",
+        "url": "https://www.nps.gov/romo/learn/education/upload/Geology-Teacher-Guide-for-web.pdf"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      },
+      {
+        "title": "Polish Geological Institute: Phyllite and schists",
+        "url": "https://www.pgi.gov.pl/en/1242-surowce/surowce/skalne/14075-phyllite-quartzitic-and-micaceous-schists.html"
+      }
+    ]
+  },
+  "talc-schist-soapstone": {
+    "rock_class": "Metamorphic · talc-rich",
+    "texture": "Schistose in talc schist; commonly massive in soapstone",
+    "grain_size": "Often fine; texture more useful than a fixed grain range",
+    "composition": "Talc-rich with variable carbonate, chlorite or other minerals",
+    "structures": "Foliation may occur in schist; massive stone can be mottled",
+    "formation": "Metamorphism and fluid alteration, frequently of magnesium-rich rocks",
+    "context": "Soapstone is a rock name for talc-rich massive material, not identical to all talc schist",
+    "special": "Very soft; use supplied hardness and avoid creating dust",
+    "uses": "Carvings, bowls and durable heat-resistant surfaces",
+    "best_clue": "Exceptional softness with a smooth/soapy look and talc-rich composition",
+    "lookalike": "Serpentinite can look waxy but is often harder; confirm supplied mineral evidence",
+    "sources": [
+      {
+        "title": "USGS: Soapstone",
+        "url": "https://www.usgs.gov/media/images/soapstone"
+      },
+      {
+        "title": "USGS: Talc uses",
+        "url": "https://pubs.usgs.gov/publication/fs06500"
+      },
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      }
+    ]
+  },
+  "serpentinite": {
+    "rock_class": "Metamorphic · altered ultramafic rock",
+    "texture": "Massive, mottled, veined or sheared; smooth/waxy in many examples",
+    "grain_size": "Fine to variably textured; original grains may survive",
+    "composition": "Serpentine-group minerals dominate; magnetite or relict minerals may occur",
+    "structures": "Mottling, slick surfaces or pale veins; none is universal",
+    "formation": "Water reacts with ultramafic rocks such as peridotite during serpentinization",
+    "context": "Can form in oceanic lithosphere and tectonically emplaced ultramafic rocks",
+    "special": "Observe fibrous material only; do not scratch or create dust",
+    "uses": "Some nonfibrous material is used decoratively",
+    "best_clue": "Waxy mottled material with serpentine confirmed by context or mineral evidence",
+    "lookalike": "Peridotite more often shows fresh granular olivine; talc-rich soapstone is usually softer",
+    "sources": [
+      {
+        "title": "NPS: Serpentinite",
+        "url": "https://www.nps.gov/goga/learn/education/serpentinite-faq.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "USGS: Lithology dictionary, table 2.1",
+        "url": "https://pubs.usgs.gov/of/2019/1081/ofr20191081.pdf"
+      }
+    ]
+  },
+  "slate": {
+    "rock_class": "Metamorphic · foliated",
+    "texture": "Very fine, planar slaty cleavage",
+    "grain_size": "Crystals not readily visible in hand sample",
+    "composition": "Fine mica/chlorite and quartz commonly; original mudrock components vary",
+    "structures": "Splits into smooth sheets; cleavage can cross sedimentary beds",
+    "formation": "Low-grade metamorphism, commonly of shale or mudstone",
+    "context": "Stress oriented the cleavage; it need not be parallel to original sediment layering",
+    "special": "Cleavage often cuts across bedding. If both are visible, distinguish them before interpreting the original sediment layers.",
+    "uses": "Roofing and paving stone",
+    "best_clue": "Planar cleavage independent of original bedding when both are visible",
+    "lookalike": "Shale splits along bedding and is generally less metamorphically recrystallized; phyllite is silkier",
+    "sources": [
+      {
+        "title": "NPS: Metamorphic rocks",
+        "url": "https://home.nps.gov/subjects/geology/metamorphic.htm"
+      },
+      {
+        "title": "NPS: Metamorphic rock ID key",
+        "url": "https://www.nps.gov/romo/learn/education/upload/Geology-Teacher-Guide-for-web.pdf"
+      },
+      {
+        "title": "USGS: Dimension stone",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-dimension.pdf"
+      }
+    ]
+  }
+}

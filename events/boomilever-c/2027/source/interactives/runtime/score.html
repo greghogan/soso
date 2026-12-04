@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Scoring and wall reactions | {{event_name}}</title><link rel="stylesheet" href="score.css"><script src="score.js" defer></script></head><body>
+<header class="model-header"></header>
+<main>
+<h1>How much is the bonus worth?</h1>
+<p>Compare two hypothetical results, then estimate the force each would place on the outboard wall contacts.</p>
+<section aria-labelledby="scoring">
+<h2 id="scoring">1. Separate score from tier</h2>
+<p>Predict what happens if a frame holds the same weight, but the lowest wall contact moves below the 10 cm bonus line. The calculator assumes you have separately checked the outboard contact, chain position and other fixture requirements. Then change the contact region and check. Example scores are rounded to one decimal place; do not use them to determine a tie. Tier 1 always ranks ahead of Tier 2.</p>
+<form id="score-form" data-bonus="7500" hidden>
+  <div class="grid">
+  <label>Structure mass (g)<input id="mass" type="number" min="0.01" step="0.01" value="18.00" required></label>
+  <label>Supported load, assembly and sand (g)<input id="load" type="number" min="0" max="15000" step="1" value="15000" required></label>
+  <label>Lowest wall contact during test<select id="zone">
+    <option value="bonus">Clearly above the 10 cm line</option>
+    <option value="base">Between the 10 and 15 cm lines</option>
+    <option value="below">Clearly below the 15 cm line</option>
+  </select></label>
+  <label>Other requirements (assumed here)<select id="other">
+    <option value="meets">No other issue</option>
+    <option value="tier2">Other Tier 2 violation; safe and loadable</option>
+    <option value="participation">Can't carry assembly, unsafe, can't fit/load, or no required eye protection</option>
+  </select></label>
+  </div>
+  <button type="submit">Calculate example</button>
+  <output id="score-result" role="status" aria-live="polite"></output>
+</form>
+<details><summary>Worked example without the calculator</summary><p>An 18.00 g frame holds 15,000 g. Staying clearly above the 10 cm line earns 7,500 g and gives 22,500 ÷ 18.00 = 1,250. Moving into the base-only band gives 15,000 ÷ 18.00 ≈ 833.3 and preserves Tier 1 if the other requirements are met. An unrelated Tier 2 issue may still permit the bonus.</p></details>
+</section>
+<section aria-labelledby="forces">
+<h2 id="forces">2. Change the separation, not the load</h2>
+<p>Estimate the combined horizontal force on the two wall pads in a simple equilibrium model. The load’s turning effect is its weight multiplied by its horizontal reach from the bolt’s vertical reaction line to the chain. Measuring reach from the wall is an approximation. A smaller vertical separation between bolt and lower bearing needs a larger horizontal force to balance the same turn.</p>
+<form id="force-form" hidden>
+  <div class="grid">
+  <label>Suspended force (N)<input id="weight" type="number" min="1" max="200" step="1" value="147" required></label>
+  <label>Bolt reaction line to chain (cm)<input id="reach" type="number" min="35" max="45" step="0.1" value="39.8" required></label>
+  <label>Vertical bolt-to-bearing separation (cm)<input id="depth" type="number" min="5" max="20" step="0.1" value="12.5" required></label>
+  </div>
+  <button type="submit">Compare forces</button>
+  <output id="force-result" role="status" aria-live="polite"></output>
+</form>
+<details><summary>Worked example without the calculator</summary><p>At 147 N with a 39.8 cm lever arm, 12.5 cm separation requires about 468 N of horizontal reaction. At 8.2 cm separation the reaction is about 713 N, about 52% higher. The model leaves out frame weight, friction, joint deformation and twist.</p></details>
+</section>
+</main></body></html>

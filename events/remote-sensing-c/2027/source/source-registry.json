@@ -1,0 +1,326 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division C rules manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "C50–C51 §§1–4",
+      "note": "Current format, materials, instruments, topics and scoring."
+    },
+    {
+      "id": "R02",
+      "title": "Division C event clarification entries",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Remote Sensing – Div C",
+      "note": "Full event heading and any official answers."
+    },
+    {
+      "id": "R03",
+      "title": "Official 2027 rules corrections",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "locator": "2027 list",
+      "note": "Current competition corrections."
+    },
+    {
+      "id": "R04",
+      "title": "2026 Division C rules manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_C_Rules_2026_for_Web_Secured.pdf",
+      "locator": "C49–C50",
+      "note": "Prior-season comparison only."
+    },
+    {
+      "id": "S01",
+      "title": "Fundamentals of remote sensing",
+      "author": "Natural Resources Canada",
+      "url": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/fundamentals-remote-sensing",
+      "locator": "Physics, sensors and image interpretation",
+      "note": "Sensor families, products and physical measurement."
+    },
+    {
+      "id": "S02",
+      "title": "Fundamentals of remote sensing",
+      "author": "NASA Applied Remote Sensing Training",
+      "url": "https://appliedsciences.nasa.gov/get-involved/training/english/fundamentals-remote-sensing",
+      "locator": "",
+      "note": "Electromagnetic spectrum, spectral bands, sampling and data."
+    },
+    {
+      "id": "S03",
+      "title": "Blackbody radiation",
+      "author": "OpenStax, University Physics Volume 3",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation",
+      "locator": "§6.1",
+      "note": "Wien and Stefan–Boltzmann relationships use absolute temperature."
+    },
+    {
+      "id": "S04",
+      "title": "Catalog of Earth satellite orbits",
+      "author": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/",
+      "locator": "",
+      "note": "Altitude, period, inclination and observing geometry."
+    },
+    {
+      "id": "S05",
+      "title": "Global Precipitation Measurement mission instruments",
+      "author": "NASA and JAXA",
+      "url": "https://gpm.nasa.gov/missions/GPM/core-observatory",
+      "locator": "",
+      "note": "Precipitation radar and passive microwave observing roles."
+    },
+    {
+      "id": "S06",
+      "title": "Harvey rain and cloud visualization",
+      "author": "NASA Scientific Visualization Studio",
+      "url": "https://svs.gsfc.nasa.gov/4458/",
+      "locator": "",
+      "note": "GOES cloud context with NASA/JAXA GPM precipitation products."
+    },
+    {
+      "id": "S07",
+      "title": "Jason-3 mission",
+      "author": "NASA Sea Level Change Team",
+      "url": "https://sealevel.nasa.gov/missions/jason-3",
+      "locator": "",
+      "note": "Ocean radar altimetry, anomalies, and significant wave height."
+    },
+    {
+      "id": "S08",
+      "title": "GRACE and GRACE Follow-On",
+      "author": "NASA/JPL",
+      "url": "https://gracefo.jpl.nasa.gov/science/grace-fo-science/",
+      "locator": "",
+      "note": "Space gravimetry and mass transport."
+    },
+    {
+      "id": "S09",
+      "title": "Jason-3 products handbook",
+      "author": "CNES, EUMETSAT, JPL and NOAA",
+      "url": "https://prod-east-goes.woc.noaa.gov/resources/documents/pdf/Jason3_handbook.pdf",
+      "locator": "",
+      "note": "Waveform timing and Jason-3 geophysical variables."
+    },
+    {
+      "id": "S10",
+      "title": "Downwelling Kelvin wave in the Pacific",
+      "author": "NASA/JPL-Caltech",
+      "url": "https://science.nasa.gov/photojournal/downwelling-kelvin-wave-in-the-pacific/",
+      "locator": "",
+      "note": "Jason-3 paired sea-height anomaly maps."
+    },
+    {
+      "id": "S11",
+      "title": "Greenland gains some, loses more",
+      "author": "NASA/JPL",
+      "url": "https://science.nasa.gov/photojournal/greenland-gains-some-loses-more/",
+      "locator": "",
+      "note": "Water-equivalent height and broad mass-loss pattern."
+    },
+    {
+      "id": "S12",
+      "title": "Orbiting Carbon Observatory-2",
+      "author": "NASA/JPL",
+      "url": "https://ocov2.jpl.nasa.gov/science/oco-2-data-center/",
+      "locator": "",
+      "note": "Column product, swath and cloud limitations."
+    },
+    {
+      "id": "S13",
+      "title": "El Niño and La Niña",
+      "author": "NOAA Climate",
+      "url": "https://www.climate.gov/enso",
+      "locator": "",
+      "note": "Trade winds, sea-surface temperature and coupled variability."
+    },
+    {
+      "id": "S14",
+      "title": "Aerosols and their radiative effects",
+      "author": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aerosols/",
+      "locator": "",
+      "note": "Aerosol optical depth, scattering, absorption and cloud interactions."
+    },
+    {
+      "id": "S15",
+      "title": "TROPOMI instrument",
+      "author": "ESA",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/Tropomi",
+      "locator": "",
+      "note": "Atmospheric trace-gas retrieval scope."
+    },
+    {
+      "id": "S16",
+      "title": "Cross-track Infrared Sounder",
+      "author": "NOAA NESDIS",
+      "url": "https://scijinks.gov/our-satellites/currently-flying/joint-polar-satellite-system/cross-track-infrared-sounder-cris",
+      "locator": "",
+      "note": "CrIS spectral measurements and pressure-level products."
+    },
+    {
+      "id": "S17",
+      "title": "Aqua MODIS sea-surface temperature",
+      "author": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/global-maps/sea-surface-temperature/",
+      "locator": "",
+      "note": "Infrared skin temperature and data gaps."
+    },
+    {
+      "id": "S18",
+      "title": "Climate and Earth’s energy budget",
+      "author": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+      "locator": "",
+      "note": "Incident, reflected and emitted radiation and the greenhouse effect."
+    },
+    {
+      "id": "S19",
+      "title": "Climate Change 2021: The Physical Science Basis",
+      "author": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/",
+      "locator": "Chapters 3, 5, 7–9, 11 and Atlas",
+      "note": "Drivers, feedbacks, climate processes and weather extremes."
+    },
+    {
+      "id": "S20",
+      "title": "Global Carbon Budget 2024",
+      "author": "Friedlingstein et al.",
+      "url": "https://doi.org/10.5194/essd-17-965-2025",
+      "locator": "",
+      "note": "Reservoir budgets, anthropogenic emissions and uptake."
+    },
+    {
+      "id": "S21",
+      "title": "Weather and climate extreme events in a changing climate",
+      "author": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter11.pdf",
+      "locator": "AR6 WGI Chapter 11",
+      "note": "Shifted probabilities and causal assessment of extremes."
+    },
+    {
+      "id": "S22",
+      "title": "Earth Right Now briefing",
+      "author": "NASA Scientific Visualization Studio",
+      "url": "https://svs.gsfc.nasa.gov/11788/",
+      "locator": "Figure 5",
+      "note": "Observed OCO-2 map for November 21–December 27, 2014."
+    },
+    {
+      "id": "S23",
+      "title": "Global nitrous oxide budget",
+      "author": "Tian et al.",
+      "url": "https://doi.org/10.5194/essd-16-2543-2024",
+      "locator": "",
+      "note": "N₂O emissions, anthropogenic nitrogen and climate links."
+    },
+    {
+      "id": "S24",
+      "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability",
+      "author": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/",
+      "locator": "Chapters 2–4",
+      "note": "Observed ecological processes and hydrologic consequences."
+    },
+    {
+      "id": "S25",
+      "title": "CERES instrument and mission records",
+      "author": "NASA Langley Research Center",
+      "url": "https://ceres.larc.nasa.gov/instruments/satellite-missions/",
+      "locator": "",
+      "note": "Broadband radiance, flux and platform distinctions."
+    },
+    {
+      "id": "S26",
+      "title": "CERES top-of-atmosphere product guide",
+      "author": "NASA Langley Research Center",
+      "url": "https://ceres.larc.nasa.gov/Data/",
+      "locator": "",
+      "note": "Shortwave, longwave, net and aggregation definitions."
+    },
+    {
+      "id": "S27",
+      "title": "Hurricane Bill eye overpass",
+      "author": "NASA/JPL and Colorado State University CIRA",
+      "url": "https://www.jpl.nasa.gov/images/pia12179-hurricane-bill-eye-overpass/",
+      "locator": "PIA12179, left panels",
+      "note": "Aqua MODIS infrared with CloudSat reflectivity."
+    },
+    {
+      "id": "S28",
+      "title": "Sea State CCI Level 2P significant wave heights, v3",
+      "author": "Ifremer/CERSAT and ESA Climate Change Initiative",
+      "url": "https://catalogue.ceda.ac.uk/uuid/8cb46a5efaa74032bf1833438f499cc3/",
+      "locator": "Jason-3 cycle 159, pass 113",
+      "note": "Screened single-pass wave-height observations."
+    },
+    {
+      "id": "S29",
+      "title": "Greenland Ice Sheet monthly mass changes from GRACE and GRACE-FO",
+      "author": "Sasgen et al.",
+      "url": "https://doi.org/10.1594/PANGAEA.919668",
+      "locator": "Selected calendar dates",
+      "note": "Mass anomalies and individual reported errors. CC BY 4.0."
+    },
+    {
+      "id": "S30",
+      "title": "Aqua MODIS monthly masked SST R2022",
+      "author": "NASA GSFC Ocean Biology Processing Group and NOAA CoastWatch",
+      "url": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1sstdmday_R2022SQMasked.graph",
+      "locator": "July 2023, northwestern Atlantic",
+      "note": "Monthly skin temperatures. Gray cells have no mapped measurement."
+    },
+    {
+      "id": "S31",
+      "title": "Cross-track Infrared Sounder science sensor record",
+      "author": "Han, Qiu and NOAA JPSS Program Office",
+      "url": "https://doi.org/10.7289/V59C6VGK",
+      "locator": "Browse graphic, July 24, 2016",
+      "note": "Suomi NPP window-channel brightness-temperature map."
+    },
+    {
+      "id": "S32",
+      "title": "Consistency of CERES radiances and fluxes from Aqua and Suomi NPP",
+      "author": "Su, Liang, Miller and Loeb",
+      "url": "https://ntrs.nasa.gov/citations/20160006614",
+      "locator": "Tandem comparisons",
+      "note": "Radiance differences and scene matching."
+    },
+    {
+      "id": "S33",
+      "title": "Plankton, Aerosol, Cloud, ocean Ecosystem mission",
+      "author": "NASA",
+      "url": "https://science.nasa.gov/mission/pace/",
+      "locator": "",
+      "note": "Optical data for oceans, aerosols and clouds."
+    },
+    {
+      "id": "S34",
+      "title": "Aqua CERES radiation maps, March 18, 2011",
+      "author": "NASA Langley CERES Science Team",
+      "url": "https://ceres.larc.nasa.gov/resources/images/",
+      "locator": "March 18, 2011, Aqua outgoing longwave and reflected solar maps",
+      "note": "Matched top-of-atmosphere maps use independent W/m² display scales."
+    },
+    {
+      "id": "S35",
+      "title": "NOAA-20 NUCAPS Level 2 Arctic temperature granule",
+      "author": "NOAA/NESDIS Office of Satellite and Product Operations",
+      "url": "https://noaa-nesdis-n20-pds.s3.amazonaws.com/NUCAPS-EDR/2026/11/29/NUCAPS-EDR_v3r2_j01_s202611290400189_e202611290400487_c202611290423400.nc",
+      "version": "NUCAPS v3.0, release 2.0 (v3r2)",
+      "publication_date": "November 29, 2026",
+      "locator": "Rows 59 and 89, zero-based, Temperature and Pressure. Row 55 is the screening example.",
+      "note": "Original NOAA data via the Open Data Dissemination program. Chart uses nonmasked, above-surface pairs from the supplied pressure grid. One millibar equals one hectopascal. The NODD copy is subject to rolling retention."
+    },
+    {
+      "id": "S36",
+      "title": "NUCAPS Standard Product and cloud-cleared radiances",
+      "author": "NOAA/NESDIS Center for Satellite Applications and Research",
+      "url": "https://www.star.nesdis.noaa.gov/jpss/soundings.php",
+      "locator": "Products and Data Access",
+      "note": "The standard product provides retrieved temperature and moisture profiles, with microwave and regression intermediate solutions in separate variables."
+    }
+  ]
+}

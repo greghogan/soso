@@ -1,0 +1,63 @@
+{
+  "name": "Circuit Lab C",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "circuit-lab-study.json",
+      "Study guide",
+      "Fields, DC networks, digital timing, and analog stages."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/cover-circuit.svg"
+  },
+  "cover_questions": {
+    "study": "How did the signal change between these two nodes?"
+  },
+  "cover_purposes": {
+    "study": "Work from schematics, signed measurements, and signal timing."
+  },
+  "introduction": "Practice fields, DC networks, junctions and combinational logic at all levels. Timing, bipolar transistors and ideal op-amps have their own State/National chapters.",
+  "compact_print_sources": true,
+  "models": [
+    {
+      "path": "interactives/timing.html",
+      "title": "Timing and sampling lab",
+      "description": "Set two propagation delays and predict what an edge-triggered flip-flop captures."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "The offline timing lab lets you adjust path delays and sample the resulting glitch."
+  },
+  "source_imports": [
+    {
+      "file": "events/circuit-lab-b/2027/source/source-registry.json",
+      "ids": [
+        "P01",
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S18",
+        "S19",
+        "S20",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08"
+      ]
+    }
+  ]
+}

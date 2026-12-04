@@ -1,0 +1,39 @@
+{
+  "name": "Codebusters B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "codebusters-study.json",
+      "Study guide",
+      "Decode classical ciphers and turn a practice test into a better team strategy."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/substitution-grid.svg"
+  },
+  "cover_questions": {
+    "study": "How can one confirmed letter change an entire message?"
+  },
+  "cover_purposes": {
+    "study": "Turn patterns into deductions, then make those deductions under a team clock."
+  },
+  "interactive_descriptions": {
+    "study": "The web edition includes short drills and a printable Regional or State mock generator."
+  },
+  "introduction": "Turn partial clues into reliable deductions. Then practice a complete packet with the team.",
+  "compact_print_sources": true,
+  "models": [
+    {
+      "path": "interactives/full-mock.html",
+      "title": "Generate a full mock",
+      "description": "Build a reproducible Regional or State packet. Print student pages, reference tables and coach key separately."
+    },
+    {
+      "path": "interactives/practice-tests.html",
+      "title": "Quick practice",
+      "description": "Try a five-question mini-test, focus on one classical cipher, or practice the timed opener."
+    }
+  ]
+}

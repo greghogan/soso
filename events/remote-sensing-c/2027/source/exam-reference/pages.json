@@ -1,0 +1,420 @@
+[
+  {
+    "id": "evidence",
+    "title": "Climate instruments, formulas and plates",
+    "blocks": [
+      [
+        "Read the variable",
+        "An anomaly is a departure from a specified reference. A change subtracts two measurements. A trend requires repeated, comparable dates. Blank space represents the product’s mask or coverage."
+      ],
+      [
+        "Units that distinguish similar products",
+        "Brightness or air temperature: K or °C. Rain rate: mm/h. Rain accumulation: mm. Air mole fraction: ppm or ppb. A trace-gas column can use mol/m². TOA flux: W/m², with an explicit sign convention."
+      ],
+      [
+        "2027 scope",
+        "25% instruments and physics, 35% imagery and data, 20% climate processes, 20% energy balance (approximately). No calculus. One three-ring binder per team, with all material attached during station rotations involving samples, specimens or displays."
+      ]
+    ]
+  },
+  {
+    "id": "physics",
+    "title": "What the sensor measures",
+    "blocks": [
+      [
+        "Active or passive?",
+        "Radar and lidar send pulses. Radar range is c times round-trip delay divided by two; return strength also depends on geometry and target properties. Doppler velocity is along the viewing direction, not total wind. Lidar shows layers but can attenuate in dense cloud. Passive radiometers measure available radiation; visible reflected light usually needs sunlight, while emitted thermal radiation does not."
+      ],
+      [
+        "What exactly is retrieved?",
+        "Altimetry combines the pulse range, the satellite’s orbit height, a reference and corrections. Gravimetry estimates broad mass redistribution from a change in satellite separation; it is not a direct map of local water level. Infrared sounding uses spectral responses to retrieve vertical structure, not an exact air thermometer reading at every height."
+      ],
+      [
+        "Three spectra and atmosphere",
+        "A hot dense emitter yields a continuum; excited tenuous gas may emit narrow lines; cooler intervening gas may remove selected wavelengths from a background continuum. Reflection returns light from a boundary, refraction bends it, scattering redirects it, absorption transfers energy to matter, and transmission is what gets through. Attenuation can reflect several losses. Band ratios can highlight a feature; check saturation and a near-zero denominator."
+      ],
+      [
+        "Orbit choices and Kepler’s laws",
+        "Altitude: low Earth orbit (LEO), medium Earth orbit (MEO) or high Earth orbit. Shape: circular or elliptical. Inclination: polar passes reach high latitudes. A geostationary orbit is circular, equatorial and prograde with Earth’s sidereal rotation period. A sun-synchronous orbit maintains roughly the same local solar time at the same crossing. Kepler: (1) ellipse, primary at one focus; (2) equal areas in equal times, faster near perigee; (3) period squared proportional to semimajor axis cubed for the same primary."
+      ],
+      [
+        "Four resolutions",
+        "For a 700 km near-nadir view and 1 mrad instantaneous field of view, footprint is about 700 m. This small-angle approximation is not the off-nadir footprint. Spatial resolution is not the same as gridded sample spacing; spectral is band placement and width; radiometric is ability to distinguish signal; temporal is how often a comparable observation is available. Swath FOV, IFOV, revisit, orbital period and readout rate are distinct. Period is time per orbit; revisit is time until a location can be observed again; frame/readout rate counts samples per time."
+      ]
+    ]
+  },
+  {
+    "id": "chooser",
+    "title": "Choose the right climate product",
+    "blocks": [
+      [
+        "Clouds, precipitation and weather",
+        "Aqua MODIS, CALIPSO, CloudSat, GOES, Suomi NPP and GPM. GOES infrared tracks cloud-top brightness temperature frequently; a GPM radar overpass shows vertical precipitation only within its swath. CALIPSO lidar can detect fine layers but attenuate in thick clouds; CloudSat radar is complementary, not interchangeable."
+      ],
+      [
+        "Sea level and waves",
+        "PACE, Jason and GRACE appear in the rules. Jason estimates ocean height and wave properties by altimetry; GRACE constrains broad mass changes, not individual surface waves. Use the supplied PACE optical product as labeled, not as an altimeter."
+      ],
+      [
+        "Gases and aerosol",
+        "OCO-2, Aura, Aqua MODIS, GOES, Suomi NPP, CALIPSO, PACE, TROPOMI on Sentinel-5P and Terra ASTER. Read what the specific product retrieves rather than assigning all gas species to each instrument."
+      ],
+      [
+        "Atmospheric and sea-surface temperature",
+        "Aqua MODIS, ECOSTRESS, Terra ASTER, GOES and CrIS on Suomi NPP are listed. A skin-temperature map, infrared brightness temperature and a CrIS atmospheric profile are different observations. Check cloud mask, local solar time and sampling; these do not all directly provide the same product."
+      ],
+      [
+        "Energy flux",
+        "CERES on Aqua or Suomi NPP and PACE are listed. An optical image’s color is not a combined shortwave and longwave energy flux. Check TOA versus surface, time averaging and sign convention."
+      ]
+    ]
+  },
+  {
+    "id": "ocean",
+    "title": "Jason-3: anomaly, waves and ENSO",
+    "image": "jason",
+    "blocks": [
+      [
+        "Observe first",
+        "The May 9 panel has an enhanced positive anomaly extending eastward along the equatorial Pacific relative to April 9. It is a departure after accounting for seasonal cycle and long-term trend, not absolute water depth."
+      ],
+      [
+        "Explain with limits",
+        "A downwelling equatorial Kelvin wave can deepen the thermocline and elevate local sea level along its path. This regional pulse is not global sea-level rise, or enough on its own to diagnose ENSO. Check tropical SST, trade winds and the development across more dates."
+      ],
+      [
+        "Mass, density and motion",
+        "Global average sea level changes with ocean mass and thermal expansion; regional levels are affected by circulation, and local relative levels also by land motion. Combine altimetry with gravimetry and temperature/salinity evidence. Significant wave height describes sea-state variability, not the change in mean sea level."
+      ],
+      [
+        "Quick math",
+        "A consistent global series rising 42 mm over 12 years has an endpoint-average rise of 3.5 mm/year. Two endpoints do not prove the slope is constant."
+      ]
+    ]
+  },
+  {
+    "id": "ice",
+    "title": "GRACE: where mass changed",
+    "image": "grace",
+    "blocks": [
+      [
+        "Read the variable",
+        "Water-equivalent height expresses estimated mass per area in a familiar length unit. It is not literal ice thickness, surface elevation or local sea level. NASA describes its September frames as rates in centimetres of water-equivalent height per year; the printed image legend omits the time denominator."
+      ],
+      [
+        "Observe the spatial pattern",
+        "The September 2008 frame shows extensive estimated mass loss in southern Greenland and patches of gain farther inland. Gray terrain is context, not an ice-mass retrieval. Local gain can coexist with net ice-sheet loss."
+      ],
+      [
+        "Do not average the colors",
+        "To estimate total change, use calibrated gridded values, their areas, masks, and processing corrections. The graphic’s broad anomalies do not resolve the mass of an individual glacier. Compare model and independent observations of snowfall and glacier flow to separate drivers."
+      ],
+      [
+        "Connect to sea level",
+        "Land ice adds ocean mass when meltwater and discharged ice reach the ocean; map colors alone cannot quantify a specific coast’s relative sea-level response. Compare this mass product with Jason altimeter height on the previous page. The Greenland ice-sheet record on the next page instead reports total regional mass anomaly in gigatonnes."
+      ]
+    ]
+  },
+  {
+    "id": "greenland",
+    "title": "GRACE and GRACE-FO: Greenland ice mass",
+    "table": {
+      "headings": [
+        "Date (UTC calendar)",
+        "Mission",
+        "Mass anomaly (Gt)",
+        "Reported error (Gt)"
+      ],
+      "rows": [
+        [
+          "2012-06-17",
+          "GRACE",
+          "−2,139",
+          "72"
+        ],
+        [
+          "2017-06-10",
+          "GRACE",
+          "−3,330",
+          "57"
+        ],
+        [
+          "2018-06-14",
+          "GRACE-FO",
+          "−3,441",
+          "46"
+        ],
+        [
+          "2019-06-14",
+          "GRACE-FO",
+          "−3,612",
+          "46"
+        ],
+        [
+          "2019-07-17",
+          "GRACE-FO",
+          "−3,806",
+          "45"
+        ],
+        [
+          "2019-09-17",
+          "GRACE-FO",
+          "−4,138",
+          "49"
+        ],
+        [
+          "2019-12-17",
+          "GRACE-FO",
+          "−4,051",
+          "43"
+        ]
+      ],
+      "separator_before": 2,
+      "separator": "Mission gap in this record: no intervening GRACE or GRACE-FO observations.",
+      "source_label": "Sasgen et al. (2020), Greenland Ice Sheet monthly mass changes, PANGAEA",
+      "source_url": "https://doi.org/10.1594/PANGAEA.919668",
+      "license_label": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Selected rows and columns. Mass anomaly is relative to the dataset’s reference mass, not a measurement of that month’s loss. The error column gives the published values, not confidence intervals for differences."
+    },
+    "blocks": [
+      [
+        "Station: compare like with like",
+        "From June to September 2019, how much mass changed? Did it recover by December? Why compare June 2012 with June 2019? Can you draw steady loss through the mission gap?"
+      ],
+      [
+        "Seasonal change",
+        "September minus June 2019 was −526 Gt. December was 87 Gt above September but still 439 Gt below June. The 87 Gt change is a difference of estimates; its uncertainty would need information about errors at both dates and their dependence."
+      ],
+      [
+        "Season and sampling gap",
+        "June 2019 was 1,473 Gt below June 2012. Comparing the same month reduces the effect of the seasonal cycle. The 2017-to-2018 endpoints suggest a net loss of 111 Gt; they cannot show how or when the loss happened. Independent altimetry could constrain elevation change, but converting it to mass requires density assumptions."
+      ],
+      [
+        "Signal versus retrieval",
+        "The satellite pairs measured changes in the distance between spacecraft. Analysts infer changes in gravity and then regional mass redistribution. The satellites did not directly weigh the ice or measure its thickness."
+      ]
+    ]
+  },
+  {
+    "id": "harvey",
+    "title": "Harvey: GOES cloud context and GPM rain",
+    "image": "harvey",
+    "blocks": [
+      [
+        "Read both layers",
+        "GOES-East infrared imagery provides the storm’s cloud context. GPM’s microwave imager (outer swath) and dual-frequency precipitation radar (inner swath) contribute rain-rate estimates; the published composite also uses the IMERG precipitation product."
+      ],
+      [
+        "Find the rain, not just clouds",
+        "Find Houston and Galveston. The cloud shield spans the circulation; much of the rain lies north and east of the storm center. Infrared cloud imagery does not directly measure surface rain."
+      ],
+      [
+        "Orbit period is not local sampling",
+        "The 11:45 and 21:25 UTC views are 9 h 40 min apart; GPM Core orbits in about 93 min. Its next swath need not cross Harvey. Two pictured passes do not establish a fixed revisit interval."
+      ],
+      [
+        "Rate, amount and trend",
+        "Use a time series or IMERG accumulation for the period total. A swath gap is not dry weather. Compare years of consistent observations before calling one storm part of a rainfall trend."
+      ]
+    ]
+  },
+  {
+    "id": "gas",
+    "title": "Column gases and aerosol",
+    "blocks": [
+      [
+        "Worked station (invented values)",
+        "An OCO-2 track reports XCO₂ of 405 ppm upwind, 409 ppm above a city and 406 ppm downwind. The city observation is 4 ppm above the upwind value. Do not interpolate across unobserved pixels or convert the enhancement directly to emissions. A wind reversal could change which point represents the background."
+      ],
+      [
+        "What the sensor retrieves",
+        "OCO-2 uses reflected sunlight absorption to retrieve a column-average dry-air mole fraction. The result is not a ground reading, and a column enhancement alone does not give an emission flux. Check winds, background, enhanced column depth assumptions and retrieval quality."
+      ],
+      [
+        "Aerosol station shortcut",
+        "Optical depth is dimensionless extinction for a specified wavelength through a column. It is not a direct particle count, breathing-level concentration, or species identity. Compare like wavelength and sampling time, and inspect missing cloudy retrievals."
+      ],
+      [
+        "Species sanity check",
+        "NO₂ often follows combustion and chemistry; SO₂ can come from volcanic or industrial activity. Ozone effects depend on altitude. NH₄⁺ in atmospheric context often denotes particulate ammonium; NH₃ is ammonia. Copy the species label exactly."
+      ]
+    ]
+  },
+  {
+    "id": "energy",
+    "title": "Planetary energy balance",
+    "blocks": [
+      [
+        "Two radiation laws",
+        "Wien: peak wavelength is 2898 µm·K divided by absolute temperature. A 290 K ideal emitter peaks near 10 µm. Stefan–Boltzmann: an ideal gray surface emits εσT⁴ per area; σ ≈ 5.67 × 10⁻⁸ W m⁻² K⁻⁴. At equal emissivity, 300 K emits about 1.32 times the total flux at 280 K, not 1.32 times every wavelength."
+      ],
+      [
+        "Model",
+        "A disk of area πR² intercepts sunlight; a sphere of area 4πR² shares it in the global average. Absorbed shortwave is (1 − albedo) × solar irradiance / 4. Divide by four only if the input is the beam irradiance, not an already averaged flux."
+      ],
+      [
+        "Worked",
+        "Solar irradiance 1361 W/m² and albedo 0.30 give absorbed flux about 238.2 W/m². If outgoing longwave is 236 W/m², the imbalance is about +2.2 W/m², with positive denoting energy gain. The no-atmosphere effective emission temperature is about 255 K; this is not the average surface temperature."
+      ],
+      [
+        "Forcing versus feedback",
+        "An imposed gas increase can initially lower outgoing longwave at fixed temperature. Warming can then increase thermal emission toward a new balance. Ice loss can reduce albedo and increase absorption, reinforcing warming. Clouds can both reflect shortwave and reduce outgoing longwave; their net effect depends on conditions."
+      ],
+      [
+        "Reading a flux map",
+        "Match sign, sampling period and masks. Incoming minus reflected shortwave minus outgoing longwave gives energy gain at the top of atmosphere. On a latitude/longitude grid, unequal cell areas need unequal weights to compute a global mean."
+      ]
+    ]
+  },
+  {
+    "id": "rates",
+    "title": "Rates without calculus",
+    "blocks": [
+      [
+        "Linear",
+        "Constant increment in equal time steps. For 0, 3, 6, 9 W/m² at two-year spacing, slope is 1.5 W/m² per year. A positive slope does not say whether the ordinate is positive."
+      ],
+      [
+        "Piecewise",
+        "For 1, 5, 6 units at years 0, 2, 4, early slope is 2 units/year, later slope 0.5, overall slope 1.25. Report the segment if asked how response changed."
+      ],
+      [
+        "Exponential approach",
+        "Each step removes the same fraction of the gap, not the same number of degrees. An initially 280 K toy system approaching 288 K while halving its gap each decade reaches 284, 286 and 287 K after one, two and three decades. Warming slows; it does not reverse."
+      ],
+      [
+        "Before attributing a change",
+        "Check baseline, units, missing intervals, season, uncertainty and record length. Establish a mechanism and corroborate it with a different relevant observation rather than interpreting two points as proof."
+      ],
+      [
+        "Accumulated rain versus rate",
+        "Three consecutive 30-minute bins at 6, 10 and 2 mm/h accumulate 0.5 × (6 + 10 + 2) = 9 mm. A missing bin is not zero rain."
+      ],
+      [
+        "Radar range sanity check",
+        "An 8 ms delay is about 2400 km round trip in a vacuum, or 1200 km one way. This does not give surface elevation without the orbit and appropriate corrections."
+      ]
+    ]
+  },
+  {
+    "id": "cycles",
+    "title": "Climate processes and regional evidence",
+    "blocks": [
+      [
+        "ENSO",
+        "Neutral easterly trades generally pile warm surface water in the west; upwelling cools the east. During El Niño, weaker trades and a changed thermocline often accompany unusually warm central/eastern Pacific SST and displaced convection. La Niña often reverses the SST pattern; regional effects vary by season and event."
+      ],
+      [
+        "Carbon",
+        "Stocks are quantities held by atmosphere, land biomass/soil, oceans and rocks. Fluxes transfer them. Photosynthesis takes up atmospheric CO₂; respiration, decay and combustion return it; ocean exchange and circulation move it between reservoirs. A local plume map does not directly quantify the global budget."
+      ],
+      [
+        "Nitrogen",
+        "Fixation makes N₂ biologically available; nitrification converts reduced nitrogen into nitrite/nitrate; organisms assimilate it; decomposition returns reduced nitrogen; denitrification can return nitrogen gases to the air. N₂O and NO₂ are different species. Runoff and excess nutrients can change aquatic ecology."
+      ],
+      [
+        "Weather is not climate",
+        "Compare distributions against a reference period, not just individual storms. For heat, check air observations against skin-temperature patterns. For flood, pair precipitation with stream response, terrain and exposed assets. For wildfire, separate hot surfaces, lofted smoke and cloud."
+      ],
+      [
+        "Long-term mechanisms",
+        "Slow orbital changes affect the distribution of sunlight; solar variability changes incoming radiation; volcanic aerosols can change reflected shortwave; circulation moves energy and material. Distinguish an external influence from internal variability, and choose timescale accordingly."
+      ],
+      [
+        "Vegetation is not the same as biome",
+        "A greenness change may reflect phenology, land use, drought, smoke/cloud masking or short-term stress. A biome shift needs comparable seasonally controlled observations plus persistent change and corroborating ecological evidence."
+      ]
+    ]
+  },
+  {
+    "id": "curtain",
+    "title": "CloudSat curtain through Hurricane Bill",
+    "image": "curtain",
+    "blocks": [
+      [
+        "Read the vertical cross-section",
+        "The upper view shows the cloud shield and track in plan. The lower view plots height in kilometers against time along the narrow path. Reflectivity is given in dBZ. Around 17:23:20 UTC the eye appears as a deep weak-return gap. The neighboring strong column on its north side reaches about 15 km or higher."
+      ],
+      [
+        "Interpret only the sampled path",
+        "Similar-looking cloud tops can hide separate layers and strong lower echoes. Return strength depends on scatterers and attenuation. The track does not give storm-wide rainfall or the speed of surface winds."
+      ]
+    ]
+  },
+  {
+    "id": "waves",
+    "title": "Jason-3 significant wave height along one pass",
+    "image": "waves",
+    "blocks": [
+      [
+        "Make a measured comparison",
+        "A, 62°S to 55°S: 5.63 m (208 points). B, 2°S to 2°N: 1.02 m (51). C, 24°N to 32°N: 1.78 m (163). C exceeds B by about 0.76 m. The data are along one track and across different ocean regions."
+      ],
+      [
+        "Separate range and waveform shape",
+        "Delay sets range. The rougher sea generally gives a broader leading edge. An adjusted significant wave height describes a wave population. A vertical range shift alone does not give wave height. Empty portions have no retained observations."
+      ]
+    ]
+  },
+  {
+    "id": "column",
+    "title": "Observed OCO-2 column carbon dioxide",
+    "image": "column",
+    "blocks": [
+      [
+        "Identify the variable",
+        "XCO₂ is column-averaged dry-air mole fraction. Many spectral lines and an oxygen band constrain the retrieval. This product does not give surface concentration, a height profile or an emission rate."
+      ],
+      [
+        "Compare background and transport",
+        "A warmer display color indicates a higher plotted XCO₂ bin on this key. Test a source by comparing matched upwind and downwind values, wind, repeat dates and independent evidence. Cloud filtering and restricted sunlight can remove valid observations."
+      ]
+    ]
+  },
+  {
+    "id": "sounder",
+    "title": "CrIS infrared brightness temperature",
+    "image": "sounder",
+    "blocks": [
+      [
+        "Use the product level",
+        "A window-channel brightness temperature is the blackbody temperature matching observed radiance in that channel. Cold colors may come from high opaque clouds or cold surfaces. White orbital gaps have no displayed observation."
+      ],
+      [
+        "Ask for the profile when the question gives pressure",
+        "Air temperature at a pressure level comes from a multi-channel retrieval. Read decreasing pressure upward, check cloud screening and sensitivity, and use multiple adjacent levels before identifying an inversion."
+      ]
+    ]
+  },
+  {
+    "id": "skin",
+    "title": "Aqua MODIS sea-surface temperature front",
+    "image": "skin",
+    "blocks": [
+      [
+        "Compare like values",
+        "A at 40.0°N, 64.9°W is 25.3 °C. B at 40.9°N, 68.1°W is 18.0 °C. The contrast is approximately 7.3 °C. Use this pattern to locate the front and check the grid values when precision matters."
+      ],
+      [
+        "Compute an anomaly separately",
+        "Subtract that grid cell’s July climatology to find an anomaly. The monthly skin-temperature measurement is distinct from buoy depth temperature, air temperature and sea-height anomalies. Cloud and quality sampling limit coverage."
+      ]
+    ]
+  },
+  {
+    "id": "flux",
+    "title": "Aqua CERES reflected and outgoing flux",
+    "image": "flux",
+    "blocks": [
+      [
+        "Identify opposite changes",
+        "The bright North Pacific cloud band reflects more shortwave, while its low outgoing longwave is consistent with cold high tops. A white pixel means high reflected SW in A and low emitted LW in B."
+      ],
+      [
+        "Find the net",
+        "Use incoming solar minus reflected SW minus outgoing LW with matched sampling. Neither outgoing map alone identifies net warming."
+      ]
+    ]
+  }
+]

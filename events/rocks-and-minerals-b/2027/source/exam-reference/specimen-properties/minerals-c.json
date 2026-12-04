@@ -1,0 +1,774 @@
+{
+  "satin-spar": {
+    "color": "Usually white to pale pink",
+    "hardness": "1.5–2",
+    "streak": "White",
+    "luster": "Silky to pearly",
+    "cleavage_fracture": "One dominant perfect cleavage; fibrous pieces can splinter",
+    "heft": "SG about 2.32 (gypsum)",
+    "transparency": "Commonly translucent",
+    "tenacity": "Thin gypsum pieces can bend without springing back",
+    "habit": "Parallel fibers in compact bundles",
+    "composition": "CaSO4·2H2O; fibrous variety of gypsum",
+    "special": "Moving sheen across fibers is visible; low hardness is supplied evidence",
+    "formation": "Fibrous vein fill and evaporite-associated gypsum",
+    "uses": "See Gypsum for industrial uses",
+    "best_clue": "Silky parallel fibers plus low hardness",
+    "lookalike": "Fibrous calcite can also be silky but is harder (Mohs 3)",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Gypsum",
+        "url": "https://www.handbookofmineralogy.org/pdfs/gypsum.pdf"
+      },
+      {
+        "title": "USGS Bulletin 223: gypsum varieties",
+        "url": "https://pubs.usgs.gov/bul/0223/report.pdf"
+      }
+    ]
+  },
+  "selenite": {
+    "color": "Usually clear/colorless; may be tinted",
+    "hardness": "1.5–2",
+    "streak": "White",
+    "luster": "Glassy; pearly on cleavage",
+    "cleavage_fracture": "One dominant perfect cleavage and other weaker directions",
+    "heft": "SG about 2.32 (gypsum)",
+    "transparency": "Transparent in clear crystals",
+    "tenacity": "Thin pieces may bend and stay bent",
+    "habit": "Clear plates, blades or prisms",
+    "composition": "CaSO4·2H2O; transparent crystalline variety of gypsum",
+    "special": "Visibility through a plate is useful; use supplied hardness to distinguish lookalikes",
+    "formation": "Grows in cavities and evaporite-associated deposits",
+    "uses": "See Gypsum for industrial uses",
+    "best_clue": "Clear crystal plus strong cleavage and low hardness",
+    "lookalike": "Clear quartz is much harder and lacks cleavage",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Gypsum",
+        "url": "https://www.handbookofmineralogy.org/pdfs/gypsum.pdf"
+      },
+      {
+        "title": "USGS Bulletin 223: gypsum varieties",
+        "url": "https://pubs.usgs.gov/bul/0223/report.pdf"
+      }
+    ]
+  },
+  "bornite": {
+    "color": "Fresh copper-red to brown; purple-blue tarnish common",
+    "hardness": "3–3.25",
+    "streak": "Gray-black",
+    "luster": "Metallic",
+    "cleavage_fracture": "Cleavage barely visible; uneven to partly shell-shaped fracture",
+    "heft": "SG 5.06–5.08",
+    "transparency": "Opaque",
+    "tenacity": "Brittle",
+    "habit": "Often granular or massive; pseudocubes uncommon",
+    "composition": "Cu5FeS4; copper–iron sulfide",
+    "special": "Iridescence is not species-specific; use supplied composition",
+    "formation": "Occurs in copper-bearing igneous and hydrothermal deposits",
+    "uses": "Copper ore",
+    "best_clue": "Supplied Cu5FeS4 composition with a brown fresh surface",
+    "lookalike": "Chalcopyrite can also tarnish blue-purple but is brassier on fresh surfaces",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Bornite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/bornite.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      }
+    ]
+  },
+  "chalcopyrite": {
+    "color": "Brass yellow, sometimes iridescent",
+    "hardness": "3.5–4",
+    "streak": "Greenish black",
+    "luster": "Metallic",
+    "cleavage_fracture": "Poor cleavage",
+    "heft": "SG 4.1–4.3",
+    "transparency": "Opaque",
+    "tenacity": "Brittle; native gold bends or flattens instead.",
+    "habit": "Often massive; tetrahedron-like crystals possible",
+    "composition": "CuFeS2; copper–iron sulfide",
+    "special": "Iridescent tarnish is not unique",
+    "formation": "Veins, stockworks and disseminated copper deposits",
+    "uses": "Major copper ore",
+    "best_clue": "Brass color plus much lower hardness than pyrite",
+    "lookalike": "Pyrite is harder (Mohs 6–6.5); bornite may share its tarnish",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Chalcopyrite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/chalcopyrite.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      },
+      {
+        "title": "University of Minnesota: Chalcopyrite",
+        "url": "https://commonminerals.esci.umn.edu/minerals-f/chalcopyrite"
+      }
+    ]
+  },
+  "galena": {
+    "color": "Lead gray",
+    "hardness": "2.5–2.75",
+    "streak": "Lead gray (supplied only)",
+    "luster": "Metallic",
+    "cleavage_fracture": "Three strong cubic cleavage directions; partly shell-like fracture elsewhere",
+    "heft": "SG about 7.6",
+    "transparency": "Opaque",
+    "tenacity": "Brittle",
+    "habit": "Cubes or coarse masses",
+    "composition": "PbS; lead sulfide",
+    "special": "Lead mineral. Use only visual or supplied evidence; do not create dust",
+    "formation": "Hydrothermal veins and carbonate-hosted ores",
+    "uses": "Principal lead ore",
+    "best_clue": "Unusually dense gray material breaking in cubes",
+    "lookalike": "Stibnite typically has elongated blades and is less dense",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Galena",
+        "url": "https://www.handbookofmineralogy.org/pdfs/galena.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      }
+    ]
+  },
+  "pyrite": {
+    "color": "Pale brass, sometimes dark or iridescent when tarnished",
+    "hardness": "6–6.5",
+    "streak": "Dark green-black to brown-black",
+    "luster": "Metallic",
+    "cleavage_fracture": "Cleavage obscure; uneven or conchoidal break",
+    "heft": "SG about 5.0",
+    "transparency": "Opaque",
+    "tenacity": "Brittle",
+    "habit": "Cubes and pyritohedra, often striated; also grains",
+    "composition": "FeS2; iron disulfide",
+    "special": "Habit alone is not enough; not usually strongly attracted to a hand magnet",
+    "formation": "Veins, igneous and metamorphic deposits; also forms during sediment burial",
+    "uses": "See cited MSA ore guide",
+    "best_clue": "Striated brass cubes and relatively high hardness",
+    "lookalike": "Chalcopyrite is softer; native gold is softer, malleable and yellower",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Pyrite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/pyrite.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      }
+    ]
+  },
+  "sphalerite": {
+    "color": "Variable, often yellow to brown; iron-rich material may be black",
+    "hardness": "3.5–4",
+    "streak": "White to pale yellow or brown",
+    "luster": "Resinous to adamantine",
+    "cleavage_fracture": "Six equivalent strong cleavage directions; conchoidal fracture can also occur",
+    "heft": "SG 3.9–4.1",
+    "transparency": "Clear to translucent; iron-rich specimens can be opaque",
+    "tenacity": "Brittle",
+    "habit": "Complex tetrahedral or dodecahedral crystals; massive also",
+    "composition": "(Zn,Fe)S; zinc sulfide with variable iron",
+    "special": "Some specimens fluoresce or produce light when fractured; use supplied observations only",
+    "formation": "Common in hydrothermal and carbonate-hosted Pb–Zn deposits",
+    "uses": "Principal zinc ore",
+    "best_clue": "Resinous sheen and several good cleavage faces",
+    "lookalike": "Galena has cubic cleavage, metallic sheen and much higher density",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Sphalerite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/sphalerite.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      }
+    ]
+  },
+  "stibnite": {
+    "color": "Lead gray, may darken or tarnish",
+    "hardness": "2",
+    "streak": "Lead gray (supplied only)",
+    "luster": "Metallic, bright on cleavage",
+    "cleavage_fracture": "One strong dominant cleavage; weaker directions possible",
+    "heft": "SG about 4.63",
+    "transparency": "Opaque",
+    "tenacity": "Thin blades bend without springing back",
+    "habit": "Long blades or sprays of needles; columnar aggregates",
+    "composition": "Sb2S3; antimony sulfide",
+    "special": "Antimony-bearing; use visual or supplied evidence only",
+    "formation": "Hydrothermal veins and hot-spring-related deposits",
+    "uses": "Primary antimony ore",
+    "best_clue": "Long soft metallic blades with lengthwise surface markings",
+    "lookalike": "Galena commonly breaks into blocks and has much greater density",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Stibnite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/stibnite.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      }
+    ]
+  },
+  "apophyllite": {
+    "color": "Colorless or pale white, green, pink or yellow",
+    "hardness": "Typically 4.5–5 (common K species)",
+    "streak": "White for hydroxylapophyllite-(K)",
+    "luster": "Glassy faces, pearly on basal cleavage",
+    "cleavage_fracture": "One very strong basal cleavage; uneven break elsewhere",
+    "heft": "SG about 2.33–2.37 for common K species",
+    "transparency": "Transparent to translucent; some opaque pieces",
+    "tenacity": "Brittle in common K species",
+    "habit": "Square or nearly cubic prisms and plates",
+    "composition": "A group; common K species have ideal KCa4Si8O20(F,OH)·8H2O chemistry",
+    "special": "A photograph cannot distinguish the F-rich and OH-rich species",
+    "formation": "Secondary growth in basalt cavities, often beside zeolites",
+    "uses": "Collectible cavity crystals",
+    "best_clue": "Square outlines and one pearly cleavage",
+    "lookalike": "Quartz commonly has six-sided faces and no cleavage; calcite is softer with rhombic cleavage",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Fluorapophyllite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/fluorapophyllite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Hydroxyapophyllite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/hydroxyapophyllite.pdf"
+      },
+      {
+        "title": "Mineralogical Magazine: Apophyllite-group chemistry",
+        "url": "https://rruff.info/doclib/MinMag/Volume_54/54-377-567.pdf"
+      }
+    ]
+  },
+  "beryl": {
+    "color": "Colorless, white, pink, blue, green or yellow",
+    "hardness": "7.5–8",
+    "streak": "White",
+    "luster": "Glassy to resinous",
+    "cleavage_fracture": "Weak basal cleavage; uneven to conchoidal fracture",
+    "heft": "SG 2.63–2.97, typically near 2.7",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Six-sided prisms, often with flat ends; may be tabular",
+    "composition": "Be3Al2Si6O18; beryllium aluminum silicate",
+    "special": "Emerald, aquamarine and morganite are gem varieties, not separate minerals",
+    "formation": "Granitic pegmatites and other suitable Be-bearing environments",
+    "uses": "Gemstone; some beryl is beryllium ore",
+    "best_clue": "Hard six-sided prism with flat termination",
+    "lookalike": "Apatite is Mohs 5; quartz is 7. With tourmaline, use the end shape and supplied density: schorl is about 3.2 g/cm³.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Beryl",
+        "url": "https://www.handbookofmineralogy.org/pdfs/beryl.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Schorl",
+        "url": "https://www.handbookofmineralogy.org/pdfs/schorl.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      }
+    ]
+  },
+  "chrysocolla": {
+    "color": "Blue-green through green; dark when impure",
+    "hardness": "About 2–4 for relatively pure material; mixtures can be harder",
+    "streak": "White when pure",
+    "luster": "Earthy, porcelain-like or glassy",
+    "cleavage_fracture": "No diagnostic cleavage in common coatings; conchoidal break",
+    "heft": "SG about 1.93–2.4; mixtures vary",
+    "transparency": "Translucent to opaque",
+    "tenacity": "Brittle to slightly sectile",
+    "habit": "Rounded crusts and masses, rarely fine radiating fibers",
+    "composition": "Hydrated copper silicate with variable composition; Al and water content may vary",
+    "special": "Associated copper minerals and silica can change measured properties",
+    "formation": "Oxidized zones above copper deposits",
+    "uses": "Collectible material; some chrysocolla-bearing quartz is cut and polished.",
+    "best_clue": "Smooth blue-green coating in an oxidized copper assemblage; need more than color",
+    "lookalike": "Dioptase makes distinct glassy green crystals; malachite can appear as green crusts",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Chrysocolla",
+        "url": "https://www.handbookofmineralogy.org/pdfs/chrysocolla.pdf"
+      },
+      {
+        "title": "GIA: Chrysocolla in quartz",
+        "url": "https://www.gia.edu/gems-gemology/spring-2015-gemnews-chrysocolla-quartz"
+      }
+    ]
+  },
+  "dioptase": {
+    "color": "Emerald green to blue-green",
+    "hardness": "5",
+    "streak": "Green",
+    "luster": "Glassy",
+    "cleavage_fracture": "Strong rhombohedral cleavage; uneven to conchoidal fracture",
+    "heft": "SG 3.28–3.35",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Short prisms with rhombohedral faces; crystalline aggregates",
+    "composition": "CuSiO3·H2O; hydrated copper silicate",
+    "special": "Pyroelectricity is a reported property, not a field test here",
+    "formation": "Secondary mineral in oxidized copper deposits",
+    "uses": "Collectible crystals",
+    "best_clue": "Sharp glassy green crystals in oxidized copper material",
+    "lookalike": "Chrysocolla is usually a coating; emerald is harder (Mohs 7.5–8)",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Dioptase",
+        "url": "https://www.handbookofmineralogy.org/pdfs/dioptase.pdf"
+      }
+    ]
+  },
+  "epidote": {
+    "color": "Often pistachio green; yellow-green to dark green",
+    "hardness": "6–7",
+    "streak": "Pale to gray-white; not strongly diagnostic",
+    "luster": "Glassy, pearly on cleavage",
+    "cleavage_fracture": "One strong cleavage and another poorer direction; uneven break",
+    "heft": "SG 3.38–3.49",
+    "transparency": "Transparent to nearly opaque",
+    "tenacity": "Brittle",
+    "habit": "Long prisms with lengthwise striations; also granular",
+    "composition": "Ca2Al2(Fe,Al)(SiO4)(Si2O7)O(OH); iron is mainly Fe(III)",
+    "special": "Color can be helpful but is not sufficient",
+    "formation": "Occurs in metamorphic and altered igneous rocks, veins and skarns",
+    "uses": "Collectible crystals",
+    "best_clue": "Pistachio elongated crystals plus a clear cleavage plane",
+    "lookalike": "Olivine is often granular with weak cleavage",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Epidote",
+        "url": "https://www.handbookofmineralogy.org/pdfs/epidote.pdf"
+      },
+      {
+        "title": "Smith College petrography: Epidote",
+        "url": "https://www.science.smith.edu/geosciences/petrology/petrography/epidote/Epidote.htm"
+      }
+    ]
+  },
+  "kaolinite": {
+    "color": "White to tan; impurities may color it",
+    "hardness": "2–2.5",
+    "streak": "White",
+    "luster": "Earthy in masses; tiny flakes may be pearly",
+    "cleavage_fracture": "Perfect cleavage at crystal scale, usually not visible in clay lumps",
+    "heft": "SG 2.61–2.68 for mineral grains; bulk clay varies",
+    "transparency": "Thin individual flakes may transmit light; masses often opaque",
+    "tenacity": "Flakes flexible without spring-back",
+    "habit": "Microscopic plates aggregated into clay-like masses",
+    "composition": "Al2Si2O5(OH)4; clay mineral",
+    "special": "Field appearance may not separate it from other clays; supplied mineral data are useful",
+    "formation": "Aluminosilicate alteration (often feldspar), weathering and sedimentation",
+    "uses": "Ceramic feedstock and paper coating (kaolin)",
+    "best_clue": "Soft white earthy clay in a feldspar alteration context",
+    "lookalike": "Fine talc can also be pale but is softer (Mohs 1); white color alone cannot establish kaolinite",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Kaolinite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/kaolinite.pdf"
+      },
+      {
+        "title": "USGS: Kaolinite-group minerals",
+        "url": "https://pubs.usgs.gov/of/2001/of01-041/htmldocs/clays/kaogr.htm"
+      }
+    ]
+  },
+  "kyanite": {
+    "color": "Usually blue or white; other shades possible",
+    "hardness": "About 5.5 along blade length; about 7 across on a suitable face",
+    "streak": "White",
+    "luster": "Glassy to pearly",
+    "cleavage_fracture": "Dominant perfect cleavage; second good direction; splintery fracture",
+    "heft": "SG 3.53–3.65",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Elongate blades, sometimes bent",
+    "composition": "Al2SiO5; same formula as andalusite and sillimanite",
+    "special": "Pair the blade habit with direction-dependent supplied hardness",
+    "formation": "Typically occurs in Al-rich metamorphic rocks such as schist",
+    "uses": "High-temperature refractory feedstock",
+    "best_clue": "Two markedly different hardness values on the same blade",
+    "lookalike": "Blue tourmaline usually forms longer striated prisms and does not show this distinctive contrast",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Kyanite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/kyanite.pdf"
+      },
+      {
+        "title": "USGS: Kyanite uses",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/kyanite-statistics-and-information"
+      },
+      {
+        "title": "North Carolina Geological Survey: Kyanite properties",
+        "url": "https://www.deq.nc.gov/energy-mineral-and-land-resources/geological-survey/informationcirculars/ncgs-information-circular-24-mineral-collecting-sites-ncpdf/open"
+      }
+    ]
+  },
+  "olivine": {
+    "color": "Commonly olive/yellow-green; iron-rich members may be brown",
+    "hardness": "About 6.5–7 (Mg–Fe series)",
+    "streak": "White",
+    "luster": "Glassy",
+    "cleavage_fracture": "Weak cleavage; shell-shaped fracture common",
+    "heft": "SG about 3.3–4.4 across the Mg–Fe series",
+    "transparency": "Clear to translucent in common fresh grains",
+    "tenacity": "Brittle",
+    "habit": "Granular aggregates common; short prisms possible",
+    "composition": "(Mg,Fe)2SiO4 for common Mg–Fe olivine; a group designation",
+    "special": "Density increases from the Mg-rich to the Fe-rich end member",
+    "formation": "Commonly in mafic and ultramafic rocks, e.g. basalt and peridotite",
+    "uses": "Gem-quality material is called peridot",
+    "best_clue": "Glassy green grains with little visible cleavage in a mafic host",
+    "lookalike": "Epidote is commonly elongate and cleaves strongly",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Forsterite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/forsterite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Fayalite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/fayalite.pdf"
+      }
+    ]
+  },
+  "prehnite": {
+    "color": "Pale green, yellow or white; darker shades possible",
+    "hardness": "6–6.5",
+    "streak": "White",
+    "luster": "Glassy; slight pearl sheen on cleavage",
+    "cleavage_fracture": "One good cleavage, another poor; uneven fracture",
+    "heft": "SG 2.80–2.95",
+    "transparency": "Semitransparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Rounded or fanlike clusters; separate crystals less common",
+    "composition": "Ca2Al2Si3O10(OH)2; calcium aluminum silicate",
+    "special": "Rounded habit is not unique; use host and supplied hardness",
+    "formation": "Secondarily fills volcanic cavities and veins; low-grade metamorphism",
+    "uses": "Gem or collector material",
+    "best_clue": "Pale translucent rounded aggregates in a volcanic cavity",
+    "lookalike": "Stilbite commonly forms pearly bladed sheaves and is softer (Mohs 3.5–4)",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Prehnite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/prehnite.pdf"
+      },
+      {
+        "title": "GIA: Prehnite gem example",
+        "url": "https://www.gia.edu/gia-news-research/yellow-gemstones-can-you-identify-them"
+      }
+    ]
+  },
+  "rhodonite": {
+    "color": "Rose-pink or reddish; black surface coatings frequent",
+    "hardness": "5.5–6.5",
+    "streak": "White",
+    "luster": "Glassy; pearly on cleavage",
+    "cleavage_fracture": "Nearly perpendicular strong cleavages; uneven to conchoidal break",
+    "heft": "SG 3.57–3.76",
+    "transparency": "Transparent to translucent in clean crystals; coatings obscure it",
+    "tenacity": "Brittle in crystals.",
+    "habit": "Massive or in elongated tablelike crystals",
+    "composition": "Mn-rich silicate, simplified (Mn,Fe,Mg,Ca)SiO3; pyroxenoid",
+    "special": "Black exterior can be manganese oxides and is not the true streak",
+    "formation": "Manganese-rich hydrothermal and metamorphic deposits",
+    "uses": "Ornamental or gem material",
+    "best_clue": "Pink core with black seams and supplied hardness above 5",
+    "lookalike": "Rhodochrosite is softer (Mohs 3.5–4) and has rhombic cleavage",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Rhodonite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/rhodonite.pdf"
+      },
+      {
+        "title": "GIA: Rhodonite in jewelry and ornaments",
+        "url": "https://www.gia.edu/gems-gemology/spring-2020-rhodonite-pyroxmangite-tanatz-alp"
+      },
+      {
+        "title": "GIA: Experiments on gem rhodonite from Broken Hill",
+        "url": "https://my.gia.edu/gems-gemology/summer-2006-faceting-rhodonite-australia-millsteed"
+      }
+    ]
+  },
+  "spodumene": {
+    "color": "Colorless, pale green or gray; pink to violet varieties occur",
+    "hardness": "6.5–7",
+    "streak": "White",
+    "luster": "Glassy, pearly on cleavage",
+    "cleavage_fracture": "Two good cleavage planes meeting close to 90°; uneven fracture",
+    "heft": "SG 3.03–3.23",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Long flat-sided prisms, often striated",
+    "composition": "LiAlSi2O6; lithium aluminum pyroxene",
+    "special": "May fluoresce; supplied Li chemistry is more decisive",
+    "formation": "Lithium-rich granitic pegmatites",
+    "uses": "Lithium ore; pink kunzite and green hiddenite are gem names",
+    "best_clue": "Long flat-sided prism and two near-perpendicular cleavages",
+    "lookalike": "Quartz lacks cleavage; beryl has weak cleavage and six-sided outline",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Spodumene",
+        "url": "https://www.handbookofmineralogy.org/pdfs/spodumene.pdf"
+      },
+      {
+        "title": "USGS: Lithium pegmatite deposit model",
+        "url": "https://www.usgs.gov/publications/mineral-deposit-model-lithium-cesium-tantalum-pegmatites"
+      }
+    ]
+  },
+  "sodalite": {
+    "color": "Often deep blue with pale veins; mineral can be other colors",
+    "hardness": "5.5–6",
+    "streak": "White",
+    "luster": "Glassy to greasy",
+    "cleavage_fracture": "Poor cleavage; uneven or conchoidal break",
+    "heft": "SG 2.27–2.33",
+    "transparency": "Transparent to translucent in clean grains; massive rock may look opaque",
+    "tenacity": "Brittle",
+    "habit": "Usually massive or granular; discrete crystals rare",
+    "composition": "Na8Al6Si6O24Cl2; sodium aluminosilicate with chlorine",
+    "special": "Some material fluoresces orange-red; brightness is variable",
+    "formation": "Alkaline igneous rocks such as nepheline syenite",
+    "uses": "Ornamental stone and gem material",
+    "best_clue": "Blue mass with white veins; use other clues if supplied",
+    "lookalike": "Lapis lazuli is a rock and may have brassy pyrite, but its absence does not prove sodalite",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Sodalite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/sodalite.pdf"
+      }
+    ]
+  },
+  "staurolite": {
+    "color": "Dark reddish brown, yellow-brown or almost black",
+    "hardness": "7–7.5",
+    "streak": "White to grayish",
+    "luster": "Weakly glassy to resinous",
+    "cleavage_fracture": "One distinct cleavage; partly conchoidal fracture",
+    "heft": "SG 3.74–3.83",
+    "transparency": "Transparent to opaque",
+    "tenacity": "Brittle",
+    "habit": "Rough prisms; twins can cross at roughly 60° or 90°",
+    "composition": "Fe–Mg and Al-rich silicate with variable chemistry",
+    "special": "Cruciform twins are useful but not universal",
+    "formation": "Al-rich regionally metamorphosed schist and gneiss",
+    "uses": "Index mineral for interpreting metamorphic grade",
+    "best_clue": "Brown cruciform twin in a mica-rich host",
+    "lookalike": "Garnet also occurs in schist, but more often forms rounded equant crystals",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Staurolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/staurolite.pdf"
+      }
+    ]
+  },
+  "stilbite": {
+    "color": "Usually white, peach/pink or yellow; variably brown to gray",
+    "hardness": "3.5–4 (stilbite-Ca)",
+    "streak": "White (stilbite-Ca)",
+    "luster": "Glassy with pearl sheen on cleavage",
+    "cleavage_fracture": "One perfect cleavage; uneven fracture",
+    "heft": "SG about 2.2 (stilbite-Ca)",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Flat blades in sheaves or bow-tie clusters, sometimes globular",
+    "composition": "A zeolite name, not one composition; stilbite-Ca is a hydrous Ca–Na framework aluminosilicate.",
+    "special": "Visual habit does not establish the Ca/Na species",
+    "formation": "Low-temperature hydrothermal cavities in volcanics and some other rocks",
+    "uses": "Collectible zeolite crystals",
+    "best_clue": "Pearly sprays of flat blades that widen at the ends",
+    "lookalike": "Prehnite more commonly makes rounded clusters and is harder",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Stilbite-Ca",
+        "url": "https://handbookofmineralogy.org/wp-content/uploads/2022/07/stilbite-Ca.pdf"
+      },
+      {
+        "title": "CSIRO: Stilbite-Ca identity",
+        "url": "https://luminescence.csiro.au/material/Stilbite-Ca"
+      }
+    ]
+  },
+  "talc": {
+    "color": "White, pale green, dark green or brown",
+    "hardness": "1",
+    "streak": "White",
+    "luster": "Greasy, pearly or dull",
+    "cleavage_fracture": "One perfect sheet cleavage; hard to see in compact masses",
+    "heft": "SG 2.58–2.83 for mineral grains",
+    "transparency": "Translucent in thin pieces; masses can look opaque",
+    "tenacity": "Thin sheets bend without springing back; can shave rather than shatter",
+    "habit": "Platy or compact masses",
+    "composition": "Mg3Si4O10(OH)2; magnesium sheet silicate",
+    "special": "A supplied soapy feel can help; do not powder an unknown specimen",
+    "formation": "Metamorphism or alteration of Mg-rich rocks",
+    "uses": "Filler in plastics, paints and other industrial materials",
+    "best_clue": "Extreme softness and greasy sheen",
+    "lookalike": "Gypsum is soft but harder (Mohs about 2); compact talc rock can be soapstone",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Talc",
+        "url": "https://www.handbookofmineralogy.org/pdfs/talc.pdf"
+      },
+      {
+        "title": "USGS: Talc uses",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/talc-and-pyrophyllite-statistics-and-information"
+      }
+    ]
+  },
+  "topaz": {
+    "color": "Often colorless or yellow; blue, pink or brown possible",
+    "hardness": "8",
+    "streak": "White or too hard to mark an ordinary streak plate",
+    "luster": "Glassy",
+    "cleavage_fracture": "One perfect basal cleavage; uneven to partly shell-shaped fracture",
+    "heft": "SG 3.49–3.57",
+    "transparency": "Transparent to opaque with inclusions",
+    "tenacity": "Brittle",
+    "habit": "Well-developed prisms, sometimes striated",
+    "composition": "Al2SiO4(F,OH)2; aluminum silicate with F/OH substitution",
+    "special": "Commercial treatment can alter gem color; use structural clues",
+    "formation": "Pegmatites, hydrothermal veins and cavities in felsic volcanic rocks",
+    "uses": "Gemstone",
+    "best_clue": "Mohs 8 combined with one very strong cleavage plane",
+    "lookalike": "Quartz is Mohs 7 and lacks cleavage; beryl has weak cleavage",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Topaz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/topaz.pdf"
+      },
+      {
+        "title": "GIA: Topaz color and treatment",
+        "url": "https://www.gia.edu/topaz-description"
+      }
+    ]
+  },
+  "tourmaline": {
+    "color": "Black common (schorl); clear, pink, green and zoned examples occur",
+    "hardness": "About 7 in schorl and elbaite; others vary",
+    "streak": "Usually pale/non-diagnostic; schorl described as white",
+    "luster": "Glassy to resinous",
+    "cleavage_fracture": "Very weak cleavage; break can be uneven or shell-shaped.",
+    "heft": "SG about 2.9–3.2 for schorl/elbaite examples",
+    "transparency": "Clear to opaque across the group",
+    "tenacity": "Brittle in common examples",
+    "habit": "Striated prisms with a commonly rounded triangular cross-section",
+    "composition": "Group of complex boron-bearing silicates, not a single formula",
+    "special": "Some species have piezoelectric and pyroelectric properties; use supplied data only",
+    "formation": "Many granitic pegmatites and metamorphic rocks",
+    "uses": "Gem material or collector crystals",
+    "best_clue": "Grooved prism; a rounded triangular end supports the identification when visible",
+    "lookalike": "Beryl commonly has six sides, but some tourmaline does too; hornblende and augite have stronger cleavage.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Schorl",
+        "url": "https://www.handbookofmineralogy.org/pdfs/schorl.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Elbaite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/elbaite.pdf"
+      },
+      {
+        "title": "GIA: Tourmaline as a gemstone",
+        "url": "https://www.gia.edu/tourmaline"
+      }
+    ]
+  },
+  "willemite": {
+    "color": "Variable: white, gray, yellow, red-brown or apple green",
+    "hardness": "5.5",
+    "streak": "White",
+    "luster": "Glassy to resinous",
+    "cleavage_fracture": "Weak cleavage; irregular or shell-shaped fracture",
+    "heft": "SG 3.89–4.19",
+    "transparency": "Transparent to opaque",
+    "tenacity": "Brittle",
+    "habit": "Prisms, grains or rounded masses",
+    "composition": "Zn2SiO4; zinc silicate",
+    "special": "Often bright yellow-green under supplied UV; not every sample glows the same",
+    "formation": "Some zinc ores, notably in metamorphosed deposits and oxidized zones",
+    "uses": "Locally a zinc ore",
+    "best_clue": "Supplied Zn-silicate chemistry, supported by fluorescent green where present",
+    "lookalike": "Fluorite also fluoresces but is softer and cleaves in four directions",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Willemite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/willemite.pdf"
+      },
+      {
+        "title": "MSA: Ore minerals",
+        "url": "https://msaweb.org/ore-minerals/"
+      }
+    ]
+  },
+  "wollastonite": {
+    "color": "Usually white or pale; other shades possible",
+    "hardness": "4.5–5",
+    "streak": "White",
+    "luster": "Glassy; pearly on cleavage",
+    "cleavage_fracture": "One perfect and other good directions; uneven fracture",
+    "heft": "SG 2.86–3.09",
+    "transparency": "Transparent to translucent",
+    "tenacity": "Brittle",
+    "habit": "Pale blades, prisms, or closely aligned fibers",
+    "composition": "CaSiO3; calcium silicate",
+    "special": "If fibrous, visual or supplied evidence only",
+    "formation": "Common in contact-metamorphosed carbonate rocks with silica and in skarn",
+    "uses": "Ceramics, plastics and other filler products",
+    "best_clue": "Pale bladed material from metamorphosed carbonate; confirm with supplied chemistry",
+    "lookalike": "Tremolite is an amphibole with different cleavage angles; fibrous gypsum is softer",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Wollastonite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/wollastonite.pdf"
+      },
+      {
+        "title": "USGS: Wollastonite uses",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/wollastonite-statistics-and-information"
+      }
+    ]
+  },
+  "zircon": {
+    "color": "Reddish brown or yellow, sometimes clear, green or blue",
+    "hardness": "7.5 in well-crystallized material",
+    "streak": "White",
+    "luster": "Glassy to brilliant; may be duller when radiation damaged",
+    "cleavage_fracture": "Very weak cleavage; conchoidal fracture",
+    "heft": "SG 4.6–4.7 in well-crystallized material",
+    "transparency": "Transparent to opaque",
+    "tenacity": "Brittle",
+    "habit": "Four-sided prisms with pyramid-like ends, often tiny grains",
+    "composition": "ZrSiO4; zirconium silicate",
+    "special": "Radiation damage can alter properties; use supplied observations only",
+    "formation": "Accessory grains in igneous and metamorphic rocks; detrital grains in sediments",
+    "uses": "U–Pb dating, ceramic opacifier and gem material",
+    "best_clue": "Dense hard grains with four-sided outlines and pyramid caps",
+    "lookalike": "Quartz is less dense and commonly six-sided; cubic zirconia is a different material",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Zircon",
+        "url": "https://www.handbookofmineralogy.org/pdfs/zircon.pdf"
+      },
+      {
+        "title": "USGS: Zircon commodity uses",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/zirconium-and-hafnium-statistics-and-information"
+      },
+      {
+        "title": "USGS: Zircon U–Pb geochronology",
+        "url": "https://pubs.usgs.gov/of/2011/1309/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "m31",
+    "name": "Andromeda Galaxy (M31)",
+    "img": "heic2501a",
+    "see": "A nearby inclined disk with numerous dust lanes and resolved stellar fields; the panorama samples mainly the disk rather than the whole halo.",
+    "reason": "Cepheids and resolved populations help constrain distance and assembly. Use Local Group dynamics rather than Hubble's law for its local radial motion.",
+    "trap": "A bright foreground star is not part of Andromeda. A projected compact object may be a satellite or background source; use corroborating data."
+  },
+  {
+    "id": "sombrero",
+    "name": "Sombrero Galaxy (M104)",
+    "img": "heic2506a",
+    "see": "Bright smooth central structure and a near-edge-on disk with a prominent dark dust lane.",
+    "reason": "Look for the breakout of a thin obscuring disk against a luminous bulge. In another band, distinguish dust absorption from infrared emission by dust.",
+    "trap": "Do not infer the three-dimensional bulge shape or the classification from the silhouette alone."
+  },
+  {
+    "id": "m51",
+    "name": "Whirlpool Galaxy (M51)",
+    "img": "heic0506a",
+    "see": "Grand-design spiral NGC 5194 with sharply organized arms and companion NGC 5195; trace blue clusters, dust lanes and H II knots along the arms.",
+    "reason": "Compare the companion location, distorted bridge region and velocity information to test encounter models.",
+    "trap": "Specific orbital direction, passage time and whether structures are physically adjacent cannot be read from one image."
+  },
+  {
+    "id": "ngc4536",
+    "name": "NGC 4536",
+    "img": "potw1715a",
+    "see": "Star-forming Virgo spiral with a dusty inner disk and crowded structured arms.",
+    "reason": "Evaluate a starburst claim with ionized-gas/UV/IR evidence at an appropriate baseline. Cepheids or a calibrated transient can cross-check a luminosity distance.",
+    "trap": "The apparent abundance of blue knots depends on obscuration, filter choices and coverage."
+  },
+  {
+    "id": "mcg",
+    "name": "MCG+07-33-027",
+    "img": "potw1628a",
+    "see": "Face-on spiral showing structured star-forming regions; a starburst example without an obvious close interacting partner in the image.",
+    "reason": "Compare with more visibly interacting systems. An enhanced star-formation rate need not imply every observed burst was triggered by a visible collision.",
+    "trap": "Isolation in a limited field is not proof of a unique trigger or the absence of older encounters."
+  },
+  {
+    "id": "ngc1569",
+    "name": "NGC 1569",
+    "img": "heic0402a",
+    "see": "Dwarf starburst with bright clusters and extended arcs and bubbles of ionized gas.",
+    "reason": "Collective winds and supernova energy can excavate cavities and loft gas; distinguish little cavities from an overall wind by kinematics and multiple tracers.",
+    "trap": "A colored arc alone gives neither a flow velocity nor an exact age; angular size needs a distance first."
+  },
+  {
+    "id": "antennae",
+    "name": "Antennae Galaxies",
+    "img": "heic0615a",
+    "see": "NGC 4038 and 4039: overlapping galaxy bodies, dusty overlap and numerous young clusters. This tight view does not show the full antenna-like tidal tails.",
+    "reason": "Associate the long tails in a wider view with gravitational tides; use the close view to locate star-forming knots and obscured regions.",
+    "trap": "Do not equate a young cluster age with the time since the entire encounter began."
+  },
+  {
+    "id": "arp143",
+    "name": "Arp 143",
+    "img": "heic2201a",
+    "see": "NGC 2445 is a distorted star-forming disk with an asymmetric, roughly triangular pattern beside smoother NGC 2444.",
+    "reason": "Contrast this compressed asymmetric pattern with the cleaner clumpy rings of Arp 147 and Cartwheel.",
+    "trap": "The image is a two-dimensional projection, not a complete map of collision trajectories."
+  },
+  {
+    "id": "arp147",
+    "name": "Arp 147",
+    "img": "heic0820a",
+    "see": "The ‘10’ pair: a smoother nearly edge-on companion beside a blue clumpy ring with a redder knot.",
+    "reason": "Compression during an encounter can trigger a moving ring of star formation, differentiating a collisional ring from the apparent edge-on ring of its companion.",
+    "trap": "The measured speed of gas, a star, and the propagating pattern need not agree."
+  },
+  {
+    "id": "cartwheel",
+    "name": "Cartwheel Galaxy",
+    "img": "weic2211a",
+    "see": "An inner ring, broad clumpy outer ring and spokes distinguish this NIRCam/MIRI composite from the one-ring-plus-companion view of Arp 147.",
+    "reason": "A collision can drive expanding compression; use the Webb filter key to connect colors with distinct emissions, including dust that may glow strongly in the mid-infrared.",
+    "trap": "Do not interpret the display hues as naked-eye colors or measure age from image hue alone."
+  },
+  {
+    "id": "m82",
+    "name": "M82, X-1, X-2 and SN 2014J",
+    "img": "heic0604a",
+    "see": "Cigar-shaped starburst with optical emission filaments beyond its inclined disk. The optical mosaic is galaxy context, not a point-source classification image.",
+    "reason": "X-1: timing supports a black-hole candidate, with inferred mass model-dependent. X-2: coherent X-ray pulsations identify a neutron-star accretor. SN 2014J: dust-reddened Type Ia in M82; distinguish explosion light, extinction and scattered light echo.",
+    "trap": "Use high angular resolution plus timing for the ULXs. A bright X-ray spot does not by itself identify the compact object; the outward-moving light echo is not an expanding material shell."
+  },
+  {
+    "id": "gw",
+    "name": "GW170817",
+    "img": "heic1717a",
+    "see": "The counterpart position is offset from the center of NGC 4993; the optical transient faded across the Hubble inset sequence.",
+    "reason": "The chirp, GRB 170817A, rapidly evolving optical/infrared kilonova and delayed radio/X-ray emission support a binary neutron star merger and characterize different components.",
+    "trap": "A plus sign or crosshair marks a position, not a jet. An early nondetection is not an absence in later data."
+  },
+  {
+    "id": "terzan",
+    "name": "Terzan 5",
+    "img": "terzan5",
+    "see": "A dense star system toward the Galactic bulge. In a Chandra view, look for compact sources and the legend mapping photon energy to colors.",
+    "reason": "Multiple stellar populations with differing chemistry distinguish Terzan 5 from a simple single-population idealization; compact binaries and neutron stars explain much of its high-energy interest.",
+    "trap": "Reddening and crowding complicate optical CMDs; X-ray display hue is not a stellar optical spectral type."
+  }
+]

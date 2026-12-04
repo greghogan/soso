@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timed mass and coin rehearsal · Junkyard Challenge C</title>
+  <link rel="stylesheet" href="rehearsal.css">
+  <script src="rehearsal.js" defer></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Guide links"><a href="../index.html">Junkyard Challenge C</a><a href="../build-guide.html">Build guide</a></nav>
+  <h1>Timed mass and coin rehearsal</h1>
+  <p>Read a calibrated balance or audit a mixed batch. Practice the handoff before checking the result.</p>
+
+  <section class="panel" aria-labelledby="clock-title">
+    <h2 id="clock-title">Rehearsal clock</h2>
+    <div class="inputs">
+      <label for="category">Category<select id="category"><option value="mass">1 · Measure the mass</option><option value="coin">2 · Sort the coins</option></select></label>
+      <label for="phase">Stage<select id="phase"><option value="build">Construction · 30 min</option><option value="run">Demonstration · 2 min</option></select></label>
+    </div>
+    <p id="clock-help">Start the demonstration clock at placement for rehearsal. Stop when the written measurement and object are handed over.</p>
+    <p id="time" role="timer" aria-label="Time remaining">30:00</p>
+    <div class="actions">
+      <button type="button" id="start-clock">Start</button>
+      <button type="button" id="pause-clock" disabled>Pause</button>
+      <button type="button" id="finish-clock" disabled>Stop</button>
+      <button type="button" id="reset-clock">Reset</button>
+    </div>
+    <p id="clock-result" role="status"></p>
+  </section>
+
+  <div id="mass-cases" class="practice">
+    <section class="panel" aria-labelledby="balance-title">
+      <h2 id="balance-title">Read the balance</h2>
+      <label for="mass-case">Practice fixture<select id="mass-case"><option value="light">Light fixture · 100 mm load arm</option><option value="heavy">Heavy fixture · 45 mm load arm</option></select></label>
+      <dl class="readings">
+        <div><dt>Check mass</dt><dd id="check-mass"></dd></div>
+        <div><dt>Empty position</dt><dd id="empty-position"></dd></div>
+        <div><dt>Check position</dt><dd id="check-position"></dd></div>
+        <div><dt>Unknown position</dt><dd id="load-position"></dd></div>
+      </dl>
+      <form id="prediction">
+        <label for="prediction-mass">Your reading, to nearest gram<input id="prediction-mass" type="number" min="0" step="1" required inputmode="numeric"></label>
+        <button>Check the reading</button>
+      </form>
+      <p id="prediction-result" role="status"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="mass-score-title">
+      <h2 id="mass-score-title">Review a mass run</h2>
+      <form id="mass-score">
+        <div class="inputs">
+          <label for="official-mass">Official mass (g)<input id="official-mass" type="number" min="10" max="2000" step="any" required value="640"></label>
+          <label for="reported-mass">Reported mass (g)<input id="reported-mass" type="number" min="0" step="any" required value="646"></label>
+          <label for="mass-elapsed">Elapsed (s)<input id="mass-elapsed" type="number" min="0" max="120" step="any" required value="84.18"></label>
+          <label for="mass-height">Highest device point (cm)<input id="mass-height" type="number" min="0.1" step="any" required value="39"></label>
+        </div>
+        <label class="check"><input id="mass-success" type="checkbox" checked> Demonstrated the reading and handed in both items on time</label>
+        <label class="check"><input id="mass-compliant" type="checkbox" checked> Met the other requirements</label>
+        <label class="check"><input id="mass-modified" type="checkbox"> Prohibited modification after construction</label>
+        <button>Review mass result</button>
+      </form>
+      <p id="mass-result" role="status"></p>
+    </section>
+  </div>
+
+  <div id="coin-cases" class="practice" hidden>
+    <section class="panel" aria-labelledby="coin-title">
+      <h2 id="coin-title">Audit the labeled bins</h2>
+      <p>Count each denomination only in its own bin when the timer stops. A coin in the chute or the wrong bin earns zero.</p>
+      <form id="coin-score">
+        <label for="coin-case">Practice mix<select id="coin-case"><option value="standard">45 coins · mixed</option><option value="many">74 coins · nickel-heavy</option><option value="few">27 coins · quarter-heavy</option></select></label>
+        <p id="mix-details"></p>
+        <div class="inputs">
+          <label for="nickels">Correct nickels<input id="nickels" type="number" min="0" step="1" inputmode="numeric" required value="18"></label>
+          <label for="dimes">Correct dimes<input id="dimes" type="number" min="0" step="1" inputmode="numeric" required value="13"></label>
+          <label for="quarters">Correct quarters<input id="quarters" type="number" min="0" step="1" inputmode="numeric" required value="9"></label>
+          <label for="coin-elapsed">Stop or cutoff time (s)<input id="coin-elapsed" type="number" min="0" max="60" step="any" required value="53.2"></label>
+          <label for="slot-height">Bottom of entry (cm)<input id="slot-height" type="number" min="0" step="any" required value="36"></label>
+          <label for="coin-height">Highest device point (cm)<input id="coin-height" type="number" min="0.1" step="any" required value="41"></label>
+        </div>
+        <label class="check"><input id="coin-stop" type="checkbox" checked> Called Stop before the cutoff</label>
+        <label class="check"><input id="coin-compliant" type="checkbox" checked> Met the other requirements</label>
+        <label class="check"><input id="coin-modified" type="checkbox"> Prohibited modification after construction</label>
+        <button>Review coin result</button>
+      </form>
+      <p id="coin-result" role="status"></p>
+      <p>Within a tie, compare higher slot height, then higher correct value, then higher bonus seconds. The September 22 correction publishes the combined Tiers 1 and 3 equation as a sign-in-protected image. Use the organizer’s equation for a combined total. <a href="https://www.soinc.org/events/rules-corrections">Official rules corrections</a></p>
+    </section>
+  </div>
+</main>
+</body>
+</html>

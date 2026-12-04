@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 224" width="720" height="224" role="img"><title>Propeller shaft, bearing, front motor hook and rear hook</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="14" y="26" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Fixed-pitch drive in side view</text>
+<path d="M95 51Q64 74 109 103Q140 129 113 160" stroke="#176c6c" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="107" cy="108" r="8" fill="#f5e9d9" stroke="#173341" stroke-width="2"/>
+<line x1="112" y1="107" x2="204" y2="107" stroke="#173341" stroke-width="2"/>
+<rect x="184" y="81" width="22" height="48" rx="2" fill="#e8f3ef" stroke="#176c6c" stroke-width="1.8"/>
+<rect x="204" y="100" width="434" height="16" rx="1" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<path d="M117 107H217Q232 108 230 121L220 127" stroke="#173341" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 114V132Q608 144 594 144L584 137" stroke="#173341" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221 127Q415 153 586 137Q419 172 221 131" stroke="#a45522" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="158" y="67" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Thrust bearing</text>
+<line x1="200" y1="66" x2="199" y2="81" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="159" y="162" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Front shaft hook</text>
+<line x1="217" y1="153" x2="228" y2="133" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="549" y="177" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Rear hook</text>
+<line x1="583" y1="162" x2="596" y2="145" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="410" y="191" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="normal">Rubber loop stays attached through flight</text>
+</svg>

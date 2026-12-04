@@ -1,0 +1,39 @@
+{
+  "name": "Wright Stuff C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "build",
+      "wright-stuff-build.json",
+      "Build guide",
+      "Build, trim and compare indoor rubber-powered airplanes."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/airplane-cover.svg"
+  },
+  "image_led_covers": [
+    "build"
+  ],
+  "cover_questions": {
+    "build": "How long can you keep the airplane aloft?"
+  },
+  "cover_purposes": {
+    "build": "Build a legal airplane, trim a repeatable circle and use each flight to choose the next setting."
+  },
+  "introduction": "Build an indoor monoplane and box, measure rubber and trim settings, then rehearse both official flights.",
+  "models": [
+    {
+      "path": "interactives/rehearsal.html",
+      "title": "Flight score and winding rehearsal",
+      "description": "Compare two official flights, check the log multiplier, and estimate motor turns and wing loading."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Compare two official flights, check the log multiplier, and estimate motor turns and wing loading."
+  },
+  "interactive_rules_reference": "2027 Division C manual, C62–C64, national clarification and scoring workbook",
+  "interactive_rules_checked": "30 November 2026",
+  "compact_print_sources": true
+}

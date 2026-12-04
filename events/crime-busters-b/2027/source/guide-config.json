@@ -1,0 +1,38 @@
+{
+  "name": "Crime Busters B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "crime-busters-study.json",
+      "Study guide",
+      "Identify chemical and trace evidence and build a supported case."
+    ]
+  ],
+  "compact_print_sources": true,
+  "covers": {
+    "study": "source/figures/crime-busters-cover.svg"
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "cover_purposes": {
+    "study": "From a bench observation to a defensible case."
+  },
+  "cover_questions": {
+    "study": "Which evidence can separate the suspects?"
+  },
+  "models": [
+    {
+      "path": "interactives/field-case.html",
+      "title": "The missing calibration tile",
+      "description": "Work a timed 100-point case using chemistry, trace comparisons, ink and a fresh corridor impression."
+    }
+  ],
+  "interactive_rules_reference": "Division B manual, printed B16–B17 and B69",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "The offline case includes timed evidence stations, answer fields and a worked scoring key."
+  }
+}

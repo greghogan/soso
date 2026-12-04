@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="820" height="450" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<rect x="87" y="65" width="652" height="279" fill="#fff" stroke="#a8babd" stroke-width="2" rx="0" />
+<line x1="149" y1="65" x2="149" y2="344" stroke="#a8babd" stroke-width="1" />
+<text x="149" y="368" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">-10</text>
+<line x1="249" y1="65" x2="249" y2="344" stroke="#20363b" stroke-width="2" />
+<text x="249" y="368" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">0</text>
+<line x1="349" y1="65" x2="349" y2="344" stroke="#a8babd" stroke-width="1" />
+<text x="349" y="368" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">10</text>
+<line x1="449" y1="65" x2="449" y2="344" stroke="#a8babd" stroke-width="1" />
+<text x="449" y="368" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">20</text>
+<line x1="549" y1="65" x2="549" y2="344" stroke="#a8babd" stroke-width="1" />
+<text x="549" y="368" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">30</text>
+<line x1="649" y1="65" x2="649" y2="344" stroke="#a8babd" stroke-width="1" />
+<text x="649" y="368" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">40</text>
+<line x1="87" y1="319" x2="739" y2="319" stroke="#a8babd" stroke-width="1" />
+<text x="77" y="324" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">-10</text>
+<line x1="87" y1="219" x2="739" y2="219" stroke="#20363b" stroke-width="2" />
+<text x="77" y="224" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">0</text>
+<line x1="87" y1="119" x2="739" y2="119" stroke="#a8babd" stroke-width="1" />
+<text x="77" y="124" font-size="17" font-weight="400" text-anchor="end" fill="#20363b">10</text>
+<text x="410" y="407" font-size="20" font-weight="700" text-anchor="middle" fill="#20363b">Eastward wind u (kt)</text>
+<text x="88" y="47" font-size="19" font-weight="700" text-anchor="start" fill="#20363b">Northward wind v (kt)</text>
+<text x="735" y="47" font-size="19" font-weight="700" text-anchor="end" fill="#20363b">KILX · 00 UTC June 22, 2026</text>
+<line x1="160.36730222890128" y1="203.37166400997629" x2="455.8096281325637" y2="182.53388268994462" stroke="#465b62" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M160.37,203.37 L299.00,132.40 L455.81,182.53 L577.41,131.00 L657.44,254.73" fill="none" stroke="#096875" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<ellipse cx="160.36730222890128" cy="203.37166400997629" rx="5" ry="5" fill="#096875" stroke="#20363b" stroke-width="2"/>
+<text x="59.36730222890128" y="194.37166400997629" font-size="20" font-weight="700" text-anchor="start" fill="#20363b">Surface</text>
+<ellipse cx="299.0" cy="132.39745962155615" rx="5" ry="5" fill="#096875" stroke="#20363b" stroke-width="2"/>
+<text x="231.0" y="114.39745962155615" font-size="20" font-weight="700" text-anchor="start" fill="#20363b">925 hPa</text>
+<ellipse cx="455.8096281325637" cy="182.53388268994462" rx="5" ry="5" fill="#096875" stroke="#20363b" stroke-width="2"/>
+<text x="411.8096281325637" y="234.53388268994462" font-size="20" font-weight="700" text-anchor="start" fill="#20363b">850 hPa</text>
+<ellipse cx="577.4147809382832" cy="131.001524665143" rx="5" ry="5" fill="#096875" stroke="#20363b" stroke-width="2"/>
+<text x="549.4147809382832" y="111.001524665143" font-size="20" font-weight="700" text-anchor="start" fill="#20363b">700 hPa</text>
+<ellipse cx="657.4398262176157" cy="254.73385452653974" rx="5" ry="5" fill="#096875" stroke="#20363b" stroke-width="2"/>
+<text x="622.4398262176157" y="293.73385452653974" font-size="20" font-weight="700" text-anchor="start" fill="#20363b">500 hPa</text>
+<text x="411" y="435" font-size="18" font-weight="400" text-anchor="middle" fill="#465b62">Dashed arrow: surface to 850 hPa shear</text>
+</svg>

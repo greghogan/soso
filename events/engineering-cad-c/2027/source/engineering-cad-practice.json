@@ -1,0 +1,579 @@
+{
+  "title": "Build guide and drawing packets",
+  "description": "Model the Locator and Gauge fixtures from dimensioned drawings, then check your submitted geometry and assembly.",
+  "lessons": [
+    {
+      "id": "cadc-locator-placement",
+      "chapter": "Regional · Locator Fixture",
+      "title": "Locator Fixture",
+      "deck": "Regional practice · model three parts and assemble them with the supplied base.",
+      "panels": [
+        [
+          "Set the world frame",
+          "Import Fixture Base.step and ground it at the assembly origin. Its overall size is 84 × 60 × 8 mm and the origin is its lower southwest corner. Its mass model is aluminum at 2,700 kg/m³. +X is right and +Y is up in this plan. +Z is upward away from the base. Use the exact names in the table."
+        ],
+        [
+          "Use the underlying bores",
+          "The base has through bores at (18, 24), (44, 34) and (66, 40) mm. Pin B occupies the first axis. Bolt axes are alignment references. The practice assembly has the four listed solids. Publish your final assembly as Locator Fixture in your rehearsal document."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/locator-plan.svg",
+        "alt": "Top plan for the Locator Fixture. Place each part using the global coordinates and face conditions below.",
+        "caption": "Top plan for the Locator Fixture. Place each part using the global coordinates and face conditions below.",
+        "after_panel": 0,
+        "width_pt": 484,
+        "print_width_pt": 484
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Part",
+          "Global location (mm)",
+          "Orientation or contact"
+        ],
+        "rows": [
+          [
+            "A · Locator Plate",
+            "(10, 12, 8) lower corner",
+            "Axes parallel to the base"
+          ],
+          [
+            "B · Shoulder Pin",
+            "(18, 24) shaft axis",
+            "Head underside on A’s recess floor"
+          ],
+          [
+            "C · Stop Block",
+            "(54, 33, 8) lower corner",
+            "Stepped side faces −X"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cadc-locator-plate",
+      "chapter": "Regional · Locator Fixture",
+      "title": "A · Locator Plate",
+      "deck": "Aluminum · 2700 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Make a 42 × 30 × 6 rectangular solid. Use its lower-left-bottom point as the local (0, 0, 0). All circles are vertical."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/locator-plate.svg",
+        "alt": "Local XY and XZ views share the same X scale. The larger circle marks the recess cut from the top.",
+        "caption": "Local XY and XZ views share the same X scale. The larger circle marks the recess cut from the top.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Center (x, y)",
+          "Diameter and extent"
+        ],
+        "rows": [
+          [
+            "First bore",
+            "(8, 12)",
+            "Ø8 through"
+          ],
+          [
+            "Second bore",
+            "(34, 22)",
+            "Ø8 through"
+          ],
+          [
+            "First bore recess",
+            "(8, 12)",
+            "Ø14, depth 2 from top face"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-shoulder-pin",
+      "chapter": "Regional · Locator Fixture",
+      "title": "B · Shoulder Pin",
+      "deck": "Steel · 7850 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Make one coaxial solid. The local origin is the center of the lower end of the stem. The assembly drawing defines which face seats."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/shoulder-pin.svg",
+        "alt": "The axial profiles are concentric. The top view sees only the visible head edge.",
+        "caption": "The axial profiles are concentric. The top view sees only the visible head edge.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Diameter (mm)",
+          "Local Z range (mm)"
+        ],
+        "rows": [
+          [
+            "Stem",
+            "8",
+            "0–10"
+          ],
+          [
+            "Head",
+            "12",
+            "10–14"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-stop-block",
+      "chapter": "Regional · Locator Fixture",
+      "title": "C · Stop Block",
+      "deck": "Steel · 7850 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Begin with a 20 × 14 × 18 rectangular solid. Use its lower-left-bottom point as the local (0, 0, 0). The step spans the full width in Y."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/stop-block.svg",
+        "alt": "The front view indicates the side of the step. The hole is centered across Y.",
+        "caption": "The front view indicates the side of the step. The hole is centered across Y.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Local placement (mm)",
+          "Depth or bounds (mm)"
+        ],
+        "rows": [
+          [
+            "Upper step",
+            "X 0–6, Y 0–14",
+            "Remove Z 12–18"
+          ],
+          [
+            "Vertical bore",
+            "Center (12, 7)",
+            "Ø8 through"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-gauge-placement",
+      "chapter": "State and National · Gauge Fixture",
+      "title": "Gauge Fixture",
+      "deck": "State and National practice · model five parts and assemble them with the supplied base.",
+      "panels": [
+        [
+          "Set the world frame",
+          "Import Gauge Base.step. Ground it with its lower southwest corner at the origin. The base measures 112 × 72 × 10 mm. It is aluminum at 2,700 kg/m³. Its two Ø8 bores are at (82, 49) and (56, 58) mm. Leave the second empty. Keep all axes as shown and use the exact names."
+        ],
+        [
+          "Make six solids in the final assembly",
+          "Orient the Key’s taller end toward −X and seat its underside on the Guide Rail pocket floor. Set the Bushing flange onto the Gauge Base, and the Cross Pin shoulder onto the top of the bushing."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/gauge-plan.svg",
+        "alt": "Top plan for the Gauge Fixture. Bushing B and Cross Pin E share the marked vertical axis.",
+        "caption": "Top plan for the Gauge Fixture. Bushing B and Cross Pin E share the marked vertical axis.",
+        "after_panel": 0,
+        "width_pt": 484,
+        "print_width_pt": 484
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Part",
+          "Global location (mm)",
+          "Orientation or contact"
+        ],
+        "rows": [
+          [
+            "A · Guide Rail",
+            "(15, 12, 10) lower corner",
+            "Axes parallel to base"
+          ],
+          [
+            "B · Flanged Bushing",
+            "(82, 49, 10) bottom center",
+            "Wide flange faces base"
+          ],
+          [
+            "C · Key",
+            "(33, 17) lower corner in XY",
+            "Tall end faces −X"
+          ],
+          [
+            "D · Weight Block",
+            "(10, 43, 10) lower corner",
+            "Axes parallel to base"
+          ],
+          [
+            "E · Cross Pin",
+            "(82, 49) shaft axis",
+            "Head underside seats on B"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-guide-rail",
+      "chapter": "State and National · Gauge Fixture",
+      "title": "A · Guide Rail",
+      "deck": "Steel · 7850 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Use a 68 × 18 × 12 blank with local origin at the lower-left-bottom. Both cuts start on the top face and have flat floors."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/guide-rail.svg",
+        "alt": "The rectangular pocket and blind bore are separate cuts.",
+        "caption": "The rectangular pocket and blind bore are separate cuts.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Local XY (mm)",
+          "Depth from top (mm)"
+        ],
+        "rows": [
+          [
+            "Rectangular pocket",
+            "X 14–54, Y 5–13",
+            "5"
+          ],
+          [
+            "Vertical blind bore",
+            "Center (8, 9), Ø6",
+            "8"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-flanged-bushing",
+      "chapter": "State and National · Gauge Fixture",
+      "title": "B · Flanged Bushing",
+      "deck": "Brass · 8500 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Use a single vertical axis for the flange, neck and full length bore. The local origin is at the bottom center of the flange."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/flanged-bushing.svg",
+        "alt": "The hidden lines in the front view mark the through bore.",
+        "caption": "The hidden lines in the front view mark the through bore.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Diameter (mm)",
+          "Local Z range (mm)"
+        ],
+        "rows": [
+          [
+            "Flange",
+            "20",
+            "0–5"
+          ],
+          [
+            "Neck",
+            "14",
+            "5–18"
+          ],
+          [
+            "Central bore",
+            "8",
+            "0–18 through"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-key",
+      "chapter": "State and National · Gauge Fixture",
+      "title": "C · Key",
+      "deck": "ABS · 1040 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Use a 32 × 8 plan and a flat underside. The top surface is a single plane. Height from the underside is 7 mm at x = 0 and 3 mm at x = 32."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/key.svg",
+        "alt": "The hole axis is parallel to Z. The opening passes through the declining top face.",
+        "caption": "The hole axis is parallel to Z. The opening passes through the declining top face.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Local XY (mm)",
+          "Extent"
+        ],
+        "rows": [
+          [
+            "Sloping upper face",
+            "X 0–32, Y 0–8",
+            "Flat plane through both end heights"
+          ],
+          [
+            "Vertical bore",
+            "Center (8, 4), Ø4",
+            "Through the wedge"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-weight-block",
+      "chapter": "State and National · Gauge Fixture",
+      "title": "D · Weight Block",
+      "deck": "Steel · 7850 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Use a 28 × 22 × 20 blank with its lower-left-bottom at the local origin. The pocket floor is flat."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/weight-block.svg",
+        "alt": "The through bore sits just behind the rectangular pocket in plan.",
+        "caption": "The through bore sits just behind the rectangular pocket in plan.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Local XY (mm)",
+          "Extent"
+        ],
+        "rows": [
+          [
+            "Pocket",
+            "X 5–21, Y 5–15",
+            "Depth 9 from top face"
+          ],
+          [
+            "Vertical bore",
+            "Center (14, 18.5), Ø6",
+            "Through"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-cross-pin",
+      "chapter": "State and National · Gauge Fixture",
+      "title": "E · Cross Pin",
+      "deck": "Steel · 7850 kg/m³ · dimensions in mm",
+      "panels": [
+        [
+          "Part definition",
+          "Make one coaxial solid. The stem enters the Flanged Bushing. Use the bottom center of the stem as the local origin."
+        ]
+      ],
+      "sources": [],
+      "figure": {
+        "file": "assets/diagrams/cross-pin.svg",
+        "alt": "The head is centered at the same X and Y as the stem.",
+        "caption": "The head is centered at the same X and Y as the stem.",
+        "after_panel": 0,
+        "width_pt": 518,
+        "print_width_pt": 518
+      },
+      "table": {
+        "compact": true,
+        "headers": [
+          "Feature",
+          "Diameter (mm)",
+          "Local Z range (mm)"
+        ],
+        "rows": [
+          [
+            "Stem",
+            "8",
+            "0–20"
+          ],
+          [
+            "Head",
+            "12",
+            "20–24"
+          ]
+        ]
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "cadc-locator-key",
+      "chapter": "Check your submitted model",
+      "title": "Locator Fixture answer key",
+      "deck": "Open after recording the model outputs.",
+      "panels": [
+        [
+          "Global mass properties",
+          "Total mass 159.8325 g. Center of mass (X, Y, Z) = (43.6600, 31.0957, 7.2573) mm."
+        ],
+        [
+          "Check the assembly",
+          "A’s seat is at Z = 12 mm, so B’s stem bottom is at Z = 2 mm. Stop Block’s notch faces toward decreasing X. If the block’s volume is high by 504 mm³, check for the missing 6 × 14 × 6 step."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES",
+        "CAD-MASS"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Solid",
+          "Volume (mm³)",
+          "Mass (g)"
+        ],
+        "rows": [
+          [
+            "Fixture Base",
+            "39,113.628",
+            "105.607"
+          ],
+          [
+            "Locator Plate",
+            "6,749.469",
+            "18.224"
+          ],
+          [
+            "Shoulder Pin",
+            "955.044",
+            "7.497"
+          ],
+          [
+            "Stop Block",
+            "3,631.221",
+            "28.505"
+          ]
+        ]
+      },
+      "print_page_start": true,
+      "question": "The recess is omitted. Does the 0.00 mm error in measured shaft XY clear its seating height?",
+      "answer": "The hole axis still fixes X and Y. Without the recess floor the head can touch the top face at Z = 14 mm, lifting the pin 2 mm. Check the plate volume against 6,956.814 mm³ and measure the pin shoulder height."
+    },
+    {
+      "id": "cadc-gauge-key",
+      "chapter": "Check your submitted model",
+      "title": "Gauge Fixture answer key",
+      "deck": "Open after recording the model outputs.",
+      "panels": [
+        [
+          "Global mass properties",
+          "Total mass 432.3148 g. Center of mass (X, Y, Z) = (50.4494, 36.6897, 11.2415) mm."
+        ],
+        [
+          "Check the assembly",
+          "A’s pocket floor is at Z = 17 mm and B’s top is at Z = 28 mm. E’s stem starts at Z = 8 mm. The Key’s volume is 1,280 − 24π mm³. The Weight Block’s Ø6 bore clears the pocket at its nearest edge by 0.5 mm."
+        ]
+      ],
+      "sources": [
+        "CAD-RULES",
+        "CAD-MASS"
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Solid",
+          "Volume (mm³)",
+          "Mass (g)"
+        ],
+        "rows": [
+          [
+            "Gauge Base",
+            "79,634.690",
+            "215.014"
+          ],
+          [
+            "Guide Rail",
+            "12,861.805",
+            "100.965"
+          ],
+          [
+            "Flanged Bushing",
+            "2,667.212",
+            "22.671"
+          ],
+          [
+            "Key",
+            "1,204.602",
+            "1.253"
+          ],
+          [
+            "Weight Block",
+            "10,314.513",
+            "80.969"
+          ],
+          [
+            "Cross Pin",
+            "1,457.699",
+            "11.443"
+          ]
+        ]
+      },
+      "print_page_start": false,
+      "question": "The Guide Rail has a volume 226.195 mm³ above target, but its outer block and pocket agree. Which feature accounts for this discrepancy?",
+      "answer": "The depth-8 Ø6 blind bore removes 72π mm³, about 226.195 mm³. Check whether the bore is missing or the cut points outward. The pocket and bore are disjoint."
+    }
+  ]
+}

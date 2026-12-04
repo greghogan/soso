@@ -1,0 +1,65 @@
+{
+  "name": "Botany C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "botany-study.json",
+      "Study guide",
+      "Interpret plant structures, life cycles and measured responses."
+    ]
+  ],
+  "compact_print_sources": true,
+  "source_imports": [
+    {
+      "file": "events/botany-b/2027/source/source-registry.json",
+      "ids": [
+        "BOT-LAND-PLANTS-FAQ",
+        "BOT-LEAF-OPTICS",
+        "BOT-BODY",
+        "BOT-ROOT",
+        "BOT-STEM",
+        "BOT-LEAF",
+        "BOT-WATER",
+        "BOT-GROWTH",
+        "BOT-ORIGIN",
+        "BOT-ALGAE",
+        "BOT-MOSS",
+        "BOT-FERNS",
+        "BOT-SEEDS",
+        "BOT-FLOWER",
+        "BOT-FERT",
+        "BOT-CLONE",
+        "BOT-PS-LIGHT",
+        "BOT-PS-CARBON",
+        "BOT-INHERIT",
+        "BOT-CYCLES",
+        "BOT-COMMUNITY",
+        "BOT-MUNCH",
+        "BOT-NUTRIENTS",
+        "BOT-AGRONOMY",
+        "BOT-NASA-CARBON",
+        "BOT-GENETICS-FOOD",
+        "BOT-FERN-SMITHSONIAN",
+        "BOT-FOSSIL",
+        "BOT-DEVONIAN",
+        "BOT-KEW-HERBARIUM",
+        "BOT-KEW-HISTORY",
+        "BOT-PLANT-DIAGNOSIS"
+      ]
+    }
+  ],
+  "covers": {
+    "study": "../../botany-b/2027/source/figures/botany-cover.svg"
+  },
+  "cover_questions": {
+    "study": "How does a plant’s structure explain what it can do?"
+  },
+  "cover_purposes": {
+    "study": "Compare specimens, follow plant transport and interpret measured responses."
+  },
+  "image_led_covers": [
+    "study"
+  ]
+}

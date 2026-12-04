@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 426" role="img" aria-labelledby="title desc">
+  <title id="title">From mountain ridge to lake and aquifer</title>
+  <desc id="desc">A river descends the wooded side of a mountain and enters a lake. A cutaway exposes layered sediment and bedrock beneath the surface.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ccdfe5"/><stop offset="1" stop-color="#eef1e7"/></linearGradient>
+    <linearGradient id="water" x2=".6" y2="1"><stop stop-color="#86b3bd"/><stop offset="1" stop-color="#19617a"/></linearGradient>
+    <linearGradient id="land" x2=".8" y2="1"><stop stop-color="#697b63"/><stop offset="1" stop-color="#a7ab77"/></linearGradient>
+    <pattern id="layer" width="42" height="20" patternUnits="userSpaceOnUse"><path d="M0 14h10m15-9h12m-7 14h7" stroke="#f9e7c3" opacity=".38" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="800" height="425" rx="10" fill="url(#sky)"/>
+  <path d="M0 157 76 118 146 142 238 67 280 92 346 57 437 139 514 98 635 159 697 137 800 161V274H0Z" fill="#8ca5a0"/>
+  <path d="M0 166 105 144 185 163 235 142 298 157 380 117 416 149 491 130 610 182 670 158 800 175V291H0Z" fill="#617f76"/>
+  <path d="M0 170 105 111 169 121 239 75 353 132 416 179 475 180 588 223 701 225 800 214V310L676 332H87L0 293Z" fill="url(#land)"/>
+  <path d="M237 77 333 128 349 158 411 179 340 166 291 135 261 130 230 114 188 126Z" fill="#bbbd91"/>
+  <path d="M0 205Q109 152 161 161T295 159m-275 75q101-64 197-57t118 0m-335 79q110-53 196-59t139-2m-289 68q93-45 167-43t132-2" fill="none" stroke="#d0d0a0" stroke-width="2.2" opacity=".7"/>
+  <path d="M363 186Q397 195 423 214T505 229Q555 215 590 223T650 237Q696 240 733 221L800 214V303L743 324 626 337H548L507 315 482 292 400 249 365 217Z" fill="url(#water)"/>
+  <path d="M260 121Q279 123 273 140T290 166Q334 171 318 193T351 216Q381 211 423 239L455 253" fill="none" stroke="#e7f3ef" stroke-width="8" stroke-linecap="round"/>
+  <path d="M260 121Q279 123 273 140T290 166Q334 171 318 193T351 216Q381 211 423 239L455 253" fill="none" stroke="#7ebbc4" stroke-width="4.3" stroke-linecap="round"/>
+  <path d="M495 253h61m32 19h80m44-21h47m-207 41h70m51 16h87" fill="none" stroke="#c3dedd" stroke-width="2.3" stroke-linecap="round" opacity=".72"/>
+  <path d="M0 293 87 315Q202 327 351 297L469 279 506 302 548 332Q668 342 800 303V416H0Z" fill="#7c694e"/>
+  <path d="M0 300 87 321Q212 334 358 307L467 289 494 311 538 344Q649 359 800 312V342Q661 379 530 363L481 338 445 318Q169 359 0 322Z" fill="#c4a675"/>
+  <path d="M0 325Q173 356 431 322L476 337 521 364Q650 381 800 344V365Q651 408 519 387L445 354 423 343Q177 384 0 351Z" fill="#778784"/>
+  <path d="M0 325Q173 356 431 322L476 337 521 364Q650 381 800 344V365Q651 408 519 387L445 354 423 343Q177 384 0 351Z" fill="url(#layer)"/>
+  <path d="M0 351Q177 384 423 343L445 354 519 387Q651 408 800 365V417H0Z" fill="#8b725a"/>
+  <path d="M0 368Q170 399 415 362m-400 25q141 28 378-4m90 8q133 55 306-5m-28 14-50 15" fill="none" stroke="#b19b7c" stroke-width="3" opacity=".7"/>
+</svg>

@@ -1,0 +1,212 @@
+{
+  "sources": [
+    {
+      "id": "M-RULE",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Meteorology B35–B36",
+      "note": "Scope, tier boundaries, binder and station rules."
+    },
+    {
+      "id": "M-EVENT",
+      "title": "2027 Meteorology event resources",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/meteorology-b",
+      "locator": "Severe Weather & Storms",
+      "note": "Current resources and past event packets."
+    },
+    {
+      "id": "M-SFC",
+      "title": "Surface plot symbols",
+      "author": "NOAA JetStream",
+      "url": "https://www.noaa.gov/jetstream/wxmaps-max/jetstream-max-surface-weather-plot-symbols",
+      "locator": "Station observations",
+      "note": "Reading coded weather and wind information on a surface plot."
+    },
+    {
+      "id": "M-RAOB",
+      "title": "Rawinsonde Data Archive",
+      "author": "Iowa Environmental Mesonet, Iowa State University",
+      "url": "https://mesonet.agron.iastate.edu/archive/raob/",
+      "locator": "KILX, June 22, 2026 at 00 UTC; KLIX and KJAX, January 22, 2025 at 00 UTC",
+      "note": "Selected NOAA radiosonde pressure, temperature, dew point, geopotential height and wind fields."
+    },
+    {
+      "id": "M-NEWTON",
+      "title": "June 21, 2026 tornadoes and flash flooding",
+      "author": "NOAA/NWS Lincoln",
+      "url": "https://www.weather.gov/ilx/june212026_storms",
+      "locator": "Radar and environment; figures 2 and 6",
+      "note": "Newton, storm reports and limits of the Lincoln profile."
+    },
+    {
+      "id": "M-RADAR",
+      "title": "KVWX Level II volume",
+      "author": "NOAA/NWS; NSF Unidata archive",
+      "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2026/06/21/KVWX/KVWX20260621_210838_V06",
+      "locator": "June 21, 2026, 21:08:38 UTC",
+      "note": "Exact volume used for three registered radar views."
+    },
+    {
+      "id": "M-WINTER",
+      "title": "January 2025 winter storm in the Deep South",
+      "author": "NOAA/NWS Tallahassee",
+      "url": "https://www.weather.gov/tae/2025WinterStorm",
+      "locator": "January 21–25, 2025",
+      "note": "Observed snow, ice and travel impacts in the Gulf Coast region."
+    },
+    {
+      "id": "M-ASOS",
+      "title": "Archived ASOS and METAR observations",
+      "author": "Iowa Environmental Mesonet, Iowa State University",
+      "url": "https://mesonet.agron.iastate.edu/request/download.phtml",
+      "locator": "KASD and KJAX, January 21, 2025 at 22–00 UTC",
+      "note": "NOAA observations decoded and compared with launch profiles."
+    },
+    {
+      "id": "M-DERECHO",
+      "title": "July 15, 2024 derecho",
+      "author": "NOAA/NWS Lincoln",
+      "url": "https://www.weather.gov/ilx/july15_derecho",
+      "locator": "Radar and survey sections",
+      "note": "Forward surge of a line and localized embedded rotation."
+    },
+    {
+      "id": "M-EF",
+      "title": "Enhanced Fujita scale",
+      "author": "NOAA/NWS Storm Prediction Center",
+      "url": "https://www.spc.noaa.gov/efscale/",
+      "locator": "Damage indicators and degrees of damage",
+      "note": "Wind estimates from verified damage, including official rating bands."
+    },
+    {
+      "id": "M-HELENE",
+      "title": "Hurricane Helene tropical cyclone report",
+      "author": "NOAA/NHC",
+      "url": "https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf",
+      "locator": "Table 1 and cover image",
+      "note": "Best-track date, position and sustained winds; infrared structure."
+    },
+    {
+      "id": "M-SURGE",
+      "title": "Hurricane Helene tropical cyclone update",
+      "author": "NOAA/NHC",
+      "url": "https://www.nhc.noaa.gov/archive/2024/al09/al092024.update.09270159.shtml",
+      "locator": "September 27, 2024, 02 UTC",
+      "note": "Clearwater Beach and Cedar Key water levels above MHHW."
+    },
+    {
+      "id": "M-SEVERE",
+      "title": "Severe weather definitions",
+      "author": "NOAA/NWS Binghamton",
+      "url": "https://www.weather.gov/bgm/severedefinitions",
+      "locator": "Thunderstorm thresholds, warnings and hail size",
+      "note": "Measurement and warning definitions."
+    },
+    {
+      "id": "M-IDF",
+      "title": "Precipitation frequency questions",
+      "author": "NOAA/NWS Hydrometeorological Design Studies Center",
+      "url": "https://www.weather.gov/owp/hdsc_faqs",
+      "locator": "Annual exceedance and average recurrence",
+      "note": "Interpretation and uncertainty of precipitation-frequency estimates."
+    },
+    {
+      "id": "M-TROPICAL",
+      "title": "Tropical cyclone glossary",
+      "author": "NOAA/NHC",
+      "url": "https://www.nhc.noaa.gov/aboutgloss.shtml",
+      "locator": "Wind, track, cyclone type and storm tide",
+      "note": "Definitions used to interpret advisory observations."
+    },
+    {
+      "id": "M-LIGHT",
+      "title": "Lightning Science",
+      "author": "NOAA/NWS",
+      "url": "https://www.weather.gov/safety/lightning-science-overview",
+      "locator": "Organization, mechanisms and instruments",
+      "note": "Lightning development and observations."
+    },
+    {
+      "id": "M-THUNDER",
+      "title": "JetStream weather glossary",
+      "author": "NOAA",
+      "url": "https://www.noaa.gov/jetstream/appendix/weather-glossary-s",
+      "locator": "Squall lines, supercells and hodographs",
+      "note": "Storm structures and terms."
+    },
+    {
+      "id": "M-LAKE",
+      "title": "Lake Effect Snow",
+      "author": "NOAA/NWS",
+      "url": "https://www.weather.gov/safety/winter-lake-effect-snow",
+      "locator": "Lake trajectories, instability and snowfall",
+      "note": "Winter hazard and downwind band interpretation."
+    },
+    {
+      "id": "M-DROUGHT",
+      "title": "Drought types",
+      "author": "NOAA National Integrated Drought Information System",
+      "url": "https://www.drought.gov/what-is-drought/drought-basics",
+      "locator": "Meteorological, agricultural, and hydrological drought",
+      "note": "Time scales and measures."
+    },
+    {
+      "id": "M-SAFETY",
+      "title": "Weather safety",
+      "author": "NOAA/NWS",
+      "url": "https://www.weather.gov/safety/",
+      "locator": "Tornado, lightning, flood, hurricane and winter safety",
+      "note": "Hazard-specific preparedness and action."
+    },
+    {
+      "id": "M-WIND",
+      "title": "Saffir–Simpson Hurricane Wind Scale",
+      "author": "NOAA/NHC",
+      "url": "https://www.nhc.noaa.gov/aboutsshws.php",
+      "locator": "Sustained wind in category thresholds",
+      "note": "Wind scale does not assign surge or rainfall hazards."
+    },
+    {
+      "id": "M-ATMR",
+      "title": "Atmospheric rivers",
+      "author": "NOAA Physical Sciences Laboratory",
+      "url": "https://psl.noaa.gov/arportal/about/",
+      "locator": "Concentrated vapor transport",
+      "note": "Moisture transport, orographic precipitation and impacts."
+    },
+    {
+      "id": "M-HAIL",
+      "title": "Severe Weather 101: Hail",
+      "author": "NOAA National Severe Storms Laboratory",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+      "locator": "Growth, winds and hail size",
+      "note": "Riming, updrafts, fall paths, hail size and impacts."
+    },
+    {
+      "id": "M-KILX-PROFILE",
+      "title": "Lincoln sounding display",
+      "author": "NOAA/NWS Storm Prediction Center; NOAA/NWS Lincoln",
+      "url": "https://www.weather.gov/images/ilx/2026-06-21%20Tor%20and%20FF/ILXSounding.png",
+      "locator": "KILX, June 22, 2026 at 00 UTC",
+      "note": "Published parcel choices and reported CAPE, CIN and LCL values."
+    },
+    {
+      "id": "M-IOWA",
+      "title": "March 31, 2023 severe storms and tornadoes",
+      "author": "NOAA/NWS Quad Cities",
+      "url": "https://www.weather.gov/dvn/summary_03312023",
+      "locator": "Figure 11",
+      "note": "Observed station plots with a warm-front hand analysis at 21 UTC."
+    },
+    {
+      "id": "M-CLOUDS",
+      "title": "Local storm-spotter guide",
+      "author": "NOAA/NWS Wilmington, Ohio",
+      "url": "https://www.weather.gov/iln/skywarn_guide",
+      "locator": "Wall clouds, shelf clouds and look-alikes",
+      "note": "Uses location, motion and expected flow to distinguish cloud-base features."
+    }
+  ]
+}

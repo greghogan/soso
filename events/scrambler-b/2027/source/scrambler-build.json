@@ -1,0 +1,697 @@
+[
+  {
+    "id": "scr-setup",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Design for two runs and an intact egg",
+    "deck": "A good run stops the egg tip close to the center of the terminal barrier. One centimeter of error costs two points.",
+    "panels": [
+      [
+        "Read the current course",
+        "The target is 7.00–10.00 m from the start. Distances advance by 0.25 m at Regionals and Invitationals, 0.10 m at States and 0.01 m at Nationals. The organizer announces the target after impound. Use the same 2.0 m wide, hard, level track for both runs. The track extends at least 1.0 m behind the start."
+      ],
+      [
+        "Separate the first design goal from the optional route",
+        "Calibrate a straight course before testing a separate can route. The 2027 course awards a bonus for an adjustable two-can gap at midfield. The 2026 course used a bucket. The organizer supplies the in-person track. For virtual runs, build the same course yourself."
+      ],
+      [
+        "Build for inspection and a reset",
+        "One or two students bring one Scrambler and have eight minutes of Event Time to attach the fall mass and egg, adjust and complete up to two runs. Bring Category B eyewear and an allowed stand-alone Class III calculator. The actual vehicle and launcher can be separate or combined."
+      ]
+    ],
+    "question": "Your vehicle tracks straight, but the team’s laminated 2026 setup card uses a bucket bypass. Which parts of that data are still useful?",
+    "answer": "Recover wheel, brake and straight-run data from the dated card. Recalibrate the current swept path and stop setting with the two-can geometry, and replace the old fixed bonus when comparing choices.",
+    "sources": [
+      "S-RULE",
+      "S-OLD",
+      "S-LOGISTICS"
+    ]
+  },
+  {
+    "id": "scr-fit",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Measure the complete ready-to-run envelope",
+    "deck": "The egg, fall system, chassis, cushion and anything attached must fit together.",
+    "panels": [
+      [
+        "Reserve clear channels for both sides of the vehicle",
+        "Our launcher occupies 880 × 360 × 790 mm including its feet. The 365 mm chassis and egg begin inside its footprint. Check the whole ready-to-run setup within 1000 × 500 × 1000 mm. Include screw ends, floor cushion and retained aiming parts. Keep the Start Point visible under the egg tip."
+      ],
+      [
+        "Build a flat mock inspection frame",
+        "Use two scraps spaced at the chosen 360 mm width and two long straight strips at its length while fitting the two guide sides. Mount tower braces outside the tire corridors. Measure height and side projections from the same floor datum. Keep the launcher freestanding. The event device is mechanical, with no electric or electronic components. The pencil supplied for release may extend beyond the box. Leave room to place the pencil without touching the launcher."
+      ],
+      [
+        "Separate measured mass from spare parts",
+        "All propulsion comes from the fall. The allowed falling mass is at most 2.00 kg, including any descending parts that contribute to propulsion. Impound one assembled, detached mass. Multiple plates can form that mass if fastened together before impound. The November FAQ allows swaps of impounded spares during Event Time and describes when the long drive string is excluded from the measured mass."
+      ]
+    ],
+    "question": "Two removable 0.8 kg blocks together weigh less than 2.00 kg. May you impound them as alternatives to decide between at check-in?",
+    "answer": "The October 6 FAQ allows one assembled falling mass. Fasten the blocks together before impound if they are intended to fall as a unit. Alternately pick one mass while practicing. An impounded spare wheel is a different category.",
+    "sources": [
+      "S-RULE",
+      "S-FAQ",
+      "S-CHECK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/envelope.svg",
+      "alt": "Plan and side outlines give the footprint, height, initial cart position and side-mounted mass cushion.",
+      "caption": "Check the largest ready-to-run dimensions and keep the wheel paths clear of the fixed launcher and cushion.",
+      "after_panel": 0,
+      "width_pt": 440,
+      "print_width_pt": 440
+    }
+  },
+  {
+    "id": "scr-chassis",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Square the chassis on its axle datums",
+    "deck": "Use a rigid deck, straight axles and paired wheels. Runout and toe can cost more distance than a small brake error.",
+    "panels": [
+      [
+        "Lay out the chassis from the rear",
+        "Cut a flat 365 × 110 × 9 mm birch plywood deck. Mark both axle lines against one edge, 45 and 285 mm from the rear. Set two wheel pairs at 150 mm center spacing using four approximately 80 mm diameter, 12 mm wide wheels. Use a rigid 6 mm rear axle with both wheel hubs locked to it. Fit the front wheels independently to their stub axles."
+      ],
+      [
+        "Fit the rear bearings at one height",
+        "Drill both bearing plates as a clamped pair. Mount the axle centers 40 mm from the floor with 80 mm wheels. Raise the deck above the axle using the same-height spacers and leave open access to the mid-axle brake. Use smooth running journals or plain sleeves that fit the rod. Check slop, adjust axial play with spacers on the moving journal, and confirm that the rear axle spins without the hub rubbing."
+      ],
+      [
+        "Start with zero steer",
+        "Set the front stub axles collinear on a removable block. For a fixed front truck, screw down both blocks after the straight roll check. For the steering version connect both blocks on a pivoting front carrier and lock it at zero. Mark the edges and diagonal dimensions while the cart is loaded. All wheels must start touching the floor. Keep the later brake motion above the floor and capture every moving part on the chassis."
+      ]
+    ],
+    "question": "One wheel has a rub mark once per turn. The whole vehicle moves right only when that wheel is loaded. Which two bench checks separate the most likely faults?",
+    "answer": "Spin the wheel against a stationary pointer to check side and radial runout, then rock the axle and bearing under the loaded cart to check movement. A periodic rub points first to eccentricity, wobble or a bent journal. Constant steer in one direction calls for an alignment or paired-wheel check.",
+    "sources": [
+      "S-RULE",
+      "S-ROLL",
+      "S-AIM"
+    ],
+    "figure": {
+      "file": "assets/diagrams/deck.svg",
+      "alt": "Original deck plan labels 45 and 285 mm axle stations, 150 mm wheel track and the rigid backstop.",
+      "caption": "Use the same straight edge to establish both axle stations. Dimensions are starting shop dimensions.",
+      "after_panel": 0,
+      "width_pt": 462,
+      "print_width_pt": 462
+    }
+  },
+  {
+    "id": "scr-cradle",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Support the egg at the prescribed height",
+    "deck": "The backstop locates the rounded end. The tip sets both the starting datum and the final distance.",
+    "panels": [
+      [
+        "Cut a solid square backstop",
+        "Use one solid, flat, rigid, unpadded hardwood or void-free plywood square, 50 × 50 × 12 mm in this build. Keep the front face free of mounting holes and filler. The 2027 tolerance on width and height is ±5 mm, with thickness at least 11 mm. Balsa is excluded. Fasten through the back or underside to rigid cheeks that brace the square without extending ahead of the egg."
+      ],
+      [
+        "Support the two dowels positively",
+        "Fit two round 8 mm hardwood dowels. Set centers 24 mm apart with their centerline 7 mm above the backstop’s lower edge. Extend each 35 mm from the face. Seat and glue the ends against the face without drilling mounting holes into it. Add a rigid hardwood ledge under the first portion of each dowel that leaves the round seating surface exposed. Bring the lower edge of the backstop to 62 mm above the floor. The bottom of the dowels is then about 65 mm above the track."
+      ],
+      [
+        "Rehearse the tape path with supervised eggs",
+        "Practice putting the pointed end forward and holding the rounded end against the wooden face. The event supervisor supplies the tape and eggs. Leave the front and rear 10 mm of the egg clear and the rounded end visible. Use the tape to secure the egg to the dowels. A transparent thin bag is the supervisor’s choice. Mark tip position after mounting so length variation does not shift the start."
+      ]
+    ],
+    "question": "The dowel bottoms are 65 mm high, but one brace bends backward on a light push by hand. Why correct this before testing the brake?",
+    "answer": "The height would be in range, but a shifting backstop changes the position reference and loads the egg unpredictably. Make the mount rigid, confirm the front surface and seating, and repeat the height and fit checks before a timed test.",
+    "sources": [
+      "S-RULE",
+      "S-CHECK",
+      "S-VIDEO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/egg-seat.svg",
+      "alt": "Front and side views give the backstop size, 24 mm dowel spacing, 35 mm extension and 65 mm floor height.",
+      "caption": "Put the tape across the central region. The rounded end contacts the backstop and the pointed tip leads.",
+      "after_panel": 1,
+      "width_pt": 462,
+      "print_width_pt": 462
+    }
+  },
+  {
+    "id": "scr-launcher",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Transfer the falling weight through a captive pusher",
+    "deck": "Two parallel guides keep the crossbar centered. The cart separates as the carriage slows.",
+    "panels": [
+      [
+        "Make room for the full sweep",
+        "Set two 700 mm side guides about 140 mm from the launch centerline on either side. Use 12–16 mm smooth square tube or straight hardwood guides, supported about 65 mm above the floor by the skids. Join two sleeved blocks per side, about 120 mm apart, with a rigid transverse pusher. Put its pad at the cart’s rear center. Check that the vehicle’s 150 mm wheel track and any steering angle clear the guides for the entire powered stroke."
+      ],
+      [
+        "Keep the pull cord out of the wheel paths",
+        "Build a braced tower over one skid near the forward end. Route a low-stretch cord from the guide block on that side forward to a guarded low pulley, then vertically up to a guarded high pulley and over to the falling mass. Use the correct pulley plane at each turn. Keep the full driving strand outboard. With the empty carriage sliding freely, pull from the real rope location and adjust the guides until the crossbar stays square. Smooth sleeves should guide without appreciable side play."
+      ],
+      [
+        "Capture both moving assemblies",
+        "Provide about 480 mm of unobstructed weight drop and a soft carriage stop around 500 mm from the loaded position. Install a bounded padded catch below the falling mass and confirm its lowest position and bounce remain clear of the floor. Include the floor-protecting cushion in the box. Keep the cord captive in pulley cheeks and near the weight. Neither cord nor pusher stays connected to the cart after launch."
+      ]
+    ],
+    "question": "A pusher slides easily unloaded but jams when the rope pulls near one end. What produces the fault, and what should you adjust first?",
+    "answer": "The offset pull produces a yaw moment. Test under a light centered vehicle reaction, square the crossbar and align the two guides under load. Lengthen the bearing separation or improve the guide support before increasing drop energy.",
+    "sources": [
+      "S-RULE",
+      "S-FAQ",
+      "S-VIDEO",
+      "S-ENERGY"
+    ],
+    "figure": {
+      "file": "assets/diagrams/launcher-drive.svg",
+      "alt": "Side and plan sketches show the guarded pulleys, padded mass capture, guided crossbar and free wheel paths.",
+      "caption": "The side-mounted cord draws the pusher forward. After the weight lands, the vehicle coasts independently of the launcher.",
+      "after_panel": 1,
+      "width_pt": 462,
+      "print_width_pt": 462
+    }
+  },
+  {
+    "id": "scr-release",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Release at the pencil without adding energy",
+    "deck": "A supported latch holds the weight until a pencil lifts a gate. The pencil contacts the latch and transfers no push to the cart.",
+    "panels": [
+      [
+        "Use a captive pivot latch",
+        "Fit a pivoted plywood lever above a keeper on the carriage. Use a fixed stop to hold its locked angle. Put the lever pivot close to the keeper and make the external pencil contact far enough away to lift the latch easily. A hand-shaped notch cut in the lever or a removable printed drilling jig can repeat the hole locations. Capture the pivot fastener mechanically. The lever can return by its own weight."
+      ],
+      [
+        "Dry-fit the load path",
+        "Check that the loaded carriage pulls the keeper into the seat, while the pencil lifts the latch clear without striking the moving carriage. Set the tip of the egg over the Start Point within about 1 cm. Hold the carriage still on its own. Start without holding or pushing the Scrambler. Start rehearsal with low fall energy and a guarded weight, with hands and observers outside the path."
+      ],
+      [
+        "Bring energy up in measured steps",
+        "For 0.60 kg falling through 0.30 m the available gravitational energy is about 1.77 J. Doubling height would double that energy if mass stays fixed. Some energy remains in the fall mass and carriage at separation, rotates wheels or is dissipated. Test reliable brake engagement and catch before adding height. Compare repeated coasts with the same test egg and attachment."
+      ]
+    ],
+    "question": "A stronger pull separates the cart by bouncing the carriage off a hard stop. What change would you make before judging the new top speed?",
+    "answer": "Damp the carriage and make its stop independent of the egg vehicle. Position the padded mass catch so the driving tension drops before the carriage stop. Verify that the carriage cannot rebound into the vehicle or spit the string out of a sheave.",
+    "sources": [
+      "S-RULE",
+      "S-CHECK",
+      "S-VIDEO",
+      "S-ENERGY"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 2,
+        "tex": "E= mgh = 0.60\\cdot9.81\\cdot0.30\\approx1.77\\;\\mathrm{J}",
+        "mathml": "<mrow><mi>E</mi><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi><mo>=</mo><mn>0.60</mn><mo>⋅</mo><mn>9.81</mn><mo>⋅</mo><mn>0.30</mn><mo>≈</mo><mn>1.77</mn><mtext> J</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "scr-brake",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Set the automatic brake by wheel rotations",
+    "deck": "A guided nut translates along a threaded axle. The gap to its stop sets when the axle first locks.",
+    "panels": [
+      [
+        "Make the threaded region travel freely",
+        "Use a straight M6 × 1 rod for the coupled rear axle or put a matching threaded section between coaxial smooth journals. Clamp wheel hubs to the axle. Restrain an M6 wingnut in a channel with just enough running clearance that it travels without spinning. Fit a pair of jam nuts on the turning axle as the stop. Confirm the actual travel direction with the vehicle pointed toward the target."
+      ],
+      [
+        "Set from a marked zero",
+        "With 80 mm effective tires, a turn rolls about 251 mm, and the nut travels 1.0 mm. For 8.00 m of ideal rolling, the nut gap would be about 31.8 mm. Give the guide roughly 65 mm of clear axial range to reset, to cover target distances, and to test. The travel sets engagement rather than final egg position. Set it shorter until loaded runs establish slip."
+      ],
+      [
+        "Keep the brake completely onboard",
+        "Let the guide, stop and nuts carry all braking forces on the vehicle. Keep loose parts captured and away from the floor. A less abrupt alternative uses the guided nut to release a lever that presses a pad against a rear axle disc. Start with light brake application, compare loaded stop spread with the locking nut, and check that a released spring contributes no drive energy."
+      ]
+    ],
+    "question": "The nut advances 1.0 mm per turn. How far does a half-turn of the axle move the cart on 80 mm wheels before braking, and what does that suggest for adjustment?",
+    "answer": "About 125.7 mm. Sliding the nut setting by fine measured fractions of a millimeter or changing engagement phase is important. Measure travel against a fixed datum and fit the final adjustment from trial data. Whole turns may be too coarse.",
+    "sources": [
+      "S-RULE",
+      "S-ROLL",
+      "S-BRAKE"
+    ],
+    "figure": {
+      "file": "assets/diagrams/brake-travel.svg",
+      "alt": "Axle detail shows the guide holding the translating wingnut, adjustable stop and two locked wheel hubs.",
+      "caption": "Measure the axial clearance from the wingnut to the stop. Verify its travel direction by rotating the axle before a loaded test.",
+      "after_panel": 0,
+      "width_pt": 462,
+      "print_width_pt": 462
+    }
+  },
+  {
+    "id": "scr-kit",
+    "chapter": "Build a reliable launcher and vehicle",
+    "title": "Document two functional changes on a kit build",
+    "deck": "Vehicle modifications belong on the official form, with a before-and-after condition the team can explain.",
+    "panels": [
+      [
+        "Identify the actual base you built from",
+        "Purchased and open-source kits are subject to the vehicle modification requirement. Use two distinct changes from the current national list, explain the functional effect and impound the completed form. Repeating one change on four wheels still counts once. The guidance excludes launcher-kit changes from the two required vehicle changes."
+      ],
+      [
+        "Compare measurable options",
+        "The guidance recommends at least 10 mm of diameter change, 100 mm in fore–aft axle spacing, 40 mm in transverse wheel spacing, or 100 g of cart mass for those listed options. These are published recommendations. There are also changes to alignment method, axle where the brake is fitted, push versus pull energy transfer and the drive attachment method."
+      ],
+      [
+        "Recheck nearby constraints",
+        "A new wheel diameter changes the height of the dowels, the distance per axle turn and the clearance to guides. Moving the brake may alter whether the vehicle steers under braking. After changing two things, record separate low-energy checks that isolate their effects. Keep fresh copies of the form and trusted settings with the device."
+      ]
+    ],
+    "question": "A team changes the wheel diameter on both axles and substitutes a longer hook of the same attachment type. How many documented categories does that evidence establish?",
+    "answer": "One wheel diameter category. A larger copy of the same hook is insufficient under the listed attachment guidance. A move of the brake to a different axle, a change from a hook to a loop-and-pin attachment, or another distinct listed vehicle change could supply a second category.",
+    "sources": [
+      "S-RULE",
+      "S-KIT",
+      "S-FORM",
+      "S-VIDEO"
+    ]
+  },
+  {
+    "id": "scr-coast",
+    "chapter": "Calibrate distance and the can route",
+    "title": "Separate launch, free roll and brake engagement",
+    "deck": "Track setup faults by the part of the run where they first appear.",
+    "panels": [
+      [
+        "Measure under a stable setup",
+        "At home, use a smooth level lane, a surrogate fixed at the egg’s mass and location, and a permissive stopping distance. Mark the first 0.5 m and two later observation points. From the side, record pusher separation, onset of axle lock and the final stop. If the cart veers before separation, measure carriage force alignment; if it veers only as the axle locks, compare the two tread contacts."
+      ],
+      [
+        "Read the two published demonstrations",
+        "The national 2027 supervisor video shows the supported falling mass and separate floor cushion at about 6:44–7:01. A public 2025 tournament clip shows a pale vehicle leaving its stationary launcher near 0:22.6 and approaching a stop close to the barrier near 0:28. The roughly five to six seconds of visible travel cover a past-season setup. Camera motion and absent scale make the official end distance and precise stop time indeterminate."
+      ],
+      [
+        "Keep shop evidence reusable",
+        "Film the wingnut’s progress with a wheel mark, as in the bench demonstration, then complete at least three loaded repeats. Record any wheel skid, recoil, delayed catch, unexpected wheel lift or egg movement. Change one setting at a time; a single fast coast cannot distinguish a cleaner release from a floor slope."
+      ]
+    ],
+    "question": "The launch speed and straight coast match across three repeats. In the fourth, one rear tire skids first and the nose yaws just before stopping. What stays fixed in the next test?",
+    "answer": "Keep mass, drop, start and front steer fixed. Inspect the two braking tire contacts and compare where each wheel stops rotating. Repeat with matched clean tread and confirmed hub lock. Early and late yaw point to different mechanisms.",
+    "sources": [
+      "S-RULE",
+      "S-VIDEO",
+      "S-OBSERVED",
+      "S-BRAKE",
+      "S-ROLL"
+    ]
+  },
+  {
+    "id": "scr-distance",
+    "chapter": "Calibrate distance and the can route",
+    "title": "Calibrate brake travel against signed stopping error",
+    "deck": "A useful rule card predicts a safe stop from a measured setting, with a margin for scatter.",
+    "panels": [
+      [
+        "Measure the ten-turn rolling circumference",
+        "Load the chassis as intended. Put a pencil mark on a wheel, roll ten revolutions and divide the measured travel by ten. A nominal 80 mm wheel gives 251.3 mm per revolution. Tread thickness, pressure, runout, scrub and occasional slip alter the effective value. Never perform a trial roll on the tournament floor without permission."
+      ],
+      [
+        "Measure step size with a matched pair",
+        "In a modeled workshop pair, 27.0 mm nut clearance stops 6.87 m from start and 31.0 mm stops at 7.87 m. The local slope is roughly 0.25 m/mm. A first guess for a 7.95 m stop is 31.32 mm. This uses two nearby settings on the same surface. Recheck with a repeat set because skid and recoil may move the final tip."
+      ],
+      [
+        "Hold an allowance for long stops",
+        "Put the first target 7.95 m from the start for a course length of 8.00 m. With two additional 7.95 m and one 7.97 m repeat the longest seen stop is still 3 cm short. Treat that gap as evidence about that set. Allow for unseen variation, surface and aim differences. Keep the margin until repeated trials support an adjustment."
+      ]
+    ],
+    "question": "After a wheel change, four attempts with the same nut gap stop about 22 cm long relative to their old calibration. Which quantity should be measured before you revise the fit?",
+    "answer": "Recheck the new loaded circumference, then the two-setting slope and the full-brake skid. Slightly larger wheels accumulate more distance each revolution. A new tread or load can also change what happens after the nut reaches the stop.",
+    "sources": [
+      "S-RULE",
+      "S-ROLL",
+      "S-BRAKE"
+    ],
+    "worksheet": {
+      "id": "scr-test-log",
+      "title": "Distance calibration log",
+      "purpose": "Use a fixed payload and conditions for each block. Record the signed longitudinal error and lateral displacement separately.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Test conditions",
+          "fields": [
+            {
+              "label": "Venue, surface, target length and egg or surrogate",
+              "lines": 1
+            },
+            {
+              "label": "Wheel setup, brake zero and drop configuration",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Repeated loaded trials",
+          "columns": [
+            "Nut gap (mm)",
+            "Stop x (m)",
+            "Lateral y (cm)",
+            "Time (s)",
+            "What changed?"
+          ],
+          "widths": [
+            0.16,
+            0.15,
+            0.19,
+            0.14,
+            0.36
+          ],
+          "rows": 8,
+          "row_height_pt": 30
+        },
+        {
+          "kind": "fields",
+          "title": "First tournament setting",
+          "fields": [
+            {
+              "label": "Predicted setting, longest observed stop and safety margin",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 5
+    }
+  },
+  {
+    "id": "scr-endpoint",
+    "chapter": "Calibrate distance and the can route",
+    "title": "Measure the egg tip to the target point",
+    "deck": "Lateral drift costs score even if the front of the vehicle stops close to the barrier plane.",
+    "panels": [
+      [
+        "Use two distinct coordinates",
+        "Let longitudinal error be how far the egg tip is short of the barrier plane. Let the lateral error be the sideways separation from the center mark. The rule measures a point-to-point distance from the tip to the target. A car that stops 6 cm short and 8 cm left is 10 cm away, worth 20 distance points."
+      ],
+      [
+        "Project the egg tip to the floor",
+        "Support a square or a vertical pointer at the tip without shifting the vehicle. Read from its floor projection to the target point at the base of the barrier. The supervisor records to 0.1 cm. Practice with a visible target dot. Two orthogonal floor readings reveal which adjustment to make."
+      ],
+      [
+        "Check recoil before reaching for the car",
+        "Timing begins at actuation and includes rebound or oscillation. A complete stop is confirmed after three seconds stationary; that confirmation wait is excluded from the timing. Keep hands and feet behind the start until the supervisor calls you to retrieve the cart."
+      ]
+    ],
+    "question": "Run A ends 1.5 cm short and 12.0 cm left. Run B ends 4.0 cm short and 2.0 cm left. Before time and bonus, which is better and what would you adjust on A?",
+    "answer": "A is about 12.1 cm away and B about 4.5 cm, so B is better. A is chiefly an aiming error. Compare lateral readings earlier in the run before changing the brake gap.",
+    "sources": [
+      "S-RULE",
+      "S-CHECK",
+      "S-VIDEO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/off-center.svg",
+      "alt": "Top view of the egg tip, target mark and perpendicular 6 cm and 8 cm components of a 10 cm distance.",
+      "caption": "Distance uses the egg tip and the barrier’s center point. A short longitudinal distance can coexist with a large score error.",
+      "after_panel": 0,
+      "width_pt": 462,
+      "print_width_pt": 462
+    },
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "D=\\sqrt{\\Delta x^2+\\Delta y^2}=\\sqrt{6^2+8^2}=10\\;\\mathrm{cm}",
+        "mathml": "<mrow><mi>D</mi><mo>=</mo><msqrt><mrow><msup><mrow><mo>Δ</mo><mi>x</mi></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>Δ</mo><mi>y</mi></mrow><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>10</mn><mtext> cm</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "scr-gap",
+    "chapter": "Calibrate distance and the can route",
+    "title": "Place the inner can by edge-to-edge gap",
+    "deck": "The supervisor fixes the outside can. Your inner can setting trades clearance against bonus points.",
+    "panels": [
+      [
+        "Set the geometry from the closest edges",
+        "Facing the target, the bonus line extends left from the imaginary centerline at half the target distance. The supervisor puts the outside can’s inside edge exactly 100.0 cm left of the centerline. Both can centers sit on the line. Set the near side of the gap using the outside edge of the inner can. Measure the Inside Can Distance directly between the two facing edges."
+      ],
+      [
+        "Convert a tested path to a can setting",
+        "A 52 cm gap puts the gap’s nearer edge 48 cm left of the centerline and its midpoint at 74 cm. The bonus is −29 points if the run is successful, the entire vehicle passes through and the measured gap has not changed. If spreading the cans by 10 cm helps reliability, the bonus costs 5 points, equal to 2.5 cm of endpoint error."
+      ],
+      [
+        "Validate the whole passing envelope",
+        "Start with empty practice cans 70–80 mm across and at least 105 mm tall. Film the wheel and egg envelope at the crossing through a broad gap. Yaw puts corners and wheels at different lateral positions during the crossing. Its widest static measurement alone can understate the space it sweeps. Move the inner can by one measured increment only after several clean repeats, and compare endpoint scatter on the same setting."
+      ]
+    ],
+    "question": "With can diameters of 8 cm, the centers are 60 cm apart. What value would you enter for a clean pass?",
+    "answer": "Use 52 cm. Subtract the two 4 cm radii in the gap direction. Only the edge-to-edge measure enters the formula. Put both centers on the bonus line and leave the outside can in the supervisor’s position.",
+    "sources": [
+      "S-RULE",
+      "S-FAQ",
+      "S-CHECK",
+      "S-BOOK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/can-plan.svg",
+      "alt": "Top view of the current Start Point, midpoint bonus line, fixed outside can, adjustable inside can and Terminal Barrier.",
+      "caption": "The adjustable gap is between the facing can edges. The imagined centerline is a geometric reference on the diagram.",
+      "after_panel": 1,
+      "width_pt": 462,
+      "print_width_pt": 462
+    }
+  },
+  {
+    "id": "scr-arc",
+    "chapter": "Calibrate distance and the can route",
+    "title": "Start a curved run with an angle and a radius",
+    "deck": "A gentle circular arc gives the cart a repeatable leftward excursion and a heading back toward the target.",
+    "panels": [
+      [
+        "Use a pre-set front carrier",
+        "Fit the front axle line to a rigid plate pivoting under the deck at the 285 mm axle station. Let its 80 mm front wheels turn independently and keep the driven brake axle fixed. Use a small screw and a jam nut at a control arm. At a 45 mm radius from the pivot, shifting the screw stop about 1.0 mm sets roughly 1.27°. Scribe zero and mark both correction directions. Lock the setting before release."
+      ],
+      [
+        "Estimate the two independent angles",
+        "For an 8.0 m chord and 0.74 m excursion at midfield, the circle radius is about 11.18 m. With 240 mm wheelbase a simple bicycle model gives about 1.23° of front steer toward the arc center. Aim the whole vehicle about 21° left of the line to the target at the start. In this layout it is initially aimed left and steered right, back toward the center."
+      ],
+      [
+        "Use the egg tip as the calibration path",
+        "Check the visible starting dot with your local launcher orientation, and move separate aiming aids behind the start. Log the midpoint clearance and endpoint in independent fields. Use dry straight tests and then the widest available practice gap. Axle scrub, tire grip and a measurement point ahead of the wheels shift the arc. Use the model for starting settings and the actual swept path to choose the gap."
+      ]
+    ],
+    "question": "The cart reaches its intended leftward midpoint but still ends 11 cm left at the barrier. Which observations distinguish too much starting angle from too little curvature?",
+    "answer": "Record early and late headings or several transverse positions along the course. Excess launch yaw shifts early as well as late positions. Insufficient steering curvature may match the first section before failing to turn enough near the target. Change one parameter per matched run set.",
+    "sources": [
+      "S-RULE",
+      "S-CURVE",
+      "S-AIM"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "R=\\frac{L^2}{8s}+\\frac{s}{2}=\\frac{8.0^2}{8\\cdot 0.74}+0.37\\approx11.18\\;\\mathrm{m}",
+        "mathml": "<mrow><mi>R</mi><mo>=</mo><mfrac><msup><mi>L</mi><mn>2</mn></msup><mrow><mn>8</mn><mi>s</mi></mrow></mfrac><mo>+</mo><mfrac><mi>s</mi><mn>2</mn></mfrac><mo>=</mo><mfrac><msup><mn>8.0</mn><mn>2</mn></msup><mrow><mn>8</mn><mo>⋅</mo><mn>0.74</mn></mrow></mfrac><mo>+</mo><mn>0.37</mn><mo>≈</mo><mn>11.18</mn><mtext> m</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "scr-entry",
+    "chapter": "Run and score the tournament attempt",
+    "title": "Rehearse the eight-minute sequence",
+    "deck": "Split the cart, launcher and course tasks so the team can make a full reset in its measured time.",
+    "panels": [
+      [
+        "Impound and check in",
+        "Impound the vehicle, detachable falling mass, launcher, spare parts, papers, non-electronic aiming aids and any required kit form. The launcher and falling mass may be shared by teams from one school. Hand tools need not be impounded. Ask the supervisor about specific suspected issues and correct any construction issue within Event Time. Inspection or re-evaluation pauses event timing."
+      ],
+      [
+        "Control the start and clear the lane",
+        "Mount the egg and mass during Event Time. Set the egg tip to the start, keep the mark visible, then move separate aiming aids back before the run. Call the supervisor when ready and wait for permission. Use only the provided unsharpened pencil to trigger. The cart may be rolled only as needed to load it into the launcher. No competitors’ tape may be used on the event floor."
+      ],
+      [
+        "Rehearse the second assignment",
+        "After run one, teams may use a tape measure during their eight-minute event time to check the barrier gap and lateral offset. When the official permits retrieval, carry the vehicle back, reset the mechanism and repeat on the same track. An egg broken before first actuation can be replaced. A broken egg during the first run ends the chance for a second launch."
+      ]
+    ],
+    "question": "At 7:52 of Event Time the prepared cart is untouched, the egg is aligned and the launcher is ready. Does the cart have to come to a complete stop before 8:00?",
+    "answer": "No. A device in ready-to-run configuration before time expires is allowed to complete the run. Confirm permission before using the pencil, and wait for the supervisor after it stops.",
+    "sources": [
+      "S-RULE",
+      "S-CHECK",
+      "S-FAQ",
+      "S-VIDEO"
+    ],
+    "worksheet": {
+      "id": "scr-attempt-plan",
+      "title": "Two-run event card",
+      "purpose": "Record the announced distance, first conservative setup, and the measured decision for the second attempt.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "After check-in",
+          "fields": [
+            {
+              "label": "Announced target, track and wheel setup",
+              "lines": 1
+            },
+            {
+              "label": "First aim, brake clearance and mass configuration",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Results and reset",
+          "columns": [
+            "Run",
+            "Gap (cm)",
+            "Distance (cm)",
+            "Time (s)",
+            "Outcome and adjustment"
+          ],
+          "widths": [
+            0.1,
+            0.17,
+            0.19,
+            0.15,
+            0.39
+          ],
+          "rows": 2,
+          "row_height_pt": 45
+        },
+        {
+          "kind": "fields",
+          "title": "Second-run decision",
+          "fields": [
+            {
+              "label": "Minimum improvement needed and tested backup setting",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "fields",
+          "title": "Decision for the next practice",
+          "fields": [
+            {
+              "label": "Which control changed the distance or clearance most?",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 5
+    }
+  },
+  {
+    "id": "scr-scores",
+    "chapter": "Run and score the tournament attempt",
+    "title": "Calculate the run score from measured fields",
+    "deck": "The better run is the lower score. A precise stop can offset a slower trip.",
+    "panels": [
+      [
+        "Work a clean straight run",
+        "At 5.4 cm from the target with a 7.20 s run and no cans, a clean run scores 100 + 10.8 + 7.2 = 118.00. The time value is the official reading. With three timers use the middle time at device precision."
+      ],
+      [
+        "Compare the optional path on the same basis",
+        "A clean pass through a 52 cm gap, arrival 6.0 cm from the target and a run time of 7.90 s scores 100 + 12 + 7.9 − 29 = 90.90. If the gap moves, the bonus goes away and this run scores 119.90, provided no violation is assessed. A faster time is worth one point per second. The extra side error can matter much more."
+      ],
+      [
+        "Decide what to select at a tie",
+        "Choose the lowest run score. If run scores tie, prefer better vehicle distance and then lower time for the scored run. For a team tie, compare distance and time of the scored run first, then distance and time of the other run. A pair of failed runs with matching scores and neither construction nor competition violations stays tied."
+      ]
+    ],
+    "question": "The straight run finishes 5.0 cm away at 6.0 s. The can run is 17.0 cm away at 7.0 s and earns a 56 cm gap. Which scores lower?",
+    "answer": "Straight is 116.0. Can is 100 + 34 + 7 − 27 = 114.0. The bonus beats the extra 24 distance points and one second by two points. A slight misplacement or loss of bonus can reverse the result.",
+    "sources": [
+      "S-RULE",
+      "S-CHECK",
+      "S-BOOK"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "S=100+2D+T-0.5(110-G)=90.90",
+        "mathml": "<mrow><mi>S</mi><mo>=</mo><mn>100</mn><mo>+</mo><mn>2</mn><mi>D</mi><mo>+</mo><mi>T</mi><mo>−</mo><mn>0.5</mn><mo>(</mo><mn>110</mn><mo>−</mo><mi>G</mi><mo>)</mo><mo>=</mo><mn>90.90</mn></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "scr-penalties",
+    "chapter": "Run and score the tournament attempt",
+    "title": "Keep run status separate from violations",
+    "deck": "A movement, a run score, a terminal call and a participation status describe different parts of the record.",
+    "panels": [
+      [
+        "Classify the run before entering distance",
+        "No movement after triggering gives no run at that moment. Keep working if time permits. Starting before permission, pushing the cart or making its distance unmeasurable produces a failed run. One successful run gives a failed second result if no other successful result is recorded. With no movement in the window, both fail. A failed run has 2,500 distance points, zero time and zero can bonus."
+      ],
+      [
+        "Add run penalties from the official call",
+        "One or more competition violations add 150 to the affected run. Breaking the egg in motion, non-egg contact with the terminal barrier, an egg tip past the face, and following the cart before being called are examples. One or more construction violations add 300. They can co-occur and can apply to a failed run. A required kit change or form deficiency adds 50 per run. The vehicle impound penalty adds 5,000 once to the final score."
+      ],
+      [
+        "Handle breakage and safety separately",
+        "A wet spot on a paper towel is the defined break threshold. A broken egg during run 1 is a competition violation. If the first run is still measurable and otherwise successful, enter the measured fields with its penalty and record run 2 as failed. Use the supervisor’s outcome if measurement was not possible. In the official checklist, missing Category B eyewear prevents a run and receives participation points."
+      ]
+    ],
+    "question": "A moved vehicle is unmeasurable after the team retrieves it early. It also drops a wheel. What score is assigned to this run if the supervisor records competition and construction violations?",
+    "answer": "Failed run distance 2,500, base 100, competition 150 and construction 300 give 3,050. The time and bonus terms are zero. Add any applicable kit penalty separately and apply a missing-impound penalty only at final-score level.",
+    "sources": [
+      "S-RULE",
+      "S-CHECK",
+      "S-BOOK"
+    ]
+  },
+  {
+    "id": "scr-choices",
+    "chapter": "Run and score the tournament attempt",
+    "title": "Use the second run to improve a defensible score",
+    "deck": "Compare likely outcomes using the first run and your tested endpoint and gap scatter.",
+    "panels": [
+      [
+        "Trade enough margin to keep a result",
+        "If the first run lands 2 cm short and 1 cm to the left, it is a respectable straight result. Consider the optional path only if your separate wide-gap recipe works with the announced target and floor. If the first run is a failure, a second conservative attempt can matter more than a tight can bonus."
+      ],
+      [
+        "Study a risk comparison",
+        "A modeled narrow gap scores 89 with a clean pass and 120 if the can shifts. A wider gap scores 96 with a clean pass and 118 if it shifts. With a first score of 99, the clean pass can improve either recipe. If you recorded two clean narrow passes out of five and five clean wide passes out of five, the wider setting has improved more often in practice. Applying those sample frequencies would give average final scores of 95 and 96 respectively. The ranking by chance of an improvement differs from the ranking by modeled average. Five trials leave both estimates uncertain."
+      ],
+      [
+        "Protect the tested branch",
+        "Before the event, make one setup card per surface family and route, including the wheel and brake configuration. At the event, update the best current measurement on the two-run card. Choose aim plus brake together only when switching to an already calibrated recipe. A changed brake alone cannot compensate for a wrong can path."
+      ],
+      [
+        "Check two surfaces before tournament day",
+        "Use the same wheels and payload on laminated court and sealed tile. Measure pusher separation, nut engagement and final stop. If engagement matches and stopping distance differs, check skid after engagement. Persistent yaw that appears during powered motion calls for checking the alignment before changing the brake."
+      ],
+      [
+        "Use a margin across the tested surfaces",
+        "In a modeled 8.00 m rehearsal, the longest stops on court and on tile were 2 cm and 8 cm short. At a measured 25 cm/mm slope, adding 0.20 mm would delay brake engagement by about 5 cm. That exceeds the 2 cm margin on court. Preserve that first setting on a new floor. If the official first attempt is straight and 10 cm short, a tested 0.20 mm adjustment could regain about 5 cm while retaining room for scatter."
+      ]
+    ],
+    "question": "One setting earned a large bonus once but twice clipped the inside can. The existing first run score is comfortably better than the common test score. What would justify choosing the tight setting?",
+    "answer": "You would need evidence of repeatable clearance on the actual route and a plausible score improvement after the endpoint and timing differences. Compare with a wider gap and keep the tested backup if a shifted can erases the apparent gain.",
+    "sources": [
+      "S-RULE",
+      "S-CHECK",
+      "S-BOOK"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Second attempt",
+        "Clean gap",
+        "Gap lost",
+        "Best final with first run at 99"
+      ],
+      "rows": [
+        [
+          "Narrow setup",
+          "89 points",
+          "120 points",
+          "89 or 99"
+        ],
+        [
+          "Wider setup",
+          "96 points",
+          "118 points",
+          "96 or 99"
+        ]
+      ]
+    }
+  }
+]

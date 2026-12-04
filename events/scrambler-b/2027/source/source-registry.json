@@ -1,0 +1,109 @@
+{
+  "sources": [
+    {
+      "id": "S-RULE",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B49–B54, §§1–8"
+    },
+    {
+      "id": "S-FAQ",
+      "title": "National Division B clarifications",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Scrambler, including the November 30, 2026 ruling on measurements between runs"
+    },
+    {
+      "id": "S-CHECK",
+      "title": "2027 Scrambler team checklist",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027ScramblerB_checklist.pdf",
+      "author": "Science Olympiad",
+      "locator": "October 20, check-in and both scoring records"
+    },
+    {
+      "id": "S-BOOK",
+      "title": "2027 Scrambler scoring workbook",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027ScramblerB_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "October 20, scoring row 9 and constants B12–B22"
+    },
+    {
+      "id": "S-KIT",
+      "title": "2027 kit modification guidance",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Scrambler_Kit_Modification_Guidance_2027_final.pdf",
+      "author": "Science Olympiad",
+      "locator": "Eight categories, recommendations and scope"
+    },
+    {
+      "id": "S-FORM",
+      "title": "2027 kit modification form",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Scrambler_Kit_Modification_Form_2027_Final.pdf",
+      "author": "Science Olympiad",
+      "locator": "Vehicle changes and impound"
+    },
+    {
+      "id": "S-VIDEO",
+      "title": "2027 Scrambler Event Supervisor Guide",
+      "url": "https://www.youtube.com/watch?v=wrlUcBcxDD4",
+      "author": "Science Olympiad TV",
+      "locator": "About 6:44–7:01, mass, tower and floor cushion"
+    },
+    {
+      "id": "S-OLD",
+      "title": "2026 Division B Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "B53–B57, previous bucket course and scoring"
+    },
+    {
+      "id": "S-LOGISTICS",
+      "title": "2027 Event Logistics Resource",
+      "url": "https://drive.google.com/file/d/1hEm1Edn2m_0c5-hAFRr8PufZR1N6PDGr/view",
+      "author": "Science Olympiad",
+      "locator": "Scrambler supplies, space and organizer procedures"
+    },
+    {
+      "id": "S-ENERGY",
+      "title": "Gravitational potential energy",
+      "url": "https://openstax.org/books/college-physics-2e/pages/7-3-gravitational-potential-energy",
+      "author": "OpenStax",
+      "locator": "Height change and energy available"
+    },
+    {
+      "id": "S-ROLL",
+      "title": "Rolling motion",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "author": "OpenStax",
+      "locator": "Distance per turn, inertia and rolling slip"
+    },
+    {
+      "id": "S-CURVE",
+      "title": "Centripetal force",
+      "url": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+      "author": "OpenStax",
+      "locator": "Static friction, turn radius and speed"
+    },
+    {
+      "id": "S-AIM",
+      "title": "2025 Scrambler clinic",
+      "url": "https://macombso.org/images/Secondary/Events/C%20Div/Scrambler/2025%20Centerville%20-%20Scrambler.pdf",
+      "author": "Pete Rado and Brian Hoffman",
+      "locator": "General Vehicle Lessons & Tips, steering and setup"
+    },
+    {
+      "id": "S-BRAKE",
+      "title": "Wingnut braking system bench demonstration",
+      "url": "https://www.youtube.com/watch?v=RJwFtkFSuJM",
+      "author": "Video linked by Virginia Science Olympiad",
+      "locator": "0:11–0:19, guided nut against the axle stop"
+    },
+    {
+      "id": "S-OBSERVED",
+      "title": "Scrambler at Science Olympiad 2025",
+      "url": "https://www.youtube.com/watch?v=2zMDKC03hiY&t=22s",
+      "author": "Ryguy",
+      "locator": "0:22–0:29, release, coast and approach"
+    }
+  ]
+}

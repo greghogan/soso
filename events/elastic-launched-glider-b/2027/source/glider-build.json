@@ -1,0 +1,652 @@
+[
+  {
+    "id": "elg-setup",
+    "chapter": "Build to the inspection envelope",
+    "title": "Prepare two gliders for one six-minute flight period",
+    "deck": "The best three adjusted official flights determine the numerical score. Design for repeated clean launches and a stable glide.",
+    "panels": [
+      [
+        "Bring the aircraft and what they need",
+        "Up to two competitors may bring one or two gliders, hand launch handles, logs, tools, equipment and transport boxes. Bring one or more lidless measurement boxes and Category B eyewear. The supervisor supplies the scoring instruments. Each school may share a measurement box among its teams."
+      ],
+      [
+        "Use the corrected clock",
+        "The launch handle is returned at the start of the six-minute Flight Period. The September 22 correction removes the ten-minute language in the printed check-in subsection. The general event slot includes check-in. Prepare for at most five official flights across the one or two gliders."
+      ],
+      [
+        "Carry forward the right practices",
+        "The last verified regular season was 2021. The 2027 lidless box establishes the fit allowance. The 2021 diagram uses a direct span gauge. The 2027 mass is strictly above 3.5 g and below 10.0 g. Current bonuses reward a complete or partial prior log. The old long-fuselage, canard and early-start bonuses no longer apply."
+      ]
+    ],
+    "question": "A returning team practices from the 2021 diagram’s 28 cm span note and plans for a ten-minute flight period. Which current checks matter?",
+    "answer": "Show fit in the current team-provided lidless box without bending or removing anything, check nose, mass and handle, and rehearse six minutes from the moment the handle returns. The old span and bonus callouts describe their season.",
+    "sources": [
+      "G-RULE",
+      "G-CORRECT",
+      "G-HISTORY",
+      "G-CHECK"
+    ]
+  },
+  {
+    "id": "elg-box",
+    "chapter": "Build to the inspection envelope",
+    "title": "Prove full fit, bluntness and mass",
+    "deck": "The outside of the box and the shape of the fully assembled glider are measured separately.",
+    "panels": [
+      [
+        "Make a lidless box around the assembled glider",
+        "Our example box is 400 mm long, 302 mm wide and 135 mm tall externally, including fasteners. Five-millimetre sides leave about 390 × 292 mm of plan space before lining. The rules cap the outside at 470 × 320 × 240 mm. Place the glider inside without flexing any part or changing its flight geometry. Check that the highest point also clears the top. Use a removable transport cover or inserts only when carrying it."
+      ],
+      [
+        "Read the cap test",
+        "The blunt nose must not reach the end of a cap roughly 15.7 mm deep and 13.7 mm wide inside. A broad rounded 17 mm wide × 12 mm high laminated wood face gives a starting gauge margin. Round corner edges, retain a broad front and test with a comparable cap; the supervisor’s gauge governs. Check it again after sanding or repair."
+      ],
+      [
+        "Weigh with flying ballast",
+        "Use a scale that resolves 0.01 g as a workshop aid. Aim about 4.2–5.0 g for the first sturdy build and reweigh with all ballast before and after a set. A 3.50 g reading does not satisfy the strict lower boundary. Secure small balance changes so mass stays with the glider throughout its flight. Keep a margin for scale differences. The rules exclude boron filaments from the glider and box."
+      ]
+    ],
+    "question": "Your box measures 319 mm wide at the sides but a handle protrudes 3 mm. The glider fits without bending. What would you change?",
+    "answer": "The measured external width is 322 mm and exceeds 320 mm. Remove or relocate the handle, then measure the full box again. An airline-style carrying grip can remain on a separate transport cover removed before inspection.",
+    "sources": [
+      "G-RULE",
+      "G-CHECK"
+    ],
+    "figure": {
+      "file": "assets/diagrams/inspection.svg",
+      "alt": "Side-by-side box and cap details show outside dimensions, clearance and a broad nose that stops short of the cap end.",
+      "caption": "The outside dimensions include fasteners. The nose is tested separately with an approximately sized cap.",
+      "after_panel": 0,
+      "width_pt": 448,
+      "print_width_pt": 448
+    }
+  },
+  {
+    "id": "elg-structure",
+    "chapter": "Build to the inspection envelope",
+    "title": "Cut a stiff fixed-wing airframe",
+    "deck": "A stiff wing makes it easier to see what balance, incidence and release do to the flight.",
+    "panels": [
+      [
+        "Transfer an original plan to the bench",
+        "Use the nose as x = 0 along a 345 mm fuselage. Mark the main leading edge at x = 116 mm, the balance starting point at x = 134 mm and the tail leading edge at x = 310 mm. The main center panel is 202 × 54 mm. Each tip adds 36 mm of sloped span, tapering from 54 mm root chord to 38 mm at its end, with straight leading edges."
+      ],
+      [
+        "Choose and sort the stock",
+        "Use light straight balsa sheet about 1.2 mm for the wing, thinner sheet about 0.9 mm for the 108 × 28 mm tail, and roughly 1 mm for a triangular fin 35 mm long and 26 mm high. For a mass budget, the unsanded 1.2 mm wing totals about 17 cm³. At 0.105 g/cm³ it would weigh about 1.8 g. Weigh the cut blanks to update that estimate. Keep wing grain spanwise. Cut a stiff 5 × 6 mm straight balsa fuselage and taper the rear 140 mm to roughly 3 × 3 mm at the tail. Use a dense straight nose laminate and mirrored cross-grain cheek pieces at the hook."
+      ],
+      [
+        "Work the two tips symmetrically",
+        "Round the main leading edge gently. Taper just the rear fifth of the chords to around 0.7–0.8 mm, keeping the center of the panel stiff. Repeat on mirrored panels with a sanding block. Keep the tip panels selectable by mass and flatness before assembly. Use an accurate dry fit and a thin seam rather than filling a gap with glue."
+      ]
+    ],
+    "question": "Two matched tip blanks differ by 0.10 g after sanding. One also has visible twist. Why should you correct the stock before adding tip ballast?",
+    "answer": "Ballast can balance weight but leaves the twist and its asymmetric aerodynamic force. Replace or remake the warped tip and recheck dry alignment. Add balance ballast only after the two force surfaces are straight and matched.",
+    "sources": [
+      "G-RULE",
+      "G-OVERVIEW",
+      "G-FIXED-BUILD"
+    ],
+    "figure": {
+      "file": "assets/diagrams/airframe.svg",
+      "alt": "A dimensioned original plan shows the wing and fuselage stations, tail footprint and raised tip geometry.",
+      "caption": "Cut mirrored tips and keep the wing grain spanwise. Front-to-back positions are measured from the nose.",
+      "after_panel": 0,
+      "width_pt": 448,
+      "print_width_pt": 448
+    }
+  },
+  {
+    "id": "elg-incidence",
+    "chapter": "Build to the inspection envelope",
+    "title": "Set incidence and balance with a simple jig",
+    "deck": "A level work surface and two measured shims replace guessing from a side view.",
+    "panels": [
+      [
+        "Raise the tips by equal amounts",
+        "With the center panel flat and the tip seams sanded to close, dry-fit each 36 mm tip about 11 mm higher at its outer end to give about 18° of tip dihedral. Check the front and rear of each outer tip at the same height. Support both sides on card blocks or a removable printed 18° jig. Glue the tips with the wing off the fuselage. Keep both supports in place through the adhesive’s cure time."
+      ],
+      [
+        "Build a repeatable fore–aft datum",
+        "For about +1° at the wing, put the front chord datum about 0.94 mm higher than its rear datum over 54 mm. For about −1° on the 28 mm tail, raise its rear datum about 0.49 mm relative to its front. Their difference is about 2°, an initial decalage. The NFFS non-flapper handout uses comparable starting angles. Dry-fit the wing and tail square to the fuselage, then glue them on the measured shims. Install the fin square and sight both tail tips from the nose before the glue sets."
+      ],
+      [
+        "Set center of gravity after the glue cures",
+        "Use two identical blunt supports under the wing on the x = 134 mm line, about one-third chord aft of the wing’s leading edge. Move only secured nose ballast to find a level balance. Record the location to the nearest millimetre and mass before the first gentle hand glide."
+      ]
+    ],
+    "question": "On the wing, a 1.0 mm height difference is measured across only 40 mm. Is the setting close to 1°?",
+    "answer": "The angle is about 1.43° from arctan(1 ÷ 40). A height difference only has meaning with its horizontal spacing. Look at the measured separation between datums, and record wing and tail angles separately.",
+    "sources": [
+      "G-FIXED-BUILD",
+      "G-FIXED-TRIM",
+      "G-NASA"
+    ],
+    "figure": {
+      "file": "assets/diagrams/alignment.svg",
+      "alt": "Front view shows equal 11 mm tip rise. Side view uses a higher front wing datum and higher tail rear datum.",
+      "caption": "Use the flat center panel to check symmetry. Measure incidence on chord datums, with the angles exaggerated in the side sketch.",
+      "after_panel": 1,
+      "width_pt": 448,
+      "print_width_pt": 448
+    }
+  },
+  {
+    "id": "elg-launcher",
+    "chapter": "Build to the inspection envelope",
+    "title": "Build and inspect the handheld launch handle",
+    "deck": "The loop pulls on the hook through launch and stays on the handle when the glider separates.",
+    "panels": [
+      [
+        "Use a simple rigid handle",
+        "A rounded wooden hand grip approximately 180 mm long is a practical workshop baseline. Mount a non-metallic loop with a captured attachment at its end. Start with a narrow rubber strip around the 1/16 inch width used in the NFFS non-flapper guide. Use the specific manufacturer’s rubber and check it for cuts, ageing and a loose attachment before each session."
+      ],
+      [
+        "Fit the glider hook under supervision",
+        "Cut a 12 × 7 mm tab from roughly 2 mm birch ply. Seat about 3 mm of its height beside the fuselage and reinforce the joint with cheek strips. Set its rear-open notch near x = 24 mm, with about 4 mm projecting below the fuselage for the hook. Start with a 2 mm mouth, then round and test the actual loop. During the pull the loop bears toward the nose. At low tension verify it slides away behind the hook and stays on the handle."
+      ],
+      [
+        "Check the actual launch constraints",
+        "For inspection, the handle excluding elastic must be shorter than one metre in every orientation and supported entirely by one student. The nonmetal loop stays in contact throughout launch. Wear Category B eyewear and use an empty indoor launch lane. Launch while standing on the floor. Timing stops if the elastic leaves the handle."
+      ]
+    ],
+    "question": "Short test flights are consistent, but the loop has a visible cut where it seats on the nose hook. What do you change before another launch?",
+    "answer": "Replace the damaged loop and smooth or replace the cutting edge, then repeat a low-tension retention check. Measure and log the relaxed length of the new loop. Old stretch settings do not establish the new loop’s behaviour.",
+    "sources": [
+      "G-RULE",
+      "G-CHECK",
+      "G-FIXED-TRIM",
+      "G-OVERVIEW"
+    ],
+    "figure": {
+      "file": "assets/diagrams/launch-hook.svg",
+      "alt": "Launch side view shows a captured rubber loop, rear-open aircraft hook and pull toward the nose.",
+      "caption": "During the pull, the loop bears toward the nose in the notch. The opening lets the loop slide to the rear as the glider passes the handle.",
+      "after_panel": 1,
+      "width_pt": 448,
+      "print_width_pt": 448
+    }
+  },
+  {
+    "id": "elg-options",
+    "chapter": "Build to the inspection envelope",
+    "title": "Compare fixed and flexible trailing surfaces",
+    "deck": "A reliable fixed wing is a useful control when you test a more flexible glider.",
+    "panels": [
+      [
+        "Choose what to vary",
+        "A solid balsa wing offers simple alignment and a visible twist check. A flapper uses a light, passively flexible rear wing region that responds differently under high speed and during the glide. The national event page links NFFS flapper designs. Check any particular build against the unchanged flight configuration definition and have the supervisor verify legality."
+      ],
+      [
+        "Compare build error modes",
+        "Fixed wings need matched dihedral, smooth joints and measured incidence. Flexible designs add equal flap response, hinge or skin stiffness and bonding checks. Use foam-safe adhesive where required. Look for permanent twist with the aircraft unloaded. Verify left and right response with equal gentle loads before any launch."
+      ],
+      [
+        "Set the smallest useful comparison",
+        "Use similar room height, timer method, launch origin and flight directions. First match the steady glide, then compare transition height, ceiling contact, and the central cluster of clean times for both devices. If a flexible design sometimes hangs up in transition, its single best flight is weak evidence for choosing it first."
+      ]
+    ],
+    "question": "A flexible-wing sample matches the fixed wing’s median time but has two bad transitions out of five, versus none on the fixed wing. What evidence would justify switching?",
+    "answer": "A repeat set with corrected symmetry or launch settings should show more stable transitions and a time or ceiling-clearance advantage. Keep the fixed glider as the lower-variance control while you test that change.",
+    "sources": [
+      "G-RULE",
+      "G-OVERVIEW",
+      "G-FIXED-TRIM",
+      "G-FLAPPER",
+      "G-FLAP-BUILD"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Design",
+        "Fast confidence check",
+        "Likely failure"
+      ],
+      "rows": [
+        [
+          "Fixed balsa",
+          "Level tail and matched tip rises",
+          "Twisted thin trailing edge"
+        ],
+        [
+          "Flexible rear surface",
+          "Compare equal tip deflection",
+          "Asymmetric flexibility or loose attachment"
+        ],
+        [
+          "Commercial kit",
+          "Check every unassembled joint and surface",
+          "Old rules or a forbidden preassembled part"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "elg-energy",
+    "chapter": "Measure the launch and trim the glide",
+    "title": "Separate stored energy from useful altitude",
+    "deck": "Stretch length sets a measured condition. The release also depends on rubber force, launch attitude and drag.",
+    "panels": [
+      [
+        "Log lengths consistently",
+        "Measure the relaxed length from the same two points on the installed loop used for stretched length. Extension is stretched minus relaxed, not the total length. Rubber of the same relaxed length can produce different tension after use or when its section changes. Identify the loop and avoid comparing unlike samples as though stretch were the only condition."
+      ],
+      [
+        "Worked energy estimate",
+        "For an illustrative loop, hypothetical force readings at extra lengths 0, 0.06 and 0.12 m are 0, 0.55 and 1.25 N. Trapezoids under that force–extension curve give 0.0705 J of work while stretching. On a 4.7 g glider, devoting all that work to gravitational height would add about 1.53 m. Only some becomes useful altitude. Elastic loss, drag, residual speed and transition consume the remainder."
+      ],
+      [
+        "Measure what goes into the flight",
+        "Retest weak stretch settings before adding more. A different bank can roll out with less height loss at the same extension. Using too much energy under a low beam can end a flight early even if the steady glide is excellent."
+      ]
+    ],
+    "question": "Two loops reach the same stretched length. One had a shorter relaxed length and a higher force throughout most of the pull. Can the trials be called equal launch-energy trials?",
+    "answer": "No. Compare the area under each force versus extension curve at the actual pull. The shorter relaxed length changes the extension and the stronger force raises work per unit of extension. Match the loop and condition or measure both curves.",
+    "sources": [
+      "G-FIXED-TRIM",
+      "G-WORK"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "W\\approx\\tfrac{0.06}{2}(0+0.55)+\\tfrac{0.06}{2}(0.55+1.25)=0.0705\\;\\mathrm{J}",
+        "mathml": "<mrow><mi>W</mi><mo>≈</mo><mfrac><mn>0.06</mn><mn>2</mn></mfrac><mo>(</mo><mn>0</mn><mo>+</mo><mn>0.55</mn><mo>)</mo><mo>+</mo><mfrac><mn>0.06</mn><mn>2</mn></mfrac><mo>(</mo><mn>0.55</mn><mo>+</mo><mn>1.25</mn><mo>)</mo><mo>=</mo><mn>0.0705</mn><mtext> J</mtext></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "elg-hands",
+    "chapter": "Measure the launch and trim the glide",
+    "title": "Use short hand glides to diagnose pitch",
+    "deck": "Repeat the same gentle release to tell a recurring trim fault from a poorly aimed throw.",
+    "panels": [
+      [
+        "Keep the reference view consistent",
+        "Use side video from outside the glide path. Release the wings level or at the planned shallow bank with slightly downward flight direction. Repeat before changing anything. Watch the nose relative to the path and see whether the glide lengthens smoothly or cycles through a nose-up slowdown and drop."
+      ],
+      [
+        "Correct one variable at a time",
+        "If stable low-power glides repeatedly pitch up and stall, add a small measured piece of nose clay and repeat. If they continually dive, verify the release and wing incidence before removing a little nose ballast or making a small stabilizer trim change. Check mass after each adjustment and repeat in still air."
+      ],
+      [
+        "Measure the change in balance",
+        "A 0.03 g piece at x = 8 mm applied to a 4.7 g glider that balanced at x = 134 mm moves the balance point about 0.80 mm forward. Rebalance on the datum jig. This small move can be enough to compare cleanly without overcorrecting."
+      ]
+    ],
+    "question": "The glider drops sharply only when thrown downward from your wrist. An otherwise identical second student gets a shallow glide. What evidence distinguishes launch error from trim?",
+    "answer": "Line up side-view footage by release and compare the release pitch and speed before moving ballast. If low, matched releases consistently produce the same dive across both students, investigate trim. A difference that follows the launcher points first to release technique.",
+    "sources": [
+      "G-FIXED-BUILD",
+      "G-FIXED-TRIM",
+      "G-NASA"
+    ]
+  },
+  {
+    "id": "elg-transition",
+    "chapter": "Measure the launch and trim the glide",
+    "title": "Trim the turn before increasing the launch",
+    "deck": "A stable climb should turn into a shallow orbit without a large drop at the top.",
+    "panels": [
+      [
+        "Record pitch and bank separately",
+        "Launch pitch is the incline of the fuselage line from horizontal at release. Launch bank is the amount of roll from wings level, with a direction. The natural glide direction comes from the hand-glide series. Start with a shallow, low-tension launch banked toward that direction and keep the room clear."
+      ],
+      [
+        "Identify the failing phase",
+        "Observed side and downrange views can distinguish a dive immediately after release, a high-speed roll during climb and a stall at the top. Raising the launch angle can hide lean during low-power trials and make the same transition worse with a stronger loop. Check symmetry and the launch angle separately. Change only one trim adjustment after a repeated effect."
+      ],
+      [
+        "Respond to the actual orbit",
+        "For a tight spiral, first inspect wing twist, yaw trim and weight differences. A smooth orbit has clearance on all sides and descends consistently. Challenge a wider circle only after recording the space it uses. A model that turns tightly usually gives up some lift margin in the bank."
+      ]
+    ],
+    "question": "At increasing stretch the glider reaches the same height but now loses two metres before entering its circle. Which phase would you tune?",
+    "answer": "Tune the transition. Hold the weaker known-safe stretch while comparing a small change in bank or pitch that matches the natural orbit. Record both peak and stable-glide entry height. Keep the setting that preserves entry altitude without introducing ceiling contact.",
+    "sources": [
+      "G-FIXED-TRIM",
+      "G-FLAPPER",
+      "G-NFFS-VIDEO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/phases.svg",
+      "alt": "Side views contrast a smooth climb into a glide with a sharp transition that loses height.",
+      "caption": "Peak and glide-entry height can change independently. Measure both before deciding that a higher launch improves duration.",
+      "after_panel": 1,
+      "width_pt": 448,
+      "print_width_pt": 448
+    }
+  },
+  {
+    "id": "elg-sink",
+    "chapter": "Measure the launch and trim the glide",
+    "title": "Measure sink rate during steady descent",
+    "deck": "A long flight depends on how high the sustainable glide begins and how slowly it descends.",
+    "panels": [
+      [
+        "Estimate from a consistent video view",
+        "Film a marked wall from one level, fixed camera position if the venue permits. Choose two readings during similar parts of the orbit, with consistent camera distance when possible. Estimate heights from fixed landmarks and note the uncertainty. Divide the difference, first height minus later height, by elapsed time. A changing camera view or rising air can corrupt the estimate."
+      ],
+      [
+        "Worked example",
+        "A steady segment drops from 5.4 m to 3.6 m in 6.0 s. Dividing 1.8 m by 6.0 s gives 0.30 m/s downward. From the later height, a constant 0.30 m/s implies about 12 more seconds. From 5.4 m it gives 18 seconds of steady glide. That extrapolation omits launch and transition."
+      ],
+      [
+        "Distinguish distance efficiency from endurance",
+        "A low glide angle indicates more horizontal travel per metre lost in a steady glide. The speed at that angle also matters for endurance. Estimate the actual downward velocity to compare time aloft. Orbit, air currents and near-floor effects can make the constant-rate estimate inaccurate."
+      ]
+    ],
+    "question": "Settings A and B enter steady glide at 5.0 m and 6.0 m. Their estimated sink rates are 0.25 and 0.35 m/s. Which is predicted to spend longer in steady descent?",
+    "answer": "A predicts 20 seconds, B about 17.1 seconds. B starts higher, but its higher sink rate more than offsets that height. Compare timed repeats before choosing the next official setting.",
+    "sources": [
+      "G-NASA",
+      "G-FIXED-TRIM"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "v_{\\mathrm{sink}}=\\frac{h_{\\mathrm{first}}-h_{\\mathrm{later}}}{\\Delta t}",
+        "mathml": "<mrow><msub><mi>v</mi><mtext>sink</mtext></msub><mo>=</mo><mfrac><mrow><msub><mi>h</mi><mtext>first</mtext></msub><mo>−</mo><msub><mi>h</mi><mtext>later</mtext></msub></mrow><mrow><mo>Δ</mo><mi>t</mi></mrow></mfrac></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "elg-room",
+    "chapter": "Measure the launch and trim the glide",
+    "title": "Calibrate to the room and its obstructions",
+    "deck": "Build a repeatable launch recipe for the lowest beam and the narrowest part of the flight path.",
+    "panels": [
+      [
+        "Measure what limits the flight",
+        "Read the announced ceiling and floor dimensions. Find lowered fixtures and note the allowed launch area. A 7.5 m room can still have a 6.8 m beam or a low light. Estimate uncertainty and leave clearance under the lowest relevant obstacle along the actual path."
+      ],
+      [
+        "Compare a measured direction change",
+        "Use a fixed launch point, relaxation length, extension, bank and pitch for at least three practice launches. Then change just one value. If peak heights scatter by 0.5 m, a target 0.1 m below an obstacle uses a margin far smaller than your measurement and launch variation. Recheck with the same string and angles marked on your notes."
+      ],
+      [
+        "Choose robust, legal flights",
+        "Keep a conservative setting with reliable transition and a second setting for clean air. Repeat the orbit test from a second allowed floor location if you can. Unofficial practice depends on the supervisor, yields to officials and stops in the final half-hour of the last event period. Declared trim flights during your six minutes can still proceed. Launch only when the shared path is clear."
+      ]
+    ],
+    "question": "A setting clears the center beam in two trials but clipped it once. Its clean times were 2 s longer than a setting that always cleared it. What should decide the first official flight?",
+    "answer": "Use the consistently clear setting unless fresh evidence shows the first risk is removed at the legal launch location. The third-best adjusted flight matters. A clip may cost much more than two seconds and can damage the glider before later runs.",
+    "sources": [
+      "G-RULE",
+      "G-FIXED-TRIM",
+      "G-NFFS-VIDEO"
+    ]
+  },
+  {
+    "id": "elg-evidence",
+    "chapter": "Measure the launch and trim the glide",
+    "title": "Time the visible phases of an observed flight",
+    "deck": "A released flight can show what to measure without setting a target for a different aircraft.",
+    "panels": [
+      [
+        "Use the released equipment examples",
+        "The national joint flight-event guide shows a lidless box and a small display glider around 0:17–0:40. Brian Turnbull’s NFFS overview shows multiple glider constructions and a close-up of a long lightweight tail boom around 9:45. These demonstrations help identify what to inspect before testing a device."
+      ],
+      [
+        "Read the continuous footage",
+        "In J&H Aerospace’s indoor demonstration, the glider leaves the launch fixture at about 0:03.2, is in a sustained banked glide by about 0:05, and reaches the carpet near 0:26. That gives about 23 seconds from release to landing. The camera pans and tilts, and the setup uses a stand. Use this clip to identify flight phases. Competition launches use the hand-supported handle described in the current rules."
+      ],
+      [
+        "Compare only what the evidence contains",
+        "A side or oblique camera can support timing but may lack a calibrated scale for altitude or flight-path radius. Use the published footage as a phase example. Make your own synchronized height and timing log on a legal competition-sized glider."
+      ]
+    ],
+    "question": "One video catches a high peak but loses the camera view before stable flight. Another follows the glider from a similar start height until it lands. Which recording lets you compare the loss at transition?",
+    "answer": "Use a recording with both the peak and the start of a steady glide visible from a calibrated view. Continuous flight time alone gives duration but cannot quantify an altitude loss without a usable height reference.",
+    "sources": [
+      "G-VIDEO",
+      "G-NFFS-VIDEO",
+      "G-FLIGHT"
+    ]
+  },
+  {
+    "id": "elg-log",
+    "chapter": "Measure the launch and trim the glide",
+    "title": "Record ten real flights with units",
+    "deck": "A complete record earns the 20% multiplier and gives you repeatable launch settings.",
+    "panels": [
+      [
+        "Record the required fields",
+        "Before competition, collect at least ten test flights. Record estimated or measured peak height, approximate relaxed length of the elastic, and flight time. Choose at least one additional parameter. Observed launch bank or extension helps separate the release from the glide. Put units on the column headings or with numeric values."
+      ],
+      [
+        "Make the record usable in the gym",
+        "Identify the glider and loop, note ceiling height and location, and mark the launch settings next to each duration. Retain short flights, contact and obvious stalls in the record. Flag a trim change with a brief note. An optional midpoint height or glide-entry height can save more time than a fifth untracked material change."
+      ],
+      [
+        "Check completeness at home",
+        "Compare the sheet against the official checklist. A complete log gives ×1.2, a partial log ×1.1, and no log ×1.0. The supervisor checks the record and returns it. Use the extra column to make a different setting reproducible, such as a 12 cm extension rather than a shorthand with no measurement."
+      ]
+    ],
+    "question": "There are 12 timed trial rows. All include peak height and launch bank, and the same loop’s relaxed length is listed in the header with units. Does every row have four recorded variables?",
+    "answer": "A single relaxed-length value can describe all trials if the sheet clearly applies it to those exact rows and no loop changed. For an unambiguous log, repeat the relaxed length for each flight or explicitly associate each row with a known loop and its recorded length. Check the four fields and units before check-in.",
+    "sources": [
+      "G-RULE",
+      "G-CHECK",
+      "G-BOOK"
+    ],
+    "worksheet": {
+      "id": "elg-trial-log",
+      "title": "Ten-flight test log",
+      "purpose": "Record actual prior flights. Use the last column for changes, contact, or an observed transition.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Session",
+          "fields": [
+            {
+              "label": "Flight site, ceiling or beam height, and glider ID",
+              "lines": 1
+            },
+            {
+              "label": "Elastic ID and method used to estimate height",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Flight measurements",
+          "columns": [
+            "Flight",
+            "Peak (m)",
+            "Relaxed elastic (cm)",
+            "Time (s)",
+            "Extension (cm)",
+            "Transition / notes"
+          ],
+          "widths": [
+            0.1,
+            0.14,
+            0.2,
+            0.13,
+            0.18,
+            0.25
+          ],
+          "rows": 10,
+          "row_height_pt": 27
+        },
+        {
+          "kind": "fields",
+          "title": "Repeatable setting",
+          "fields": [
+            {
+              "label": "Which setting cleared the ceiling and transitioned reliably?",
+              "lines": 1
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 4
+    }
+  },
+  {
+    "id": "elg-session",
+    "chapter": "Fly and score the tournament session",
+    "title": "Rehearse check-in and the corrected clock",
+    "deck": "The six-minute clock begins at handle return. The timer needs a clear declaration before each launch.",
+    "panels": [
+      [
+        "Present and recheck by hand",
+        "Bring the aircraft fully assembled in the box, then remove each one yourself for weighing. Present the launch handle and log, and have ballast ready for a scale difference. Only participants handle the gliders, and they should be able to explain the build and operation. Once inside the cordon, work without outside communication, assistance, or materials unless the supervisor permits materials. The supervisor may recheck fit, handle and mass after the flight period."
+      ],
+      [
+        "Redeploy from a short checklist",
+        "Decide who readies the next legal setting and who declares the launch and records the result. Declare official or trim before release. Silence counts as official. A flight started within the six minutes may land after the clock expires. A glider collision can qualify for an elected re-flight outside the six-minute limit."
+      ],
+      [
+        "Know how timers start and stop",
+        "Time begins when the model leaves the launching hand. It ends at the floor, when lift surfaces stop carrying the model, or when the supervisor ends the flight. If the elastic leaves the handle, timing ends. Three timers are encouraged and the official time is the median at the device’s precision. Avoid steering or outside assistance. Outside assistance ranks the team below all others under the competition rule."
+      ]
+    ],
+    "question": "A flight declared official begins at 5:58 and continues past 6:00. Three observers record 15.10, 14.91 and 15.04 s. What belongs on the score record?",
+    "answer": "Record 15.04 s, the median. The flight began within six minutes and is allowed to finish. If a collision occurs, tell the supervisor and follow the official election and recording of the re-flight.",
+    "sources": [
+      "G-RULE",
+      "G-CORRECT",
+      "G-CHECK"
+    ]
+  },
+  {
+    "id": "elg-scoring",
+    "chapter": "Fly and score the tournament session",
+    "title": "Select three legal times before applying a tie",
+    "deck": "The national November 5 clarification changes which flights can supply the best-three sum.",
+    "panels": [
+      [
+        "Rank the legal flights first",
+        "If at least three official flights are legal, count the three best legal times. If a competition-penalized flight must be used among the three, the national FAQ places the team in Tier 2. With two legal flights and a penalized third, teams cannot drop the third for a zero to retain Tier 1. The workbook released October 20 has global or glider-level flags and sorts all times entered; it does not implement this flight-specific selection itself."
+      ],
+      [
+        "Worked example with five official flights",
+        "With a complete log, times 15, 21, 13, 12 and 9 s become 18, 25.2, 15.6, 14.4 and 10.8 points. If flight 2 alone carries a competition penalty, count legal flights 1, 3 and 4 for 48.0 points. The longer penalized choice does not displace a legal flight."
+      ],
+      [
+        "Read the tiebreak boundary",
+        "With all clean flights, the longest unscored official Flight Score is the adjusted fourth-longest. In a mixed set, the FAQ settles the scored selection but does not specify the eligibility of an unused penalized flight for a tie. Keep both the best unused legal and penalized times for the supervisor to resolve."
+      ]
+    ],
+    "question": "The team has only 15, 21 and 13 s as official times. The 21 s flight has a competition penalty and the log is partial. What result follows from the FAQ?",
+    "answer": "Two legal times are available. The penalized flight is needed to fill the third score, yielding Tier 2. The sum 15 + 13 + 21 = 49 s becomes 53.9 points after multiplying by 1.1.",
+    "sources": [
+      "G-RULE",
+      "G-FAQ",
+      "G-BOOK",
+      "G-CHECK"
+    ]
+  },
+  {
+    "id": "elg-rehearsal",
+    "chapter": "Fly and score the tournament session",
+    "title": "Plan a five-launch rehearsal with room for recovery",
+    "deck": "Three strong legal flights matter. Save clock time for inspection, a short recovery and a later adjustment.",
+    "panels": [
+      [
+        "Use timed role practice",
+        "With a coach starting the clock on handle return, rehearse launching, calling the status and collecting the aircraft. For example, allow 50 seconds per official attempt including recovery. Five such cycles consume 250 of 360 seconds, leaving about 110 seconds for an initial trim, a small fix or a delayed path. Measure your actual cycle length."
+      ],
+      [
+        "Build a floor-ready sequence",
+        "Start with the glider and elastic that produced the highest clean third-best trial. Keep the second glider ready to fit its box and its own logged launch settings. After a poor launch, note the phase before adjusting. Keep active tools clear of the launch lane. Never rush a launch while someone is recovering a glider ahead."
+      ],
+      [
+        "Read the score rather than the headline flight",
+        "With the same multiplier, a group that repeatedly gives 16, 15 and 14 seconds supplies 45 seconds across the score. A nominally faster trim giving 23, 11 and 8 seconds supplies 42 seconds. Compare the best three in clean tournament-style sets, alongside the transition or collision history. This modeled log shows why the waiting time matters as well. A 60-second hold still leaves 100 seconds at 4:20, just enough for two 50-second cycles if the path clears. Use the largest margin for the settings that have been hardest to repeat."
+      ]
+    ],
+    "question": "After three good legal flights, a fourth setting has occasionally achieved a longer time but often clips a beam. What would make it a sensible fifth attempt?",
+    "answer": "Consider it only if the launch path is clear, the higher launch has demonstrated clearance under a comparable beam, and a failed attempt would leave your safely recorded three intact. Hold a proven lower recipe if the room or the measured spread still makes contact likely.",
+    "sources": [
+      "G-RULE",
+      "G-CORRECT",
+      "G-FAQ",
+      "G-FIXED-TRIM"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Time",
+        "Event",
+        "Recorded decision"
+      ],
+      "rows": [
+        [
+          "0:00",
+          "Handle returned",
+          "Use first glider and preselected low trim."
+        ],
+        [
+          "0:50",
+          "Trim finishes",
+          "Open official set with the repeatable setting."
+        ],
+        [
+          "3:20",
+          "Three officials complete",
+          "Preserve times during a 60 s lane hold."
+        ],
+        [
+          "4:20",
+          "100 s remaining",
+          "Two attempts fit if each cycle takes 50 s."
+        ]
+      ]
+    },
+    "worksheet": {
+      "id": "elg-competition",
+      "title": "Six-minute rehearsal card",
+      "purpose": "Choose the first official setting from actual test flights, then track the in-period results.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Before handle return",
+          "fields": [
+            {
+              "label": "Room restriction, first recipe and backup glider",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Declared launches",
+          "columns": [
+            "Flight",
+            "Glider",
+            "Official / trim",
+            "Median (s)",
+            "Contact / changes"
+          ],
+          "widths": [
+            0.1,
+            0.12,
+            0.21,
+            0.18,
+            0.39
+          ],
+          "rows": 6,
+          "row_height_pt": 31
+        },
+        {
+          "kind": "fields",
+          "title": "After the window",
+          "fields": [
+            {
+              "label": "Three counted official times and log multiplier",
+              "lines": 1
+            },
+            {
+              "label": "Setting to repeat or revise",
+              "lines": 1
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 4
+    }
+  }
+]

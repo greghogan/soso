@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 245" role="img" aria-labelledby="title desc">
+ <title id="title">Three neighboring strands in the ubiquitin beta sheet</title>
+ <desc id="desc">Left arrow points from residue 10 down to 17. Middle points from 1 up to 7. Right points from 64 up to 72. The 1–7 strand is between the other two in the folded sheet. Loops, length and spacing are not shown to scale.</desc>
+ <rect width="640" height="245" fill="#fff"/>
+ <g fill="#dbe7ef" stroke="#142d3b" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M108 65h38v81h13l-32 31-32-31h13z"/>
+  <path d="M301 177h38V96h13l-32-31-32 31h13z"/>
+  <path d="M494 177h38V96h13l-32-31-32 31h13z"/>
+ </g>
+ <g fill="#142d3b" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+  <text x="320" y="29" font-size="21" font-weight="bold">Three neighbors in the folded sheet</text>
+  <g font-size="17" font-weight="bold">
+   <text x="127" y="55">10</text><text x="127" y="200">17</text>
+   <text x="320" y="55">7</text><text x="320" y="200">1</text>
+   <text x="513" y="55">72</text><text x="513" y="200">64</text>
+  </g>
+  <text x="320" y="230" font-size="16">Tail → tip follows sequence. Loops omitted; not to scale.</text>
+ </g>
+</svg>

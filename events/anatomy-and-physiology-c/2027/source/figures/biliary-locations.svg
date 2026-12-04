@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 382" width="900" height="382" font-family="DejaVu Sans" role="img" aria-labelledby="title">
+<title id="title">Three locations of gallstone effects in the biliary system</title>
+<rect width="900" height="382" fill="#fbfdfb"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#263c3f"/></marker></defs>
+<g fill="none" stroke="#31727b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+<path d="M198 61L301 105L400 62M301 105V288L355 324"/>
+<path d="M301 171Q241 169 210 154L182 134"/>
+</g>
+<path d="M180 135Q135 157 112 130Q89 107 116 79Q135 65 157 83Q173 95 180 135Z"
+      fill="#dce9e6" stroke="#31727b" stroke-width="4"/>
+<path d="M351 304Q404 309 417 366M355 324Q386 327 391 367" fill="none" stroke="#aa7661" stroke-width="5" stroke-linecap="round"/>
+<path d="M293 181V282" fill="none" stroke="#263c3f" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M225 154H283" fill="none" stroke="#263c3f" stroke-width="2.4" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<g stroke="#8f4038" fill="#ffede1" stroke-width="4">
+<circle cx="181" cy="135" r="9"/><circle cx="207" cy="151" r="11"/><circle cx="301" cy="239" r="9"/>
+</g>
+<g fill="#17343c" font-size="21">
+<text x="109" y="57">Gallbladder</text><text x="262" y="42">Liver ducts</text>
+<text x="316" y="134">Common hepatic duct</text><text x="316" y="239">Common bile duct</text>
+<text x="414" y="341">Duodenum</text>
+<g font-weight="700" font-size="20">
+<text x="146" y="167">1</text><text x="213" y="123">2</text><text x="275" y="246">3</text>
+</g>
+<path d="M568 93H863M568 176H863M568 259H863" stroke="#b4c7c8" stroke-width="1.4"/>
+<text x="572" y="123" font-weight="700">1 · Outlet obstruction</text><text x="572" y="151">Gallbladder can inflame.</text>
+<text x="572" y="206" font-weight="700">2 · Pressure from outside</text><text x="572" y="234">An impacted stone compresses.</text>
+<text x="572" y="289" font-weight="700">3 · Stone in the main duct</text><text x="572" y="317">Flow is blocked from inside.</text>
+</g>
+</svg>

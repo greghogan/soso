@@ -1,0 +1,64 @@
+[
+  {
+    "id": "R01",
+    "title": "Science Olympiad 2027 Division C Rules, Thermodynamics C57–C59",
+    "url": "https://www.soinc.org/rules-2027",
+    "locator": "2027 Division C manual, §§1–6"
+  },
+  {
+    "id": "R04",
+    "title": "Official 2027 Thermodynamics C clarifications",
+    "url": "https://www.soinc.org/book/export/html/222",
+    "locator": "Division C Thermodynamics, including the November 30, 2026 cup-paint ruling"
+  },
+  {
+    "id": "R10",
+    "title": "Science Olympiad 2019 Division C Rules, Thermodynamics",
+    "url": "https://api-static.ctlglobalsolutions.com/science/SO_C_2019.pdf",
+    "locator": "C36–C37"
+  },
+  {
+    "id": "R-2019-FL",
+    "title": "2019 North Florida Regional Thermodynamics C official answer key",
+    "url": "https://scioly.org/tests/files/thermodynamics_2019_c_uflorida_key.pdf",
+    "locator": "Questions 31–34 indicate multi-step calorimetry; referenced for task format"
+  },
+  {
+    "id": "R-2019-NC-C",
+    "title": "2019 North Carolina Regional Thermodynamics C test and key",
+    "url": "https://ncscienceolympiad.ncsu.edu/wp-content/uploads/2019/04/2019ThermoCRegionalsforWeb.pdf",
+    "locator": "Written test on pp. 3–7 and key on pp. 9–10",
+    "author": "North Carolina Science Olympiad"
+  },
+  {
+    "id": "R-2018-NC-C",
+    "title": "2018 North Carolina State Thermodynamics C test and key",
+    "url": "https://ncscienceolympiad.ncsu.edu/wp-content/uploads/2018/08/2018-Thermodynamics-State-C.pdf",
+    "locator": "Answer key on p. 1 and written test on pp. 2–6",
+    "author": "North Carolina Science Olympiad"
+  },
+  {
+    "id": "P-C-ENERGY",
+    "title": "OpenStax University Physics Volume 2, First Law of Thermodynamics",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+    "locator": "Work and heat sign convention, boundary work and state functions"
+  },
+  {
+    "id": "P-C-ENTHALPY",
+    "title": "OpenStax Chemistry 2e, Enthalpy",
+    "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+    "locator": "Constant-pressure heat and relation to internal energy"
+  },
+  {
+    "id": "P-C-ENTROPY",
+    "title": "OpenStax University Physics Volume 2, Entropy",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy",
+    "locator": "Reversible paths and reservoir entropy accounting"
+  },
+  {
+    "id": "P-C-NIST",
+    "title": "NIST Chemistry WebBook SRD 69, saturated water properties",
+    "url": "https://webbook.nist.gov/cgi/fluid.cgi?TLow=80&THigh=120&TInc=10&Digits=5&ID=C7732185&Action=Data&Type=SatT&TUnit=C&PUnit=kPa&DUnit=kg%2Fm3&HUnit=kJ%2Fkg&WUnit=m%2Fs&VisUnit=uPa*s&STUnit=N%2Fm&RefState=DEF",
+    "locator": "Temperature, pressure and specific enthalpy columns for liquid and vapor, default reference state; checked November 30, 2026"
+  }
+]

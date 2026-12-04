@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="932" viewBox="0 0 720 932" role="img"><title>Two-layer physical model over a grid</title>
+<rect x="0" y="0" width="720" height="932" rx="0" fill="#152e47" stroke="#152e47" stroke-width="2"/>
+<path d="M45.00 203.00L675.00 203.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 241.00L675.00 241.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 279.00L675.00 279.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 317.00L675.00 317.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 355.00L675.00 355.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 393.00L675.00 393.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 431.00L675.00 431.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 469.00L675.00 469.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 507.00L675.00 507.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 545.00L675.00 545.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 583.00L675.00 583.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 621.00L675.00 621.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 659.00L675.00 659.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 697.00L675.00 697.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 735.00L675.00 735.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M45.00 198.00L45.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M87.00 198.00L87.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M129.00 198.00L129.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M171.00 198.00L171.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M213.00 198.00L213.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M255.00 198.00L255.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M297.00 198.00L297.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M339.00 198.00L339.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M381.00 198.00L381.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M423.00 198.00L423.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M465.00 198.00L465.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M507.00 198.00L507.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M549.00 198.00L549.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M591.00 198.00L591.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M633.00 198.00L633.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<path d="M675.00 198.00L675.00 740.00" fill="none" stroke="#30536a" stroke-linecap="round" stroke-width="1"/>
+<polyline points="162.00,562.00 308.00,576.00 454.00,590.00 475.00,516.00 329.00,502.00 183.00,488.00 204.00,414.00 350.00,428.00" fill="none" stroke="#7aa9c3" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350.00 428.00L392.00 329.00" fill="none" stroke="#b2c0cc" stroke-linecap="round" stroke-width="10"/>
+<polyline points="392.00,329.00 371.00,403.00 517.00,417.00 496.00,491.00 350.00,477.00 204.00,463.00 225.00,389.00" fill="none" stroke="#9bd0bf" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="162.00" cy="562.00" r="10" fill="#f2d6a7" stroke="#152e47" stroke-width="2"/>
+<circle cx="308.00" cy="576.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="454.00" cy="590.00" r="7" fill="#f2d6a7" stroke="#152e47" stroke-width="2"/>
+<circle cx="475.00" cy="516.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="329.00" cy="502.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="183.00" cy="488.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="204.00" cy="414.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="350.00" cy="428.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="392.00" cy="329.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="371.00" cy="403.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="517.00" cy="417.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="496.00" cy="491.00" r="7" fill="#f2d6a7" stroke="#152e47" stroke-width="2"/>
+<circle cx="350.00" cy="477.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="204.00" cy="463.00" r="7" fill="#d6eae9" stroke="#152e47" stroke-width="2"/>
+<circle cx="225.00" cy="389.00" r="10" fill="#f2d6a7" stroke="#152e47" stroke-width="2"/>
+</svg>

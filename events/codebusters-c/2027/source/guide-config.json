@@ -1,0 +1,75 @@
+{
+  "name": "Codebusters C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "codebusters-study.json",
+      "Study guide",
+      "Recover missing keys, test competing decodes and score a timed packet."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/codebusters-c-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Which clues can determine a whole alphabet?"
+  },
+  "cover_purposes": {
+    "study": "Reconstruct cipher keys, compare candidate decodes and rehearse a full team packet."
+  },
+  "interactive_descriptions": {
+    "study": "Make a reproducible Regional or State/National packet with student pages, practice tables and a coach scorecard."
+  },
+  "introduction": "Use the rules, the worked deductions and the original mock to practice choosing and checking a decode.",
+  "compact_print_sources": true,
+  "models": [
+    {
+      "path": "interactives/full-mock.html",
+      "title": "Generate a Division C practice test",
+      "description": "Make a reproducible Regional or State/National packet with student pages, practice tables and a coach scorecard."
+    }
+  ],
+  "interactive_runtime": [
+    "../../codebusters-b/2027/source/interactives/runtime/baconian-24.js",
+    "../../codebusters-b/2027/source/interactives/runtime/baconian.js",
+    "../../codebusters-b/2027/source/interactives/runtime/checkerboard.js",
+    "../../codebusters-b/2027/source/interactives/runtime/classical-warmups.js",
+    "../../codebusters-b/2027/source/interactives/runtime/complete-columnar.js",
+    "../../codebusters-b/2027/source/interactives/runtime/cryptarithms.js",
+    "../../codebusters-b/2027/source/interactives/runtime/english-substitution.js",
+    "../../codebusters-b/2027/source/interactives/runtime/fractionated-morse-fixtures.js",
+    "../../codebusters-b/2027/source/interactives/runtime/fractionated-morse.js",
+    "../../codebusters-b/2027/source/interactives/runtime/full-mock.css",
+    "../../codebusters-b/2027/source/interactives/runtime/full-mock.js",
+    "../../codebusters-b/2027/source/interactives/runtime/homophonic-mock.js",
+    "../../codebusters-b/2027/source/interactives/runtime/mock-profiles.js",
+    "../../codebusters-b/2027/source/interactives/runtime/mock-reference-data.js",
+    "../../codebusters-b/2027/source/interactives/runtime/nihilist-fixtures.js",
+    "../../codebusters-b/2027/source/interactives/runtime/nihilist-state.js",
+    "../../codebusters-b/2027/source/interactives/runtime/nihilist.js",
+    "../../codebusters-b/2027/source/interactives/runtime/porta-state.js",
+    "../../codebusters-b/2027/source/interactives/runtime/porta.js",
+    "../../codebusters-b/2027/source/interactives/runtime/regional-mock.js",
+    "../../codebusters-b/2027/source/interactives/runtime/xenocrypt.js",
+    "source/interactives/runtime"
+  ],
+  "source_imports": [
+    {
+      "file": "events/codebusters-b/2027/source/source-registry.json",
+      "ids": [
+        "R02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S-CB-TABLES",
+        "P-CB-2027"
+      ]
+    }
+  ]
+}

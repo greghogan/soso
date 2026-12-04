@@ -1,0 +1,84 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Codebusters B14–15; allowed equipment, formats and scoring"
+    },
+    {
+      "id": "R02",
+      "title": "Codebusters scorekeeper example",
+      "url": "https://toebes.com/codebusters/TestAnswers.html?test=1",
+      "locator": "Toebes sample answer key, timing and full-credit marked bonus"
+    },
+    {
+      "id": "S02",
+      "title": "Codebusters B event page",
+      "url": "https://www.soinc.org/codebusters-b",
+      "locator": "National event resources and historical samples"
+    },
+    {
+      "id": "S03",
+      "title": "Fractionated Morse",
+      "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/FractionatedMorse.pdf",
+      "locator": "American Cryptogram Association format and triplets"
+    },
+    {
+      "id": "S04",
+      "title": "Homophonic",
+      "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/Homophonic.pdf",
+      "locator": "American Cryptogram Association four rotated rows"
+    },
+    {
+      "id": "S05",
+      "title": "Complete Columnar Transposition",
+      "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/CompleteColTransposition.pdf",
+      "locator": "American Cryptogram Association complete rectangle"
+    },
+    {
+      "id": "S06",
+      "title": "Porta",
+      "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/Porta.pdf",
+      "locator": "American Cryptogram Association reference table"
+    },
+    {
+      "id": "S07",
+      "title": "Nihilist Substitution",
+      "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/NihilistSubstitution.pdf",
+      "locator": "American Cryptogram Association square and compact sums"
+    },
+    {
+      "id": "S08",
+      "title": "Codebusters test writer guidance",
+      "url": "https://toebes.com/codebusters/TestGuidance.html",
+      "locator": "Practice formats and crib selection"
+    },
+    {
+      "id": "S09",
+      "title": "Checkerboard",
+      "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/Checkerboard.pdf",
+      "locator": "American Cryptogram Association row/column conventions"
+    },
+    {
+      "id": "S-CB-TABLES",
+      "title": "2027 Division B practice resource tables",
+      "url": "https://ncc.toebes.com/codebusters/Samples/2027_Div_B_Resource.pdf",
+      "author": "John Toebes",
+      "locator": "Page 1, 24-cell Baconian and Porta tables; page 2, English and Spanish frequency values"
+    },
+    {
+      "id": "P-CB-2027",
+      "title": "2027 Homophonic practice",
+      "url": "https://toebes.com/codebusters/TestManage.html?importURL=Samples/2027_Homophonic_Practice.json",
+      "author": "John Toebes",
+      "locator": "Located-crib and supplied-key-letter practice forms"
+    },
+    {
+      "id": "R-2026-CODEBUSTERS",
+      "title": "2026 Division B Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "locator": "Codebusters B13–14, equipment and marked-bonus rules"
+    }
+  ]
+}

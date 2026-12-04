@@ -1,0 +1,65 @@
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_COMMIT_REF_PROTECTED == "true" && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web")'
+
+stages: [test, deploy]
+
+default:
+  image: python:3.12-slim-trixie
+  before_script:
+    - apt-get update -qq
+    - apt-get install -y -qq --no-install-recommends ca-certificates git make nodejs
+    - python -m pip install --quiet --no-cache-dir uv==0.13.9
+
+check-sources:
+  stage: test
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+  script:
+    - make check
+
+verify-asset-backup:
+  stage: test
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_COMMIT_REF_PROTECTED == "true" && $CI_PIPELINE_SOURCE == "web"'
+      when: manual
+      allow_failure: true
+  id_tokens:
+    SOSO_GITLAB_OIDC_TOKEN:
+      aud: sts.amazonaws.com
+  script:
+    - uv run --locked python -m soso.assets.asset_gitlab_ci --verify
+
+publish-soso:
+  stage: deploy
+  timeout: 45 minutes
+  tags: [saas-linux-medium-amd64]
+  resource_group: soso-pages
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_COMMIT_REF_PROTECTED == "true" && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web")'
+  services:
+    - name: docker:28-dind
+      alias: docker
+  variables:
+    DOCKER_HOST: tcp://docker:2375
+    DOCKER_TLS_CERTDIR: ""
+    FF_NETWORK_PER_BUILD: "true"
+    HEALTHCHECK_TCP_PORT: "2375"
+    SOSO_BUILD_WORK_DISK: "1"
+  id_tokens:
+    SOSO_GITLAB_OIDC_TOKEN:
+      aud: sts.amazonaws.com
+  cache:
+    key: soso-encrypted-originals-build-v1
+    paths:
+      - build/soso-encrypted-originals/
+  script:
+    - apt-get install -y -qq --no-install-recommends docker.io
+    - docker info
+    - uv run --locked python -m soso.assets.asset_gitlab_ci
+    - unset SOSO_GITLAB_OIDC_TOKEN SOSO_ASSET_CACHE_KEY
+    - make
+    - make check CANDIDATES=build/candidates
+  pages:
+    publish: build/site

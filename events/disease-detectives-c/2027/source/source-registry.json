@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "id": "DD-RULE-C",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "C22–C23"
+    },
+    {
+      "id": "DD-GEORGIA",
+      "title": "Heat Policy Revision for Georgia High School Football Practices Based on Data-Driven Research",
+      "author": "Earl R. Cooper and colleagues",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7384466/",
+      "locator": "Table 3, prepolicy and postpolicy periods"
+    },
+    {
+      "id": "DD-RE",
+      "title": "Rt: Estimating the Direction of Disease Transmission",
+      "author": "CDC Center for Forecasting and Outbreak Analytics",
+      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/modeling-handbook/mh-rt.html",
+      "locator": "Interpretation of the effective and basic reproduction numbers"
+    }
+  ]
+}

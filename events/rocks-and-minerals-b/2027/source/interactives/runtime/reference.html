@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specimen index and practice · Rocks and Minerals B</title><link rel="stylesheet" href="reference.css">
+<script src="reference.js" defer></script></head>
+<body><header><nav aria-label="Guide navigation"><a href="../index.html">Guide home</a> <a href="../study-guide.html">Study guide</a></nav></header>
+<main><h1>Specimen index and practice</h1>
+<nav class="jump" aria-label="On this page"><a href="#practice">Practice stations</a><a href="#index">Specimen index</a></nav>
+<section id="practice"><h2>Practice stations</h2><p>Open source links after answering if you want to keep the specimen names hidden.</p>@@STATIONS@@</section>
+<section id="index"><h2>Specimen index</h2><p>Use <strong>Photos only</strong> to browse illustrated entries. An image shows one example, not the range of appearances or a measured property. State and National entries start at State. Supplied clues marks entries individually flagged for extra evidence. Other samples may also come with clues if needed. Either name in a roster slash pair is accepted for identification. Follow-up questions can distinguish the materials. Check the <a href="https://soinc.org/rules-2027">official list</a> for competition scope.</p>
+<form id="filters" hidden>
+<label>Search clues or names <input id="search" name="q" type="search" placeholder="e.g. red-brown streak"></label>
+<label>Specimen <select id="type" name="type"><option value="">All specimens</option><option value="mineral">Minerals and related silica</option><option value="rock">Rocks</option></select></label>
+<label>Scope <select id="tier" name="tier"><option value="">All entries</option><option value="0">All levels</option><option value="1">State and National only</option></select></label>
+<label class="checkbox"><input id="photos-only" name="illustrated" type="checkbox"> Photos only</label>
+<button type="reset">Clear filters</button></form>
+<p id="count" role="status"></p>
+<div id="entries">@@SPECIMENS@@</div></section>
+</main><footer>Rocks and Minerals B. Not affiliated with or endorsed by Science Olympiad.</footer>
+</body></html>

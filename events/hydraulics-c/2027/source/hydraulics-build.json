@@ -1,0 +1,150 @@
+{
+  "lesson_imports": {
+    "hydraulics": "events/hydraulics-b/2027/source/hydraulics-build.json"
+  },
+  "lessons": [
+    {
+      "id": "hyd-fixture",
+      "chapter": "Rules and mechanism",
+      "title": "Lay out a battery field you can repeat",
+      "deck": "The start, finish and goal all use the front midpoint as their origin.",
+      "panels": [
+        [
+          "Mark the practice field",
+          "Use a smooth board at least 55 × 55 cm and one-inch masking tape. Put a 25.0 cm square for the device on the surface and locate the midpoint of its front edge. Draw the start and finish rays at 45° for Regional or State practice and 60° for National practice. Mark both rays for at least 30 cm. On the finish ray, the segment from 10 to 20 cm is one side of the 10 cm goal square. Build the other three sides outside the wedge toward the finish zone."
+        ],
+        [
+          "Measure footprints and vary the obstacle",
+          "A partner places four upright 9 V cells or dimension-matched practice blocks on the start line. The nearest edge is at least 3 cm from the box and the farthest is at most 30 cm along the start line, with at least 3 cm of empty tape between batteries. Rotate footprints and change which battery is marked unmovable. One representative Energizer 522 is typically 45 g and up to 26.5 × 17.5 × 48.5 mm. Tournament items are supplied by the supervisor."
+        ],
+        [
+          "Check construction boundaries",
+          "The device must support itself. In the hands-off ready position, the contact footprint stays within the box, except the handheld controls and tubes. Overhanging parts can extend beyond it, and the device may touch outside after the run starts. Never damage, mark or leave residue on the surface. Be able to explain and, if asked, disassemble the device."
+        ],
+        [
+          "2027 trial format",
+          "The national 2027 device requirements match Division B. This is the first national Hydraulics C entry in the available manuals. Check your tournament instructions before rehearsing a local format."
+        ]
+      ],
+      "question": "Your teammate puts battery centers 3.0 cm apart. Is the layout valid? Where do you measure the required spacing?",
+      "answer": "Measure the open space from one footprint to the next along the start tape. A center spacing of 3.0 cm leaves less than 3.0 cm of open space. Check the extents of the nearest and farthest footprints too.",
+      "sources": [
+        "HY-RULES",
+        "HY-CELL",
+        "HY-POLICY"
+      ],
+      "figure": {
+        "file": "../../hydraulics-b/2027/source/figures/hyd-field.svg",
+        "alt": "Device box and field rays, four start batteries and the goal square.",
+        "caption": "The two goal corners on the finish tape are 10 and 20 cm from the front midpoint. Measure clear gaps between battery footprints.",
+        "print_width_pt": 444,
+        "height_pt": 190,
+        "after_panel": 1
+      }
+    },
+    {
+      "id": "hyd-architecture",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-deck",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-reach",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-sweep",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-fill",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hydc-routing",
+      "chapter": "Assemble and calibrate",
+      "title": "Use flow calculations to choose a first tube comparison",
+      "deck": "Compare the loss of a straight stretch before troubleshooting the whole linkage.",
+      "panels": [
+        [
+          "Two plausible routings",
+          "Suppose a circuit needs 1.50 mL/s of water. A 0.35 m route with a 2.0 mm inside bore is compact and easy to secure. An alternative is a 0.50 m route with a 3.0 mm bore and gentler bends. At density 1000 kg/m³ and viscosity 0.0010 Pa·s, the mean speeds are about 0.48 and 0.21 m/s. Reynolds numbers are about 955 and 637. A first laminar comparison is reasonable for smooth fully developed flow."
+        ],
+        [
+          "The size tradeoff at the same flow",
+          "The calculated pressure drops are 1.34 kPa and 0.377 kPa. The longer, wider route lowers modeled straight-tube loss by about 0.96 kPa. The actual hand-force difference depends on bore, seals, couplings and linkage, and may be small. At a control area of 200 mm², 0.96 kPa alone corresponds to only about 0.19 N. A smaller connector could erase the advantage."
+        ],
+        [
+          "Measure both rate and lost travel",
+          "Compare with the same syringes, orientation, load and fluid temperature. Keep both circuits sealed and use a marked control displacement over a fixed time. Record follower travel, initial lag, drift during a hold and signs of pinching throughout sweep. The longer tube needs more water and may flex more. Decide using repeatable loaded travel and release behavior. Once a circuit is selected, make the final water fill before impound."
+        ]
+      ],
+      "question": "The wider route gives a faster smooth stroke, but the pusher lags more when you reverse. Does it win this comparison?",
+      "answer": "It reduces one rate-dependent cost but worsens another operating requirement. Test whether delayed reversal causes an approach or obstacle miss in identical layouts. Watch for tube expansion and trapped air by comparing held and reversed positions. A faster sweep is useful only when the team can place the pusher reliably.",
+      "sources": [
+        "HY-RULES",
+        "HY-FLOW"
+      ],
+      "model": {
+        "path": "interactives/tube-losses.html",
+        "label": "Use the offline comparison to quantify the ideal loss and check the regime."
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "hyd-repeat",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-alternatives",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-run",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hydc-dry-run",
+      "chapter": "Rehearse and improve",
+      "title": "Call the return path before a battery run",
+      "deck": "Trace a dry route on the 60° field before risking an unmovable penalty.",
+      "panels": [
+        [
+          "Run a tape rehearsal",
+          "Set mock centers at 49, 119, 184 and 268 mm along the start tape. Footprints extend no more than 16 mm to either side. Mark the 119 mm cell. Trace full retraction from the finish, swing behind a target, extend and push. Check for drift along the arm, then verify full clearance, orientation and an untouched marked cell."
+        ],
+        [
+          "Questions",
+          [
+            "Choose a target and state what would qualify it for a clean finish.",
+            "The dial shows 14 mm retracted, but the tip clips a mock cell. What two clearances will you check?",
+            "Calculate the near and far limits and the minimum gap between each pair."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "One defensible approach is to clear the 184 mm cell and check whether the pusher can reach a stable finish without shifting the nearby 119 mm marked cell, then choose a goal attempt separately. At 184 mm the battery sits near the far side of the goal’s 100–200 mm interval, so check clearance after rotating its footprint. A finish needs the entire cell across the finish line with no part touching that line or the device box. Only then count upright and goal credit.",
+            "Check the actual swept path of the pusher face during reversal, under the weight and side load that sag the carriage. A 14 mm indicated radius may hide play, an incorrect zero, or a finger that projects past the pin. Measure the radial and vertical clearance between the nearest mock footprint and the low finger as it arcs back. Check the obstacle’s tape placement separately. Repeat first with a stationary mock or scale outline, without an actual timed score.",
+            "The nearest footprint starts at or beyond 49 − 16 = 33 mm, and the farthest ends at or before 268 + 16 = 284 mm. The gap lower bounds are 70 − 32 = 38 mm, 65 − 32 = 33 mm and 84 − 32 = 52 mm. All are at least 30 mm. The true gaps may be larger for a narrower projection."
+          ]
+        ]
+      ],
+      "question": "The 184 mm cell is upright past the finish line, but one corner still touches the tape. Can you count it?",
+      "answer": "Wait until the entire footprint has moved off the tape into the finish zone and is clear of the device box. Upright posture alone does not satisfy the finish criterion.",
+      "sources": [
+        "HY-RULES"
+      ]
+    },
+    {
+      "id": "hyd-score",
+      "include": "hydraulics"
+    },
+    {
+      "id": "hyd-score-virginia",
+      "include": "hydraulics"
+    }
+  ]
+}

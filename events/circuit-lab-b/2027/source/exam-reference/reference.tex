@@ -1,0 +1,207 @@
+\RequirePackage{fix-cm}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.58in,top=.52in,bottom=.63in,footskip=23pt]{geometry}
+\usepackage{amsmath,array,tabularx,tikz,multicol}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Circuit Lab B}{2027}{5}{circuit-lab-b}
+\examindexfooter
+\hypersetup{pdftitle={Circuit Lab B 2027: Exam reference}}
+\setlength{\parskip}{4pt}
+\setlength{\columnsep}{24pt}
+\setlength{\emergencystretch}{12pt}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\entry}[2]{\par\textbf{#1}\enspace #2\par}
+\newcommand{\formula}[1]{\par\(\displaystyle #1\)\par}
+\newcommand{\parttab}[2]{\hyperlink{circuit-tab-#1}{\textbf{#1. #2}}}
+\begin{document}
+\fontsize{11.2}{14}\selectfont
+\raggedright
+\examheading{1 · Meter and circuit index}{Probe connections · DC networks · Fault diagnosis}
+\begin{tabularx}{\linewidth}{@{}p{.32\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{Station clue}&\textbf{Where to look}\\\hline
+Two probes, unknown resistor, circuit fault & Below: meter and topology. \parttab{2}{Power and devices}: chargers, LEDs, protection and switches.\\
+Truth table, bits, gate diagram & \parttab{3}{Logic}: truth tables, NAND/NOR, adders and multiplexers.\\
+Static force, field direction, discovery & \parttab{4}{Charge, fields and history}: Coulomb, units and investigators.\\
+Bridge, shared branch, loop & \parttab{5}{Network analysis}: State/National junction and loop balances.\\\hline
+\end{tabularx}
+
+\begin{multicols}{2}
+\examsection{Choose the meter connection}
+\entry{\href{https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters}{DC volts}}{Black in COM is the reference. Red in the voltage input reads red minus black. Connect across both nodes.}
+\entry{DC current}{Power off before opening the branch or moving leads. Insert the meter in series on the proper fused input and range. Never bridge the source in current mode.}
+\entry{\href{https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance}{Resistance or continuity}}{Power off. Isolate the component from other paths. Compare low readings with shorted leads. A beep indicates resistance below the meter’s threshold.}
+\entry{Infer branch current}{Measure the drop across a known resistor and use \(I=V_R/R\).}
+\entry{Meter loading}{In voltage mode use \(R\parallel R_{\rm in}\) for the measured divider resistor. Current mode adds series resistance.}
+
+\examsection{Draw the electrical nodes}
+\entry{Node}{Points joined by an uninterrupted conductor. Check supply rails for a break.}
+\entry{\href{https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel}{Series}}{One path through both parts with no conducting side branch: \(R_{\rm eq}=R_1+R_2\).}
+\entry{Parallel}{Two shared endpoints: \(1/R_{\rm eq}=\sum_i1/R_i\). For two parts: \(R_{\rm eq}=R_1R_2/(R_1+R_2)\).}
+\entry{Tolerance}{If each part is within \(\pm t\) of nominal as a percentage, so is the equivalent.}
+\entry{Open or bypass}{An open can have voltage with zero current. An ideal wire can carry current with zero drop.}
+\columnbreak
+\examsection{Unknown from voltage only}
+\formula{R_x=R_{\rm ref}\frac{|V_x|}{|V_{\rm ref}|}}
+This uses two drops in a single series path. Check that the known drop is resolved and that no branch steals current. A sum of drops matching the supply does not prove there was no bypass.
+\entry{Check units}{V divided by k\(\Omega\) gives mA. Convert prefixes before adding quantities. Do not round intermediate values to the requested final precision.}
+
+\examsection{A divider that is not dividing}
+For the pattern supply +, upper resistor, node M, lower resistor, supply −:
+\entry{M near positive}{One candidate is a short around the upper resistor; another is an open lower path.}
+\entry{M near negative}{One candidate is a short around the lower resistor; another is an open upper path.}
+\entry{Discriminate}{Check the loaded supply first. Disconnect it, then probe the two board nodes across the suspect resistor without moving its jumper or lifting a lead. Disconnect any other path between those nodes first. Near the shorted-lead reading suggests a bypass; a normal value shifts attention to the other path.}
+\entry{Two equal terminals}{Equal voltages are not proof of a working connection. Identify a condition under which your two proposed faults predict different readings.}
+\end{multicols}
+\clearpage
+\hypertarget{circuit-tab-2}{}
+\examheading{2 · Power and devices}{Power labels · Silicon junctions · Comparisons at a glance}
+\begin{multicols}{2}
+\examsection{Power, energy and charge}
+\formula{I=\frac{\Delta Q}{\Delta t},\qquad V=\frac{\Delta E}{Q},\qquad V_R=IR}
+\formula{P=VI=I^2R=V_R^2/R,\qquad E=P\,t}
+The resistor forms of \(P\) use the current and drop of that same resistor. \(1\,\mathrm{Wh}=3600\,\mathrm J\); \(1\,\mathrm{Ah}=3600\,\mathrm C\).
+\entry{Which current?}{Sum branch currents for source power. In a one-loop series circuit count the shared current only once.}
+\entry{\href{https://www.ti.com/lit/eb/slyy228/slyy228.pdf}{USB charger}}{Take voltage times accepted current at one negotiated setting. Do not add one port's alternative settings. Multiply battery Ah by its nominal volts for approximate Wh. Divide that by battery-side power, \(\eta P_{\rm in}\), for hours. If power varies by interval, add times, not powers.}
+\entry{\href{https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current}{AC versus DC}}{AC periodically reverses current; a battery supplies DC at fixed polarity. A charger can take AC input and supply DC output. Either kind can be hazardous; circuit and exposure matter.}
+\examsection{\href{https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf}{Silicon diode and LED}}
+\entry{Forward bias}{p-side more positive than n-side. A smaller carrier barrier allows current to increase rapidly.}
+\entry{Reverse bias}{Barrier and depletion region grow; small leakage below breakdown. A forward-voltage estimate is not a universal threshold.}
+\entry{Use the resistor drop}{Each powered LED path needs current limiting. \(I\approx(V_{\rm supply}-\sum V_F)/R\) for a simple series path. If headroom is insufficient, do not infer negative forward current from this model.}
+\entry{Match brightness}{Electrical input is not light output. Check branch currents, then compare at the same angle and distance. Swap the LEDs with power off and see whether the difference follows the part.}
+\columnbreak
+\examsection{Which quantity triggers protection?}
+\entry{Overcurrent breaker or fuse}{Excess current can overheat the wiring. A fuse element melts and must be replaced; a resettable breaker can be reset after the fault is corrected. Trip time depends on device and current.}
+\entry{Ground-fault interrupter}{Compare outgoing and returning current magnitudes. The difference suggests an alternate return path, even when neither reading indicates overload.}
+\begin{tabularx}{\linewidth}{@{}rr>{\raggedright\arraybackslash}X@{}}
+\textbf{Out/A}&\textbf{Back/A}&\textbf{Clue}\\\hline
+6.000&6.000&Neither of these faults\\
+6.200&6.192&8 mA difference\\
+18.000&18.000&Overload if sustained on a 15 A circuit\\
+18.000&17.992&Overload and 8 mA difference\\\hline
+\end{tabularx}
+A device can combine both protection functions. An equal pair is not proof that a circuit is safe.
+\examsection{Relays: coil and load are separate}
+\begin{tikzpicture}[x=.83cm,y=.72cm,line width=.7pt]
+\draw (0,1) node[above]{Coil} -- (0,0) -- (1.4,0) -- (1.4,1) -- cycle;
+\draw[dashed] (1.4,.5) -- (3,.5) node[midway,above,scale=.75]{mechanical};
+\fill (3,.5) circle (2pt) node[below left,scale=.8]{COM};
+\fill (4.2,.82) circle (2pt) node[right,scale=.8]{NC};
+\fill (4.2,.22) circle (2pt) node[right,scale=.8]{NO};
+\draw (3,.5)--(4.2,.82);
+\end{tikzpicture}\par
+Normal means coil off. COM touches NC at rest and NO when energized for a nonlatching changeover relay. Follow each current loop separately.
+\examsection{Two-location control}
+An SPDT switch connects COM to one traveler. A source COM and a load COM, linked by two travelers, complete a path when both select the same traveler. If only one matching state works, test the other traveler and its contacts with power off.
+\end{multicols}
+\examsection{Fuse opening times: use both limits}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\textbf{Current in a 0.500 A fuse} & \textbf{\href{https://www.littelfuse.com/assetdocs/littelfuse_fuse_217_datasheet?assetguid=af55be94-c42e-41b1-ad43-e070e09443fe}{217 fast-acting}} & \textbf{\href{https://www.littelfuse.com/assetdocs/littelfuse_fuse_218_datasheet.pdf?assetguid=a96d72b7-5296-4815-88b4-98b2f6738874}{218 time-lag}}\\\hline
+0.750 A \((150\%)\) & 60 min minimum & 60 min minimum\\
+1.375 A \((275\%)\) & 0.050--2.000 s & 0.600--10.000 s\\
+2.00 A \((400\%)\) & 0.010--0.300 s & 0.150--3.000 s\\\hline
+\end{tabularx}
+\entry{Paper station}{Under Littelfuse test conditions, classify each at 0.100 s and 0.500 s for 2.00 A.}
+\entry{Check}{At 0.100 s: 217 uncertain, 218 closed. At 0.500 s: 217 open, 218 uncertain.
+The windows overlap: 218 at 0.180 s and 217 at 0.280 s both fit. At 150\%, 60 min is a minimum, not an exact time or deadline.}
+\clearpage
+\hypertarget{circuit-tab-3}{}
+\examheading{3 · Combinational logic}{Find a discriminating row before changing a gate.}
+\begin{multicols}{2}
+\examsection{Two-input truth tables}
+\begin{tabular}{@{}c|cccccc@{}}
+\textbf{AB}&\textbf{AND}&\textbf{OR}&\textbf{XOR}&\textbf{NAND}&\textbf{NOR}&\textbf{XNOR}\\\hline
+00&0&0&0&1&1&1\\
+01&0&1&1&1&0&0\\
+10&0&1&1&1&0&0\\
+11&1&1&0&0&0&1\\\hline
+\end{tabular}
+\entry{Notation}{An overbar is NOT; a dot is AND; plus in Boolean algebra is OR, not binary addition. Parenthesize intermediate results.}
+\entry{NAND-only}{Tie inputs to make NOT. Invert a NAND output to make AND. NAND the inverted inputs to make OR.}
+\entry{NOR-only}{Tie inputs to make NOT. Invert a NOR output to make OR. NOR the inverted inputs to make AND.}
+\examsection{De Morgan and simplification}
+\formula{\overline{AB}=\overline A+\overline B,\qquad \overline{A+B}=\overline A\,\overline B}
+\entry{Swap the operator when moving the bar}{Negate each operand and change AND to OR or OR to AND.}
+\entry{Common reductions}{\(A+0=A\), \(A\cdot1=A\), \(A+A=A\), \(A\overline A=0\), \(A+\overline A=1\), \(A+AB=A\).}
+\entry{From a truth table}{For each 1 row, AND every input, using its complement when that row requires 0. OR the row terms. To check a rewrite, generate all rows and compare.}
+\columnbreak
+\examsection{Selector and missing rows}
+\formula{Y=A\overline S+BS}
+\entry{Multiplexer}{\(S=0\) selects A; \(S=1\) selects B. Test with A and B different, or a stuck select can be invisible.}
+\entry{Tell OR from XOR}{Test 11. Both produce 1 at 01 and 10, but only OR stays high when both inputs are high.}
+\entry{Trace a circuit}{Label each gate output, complete that column first, then feed it into the next expression. Do not treat an undriven physical logic input as a reliable zero.}
+\examsection{Binary addition}
+\entry{Place value}{From right to left: 1, 2, 4, 8, 16, 32. Add the weights where the bit is 1.}
+\entry{One column}{\(0+0=0\), \(0+1=1\), \(1+1=10_2\); three ones sum to \(11_2\). Write the low bit and carry the high bit.}
+\entry{Half-adder}{Sum \(A\oplus B\), carry \(AB\). No incoming carry.}
+\entry{Full adder}{Sum \(A\oplus B\oplus C_{\rm in}\); carry-out is high if at least two inputs are high: \(AB+AC_{\rm in}+BC_{\rm in}\).}
+\entry{Worked check}{\(1011_2+0110_2=10001_2\). The carry can make the result one digit longer.}
+\end{multicols}
+\clearpage
+\hypertarget{circuit-tab-4}{}
+\examheading{4 · Charge, fields and discoveries}{Decide magnitude and direction separately.}
+\begin{multicols}{2}
+\examsection{Coulomb force and electric field}
+\formula{F=k\frac{|q_1q_2|}{r^2},\qquad E=k\frac{|Q|}{r^2}}
+\(k\approx8.99\times10^9\,\mathrm{N\,m^2/C^2}\) in air. Put charges in C and separations in m. The formulas give magnitudes for point charges.
+\entry{Force}{Same sign repels; opposite signs attract. The two charges exert equal and opposite forces along the line between them.}
+\entry{\href{https://openstax.org/books/college-physics-2e/pages/18-3-coulombs-law}{Field of a source}}{Away from positive, toward negative. A positive test charge feels force along the field, a negative one opposite it.}
+\entry{More than one source}{Mark each field contribution at the point. Add vectors. Along one line, choose a positive direction and add signed contributions; never merely add magnitudes.}
+\entry{Scale check}{Doubling separation quarters force at fixed charges. Reversing the test charge flips the force but leaves the source field unchanged.}
+\entry{Static}{Electrons can move by contact or separation; charge is conserved. A charged object can attract a neutral object by polarization. A discharge can damage electronics or ignite flammable vapors.}
+\entry{Units}{A current, C charge, V potential difference, \(\Omega\) resistance, Hz frequency. A unit match is not evidence that the scientist did a particular experiment.}
+\columnbreak
+\examsection{Whose work fits the clue?}
+\entry{Ampère}{Mutual force of two currents. Parallel wires carrying currents the same way attract; opposite currents repel.}
+\entry{Coulomb}{Torsion balance for force between electric charges; inverse-square scaling.}
+\entry{Volta}{Early chemical battery; stacked metals with moist separators sustain current through a closed path.}
+\entry{Ohm}{Voltage–current relation for ohmic resistance. On an \(I\)-against-\(V\) graph at fixed temperature the slope is \(1/R\), not \(R\).}
+\entry{Kirchhoff}{Current accounting at junctions and voltage accounting around loops. Network calculation is State/National.}
+\entry{Hertz}{Separate spark transmitter and receiver, with evidence of electromagnetic waves between them.}
+\entry{Boole}{Algebra for logical relations. Shannon later applied it explicitly to relay and switching circuits.}
+\examsection{Distinguish the evidence}
+Turning off a current ends Ampère's wire interaction; a stationary charge can still exert Coulomb force. Volta's pile is a source; Ohm describes a load relationship. Connecting two switches in series models AND; it is an application of Boolean algebra, not Boole's historical apparatus.
+\end{multicols}
+\clearpage
+\hypertarget{circuit-tab-5}{}
+\examheading{5 · State/National network analysis}{Choose a reference · Write at most two unknown node balances · Verify a loop}
+\begin{multicols}{2}
+\examsection{A current equation for a node}
+\formula{I_{A\to B}=\frac{V_A-V_B}{R_{AB}},\qquad \sum I_{\rm in}=\sum I_{\rm out}}
+If a calculated current is negative, it flows opposite your assumed arrow. Do not change the equation halfway through.
+\entry{Loop signs}{Rise from the negative to the positive terminal of an ideal source; drop \(IR\) across a resistor in the direction of the assumed current. Negate either change if you traverse it the other way. Around a closed loop add signed changes and get zero.}
+\entry{Ideal open}{Set branch current to zero; don't force equal potentials at the terminals.}
+\entry{Ideal wire}{Merge the nodes; don't force branch current to zero. Recover current through a particular segment from a node balance.}
+\examsection{Build in a check}
+\entry{Power}{Compare source voltage times supplied current with the sum of resistor dissipation. Use positive resistance and each actual through-current; sign conventions for other sources must be kept consistent.}
+\entry{Sanity}{A node connected only through positive resistors to fixed voltages stays between those voltages. Nonzero drop on an ideal wire or current through an ideal open indicates an error in the model.}
+\columnbreak
+\examsection{Example: resistor bridge}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=.71cm,line width=.65pt]
+\draw (0,3.7)--(4,3.7) node[right]{6 V};
+\draw (0,-.2)--(4,-.2) node[right]{0 V};
+\draw (0.8,3.7)--(0.8,3.25) (0.8,2.45)--(0.8,1.05) (0.8,.25)--(0.8,-.2);
+\draw (3.1,3.7)--(3.1,3.25) (3.1,2.45)--(3.1,1.05) (3.1,.25)--(3.1,-.2);
+\foreach \x/\y/\value in {0.8/2.45/1,0.8/.25/4,3.1/2.45/4,3.1/.25/1}{
+  \draw (\x-.11,\y) rectangle (\x+.11,\y+.8);
+  \node[anchor=west,scale=.8] at (\x+.19,\y+.4) {\value\,k\(\Omega\)};
+}
+\draw (.8,1.75)--(1.5,1.75) (2.4,1.75)--(3.1,1.75);
+\draw (1.5,1.62) rectangle (2.4,1.88);
+\node[above,scale=.8] at (1.95,1.88){2 k\(\Omega\)};
+\fill (.8,1.75) circle (2pt) node[left]{A};
+\fill (3.1,1.75) circle (2pt) node[right]{B};
+\end{tikzpicture}
+\end{center}
+Two rails at 6.00 V and 0 V. From 6 V to A: 1 k\(\Omega\); A to 0 V: 4 k\(\Omega\). From 6 V to B: 4 k\(\Omega\); B to 0 V: 1 k\(\Omega\). A 2 k\(\Omega\) resistor joins A to B. Use k\(\Omega\) with volts to get mA. Write:
+\formula{\frac{6-V_A}{1}=\frac{V_A}{4}+\frac{V_A-V_B}{2}}
+\formula{\frac{6-V_B}{4}+\frac{V_A-V_B}{2}=\frac{V_B}{1}}
+Multiply by 4 and collect terms:
+\formula{7V_A-2V_B=24,\qquad -2V_A+7V_B=6.}
+Add for \(V_A+V_B=6\); subtract for \(V_A-V_B=2\). Hence \(V_A=4\,\mathrm V\), \(V_B=2\,\mathrm V\), and the bridge has 1 mA A to B.
+\entry{Remove the bridge}{Now the separate divider results are 4.8 V and 1.2 V; no current crosses the gap.}
+\entry{Bridge with a wire on paper}{Both nodes are 3 V. At A, 3 mA arrives from the top and 0.75 mA leaves for the bottom. The remaining 2.25 mA flows toward B.}
+\end{multicols}
+\end{document}

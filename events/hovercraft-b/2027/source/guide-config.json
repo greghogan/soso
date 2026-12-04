@@ -1,0 +1,39 @@
+{
+  "name": "Hovercraft B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "build",
+      "hover-build.json",
+      "Build guide",
+      "Design a guarded craft, measure its loaded performance and choose a repeatable run."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/hover-cover.svg"
+  },
+  "image_led_covers": [
+    "build"
+  ],
+  "cover_questions": {
+    "build": "How much can you carry at the target time?"
+  },
+  "cover_purposes": {
+    "build": "Fit a guarded craft, test the loaded cushion and calibrate for the full timing range."
+  },
+  "introduction": "Build the lift and propulsion systems, calibrate with retained payload and run a timed rehearsal.",
+  "models": [
+    {
+      "path": "interactives/hover.html",
+      "title": "Payload and scoring explorer",
+      "description": "Score up to three eligible runs and estimate the cushion pressure for different payloads."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Score up to three eligible runs and estimate the cushion pressure for different payloads."
+  },
+  "interactive_rules_reference": "2027 Division B manual, B31–B34",
+  "interactive_rules_checked": "30 November 2026",
+  "compact_print_sources": true
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to carry the same ball</title>
+<desc id="desc">Cross-sections compare an open folded trough, an open pair of rails, and a clear tube permitted only outside the loop and only if the ball remains visible.</desc>
+<defs><radialGradient id="ball" cx=".32" cy=".25" r=".75"><stop stop-color="#ffd99a"/><stop offset="1" stop-color="#a64c2d"/></radialGradient></defs>
+<rect width="900" height="450" fill="#fff"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#18333e">
+<text x="31" y="46" font-size="33" font-weight="bold">What actually touches the ball?</text>
+<text x="33" y="78" font-size="19">Three cross-sections with the same ball. Compare support and access.</text>
+<g fill="#f3f8f7" stroke="#8ba8a5" stroke-width="2">
+ <rect x="29" y="104" width="268" height="281" rx="18"/>
+ <rect x="316" y="104" width="268" height="281" rx="18"/>
+ <rect x="603" y="104" width="268" height="281" rx="18"/>
+</g>
+<g font-weight="bold" font-size="23" text-anchor="middle"><text x="163" y="140">A · Folded trough</text><text x="450" y="140">B · Two rails</text><text x="737" y="140">C · Clear tube</text></g>
+<g stroke="#1b424a" stroke-width="5" fill="none" stroke-linejoin="round">
+ <path d="M103 199L110 265H216L223 199" stroke-width="11"/>
+ <path d="M387 277H513M406 277V258M494 277V258"/>
+ <circle cx="409" cy="248" r="13" fill="#82aca9"/><circle cx="491" cy="248" r="13" fill="#82aca9"/>
+ <circle cx="737" cy="224" r="58" fill="#d2e7e9" fill-opacity=".32"/>
+ <path d="M691 185Q674 207 681 229" stroke="#628d95" stroke-width="4"/>
+</g>
+<g fill="url(#ball)" stroke="#693a2b" stroke-width="2.5">
+ <circle cx="163" cy="222" r="36"/><circle cx="450" cy="222" r="36"/><circle cx="737" cy="246" r="36"/>
+</g>
+<g stroke="#fff" fill="#203941" stroke-width="2"><circle cx="163" cy="258" r="5"/><circle cx="420" cy="241" r="5"/><circle cx="480" cy="241" r="5"/><circle cx="737" cy="282" r="5"/></g>
+<g font-size="19" text-anchor="middle">
+ <text x="163" y="322">Broad floor, easy access</text><text x="163" y="351">Look for seams and sag</text>
+ <text x="450" y="322">Two contact points</text><text x="450" y="351">Check the gap at joints</text>
+ <text x="737" y="322">Keeps ball captive</text><text x="737" y="351">Never enclose the loop</text>
+</g>
+<text x="33" y="425" font-size="18">Dots mark likely contact points. Drawings are not cutting patterns.</text>
+</g></svg>

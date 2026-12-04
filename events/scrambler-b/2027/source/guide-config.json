@@ -1,0 +1,39 @@
+{
+  "name": "Scrambler B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "build",
+      "scrambler-build.json",
+      "Build guide",
+      "Build the launcher and tune the vehicle for an intact, precise stop."
+    ]
+  ],
+  "covers": {
+    "build": "assets/diagrams/scrambler-cover.svg"
+  },
+  "image_led_covers": [
+    "build"
+  ],
+  "cover_questions": {
+    "build": "How close can you stop with the egg intact?"
+  },
+  "cover_purposes": {
+    "build": "Build a falling-mass launcher, calibrate the brake and decide when to try the can gap."
+  },
+  "introduction": "Build a dimensioned launcher and vehicle, measure stopping behavior, and rehearse both tournament attempts.",
+  "models": [
+    {
+      "path": "interactives/rehearsal.html",
+      "title": "Run score and can route",
+      "description": "Compare run scores, plan an initial can route and estimate the brake nut setting."
+    }
+  ],
+  "interactive_descriptions": {
+    "build": "Compare run scores, plan an initial can route and estimate the brake nut setting."
+  },
+  "interactive_rules_reference": "2027 Division B manual, B49–B54, and national FAQ",
+  "interactive_rules_checked": "30 November 2026",
+  "compact_print_sources": true
+}

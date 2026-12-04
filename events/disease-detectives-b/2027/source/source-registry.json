@@ -1,0 +1,117 @@
+{
+  "sources": [
+    {
+      "id": "DD-RULE-B",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B18–B19"
+    },
+    {
+      "id": "DD-HAND1",
+      "title": "Disease Detectives Background & Surveillance Handout",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/3-27%20DD-HANDOUT-PART%201.pdf",
+      "locator": "Public Health Surveillance Process and Types of Surveillance"
+    },
+    {
+      "id": "DD-FIELD",
+      "title": "The CDC Field Epidemiology Manual",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/index.html",
+      "locator": "Chapter 3, Conducting a Field Investigation"
+    },
+    {
+      "id": "DD-DESIGN",
+      "title": "Designing and Conducting Analytic Studies in the Field",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+    },
+    {
+      "id": "DD-ANALYSIS",
+      "title": "Analyzing and Interpreting Data",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+    },
+    {
+      "id": "DD-PRINCIPLES",
+      "title": "Principles of Epidemiology in Public Health Practice",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://stacks.cdc.gov/view/cdc/6914",
+      "locator": "Lessons 1, 3, 5 and 6, plus the glossary"
+    },
+    {
+      "id": "DD-SURVEILLANCE",
+      "title": "Updated Guidelines for Evaluating Public Health Surveillance Systems",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm",
+      "locator": "System attributes and usefulness"
+    },
+    {
+      "id": "DD-ED",
+      "title": "Heat-Related Emergency Department Visits, United States, May–September 2023",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7315a1.htm",
+      "locator": "Methods and Table 1"
+    },
+    {
+      "id": "DD-FOOTBALL",
+      "title": "Mandated preseason heat acclimatization and exertional heat illness in high school football",
+      "author": "Zachary Y. Kerr and colleagues",
+      "url": "https://doi.org/10.1289/EHP4163",
+      "locator": "Table 1, primary model and note a"
+    },
+    {
+      "id": "DD-CO",
+      "title": "Use of Carbon Monoxide Alarms to Prevent Poisonings During a Power Outage",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5309a1.htm",
+      "locator": "Investigation results and editorial note"
+    },
+    {
+      "id": "DD-HILL",
+      "title": "The Environment and Disease: Association or Causation?",
+      "author": "Austin Bradford Hill",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1898525/",
+      "locator": "Perspectives on causal interpretation"
+    },
+    {
+      "id": "DD-EVANS",
+      "title": "Causation and Disease: The Henle-Koch Postulates Revisited",
+      "author": "Alfred S. Evans",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2595276/"
+    },
+    {
+      "id": "DD-DAG",
+      "title": "Causal Diagrams for Epidemiologic Research",
+      "author": "Sander Greenland, Judea Pearl and James M. Robins",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9888278/"
+    },
+    {
+      "id": "DD-GRADE",
+      "title": "Core GRADE 1: Overview of the Core GRADE Approach",
+      "author": "GRADE Working Group authors",
+      "url": "https://www.bmj.com/content/389/bmj-2024-081903"
+    },
+    {
+      "id": "DD-PULSE",
+      "title": "About PulseNet",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/pulsenet/about/index.html"
+    },
+    {
+      "id": "DD-SNOW",
+      "title": "On the Mode of Communication of Cholera",
+      "author": "John Snow",
+      "url": "https://wellcomecollection.org/works/uqa27qrt",
+      "locator": "1855 edition, investigation of households by water supplier"
+    },
+    {
+      "id": "DD-VE",
+      "title": "Vaccine Efficacy and Effectiveness",
+      "author": "Centers for Disease Control and Prevention",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section6.html",
+      "locator": "Measures of public health impact"
+    }
+  ]
+}

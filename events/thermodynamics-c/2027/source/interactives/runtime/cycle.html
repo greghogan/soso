@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pressure–volume cycle | Thermodynamics C</title>
+  <link rel="stylesheet" href="interactive.css">
+  <link rel="stylesheet" href="../navigation.css">
+</head>
+<body>
+  <header class="model-header"><a class="brand" href="../index.html">2027 Thermodynamics C</a></header>
+  <main>
+    <nav aria-label="Guide navigation"><a href="../study-guide.html#thermo-c-cycle-work">Cycle lesson</a> · <a href="../build-guide.html">Build guide</a></nav>
+    <h1>Work on a pressure–volume loop</h1>
+    <p>Read the arrows and predict the signed work done by the gas. Then check each horizontal leg and repeat in reverse.</p>
+    <div class="layout">
+      <form id="controls" class="controls">
+        <h2>Cycle dimensions</h2>
+        <div class="field">
+          <label for="pressure">Upper pressure <output id="pressure-value" for="pressure">200 kPa</output></label>
+          <input id="pressure" type="range" min="120" max="300" step="10" value="200">
+          <small>Lower pressure stays at 100 kPa.</small>
+        </div>
+        <div class="field">
+          <label for="volume">Right volume <output id="volume-value" for="volume">5 L</output></label>
+          <input id="volume" type="range" min="3" max="8" step="0.5" value="5">
+          <small>Left volume stays at 2 L.</small>
+        </div>
+        <div class="field">
+          <button type="button" id="direction" aria-pressed="false">Reverse direction</button>
+          <small>Compare the same loop in both directions.</small>
+        </div>
+        <div class="actions"><button type="reset">Reset</button></div>
+      </form>
+      <section aria-label="Cycle diagram and work">
+        <figure class="figure">
+          <svg id="cycle-diagram" class="diagram" viewBox="0 0 520 370" role="img" aria-labelledby="diagram-title diagram-description">
+            <title id="diagram-title">Rectangular pressure–volume cycle</title>
+            <desc id="diagram-description">Clockwise. Expand from 2 to 5 L at 200 kPa and compress at 100 kPa.</desc>
+            <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#087b85"/></marker></defs>
+            <rect width="520" height="370" fill="#fff"/>
+            <path d="M85 43V302H483" stroke="#526874" stroke-width="2.5" fill="none"/>
+            <path id="grid" d="M85 150H136M85 250H136M136 250V302M289 250V302" stroke="#7b959e" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+            <rect id="work-area" x="136" y="150" width="153" height="100" fill="#e0f0f1" stroke="#087b85" stroke-width="3.5"/>
+            <path id="left-leg" d="M136 235L136 165" stroke="#087b85" stroke-width="4" marker-end="url(#arrow)"/>
+            <path id="top-leg" d="M169.66 150L255.34 150" stroke="#087b85" stroke-width="4" marker-end="url(#arrow)"/>
+            <path id="right-leg" d="M289 165L289 235" stroke="#087b85" stroke-width="4" marker-end="url(#arrow)"/>
+            <path id="bottom-leg" d="M255.34 250L169.66 250" stroke="#087b85" stroke-width="4" marker-end="url(#arrow)"/>
+            <g fill="#15333f" font-family="system-ui, sans-serif" font-size="24">
+              <text x="85" y="28">Pressure (kPa)</text>
+              <text x="285" y="357" text-anchor="middle">Volume (L)</text>
+              <text x="71" y="259" text-anchor="end">100</text>
+              <text id="top-label" x="71" y="159" text-anchor="end">200</text>
+              <text x="136" y="333" text-anchor="middle">2</text>
+              <text id="right-label" x="289" y="333" text-anchor="middle">5</text>
+            </g>
+          </svg>
+          <figcaption class="caption" id="sequence">Clockwise. The gas expands at upper pressure and compresses at lower pressure.</figcaption>
+        </figure>
+        <details id="work">
+          <summary>Check the signed work</summary>
+          <div class="metrics" aria-live="polite">
+            <div class="metric"><strong id="expansion">+600 J</strong><span>Expansion</span></div>
+            <div class="metric"><strong id="compression">−300 J</strong><span>Compression</span></div>
+            <div class="metric"><strong id="net">+300 J</strong><span>Net work by the gas</span></div>
+          </div>
+          <p>Multiply pressure by the signed change in volume on each horizontal leg. The unit kPa·L is one joule. The two fixed-volume legs contribute zero work.</p>
+        </details>
+      </section>
+    </div>
+    <details>
+      <summary>Why does reversing the cycle change work but leave the area the same?</summary>
+      <p>Reversing the sequence puts expansion on the lower edge and compression on the upper edge. The geometric area stays constant. The net work by the gas changes sign, so the reverse loop requires work input.</p>
+    </details>
+  </main>
+  <script src="cycle.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="420" fill="#193039" stroke="none" stroke-width="2" rx="10" />
+<polygon points="87.00,286.00 282.00,161.00 491.00,226.00 287.00,366.00" fill="#5d7274" stroke="#e5ece9" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="292.00,200.00 296.00,124.00 271.00,118.00 267.00,190.00" fill="#9bb8be" stroke="#f6f4ee" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="272.00,112.00 663.00,61.00 698.00,91.00 308.00,145.00" fill="#a8d2d3" stroke="#f6f4ee" stroke-width="2" stroke-linejoin="round"/>
+<line x1="310" y1="130" x2="670" y2="82" stroke="#20363b" stroke-width="4" />
+<ellipse cx="295" cy="130" rx="7" ry="7" fill="#e8c09d" stroke="#f6f4ee" stroke-width="2"/>
+<polygon points="562.00,71.00 592.00,92.00 563.00,104.00 536.00,81.00" fill="#d8c5aa" stroke="#f6f4ee" stroke-width="2" stroke-linejoin="round"/>
+<path d="M571 99 V216 H557" fill="none" stroke="#f1d9bd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330 156 C385 271 468 301 591 300 M491 121 C483 179 403 312 534 345" fill="none" stroke="#8ec1ca" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="576" y="285" width="106" height="30" fill="#a9c7c8" stroke="#f6f4ee" stroke-width="2" rx="5" />
+<rect x="527" y="331" width="106" height="30" fill="#a9c7c8" stroke="#f6f4ee" stroke-width="2" rx="5" />
+<rect x="553" y="205" width="16" height="33" fill="#d9ab77" stroke="#f6f4ee" stroke-width="2" rx="2" />
+<rect x="615" y="196" width="16" height="33" fill="#d9ab77" stroke="#f6f4ee" stroke-width="2" rx="2" />
+<rect x="673" y="186" width="16" height="33" fill="#d9ab77" stroke="#f6f4ee" stroke-width="2" rx="2" />
+<text x="61" y="62" font-size="38" font-weight="700" text-anchor="start" fill="#f6f4ee">One finger, two motions</text>
+<text x="702" y="384" font-size="20" font-weight="400" text-anchor="end" fill="#dce6e6">Concept view</text>
+</svg>

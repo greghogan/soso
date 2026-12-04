@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-labelledby="title desc">
+<title id="title">Observe first motion</title><desc id="desc">Three distinct schematic failure clues: buckling, joint peel, bearing crush.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#213c45"/></marker><linearGradient id="dark" x2="1" y2="1"><stop stop-color="#102630"/><stop offset="1" stop-color="#244b52"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#f9d79b"/><stop offset="1" stop-color="#926539"/></linearGradient></defs>
+
+<g font-family="DejaVu Sans,sans-serif" font-size="20" fill="#203a41"><rect x="5" y="10" width="282" height="231" rx="12" fill="#f0f5f4" stroke="#abc0bc"/><text x="22" y="40" font-weight="700">1 · Sideways bow</text><rect x="309" y="10" width="282" height="231" rx="12" fill="#f0f5f4" stroke="#abc0bc"/><text x="326" y="40" font-weight="700">2 · Joint opens at edge</text><rect x="613" y="10" width="282" height="231" rx="12" fill="#f0f5f4" stroke="#abc0bc"/><text x="630" y="40" font-weight="700">3 · Local bearing crush</text>
+<g fill="none" stroke-width="8" stroke-linecap="round"><path d="M35 136H250" stroke="#9ab6b2" stroke-dasharray="8 8"/><path d="M43 136Q137 65 244 136" stroke="#358074"/><path d="M344 138H556M371 121L543 76" stroke="#c3854a"/><path d="M654 145L835 145M732 145L737 156L746 146" stroke="#c3854a"/></g>
+<path d="M787 83V128" stroke="#213c45" stroke-width="3" marker-end="url(#arrow)"/><rect x="680" y="165" width="130" height="25" fill="#46857c"/>
+<path d="M376 106L411 98L380 136Z" fill="#ae6243"/><text x="30" y="210" font-size="17">Brace or align the member.</text><text x="331" y="210" font-size="17">Check contact area and fit.</text><text x="636" y="210" font-size="17">Check grain and bearing area.</text></g>
+
+</svg>

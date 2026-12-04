@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Branches of adaptive immunity</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#162d39"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="0" fill="#fbfdfb" stroke="none" stroke-width="2"/>
+<rect x="40" y="47" width="250" height="36" rx="5" fill="#e5f1ef" stroke="#1a6470" stroke-width="2"/><text x="165.0" y="72" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Dendritic cell</text>
+<path d="M290 65L349 65" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="354" y="47" width="209" height="36" rx="5" fill="#e5f1ef" stroke="#1a6470" stroke-width="2"/><text x="458.5" y="72" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Helper T cell</text>
+<path d="M455 84V121H220V167" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M455 121H655V167" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="94" y="169" width="252" height="36" rx="5" fill="#f7e9df" stroke="#1a6470" stroke-width="2"/><text x="220.0" y="194" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Activated B cell</text>
+<rect x="529" y="169" width="252" height="36" rx="5" fill="#f7e9df" stroke="#1a6470" stroke-width="2"/><text x="655.0" y="194" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Cytotoxic T cell</text>
+<path d="M220 205L220 259" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M655 205L655 259" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="221" y="285" font-size="23" text-anchor="middle" fill="#162d39" font-weight="700">Plasma cells secrete antibody</text>
+<text x="655" y="285" font-size="23" text-anchor="middle" fill="#162d39" font-weight="700">Recognizes target host cells</text>
+<text x="450" y="331" font-size="22" text-anchor="middle" fill="#162d39" font-weight="400">Memory cells persist from both branches.</text>
+</svg>

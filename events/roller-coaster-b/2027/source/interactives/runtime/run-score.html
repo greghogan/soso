@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roller Coaster B · Run scoring lab</title>
+<script src="run-score.js" defer></script>
+<style>
+html { color-scheme: light; }
+body { margin: 0 auto; padding: 1rem 1.1rem 2.5rem; max-width: 49rem; color: #14232d; background: #fff; font: 1rem/1.5 system-ui, sans-serif; }
+h1 { margin-bottom: .45rem; line-height: 1.18; }
+.kicker { font-size: .9rem; color: #344d5a; }
+fieldset, section { margin: 1.15rem 0; border: 1px solid #8a9ca5; border-radius: .45rem; padding: .8rem 1rem; }
+legend { font-weight: 700; }
+section h2 { margin: 0 0 .45rem; font-size: 1.15rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .6rem; }
+label:not(.check) { display: block; font-weight: 600; }
+input:not([type=checkbox]), select { display: block; width: 100%; min-width: 0; font: inherit; box-sizing: border-box; }
+.help { font-size: .9rem; margin: .55rem 0; }
+.check { display: block; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+button { padding: .44rem .76rem; border-radius: .28rem; border: 1px solid #396475; background: #edf5f6; color: #14232d; font: inherit; cursor: pointer; }
+button[type=submit] { background: #155166; color: white; font-weight: 700; }
+:focus-visible { outline: 3px solid #004a69; outline-offset: 3px; }
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; font-weight: 700; }
+th, td { border-bottom: 1px solid #abb8bf; text-align: left; vertical-align: top; padding: .34rem; }
+th[scope=row] { width: 24%; }
+td.points { width: 12%; text-align: right; font-variant-numeric: tabular-nums; }
+tfoot { font-weight: 700; }
+#messages { min-height: 1.5em; font-weight: 700; }
+@media print { .controls, #messages { display: none; } fieldset, section { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">2027 · Roller Coaster B</p>
+<h1>Score a complete or unfinished run</h1>
+<p>Use your observations to split a run into size, time, elevator and loop points. Use the raw total to compare practice runs within the same tier.</p>
+<section aria-labelledby="examples">
+<h2 id="examples">Try a case</h2>
+<div class="controls">
+<button type="button" data-example="finish">The whole ball</button>
+<button type="button" data-example="retry">A second loop pass</button>
+<button type="button" data-example="timeout">Still rolling at timeout</button>
+<button type="button" id="clear-example">Start over</button>
+</div>
+<p id="example-text" aria-live="polite">Enter your own practice observations, or load an example.</p>
+</section>
+<form id="run-score" novalidate>
+<fieldset>
+<legend>Measured device dimensions</legend>
+<div class="grid">
+<label>Height (cm) <input name="height" type="number" min="0.1" step="0.1" inputmode="decimal" required></label>
+<label>Width (cm) <input name="width" type="number" min="0.1" step="0.1" inputmode="decimal" required></label>
+<label>Length (cm) <input name="length" type="number" min="0.1" step="0.1" inputmode="decimal" required></label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Run ending</legend>
+<div class="grid">
+<label>Target time (s) <input name="target" type="number" min="30" max="60" step="1" inputmode="numeric" required></label>
+<label>How timing ended <select name="outcome">
+<option value="crossed">Whole ball crossed Finish</option>
+<option value="stopped">Stopped and did not resume</option>
+<option value="left">Ball left the device</option>
+<option value="timeout">Reached the 2× target cutoff</option>
+</select></label>
+<label>Elapsed time (s) <input name="elapsed" type="number" min="0" step="any" inputmode="decimal" aria-describedby="cutoff"></label>
+</div>
+<p class="help" id="cutoff">Use the time when the selected ending occurred.</p>
+</fieldset>
+<fieldset>
+<legend>Features completed before timing ended</legend>
+<p class="help">Mark each qualifying elevator once, only after the ball handed off and continued on the track.</p>
+<label class="check"><input type="checkbox" name="lift1"> Type 1: first-class lever and wheel and axle</label>
+<label class="check"><input type="checkbox" name="lift2"> Type 2: second-class lever and pulley</label>
+<div class="grid">
+<label>First loop <select name="loop">
+<option value="none">No qualifying completion</option>
+<option value="first">Successful on the first attempt</option>
+<option value="later">Succeeded only on a later pass</option>
+</select></label>
+<label>Measured loop height (cm) <input name="loopHeight" type="number" min="0.1" step="any" inputmode="decimal"></label>
+</div>
+</fieldset>
+<div class="controls"><button type="submit">Calculate raw points</button></div>
+</form>
+<p id="messages" role="status"></p>
+<section id="result" aria-label="Score breakdown" hidden>
+<table>
+<caption>Raw score breakdown</caption>
+<tbody>
+<tr><th scope="row">Size</th><td class="points" id="score-size"></td><td id="reason-size"></td></tr>
+<tr><th scope="row">Time</th><td class="points" id="score-time"></td><td id="reason-time"></td></tr>
+<tr><th scope="row">Elevators</th><td class="points" id="score-elevators"></td><td>50 points for each qualifying type.</td></tr>
+<tr><th scope="row">Loop</th><td class="points" id="score-loop"></td><td id="reason-loop"></td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Run total</th><td class="points" id="score-total"></td><td></td></tr></tfoot>
+</table>
+</section>
+<noscript><p>This lab needs JavaScript for calculations. It needs no network access.</p></noscript>
+<p class="help">Reference: 2027 Division B rules §§4.j–k, 5.c–g and the <a href="https://www.soinc.org/roller-coaster-b">organizer’s event page</a>.</p>
+</main>
+</body>
+</html>

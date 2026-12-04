@@ -1,0 +1,75 @@
+{
+  "name": "Anatomy & Physiology C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "anatomy-study.json",
+      "Study guide",
+      "Connect organ structure, quantitative physiology and diagnostic patterns."
+    ]
+  ],
+  "covers": {
+    "study": "../../anatomy-and-physiology-b/2027/source/figures/anatomy-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Which measurement can distinguish two explanations?"
+  },
+  "cover_purposes": {
+    "study": "Compare pulmonary function, organ-level evidence and immune response."
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "compact_print_sources": true,
+  "source_imports": [
+    {
+      "file": "events/anatomy-and-physiology-b/2027/source/source-registry.json",
+      "ids": [
+        "AP-ALTITUDE",
+        "AP-ANAPH",
+        "AP-ATS",
+        "AP-AUTO",
+        "AP-CF-CARE",
+        "AP-D-ACCESS",
+        "AP-D-CHEM",
+        "AP-D-FOOD",
+        "AP-D-INTRO",
+        "AP-D-MOTION",
+        "AP-D-SMALL",
+        "AP-D-STOMACH",
+        "AP-DUST",
+        "AP-EXERCISE-GI",
+        "AP-FIBROSIS-CARE",
+        "AP-GI",
+        "AP-GUT-HEALTH",
+        "AP-HEPATIC",
+        "AP-HIV",
+        "AP-I-B",
+        "AP-I-GRAFT",
+        "AP-I-HYPER",
+        "AP-I-INNATE",
+        "AP-I-ORGANS",
+        "AP-I-T",
+        "AP-INBORN",
+        "AP-LIVER-CARE",
+        "AP-LUNG-CANCER",
+        "AP-LUNG-CARE",
+        "AP-NCI-GI",
+        "AP-NCI-IMMUNE",
+        "AP-NHANES",
+        "AP-NHLBI",
+        "AP-NHRAW",
+        "AP-R-AIR",
+        "AP-R-GAS",
+        "AP-R-MECH",
+        "AP-R-TRANSPORT",
+        "AP-RHEUM",
+        "AP-SAMPLE",
+        "AP-TB",
+        "AP-THYROID"
+      ]
+    }
+  ]
+}

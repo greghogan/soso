@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792">
+<title>Egg transport vehicle with a falling-mass launcher behind it</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#142126"/><stop offset=".57" stop-color="#263d43"/><stop offset="1" stop-color="#152128"/></linearGradient>
+<linearGradient id="tire" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#546468"/><stop offset="1" stop-color="#151e22"/></linearGradient>
+<linearGradient id="deck" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3cd92"/><stop offset=".74" stop-color="#bb7845"/><stop offset="1" stop-color="#8e5235"/></linearGradient>
+<linearGradient id="egg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9dd"/><stop offset=".75" stop-color="#edc89e"/><stop offset="1" stop-color="#a76d4b"/></linearGradient>
+</defs>
+<rect width="612" height="792" fill="url(#bg)"/>
+<path d="M0 385 L612 235 M0 441 L612 291 M0 497 L612 347 M0 553 L612 403 M0 609 L612 459 M0 665 L612 515
+M0 580 450 706 M39 499 612 668 M150 421 612 553 M271 348 612 430"
+fill="none" stroke="#7f9b99" stroke-width="1" opacity=".27"/>
+<path d="M0 596 612 429V574L0 707Z" fill="#14545c" opacity=".25"/>
+<path d="M0 670 Q210 630 386 544 T612 442" stroke="#7aa6a5" stroke-width="2" fill="none" stroke-dasharray="6 8" opacity=".65"/>
+<path d="M117 582 Q234 596 451 513 L516 485 485 449 387 454 157 515Z" fill="#132228" opacity=".76"/>
+<path d="M125 515 L94 383 129 332 196 317 225 462" fill="none" stroke="#83a49f" stroke-width="6" opacity=".70"/>
+<path d="M86 516 L303 447 M104 545 L315 474 M109 341 L183 329 M112 351 L112 453" fill="none" stroke="#7baba7" stroke-width="5" opacity=".65"/>
+<path d="M129 338 L158 331 160 391 133 398Z" fill="#a26342" opacity=".85" stroke="#d9b080" stroke-width="1.5"/>
+<path d="M121 478 167 467 187 484 143 496Z" fill="#a9c1af" opacity=".74"/>
+<ellipse cx="276" cy="465" rx="33" ry="43" transform="rotate(-16 276 465)" fill="url(#tire)" stroke="#82908d" stroke-width="2"/>
+<ellipse cx="438" cy="404" rx="32" ry="42" transform="rotate(-16 438 404)" fill="url(#tire)" stroke="#82908d" stroke-width="2"/>
+<path d="M130 511 L425 407 508 452 209 556Z" fill="url(#deck)" stroke="#6b4536" stroke-width="2"/>
+<path d="M209 556 508 452 507 466 209 570 130 526 130 511Z" fill="#9a5d3d" stroke="#6b4536" stroke-width="2"/>
+<path d="M143 512 419 416 M165 524 461 425 M193 540 478 440 M218 551 491 449" fill="none" stroke="#ffdfae" stroke-width="1" opacity=".49"/>
+<path d="M412 453 V370 L458 393 V471Z" fill="url(#deck)" stroke="#713f2d" stroke-width="2"/>
+<path d="M412 370 421 367 467 391 458 393Z" fill="#f6d5a0" stroke="#713f2d" stroke-width="1.5"/>
+<path d="M458 393 467 391 467 468 458 471Z" fill="#a86646"/>
+<path d="M454 450 L528 424 M474 461 L542 435" fill="none" stroke="#ecd0a2" stroke-width="7" stroke-linecap="round"/>
+<path d="M466 436 Q451 413 474 390 Q507 366 540 392 Q555 402 550 414 Q541 438 514 451 Q488 461 466 436Z" fill="url(#egg)" stroke="#b28362" stroke-width="1.5"/>
+<path d="M491 387 Q513 399 530 441 L517 449 Q493 410 479 391Z" fill="#e7ddd1" opacity=".77"/>
+<path d="M486 394 Q513 409 522 444" stroke="#fff4df" fill="none" stroke-width="1.5" opacity=".75"/>
+<ellipse cx="197" cy="568" rx="36" ry="45" transform="rotate(-16 197 568)" fill="url(#tire)" stroke="#899391" stroke-width="2"/>
+<ellipse cx="382" cy="505" rx="36" ry="44" transform="rotate(-16 382 505)" fill="url(#tire)" stroke="#899391" stroke-width="2"/>
+<path d="M170 565 A27 36 0 0 0 218 590 M354 503 A27 36 0 0 0 405 527" fill="none" stroke="#6e8280" stroke-width="2"/>
+<ellipse cx="197" cy="568" rx="20" ry="25" transform="rotate(-16 197 568)" fill="#d6a670" stroke="#2f3635" stroke-width="3"/>
+<ellipse cx="382" cy="505" rx="20" ry="25" transform="rotate(-16 382 505)" fill="#d6a670" stroke="#2f3635" stroke-width="3"/>
+<circle cx="197" cy="568" r="5" fill="#3e5355"/><circle cx="382" cy="505" r="5" fill="#3e5355"/>
+<path d="M0 704 612 683V792H0Z" fill="#152128"/>
+
+</svg>

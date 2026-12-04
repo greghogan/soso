@@ -1,0 +1,110 @@
+{
+  "title": "Water Quality C build guide",
+  "lesson_imports": {
+    "shared-water": "events/water-quality-b/2027/source/water-quality-build.json"
+  },
+  "lessons": [
+    {
+      "id": "wq-build-mission",
+      "chapter": "Plan a measuring instrument",
+      "title": "Design for a measurement you can repeat",
+      "deck": "A calibrated float earns its measurement through clear geometry, reproducible standards and blind tests.",
+      "panels": [
+        [
+          "The scoring split",
+          "The team brings one student-built salinometer or hydrometer for testing. In a standard 400–600 mL beaker with at least 400 mL of solution, estimate a sample in the 1–10% mass/volume range and report to 0.1%. The device contribution is 5% for bringing it for testing plus 5% for meeting the measurement tolerance. Full accuracy credit is within 1 percentage point at Regionals and 0.5 at States and Nationals. Category C eye protection is required during testing."
+        ],
+        [
+          "What the method must support",
+          "A passive float measures density indirectly through its displaced volume. Sodium chloride is the likely solute, and the scale is only meaningful with compatible composition and temperature. An electronic salinometer is allowed within the rules. Programmable or Wi-Fi-capable devices, laptops, tablets and similar devices are prohibited. The supervisor may provide calibration solutions."
+        ],
+        [
+          "One tested scale per device",
+          "Make the float short enough to clear the vessel and stable enough to read. Prepare standards by final volume, span the full interval and take repeated lifts with the device free of the wall and base. Reserve separate known solutions for blind checks. The team’s own repeats establish whether a given body and stem perform reliably."
+        ]
+      ],
+      "question": "Which design earns the better chance of reliable State accuracy: a long stem with a large interval that sticks to the beaker wall, or a smaller stem whose five blind readings have low spread and bias?",
+      "answer": "Choose the latter if it floats freely and fits the event vessel across the range. The long scale alone cannot correct force from wall contact. Assess repeatability and blind error independently at more than one concentration.",
+      "sources": [
+        "R01",
+        "R05",
+        "R06",
+        "P01"
+      ]
+    },
+    {
+      "id": "wq-build-buoyancy",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-prototype",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-float-comparison",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-standards",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-calibration",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-measured-float",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-interpolation",
+      "include": "shared-water"
+    },
+    {
+      "id": "wqc-build-scale-resolution",
+      "chapter": "Read an unknown",
+      "title": "Translate a millimeter error into salinity error",
+      "deck": "Measure the steepest concentration-per-millimeter section before choosing a useful scale.",
+      "panels": [
+        [
+          "A local sensitivity",
+          "Use the difference between neighboring printed concentrations divided by the difference in their exposed heights. Suppose 3.0% and 5.0% standards lie 8 mm apart. Their local slope is 2.0/8 = 0.25 percentage points per millimeter. A height-reading error of 0.8 mm maps to about 0.20 point near this interval. This is one contribution alongside temperature, preparation and placement errors."
+        ],
+        [
+          "Worked design decision",
+          "Two design trials produce 8 mm and 5 mm between the same standards. With the same independent 0.8 mm height error their local contributions would be 0.20 and 0.32 point respectively. The longer interval is helpful only if both floats have similar repeatability and clearance. If the longer-scale design drifts by 0.3 point on repeated blind use, spend the next test separating drift from reading error before cutting a new stem."
+        ],
+        [
+          "Compare across the tested range",
+          "A narrower stem generally spreads the scale for a given change in displaced volume. A fine stem may also be harder to read and more sensitive to assembly or bubbles. Check exposed-height separation, stable placement and blind absolute error in low, mid and high parts of the scale. Record the largest error and its conditions along with the average."
+        ]
+      ],
+      "question": "The 7.0% and 9.0% standards are 4 mm apart. How large is the concentration error corresponding to 0.7 mm, and what should a team infer about the State tolerance?",
+      "answer": "The local sensitivity is 0.50 point/mm, so 0.7 mm corresponds to 0.35 point. That is already 70% of the 0.5-point tolerance. It gives a reason to improve local scale spacing or reading precision, then check total error with blind solutions.",
+      "sources": [
+        "R01",
+        "P01"
+      ]
+    },
+    {
+      "id": "wq-build-validation",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-log",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-field-bias",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-temperature",
+      "include": "shared-water"
+    },
+    {
+      "id": "wq-build-tournament",
+      "include": "shared-water"
+    }
+  ]
+}

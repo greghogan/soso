@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 271">
+<title>Wing tip dihedral and incidence shim measurements</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<text x="25" y="28" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Front view</text>
+<path d="M104,107 L694,107" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M158,68 232,105 H568 L642,68" fill="none" stroke="#977146" stroke-width="5" stroke-linejoin="round" />
+<path d="M665,69 L665,106" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="680" y="93" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">11 mm</text>
+<path d="M153,109 L153,69" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="132" y="54" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Equal rise</text>
+<text x="241" y="87" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">18°</text>
+<text x="558" y="87" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">18°</text>
+<path d="M26,131 L752,131" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<text x="25" y="159" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Side view with angles exaggerated</text>
+<path d="M69,230 L727,230" fill="none" stroke="#8e9da3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M131,202 L338,225" fill="none" stroke="#977146" stroke-width="5" stroke-linejoin="round" />
+<path d="M498,224 L661,202" fill="none" stroke="#977146" stroke-width="5" stroke-linejoin="round" />
+<path d="M112,203 L112,229" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="120" y="189" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Front up 0.94 mm</text>
+<path d="M677,202 L677,229" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="667" y="189" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Rear up 0.49 mm</text>
+<text x="225" y="253" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">54 mm main chord</text>
+<text x="576" y="253" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">28 mm tail chord</text>
+
+</svg>

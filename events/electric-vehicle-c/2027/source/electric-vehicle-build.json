@@ -1,0 +1,756 @@
+[
+  {
+    "id": "evc-course",
+    "chapter": "Read the course and scoring",
+    "title": "Lay out the push and return",
+    "deck": "The rear Measurement Point starts at zero. The bottle starts ahead. The vehicle must push the bottle downtrack and then back up to stop its rear point near the Target.",
+    "panels": [
+      [
+        "Put the marks on one axis",
+        "Measure Target Distance from the marked Start center to the marked Target center. Call that distance T. Measure the posted Bottle Line Distance L from the Target to the near edge of the perpendicular line tape. That edge is at T + L. The near edge matters even if the rest of the tape is 2.5 cm wide. The line is at least 1 m across."
+      ],
+      [
+        "Adjust the practice space to the level",
+        "The hard, level and smooth track is 2.0 m wide. The rules specify at least 1.0 m past the Target and allow a Bottle Line 1.00–3.00 m past it. Build a practice lane that includes the selected line, the vehicle sweep beyond it and runoff. Verify usable clearance and measurements with the supervisor. The in-person supervisor sets the track. At a virtual tournament the team supplies a compliant track. Both runs use the same track."
+      ],
+      [
+        "Use the three announced values",
+        "The Target is 5.00–9.00 m from Start. The time is 10.0–20.0 s in 0.5 s steps. The Target and Bottle Line Distance step sizes depend on the tournament. Keep the measuring tape and two alignment references in the team’s impounded setup kit. The centerline itself is imaginary. The 2026 can-gap course used a front MP and a forward stop. Retain straight-line measurements and replace the old route, datum and scoring card. In the 2026 supervisor video, compare the cans at 1:48–2:24 and the front measurement at 5:24 with the current track diagram."
+      ]
+    ],
+    "question": "The State Target is 7.20 m and the Bottle Line Distance is 1.60 m. Where do you put the bottle before the run and which edge of the line tape goes at 8.80 m?",
+    "answer": "Center the bottle 3.00 m from Start. Place the edge nearer the Target at 8.80 m. The center of that tape is about 8.8125 m from Start if the tape is 2.5 cm wide.",
+    "sources": [
+      "EV-RULES",
+      "EV-2026",
+      "EV-2026-VIDEO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/track.svg",
+      "alt": "The plan marks Start, bottle launch, Target and the Bottle Line, with separate forward and reverse travel arrows.",
+      "caption": "The rear measurement point returns to the Target. The bottle stays downtrack.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    },
+    "table": {
+      "compact": true,
+      "headers": [
+        "Tournament",
+        "Distance step",
+        "Bottle center at launch"
+      ],
+      "rows": [
+        [
+          "Regional / Invitational",
+          "0.25 m",
+          "2.00 m"
+        ],
+        [
+          "State",
+          "0.10 m",
+          "3.00 m"
+        ],
+        [
+          "National",
+          "0.01 m",
+          "4.00 m"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "evc-measure-score",
+    "chapter": "Read the course and scoring",
+    "title": "Measure the bottle and vehicle separately",
+    "deck": "A two-dimensional vehicle miss and a perpendicular bottle miss contribute different point values. The bottle also has a gate and a bonus.",
+    "panels": [
+      [
+        "Measure the fixed rear point in the plane",
+        "Use the straight-line distance from the floor projection of the vehicle’s rear Measurement Point (MP) to the Target. A stop 4.8 cm beyond and 3.6 cm left is 6.0 cm away, or 12 distance points from the vehicle. The official distance resolution is 0.1 cm."
+      ],
+      [
+        "Classify the bottle before entering its distance",
+        "The 2027 workbook has one field for the bottle passing the Target while meeting the movement requirements, and another for fully beyond the Bottle Line. If the first field fails, substitute 400.0 cm and award no Bottle Bonus. A legal push stops with the bottle upright and sliding on the floor, with no part of the device under it. Only the fixed pusher within its measured opening may touch the bottle."
+      ],
+      [
+        "Find the nearest side with a square",
+        "Use the side nearest the Bottle Line, measured perpendicular to it to 0.1 cm. For a bottle straddling the line, measure both front and rear sides and use the smaller distance. A straddle cannot earn the −20 bonus. Once the whole bottle clears the line, its rearmost side sets the distance."
+      ],
+      [
+        "Compare two complete attempts",
+        "With Target Time 14.0 s and opening 16.0 cm, the official examples yield 118.17 points for a 17.6 cm vehicle miss, 10.6 cm bottle miss short of the line and 12.27 s. The other run yields 109.79 for a 22.5 cm vehicle miss, 12.1 cm beyond the line and 16.37 s. The workbook selects the lower total with full precision."
+      ]
+    ],
+    "question": "The upright bottle spans 3.1 cm behind and 3.9 cm ahead of the Bottle Line. It passed the Target and complied during the push. The car is 7.2 cm from Target in 13.4 s against 14.0 s. The opening is 14.0 cm. Score the run without penalties.",
+    "answer": "Bottle distance is 3.1 cm and the beyond-line bonus is zero. Vehicle distance costs 14.4 points, time 0.30 points and the opening earns −31.5. The total is 86.30.",
+    "sources": [
+      "EV-RULES",
+      "EV-SCORES",
+      "EV-FAQ"
+    ],
+    "figure": {
+      "file": "assets/diagrams/bottle-score.svg",
+      "alt": "Three side-on bottle footprints show short, straddling, and fully beyond with the distances measured from the closest side.",
+      "caption": "The line is the near tape edge. Each arrow runs to a bottle side that a square can locate.",
+      "after_panel": 1,
+      "width_pt": 450,
+      "print_width_pt": 450
+    },
+    "display_equations": [
+      {
+        "after_panel": 3,
+        "tex": "S=100+2D_v+D_b+0.5|t-t_0|+B_b+B_p+P",
+        "mathml": "<mrow><mi>S</mi><mo>=</mo><mn>100</mn><mo>+</mo><mn>2</mn><msub><mi>D</mi><mi>v</mi></msub><mo>+</mo><msub><mi>D</mi><mi>b</mi></msub><mo>+</mo><mn>0.5</mn><mo>|</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub><mo>|</mo><mo>+</mo><msub><mi>B</mi><mi>b</mi></msub><mo>+</mo><msub><mi>B</mi><mi>p</mi></msub><mo>+</mo><mi>P</mi></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "evc-outcomes",
+    "chapter": "Read the course and scoring",
+    "title": "Separate a failed run from a poor push",
+    "deck": "A stationary no-start, a failed attempt and a measurable run with a missed bottle have different consequences.",
+    "panels": [
+      [
+        "Classify what the supervisor saw",
+        "A trigger with no vehicle movement has used time but has produced no run. Wrong initial direction, starting before the supervisor is ready, a team push, unmeasurable distances and an explicit team request can produce a failed run. One successful run with no other successful attempt supplies the better result and the other slot is failed. No movement during Event Time yields two failed run scores. A measurable run can still score with the 400.0 cm bottle substitute."
+      ],
+      [
+        "Record violations and the timing interval",
+        "The measured run starts at pencil actuation and ends at the complete stop. Trigger delay, recoil and oscillations count. Three seconds stationary verifies the stop and adds no elapsed time. The guideline uses the middle time of three timers at device precision. Add 150 once per affected run for competition violations, 300 once for construction violations and 50 for the kit non-modification penalty. Failed runs can still have violations."
+      ],
+      [
+        "Calculate the final result",
+        "For a failed run take 2,500 distance points, time zero in the time formula, and zero bottle and pusher bonuses as calculated by the official workbook. For the final score take the better run, add 5,000 for missing vehicle impound if applicable, and at Nationals only add (Event Time Used − 480) ÷ 30. Event Time is measured in seconds."
+      ],
+      [
+        "Break a tie on measured fields",
+        "Compare distance score, then time score, then vehicle distance and then measured pusher opening. Teams with two equally scored failures and no competition or construction violation remain tied under the special rule."
+      ]
+    ],
+    "question": "At a 15.0 s Target Time a run begins before the supervisor is ready. It also earns competition and construction violations. What goes into the run score? If this became the scored run at Nationals with 390 s used, what would the time adjustment be?",
+    "answer": "Base 100 + distance 2,500 + time 7.5 + 150 + 300 = 3,057.50. A 390 s use at Nationals adds −3 to the final total. Enter an applicable kit penalty separately. Missing impound adds its penalty at final-score level.",
+    "sources": [
+      "EV-RULES",
+      "EV-SCORES",
+      "EV-CHECK"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "What happened",
+        "What to record",
+        "Effect on score"
+      ],
+      "rows": [
+        [
+          "No movement at trigger",
+          "Keep the setup clock running",
+          "No run yet"
+        ],
+        [
+          "Measurable run with bottle gate missed",
+          "Vehicle distance, time and bottle gate",
+          "400 cm replaces bottle distance"
+        ],
+        [
+          "Wrong initial direction or unmeasurable",
+          "Failed and any violation calls",
+          "2,500 distance points"
+        ],
+        [
+          "Forbidden battery chemistry",
+          "Supervisor calls participation",
+          "No scored runs"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "evc-chassis",
+    "chapter": "Build the push-and-return vehicle",
+    "title": "Square the chassis from a single centerline",
+    "deck": "A short rigid vehicle leaves width for bottle capture and room to reach the rear point and replace the cells.",
+    "panels": [
+      [
+        "Mark the four wheel centers",
+        "Cut a flat 450 × 180 × 6 mm void-free plywood deck. The deck begins 25 mm ahead of the rearmost MP. Mark the rear axle at 110 mm and the front axle at 380 mm from the MP. Mark the nominal wheel centerlines at ±101 mm across the deck. Use four approximately 80 mm diameter by 20 mm wide wheels. Verify end hardware stays inside a roughly 225 mm assembled width and 550 mm length. The rules allow up to 350 × 800 mm."
+      ],
+      [
+        "Mount and square both axles",
+        "Use a 6 mm live rear axle in two supported low-play bearings with hubs positively locked to the axle. Choose the axle stock length from the actual hubs and collars while holding wheel centers. At the front, use separate plain-bearing wheels on a fixed 6 mm shaft or coaxial stub axles. Drill opposing bearing mount holes from one template. Compare axle diagonals, toe and side clearance. Aim for no more than 1 mm fore-aft difference across each pair during initial layout. Spin each wheel under load and check for side rub."
+      ],
+      [
+        "Fit the rear datum and lay out mass",
+        "Fit a small rigid rear wedge with the measured corner 6–8 mm above the floor. Check the 10 mm maximum with loaded wheels. A holder may project behind the point if it only attaches the point and leaves it easy to reach. Put the cell holder close to the rear axle and keep it reachable from above. Spread the supports for the forward pusher and keep enough rear load for traction. Lock the mounting screws after the square and height checks."
+      ],
+      [
+        "Check beneath the vehicle",
+        "Run a ruler over the ground envelope with both axles loaded. Verify that the MP, belt shield and loose wire cannot strike the floor. During the run the wheels and any parts already touching the floor in the ready configuration are the only permitted contacts. Fix the complete vehicle so it moves as a single unit."
+      ]
+    ],
+    "question": "The drilled rear bearing line is 2 mm advanced on one side across 202 mm. What angle does that represent and what would a straight extension of that angle do over 7 m?",
+    "answer": "atan(2 ÷ 202) is about 0.57°. A straight 7 m extension drifts about 6.9 cm. Four contacting wheels can scrub or follow a different curve, so measure the loaded path after correcting the alignment.",
+    "sources": [
+      "EV-RULES",
+      "EV-FAQ",
+      "EV-ROLLING"
+    ],
+    "figure": {
+      "file": "assets/diagrams/deck.svg",
+      "alt": "Top view with overall envelope, measurement reference, chassis, rear and front axles, four wheels and belt drive.",
+      "caption": "Lay out both axle stations from the same rear reference. Dimensions are starting shop values.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "evc-pusher",
+    "chapter": "Build the push-and-return vehicle",
+    "title": "Shape a rigid mouth for irregular bottles",
+    "deck": "A wide central land transfers force low on the bottle. Rounded cheeks give the bottle a way into the opening.",
+    "panels": [
+      [
+        "Lay out the 140 mm entrance",
+        "Make a rigid pusher with a 140 mm opening, aligned with the vehicle centerline. In plan, place the flat 80 mm contact land at axial station 532 mm from MP and the two foremost rounded tips at 550 mm. Connect the face at ±40 mm across to the opening at ±70 mm. Shape each leading edge with about an 8–12 mm diameter round-over. Mount the pusher to two stiff supports from the deck so the contact band is about 20–40 mm above the floor. Keep support hardware behind the contact surface. Use a test bottle and a square to verify that the rounded tips still define the intended opening."
+      ],
+      [
+        "Make a wooden or printed pusher",
+        "For plywood or hardwood, transfer the outline with one centerline and a mirrored paper template. Saw outside the inside profile, then file to the line. Round the lead edges and bolt the crosspiece through both supports. A printed option is a student-designed solid outline with thick sidewalls and fasteners through both brackets. Print the broad plan flat, check delamination near bolt holes and check width and rigidity on the assembled entry. Both options keep one fixed opening for the full Event Time."
+      ],
+      [
+        "Test the actual contact surfaces",
+        "For practice use clear 500 mL single-use bottles of 60–70 mm diameter and 180–220 mm height. Bring the total to 80–100 g with non-lead BBs or suitable dry ballast. Use no liquid. Include a slightly distorted shell and try it at several rotations, weights and lateral offsets. Sweep the slow approach by hand on the bench to find pinching, heel lift and outside contact before any powered test. Test clean separation as the car backs away."
+      ],
+      [
+        "Choose the width with data",
+        "The pusher term is 1.5 points per cm below 35.0 cm. Dropping from 14.0 to 12.0 cm saves 3 points, equal to only 1.5 cm of vehicle miss. A failed bottle gate substitutes 400 cm. An opening too small to accept the predicted approach offset can dominate the score. With no measurable opening the FAQ assigns 35.0 cm. A flat pusher has no width bonus and still has to push cleanly."
+      ]
+    ],
+    "question": "A 70 mm bottle center is 42 mm off the mouth center at arrival. Can its full cross-section pass straight into a 140 mm mouth before the cheeks guide it? What should you check besides that geometry?",
+    "answer": "The bottle reaches 77 mm from the centerline, so it cannot enter straight without contact at the mouth. Verify that any cheek contact occurs inside the measured opening, leaves the bottle upright and guides it without side tipping or wedging. If the offset is repeatable correct the aim, then retest with different bottle shapes.",
+    "sources": [
+      "EV-RULES",
+      "EV-FAQ",
+      "EV-SCORES"
+    ],
+    "figure": {
+      "file": "assets/diagrams/pusher.svg",
+      "alt": "Plan and side views show the 140 mm mouth, 80 mm land and a 20–40 mm contact band above the floor.",
+      "caption": "Use the rounded tips to establish the actual opening and the touch plane to calibrate reach.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "evc-drive",
+    "chapter": "Build the push-and-return vehicle",
+    "title": "Drive one live axle with a guarded belt",
+    "deck": "A single brushed motor, two matching pulleys and a 1:1 belt give both rear wheels a common speed and leave the front wheels free.",
+    "panels": [
+      [
+        "Fit shafts and pulley faces",
+        "Use a 9.68:1 Pololu 25D #4862 or a measured equivalent. Fit a 4 mm D-shaft motor pulley and a matching 6 mm axle pulley, each with 20 teeth at 3 mm pitch. The motor shaft extends 12.5 mm from the gearbox face. Fit hubs that engage secure shaft flats without touching the bearing. Select a 150 mm pitch-length belt with matching tooth form and 6 mm width. For equal pulleys, two straight spans plus one full pulley circumference occupy the belt length, giving a nominal shaft separation of (150 − 60) ÷ 2 = 45 mm. Slot the supported motor bracket around that center distance."
+      ],
+      [
+        "Align, secure and guard",
+        "Find the rear axle and motor shaft positions from the actual bearing and motor bracket so shafts are parallel and pulley faces coplanar. The axle center is close to 40 mm above the floor. Keep the motor body and rear axle clear through the slot travel. Rotate slowly by hand and set tension just firm enough to prevent tooth skipping. Install a removable guard above pinch points. Verify rear hub locking and wheel clearance with the loaded deck."
+      ],
+      [
+        "Estimate speed before testing readiness",
+        "Pololu reports 400 rpm no load at 6 V and 800 rpm at 12 V. A linear interpolation to the nominal 7.2 V pack gives about 480 rpm. With 80 mm tires and a 1:1 belt that is about 2.01 m/s no load. Published speed varies with the unit, and floor load, battery sag and ramps reduce attainable trip speed. Use a current-limited test and measure loaded speed before setting a fast profile."
+      ],
+      [
+        "Compare a direct or independently driven rear axle",
+        "A direct single-wheel drive drops the belt but applies thrust off center. Two independent motors allow yaw correction and need two calibrated current paths and a method to sense heading or scrub. Compare lateral drift at the bottle and on the return using the same speed and surface. Replace the live axle only if repeated trials show that the added correction improves the final score."
+      ]
+    ],
+    "question": "The slow end of a candidate motor’s no-load spread is 20% below the nominal 2.01 m/s estimate. A route is 14.04 m in 10.0 s. How much speed margin is implied, and what should you measure?",
+    "answer": "The low-side no-load speed would be about 1.61 m/s versus a 1.40 m/s trip average. The difference is 0.21 m/s before load and ramps, so it establishes little usable margin. Measure the loaded forward and reverse speeds, time spent accelerating or braking and pack voltage. Score a deliberately slower safe route as a backup.",
+    "sources": [
+      "EV-RULES",
+      "EV-MOTOR",
+      "EV-ROLLING"
+    ],
+    "figure": {
+      "file": "assets/diagrams/belt.svg",
+      "alt": "Side cutaway shows two 20 tooth pulleys, about 45 mm centers, motor mount slots and belt guard.",
+      "caption": "Check belt pitch, pitch length and the real center distance before drilling the bracket.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "evc-power",
+    "chapter": "Build the push-and-return vehicle",
+    "title": "Wire bidirectional drive with a reset-safe trigger",
+    "deck": "The motor uses the AA pack through a fused H-bridge. Control power shares the pack and uses a regulated logic supply.",
+    "panels": [
+      [
+        "Make removable power accessible",
+        "Use six commercial removable manufacturer-labeled NiMH AA cells in series. Check each fully charged cell is within the required 1.2–1.5 V and accessible. The maximum is eight and lithium or lead-acid cells prohibit a run. Fit a fused switch lead and polarized disconnect. Choose the fuse and holder for the measured operating current, driver and wire rating. Keep propulsive energy on the cells, with no added energy store designed to supplement them. Electronic aiming may use its own power. Lasers and image-based camera sensors are prohibited. The FAQ permits single-point optoelectronics such as a phototransistor."
+      ],
+      [
+        "Separate return paths near the battery",
+        "From the switch feed driver VIN and a 5 V regulator with headroom at the lowest loaded input voltage. Tie logic, encoder and driver grounds at the power distribution junction. Route motor leads away from encoder wiring. On the Pololu #4035 use PH/EN mode with PMODE low. Connect EN/IN1 to a PWM pin and PH/IN2 to a direction pin. Drive SLEEP high only when control is initialized, keep it pulled low through reset, and wire FLT to a pulled-up input. Tie motor wires to OUT1 and OUT2. Use the carrier instructions to set an appropriate measured current limit. For Nano Every, use a regulated 5 V power-only cable at the USB port. Take encoder power from the same regulated output. Unplug and isolate the pack before replacing that lead with programming USB. Use a converter rated to hold 5 V under the lowest loaded pack voltage."
+      ],
+      [
+        "Wire and test the input paths",
+        "Use the encoder’s 5 V supply and ground. Bring its two channels to interrupt-capable pins such as D2 and D3. An example Nano Every pin assignment uses D5 for EN, D4 for PH, D7 for SLEEP, D8 for FLT and D9 for a pull-up pencil switch wired to ground. Mount the switch in a rigid top shield with a vertical pencil path. Enable the motor only after arming and a new debounced trigger. A reset or encoder timeout must command stop with no automatic restart."
+      ],
+      [
+        "Bring up the system in stages",
+        "With wheels clear of the bench, verify the motor sign at low duty and confirm quadrature count sign in both directions. Check that disconnecting the encoder, tripping a fault or resetting the controller disables drive. Observe both supply rails during acceleration and reversal. Make a controlled floor trial only after the governor, guard and physical stop work."
+      ]
+    ],
+    "question": "The car reboots when speed switches from forward to reverse but each direction works from rest. Which three measurements narrow the cause?",
+    "answer": "Record loaded pack voltage and the regulated 5 V rail during deceleration and reversal. Record motor current or the fault signal around the switch. Test a ramp down and near-zero-speed reversal. Pack sag, regulator dropout, wiring resistance and driver current protection are then distinguishable from an ordinary software direction error.",
+    "sources": [
+      "EV-RULES",
+      "EV-FAQ",
+      "EV-MOTOR",
+      "EV-DRIVER",
+      "EV-ARDUINO"
+    ],
+    "figure": {
+      "file": "assets/diagrams/power.svg",
+      "alt": "Power path branches from the fused AA pack to the driver and regulator, with encoder input and pencil trigger going to the controller.",
+      "caption": "Separate high-current paths from signal leads. Verify SLEEP goes low when the controller resets.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "evc-kits",
+    "chapter": "Build the push-and-return vehicle",
+    "title": "Document two functional kit changes",
+    "deck": "A purchased or open-source Science Olympiad kit can provide a starting platform. The team still designs the pusher and develops its own program.",
+    "panels": [
+      [
+        "Select two changes with independent purposes",
+        "The official guide lists alignment method, control-family change, motor technology, drive mechanism, drive axle, wheel diameter, wheelbase, track and mass. Example recommendations are at least 1 cm change in wheel diameter, 10 cm in wheelbase, 4 cm in track or 200 g in mass. Use the categories and notes exactly as described on the official form. Record original, changed and why, and keep the form with the impounded device."
+      ],
+      [
+        "Separate modification, design and supply",
+        "Changing only gearing within the same transmission type or moving an aiming device mount does not instantiate the corresponding category. A kit needs a student-designed and student-built pusher. That pusher is an additional requirement. The rule excludes uncommon kit-sourced components such as a custom kit PCB and the FAQ permits kit-sourced 3D-printed plastic parts under the printed-parts exception. The November FAQ classifies VEX as outside the Science Olympiad kit requirement. Parts assembled from common sources still have to meet construction rules."
+      ],
+      [
+        "Keep ownership of the code",
+        "A current 15-person team member develops part of the program. Skeletons or small example sections can support that work. The September FAQ describes eligible same-school and prior-team contributions if the current team modifies or contributes. Single-source ready-to-run programs are prohibited. Use the algorithm lesson to design your own implementation. Electronic programming tools may be used only in their allowed event windows. Participants and the device cannot use AI during Event Time. The rule permits prior-to-competition-day design or programming assistance."
+      ]
+    ],
+    "question": "A kit team replaces a 70 mm wheel with an 80 mm wheel, moves the same sight to a new mount and makes a new pusher. What is still missing?",
+    "answer": "The wheel change reaches the suggested diameter difference. Moving the same sight is not the separate alignment-method modification. The pusher is required independently. Choose another functional change on the form and document both before impound.",
+    "sources": [
+      "EV-RULES",
+      "EV-FAQ",
+      "EV-KIT",
+      "EV-FORM",
+      "EV-CHECK"
+    ]
+  },
+  {
+    "id": "evc-route",
+    "chapter": "Measure and tune the route",
+    "title": "Translate bottle clearance into a rear-point route",
+    "deck": "The rear MP is nearly half a meter behind the pusher contact. Build the route in those same coordinates.",
+    "panels": [
+      [
+        "Locate contact and reversal",
+        "Use x increasing past the Target. Measure effective reach s from MP to the rear side of a centered bottle while it touches the pusher. Measure it at several orientations and capture offsets. For a rear bottle edge b beyond the line the ideal reverse point is T + L + b − s. Treat b as a positive design margin. A coast or recoil between the last pushed contact and the recorded bottle location changes the prediction. Measure that difference separately."
+      ],
+      [
+        "Work a State route",
+        "At T = 7.20 m, L = 1.50 m, b = 0.05 m and s = 0.532 m, the planned reverse point is 8.218 m and the return is 1.018 m. With a 65 mm bottle centered at 3.00 m, first contact occurs near MP position 3.00 − 0.0325 − 0.532 = 2.4355 m. Move through that contact zone at a tested speed."
+      ],
+      [
+        "Calculate the long and fast corner",
+        "At T = 9.00 m, L = 3.00 m and the same b and s, the route is 11.518 m outward and 2.518 m back, totaling 14.036 m. A 10.0 s target demands about 1.404 m/s averaged across both legs and all delays. Allocate time to the contact and reverse phases before comparing the required cruise speed with your measured loaded capability."
+      ]
+    ],
+    "question": "You reduce the actual reach by 12 mm with a different pusher geometry during shop development. For the same bottle margin and track, how do the reverse setpoint and return distance change?",
+    "answer": "Increase each by 12 mm because the rear point needs to travel 12 mm farther for the same bottle side to clear. Total commanded travel rises by 24 mm. Re-measure the effective reach at the relevant bottle offset before keeping the model change.",
+    "sources": [
+      "EV-RULES",
+      "EV-ROLLING"
+    ],
+    "figure": {
+      "file": "assets/diagrams/route.svg",
+      "alt": "A side view uses the upright bottle rear side as the pusher contact reference and show how the MP reverses and returns to Target.",
+      "caption": "The formula plans a position. The official result uses the actual bottle side measured after the run.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    },
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "x_r=T+L+b-s,\\qquad d_\\mathrm{return}=x_r-T",
+        "mathml": "<mrow><msub><mi>x</mi><mi>r</mi></msub><mo>=</mo><mi>T</mi><mo>+</mo><mi>L</mi><mo>+</mo><mi>b</mi><mo>−</mo><mi>s</mi><mo>,</mo><mspace width=\"1em\"/><msub><mi>d</mi><mtext>return</mtext></msub><mo>=</mo><msub><mi>x</mi><mi>r</mi></msub><mo>−</mo><mi>T</mi></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "evc-calibrate",
+    "chapter": "Measure and tune the route",
+    "title": "Calibrate signed distance on the loaded floor",
+    "deck": "Use encoder counts for wheel travel and a tape measure for the actual rear point. Their disagreement measures slip, deflection and reversal lost motion.",
+    "panels": [
+      [
+        "Start from encoder and wheel geometry",
+        "The motor shaft encoder has 48 quadrature counts per turn when reading both edges of both channels. The 9.68:1 gearbox gives 464.64 counts per output turn. A 1:1 belt and 80 mm loaded effective diameter give about 0.541 mm of nominal arc per count. The manufacturer count conversion is more precise than the rolling diameter. Use the sign convention positive downtrack."
+      ],
+      [
+        "Fit a direction-specific calibration",
+        "Mark two known displacements with the vehicle loaded, read encoder differences at each and independently measure the MP along the floor. Fit mm/count from the difference quotient, test across several travel lengths and look for a fixed offset. In one modeled example 3,680 counts for 2,000 mm gives 0.5435 mm/count. Use the same surface and wheels for a reverse series. Measure lateral displacement from the tape separately."
+      ],
+      [
+        "Identify the zero-crossing loss",
+        "At reversal the upstream encoder can count motor motion as gear and belt slack changes sides before the wheel begins returning. Record signed counts and MP position at the reverse point, after take-up and after the stop. Compare measured return distance with an isolated backward run of similar length. A consistent missing offset belongs in the reversal recipe. A large variable difference needs a mechanical or traction correction."
+      ],
+      [
+        "Quantify the scale and spread together",
+        "An 80 mm wheel and 464.64 counts per turn suggest about 1,849 counts per meter. The fitted 0.5435 mm/count instead calls for about 1,840 counts per meter. On a 7.20 m outward leg the difference is about 65 counts or 3.5 cm. Compare the change in a predicted stop with the spread of repeated measured stops. Fix a consistent millimeter-scale bias after reducing any larger scatter."
+      ],
+      [
+        "Recheck two speeds and two battery states",
+        "Build a short and long repeated series at low and moderate loaded speed. Compare median and spread of both axis errors on at least two relevant surfaces before locking a recipe. A straight and repeatable error suggests scale or aim. A speed-dependent error or heavy-tailed scatter suggests slip, braking or floor variation."
+      ]
+    ],
+    "question": "The back leg registers 1,850 counts and a reversed isolated scale of 0.543 mm/count, but the car returns 978 mm. If this difference repeats, what offset belongs in the command? What alternative observation would implicate wheel slip?",
+    "answer": "The implied arc is 1,004.6 mm and the difference is about 26.6 mm, roughly 49 counts. Inspect take-up and sense whether the motor turns while the axle is stationary. A difference that rises with braking, acceleration or floor change can indicate slip. Fix the source of inconsistent loss before using a constant offset.",
+    "sources": [
+      "EV-RULES",
+      "EV-MOTOR",
+      "EV-ROLLING"
+    ],
+    "worksheet": {
+      "id": "evc-distance-log",
+      "title": "Signed distance calibration",
+      "purpose": "Use one sheet per surface and matched wheel set. Measure the rear MP with a floor tape.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Setup",
+          "fields": [
+            {
+              "label": "Surface, wheel set, pack and loaded diameter",
+              "lines": 2
+            },
+            {
+              "label": "Start axis, trigger and slope check",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Travel measurements",
+          "columns": [
+            "Direction",
+            "PWM",
+            "Counts",
+            "Long. (mm)",
+            "Side (mm)",
+            "Pack (V)"
+          ],
+          "widths": [
+            0.19,
+            0.12,
+            0.14,
+            0.2,
+            0.19,
+            0.16
+          ],
+          "rows": 6,
+          "row_height_pt": 35
+        },
+        {
+          "kind": "fields",
+          "title": "Fit and verify",
+          "fields": [
+            {
+              "label": "Forward and reverse scales, reversal offset and observed spread",
+              "lines": 3
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 6
+    }
+  },
+  {
+    "id": "evc-motion",
+    "chapter": "Measure and tune the route",
+    "title": "Control contact speed and reverse without a second push",
+    "deck": "Divide the run into observable phases so a bottle failure can be traced to a particular transition.",
+    "panels": [
+      [
+        "Define a trigger-to-stop sequence",
+        "Arm with output disabled until the pencil input has changed from released to pressed. Ramp forward under encoder speed feedback. Approach the predicted bottle location at a selected low speed, keep driving through legal contact, then ramp toward zero before the reversal pose. Confirm speed is low before commanding reverse. Retreat from the bottle before building reverse speed. Slow as the rear MP approaches Target, then brake or disable safely within your repeatable deadband."
+      ],
+      [
+        "Balance traction against tipping",
+        "On a simple sliding model a 0.100 kg bottle with floor friction coefficient 0.35 requires about 0.34 N to sustain sliding. An 80 mm drive wheel then needs about 0.014 N·m of total axle torque for that part of the load. Add vehicle rolling resistance and acceleration. A low push at height h produces a smaller overturning moment Fh. Compare it with the bottle weight times base half-width. Initial impact and uneven bottle feet limit the quasistatic estimate. Use slow trials to identify onset of lift and tilt."
+      ],
+      [
+        "Shape ramps using evidence",
+        "Use the encoder to estimate speed from signed count difference over a measured time interval. Begin with modest acceleration and lengthen the return slowdown until the controller can stop without overshoot and recoil. Record motor duty, measured speed, pack voltage and phase times. A modest proportional correction to the target speed can help with voltage sag. Test saturated and missing-encoder states before tuning gains. Avoid a programmed dwell at reversal long enough to be judged a complete stop."
+      ],
+      [
+        "Score phase changes on held-out trials",
+        "Compare final Euclidean MP error, nearest bottle edge, complete-stop time and movement compliance over repeated runs. A fast launch can gain half a point per second of time error corrected. A 1 cm increase in MP error costs two points. Low speed at bottle contact earns its place through higher clean-push frequency and smaller rebound."
+      ]
+    ],
+    "question": "A faster profile saves 1.8 s on a run that was 2.0 s too slow, but the stop moves 1.2 cm farther from Target and the bottle is unchanged. What is the score change?",
+    "answer": "Time improves by 0.9 points and the larger MP miss costs 2.4 points. The new score is 1.5 points higher. Improve the braking phase before keeping that acceleration change.",
+    "sources": [
+      "EV-RULES",
+      "EV-MOTOR",
+      "EV-DRIVER",
+      "EV-ROLLING"
+    ],
+    "figure": {
+      "file": "assets/diagrams/motion.svg",
+      "alt": "Modeled signed velocity over time marks approach, contact, deceleration, reversal and final stop.",
+      "caption": "Phase boundaries are design decisions. Judge the actual run with its measured stop and bottle outcome.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "evc-aim",
+    "chapter": "Measure and tune the route",
+    "title": "Diagnose yaw separately from stopping distance",
+    "deck": "A small angular error can miss the bottle and add lateral distance at the return stop.",
+    "panels": [
+      [
+        "Establish a reproducible launch heading",
+        "Use two removable sight references as far apart as practical on a straight jig, aligned to the centers of Start and Target. Set the vehicle’s longitudinal center against the jig and bring MP above Start. At tournament use a freestanding device within the track, then move it behind Start. Ask the supervisor to remove the bottle while you aim if it blocks the sightline. The team does not move it."
+      ],
+      [
+        "Budget the approach offset",
+        "At 0.25° yaw, straight-line lateral displacement after 3 m is about 1.3 cm and after 7 m about 3.1 cm. Add initial offset, loaded sideways flex and tracking drift before comparing with the available mouth clearance. With a 14 cm mouth and a 7 cm bottle, each side only has 3.5 cm clearance for a straight approach. Preserve margin for bottle asymmetry and the effective contact land."
+      ],
+      [
+        "Test three hypotheses with the same start",
+        "Sight a car, roll under low drive on the same surface, and measure side offset at the bottle station and at Target. Repeat after swapping matching rear wheels left to right. If the drift switches direction, measure loaded rolling circumferences and inspect hubs. If drift always begins on acceleration, measure rear weight distribution and traction. If drift appears mainly while reversing, inspect front toe, axle lash and left/right scrub."
+      ],
+      [
+        "Check an alternative with a measurable prediction",
+        "A flat straight land without cheeks is simpler to make and measure. Compare it with a shaped pusher under the same lateral offsets and bottle orientations on multiple floors. Use separate workshop assemblies or change between practice sessions. At a tournament only one fixed pusher can be impounded and used."
+      ]
+    ],
+    "question": "Your car starts centered, is 2 cm right at the bottle and 5 cm left at the final stop. Would aiming farther left solve both observations?",
+    "answer": "A left aim may improve capture but can make the return miss worse. Log lateral position at reversal and after retreat, then isolate forward steer, rotation on braking, and reverse drift. Correct the measured phase before applying a global aim change.",
+    "sources": [
+      "EV-RULES",
+      "EV-FAQ",
+      "EV-ROLLING"
+    ]
+  },
+  {
+    "id": "evc-test",
+    "chapter": "Measure and tune the route",
+    "title": "Measure the bottle margins that survive repeated runs",
+    "deck": "Use signed practice measurements to understand where distances, bonuses and movement compliance change.",
+    "panels": [
+      [
+        "Build a small practice matrix",
+        "Set one midrange and one long route. Start with the widest secure pusher and low contact speed. Change bottle mass, diameter and curvature one at a time across their legal ranges. Measure contact point, rear side of the final bottle relative to the line, vehicle fore-aft and side errors, and total time. Log tipping or contact outside the measured opening before computing a score."
+      ],
+      [
+        "Calculate the value of another centimeter of margin",
+        "A legal bottle 1 cm short contributes +1 and no bonus. One 6 cm fully beyond contributes 6 − 20 = −14. If the car’s measurement and time are unchanged, that can improve 15 points. Driving the same bottle 15 cm beyond contributes −5, losing 9 points versus 6 cm beyond. Estimate how much undershoot your repeated trials show."
+      ],
+      [
+        "Model two practice choices from real measurements",
+        "Use the same setup, vary only the intended overrun and mark signed rear-edge positions. Count misses, straddles and full clearances. Track shifts in vehicle miss or elapsed time rather than assuming they stay fixed. A recipe that succeeds five times remains lightly sampled. Keep a conservative option for an unfamiliar floor and run it through the same test."
+      ]
+    ],
+    "question": "Five modeled rear-edge positions relative to the line are −3, −1, +1, +3 and +5 cm. All bottles passed Target. How many clear the line? What is the modeled score cost or benefit of adding 4 cm to each result if all other fields stay the same?",
+    "answer": "Initially three of five fully clear. If the negative rear-edge cases both straddle with their rear side closest, bottle distance totals 13 cm and the bonuses total −60, for −47 across five. A +4 cm shift yields +1, +3, +5, +7 and +9, distance total 25 and bonuses −100, for −75. This model improves by 28 points over five trials. The positive shift needs testing because it can also change braking and release behavior.",
+    "sources": [
+      "EV-RULES",
+      "EV-SCORES",
+      "EV-ROLLING"
+    ],
+    "worksheet": {
+      "id": "evc-push-log",
+      "title": "Bottle and return trials",
+      "purpose": "Measure from the same line edge each time. Mark outside contact or tip in the final column.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Setup",
+          "fields": [
+            {
+              "label": "Bottle diameter, total mass, shape and dry ballast",
+              "lines": 2
+            },
+            {
+              "label": "Track T, L, surface, travel profile and starting pack",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Repeated runs",
+          "columns": [
+            "Trial",
+            "Rear edge (cm)",
+            "Vehicle dx (cm)",
+            "Vehicle dy (cm)",
+            "Time (s)",
+            "Clean push / note"
+          ],
+          "widths": [
+            0.09,
+            0.19,
+            0.18,
+            0.18,
+            0.13,
+            0.23
+          ],
+          "rows": 6,
+          "row_height_pt": 35
+        },
+        {
+          "kind": "fields",
+          "title": "Decision",
+          "fields": [
+            {
+              "label": "Successful margin range, rejected setting and next controlled change",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 6
+    }
+  },
+  {
+    "id": "evc-tournament",
+    "chapter": "Rehearse the tournament",
+    "title": "Run the eight-minute clock deliberately",
+    "deck": "Split alignment, programming and score recording between two participants. Rehearse exactly when the supervisor pauses Event Time.",
+    "panels": [
+      [
+        "Impound the actual setup",
+        "Pack one vehicle, one fixed pusher, separate readily inspected cells, impounded spares, alignment device, required kit form and any papers you want. Tools do not require impound. The supervisor announces the three course values after impound. Verify the course numbers, choose a tested profile and prepare a brief setup card."
+      ],
+      [
+        "Check in and initialize",
+        "At check-in the supervisor measures the widest pusher opening to 0.1 cm and checks construction. One impounded vehicle is allowed. Teams can use Event Time to correct a construction issue, with the clock paused during reinspection. Keep outsiders and extra materials out of the process. No AC during your time slot. Use communications only as allowed for programming and keep the vehicle untethered and uncontrolled during runs. Any permitted Internet use must be for programming. Plan to work offline."
+      ],
+      [
+        "Trigger only when ready",
+        "Sight the track without taped-down guides or residue, remove loose items behind Start, place MP above Start within about 1 cm, and tell the supervisor you are ready. The supervisor pauses Event Time for the ready run. After permission, move a vertical unsharpened #2 pencil into the trigger. Only the pencil contacts the vehicle. The current supervisor video shows the separate car placement and bottle setup at 10:39 and 11:28 and animates the full path at 12:52–13:13. Leave programming tools alone from launch through retrieval. Stay clear until called. The clock resumes at pickup or when work begins."
+      ],
+      [
+        "Use the first result and clock together",
+        "Ask the supervisor to confirm the measured fields and violations. A specific question about a suspected issue before a run can help. If the clock is about to expire, a properly ready vehicle may finish its run. Do not test-roll on the competition track before or after runs, or on that floor on event day or the previous day without permission. After recording, conclude the time slot or follow the event’s impound procedure for an appeal."
+      ]
+    ],
+    "question": "A first run is motionless and your time continues. After a simple repair the car completes a measurable run when the board reads 7:35 used. How many scored slots are now occupied, and which clock condition would let a second run finish?",
+    "answer": "The no-start used time and occupied no run slot. The measurable run occupies one slot. The team can finish a second if it gets into the ready-to-run configuration before eight minutes and follows the supervisor’s process. If no second measurable result is recorded, the other scoring slot is failed.",
+    "sources": [
+      "EV-RULES",
+      "EV-CHECK",
+      "EV-FAQ",
+      "EV-SCORES",
+      "EV-VIDEO"
+    ]
+  },
+  {
+    "id": "evc-walkthrough",
+    "chapter": "Rehearse the tournament",
+    "title": "Choose the second run with a measured fallback",
+    "deck": "Keep the best attempt. Compare a narrow change with the tested alternative and account for both the mouth and the floor.",
+    "panels": [
+      [
+        "Work a two-run strategy",
+        "At Nationals with a 15.0 s target and 14.0 cm opening, the first clean run measures 8.0 cm vehicle miss, 3.0 cm bottle miss short of the line and 14.2 s. Its score is 87.90. One tested second setting measures 10.0 cm vehicle miss, 6.0 cm bottle miss fully beyond and 15.4 s. Its score is 74.70. If Event Time ends at 393 s, the time adjustment of −2.90 brings the final score to 71.80."
+      ],
+      [
+        "Protect the other outcome",
+        "If the second run has the same vehicle and time numbers but fails the bottle gate, it scores 488.70. Keeping the first attempt preserves 87.90 before final adjustment. If the first run had failed, choose a profile with a broad measured bottle-capture margin before attempting the higher-reward setpoint."
+      ],
+      [
+        "Use three deliberate practice runs",
+        "Rehearse an early no-start with inspection and reset, a deliberate lawful first run with a bottle straddle, and a second run using a logged overrun adjustment. At shop practice record phase times and the trial notes. At competition use only the scored data and allowed tools during the appropriate window. Save your recipes and annotations for the next training session."
+      ]
+    ],
+    "question": "Your first run scores 87.90. The second setting trades a 2 cm increase in vehicle miss and a 3 cm increase in bottle distance for the full line bonus. Time error is unchanged and the bottle gate passes both runs. What improvement is possible?",
+    "answer": "The second gains 20 points from the bonus, pays 4 for the vehicle and 3 for the bottle, and improves by 13 points to 74.90. If the bottle fails to clear, the seven extra distance points would make the first run preferable.",
+    "sources": [
+      "EV-RULES",
+      "EV-CHECK",
+      "EV-SCORES"
+    ],
+    "worksheet": {
+      "id": "evc-two-run-card",
+      "title": "Two-run tournament rehearsal",
+      "purpose": "Record official distances and use the supervisor’s classification for each run.",
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Announced settings",
+          "fields": [
+            {
+              "label": "Level, T, L, target time and opening",
+              "lines": 2
+            },
+            {
+              "label": "First aim, approach speed, reverse point and stop",
+              "lines": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Measured outcomes",
+          "columns": [
+            "Run",
+            "Vehicle cm",
+            "Bottle cm",
+            "Time s",
+            "Gate / beyond",
+            "Calls / score"
+          ],
+          "widths": [
+            0.08,
+            0.16,
+            0.16,
+            0.14,
+            0.2,
+            0.26
+          ],
+          "rows": 2,
+          "row_height_pt": 48
+        },
+        {
+          "kind": "fields",
+          "title": "Second-run and final decisions",
+          "fields": [
+            {
+              "label": "Observed miss and tested setting to change",
+              "lines": 2
+            },
+            {
+              "label": "Scored run, National adjustment if applicable and final score",
+              "lines": 2
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 6
+    }
+  }
+]

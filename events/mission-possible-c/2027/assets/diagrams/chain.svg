@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 175" width="720" height="175" role="img"><title>Causal sequence for the mechanical Mission Possible baseline</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<rect x="16" y="22" width="154" height="49" rx="6" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<text x="93.0" y="42" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Quarter gate</text>
+<text x="93.0" y="60" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Start</text>
+<rect x="194" y="22" width="154" height="49" rx="6" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<text x="271.0" y="42" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Magnet</text>
+<text x="271.0" y="60" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Washer falls</text>
+<rect x="372" y="22" width="154" height="49" rx="6" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<text x="449.0" y="42" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Incline</text>
+<text x="449.0" y="60" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Cart rises</text>
+<rect x="550" y="22" width="154" height="49" rx="6" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<text x="627.0" y="42" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Pulley</text>
+<text x="627.0" y="60" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Mass rises</text>
+<rect x="550" y="109" width="154" height="49" rx="6" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<text x="627.0" y="129" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Three levers</text>
+<text x="627.0" y="147" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Last frees pin</text>
+<rect x="372" y="109" width="154" height="49" rx="6" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<text x="449.0" y="129" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Water timer</text>
+<text x="449.0" y="147" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Cup tips</text>
+<rect x="194" y="109" width="154" height="49" rx="6" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<text x="271.0" y="129" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Release fingers</text>
+<text x="271.0" y="147" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Both clear</text>
+<rect x="16" y="109" width="154" height="49" rx="6" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<text x="93.0" y="129" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="bold">Gum on tray</text>
+<text x="93.0" y="147" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Final</text>
+<line x1="170" y1="47" x2="193" y2="47" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="348" y1="47" x2="371" y2="47" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="526" y1="47" x2="549" y2="47" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="194" y1="134" x2="170" y2="134" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="372" y1="134" x2="348" y2="134" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="550" y1="134" x2="526" y2="134" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="627" y1="72" x2="627" y2="106" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

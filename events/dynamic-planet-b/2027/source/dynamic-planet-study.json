@@ -1,0 +1,849 @@
+[
+  {
+    "id": "dp-return",
+    "chapter": "Water in motion",
+    "title": "What freshwater skills carry across seasons?",
+    "panels": [
+      [
+        "The 2027 tasks",
+        "The event returns from physical and geological oceanography to Earth’s fresh waters. Map reading, density-driven mixing and transport reasoning transfer. Replace practice on tides, waves in the open ocean and major currents with watershed delineation, floods, groundwater, lake profiles and the sedimentary record. The 2022 and 2023 freshwater papers are useful for skills and format. The 2027 manual controls equipment, scope and scoring."
+      ],
+      [
+        "How you will be assessed",
+        "A team of up to two has approximately 50 minutes, with an exam, timed stations or both. Bring writing utensils, up to two Class II calculators, and one binder of any size per team. Tabs, labels, lamination and sheet protectors are allowed. When the event rotates teams through lab stations involving samples, specimens or displays, keep the material in the binder throughout. The highest total wins. Points reward accurate answers, supporting reasoning and proper scientific methods. The supervisor selects tiebreak questions in advance."
+      ],
+      [
+        "Name the observation that changes the inference",
+        "For a map, record a point, elevations and units before calculating. For a profile, compare the same depth or define the interval you used. For an explanation, connect the measured feature to a physical mechanism and identify an observation that could distinguish alternatives. Try the last chapter with the separate reference binder and a calculator, then score your reasoning as well as the numbers."
+      ]
+    ],
+    "question": "An old test asks you to bring a three-ring binder and presents a 3 m tide-range calculation. What should you carry forward from that packet?",
+    "answer": "Check the equipment against the current rule, which allows one binder of any size and does not specify a ring design. Reuse the skill of computing a vertical difference from a common datum. For current practice, transfer it to a stream gage, lake level or contour map.",
+    "sources": [
+      "R27",
+      "R26",
+      "R23"
+    ]
+  },
+  {
+    "id": "dp-budget",
+    "chapter": "Water in motion",
+    "title": "Where did the missing water go?",
+    "panels": [
+      [
+        "Set a boundary before adding terms",
+        "A stock or storage has units of volume. A flux has units of volume per time or is integrated over a stated period. A precipitation depth represents volume spread over a known area. Watershed budgets often express every term as equivalent depth over the basin. Use ΔS = inputs − outputs, treating subsurface transfers across the boundary and diversions explicitly where they matter. Streamflow and overland runoff are related: water leaving a field as runoff can become part of the streamflow measured at the downstream outlet."
+      ],
+      [
+        "Follow the transfers through the critical zone",
+        "Condensation transfers water vapor into droplets or ice crystals. Rain and snow replenish surface and soil stores. Infiltration moves water across the ground surface. Some water drains deeper and becomes recharge when it reaches the saturated zone. Roots use soil water and lose much of it through transpiration. Evaporation comes from water, soil and wet surfaces. Evapotranspiration (ET) combines evaporation and transpiration. The critical zone spans vegetation to groundwater and weathered or permeable bedrock, where rock, soil, water, air and life interact. Paving, root channels, frozen soil and fractures change the paths through this zone."
+      ],
+      [
+        "Worked example: convert depth to volume",
+        "Over one month a 12 km² basin receives 85 mm of precipitation. ET is 36 mm and stream export is 39 mm as basin-equivalent depths. With negligible net subsurface exchange and no withdrawals, ΔS = 10 mm. Multiplying 0.010 m by 12,000,000 m² gives 120,000 m³ gained in storage. The result gives the sum across snow, soil, surface and groundwater stores. A single stream gage cannot allocate that gain among them."
+      ],
+      [
+        "Residence time depends on the reservoir",
+        "Under near-steady conditions, a mean flushing time is approximately stock divided by outflow rate. A 240,000 m³ reservoir exporting 20,000 m³ per day has a 12-day nominal flushing time. Short paths and isolated coves give different travel histories. Use a tracer’s timing and recovery to investigate the spread in travel times."
+      ]
+    ],
+    "question": "In a 4 km² basin, snow water equivalent falls 30 mm, while liquid water storage rises 12 mm. How much did total storage change if all other stores hold steady? Convert it to volume.",
+    "answer": "Total ΔS = −30 + 12 = −18 mm. Multiplying −0.018 m by 4,000,000 m² gives −72,000 m³. The 18 mm is a net storage loss. Snowmelt is an internal transfer when snow and liquid water are inside the same budget boundary.",
+    "sources": [
+      "R27",
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "dp-climate",
+    "chapter": "Water in motion",
+    "title": "Why do equal storms leave different streams?",
+    "panels": [
+      [
+        "Compare timing and intensity",
+        "Rainfall intensity is depth per time. A storm that delivers 30 mm in one hour may exceed the rate soil can absorb water and create infiltration-excess runoff. The same total over ten hours can seep in on dry permeable ground. Already saturated areas can generate runoff during modest intensity because little pore storage remains. Snow stores winter precipitation until melting. Rain on snow can speed runoff when rain, melt and limited infiltration coincide."
+      ],
+      [
+        "Track moisture supply and uplift",
+        "Moist air rising over a range expands and cools. Condensation can wet the windward flank. On descent the air warms and relative humidity falls, which can create a rain shadow on the lee. Elevation also controls temperature and the rain–snow transition. Continental interiors can be far from moisture sources and experience larger seasonal temperature swings, with local storm tracks modifying the pattern. In lake-effect events, cold air crossing warmer open water gains heat and moisture. Wind direction, fetch, temperature contrast and terrain help explain intense snowfall in a narrow downwind belt."
+      ],
+      [
+        "Read the arid to humid spectrum",
+        "Where evaporative demand exceeds precipitation for long periods, disconnected ephemeral channels can carry brief pulses. Perennial reaches can still occur where springs, snowmelt or upstream imports supply water. Playas occupy low areas of some closed basins. A thin flood can spread and evaporate, concentrating salts and leaving evaporites. A humid basin can contain intermittent headwaters and flood only where soils or channels permit. Compare effective moisture, geology and water imports before explaining a particular channel."
+      ]
+    ],
+    "question": "Two hillsides receive 25 mm. One has dry, permeable soil and steady rain for six hours. The other starts saturated and receives a shorter shower. Which one is more likely to produce immediate runoff and what is the mechanism?",
+    "answer": "The saturated hillside is more likely to produce immediate runoff because it has little available storage. If shower intensity also exceeds its infiltration rate, both mechanisms can contribute. The total rainfall alone cannot separate those mechanisms.",
+    "sources": [
+      "R27",
+      "S01",
+      "S03"
+    ]
+  },
+  {
+    "id": "dp-divide",
+    "chapter": "Maps and drainage",
+    "title": "Which side of the ridge drains to your outlet?",
+    "panels": [
+      [
+        "Put the outlet on the map first",
+        "An upstream drainage basin is all the land whose connected overland flow reaches a chosen outlet under the mapped surface-routing assumptions. Boundary lines run along high ground separating paths to different outlets. At a valley crossing, a contour’s V usually points toward higher elevation, upstream. A contour bends downslope around a spur. Between valleys trace high ground over crests and saddles. Check the near side and far side of the line with short downhill arrows perpendicular to local contours. A surface divide can differ from a groundwater divide, especially in fractured or karst rock."
+      ],
+      [
+        "Follow the drainage on the Meadow Mountain extract",
+        "Compare the southwestern and northwestern drainages to the streams on the east of the ridge. Brown-gray elevation lines are in feet at 20 ft intervals and the scale bar is in meters. North is up on the projected grid. Work from a known contour label across neighboring lines. Where a boundary would leave the map, carry it to the edge rather than connecting nearby low points. The dashed intermittent streams still count as connected flow paths when water is present."
+      ],
+      [
+        "Worked example: use drop and channel distance",
+        "Suppose a hypothetical reach falls from 2,750 to 2,690 ft along 600 m of channel. The drop is 60 ft, about 18.3 m. Gradient is 18.3 ÷ 600 = 0.0305 m/m, or 30.5 m/km or 3.05%. Measuring a straight chord across the bend would inflate the along-channel gradient. If available elevations are bracketed by contours, give the approximate result the map supports."
+      ]
+    ],
+    "question": "On the Meadow Mountain map, use the marked A–B ridge segment. Imagine rain landing slightly on either side of the segment and draw both routes until they meet a mapped stream or reach the edge. Can an outlet downstream of the northwest tributary collect runoff from both sides before either reaches the map edge?",
+    "answer": "The routes initially diverge away from the crest. The western route joins the northwest drainage. The eastern route heads down the opposite slope toward Meadow Mountain Run or the southeast edge. The northwest outlet on this extract cannot collect both. A larger map would be needed to decide whether the two streams unite downstream.",
+    "sources": [
+      "R27",
+      "S04",
+      "D01",
+      "D02"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/meadow-mountain.svg",
+        "caption": "Meadow Mountain, Maryland. The dashed A–B segment traverses the southern ridge. Elevations are in feet and horizontal distances are in meters. Source: U.S. Geological Survey National Map, large-scale contours and National Hydrography Dataset.",
+        "alt": "A contour map with a ridge between a northwestern drainage and Meadow Mountain Run to the southeast. A and B mark the crest segment. The contour interval is 20 ft and the scale bar is 500 m.",
+        "after_panel": 1,
+        "width_pt": 425,
+        "print_width_pt": 425,
+        "height_pt": 284
+      }
+    ]
+  },
+  {
+    "id": "dp-network",
+    "chapter": "Maps and drainage",
+    "title": "How does a stream network encode the basin?",
+    "panels": [
+      [
+        "Order junctions from the headwaters",
+        "Assign each mapped unbranched headwater order 1. In the Strahler convention, equal orders merge into the next order and unequal orders keep the larger. A third-order stream can receive ten first-order tributaries and stay third order. A map omitting small first-order channels can shift all downstream orders. In the Shreve convention, magnitudes add, so a magnitude of 6 represents six upstream sources on that same map."
+      ],
+      [
+        "Worked example: estimate drainage density",
+        "A 16 km² basin contains 7.5 km of first-order channels, 4.0 km of second-order channels and 1.3 km of higher channels. The mapped density is 12.8 ÷ 16 = 0.80 km/km². Drainage texture describes how closely channels are spaced and can be reported as coarse or fine. Some conventions compute a texture ratio using channel counts and basin perimeter. Use the question’s specified definition. Fine textures can reflect poor infiltration, high relief or erodible material. Compare maps drawn at the same scale before attributing a difference to geology."
+      ],
+      [
+        "Compare the network to structure",
+        "A dendritic pattern branches irregularly in broadly similar material. In trellis drainage, tributaries often meet long main valleys near right angles, following bands of contrasting resistance. Rectangular drainage has angular bends and may follow joints or faults. Parallel streams run alongside each other on a strong regional slope. Radial tributaries diverge from a central high. Centripetal streams converge into an interior low. Annular drainage wraps around a dome or basin along roughly concentric weaker layers. A pattern suggests a geologic control to test against relief and bedrock."
+      ]
+    ],
+    "question": "A mapped 2–2 junction receives a first-order tributary 100 m downstream. Give Strahler order at the two junctions. If four unbranched sources feed the original pair and one feeds the small tributary, give Shreve magnitude after both joins.",
+    "answer": "The first junction produces order 3 and the second leaves order 3. Shreve magnitude is 5 downstream because each of the five unbranched sources contributes one. Stream order and source count use different combination rules.",
+    "sources": [
+      "R27",
+      "S04",
+      "D02",
+      "P02"
+    ]
+  },
+  {
+    "id": "dp-planform",
+    "chapter": "Rivers and sediment",
+    "title": "Is that a braided river or a divided floodplain?",
+    "panels": [
+      [
+        "Trace the channel that actually carries water",
+        "A straight reach has low sinuosity, though its deepest path can weave. A meandering channel has regularly curving bends with cut banks and point bars. A braided reach divides around bars into shallow, frequently shifting threads. In an anastomosing reach, multiple persistent channels surround relatively stable, often vegetated floodplain islands. Check the shape, acreages, bank texture and imagery from multiple dates. Low flow alone can expose bars and reveal threads that disappear in a flood."
+      ],
+      [
+        "Worked example: make the denominator explicit",
+        "Sinuosity is channel centerline length divided by a stated valley-axis or straight endpoint distance. A 1.56 km channel measured against a 1.20 km valley axis has sinuosity 1.30. Calling 1.56 km the valley distance would imply a ratio below 1 if the reference path is shorter, exposing a swapped numerator. Use the same endpoints and reference convention when comparing reaches. Near a cutoff, a single reach can show an abrupt drop in sinuosity even while other bends continue migrating."
+      ],
+      [
+        "Predict change from supply, space and bank strength",
+        "An influx of mobile sediment can build bars and divert flow. Resistant or rooted banks can stabilize islands and channels. Bedrock and valley confinement can limit channel movement even under high flow. Aerial imagery shows exposed surface features at one stage. Repeat views and, when possible, sediment and bank observations are needed to distinguish transient bars from stable floodplain."
+      ]
+    ],
+    "question": "Two visible branches enclose ground with mature trees. Old photographs show both branches in nearly the same positions for decades. What interpretation do the combined observations favor?",
+    "answer": "An anastomosing or otherwise stable multichannel reach is better supported than a recently braided bar complex. Mature vegetation and persistent channels are independent clues to stability. A longer reach and more stages would show whether the pattern holds beyond that island.",
+    "sources": [
+      "R27",
+      "S05",
+      "S06"
+    ]
+  },
+  {
+    "id": "dp-load",
+    "chapter": "Rivers and sediment",
+    "title": "What does a flood carry and what does it leave?",
+    "panels": [
+      [
+        "Describe the particles before inferring a source",
+        "Size describes diameter or the sieve fraction. Shape includes flatness or elongation. Rounding describes abrasion of corners. Sorting describes how narrow the size distribution is. A well-sorted sand can be angular if supplied recently from similar-sized fragments. Rounded gravel can be mixed with younger angular cobbles. Observe more than one attribute before proposing a transport history."
+      ],
+      [
+        "Distinguish transport paths",
+        "Bed load rolls, slides or hops near the bed. Suspended load consists of particles supported by turbulence for part of their journey. Dissolved load consists of solutes measured in water. Some very fine suspended material is largely sourced from upstream soil and banks, so its concentration reflects supply as well as the reach’s flow. Deposition occurs when settling or trapping outpaces entrainment and advection. Fine clay can also form cohesive beds whose erosion threshold depends on consolidation and chemistry."
+      ],
+      [
+        "Match competence, capacity and delivered supply",
+        "Competence concerns the largest grains a flow can move. Capacity concerns how much sediment it can carry under given conditions. Actual transported load also depends on supply. After clear water is released from a dam, some reaches erode because the new flow has capacity to move sediment with little incoming replacement. Scour can end or slow where bedrock or coarse armor limits further removal. A sediment pulse can force deposition if the supplied load exceeds what the flow can carry."
+      ],
+      [
+        "Worked example: convert concentration to mass rate",
+        "At Q = 4.0 m³/s, a representative suspended concentration of 120 mg/L equals 0.120 kg/m³. Multiplying gives 0.48 kg/s of suspended material. The concentration is assumed to represent the cross section. Bed load and dissolved load would require separate measurements."
+      ]
+    ],
+    "question": "A river’s discharge doubles while suspended concentration drops from 200 to 120 mg/L. Does the suspended sediment mass rate rise or fall? What can you conclude about gravel movement?",
+    "answer": "The new mass rate is 2 × 120 ÷ 200 = 1.20 times the old one, a 20% rise. A lower concentration can coincide with a greater mass flux. This calculation does not measure near-bed shear stress or track gravel, so it leaves gravel movement unresolved.",
+    "sources": [
+      "R27",
+      "S05",
+      "S06",
+      "D06"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Load",
+        "What travels",
+        "How to estimate it"
+      ],
+      "rows": [
+        [
+          "Bed",
+          "Grains roll, slide or hop near the bed.",
+          "Catch the moving material or track bed change."
+        ],
+        [
+          "Suspended",
+          "Particles travel in the water column.",
+          "Sample representative concentration and multiply by discharge."
+        ],
+        [
+          "Dissolved",
+          "Ions or molecules travel in solution.",
+          "Use filtered chemical samples and multiply concentration by discharge."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dp-bedforms",
+    "chapter": "Rivers and sediment",
+    "title": "How can a bedform record flow direction?",
+    "panels": [
+      [
+        "Use geometry with scale",
+        "In lower-regime unidirectional sand flow, ripples and dunes commonly have a gentler upstream stoss face and a steeper downstream lee face. Flow can separate beyond the crest and reattach downstream. Sand accumulates on the lee and the form may migrate. Ripples can be superimposed on larger dunes. Wavelength is the crest-to-crest distance. Amplitude, grain size, water depth and geometry help interpret which scale of form you are seeing. Keep water depth, bed elevation and grain diameter in separate units."
+      ],
+      [
+        "Compare a surface wave with the bed",
+        "The flume experiments of Simons and Richardson show different flow regimes with the same general sand supply. Lower-regime dunes can put the local water-surface trough near a bed crest. In an antidune, bed waves and water-surface waves are approximately in phase, and the form can migrate upstream, stay nearly fixed or move downstream. A flat bed alone cannot place the flow in a specific regime. Channel bars are planform-scale accumulations such as point bars or central bars. The bar’s own surface can carry ripples and dunes."
+      ],
+      [
+        "Worked example: interpret a scaled profile",
+        "On a profile with flow to the right, an elevation increase of 0.40 m over 4.0 m gives a stoss slope of about 0.10. A drop of 0.40 m over the next 0.80 m gives a lee slope magnitude of 0.50. The asymmetry is evidence consistent with a downstream-migrating dune. If the display stretches its vertical axis, calculate these slopes from the tick marks before judging their angles by eye."
+      ]
+    ],
+    "question": "A second transect records bed crests 10 m apart and water-surface crests directly above them. What interpretation is consistent, and what further observations strengthen it?",
+    "answer": "The alignment is consistent with antidune conditions. Compare repeated bed and surface profiles and estimate flow depth and speed, as well as the Froude number. Crest spacing and one apparent alignment by themselves cannot distinguish a standing wave forced by a fixed obstruction.",
+    "sources": [
+      "R27",
+      "S05",
+      "D06"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/st-louis-dunes.png",
+        "caption": "Multibeam sonar near the Interstate 70 crossing of the Mississippi River, May 25, 2016. Water flows toward the bottom of the figure. The crop spans about 260 m across. Follow a broad crest across the center. Look along the flow direction for the more closely spaced crests superimposed on it. The dark and light tones reflect elevation coloring and relief shading.",
+        "alt": "Shaded sonar bathymetry shows broad cross-channel ridges with narrow sinuous crests on top of them. The white lines are a geographic grid.",
+        "after_panel": 2,
+        "width_pt": 405,
+        "print_width_pt": 405,
+        "height_pt": 206,
+        "source_id": "dp-usgs-st-louis-dunes"
+      }
+    ]
+  },
+  {
+    "id": "dp-valley",
+    "chapter": "Rivers and sediment",
+    "title": "Why is the steepest reach sometimes downstream?",
+    "panels": [
+      [
+        "Read the longitudinal profile from common elevations",
+        "Plot bed elevation against distance along the channel. Many profiles are broadly concave upward as downstream channels enlarge and gradient falls, but branches, resistant beds and faults can interrupt the trend. The local slope is drop over along-channel distance. A knickpoint is a distinct break in profile slope, which can appear as rapids or a waterfall. A lake surface, dam or trunk-river junction can set a local base level. Sea level can set an ultimate base level for a river connected to the ocean."
+      ],
+      [
+        "Explain incision and capture as a sequence",
+        "If downstream base level falls, part of the upstream channel can steepen and incise and a knickpoint can migrate upstream. Abrasion is scraping by transported sediment. Hydraulic action includes forces from flowing water and pressure fluctuations that can loosen material. Downcutting can leave a gorge or terraces and steep V-shaped valleys where hillslopes deliver material to the incising channel. Headward erosion can breach a divide and reroute another stream. A sharp elbow, an old oversized valley with an undersized stream and a low gap are stronger together as capture evidence than any single feature."
+      ],
+      [
+        "A graded stream can still change",
+        "A graded reach adjusts slope and form so sediment transported over the chosen period balances incoming supply. Bars can migrate and individual floods scour or deposit while the long-term profile changes little. Raising local base level or increasing supply can cause aggradation. A dam, diversion, changing supply or tectonic uplift can move the system away from its previous balance."
+      ]
+    ],
+    "question": "Two adjacent channel reaches fall by 12 m over 0.25 km and 30 m over 3.0 km. Which is steeper? Give a test that could distinguish a resistant bedrock step from a migrating knickpoint.",
+    "answer": "The gradients are 48 and 10 m/km, so the short reach is steeper despite its smaller elevation drop. Map bedrock and compare repeat surveys or historical imagery. A break fixed at a resistant contact supports lithologic control. Migration upstream across units supports a transient response, although both influences can operate together.",
+    "sources": [
+      "R27",
+      "S06"
+    ]
+  },
+  {
+    "id": "dp-floodplain",
+    "chapter": "Rivers and sediment",
+    "title": "Where does the sediment land when the channel bends or opens out?",
+    "panels": [
+      [
+        "Draw a cross section through one bend",
+        "Fast water and high near-bank shear can erode the outside cut bank. Sand and gravel accumulate on the inside point bar as the bend migrates. During a cutoff the shorter channel can capture the main flow. Deposits plug the old ends, leaving an oxbow lake that may later fill. Point-bar scrolls and abandoned arcs record lateral migration, and can help trace former channels on elevation maps."
+      ],
+      [
+        "Follow floodwater beyond the banks",
+        "Overbank flow spreads and slows on the floodplain. Near-channel sand and silt can accumulate into natural levees. Finer material often reaches backswamps or low basins farther away. The distribution can reverse or become patchy near levee breaches, channels and ponded drainage. A raised strip beside a river can be a levee, road embankment or higher terrace. Map its continuity and confirm the sediments."
+      ],
+      [
+        "Compare two changes in confinement",
+        "An alluvial fan can spread where a confined valley exits onto a broader, gentler land surface. Channels can shift across the fan, depositing coarser material near the apex and finer sediment farther out in many systems. A delta builds at an entering river’s mouth where flow enters standing water, if sediment supply outweighs removal by waves and currents. Both can have branching channels. Basin setting, sediment surfaces and evidence of a shoreline help distinguish them."
+      ]
+    ],
+    "question": "A lobate deposit opens from a narrow canyon onto a dry piedmont, while a different branching deposit advances into a mapped lake. Give a candidate name for each and a clue that could overturn your first interpretation.",
+    "answer": "The piedmont deposit fits an alluvial fan and the lake deposit fits a delta. Lake shoreline or bottom-set evidence around the dry deposit could indicate a former lake and delta. Repeat shoreline and sediment mapping could show the second feature is wave-built or eroded bedrock with flooded gullies rather than a growing delta.",
+    "sources": [
+      "R27",
+      "S06",
+      "S07"
+    ]
+  },
+  {
+    "id": "dp-discharge",
+    "chapter": "Rivers and sediment",
+    "title": "Why is the deepest slice not always the largest contributor?",
+    "panels": [
+      [
+        "Weight velocity by the area it represents",
+        "Discharge Q is water volume crossing a section per time. For a section of area A and area-weighted mean velocity v, Q = Av. A gaging crew can divide the section into strips and sum their individual discharges. The midsection method uses a depth and representative velocity at each vertical with boundaries halfway to neighboring verticals. The question should specify strip areas or give the edges if an exact result is expected. A float measures surface speed along its route and generally needs a correction before use as a section mean."
+      ],
+      [
+        "Worked example: calculate strip discharges",
+        "Three strips have areas 0.8, 1.6 and 1.0 m². Their representative velocities are 0.50, 0.80 and 0.25 m/s. Q = 0.40 + 1.28 + 0.25 = 1.93 m³/s. Divide by the total 3.4 m² to obtain an area-weighted mean of about 0.57 m/s. An arithmetic mean of velocities gives about 0.52 m/s and places too much weight on the smaller, slower strips."
+      ],
+      [
+        "Distinguish flow presence from discharge amount",
+        "A perennial reach usually flows throughout a normal year. An intermittent reach flows in some seasons when sustained by snowmelt, stored water or a rising water table. An ephemeral reach flows in direct response to runoff and is generally dry between events. Many networks combine all three. A brief field visit can measure a current discharge but usually cannot establish the flow class."
+      ]
+    ],
+    "question": "A rectangular channel is 8 m wide and 1.2 m deep at a mean velocity of 0.75 m/s. At a constriction its cross-sectional area drops to 6.0 m². With steady flow and no intervening inflow, what mean velocity is required there?",
+    "answer": "Q = 8 × 1.2 × 0.75 = 7.2 m³/s. Continuity gives v = 7.2 ÷ 6.0 = 1.2 m/s in the constriction. The reasoning assumes equal discharge under steady conditions, regardless of depth and width individually.",
+    "sources": [
+      "R27",
+      "S08",
+      "D03"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "Q=A\\bar{v}\\simeq\\sum_i A_i v_i",
+        "mathml": "<mrow><mi>Q</mi><mo>=</mo><mi>A</mi><mover accent=\"true\"><mi>v</mi><mo>¯</mo></mover><mo>≈</mo><msub><mo>∑</mo><mi>i</mi></msub><msub><mi>A</mi><mi>i</mi></msub><msub><mi>v</mi><mi>i</mi></msub></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "dp-hydraulics",
+    "chapter": "Rivers and sediment",
+    "title": "What does channel roughness do to water depth and speed?",
+    "panels": [
+      [
+        "Separate area, perimeter and slope",
+        "For approximately uniform open-channel flow, Manning’s equation relates mean velocity to hydraulic radius, energy slope and roughness. Use the SI form shown below. R equals flow area divided by wetted perimeter. The free surface lies outside that perimeter. S is dimensionless and approximates bed slope in uniform flow. Larger n represents greater resistance. Check the unit-system coefficient when working in feet. A rapidly varying constriction or a backed-up pool may violate the uniform-flow assumption."
+      ],
+      [
+        "Worked example: a five-meter channel",
+        "A 5 m wide rectangular channel 1 m deep has A = 5 m², wetted perimeter 7 m, R = 0.714 m, n = 0.035 and S = 0.0009. Manning gives about 0.685 m/s and Q about 3.42 m³/s. Doubling n would halve the predicted velocity at unchanged geometry and slope. For a real river carrying the same discharge after roughness rises, water depth or slope may change."
+      ],
+      [
+        "Water-surface disturbances give a second test",
+        "For a rectangular cross section, the Froude number is mean velocity divided by the square root of g times flow depth. In subcritical flow, shallow disturbances can move upstream against the current. In supercritical flow they are swept downstream. For nonrectangular sections use hydraulic depth A divided by free-surface top width. The worked channel has a Froude number near 0.22. A hydraulic jump can switch supercritical flow to subcritical flow accompanied by rapid thickening and turbulence."
+      ]
+    ],
+    "question": "Keep the worked channel’s geometry and roughness, and increase S from 0.0009 to 0.0036. What happens to the modeled speed? Is the predicted flow now supercritical?",
+    "answer": "S quadruples, so v doubles to about 1.37 m/s. For 1 m depth the wave speed is about 3.13 m/s, giving Fr ≈ 0.44, still subcritical. The modeled depth is fixed here. A changing river reach could adjust its depth.",
+    "sources": [
+      "R27",
+      "S05",
+      "S08"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\bar{v}=\\frac{1}{n}R_h^{2/3}S^{1/2},\\qquad R_h=\\frac{A}{P_{\\mathrm{wet}}}",
+        "mathml": "<mrow><mover accent=\"true\"><mi>v</mi><mo>¯</mo></mover><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><msup><msub><mi>R</mi><mi>h</mi></msub><mrow><mn>2</mn><mo>/</mo><mn>3</mn></mrow></msup><msup><mi>S</mi><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></msup><mo>,</mo><mspace width=\"1em\"/><msub><mi>R</mi><mi>h</mi></msub><mo>=</mo><mfrac><mi>A</mi><msub><mi>P</mi><mtext>wet</mtext></msub></mfrac></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "dp-hydrograph",
+    "chapter": "Rivers and sediment",
+    "title": "What does the creek gage actually tell you?",
+    "panels": [
+      [
+        "Follow the rating",
+        "A gage records stage, the water-surface height above a local reference. Stage is different from depth above the bed. Crews measure discharge at a range of stages to fit a site-specific rating that converts stage to estimated flow. Scour, vegetation, ice, bridges, backwater and shifting controls can change that relationship. Downstream backwater can raise stage at the same discharge. Treat an extrapolated flood rating as less certain than one constrained by high-flow measurements."
+      ],
+      [
+        "Read the measured Peachtree Creek record",
+        "The USGS curve for September 26–29, 2024 is already elevated at the start. It drops to a shoulder near midday September 26, rises rapidly and reaches its highest sampled discharge of 20,000 ft³/s at 05:45 EDT September 27. Discharge was estimated from the monitoring record at one location. The post-crest points are more widely spaced for part of September 27. The plotted dots show where the source series records values. Any narrow secondary crest inside a sampling gap may be missed."
+      ],
+      [
+        "Separate a level, a lag and a volume",
+        "Baseflow is the comparatively sustained contribution, commonly from groundwater and other delayed storage. Stormflow rises in response to an event. Estimate a baseline using a defensible pre-event interval or a stated separation method. Lag is often rainfall peak to discharge peak or rainfall centroid to the crest. Use the definition requested. The plot here is discharge only and cannot give a rainfall-to-flow lag. Integrate discharge over time for volume. To estimate quickflow volume, integrate the difference above an assumed baseflow."
+      ],
+      [
+        "Worked example: integrate a piece of the crest",
+        "At 05:30 and 05:45 on September 27 the recorded discharges are 19,900 and 20,000 ft³/s. The trapezoid gives (19,900 + 20,000) ÷ 2 × 900 s ≈ 18.0 million ft³ for that 15-minute interval. A whole-day volume would need the whole-day hydrograph at an appropriate resolution."
+      ]
+    ],
+    "question": "At 06:00 the discharge was 19,900 ft³/s. Estimate the volume from 05:45 to 06:00. What additional record would let you calculate peak-to-peak lag?",
+    "answer": "The volumes are equal to the displayed precision because the interval and mean of the two endpoint values match the worked example. Use time-stamped rainfall for the relevant catchment, in the same time zone and with enough temporal and spatial resolution to locate a rainfall peak.",
+    "sources": [
+      "R27",
+      "S08",
+      "S09",
+      "D03"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/peachtree-hydrograph.svg",
+        "caption": "USGS Peachtree Creek at Atlanta (02336300), approved instantaneous discharge, September 26–29, 2024. The dots without connecting lines mark part of September 27 where readings are two hours apart.",
+        "alt": "Two rises on September 26 lead to the highest recorded point of 20,000 cubic feet per second at 05:45 EDT on September 27. Isolated points mark gaps in the falling limb.",
+        "after_panel": 1,
+        "width_pt": 440,
+        "print_width_pt": 440,
+        "height_pt": 175
+      }
+    ]
+  },
+  {
+    "id": "dp-frequency",
+    "chapter": "Rivers and sediment",
+    "title": "Can two 100-year floods happen in one decade?",
+    "panels": [
+      [
+        "Rank independent annual peaks",
+        "For a classroom plotting position, sort N annual maxima from largest to smallest and label the ranks m. The Weibull annual exceedance estimate is m ÷ (N + 1). Its reciprocal is the estimated return period T. For example, rank 2 of 39 gives 2 ÷ 40 = 0.05, a 5% annual chance, or 20 years. This method assigns plotting positions to a short record. Professional designs may use a fitted distribution, regional and historical data, and uncertainty bounds."
+      ],
+      [
+        "Worked example: turn annual risk into multi-year risk",
+        "A 1% annual chance corresponds to T = 100 years under the assumed frequency model. If chance stays constant and years are independent, the chance of no exceedances in ten years is 0.99 to the tenth power, about 90.4%. The chance of at least one is about 9.6%. More than one can happen. Land-use change, climate trends and reservoir operations can change the distribution, and a short observed record poorly constrains rare peaks."
+      ],
+      [
+        "Keep event types and metrics straight",
+        "A 1% rainfall event and a 1% flood at a given gage are estimates of different variables. Storm duration, soil moisture, meltwater, storage and drainage infrastructure can change how rainfall becomes peak flow. Similarly, a high stage does not always represent an equally large discharge if there is backwater or a changed rating."
+      ]
+    ],
+    "question": "A flood is the fourth largest of 59 annual peaks. Find its Weibull return period. Under an independent stationary model, what is the chance of at least one exceedance in two years?",
+    "answer": "The annual plotting probability is 4 ÷ 60 = 1/15, so T = 15 years. Two-year probability is 1 − (14/15)², about 12.9%. Adding the two single-year probabilities would double-count the possibility of exceedance in both years.",
+    "sources": [
+      "R27",
+      "S09"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "p=\\frac{m}{N+1},\\qquad T=\\frac{1}{p}",
+        "mathml": "<mrow><mi>p</mi><mo>=</mo><mfrac><mi>m</mi><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>,</mo><mspace width=\"1em\"/><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mi>p</mi></mfrac></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "dp-aquifers",
+    "chapter": "Groundwater and karst",
+    "title": "Why can a well’s water level stand above its screen?",
+    "panels": [
+      [
+        "Read the saturated and unsaturated zones",
+        "Above the water table the zone of aeration usually contains both air and water in pores. The capillary fringe can hold nearly saturated material above the free water surface under suction. Smaller connected pores can support a higher capillary rise, even though transmission through very fine pores may be slow. Below the water table, connected pores are water-filled. A perched saturated lens can rest above the regional water table on a localized low-permeability bed."
+      ],
+      [
+        "Distinguish an aquifer from a store",
+        "Porosity is the fraction of material occupied by voids. Permeability describes how easily a connected pore or fracture network transmits liquid. A clay can have abundant pores and transmit little water. An aquifer transmits useful amounts of water. An aquitard slows its movement. An unconfined aquifer has the water table as its upper saturated boundary. A confined aquifer has a low-permeability layer above it and may be pressurized."
+      ],
+      [
+        "Read a well as a pressure measurement",
+        "When a well is open only to one aquifer, its static water level measures head in that zone, combining elevation and pressure. A well penetrating a confined aquifer may fill to an artesian level above the aquifer’s top. If this level exceeds ground elevation and the well opens there, it can flow. A surface-capped well may remain under pressure. Maryland well AA Ad 109 has head 39.95 ft on NAVD 88 and land elevation 34.99 ft, a potential rise of 4.96 ft above land. These measurements identify a pressure condition and do not report whether a well discharge was observed."
+      ]
+    ],
+    "question": "A well has a measuring point at elevation 128.0 m. Water stands 6.5 m below that point, and its confined screen is at elevation 93 m. What head should be plotted? If land is 127.6 m, is the well flowing at the surface?",
+    "answer": "Plot head 121.5 m above the common datum. It stands above the screened aquifer but below the land surface, so the stated head cannot drive flow out at land elevation. Well depth and water-surface elevation play different roles.",
+    "sources": [
+      "R27",
+      "S10",
+      "D05"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/groundwater-section.svg",
+        "caption": "The shallow well reads the water table. Both deep wells read the confined head. At the lower topographic position, that head can drive water above ground.",
+        "alt": "Cross section showing an unconfined water table, confining layer, and flowing and nonflowing artesian wells through the same confined aquifer.",
+        "after_panel": 2,
+        "width_pt": 440,
+        "print_width_pt": 440,
+        "height_pt": 172
+      }
+    ]
+  },
+  {
+    "id": "dp-head",
+    "chapter": "Groundwater and karst",
+    "title": "Which head belongs on your contour map?",
+    "panels": [
+      [
+        "Standardize levels and screening intervals",
+        "Subtract measured depth-to-water from the surveyed measuring point elevation. Account for a riser above ground and keep units and vertical datum consistent. Use measurements from the same aquifer over a comparable time window. A pumping well’s water level during extraction may not represent undisturbed regional head. In fractured or layered material, wells screened at different depths can differ in head even if their map points overlap."
+      ],
+      [
+        "Worked example: contour four wells",
+        "A square well grid is 400 m wide and tall. A and B occupy the northwest and northeast corners, C and D the southwest and southeast. Their water levels are 112, 104, 112 and 104 m above datum. Under linear interpolation, the 108 m contour crosses halfway between A and B and halfway between C and D. Connecting those crossings makes a north–south contour. In a horizontally isotropic aquifer, flow is toward lower head, perpendicular to the contour, so east. The hydraulic gradient is 8 m ÷ 400 m = 0.020."
+      ],
+      [
+        "Convert gradient into a flux with assumptions",
+        "For one-dimensional saturated flow, Darcy flux magnitude equals hydraulic conductivity times head gradient. At K = 3.0 × 10⁻⁵ m/s and gradient 0.020, Darcy flux is 6.0 × 10⁻⁷ m/s through the bulk section. Approximate pore-water speed by dividing by effective porosity when that model applies. At effective porosity 0.25, the estimate is 2.4 × 10⁻⁶ m/s. Direction may differ from a perpendicular in anisotropic material. Unequal densities and fast conduit flow need more care."
+      ]
+    ],
+    "question": "A fifth well beside A gives 98 m head, but the screen is in an underlying confined unit. Where does it belong on the map? What does the head comparison suggest?",
+    "answer": "Use it on a separate map for the lower unit. The 14 m lower head in the deeper well could drive downward flow if the units are connected. Screen positions, vertical separation and hydraulic properties are necessary before estimating a vertical gradient or proving exchange.",
+    "sources": [
+      "R27",
+      "S10",
+      "D05"
+    ]
+  },
+  {
+    "id": "dp-exchange",
+    "chapter": "Groundwater and karst",
+    "title": "When does the stream feed the aquifer?",
+    "panels": [
+      [
+        "Compare adjacent water surfaces",
+        "A gaining stream receives groundwater where adjacent head is higher than stream stage and a connected flow path exists. A losing stream sends water into the bed where head is lower, sometimes even with an unsaturated zone between the bed and the regional water table. Exchange direction may vary along the same channel or reverse during high stage. A flood can temporarily store water in banks. The return of that water on the recession limb is delayed flow."
+      ],
+      [
+        "Trace recharge and discharge through a season",
+        "Rain and snowmelt can infiltrate and become recharge after passing through the unsaturated zone. Surface runoff, plant uptake and soil storage remove some water from that path. Discharge occurs where groundwater reaches springs, lakes, streams, oceans or wells. An observation well tracks water levels over time, but a rising level also depends on the aquifer’s storage properties and nearby pumping."
+      ],
+      [
+        "Follow a coastal pumping cone",
+        "Pumping lowers freshwater head and can draw more saline water inland or cause underlying saline water to rise. The freshwater–saltwater zone mixes and moves with head, density, tides and well operation. Verify a suspected intrusion using screened-depth conductivity or chloride measurements and repeated water levels. Road salt and other sources can also raise chloride."
+      ]
+    ],
+    "question": "A reach gained water in spring. After pumping begins, a nearby well’s level falls below stream stage and the lower reach carries less flow. Is loss to the aquifer established?",
+    "answer": "The reversed head difference and reduced streamflow support leakage if the well and stream are hydraulically connected. Measure levels next to the bed at several depths and make upstream and downstream discharge measurements at similar stage while accounting for tributaries, diversions and measurement error.",
+    "sources": [
+      "R27",
+      "S10",
+      "S11"
+    ]
+  },
+  {
+    "id": "dp-karst",
+    "chapter": "Groundwater and karst",
+    "title": "Where does a disappearing stream go?",
+    "panels": [
+      [
+        "Build a pathway through soluble rock",
+        "Water takes up carbon dioxide, especially in soil, forming weak carbonic acid. It can dissolve limestone along cracks and bedding planes, widening paths into conduits and caves. Some sinkholes develop gradually through solution and subsidence. Others form through collapse. Streams can disappear into openings and return at springs. Solution valleys, sinkholes, caves and springs gain meaning when mapped together with soluble rock and fractures."
+      ],
+      [
+        "Look for a connection beyond the ridge",
+        "In conduit-dominated karst, groundwater may cross a surface watershed divide and move much faster than a porous-medium model predicts. A safely supervised tracer test pairs a permitted introduction with background samples and detectors at candidate springs. A clear detection above background establishes a connection under those test conditions. A weak or absent signal can reflect dilution, a missed sampling window or a route active only at another stage."
+      ],
+      [
+        "Worked example: apparent travel speed",
+        "A dye first arrives at a spring 1.8 km away after 6 h. The straight-line minimum path gives an apparent speed of 0.30 km/h, about 0.083 m/s. A longer channel length increases the implied path speed for that arrival. First arrival samples the fastest detected path. Estimating mean travel time needs the concentration history and discharge."
+      ]
+    ],
+    "question": "Two springs respond to a storm and one detects the tracer. Can you route all disappearing-stream water to that spring?",
+    "answer": "You have evidence for one connection during the test, and the rain response at both springs is compatible with several paths. Measure recovered tracer mass at both outlets and look for others across varying flows before assigning fractions.",
+    "sources": [
+      "R27",
+      "S10",
+      "S12"
+    ]
+  },
+  {
+    "id": "dp-lakes",
+    "chapter": "Lakes and wetlands",
+    "title": "How does a lake basin start, fill and change shape?",
+    "panels": [
+      [
+        "Identify the basin-building mechanism",
+        "Rift valleys can create long, deep tectonic basins. Volcanic collapses can leave calderas and lava can block existing streams. Glaciers scour rock basins and leave dams of sediment or buried ice that later melts to leave kettles. Fluvial cutoffs form oxbows. Landslides, sediment, ice or engineered dams can block river valleys. A circular outline alone does not establish a crater or kettle. Use surrounding deposits, bedrock and relief."
+      ],
+      [
+        "Worked example: budget a rising lake",
+        "A lake of approximately constant 4.0 km² area receives 15 mm of rain and 100,000 m³ of tributary inflow in one week. Evaporation is 10 mm and outlet export is 90,000 m³. The net surface budget is (0.015 − 0.010) × 4,000,000 + 100,000 − 90,000 = 30,000 m³, equivalent to a rise of 7.5 mm. If measured stage rises only 2.5 mm, the 20,000 m³ difference could be groundwater loss, timing mismatch, varying area or error in another term. Constraints from well data and measurement uncertainties are needed to assign it to a process."
+      ],
+      [
+        "Read the shoreline as a moving boundary",
+        "Wave attack undercuts exposed shores and can leave scarps, cliffs or benches. Waves rework loose material into beaches, and oblique waves can move sediment alongshore into spits. Fetch is the open-water distance over which wind builds waves. Wind setup, seasonal levels, vegetation, ice and shoreline engineering can modify a simple exposure prediction. Compare opposite shore segments and dates using the same lake stage when possible."
+      ]
+    ],
+    "question": "A lake level drops 0.15 m across an approximately fixed 2.0 km² surface. Tributary input is 40,000 m³ and evaporation is 60,000 m³. With zero rainfall, what net water export remains after evaporation?",
+    "answer": "Storage falls 300,000 m³. The tributary and evaporation terms together account for 20,000 m³ of net loss. The remaining export is 280,000 m³ through outlet flow, net groundwater exchange or other terms under the stated approximations.",
+    "sources": [
+      "R27",
+      "S13",
+      "S14"
+    ]
+  },
+  {
+    "id": "dp-profile",
+    "chapter": "Lakes and wetlands",
+    "title": "How far did fall mixing reach at Deep Creek Lake?",
+    "panels": [
+      [
+        "Temperature partitions the water column",
+        "For typical summer freshwater above 4 °C, warmer water is less dense. Wind can circulate the warm upper layer, the epilimnion. The metalimnion contains a rapid temperature change. The thermocline is the depth or zone of strongest temperature gradient, depending on how it is defined. The colder hypolimnion can remain isolated from direct exchanges with the atmosphere. Cooling can weaken the density contrast and allow deeper mixing. In ice-covered lakes, colder water near 0 °C can float above denser water near 4 °C."
+      ],
+      [
+        "Worked example: bound the thermocline from real profiles",
+        "On August 7, 2018 at the dam, water temperature falls from 19.1 to 16.5 °C between 9 and 10 m, a drop of 2.6 °C per meter and the largest magnitude among adjacent recorded August samples at that station. By October 25 the dam’s 1–15 m temperatures differ by only 0.2 °C. Yet the 16–17 m interval cools by 1.9 °C per meter, so a small surface-to-mid-depth gradient cannot establish complete vertical mixing."
+      ],
+      [
+        "Check dissolved oxygen in the same intervals",
+        "Photosynthesis and exchange with air can supply dissolved oxygen (DO). Respiration and decomposition consume it. Temperature affects saturation, and stratification restricts replenishment at depth. At 17 m in October, the dam has only 0.6 mg/L DO while near-surface DO is 7.1 mg/L. At the US 219 Bridge, both variables are relatively uniform in October. On these two dates the bridge shows stronger evidence of mixing extending to its deepest sampled layers. Continuous profiles or more dates would establish the timing better."
+      ]
+    ],
+    "question": "Which August 1 m interval at the bridge has the steepest measured temperature change? Does the oxygen curve alone establish the depth of the thermocline?",
+    "answer": "At 8–9 m, temperature falls from 21.1 to 17.9 °C, a gradient magnitude of 3.2 °C/m. The oxygen decrease across that interval is consistent with a change in exchange and consumption rates. The thermocline is defined using the temperature profile. Oxygen can fall abruptly at another depth.",
+    "sources": [
+      "R27",
+      "S13",
+      "D04"
+    ],
+    "figures": [
+      {
+        "file": "source/figures/deep-creek-comparison.svg",
+        "caption": "Deep Creek Lake, 2018. Both stations use the same axes, with circles on August 7 and hollow squares on October 25. Source: Maryland Department of Natural Resources, Deep Creek Lake Water & Habitat Quality Data.",
+        "alt": "Temperature and dissolved oxygen by depth at the dam and US 219 Bridge. The bridge’s October profiles are nearly uniform. The October dam profile shows a steep oxygen drop below 15 meters.",
+        "after_panel": 1,
+        "width_pt": 448,
+        "print_width_pt": 448,
+        "height_pt": 289
+      }
+    ],
+    "model": {
+      "path": "interactives/lake-profiles.html",
+      "label": "Calculate a temperature or oxygen gradient from the measured profiles."
+    },
+    "print_page_start": true
+  },
+  {
+    "id": "dp-wetlands",
+    "chapter": "Lakes and wetlands",
+    "title": "Which wetland has year-round contact with groundwater?",
+    "panels": [
+      [
+        "Read vegetation, water and soils together",
+        "Water saturation affects oxygen in the soil, leaving hydric soil indicators and favoring plants adapted to flooding. Hydroperiod describes when water is present, how long, at what depth and how often. A wetland may look dry on a sampling day. Marshes usually have emergent nonwoody vegetation. Swamps are dominated by woody plants. Peat accumulates where production exceeds decomposition. Bogs are principally precipitation-fed and commonly acidic and low in dissolved minerals. Fens receive inputs from groundwater or surface flow that typically supply more minerals. Peat and one pH reading alone cannot reliably separate the two."
+      ],
+      [
+        "Predict effects of a lowered water table",
+        "Persistent drainage can allow oxygen into peat, increasing decomposition and potentially lowering the land surface. Shorter hydroperiod can change vegetation and reduce habitat for species needing prolonged saturation. Storage effects vary with starting water level and available space. A wetland already full before a flood may store less new water than a similar partially empty one."
+      ],
+      [
+        "Worked example: use two independent observations",
+        "Two sedge peatlands look similar in a photograph. Site A sits on a peat dome with central water levels insensitive to a nearby groundwater spring, low dissolved ions and water chemistry close to precipitation. Site B remains wet through a dry spell near groundwater seepage and has more dissolved calcium. A fits a bog and B a fen, pending evidence of flow paths and seasonal measurements."
+      ]
+    ],
+    "question": "A summer image shows a dry-looking depression with grasslike plants. What evidence would establish a seasonally flooded marsh more reliably than the image?",
+    "answer": "Look for long-term water levels or dated inundation records, marsh-adapted emergent plants, and hydric soils. Compare nearby upland vegetation and inspect flood marks, terrain and connectivity. A single image during a dry spell cannot describe hydroperiod.",
+    "sources": [
+      "R27",
+      "S15",
+      "S10"
+    ]
+  },
+  {
+    "id": "dp-record",
+    "chapter": "Water history and impacts",
+    "title": "How can sediment preserve a channel that has vanished?",
+    "panels": [
+      [
+        "Distinguish a structure and its possible cause",
+        "Asymmetric current ripples can record a dominant direction if the bed is correctly oriented and the lee identified. Symmetric ripple forms can be consistent with oscillatory wave action. Cross-bedding can record migration of ripples, dunes and bars, and dipping foresets can indicate a transport component when bed tilt and cut orientation are accounted for. Normal grading fines upward and can form as the coarser fractions settle first or transport wanes. Other processes also grade sediment."
+      ],
+      [
+        "Test for wetting and exposure",
+        "Polygonal mud cracks often indicate drying of previously wet fine sediment. A cross section through a primary crack shows a downward taper below its original surface. Raindrop impressions can be shallow pits on an exposed cohesive surface. Their casts can appear as bumps on the underside of an overlying bed. Gas pits and other impressions can look similar. Cross sections, surrounding structures and surface polarity strengthen the interpretation."
+      ],
+      [
+        "Reconstruct the paleochannel using more than one view",
+        "A curved ridge or swale on lidar can be a former channel, a flood chute or a constructed ditch. Look for a connected meander pattern, cut-and-fill geometry and an erosive base with sediment filling the trough. Fluvial sections can include gravel lags, cross-bedded sand and overbank fines. Lacustrine sections can include laminated fines and shoreline or delta deposits. Fine laminations alone cannot establish a lake or an annual count. Compare multiple cores, dated material or mapped shorelines."
+      ]
+    ],
+    "question": "An abandoned arc is filled with fine sediment, and lidar shows curved ridges of sand outside it. Which observations would distinguish an oxbow and point-bar sequence from a modern drainage ditch?",
+    "answer": "A buried erosive channel cutting older sediment and a continuous train of curved, laterally accreted sand layers support a migrating river and cutoff. Historical mapping, tree ages and dated fill could test the timing. Long straight excavated segments, spoil piles and abrupt engineered junctions favor a ditch.",
+    "sources": [
+      "R27",
+      "S06",
+      "S16"
+    ]
+  },
+  {
+    "id": "dp-human",
+    "chapter": "Water history and impacts",
+    "title": "Where does a watershed intervention move the risk?",
+    "panels": [
+      [
+        "Predict a dam’s effects on either side",
+        "Upstream backwater reduces local slope and traps some incoming sediment. Releases alter downstream timing, temperature and sediment supply. Released water can scour a sediment-starved reach. A diversion can reduce downstream flow and change transport capacity. Levees can protect an adjacent floodplain until overtopped or breached. Confining water can also disconnect storage and move flood risk along the channel. Channel straightening shortens path length and can increase slope for the same drop, raising erosion potential where banks and bed are vulnerable."
+      ],
+      [
+        "Follow pumping to storage and land elevation",
+        "Pumping lowers head and can reduce spring or baseflow discharge. When effective stress increases as pore pressures fall, fine-grained sediments may compact, leading to land subsidence and permanent storage loss. Repeated head, land elevation and pumping observations help test the cause. Differential motion or a ground crack alone does not establish pumping as the source."
+      ],
+      [
+        "Distinguish pollutant concentration from delivery",
+        "A point source has an identifiable discharge location. Diffuse sources include runoff across farms, roads or developed areas. Sediment can carry sorbed contaminants. Soluble nutrients, salts and some industrial compounds move with water. Nutrient enrichment can stimulate blooms and decomposition can deplete DO. Sediment, pathogens, metals, heat and road salt have different indicators and transport histories. A concentration drop after a rain may reflect dilution while the exported mass rate rises."
+      ]
+    ],
+    "question": "Downstream of a reservoir, the bed coarsens while the reservoir delta grows. Give a coherent mechanism and an observation that would challenge it.",
+    "answer": "The reservoir traps incoming sediment. Sediment-poor releases can entrain finer downstream fractions, leaving a coarse surface. A record showing heavy new gravel supplied by a downstream tributary or deliberately added could explain coarsening through supply. Grain-size, transport and upstream/downstream budget data distinguish the causes.",
+    "sources": [
+      "R27",
+      "S06",
+      "S11",
+      "S17",
+      "S18"
+    ]
+  },
+  {
+    "id": "dp-monitor",
+    "chapter": "Water history and impacts",
+    "title": "What measurement would resolve the competing explanations?",
+    "panels": [
+      [
+        "Match the network to the inference",
+        "Use a stream gage to track stage and discharge, and make velocity–area measurements to check its rating. Install observation wells screened in the layers you want to compare and survey their elevations. Stream and well hydrographs can reveal a response sequence. Similar curves can arise because both respond to rain, so combine temporal evidence with head gradients, water chemistry or tracers."
+      ],
+      [
+        "Use remote data at the resolution they support",
+        "Optical imagery can map surface water, turbidity patterns and vegetation, subject to cloud, glare and mixed pixels. Radar can map some inundation through cloud, though wind, vegetation and viewing geometry affect the signal. Lidar elevation shows landform shape when returns support a ground model. It does not normally show deep submerged topography. Make inferences using matching dates, projections, scales and control sites. A satellite color change needs field calibration before treating it as a solute concentration."
+      ],
+      [
+        "Worked example: rule out a common driver",
+        "A downstream gage rises whenever a monitoring well rises. Rain occurs before both peaks. Place wells across the stream at comparable depths, compare heads to stage through an event, and measure discharge at two cross-sections without tributary input or diversions. Survey uncertainty and flow measurement uncertainty determine the smallest exchange you can resolve. High near-bank head and a reproducible downstream gain together strengthen a groundwater contribution."
+      ]
+    ],
+    "question": "A satellite image shows less apparent open water than one from a year before. Give two alternative explanations and one observation for each that tests them.",
+    "answer": "Vegetation may cover water, which a field visit or suitable radar comparison can test. Stage may be lower due to weather or operation, which a dated water-level record can test. Differences in scene timing, cloud and pixel size should also be checked before inferring a permanent loss.",
+    "sources": [
+      "R27",
+      "S04",
+      "S08",
+      "S12",
+      "S19"
+    ]
+  },
+  {
+    "id": "dp-synthesis",
+    "chapter": "Practice circuit",
+    "title": "A 24-minute freshwater station circuit",
+    "panels": [
+      [
+        "Station 1: map and transport | 6 minutes, 5 points",
+        "Use the Meadow Mountain extract. At the middle of A–B, which side is steeper and where would water head after leaving the slope? Cite one feature of the contours. A nearby surveyed path falls 40 ft over 500 m of channel. Give the gradient in m/km. Name one map limitation that matters beyond the frame."
+      ],
+      [
+        "Station 2: hydrograph and sediment | 6 minutes, 5 points",
+        "Use the September 2024 Peachtree Creek plot and sample values in the study guide’s gage lesson. Name the date and time of the highest recorded discharge and estimate the volume from 05:30 to 06:00. If the mean suspended concentration across that period was 0.15 kg/m³, estimate the transported mass in kilograms using 1 ft³ = 0.0283168 m³. Explain why the graph alone cannot determine gravel transport."
+      ],
+      [
+        "Station 3: wells and stream exchange | 6 minutes, 5 points",
+        "Four wells form the same 400 m square layout as the worked head example. Their measuring points are at 115, 116, 122 and 118 m respectively, with depths to water of 4, 13, 11 and 15 m. Give all four heads, indicate the direction of flow in an isotropic unit and give its gradient. A stream at 102 m is adjacent to D. Identify the expected exchange direction if D represents adjacent head, and name one assumption you used."
+      ],
+      [
+        "Station 4: lake mixing | 6 minutes, 5 points",
+        "Use the plotted oxygen traces at 10 m. Estimate the change from August to October at the dam and bridge, to the nearest 1 mg/L, and explain whether sampling at 10 m alone would overstate oxygen recovery at the dam. At which site do the full profiles support mixing through the sampled column? Name an observation needed to identify the timing of turnover."
+      ]
+    ],
+    "question": "Score the four responses using the 20-point key. Which result depends explicitly on a hydraulic connection?",
+    "answer": "<strong>Map (5).</strong> the southeast slope is steeper (1), its contours are closer together (1), the southeast slope drains toward Meadow Mountain Run and the northwest toward the upper-left tributary (1), 40 ft = 12.192 m over 0.500 km ≈ 24.4 m/km (1), map edge, sampling scale or another specific valid limit (1).\n\n<strong>Hydrograph (5).</strong> September 27 at 05:45 EDT (1), about 35.9 million ft³ (1), about 1.02 million m³ (1), about 153,000 kg (1), suspended mass and gravel motion need different evidence (1).\n\n<strong>Wells (5).</strong> 111, 103, 111, 103 m (1), east (1), 8/400 = 0.020 (1), toward the stream (1), hydraulic connection or comparable datum and measured head (1).\n\n<strong>Lake (5).</strong> a gain of about 6 mg/L at the dam and about 8 mg/L at the bridge (2), the deeper October dam water remains near 0.6 mg/L (1), bridge (1), measure vertical profiles on intervening dates or continuously (1). The stream exchange inference explicitly assumes a hydraulic connection.",
+    "sources": [
+      "R27",
+      "P01",
+      "P02",
+      "D01",
+      "D03",
+      "D04",
+      "D05"
+    ],
+    "worksheet": {
+      "id": "dp-four-stations",
+      "title": "Freshwater station answer sheet",
+      "purpose": "24 minutes. Four stations, 6 minutes each. Show units and give the specific field observation or assumption supporting each answer.",
+      "sections": [
+        {
+          "title": "1 · Meadow Mountain terrain",
+          "kind": "fields",
+          "fields": [
+            {
+              "label": "Slope, contour spacing and flow routes",
+              "lines": 1
+            },
+            {
+              "label": "Gradient (m/km) and map limitation",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "title": "2 · Peachtree Creek discharge",
+          "kind": "fields",
+          "fields": [
+            {
+              "label": "Crest, interval volume and suspended mass",
+              "lines": 2
+            },
+            {
+              "label": "Additional evidence needed for gravel transport",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "title": "3 · Wells and stream exchange",
+          "kind": "fields",
+          "fields": [
+            {
+              "label": "Four heads, direction and hydraulic gradient",
+              "lines": 2
+            },
+            {
+              "label": "Stream exchange and its assumption",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "title": "4 · Deep Creek Lake profiles",
+          "kind": "fields",
+          "fields": [
+            {
+              "label": "October minus August oxygen at 10 m, both stations (mg/L)",
+              "lines": 1
+            },
+            {
+              "label": "Evidence for the extent and timing of mixing",
+              "lines": 1
+            }
+          ]
+        }
+      ],
+      "paragraph_gap_pt": 2
+    }
+  }
+]

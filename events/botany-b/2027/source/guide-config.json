@@ -1,0 +1,26 @@
+{
+  "name": "Botany B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "botany-study.json",
+      "Study guide",
+      "Interpret plant structures, life cycles and measured responses."
+    ]
+  ],
+  "compact_print_sources": true,
+  "covers": {
+    "study": "source/figures/botany-cover.svg"
+  },
+  "cover_questions": {
+    "study": "How does a plant’s structure explain what it can do?"
+  },
+  "cover_purposes": {
+    "study": "Compare specimens, follow plant transport and interpret measured responses."
+  },
+  "image_led_covers": [
+    "study"
+  ]
+}

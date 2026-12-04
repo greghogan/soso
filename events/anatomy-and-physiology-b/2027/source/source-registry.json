@@ -1,0 +1,323 @@
+{
+  "sources": [
+    {
+      "id": "AP-BRULE",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "note": "System and level scope, permitted paper and calculators, format and scoring.",
+      "locator": "B3–B4"
+    },
+    {
+      "id": "AP-SAMPLE",
+      "title": "2027 Anatomy & Physiology sample tournament",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/5-%2027-A%26P-SAMPLE-YR3.pdf",
+      "note": "Reference for task form and station design."
+    },
+    {
+      "id": "AP-R-AIR",
+      "title": "Organs and structures of the respiratory system",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "note": "Airway transition, respiratory epithelium, alveolar cells and surfactant.",
+      "locator": "22.1"
+    },
+    {
+      "id": "AP-R-MECH",
+      "title": "The process of breathing",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "note": "Breathing mechanics and control, volumes and capacities.",
+      "locator": "22.3"
+    },
+    {
+      "id": "AP-R-GAS",
+      "title": "Gas exchange",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "note": "Partial-pressure gradients, exchange sites and gas transfer.",
+      "locator": "22.4"
+    },
+    {
+      "id": "AP-R-TRANSPORT",
+      "title": "Transport of gases",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "note": "Oxygen content, hemoglobin binding and carbon dioxide buffering.",
+      "locator": "22.5"
+    },
+    {
+      "id": "AP-NHANES",
+      "title": "NHANES 2011–2012 spirometry summary",
+      "author": "CDC National Center for Health Statistics",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SPX_G.htm",
+      "note": "Public baseline FEV1 and FVC measures and survey quality fields."
+    },
+    {
+      "id": "AP-NHRAW",
+      "title": "NHANES 2011–2012 raw spirometry curves",
+      "author": "CDC National Center for Health Statistics",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SPXRAW_G.htm",
+      "note": "Raw per-hundredth-second volume increments and BTPS conversion. Selected curves have a matched sequence and baseline exam."
+    },
+    {
+      "id": "AP-ATS",
+      "title": "ERS/ATS technical standard for interpreting lung function tests",
+      "author": "Stanojevic and colleagues, ERS/ATS",
+      "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.01499-2021",
+      "note": "Distinguishes airflow obstruction from reduced total lung capacity."
+    },
+    {
+      "id": "AP-NHLBI",
+      "title": "Lung health topics",
+      "author": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health-topics/education-and-awareness/lung-health/topics",
+      "note": "Disease-specific anatomy, mechanism and signs."
+    },
+    {
+      "id": "AP-LUNG-CARE",
+      "title": "Lung disease treatments",
+      "author": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/lung-treatments",
+      "note": "How broad treatment categories address different lung functions."
+    },
+    {
+      "id": "AP-ALTITUDE",
+      "title": "High-altitude travel and altitude illness",
+      "author": "CDC Yellow Book",
+      "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+      "note": "Reduced oxygen partial pressure, ventilation and acclimatization."
+    },
+    {
+      "id": "AP-DUST",
+      "title": "Pneumoconioses",
+      "author": "CDC National Institute for Occupational Safety and Health",
+      "url": "https://www.cdc.gov/niosh/pneumoconioses/about/index.html",
+      "note": "Contrasts silica, coal mine dust and asbestos disease."
+    },
+    {
+      "id": "AP-TB",
+      "title": "About tuberculosis",
+      "author": "CDC",
+      "url": "https://www.cdc.gov/tb/about/",
+      "note": "Clinical distinction between inactive infection and active disease."
+    },
+    {
+      "id": "AP-LUNG-CANCER",
+      "title": "Lung cancer",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/types/lung",
+      "note": "Small-cell and non-small-cell groups, prevention and treatment overviews."
+    },
+    {
+      "id": "AP-D-INTRO",
+      "title": "Overview of the digestive system",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+      "note": "Layers, organ map and peritoneal support.",
+      "locator": "23.1"
+    },
+    {
+      "id": "AP-D-MOTION",
+      "title": "Digestive system processes and regulation",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "note": "Propulsion, mixing and regulatory inputs.",
+      "locator": "23.2"
+    },
+    {
+      "id": "AP-D-FOOD",
+      "title": "The mouth, pharynx and esophagus",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "note": "Swallowing, esophagus structure and salivary input.",
+      "locator": "23.3"
+    },
+    {
+      "id": "AP-D-STOMACH",
+      "title": "The stomach",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "note": "Gastric mucosa, cells and mechanical digestion.",
+      "locator": "23.4"
+    },
+    {
+      "id": "AP-D-SMALL",
+      "title": "The small and large intestines",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "note": "Villi, colonic mucosa, absorption and regional anatomy.",
+      "locator": "23.5"
+    },
+    {
+      "id": "AP-D-ACCESS",
+      "title": "Accessory organs in digestion",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "note": "Bile, portal circulation, pancreatic secretion and Kupffer cells.",
+      "locator": "23.6"
+    },
+    {
+      "id": "AP-D-CHEM",
+      "title": "Chemical digestion and absorption",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "note": "Enzymes, absorption paths and intestinal water handling.",
+      "locator": "23.7"
+    },
+    {
+      "id": "AP-GI",
+      "title": "Digestive diseases",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases",
+      "note": "Linked disease records for peptic ulcer, lactose intolerance, inflammatory bowel disease, celiac disease and diverticular disease."
+    },
+    {
+      "id": "AP-GUT-HEALTH",
+      "title": "Your digestive system and how it works",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "note": "What moves along the tract, how the body breaks it down and where intestinal water enters blood."
+    },
+    {
+      "id": "AP-NCI-GI",
+      "title": "Cancer types",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/types",
+      "note": "Linked information on esophageal, gastric, liver, pancreatic and colorectal cancers."
+    },
+    {
+      "id": "AP-HEPATIC",
+      "title": "Liver disease",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease",
+      "note": "Liver function and named disease categories."
+    },
+    {
+      "id": "AP-I-ORGANS",
+      "title": "Anatomy of the lymphatic and immune systems",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "note": "Lymph drainage, lymph nodes, spleen, thymus and bone marrow.",
+      "locator": "21.1"
+    },
+    {
+      "id": "AP-I-INNATE",
+      "title": "Barrier defenses and innate immune response",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "note": "Innate cells, inflammation, recognition and complement.",
+      "locator": "21.2"
+    },
+    {
+      "id": "AP-I-T",
+      "title": "T lymphocytes and their functional types",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
+      "note": "Recognition of presented antigens, helper and cytotoxic functions.",
+      "locator": "21.3"
+    },
+    {
+      "id": "AP-I-B",
+      "title": "B lymphocytes and antibodies",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "note": "Antibody functions, plasma cells and memory.",
+      "locator": "21.4"
+    },
+    {
+      "id": "AP-I-HYPER",
+      "title": "Disorders of immune responses",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-6-diseases-associated-with-depressed-or-overactive-immune-responses",
+      "note": "Deficiency, hypersensitivity and autoimmunity.",
+      "locator": "21.6"
+    },
+    {
+      "id": "AP-I-GRAFT",
+      "title": "Transplantation and cancer immunology",
+      "author": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-7-transplantation-and-cancer-immunology",
+      "note": "Graft relationships, rejection and tumor recognition.",
+      "locator": "21.7"
+    },
+    {
+      "id": "AP-ANAPH",
+      "title": "Preventing and managing adverse reactions",
+      "author": "CDC",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html",
+      "note": "Clinical first-line role of epinephrine for anaphylaxis."
+    },
+    {
+      "id": "AP-INBORN",
+      "title": "Human inborn errors of immunity: 2024 classification",
+      "author": "IUIS Expert Committee",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/12829761/",
+      "note": "Distinguishes severe combined and predominantly antibody deficiencies."
+    },
+    {
+      "id": "AP-HIV",
+      "title": "HIV and AIDS: the basics",
+      "author": "NIH Office of AIDS Research",
+      "url": "https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-aids-basics",
+      "note": "Acquired CD4 cell loss and role of antiretroviral treatment."
+    },
+    {
+      "id": "AP-AUTO",
+      "title": "Autoimmune diseases",
+      "author": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "url": "https://www.niams.nih.gov/health-topics/autoimmune-diseases",
+      "note": "Examples of autoimmune diseases differentiated by tissue."
+    },
+    {
+      "id": "AP-RHEUM",
+      "title": "NIAMS health topics",
+      "author": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "url": "https://www.niams.nih.gov/health-topics",
+      "note": "Linked disease overviews for lupus, dermatomyositis, scleroderma, psoriasis and psoriatic arthritis."
+    },
+    {
+      "id": "AP-NCI-IMMUNE",
+      "title": "Immunotherapy to treat cancer",
+      "author": "National Cancer Institute",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/immunotherapy",
+      "note": "Compares therapeutic antibodies and cellular approaches."
+    },
+    {
+      "id": "AP-EXERCISE-GI",
+      "title": "Exercise-induced gastrointestinal syndrome",
+      "author": "Costa and colleagues",
+      "url": "https://doi.org/10.1111/apt.14157",
+      "note": "Review of gastrointestinal response to exercise intensity and duration."
+    },
+    {
+      "id": "AP-THYROID",
+      "title": "Endocrine diseases",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases",
+      "note": "Linked Graves disease and Hashimoto disease overviews."
+    },
+    {
+      "id": "AP-CF-CARE",
+      "title": "Cystic fibrosis treatment",
+      "author": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/treatment",
+      "note": "Mucus clearance, CFTR modulators and support for pancreatic insufficiency."
+    },
+    {
+      "id": "AP-FIBROSIS-CARE",
+      "title": "Pulmonary fibrosis treatment",
+      "author": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis/treatment",
+      "note": "Antifibrotic and supportive care goals for idiopathic pulmonary fibrosis."
+    },
+    {
+      "id": "AP-LIVER-CARE",
+      "title": "Treatment for cirrhosis",
+      "author": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment",
+      "note": "Contrasts chronic hepatitis B and C treatment and other liver causes."
+    }
+  ]
+}

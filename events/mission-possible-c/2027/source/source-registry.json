@@ -1,0 +1,109 @@
+{
+  "sources": [
+    {
+      "id": "MP-RULES",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C41–C45, §§1–10"
+    },
+    {
+      "id": "MP-FAQ",
+      "title": "National Mission Possible C clarifications",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Mission Possible C, including the December 1–2, 2026 coin-insertion and visibility rulings"
+    },
+    {
+      "id": "MP-CORRECTION",
+      "title": "2027 national rules corrections",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "author": "Science Olympiad",
+      "locator": "Mission Possible C, September 22 correction to §4.d"
+    },
+    {
+      "id": "MP-CHECK",
+      "title": "2027 Mission Possible team checklist",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027MissionPossibleC_checklist.pdf",
+      "author": "Science Olympiad",
+      "locator": "Inspection and run fields"
+    },
+    {
+      "id": "MP-SCORES",
+      "title": "2027 Mission Possible scoring workbook",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027MissionPossibleC_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "Scoring sheet row 9 and Constants sheet"
+    },
+    {
+      "id": "MP-SAMPLE",
+      "title": "2027 Action Sequence List sample",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/2027MissionPossible_ASL_Sample.pdf",
+      "author": "Science Olympiad",
+      "locator": "Numbered handoffs and claims"
+    },
+    {
+      "id": "MP-TEMPLATE",
+      "title": "2027 Action Sequence List template",
+      "url": "https://docs.google.com/document/d/1k03hLc9uozy0Q59YtVPlr0hTOQQsO8qS/edit",
+      "author": "Science Olympiad",
+      "locator": "Editable ASL format"
+    },
+    {
+      "id": "MP-MINT",
+      "title": "Circulating coin specifications",
+      "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications",
+      "author": "U.S. Mint",
+      "locator": "Nominal diameters, thicknesses and masses"
+    },
+    {
+      "id": "MP-MACHINES",
+      "title": "Simple machines",
+      "url": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+      "author": "OpenStax",
+      "locator": "Force, work and ideal mechanical advantage"
+    },
+    {
+      "id": "MP-FLOW",
+      "title": "Torricelli’s theorem",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-3-the-most-general-applications-of-bernoullis-equation",
+      "author": "OpenStax",
+      "locator": "Ideal outflow and pressure head"
+    },
+    {
+      "id": "MP-ACS",
+      "title": "Energy changes in chemical reactions",
+      "url": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter6/lesson7.html",
+      "author": "American Chemical Society",
+      "locator": "Gas formation and temperature change"
+    },
+    {
+      "id": "MP-DISSOLVE",
+      "title": "Temperature changes in dissolving",
+      "url": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson9.html",
+      "author": "American Chemical Society",
+      "locator": "Cooling during potassium chloride dissolution"
+    },
+    {
+      "id": "MP-VIDEO",
+      "title": "Cooper Middle School 2022 device walkthrough",
+      "url": "https://www.youtube.com/watch?v=dQganlHJyBk&t=135s",
+      "author": "Cooper Middle School team",
+      "locator": "2:15–2:33 numbered visible modules in a historical Division B walkthrough"
+    },
+    {
+      "id": "MP-LOGISTICS",
+      "title": "2027 Event Logistics Resource",
+      "url": "https://drive.google.com/file/d/1hEm1Edn2m_0c5-hAFRr8PufZR1N6PDGr/view",
+      "author": "Science Olympiad",
+      "locator": "Mission Possible staffing and equipment inventory"
+    },
+    {
+      "id": "MP-FLIGHT",
+      "title": "Projectile motion",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "author": "OpenStax",
+      "locator": "Range under same-height and drag-free assumptions"
+    }
+  ]
+}

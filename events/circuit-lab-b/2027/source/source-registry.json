@@ -1,0 +1,202 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "Circuit Lab B, B12–B13"
+    },
+    {
+      "id": "R02",
+      "title": "Circuit Lab B rule clarification",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Circuit Lab B, October 28, 2026"
+    },
+    {
+      "id": "P01",
+      "title": "Circuit board and resistors",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Circuit_Board_Resistors.pdf",
+      "locator": "Science Olympiad; example breadboard and resistor identification"
+    },
+    {
+      "id": "S01",
+      "title": "Series and parallel resistors",
+      "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "locator": "OpenStax College Physics 2e, §21.1"
+    },
+    {
+      "id": "S02",
+      "title": "DC voltmeters and ammeters",
+      "url": "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+      "locator": "OpenStax College Physics 2e, §21.4"
+    },
+    {
+      "id": "S03",
+      "title": "Circuit Lab B event overview",
+      "url": "https://www.soinc.org/circuit-lab-b",
+      "locator": "Original truth-table exercises use the combinational logic in the event scope"
+    },
+    {
+      "id": "S04",
+      "title": "Ground-fault circuit interrupters",
+      "url": "https://www.osha.gov/etools/construction/electrical-incidents/ground-fault-circuit-interrupters/",
+      "locator": "OSHA construction electrical incidents guide; compare outgoing and returning current"
+    },
+    {
+      "id": "S05",
+      "title": "Circuit breaker unlatching time",
+      "url": "https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/fuses/solution-center/bus-ele-tech-lib-circuit-breakers-unlatching-time.pdf",
+      "locator": "Eaton technical note; actual time-current response"
+    },
+    {
+      "id": "S06",
+      "title": "General-purpose relays",
+      "url": "https://www.ia.omron.com/data_pdf/guide/36/generalrelay_tg_e_3_1_3-4%28classifications%29.pdf",
+      "locator": "Omron technical guide; mechanical contacts and nonlatching operation"
+    },
+    {
+      "id": "S07",
+      "title": "Electric power and energy",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "locator": "OpenStax College Physics 2e, §20.4"
+    },
+    {
+      "id": "S08",
+      "title": "USB Type-C and power delivery",
+      "url": "https://www.ti.com/lit/eb/slyy228/slyy228.pdf",
+      "locator": "Texas Instruments, negotiated power profiles"
+    },
+    {
+      "id": "S09",
+      "title": "WP7113ID LED data sheet",
+      "url": "https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf",
+      "locator": "Kingbright, rev. V.14A, pp. 1–3, viewing angle, forward drop and typical curve"
+    },
+    {
+      "id": "S10",
+      "title": "Kirchhoff’s rules",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules",
+      "locator": "OpenStax University Physics 2e, §10.3"
+    },
+    {
+      "id": "S11",
+      "title": "Static electricity and charge",
+      "url": "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge",
+      "locator": "OpenStax College Physics 2e, §18.1"
+    },
+    {
+      "id": "S12",
+      "title": "Coulomb’s law",
+      "url": "https://openstax.org/books/college-physics-2e/pages/18-3-coulombs-law",
+      "locator": "OpenStax College Physics 2e, §18.3"
+    },
+    {
+      "id": "S13",
+      "title": "Current",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "locator": "OpenStax College Physics 2e, §20.1"
+    },
+    {
+      "id": "S14",
+      "title": "Alternating versus direct current",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current",
+      "locator": "OpenStax College Physics 2e, §20.5"
+    },
+    {
+      "id": "S15",
+      "title": "Semiconductor devices",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices",
+      "locator": "OpenStax University Physics 3, §9.7"
+    },
+    {
+      "id": "S16",
+      "title": "217 Series fast-acting fuse data sheet",
+      "author": "Littelfuse",
+      "url": "https://www.littelfuse.com/assetdocs/littelfuse_fuse_217_datasheet?assetguid=af55be94-c42e-41b1-ad43-e070e09443fe",
+      "locator": "Page 1, Electrical Characteristics, 0.125–6.3 A range"
+    },
+    {
+      "id": "S17",
+      "title": "218 Series time-lag fuse data sheet",
+      "author": "Littelfuse",
+      "url": "https://www.littelfuse.com/assetdocs/littelfuse_fuse_218_datasheet.pdf?assetguid=a96d72b7-5296-4815-88b4-98b2f6738874",
+      "locator": "Page 1, Electrical Characteristics, 0.125–6.3 A range"
+    },
+    {
+      "id": "S18",
+      "title": "SNx4HC02 positive NOR gate data sheet",
+      "author": "Texas Instruments",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hc02.pdf",
+      "locator": "SCLS076G, pin functions, function table and §8.4"
+    },
+    {
+      "id": "S19",
+      "title": "Measuring resistance on a digital multimeter",
+      "author": "Fluke",
+      "url": "https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance",
+      "locator": "Steps 1–7, power off and isolate parallel paths"
+    },
+    {
+      "id": "S20",
+      "title": "SNx4HC00 quad NAND gate data sheet",
+      "author": "Texas Instruments",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hc00.pdf",
+      "locator": "Rev. H, 14-pin functional pinout and pin functions"
+    },
+    {
+      "id": "H01",
+      "title": "Ampère: memoir on electric currents",
+      "url": "https://commons.princeton.edu/josephhenry/wp-content/uploads/sites/71/2025/07/Amperes-Memoir-translation.pdf",
+      "locator": "1820 memoir, English translation; sections on the interaction of currents"
+    },
+    {
+      "id": "H02",
+      "title": "Coulomb: memoir on electricity and magnetism",
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Coulomb/Coulomb_pdf/Mem1785_p569.pdf",
+      "locator": "1785 memoir, torsion balance"
+    },
+    {
+      "id": "H03",
+      "title": "Volta: electricity from conducting substances",
+      "url": "https://library.si.edu/digital-library/book/onelectricitye9021800volt",
+      "locator": "1800 report on the pile"
+    },
+    {
+      "id": "H04",
+      "title": "Ohm: the galvanic circuit",
+      "url": "https://library.si.edu/digital-library/book/diegalvanischeke00ohmg",
+      "locator": "1827 book, Smithsonian Libraries"
+    },
+    {
+      "id": "H05",
+      "title": "Kirchhoff: equations for current networks",
+      "url": "https://doi.org/10.1002/andp.18471481202",
+      "locator": "1847 paper on current distribution"
+    },
+    {
+      "id": "H06",
+      "title": "Hertz: electric waves",
+      "url": "https://commons.princeton.edu/josephhenry/wp-content/uploads/sites/71/2020/02/Electric_Waves.pdf",
+      "locator": "Collected experiments, English translation"
+    },
+    {
+      "id": "H07",
+      "title": "Boole: laws of thought",
+      "url": "https://wellcomecollection.org/works/e3xyy2tg",
+      "locator": "1854 book on mathematical logic"
+    },
+    {
+      "id": "H08",
+      "title": "Shannon: relay and switching circuits",
+      "url": "https://dspace.mit.edu/entities/publication/2dffdeb7-2862-4575-8a8e-b29fb59319e5",
+      "locator": "MIT thesis on the algebra of switching"
+    },
+    {
+      "id": "R-2026-CIRCUIT",
+      "title": "2026 Division B Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "locator": "Circuit Lab B, B11–B12"
+    }
+  ]
+}

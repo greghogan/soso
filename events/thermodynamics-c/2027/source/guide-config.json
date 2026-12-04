@@ -1,0 +1,100 @@
+{
+  "name": "Thermodynamics C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    [
+      "study",
+      "thermodynamics-study.json",
+      "Study guide",
+      "Solve energy, phase and cycle problems and test the limits of thermal models."
+    ],
+    [
+      "build",
+      "thermodynamics-build.json",
+      "Build guide",
+      "Build a passive collector, compare alternatives and predict the endpoint."
+    ]
+  ],
+  "covers": {
+    "study": "../../thermodynamics-b/2027/assets/illustrations/calorimetry-cover.jxl",
+    "build": "../../thermodynamics-b/2027/assets/diagrams/heat-collector-cover.svg"
+  },
+  "cover_questions": {
+    "study": "How do the path and the boundary change the answer?",
+    "build": "Which collector keeps its advantage across runs?"
+  },
+  "cover_purposes": {
+    "study": "Read pressure–volume paths, track energy and solve multistep thermal problems.",
+    "build": "Tune a lamp-heated water collector with repeatable trials and blind predictions."
+  },
+  "image_led_covers": [
+    "study",
+    "build"
+  ],
+  "compact_print_sources": true,
+  "print_sources_in_columns": true,
+  "introduction": "Use multistep reasoning about phases and work to interpret an unknown case, then apply energy balances to a lamp-heated collector.",
+  "interactive_descriptions": {
+    "study": "The offline edition includes adjustable cycle, geometry and heat-flow models.",
+    "build": "The offline edition includes apparatus-fit and heat-flow models with visible assumptions."
+  },
+  "interactive_runtime": [
+    "../../thermodynamics-b/2027/source/interactives/runtime",
+    "source/interactives/runtime"
+  ],
+  "interactive_assets": [
+    "../../thermodynamics-b/2027/assets/diagrams/geometry-default.svg",
+    "../../thermodynamics-b/2027/assets/diagrams/geometry-removal.svg",
+    "../../thermodynamics-b/2027/assets/diagrams/heat-flow-default.svg"
+  ],
+  "models": [
+    {
+      "path": "interactives/geometry.html",
+      "title": "Apparatus geometry",
+      "description": "Change the lamp and collector dimensions and check the cup’s lift path."
+    },
+    {
+      "path": "interactives/heat-flow.html",
+      "title": "Heat flow",
+      "description": "Compare temperature response after changing one energy-transfer assumption."
+    },
+    {
+      "path": "interactives/cycle.html",
+      "title": "Work on a pressure–volume loop",
+      "description": "Set the pressure and volume limits, predict the work, then reverse the sequence."
+    }
+  ],
+  "source_imports": [
+    {
+      "file": "events/thermodynamics-b/2027/source/source-registry.json",
+      "ids": [
+        "D01",
+        "D02",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "M01",
+        "P-IR-CAN",
+        "P-IR-REFLECTION",
+        "P01",
+        "P02",
+        "P03",
+        "R-DE-2027-EQUIPMENT",
+        "R-DE-2027-WORKSHOP",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "V01"
+      ]
+    }
+  ],
+  "interactive_rules_reference": "Division C manual, printed C57–C59",
+  "interactive_rules_checked": "30 November 2026"
+}

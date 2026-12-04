@@ -1,0 +1,23 @@
+{
+  "name": "Meteorology B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "meteorology-study.json",
+      "Study guide",
+      "Interpret severe-weather soundings, radar and surface reports."
+    ]
+  ],
+  "covers": {
+    "study": "source/figures/met-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Which part of the storm did each instrument sample?"
+  },
+  "cover_purposes": {
+    "study": "Compare a sounding, a radar scan and an observation close to the ground."
+  },
+  "compact_print_sources": true
+}

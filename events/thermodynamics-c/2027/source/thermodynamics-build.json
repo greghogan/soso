@@ -1,0 +1,299 @@
+{
+  "title": "Build guide",
+  "lesson_imports": {
+    "foundation": "events/thermodynamics-b/2027/source/thermodynamics-build.json"
+  },
+  "lessons": [
+    {
+      "id": "thermo-c-build-orientation",
+      "chapter": "Plan the build",
+      "title": "Choose a collector you can reproduce",
+      "deck": "The 2027 B and C fixture and scoring match. This edition shares the verified construction sequence and adds Division C test decisions.",
+      "panels": [
+        [
+          "The baseline and the cover",
+          "Build the 160 mm square open-cup B0 locator first. Its low stops set cup position without a cover or aiming mechanism. The cover shows a different configuration: four fixed metal panels reflect otherwise-missed light toward the cup. The low locator remains the benchmark for the reflector, dry receiver and shallow shroud."
+        ],
+        [
+          "Change one mechanism",
+          "Compare useful gain, repeatability and cup-removal time. A reflector may catch more light near one lamp height. A receiver increases dry wall conduction but may slow response while the metal warms. A shroud suppresses drafts but may intercept useful light. Test the chosen change before combining multiple modifications."
+        ],
+        [
+          "What changed in 2027",
+          "The 2019 C event used a 15 cm insulator and a team-supplied beaker. This collector draws energy from a supervisor-supplied lamp into 100 mL in a supplied 9 oz cup. Keep old calibration habits, but use current lamp and timing options and the current 50/30/20 score."
+        ]
+      ],
+      "question": "If a new reflector adds 0.3 °C at one height but makes safe cup removal unreliable, what should you change or measure before entry?",
+      "answer": "Restore a straight cup path and test cold removal with the largest practice cup and actual handling gear. Repeat heating at the original height and other eligible heights only after the cold lift works consistently.",
+      "sources": [
+        "R01",
+        "R04",
+        "R10"
+      ]
+    },
+    {
+      "id": "thermo-build-geometry",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-cup",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-sleeves",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-constraints",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-safety",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-baseline",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-receiver",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-reflector",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-shroud",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-compare",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-bom",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-testing",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-endpoint-check",
+      "chapter": "Measure and improve",
+      "title": "Test the cost of the final reading delay",
+      "deck": "The reported temperature depends on removal, thermometer placement and reading time.",
+      "panels": [
+        [
+          "Test the complete endpoint",
+          "The supervisor takes initial and final measurements with the same thermometer for a team. The final cup must be fully clear of every device part. No swirling, shaking or stirring is permitted. The national FAQ leaves the uniform local protocol to the supervisor and recommends a top-layer reading near the center."
+        ],
+        [
+          "Worked check",
+          "Two illustrative, otherwise matched workshop series give 31.0 °C at 15 seconds and 30.6 °C at 45 seconds after lamp cutoff. The 0.4 °C difference is about 167 J in a perfectly mixed 100 g water model. An actual near-surface difference is not a direct measurement of the whole cup’s energy change. Changing measurement depth would confound the timing comparison."
+        ],
+        [
+          "Separate the causes",
+          "Use matched runs for delay and depth checks. Assign a fixed read time from lamp cutoff and a fixed probe position to each run. Record the instant the cup clears the device, then record the interval from that instant to the final reading on the trial sheet. That separates handling time from time waiting for the reading. Keep diagnostic depth trials separate from scored-like trials and use one position per trial."
+        ]
+      ],
+      "question": "Why might a design that warms the top strongly be a poor choice if it is slow to unload?",
+      "answer": "The top layer can lose energy or mix during the delay, and slower handling can vary the recorded endpoint between turns. Compare complete matched runs using the same reading protocol and a repeatable safe transfer.",
+      "sources": [
+        "R01",
+        "R04",
+        "P01"
+      ]
+    },
+    {
+      "id": "thermo-build-prediction",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-holdout",
+      "chapter": "Measure and improve",
+      "title": "Compare prediction methods on held-out runs",
+      "deck": "Separate the trials used to tune predictions from the trials used to judge them.",
+      "panels": [
+        [
+          "Match the scoreboard to the design test",
+          "Use Celsius throughout device calculations. Raw gain is final minus initial water temperature. Prediction is scored using absolute miss divided by the measured final temperature, with a floor on the estimate. For workshop diagnosis first log the signed error as predicted minus observed, then compare absolute errors and actual gains."
+        ],
+        [
+          "Worked example",
+          "A tuned lookup predicts 28.8, 30.1 and 29.2 °C on three held-out runs. Observations are 28.4, 29.5 and 29.6 °C. Errors are +0.4, +0.6 and −0.4 °C. Mean signed error is +0.20 °C and mean absolute error is about 0.47 °C. Subtracting the signed mean from predictions and then rescoring these same three runs would fit the evaluation set. Save a fresh block for checking that correction."
+        ],
+        [
+          "Design the held-out block",
+          "Write the condition, prediction and model version before the helper reads the final temperature. Save distinct heights or durations for transfer testing and run repeats at a fixed condition for repeatability. Record lamp model and water starting temperature. A different reflector or read method can shift differences even when bulb power and height match."
+        ]
+      ],
+      "question": "A practice model is off by +0.2, +0.2 and −0.4 °C. What do the signed mean and mean absolute error tell you, and what can this result not establish?",
+      "answer": "The signed mean is 0, but the mean absolute error is roughly 0.27 °C. Opposing misses hide in the signed mean. Three examples cannot establish performance under different lamp, room or timing conditions.",
+      "sources": [
+        "R01",
+        "R07"
+      ],
+      "worksheet": {
+        "kind": "worksheet",
+        "id": "thermo-c-holdout-log",
+        "title": "Blind prediction record",
+        "purpose": "Specify the model and read protocol before the helper reveals the measurements. Use a new sheet when you revise the model.",
+        "sections": [
+          {
+            "kind": "fields",
+            "title": "Before the block",
+            "fields": [
+              {
+                "label": "Date, device version, model version, operator and reader",
+                "lines": 1
+              },
+              {
+                "label": "Lamp and fixture, cup, thermometer type and placement, transfer delay target",
+                "lines": 2
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "Trial record",
+            "columns": [
+              "Run",
+              "Height / minutes",
+              "Start (°C)",
+              "Predicted (°C)",
+              "Final (°C)",
+              "Signed error (°C)"
+            ],
+            "widths": [
+              0.09,
+              0.23,
+              0.15,
+              0.17,
+              0.15,
+              0.21
+            ],
+            "rows": 5,
+            "row_height_pt": 32
+          },
+          {
+            "kind": "fields",
+            "title": "Decision",
+            "fields": [
+              {
+                "label": "Mean signed error, mean absolute error, setup changes and next held-out block",
+                "lines": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "thermo-build-duration-choice",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-energy",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-score",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-c-score-decision",
+      "chapter": "Tournament plan",
+      "title": "Compare collectors using field-relative points",
+      "deck": "A stronger training result matters only when the team can preserve the score through setup and handling.",
+      "panels": [
+        [
+          "Use a fixed field for the design comparison",
+          "Suppose the highest raw exam score is 80, highest gain is 10.0 °C and highest prediction estimate is 1.000. Your exam raw score is 72, so ES = 45.0. Baseline raises water from 22.0 to 29.0 °C and predicts 28.8 °C. The new reflector raises it to 30.0 °C and predicts 28.8 °C."
+        ],
+        [
+          "Worked example",
+          "Baseline TS = 21.0 and PS ≈ 19.86, total ≈ 85.86. Reflector TS = 24.0 and PS = 19.20, total = 88.20. The extra heating outweighs the larger miss under this field. With one remaining construction violation, reflector TS and PS together are multiplied by 0.7, giving 75.24 total. The exam stays 45.0. These field maxima are assumptions for comparison, not a forecast of a tournament."
+        ],
+        [
+          "Document the eligibility first",
+          "Missed impound adds one construction violation. A missed prediction zeros PS. Touching during heating or using an energy source to warm the water zeros both device components. If all eligible gain values are zero, the workbook has a special normalization branch. Do not replace official scoring with a guessed division-by-zero rule."
+        ]
+      ],
+      "question": "With the same fixed field and unpenalized baseline, would the reflector still win if it gets one competition violation? What changes if the device is touched during heating?",
+      "answer": "One competition violation applies 0.9 to the reflector's two device components: 45 + 0.9 × (24 + 19.20) = 83.88, below 85.86. Touching during heating instead zeros both device components and leaves 45.0.",
+      "sources": [
+        "R01",
+        "R04",
+        "R07",
+        "R08"
+      ]
+    },
+    {
+      "id": "thermo-build-rehearsal",
+      "include": "foundation"
+    },
+    {
+      "id": "thermo-build-worksheet",
+      "include": "foundation",
+      "chapter": "Tournament plan"
+    },
+    {
+      "id": "thermo-c-cold-circuit",
+      "chapter": "Tournament plan",
+      "title": "Practice the three handoffs with the lamp off",
+      "deck": "A cold circuit separates handling failures from prediction errors.",
+      "panels": [
+        [
+          "Announced conditions to setup",
+          "Have a practice supervisor draw one legal bulb height and duration for the tier. The setup teammate checks the cup path, stand clearance and 30 cm cube envelope with the chosen configuration. The calculation teammate records the bulb, time, room and water-bath values, selects the lookup entries and checks the units. Restore any loosened part before the three minutes expire."
+        ],
+        [
+          "Water reading to prediction",
+          "Have the supervisor hand over a practice cup holding 100 mL with a starting temperature that differs from the announced bath value by 0.5 °C. Seat it inside one minute using the actual handling gear. Keep the same reading protocol used for calibration and recompute with the measured start. Submit the final value in Celsius at the agreed cue. At the tournament, do that before heating time ends."
+        ],
+        [
+          "Lamp cutoff to a clean read",
+          "At the stop cue, lift vertically, set the cup beside the collector and show that nothing from the device is attached. No stirring or swirling. Have the observer time the lift and record any sticking or contact. Use the same receiving location each round so a changed route does not hide a clearance problem."
+        ],
+        [
+          "Diagnose the first failure",
+          "If the cup sticks in the locator, measure the radius and height where it catches. If release works but a glove hits a panel, measure space along the hand path as well as the rim path. If the predicted number is wrong with correct arithmetic, trace the input row and when it was updated. Repeat the cold circuit after changing one condition."
+        ]
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "Observed miss",
+          "First check",
+          "Next rehearsal"
+        ],
+        "rows": [
+          [
+            "Cup catches during lift",
+            "Contact point and cup taper",
+            "Largest practice cup"
+          ],
+          [
+            "Prediction uses 22.0 °C instead of 21.5 °C",
+            "Starting-temperature lookup and teammate cue",
+            "Late handover with a changed start"
+          ],
+          [
+            "Cup separates but reading takes too long",
+            "Placement path and handoff timing",
+            "Same protocol, shorter transfer path"
+          ]
+        ]
+      },
+      "question": "Setup and prediction are accurate, but the filled cup sticks on one of three cold removals. Which change do you test before collecting more heating data?",
+      "answer": "Mark where the cup catches and make the clearance reproducible with the largest measured practice cup and actual handling gear. Repeat cold seating, lift and full separation. Heating data would not solve the unstable handling.",
+      "sources": [
+        "R01",
+        "R04",
+        "R08"
+      ]
+    }
+  ]
+}
