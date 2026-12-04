@@ -1,0 +1,22 @@
+.phase-lab { max-width: 71rem; margin: 0 auto; padding: 1.5rem min(4vw, 2rem) 3rem; }
+.phase-layout { display: grid; grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2.3rem); align-items: start; }
+.phase-layout figure { margin: 0; }
+.phase-layout figure img { width: 100%; height: auto; }
+.phase-controls { padding: 1rem 1.1rem; border: 1px solid #aac2c4; border-radius: 0.55rem; background: #f2f8f8; }
+.phase-lab h2 { margin-top: 0; }
+.phase-controls label { display: block; font-weight: 700; }
+.phase-controls input { width: 100%; margin: 0.5rem 0; accent-color: #176765; }
+.phase-lab :is(input, button, summary):focus-visible { outline: 3px solid #137474; outline-offset: 3px; }
+.axis-ends, .proportions { display: flex; gap: 0.65rem; justify-content: space-between; }
+.axis-ends { font-size: 0.85rem; }
+.phase-bar { display: flex; height: 0.8rem; margin: 1.25rem 0 0.55rem; border: 1px solid #527076; border-radius: 0.2rem; overflow: hidden; }
+#liquid-bar { width: 62.5%; background: #d2e3e7; }
+#solid-bar { width: 37.5%; background: #327572; }
+.proportions { margin: 0; font-weight: 700; }
+.phase-task { max-width: 47rem; margin: 1.5rem 0 0; padding-top: 1rem; border-top: 1px solid #aac2c4; }
+.phase-task form { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.phase-task input { width: 5.5rem; padding: 0.28rem; }
+.phase-lab button { border: 1px solid #527076; border-radius: 0.28rem; background: white; color: #163d4b; padding: 0.43rem 0.65rem; font: inherit; cursor: pointer; }
+#feedback:empty { display: none; }
+.phase-task details { margin-top: 0.85rem; }
+@media (max-width: 47rem) { .phase-layout { grid-template-columns: minmax(0, 1fr); } }

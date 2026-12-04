@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 267" width="720" height="267" role="img"><title>Opposed fingers open above the clear gum drop</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<rect x="124" y="32" width="284" height="201" rx="0" fill="#f8f0e3" stroke="none" stroke-width="1.8"/>
+<line x1="124" y1="51" x2="124" y2="233" stroke="#a45522" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="408" y1="51" x2="408" y2="233" stroke="#a45522" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="124" y1="232" x2="408" y2="232" stroke="#a45522" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="223" y="38" width="87" height="14" rx="3" fill="#b77b36" stroke="#a45522" stroke-width="1.8"/>
+<path d="M163 32L190 63L226 53 M369 32L342 63L307 53" stroke="#176c6c" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="163" cy="32" r="6" fill="#173341" stroke="none" stroke-width="2"/>
+<circle cx="369" cy="32" r="6" fill="#173341" stroke="none" stroke-width="2"/>
+<text x="271" y="24" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="middle" font-weight="normal">Opposed support fingers</text>
+<line x1="266" y1="69" x2="266" y2="162" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="282" y="109" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Free fall</text>
+<rect x="186" y="211" width="160" height="6" rx="0" fill="#e8f3ef" stroke="#173341" stroke-width="1.8"/>
+<rect x="232" y="218" width="68" height="12" rx="0" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<line x1="119" y1="231" x2="414" y2="231" stroke="#173341" stroke-width="2"/>
+<text x="266" y="250" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="middle" font-weight="normal">Rigid tray at z = 26 mm</text>
+<text x="435" y="68" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Gum underside at z ≥ 580 mm</text>
+<text x="435" y="100" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173341" text-anchor="start" font-weight="normal">Nominal drop ≥ 554 mm</text>
+<text x="435" y="173" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">40 mm clear from each tray edge</text>
+<text x="435" y="197" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">for 500 mm above the tray</text>
+<line x1="431" y1="177" x2="409" y2="174" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

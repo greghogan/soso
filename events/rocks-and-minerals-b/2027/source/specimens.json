@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "aventurine",
+    "name": "Aventurine",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Sparkling platy inclusions flash within quartz as it turns; green is common but the sparkle matters more than hue."
+  },
+  {
+    "id": "agate-chalcedony",
+    "name": "Agate/Chalcedony",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Look for a waxy finish and no visible grains; agate usually shows bands, while chalcedony need not.",
+    "caution": "Banding only supports agate if the underlying material fits microcrystalline silica."
+  },
+  {
+    "id": "amethyst",
+    "name": "Amethyst",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Purple coloration in glassy quartz; intact points are typically six-sided and chipped surfaces may be curved."
+  },
+  {
+    "id": "citrine",
+    "name": "Citrine",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Yellow to orange-brown quartz with glassy luster and no cleavage; color can be uneven.",
+    "caution": "Color alone cannot reveal whether a specimen was heated."
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Opaque microcrystalline silica often has an earthy red or brown color and smooth curved broken edges."
+  },
+  {
+    "id": "milky-quartz",
+    "name": "Milky Quartz",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "White cloudiness fills otherwise glassy quartz; six-sided points or curved fractures support it over a pale feldspar."
+  },
+  {
+    "id": "opal",
+    "name": "Opal",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Hydrated silica may look waxy or glassy; common opal need not show shifting spectral colors.",
+    "caution": "Opal lacks the crystal structure of quartz; it is grouped here for event study."
+  },
+  {
+    "id": "rock-crystal",
+    "name": "Rock Crystal",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Colorless transparent quartz with glassy luster; six-sided points or curved fractures distinguish it from cleavable look-alikes.",
+    "aliases": [
+      "Clear quartz"
+    ]
+  },
+  {
+    "id": "rose-quartz",
+    "name": "Rose Quartz",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Pink quartz often forms cloudy masses with glassy curved fractures rather than repeated flat cleavage faces."
+  },
+  {
+    "id": "smoky-quartz",
+    "name": "Smoky Quartz",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Translucent gray to brown quartz retains glassy luster and quartz fracture or crystal shape even at dark ends."
+  },
+  {
+    "id": "tigers-eye",
+    "name": "Tiger’s Eye",
+    "family": "Quartz and related silica",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Turn the specimen under light to see a silky bright band shift across fibers; brown and gold are common.",
+    "aliases": [
+      "Tiger's Eye"
+    ]
+  },
+  {
+    "id": "albite",
+    "name": "Albite",
+    "family": "Feldspars",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "White to pale plagioclase may show fine parallel striations on a cleavage face; this supports plagioclase more than albite specifically.",
+    "caution": "Exact feldspar composition may need supplied information."
+  },
+  {
+    "id": "labradorite",
+    "name": "Labradorite",
+    "family": "Feldspars",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Blue, green or golden flashes may appear at particular angles on dark plagioclase; look for two near-right-angle cleavages.",
+    "caution": "Not every piece flashes. Absence of color does not rule it out."
+  },
+  {
+    "id": "amazonite",
+    "name": "Amazonite",
+    "family": "Feldspars",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Blue-green microcline commonly has blocky cleavage; compare those faces with the rounded crusts of many blue-green copper minerals.",
+    "aliases": [
+      "Green microcline"
+    ]
+  },
+  {
+    "id": "orthoclase-microcline",
+    "name": "Orthoclase/Microcline",
+    "family": "Feldspars",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Blocky grains with two near-right-angle cleavages; pale or pink potassium feldspar can show irregular perthite bands. Missing fine striations alone does not rule out plagioclase.",
+    "caution": "The listed variety is tan or pink. Both species can also be white in granite. Color alone cannot separate feldspars.",
+    "aliases": [
+      "Potassium feldspar",
+      "K feldspar"
+    ]
+  },
+  {
+    "id": "biotite",
+    "name": "Biotite",
+    "family": "Micas",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Black or dark brown mica separates along one exceptionally good cleavage into thin elastic layers."
+  },
+  {
+    "id": "lepidolite",
+    "name": "Lepidolite",
+    "family": "Micas",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Lilac or pink mica often shows pearly, flexible sheets or fine scaly aggregates; hue by itself is weak evidence."
+  },
+  {
+    "id": "muscovite",
+    "name": "Muscovite",
+    "family": "Micas",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Clear, silver or pale mica has one exceptionally easy cleavage yielding thin elastic sheets."
+  },
+  {
+    "id": "actinolite",
+    "name": "Actinolite",
+    "family": "Amphiboles",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Green elongated blades or needles suggest an amphibole; intact cross-sections can show the oblique cleavage intersection.",
+    "caution": "Use observations or supplied data only when fibers are present."
+  },
+  {
+    "id": "hornblende",
+    "name": "Hornblende",
+    "family": "Amphiboles",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Dark elongated prisms with two cleavage directions near 60° and 120° contrast with the squarer breaks of augite."
+  },
+  {
+    "id": "tremolite",
+    "name": "Tremolite",
+    "family": "Amphiboles",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Pale amphibole often forms elongated blades or fibers; composition or supplied context can separate it from similar amphiboles.",
+    "caution": "Use observations or supplied data only when fibers are present."
+  },
+  {
+    "id": "augite",
+    "name": "Augite",
+    "family": "Pyroxenes",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Dark stubby prisms and two cleavage directions close to 90° distinguish typical augite from elongated hornblende."
+  },
+  {
+    "id": "almandine",
+    "name": "Almandine",
+    "family": "Garnets",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Deep red to red-brown garnet often forms many-sided equant crystals and does not show good cleavage."
+  },
+  {
+    "id": "grossular",
+    "name": "Grossular",
+    "family": "Garnets",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "In the listed green variety, look for equant many-faced garnet crystals without good cleavage; green alone is not enough.",
+    "caution": "Grossular comes in other colors outside this listed form.",
+    "aliases": [
+      "Green grossular"
+    ]
+  },
+  {
+    "id": "calcite",
+    "name": "Calcite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Three cleavage directions form slanted rhombs; supplied immediate fizzing on an intact surface helps distinguish calcite from dolomite.",
+    "caution": "Use supplied reaction evidence only."
+  },
+  {
+    "id": "aragonite",
+    "name": "Aragonite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Pointed sprays or pseudohexagonal twins suggest aragonite rather than rhomb-cleaving calcite; both are calcium carbonate.",
+    "caution": "Bulk chemistry cannot distinguish the two structures."
+  },
+  {
+    "id": "azurite",
+    "name": "Azurite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Deep blue with a blue streak in supplied results; commonly forms with green malachite in oxidized copper deposits."
+  },
+  {
+    "id": "dolomite",
+    "name": "Dolomite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Curved rhomb faces may be visible; supplied acid response is commonly weaker on intact dolomite than intact calcite.",
+    "caution": "Finely powdered dolomite responds more readily; use supplied results only."
+  },
+  {
+    "id": "malachite",
+    "name": "Malachite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Look for green bands, fibrous radiating growth or a green crust with green streak evidence.",
+    "caution": "Several copper minerals are green; texture and companion minerals matter."
+  },
+  {
+    "id": "magnesite",
+    "name": "Magnesite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": true,
+    "evidence": "White massive or rhombohedral material can resemble other carbonates; magnesium-rich composition and weak cold acid response help.",
+    "caution": "Use supplied clues rather than attempting chemical tests."
+  },
+  {
+    "id": "rhodochrosite",
+    "name": "Rhodochrosite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Pink to red carbonate may show rhombohedral cleavage in crystals or curved pale-pink bands in massive pieces."
+  },
+  {
+    "id": "siderite",
+    "name": "Siderite",
+    "family": "Carbonates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Pale to brown carbonate often shows rhombic crystal forms; iron-rich chemistry or a rusty weathered rind adds support."
+  },
+  {
+    "id": "copper",
+    "name": "Copper",
+    "family": "Native elements",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Fresh metal is copper red and malleable; old green or brown surfaces can mask the metallic color."
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "family": "Native elements",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Exceptional hardness in supplied results and an intense bright luster support diamond; well-formed crystals can be octahedral.",
+    "caution": "Do not improvise scratch tests on hard or valuable specimens."
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "family": "Native elements",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Metallic yellow color persists away from bright glints; gold is very dense, soft and malleable rather than brittle like pyrite."
+  },
+  {
+    "id": "graphite",
+    "name": "Graphite",
+    "family": "Native elements",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Soft gray flakes or masses may look greasy; a dark mark in supplied streak evidence contrasts with lighter-colored sheet minerals."
+  },
+  {
+    "id": "silver",
+    "name": "Silver",
+    "family": "Native elements",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Fresh silver has a bright white metallic luster but can tarnish black; native masses may be wirelike or branching."
+  },
+  {
+    "id": "sulfur",
+    "name": "Sulfur",
+    "family": "Native elements",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Yellow resinous crystals or crumbly pale yellow aggregates; luster and softness help separate sulfur from yellow metals."
+  },
+  {
+    "id": "fluorite",
+    "name": "Fluorite",
+    "family": "Halides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Cubes can grow, but broken cleavage pieces follow octahedral planes; Mohs 4 is useful when color varies."
+  },
+  {
+    "id": "halite",
+    "name": "Halite",
+    "family": "Halides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Three perpendicular cleavages make cubes; clear or pale crystalline masses also occur as the evaporite called rock salt.",
+    "caution": "Never taste a specimen.",
+    "aliases": [
+      "Rock Salt"
+    ],
+    "rock_context": true
+  },
+  {
+    "id": "corundum",
+    "name": "Corundum",
+    "family": "Oxides and hydroxides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Mohs 9 and no true cleavage support corundum; crystals may be stout barrels or elongated six-sided prisms.",
+    "caution": "Red ruby and other-color sapphire are gem forms.",
+    "aliases": [
+      "Ruby",
+      "Sapphire"
+    ]
+  },
+  {
+    "id": "goethite-limonite",
+    "name": "Goethite/Limonite",
+    "family": "Oxides and hydroxides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Ochre to brown streak evidence and earthy or rounded crusts suggest iron weathering products rather than red-streak hematite.",
+    "caution": "Limonite is a mixture rather than a single species; either label is accepted here."
+  },
+  {
+    "id": "hematite",
+    "name": "Hematite",
+    "family": "Oxides and hydroxides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Earthy red or steel-gray material leaves a red to reddish-brown streak in supplied results."
+  },
+  {
+    "id": "magnetite",
+    "name": "Magnetite",
+    "family": "Oxides and hydroxides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "A strong attraction to a magnet is much stronger evidence than black color; some crystals form octahedra."
+  },
+  {
+    "id": "pyrolusite",
+    "name": "Pyrolusite",
+    "family": "Oxides and hydroxides",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Black manganese oxide often forms fine fibers or branched coatings; look for black streak or manganese-rich composition in provided data.",
+    "caution": "Branching alone cannot distinguish manganese oxide species."
+  },
+  {
+    "id": "rutile",
+    "name": "Rutile",
+    "family": "Oxides and hydroxides",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Red-brown to nearly black prisms may be slender or striated; exceptionally bright luster and titanium-oxide chemistry support identification."
+  },
+  {
+    "id": "zincite",
+    "name": "Zincite",
+    "family": "Oxides and hydroxides",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Orange-red color with a lighter orange-yellow streak and zinc-oxide composition helps distinguish it from red iron minerals."
+  },
+  {
+    "id": "ulexite",
+    "name": "Ulexite",
+    "family": "Borates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Closely aligned fibers can carry an image along their length if both ends are polished across the fibers.",
+    "caution": "Lack of a clear image in an unprepared piece is not decisive."
+  },
+  {
+    "id": "turquoise",
+    "name": "Turquoise",
+    "family": "Phosphates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Blue-green, usually opaque masses with waxy luster and occasional dark matrix veins; chemistry can distinguish other blue-green minerals."
+  },
+  {
+    "id": "fluorapatite",
+    "name": "Fluorapatite",
+    "family": "Apatite group",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Hexagonal prisms and Mohs 5 are useful alongside phosphate and fluorine chemistry; colors range widely.",
+    "caution": "Apatite names the broader group; fluorapatite is the species on the list."
+  },
+  {
+    "id": "pyromorphite",
+    "name": "Pyromorphite",
+    "family": "Apatite group",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Green, yellow or brown crusts of short hexagonal barrels; lead phosphate composition separates it from vanadinite.",
+    "caution": "Lead-bearing: use supplied observations; do not scratch, streak or powder it."
+  },
+  {
+    "id": "vanadinite",
+    "name": "Vanadinite",
+    "family": "Apatite group",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Red to orange-brown hexagonal barrels often sit in clusters; lead vanadate chemistry separates it from similar pyromorphite.",
+    "caution": "Lead-bearing: use supplied observations; do not scratch, streak or powder it."
+  },
+  {
+    "id": "barite",
+    "name": "Barite",
+    "family": "Sulfates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "High density for a pale, nonmetallic specimen is useful; tabular crystals and strong cleavage support barium sulfate."
+  },
+  {
+    "id": "celestite-celestine",
+    "name": "Celestite/Celestine",
+    "family": "Sulfates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Pale blue to colorless crystals are often tabular; dense strontium sulfate is generally less dense than barite.",
+    "caution": "Celestite and celestine are alternate names for the same mineral. Blue alone does not separate it from blue barite."
+  },
+  {
+    "id": "gypsum",
+    "name": "Gypsum",
+    "family": "Sulfates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Mohs 2 is useful across clear, fibrous and massive forms; evaporite deposits of the mineral can be called rock gypsum.",
+    "aliases": [
+      "Rock Gypsum"
+    ],
+    "rock_context": true
+  },
+  {
+    "id": "alabaster",
+    "name": "Alabaster",
+    "family": "Sulfates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "A compact, fine-grained gypsum variety looks milky, often translucent at edges; supplied low hardness helps distinguish it from marble.",
+    "caution": "The word alabaster has other uses; here it means gypsum.",
+    "aliases": [
+      "Gypsum alabaster"
+    ]
+  },
+  {
+    "id": "satin-spar",
+    "name": "Satin Spar",
+    "family": "Sulfates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Parallel gypsum fibers make a silky sheen; low hardness in supplied results supports gypsum over fibrous carbonate.",
+    "aliases": [
+      "Fibrous gypsum"
+    ]
+  },
+  {
+    "id": "selenite",
+    "name": "Selenite",
+    "family": "Sulfates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Transparent gypsum crystals appear glassy to pearly; strong cleavage and low hardness help distinguish them from clear quartz.",
+    "aliases": [
+      "Crystalline gypsum"
+    ]
+  },
+  {
+    "id": "bornite",
+    "name": "Bornite",
+    "family": "Sulfides",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": true,
+    "evidence": "Iridescent purple and blue tarnish can form on brownish copper sulfide; supplied chemistry matters because chalcopyrite can look similar.",
+    "caution": "“Peacock ore” is not a unique identification."
+  },
+  {
+    "id": "chalcopyrite",
+    "name": "Chalcopyrite",
+    "family": "Sulfides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Brassy metallic grains tarnish readily and are softer than pyrite; both may appear yellow in a metallic specimen."
+  },
+  {
+    "id": "galena",
+    "name": "Galena",
+    "family": "Sulfides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Silver-gray, notably dense metallic material shows cubic cleavage, not just a cube-shaped crystal habit.",
+    "caution": "Lead mineral. Use visual or supplied evidence; do not create powder."
+  },
+  {
+    "id": "pyrite",
+    "name": "Pyrite",
+    "family": "Sulfides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Brass-colored metallic cubes may have fine lines on their faces; pyrite is harder and more brittle than gold."
+  },
+  {
+    "id": "sphalerite",
+    "name": "Sphalerite",
+    "family": "Sulfides",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Brown, yellow or black zinc sulfide often has resinous to brilliant luster and many directions of good cleavage."
+  },
+  {
+    "id": "stibnite",
+    "name": "Stibnite",
+    "family": "Sulfides",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Long lead-gray metallic blades or needles may run in sprays and show lengthwise striations.",
+    "caution": "Antimony sulfide. Use visual or supplied evidence only."
+  },
+  {
+    "id": "apophyllite",
+    "name": "Apophyllite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Clear or pale, square-ended prisms often line basalt cavities with zeolites; bright pearly cleavage can differ from quartz points."
+  },
+  {
+    "id": "beryl",
+    "name": "Beryl",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Long six-sided prisms with flat ends and Mohs 7.5–8 distinguish beryl from many softer hexagonal look-alikes.",
+    "caution": "Emerald, aquamarine and morganite are beryl varieties.",
+    "aliases": [
+      "Emerald",
+      "Aquamarine",
+      "Morganite"
+    ]
+  },
+  {
+    "id": "chrysocolla",
+    "name": "Chrysocolla",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Blue-green crusts or smooth rounded masses in oxidized copper deposits often lack well-formed crystals; do not rely on color alone."
+  },
+  {
+    "id": "dioptase",
+    "name": "Dioptase",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Bright emerald-green, glassy stubby crystals in an oxidized copper setting contrast with typical earthy chrysocolla coatings."
+  },
+  {
+    "id": "epidote",
+    "name": "Epidote",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Pistachio-green elongated crystals commonly have lengthwise ridges; cleavage contrasts with granular, poorly cleaving olivine."
+  },
+  {
+    "id": "kaolinite",
+    "name": "Kaolinite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Soft white to pale clay is fine-grained and dull; association with weathered feldspar helps when individual crystals cannot be seen."
+  },
+  {
+    "id": "kyanite",
+    "name": "Kyanite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Blue to pale elongated blades may differ in hardness along versus across the length; this directional clue is distinctive."
+  },
+  {
+    "id": "olivine",
+    "name": "Olivine",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Olive-green glassy grains show little or no visible cleavage; they commonly occur packed together in peridotite.",
+    "aliases": [
+      "Peridot"
+    ]
+  },
+  {
+    "id": "prehnite",
+    "name": "Prehnite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Pale green to yellow translucent balls or rounded clusters often have a soft sheen and occur in basalt cavities."
+  },
+  {
+    "id": "rhodonite",
+    "name": "Rhodonite",
+    "family": "Pyroxenoids",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Pink material with black manganese oxide seams or crusts suggests rhodonite; supplied hardness helps separate it from softer rhodochrosite.",
+    "caution": "A pyroxenoid is not a pyroxene; rely on the properties in the station."
+  },
+  {
+    "id": "spodumene",
+    "name": "Spodumene",
+    "family": "Pyroxenes",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Long flat-sided crystals have good cleavage in two nearly perpendicular directions; supplied lithium-silicate chemistry supports identification.",
+    "aliases": [
+      "Kunzite",
+      "Hiddenite"
+    ]
+  },
+  {
+    "id": "sodalite",
+    "name": "Sodalite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Deep blue masses frequently show white veins; lack of brassy pyrite is compatible with sodalite but not a decisive clue."
+  },
+  {
+    "id": "staurolite",
+    "name": "Staurolite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Brown crystals can twin into crosses in mica-rich metamorphic rock; without a twin, crystal habit and setting help."
+  },
+  {
+    "id": "stilbite",
+    "name": "Stilbite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Pearly blades grouped in sheaves or bow ties commonly fill volcanic cavities with other zeolites."
+  },
+  {
+    "id": "talc",
+    "name": "Talc",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Very soft, pale material with greasy luster or supplied soapy feel; powder should never be generated from unknown samples."
+  },
+  {
+    "id": "topaz",
+    "name": "Topaz",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Mohs 8 and one strong flat cleavage distinguish topaz from quartz even when both have light-colored prismatic crystals."
+  },
+  {
+    "id": "tourmaline",
+    "name": "Tourmaline",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Elongated prisms commonly have lengthwise grooves and a rounded triangular cross-section; black is common but other colors occur.",
+    "caution": "Tourmaline is a group; no individual species name is required here."
+  },
+  {
+    "id": "willemite",
+    "name": "Willemite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": true,
+    "evidence": "Zinc silicate may glow green in supplied UV observations; chemistry supports the identification when fluorescence is weak or absent."
+  },
+  {
+    "id": "wollastonite",
+    "name": "Wollastonite",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Pale bladed or fibrous calcium silicate often occurs where carbonate rock was heated near an intrusion.",
+    "caution": "Use visual or supplied evidence only when fibers are present."
+  },
+  {
+    "id": "zircon",
+    "name": "Zircon",
+    "family": "Other silicates",
+    "type": "mineral",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Tiny glassy to brilliant grains may show four-sided prisms capped by pyramids; high density supports identification when data are supplied."
+  },
+  {
+    "id": "andesite",
+    "name": "Andesite",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Fine intermediate volcanic rock commonly has pale plagioclase crystals in a gray to dark fine-grained groundmass."
+  },
+  {
+    "id": "basalt",
+    "name": "Basalt",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Dark fine volcanic rock may contain small holes or light crystals; the fine groundmass separates it from gabbro."
+  },
+  {
+    "id": "diorite",
+    "name": "Diorite",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Coarse dark and light interlocking grains give a salt-and-pepper texture; substantial quartz would favor a different name."
+  },
+  {
+    "id": "gabbro",
+    "name": "Gabbro",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Coarse dark mafic rock commonly combines dark pyroxene and plagioclase; its readily visible grains distinguish it from basalt."
+  },
+  {
+    "id": "granite",
+    "name": "Granite",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Coarse interlocking quartz and feldspar dominate; gray glassy quartz contrasts with pale or pink blocky feldspar."
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Glassy volcanic material lacks visible crystals at ordinary scale and often breaks into smooth curved surfaces.",
+    "caution": "Sharp edges can cut; do not test them by touch."
+  },
+  {
+    "id": "pegmatite",
+    "name": "Pegmatite",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Exceptionally coarse interlocking crystals, commonly quartz, feldspar and mica, are the key texture rather than a required color."
+  },
+  {
+    "id": "peridotite",
+    "name": "Peridotite",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Abundant olive-green olivine and dark pyroxene form a coarse ultramafic rock; weathered surfaces can be discolored."
+  },
+  {
+    "id": "pumice",
+    "name": "Pumice",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "A froth of tiny vesicles makes this volcanic glass unusually light; floating is not required for a specimen to be pumice."
+  },
+  {
+    "id": "rhyolite",
+    "name": "Rhyolite",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Fine felsic volcanic groundmass may contain quartz or feldspar phenocrysts or flow bands; color alone is insufficient."
+  },
+  {
+    "id": "scoria",
+    "name": "Scoria",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Dark or red-brown vesicular rock commonly has thicker bubble walls and is heavier for its size than typical pumice."
+  },
+  {
+    "id": "syenite",
+    "name": "Syenite",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": true,
+    "evidence": "Coarse alkali feldspar dominates; supplied mineral proportions distinguish this quartz-poor rock from granite."
+  },
+  {
+    "id": "tuff",
+    "name": "Tuff",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": true,
+    "evidence": "Consolidated ash can show tiny shards, crystals or pumice fragments; supplied particle evidence separates it from fine lava."
+  },
+  {
+    "id": "tuff-breccia",
+    "name": "Tuff Breccia",
+    "family": "Igneous",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": true,
+    "evidence": "Both ash-sized material and coarse angular volcanic fragments may be visible; use supplied grain sizes to distinguish tuff breccia from tuff."
+  },
+  {
+    "id": "banded-iron-formation",
+    "name": "Banded Iron Formation",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Layers rich in iron oxides alternate with silica-rich layers; visible bands can be red, gray or dark.",
+    "aliases": [
+      "BIF"
+    ]
+  },
+  {
+    "id": "bauxite",
+    "name": "Bauxite",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Earthy aluminum-rich residual material commonly contains rounded pea-size grains; look for context because other rocks can also be pisolitic.",
+    "caution": "The event groups bauxite under sedimentary rocks."
+  },
+  {
+    "id": "breccia",
+    "name": "Breccia",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Coarse angular fragments stand out in a finer matrix; rounding, not simply clast size, separates it from conglomerate."
+  },
+  {
+    "id": "chert-flint",
+    "name": "Chert/Flint",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Dense microcrystalline silica has smooth curved breaks and no obvious grains; flint often describes dark chert nodules."
+  },
+  {
+    "id": "conglomerate",
+    "name": "Conglomerate",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Rounded pebble-size or larger fragments dominate in a finer matrix, unlike the angular coarse fragments of breccia."
+  },
+  {
+    "id": "diatomite",
+    "name": "Diatomite",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": true,
+    "evidence": "Very light pale rock consists chiefly of microscopic diatom remains; provided micrographs or composition separate it from chalk.",
+    "caution": "Avoid creating dust."
+  },
+  {
+    "id": "dolostone",
+    "name": "Dolostone",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Dominantly dolomite, often fine and pale; supplied intact-surface acid response is commonly weaker than with calcitic limestone."
+  },
+  {
+    "id": "shale",
+    "name": "Shale",
+    "family": "Sedimentary",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Fine clay-and-silt rock splits into thin layers; nonfissile mudstone lacks such ready splitting."
+  },
+  {
+    "id": "anthracite",
+    "name": "Anthracite",
+    "family": "Coal",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Hard, shiny black high-rank coal tends to lack the dull bands or woody appearance of lower-rank examples.",
+    "caution": "Listed with coal; typically altered by metamorphism."
+  },
+  {
+    "id": "bituminous",
+    "name": "Bituminous",
+    "family": "Coal",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Black coal often alternates shiny and dull bands; less glassy and typically softer than anthracite."
+  },
+  {
+    "id": "lignite",
+    "name": "Lignite",
+    "family": "Coal",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Brown to brown-black low-rank coal may be crumbly and retain woody textures."
+  },
+  {
+    "id": "chalk",
+    "name": "Chalk",
+    "family": "Limestone",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Soft and powdery-looking pale limestone chiefly consists of microscopic carbonate particles; supplied composition or reaction separates it from diatomite."
+  },
+  {
+    "id": "coquina",
+    "name": "Coquina",
+    "family": "Limestone",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Recognizable loose-looking shell fragments make up much of the rock, with open spaces or a little cement between fragments."
+  },
+  {
+    "id": "fossil-limestone",
+    "name": "Fossil Limestone",
+    "family": "Limestone",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Recognizable fossils or fragments are set in a carbonate matrix rather than dominating as the loose-packed shell hash of typical coquina.",
+    "aliases": [
+      "Fossiliferous limestone"
+    ]
+  },
+  {
+    "id": "oolitic-limestone",
+    "name": "Oolitic Limestone",
+    "family": "Limestone",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Tiny rounded carbonate grains have concentric coatings; a cut face or magnified photo may reveal structure beyond simple roundness."
+  },
+  {
+    "id": "travertine",
+    "name": "Travertine",
+    "family": "Limestone",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Chemical carbonate deposits may show banding, fibrous growth or open holes; spring or cave precipitation supports the interpretation."
+  },
+  {
+    "id": "arkose",
+    "name": "Arkose",
+    "family": "Sandstone",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Abundant visible feldspar sand alongside quartz distinguishes arkose; feldspar grains often look cloudy, blocky or pink."
+  },
+  {
+    "id": "greywacke",
+    "name": "Greywacke",
+    "family": "Sandstone",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Poorly sorted sand and rock fragments are embedded in abundant fine matrix; color alone does not make greywacke.",
+    "aliases": [
+      "Graywacke"
+    ]
+  },
+  {
+    "id": "quartz-sandstone",
+    "name": "Quartz Sandstone",
+    "family": "Sandstone",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Mostly quartz sand grains retain visible boundaries; quartzite typically breaks across grains rather than chiefly around them.",
+    "aliases": [
+      "Quartz arenite"
+    ]
+  },
+  {
+    "id": "amphibolite",
+    "name": "Amphibolite",
+    "family": "Metamorphic",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Dark amphibole and pale plagioclase form a crystalline rock; elongated amphibole grains often give a weak or strong directional fabric."
+  },
+  {
+    "id": "gneiss",
+    "name": "Gneiss",
+    "family": "Metamorphic",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Repeated light and dark bands reflect mineral segregation; coarse grains distinguish most examples from finely layered slate."
+  },
+  {
+    "id": "marble",
+    "name": "Marble",
+    "family": "Metamorphic",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Interlocking carbonate grains can give a sugary surface; supplied carbonate reaction separates calcitic marble from similarly granular quartzite.",
+    "caution": "Dolomitic marble may respond more weakly than calcitic marble."
+  },
+  {
+    "id": "phyllite",
+    "name": "Phyllite",
+    "family": "Metamorphic",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Fine wavy foliation has a sheen from tiny aligned mica grains too small to see readily."
+  },
+  {
+    "id": "quartzite",
+    "name": "Quartzite",
+    "family": "Metamorphic",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Quartz sand has recrystallized into a strong interlocking mosaic; breaks often cut across former grains rather than around them."
+  },
+  {
+    "id": "garnet-schist",
+    "name": "Garnet Schist",
+    "family": "Schist",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Garnet crystals stand out against the visible aligned flakes or blades of a foliated schist matrix."
+  },
+  {
+    "id": "mica-schist",
+    "name": "Mica Schist",
+    "family": "Schist",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Well-developed foliation with visibly individual mica flakes separates schist from the finer, silky sheen of phyllite."
+  },
+  {
+    "id": "talc-schist-soapstone",
+    "name": "Talc Schist (Soapstone)",
+    "family": "Schist",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Talc-rich rock is very soft, often gray-green; aligned talc can define schistosity but massive soapstone is possible.",
+    "aliases": [
+      "Soapstone"
+    ]
+  },
+  {
+    "id": "serpentinite",
+    "name": "Serpentinite",
+    "family": "Metamorphic",
+    "type": "rock",
+    "state_only": true,
+    "clues_provided": false,
+    "evidence": "Green mottled rock often looks waxy; serpentine group minerals dominate and may be massive or veined.",
+    "caution": "Some varieties can contain asbestos; use visual or supplied evidence only."
+  },
+  {
+    "id": "slate",
+    "name": "Slate",
+    "family": "Metamorphic",
+    "type": "rock",
+    "state_only": false,
+    "clues_provided": false,
+    "evidence": "Very fine rock splits into smooth flat cleavage planes that can cut across any original sedimentary layers."
+  }
+]

@@ -1,0 +1,1225 @@
+{
+  "axle-v-block": {
+    "input": "e1be87d8e84f67907c9290145736242d02500cede57ee38dc46e0ab8cb20c2d3",
+    "outputs": {
+      "solids/axle-v-block.step": "722310436e39344518431c24dbaf0f38a87e71de701fc8877369300dd5c7813d",
+      "solids/axle-v-block.stl": "a60ee0f6062d1bd8cdf9a8ccc522b27fc7c4f86939c2f086478f1c4e7aa4482e"
+    }
+  },
+  "preview/axle-v-block": {
+    "input": "14c594d9edd4f76df106962a3ff0cf90887881f2a97a86b50fc737130e3dcdea",
+    "outputs": {
+      "previews/axle-v-block.png": "8a7cbf758143594843050a4c7f9cb306e99ed4f30969bd9699bcaa09a2830eb1"
+    }
+  },
+  "slice/axle-v-block": {
+    "input": "3848272b2b89fe2c717e16cba21dc90ac20918c9d629c4415def4f9914bc3e38",
+    "outputs": {
+      "slices/axle-v-block.json": "1a58ecece70bad6b8256dbaaad9d2282d9444f472be4c62a51d288137310ba88"
+    }
+  },
+  "bench-card-foot": {
+    "input": "d024329e7aa372113ea8724cba56be9a09a57cf9fab2c7d4be358e2679e23863",
+    "outputs": {
+      "solids/bench-card-foot.step": "4266f18768daa7d8048b7da9abc1fe7b76c198fad14ed085a9a401a9ccd6c114",
+      "solids/bench-card-foot.stl": "305698260c74512a12e3f22402ef8d6a88c4f760ea11a9c09f62381d4060a463"
+    }
+  },
+  "preview/bench-card-foot": {
+    "input": "02925dad791d7a372f734654466a178cbfd38aecde8cae91f4374924f49c01ea",
+    "outputs": {
+      "previews/bench-card-foot.png": "58cf5ee145cff84f48898f1166c2f846e8e3defde1d3d2da57881bf24c044f3d"
+    }
+  },
+  "slice/bench-card-foot": {
+    "input": "5a4d34101952f77285c686dc50e5331daef7347dcabe6844d4f972ed060046e8",
+    "outputs": {
+      "slices/bench-card-foot.json": "258639a9459641a46d3bcc17103f189962a256740ae87d91afca76603d5fccf2"
+    }
+  },
+  "bench-card": {
+    "input": "d86315ecb8c715be88ce9acd0c27af666c7b0b57ef812ba4684d2420e0281a65",
+    "outputs": {
+      "solids/bench-card.step": "8208f17b568f2dfd2419c7979f3a5b3a554d4e5378138d37830e7e42a3fd0837",
+      "solids/bench-card.stl": "59fb5aff25c7c315afab9a035b05c87801f3eeca0fdf3d293f4c9534eb1d38e6"
+    }
+  },
+  "preview/bench-card": {
+    "input": "5e322c90f415897e60658b72031854334d85a65c48278ce399a2759ef9617cbb",
+    "outputs": {
+      "previews/bench-card.png": "f3852ee31d4ea4eec34be109f0e38924d11751cf7a018c1b0776fec942a10433"
+    }
+  },
+  "slice/bench-card": {
+    "input": "4a89e48c7a89dbb48ac07f519f23d2d30351c8e2934e3b4c2814a7027a2d4544",
+    "outputs": {
+      "slices/bench-card.json": "604b91066f12c079aa740570e958f354abb3103b18700a31bed5cfb515ea82de"
+    }
+  },
+  "boom-pad-locator": {
+    "input": "126df0f357c8f5e1ed9138f9e798cb0e72f35a0d982052920f8dd5268262c8f3",
+    "outputs": {
+      "solids/boom-pad-locator.step": "9f9392808676e95ce245d7f26870c412f7cdf124fd6ae401a412f6f522b5f1b0",
+      "solids/boom-pad-locator.stl": "e11d54b226acadd703f611f1598152d4f2dd4746a29c9ce54beb03c9fb8da71d"
+    }
+  },
+  "preview/boom-pad-locator": {
+    "input": "4ffd3a941cb8a276669a45d51c4139f1a79068e76e3f1fc15fea442aaa3d7b51",
+    "outputs": {
+      "previews/boom-pad-locator.png": "50fccef79de2e2a66d7848ce92a4c45996dead6ff99327ce422877e719f46ab9"
+    }
+  },
+  "slice/boom-pad-locator": {
+    "input": "95ccb7f5eaf1a7d7932ba4d1c7521f39e60bd4be6d0c1002738060765a2d735e",
+    "outputs": {
+      "slices/boom-pad-locator.json": "02615ff4092f501052e0470a2da6b489b4d0fecee3228c600ef404f2bac5ea18"
+    }
+  },
+  "boomilever-seat-spacer": {
+    "input": "c964ca0e1ba0cd78e61ec7e752660e7f0fda8ab13dd769e00692638536419c15",
+    "outputs": {
+      "solids/boomilever-seat-spacer.step": "65da2051709030120abf03436bfd299a41676b0aee79bc5a08889b5724db6a6a",
+      "solids/boomilever-seat-spacer.stl": "b41c229d871fd08ce015780879f89fbefb4b9f24acf64008ab57ffea2f6776ac"
+    }
+  },
+  "preview/boomilever-seat-spacer": {
+    "input": "cef8b1b4bf376dcde4894970fd4c811ab6dd9b2436799a53c7bf98473abe77e1",
+    "outputs": {
+      "previews/boomilever-seat-spacer.png": "d3924d6e9894c58fb74bb9a1129ba92899d3778f7b50fdbe3dd30ddd31e66375"
+    }
+  },
+  "slice/boomilever-seat-spacer": {
+    "input": "987cc8726a3e601a6449fac3fecd6d34d3188ccca199cef7818a6ac325f7ca3b",
+    "outputs": {
+      "slices/boomilever-seat-spacer.json": "18350bf1d071f5cdd105ef5867f14bc4c183c2d612e56cf919fdac7a8b2527c8"
+    }
+  },
+  "bore-ladder": {
+    "input": "d63d44bfe7578b694e862cdfc5e00e15a03c32b9e3ff74b65f31c5fadc6550af",
+    "outputs": {
+      "solids/bore-ladder.step": "dd88a3ebd69f3fda72719b029e70dfcf2637d2e22b9123002bf77b1114c81a53",
+      "solids/bore-ladder.stl": "feab69e2f110c8ed3a68335e505c42e4dfbb21d801d056645052df032effe444"
+    }
+  },
+  "preview/bore-ladder": {
+    "input": "1a697f46ccee7b47f420354ed03d4dd989dafdbca0a555b0549305bd403b2ed1",
+    "outputs": {
+      "previews/bore-ladder.png": "14262f03a915678242886ed09dd7e79268d4bc537e85802f3fdc9eec1e7f1138"
+    }
+  },
+  "slice/bore-ladder": {
+    "input": "23090ae6f428c2226feef73483099c4e0992c45f41010126ced5722de5775dd1",
+    "outputs": {
+      "slices/bore-ladder.json": "a84e578e858caed15025ff71cdd378fa97780c01a7bab72d896695279f8c9a7e"
+    }
+  },
+  "canopy-corner-template": {
+    "input": "2d8bced52a0614cd8f27b9899a3410691251194dbf17c05d60b2f75e6b83c66b",
+    "outputs": {
+      "solids/canopy-corner-template.step": "2ec8bca5870e68707ee7a5a859bc25bbfdef598fd5f63f3f2f0a5f5c6c0f0974",
+      "solids/canopy-corner-template.stl": "8871badcd95c6a480fb121b7057086ddb0f6beaf7d709221c7b5ce31b3893972"
+    }
+  },
+  "preview/canopy-corner-template": {
+    "input": "0f6a92d8fa04e1f4f157f22783d8f3c7e5115ddb10e46d85e47a0e79221cc986",
+    "outputs": {
+      "previews/canopy-corner-template.png": "d2842c12a4299c78c24747a070abac27e059040b43c5766d8057b25778160296"
+    }
+  },
+  "slice/canopy-corner-template": {
+    "input": "124170ab39383619be4a3c434b1356099a888e23a4fee14ffaad004675e603bc",
+    "outputs": {
+      "slices/canopy-corner-template.json": "0dfdfd9cfcc8c12521ace65e07a3a2be87814b4ded203e480b5921811cd7d3d8"
+    }
+  },
+  "chute-card-former": {
+    "input": "5ebb95e4b64ba60dc757c9827ca0535d5c518cab447db921e712e833e6397069",
+    "outputs": {
+      "solids/chute-card-former.step": "05e904b26e2b74008d6fe30d98dacbb85a794684a02b38651a9f30eb31517f6a",
+      "solids/chute-card-former.stl": "04ad59a4f84b8ab9ea4a46d6c9d679d073a5e2fd148fdc3486b3f4f545341c5f"
+    }
+  },
+  "preview/chute-card-former": {
+    "input": "8bcd22e184a5becb0e048b7267aa6574da6632223eeb065853dc453f180f2991",
+    "outputs": {
+      "previews/chute-card-former.png": "9c4a6575ddf7e7031187e25a9d9eaa9f9795eb8780b726aa6eb1d523bade9aa2"
+    }
+  },
+  "slice/chute-card-former": {
+    "input": "cf1a92dcb6ec4c7930d7621997848d777ce486031ad86c4dcc168118ce63af8b",
+    "outputs": {
+      "slices/chute-card-former.json": "d8c728af40c32de737e850905c3e9a1c4742919820e2b3674cfe9c205e282e73"
+    }
+  },
+  "chute-line-comb": {
+    "input": "0f9ad7739069618e7fec5e466befedab1c4a973ee6566fcc1b500102d15540af",
+    "outputs": {
+      "solids/chute-line-comb.step": "bceac4520d0c398ab054ebb4c7a05939594bb10888117cfc571fba100229403b",
+      "solids/chute-line-comb.stl": "1de880851ab7e118a6d05ea16d1632c1aec0efaa087171c7375dd21ba1280d23"
+    }
+  },
+  "preview/chute-line-comb": {
+    "input": "f44d1a40058ff1fda480d912679b82fd3f37194104ac2f54e0eb37edb7d95c93",
+    "outputs": {
+      "previews/chute-line-comb.png": "101bead3516762ed4455ad03cb3eeccfa37190e4b1afc2f00bfc4c2cb6d16244"
+    }
+  },
+  "slice/chute-line-comb": {
+    "input": "b39f6abc3c905d8890b21c9e971e7d90b01de31ae00246002a3e3bffab41f7e6",
+    "outputs": {
+      "slices/chute-line-comb.json": "c56da07d24cad272968a01652748c40132c7a0639ac3798c94bf692988d24662"
+    }
+  },
+  "coaster-entry": {
+    "input": "760a98841cbd3461e77d8bbd656ac28ef69e1bf2c53bd9f36353ccfcb4b80eac",
+    "outputs": {
+      "solids/coaster-entry.step": "e1727e279dc1a2d3d2f5a09ada045fe5a8e67a3299723ce45ac72c2bbd0a50eb",
+      "solids/coaster-entry.stl": "729db2492b95cd5eceb3d3ed9656cfde55bcee8281508eacd7e9882cca1e5b9d"
+    }
+  },
+  "preview/coaster-entry": {
+    "input": "c42d4c2d4437a8bc1b909dd013958010112dbafa5d5a51055350e7a83464d05b",
+    "outputs": {
+      "previews/coaster-entry.png": "a9b404104f66058770fac9774cf98f2e52c0dfcbe8577838c53d30bb8c96dbe9"
+    }
+  },
+  "slice/coaster-entry": {
+    "input": "0046192e46660d0f65c950ee6e7efddf417c180a752d9bdd29086db5bee9943c",
+    "outputs": {
+      "slices/coaster-entry.json": "ad8748181fad5f6a65828ad95fe8e56a43a5065f6095aa4c6c88fdf58260f22c"
+    }
+  },
+  "coaster-exit": {
+    "input": "973b44daf6df5a8a0b98059522e545ce7eb9cf4c5eb46b3af7c4be65949e6d06",
+    "outputs": {
+      "solids/coaster-exit.step": "8e54e3dd51283c638d74b4790e7744549cef044812dcccf9cfba236c35df48a3",
+      "solids/coaster-exit.stl": "ceb37ba72224cf609ac012536a2d0558b18af285d59798ed5a501a879ccf7ee4"
+    }
+  },
+  "preview/coaster-exit": {
+    "input": "884a58ddc56c5c1bc182da995c44633fb11130df64025926a4491161cf9df06e",
+    "outputs": {
+      "previews/coaster-exit.png": "48d69be1d528951a0355d6cc1c6907a86ce165a48f0b63a94dd7e7739350b34c"
+    }
+  },
+  "slice/coaster-exit": {
+    "input": "d35b6a030d03e4df9f12ce72bf012dd01974ad67776b09bcdc5f958d01b4f13c",
+    "outputs": {
+      "slices/coaster-exit.json": "50fd769e043ea0212a46252578a852845b631308e2aec856eefb3ca82ad7f038"
+    }
+  },
+  "coaster-joint-saddle": {
+    "input": "c85311a42e37908a41d21031295ab85ab05b0efea5555b96d332bee9357cfb42",
+    "outputs": {
+      "solids/coaster-joint-saddle.step": "3a467950936ed5baa399bf464ac61323be7167b17f245f49e806ccfad4599d60",
+      "solids/coaster-joint-saddle.stl": "c476ee283c0a09f0477d58764c35785a808b32640bd67d745d356fb4ca1fd718"
+    }
+  },
+  "preview/coaster-joint-saddle": {
+    "input": "eaa21464dcd76c4e04b4f2ef184eaa03b6dc0a98f18c9627e062a50289832484",
+    "outputs": {
+      "previews/coaster-joint-saddle.png": "c5396f765b5723139954b8fa2a9942d28247e882b38f1ab4103cc394e5a0092b"
+    }
+  },
+  "slice/coaster-joint-saddle": {
+    "input": "be87b940cf9601c4fc0111f06e2def9cc5fe3dff204e1457012a6934d9b2c881",
+    "outputs": {
+      "slices/coaster-joint-saddle.json": "f69df5a048389e7e8cd36bf3807f7e2546af284b3ba21fb474c3921b1379f565"
+    }
+  },
+  "coaster-return": {
+    "input": "87fea5e1563f73b712972c9c103b2949229b617a6d7209f02e5d4d0467b152f9",
+    "outputs": {
+      "solids/coaster-return.step": "2eb3b045fb1e12ca0dbd0705a7b87458dfcc8d741a0ef588c95c8aba6211071b",
+      "solids/coaster-return.stl": "cda42f3c15855e3f7df8cdb80e59b497ab8581e9432b25b68b66c93dbd9c1cbf"
+    }
+  },
+  "preview/coaster-return": {
+    "input": "abe72029f34859d4145bbfaa4ea48c4554a9d6fa306f07ef58effe61cc9099f1",
+    "outputs": {
+      "previews/coaster-return.png": "392b517c001dac99e6ad31c925bb1e41239822a2c84244154522df3f3ffa1f77"
+    }
+  },
+  "slice/coaster-return": {
+    "input": "effd98492930f2b2aa8072624baf8abdf124da8ddab85693269c8cc2dd96ff85",
+    "outputs": {
+      "slices/coaster-return.json": "0552076243ed0732ff24746f48671c92cca1c39ad85b03df60aab6054fcec596"
+    }
+  },
+  "coaster-track-coupon": {
+    "input": "10e4cb8e161fdb94a8fd30039a3a73e293c20f5b56d522c3550d8820bcabd39c",
+    "outputs": {
+      "solids/coaster-track-coupon.step": "ec4be365678005f7315f728ff3ecec38dbf09238824851452c8dd73303967384",
+      "solids/coaster-track-coupon.stl": "fa75620279a6bf1eb68e42530327aee45d87ad5c15abf299bfc6b66d0bc4cd4e"
+    }
+  },
+  "preview/coaster-track-coupon": {
+    "input": "5041c7eed2a2e0355890a7cf2e833b725a05b32bab245f12313bf20525081262",
+    "outputs": {
+      "previews/coaster-track-coupon.png": "70796fb626998db1fa2814e3bb2422e99a9421e99c46150a759e76efc85102bd"
+    }
+  },
+  "slice/coaster-track-coupon": {
+    "input": "72f398d67f7f164e84c9e5990d81d62e1fb385023d090167e3b9a8765a16e580",
+    "outputs": {
+      "slices/coaster-track-coupon.json": "fb47ef0d730ab39148b9ae5e4bd3fc2cf0cced1f69706479fed7d4a82f296753"
+    }
+  },
+  "coin-throat": {
+    "input": "4479f8767e155337a6b96aa7b60295c587ae7715fa5b39f3bca4df2dfbd97a21",
+    "outputs": {
+      "solids/coin-throat.step": "af5e07c975c75fd34775aa9b51ab9f2d0107ee9e0c28d5a03100506d541fabc7",
+      "solids/coin-throat.stl": "cec74b28b6750f23f4074296e3cd1bf8f5ffdb6898b673713696a7c2e0b2de79"
+    }
+  },
+  "preview/coin-throat": {
+    "input": "70e6aeebf1171fff4d3402e1a9a0ca1de23960423abe9101b19402b79aece22c",
+    "outputs": {
+      "previews/coin-throat.png": "96d06678225932ba2eb04a95b3800768a426522dd832e233bf04342296307beb"
+    }
+  },
+  "slice/coin-throat": {
+    "input": "5465f90d2c351b08bb9a3bd924d7aab6be07075f827db2ec1e2902a558b871f8",
+    "outputs": {
+      "slices/coin-throat.json": "f6f42e85e5a9bc18ed01b78ccfaf30a6f46fddf6aecec39d1339b0e4e3550403"
+    }
+  },
+  "cross-pin": {
+    "input": "9aa64e2e4c905c52fb5e8286376214c94fc00031bd7f49db7f4c8004e2951665",
+    "outputs": {
+      "solids/cross-pin.step": "64fcc5e4c4ca0a76ba5ba611233642c20c70a4de4f6fccb789c7f4b4bfda2a02",
+      "solids/cross-pin.stl": "d945a8647ab9de44c2af4504b7dc02a4ce823c0f76d78b5fd98ed3a5f37bf7c6"
+    }
+  },
+  "preview/cross-pin": {
+    "input": "92d1e766df7c302a60a23aa9b5522680bd17d813da73a05d0eb2f69ae807b9e0",
+    "outputs": {
+      "previews/cross-pin.png": "723f7acdcf5d2f4d678584d08a7d4b783b5df19a9a5e8d9d82d7928e146bad6e"
+    }
+  },
+  "slice/cross-pin": {
+    "input": "7353c9b909fee74f0dd5ef58b902d0b3c6b7c0b32800b0d6d89298fc9c647927",
+    "outputs": {
+      "slices/cross-pin.json": "0c90d69443d4877165940ae57ae3013f91791dda4fdea128a7f75d3c89e51acf"
+    }
+  },
+  "ev-bearing-body": {
+    "input": "765af38d13b08d0bffe8af9bd083c95ad5c8acfefbb8ed471d4fe3779d61d6a8",
+    "outputs": {
+      "solids/ev-bearing-body.step": "5ff8edb231c0898e6fc47652d8362ab938e85edbb0b838d2165190611f1a5b5d",
+      "solids/ev-bearing-body.stl": "ee6d8da0f2fd4a616379ea4cc7129878b3e96013b9865e58d11471a8866fabbe"
+    }
+  },
+  "preview/ev-bearing-body": {
+    "input": "6ac58028316d8274bcdbf5978a1cb27a1cd08f2cf73fe76de7d691975ff89190",
+    "outputs": {
+      "previews/ev-bearing-body.png": "2b6ce37ec7efb0363ed5b88c44da8c1195c58482a4e1179be7625cd2168cc904"
+    }
+  },
+  "slice/ev-bearing-body": {
+    "input": "c560c3db90c0eb9fbe67c3f3479891f23d4281700d2e9c3fe75029b12f9ff54f",
+    "outputs": {
+      "slices/ev-bearing-body.json": "89ff5378e9dc99152ff102539da17766b658b896195018a93c018bcfea26fb6d"
+    }
+  },
+  "ev-bearing-cap": {
+    "input": "4524e8475a089188685c523d2cb21a4f0831310ed8cdaa044278c67f447689de",
+    "outputs": {
+      "solids/ev-bearing-cap.step": "3424a8d101ac61ad85dad45eb496d5fe87e85ce0f1ecb109a40449ba8f5320bd",
+      "solids/ev-bearing-cap.stl": "a8f8f7198708d149139937056973c251b944e54181107cb54f9b2056a24b5738"
+    }
+  },
+  "preview/ev-bearing-cap": {
+    "input": "b6a0cf1da9b8f76c4d7df9175bae7e0379732c23abbe3c752dca186d1443e505",
+    "outputs": {
+      "previews/ev-bearing-cap.png": "0be322c06cec7757a6952024ba44e001da75921953747b7921bf4cfd8ab614af"
+    }
+  },
+  "slice/ev-bearing-cap": {
+    "input": "668a3147ccc035954cf4388d4b466f1b3dcec64a3db4765c24ff1a094cf1495b",
+    "outputs": {
+      "slices/ev-bearing-cap.json": "1f1da937e0eade1817f4a17f4f5e3a97ccbe2d41bf284c89e8253c043f5a6a16"
+    }
+  },
+  "flight-balance-stand": {
+    "input": "ea2dace78be65275df026e72652f0e36ce7a8910a837b00249ffb74f5e6c61d1",
+    "outputs": {
+      "solids/flight-balance-stand.step": "457e8b448722814aa00b3c4003f2e6a95aff61fe6342d6b9eedd8a6ef6fa2f2c",
+      "solids/flight-balance-stand.stl": "3bcb11854381ec6c04966676f9831faef19f4ba2c739db54881c4b50799fe87d"
+    }
+  },
+  "preview/flight-balance-stand": {
+    "input": "7dfdf5f7ee186f0a1483ce037237a653920da7b3188a62d75381e9a790800ba6",
+    "outputs": {
+      "previews/flight-balance-stand.png": "cc2ab6f65026b26966ad86e9aa7b11f329a3d7b24a5006d0681f99f04a1702ba"
+    }
+  },
+  "slice/flight-balance-stand": {
+    "input": "0dcd3537fcf43982993cbada175e8740558ced57900b5f31d3fc6cab2dda9914",
+    "outputs": {
+      "slices/flight-balance-stand.json": "7c48c727817fa31a0c557c6bacb1dbb65ee987c06b8824d31b6b2ebc69ffccd9"
+    }
+  },
+  "glider-tip-jig": {
+    "input": "c3ef3152a30ca3543350515facea03096b46f1ba185574cb93134478c6f10991",
+    "outputs": {
+      "solids/glider-tip-jig.step": "9cfdf31878a84cffc936b0c0ecc3ac0de1c5fc35710c050738a73eb7b26cd9a4",
+      "solids/glider-tip-jig.stl": "6009a0516ecd9c2ae0e4d939da7b01ce88d895e3c720f769b4d2cec5b1006634"
+    }
+  },
+  "preview/glider-tip-jig": {
+    "input": "c5356a3c6574c5379e35b10a61edd80fbd76a4d281fcd45d349ffd9dccf2a576",
+    "outputs": {
+      "previews/glider-tip-jig.png": "5bc6a8fe49dd061aa7610298a9f578b1adfd97acd790b4054ee9576c411862e1"
+    }
+  },
+  "slice/glider-tip-jig": {
+    "input": "f400ac280f40418c34df7457282f70830e364c08a89b0bb02c56be95528656ef",
+    "outputs": {
+      "slices/glider-tip-jig.json": "0d2df1294b52ae436407805337ad960a26a133ff0591532f6a2b687f9d9c69b9"
+    }
+  },
+  "hover-roll-keeper": {
+    "input": "8820ff3f615f080221d75e5d50180f3c12a519a68fe00e16742ba39b05ef3412",
+    "outputs": {
+      "solids/hover-roll-keeper.step": "4ce86b409915bf0e01f17418686a636ced42ecf4b56d39bc4ef6d0708908e3d6",
+      "solids/hover-roll-keeper.stl": "107697793f97f39257fb6f08bb9e7944721bb63e67804e75ecab8a9b40ceb59b"
+    }
+  },
+  "preview/hover-roll-keeper": {
+    "input": "9c22b96ae22a0f830ffcd2d26554d6a3d18ce052c30915000d94046833d3a069",
+    "outputs": {
+      "previews/hover-roll-keeper.png": "3fd724be39f07dd2a1e2d59443ab6c2713756243752e979f807b6b90e78256d7"
+    }
+  },
+  "slice/hover-roll-keeper": {
+    "input": "4780e57020d022da8da4e6f39a5676ab12f1ffcc8ededc6e3d1adf241cb9e0c7",
+    "outputs": {
+      "slices/hover-roll-keeper.json": "a8b82e6ccecfe23044279ff7db41a1af5eeb84cb2ae1ae92ee28abaedcb2f4be"
+    }
+  },
+  "hover-roll-tray": {
+    "input": "9471e13faafe28bd60312c31e6ab5add14fa2a6371830f7e1a2548c25c9de4ac",
+    "outputs": {
+      "solids/hover-roll-tray.step": "6cb2c5b3949d35392d62adf6e0e1f030a8b6677ba198a703fa2f66f520a67c40",
+      "solids/hover-roll-tray.stl": "5ac865ef7f2075348021435968556d47017973e37d7a621e27934809fab30581"
+    }
+  },
+  "preview/hover-roll-tray": {
+    "input": "74eb9aa86acd1171480e8d4c1f01abcdc0b1e26f6723340706866755b04d24c2",
+    "outputs": {
+      "previews/hover-roll-tray.png": "94941359cdbddcebf4175e5238c12cae884be3bc13ad7657df57ba0730b8ae04"
+    }
+  },
+  "slice/hover-roll-tray": {
+    "input": "5150bc259cc20b0e1b5b51ab9520d7b3a6ba4bf4c4d2491770bfb4ffd04e3fa5",
+    "outputs": {
+      "slices/hover-roll-tray.json": "5838ee1b5252025bd3cfb836b765f5bd82de0d4c2676fe8887abfaf066202d34"
+    }
+  },
+  "hover-shutter-gauge": {
+    "input": "fb0fad81513c7df8394422c48a0029c9b78df0869e49e8208a472d6140543dec",
+    "outputs": {
+      "solids/hover-shutter-gauge.step": "0ead010d6550656b8ea13e409c49e2bccf714a89e167b33d3667a856247c6739",
+      "solids/hover-shutter-gauge.stl": "f71ccd1300623db4e4b9dedbbe06c02de6ecabe7a99e4feafa27711c472b7d01"
+    }
+  },
+  "preview/hover-shutter-gauge": {
+    "input": "282e893d5d927749c1cfdf9064ccfe10c6f606ba6d8c340376915aecf4bdf2df",
+    "outputs": {
+      "previews/hover-shutter-gauge.png": "6c8e0b7a88390caa8cf7830b9a335dde4639477692226ebc2b5cc78c5c18409a"
+    }
+  },
+  "slice/hover-shutter-gauge": {
+    "input": "65a74399c40cbeb439be9099ab2b6538151f13afc899160accaee76bfc973c54",
+    "outputs": {
+      "slices/hover-shutter-gauge.json": "eaa2dd41a15fbf8600053fa857ee8fca63504329e7d450d438f9c55150ffe3d0"
+    }
+  },
+  "hyd-barrel-cap": {
+    "input": "d116be2a2f37ee597f0dcb1f89455b7b8271b7890f0b462cd8c4fd85da180fc6",
+    "outputs": {
+      "solids/hyd-barrel-cap.step": "eb770eb9fc69a0a5f6aa18e46f6b28b3cd19d2eb0d238e4b1e03d489b3e2ba0c",
+      "solids/hyd-barrel-cap.stl": "220b4be4194594f8d19ccce4f05b670e3a35a20c88a9054f32107ef98cac3188"
+    }
+  },
+  "preview/hyd-barrel-cap": {
+    "input": "e286b6a54411f865fef5f5b770901a5b2463ca2dc1ef61c5cbb27cdf44db5be2",
+    "outputs": {
+      "previews/hyd-barrel-cap.png": "8bca126574d8d9ac82a35ba7007302c97cc71923cd062ac8a741d76f5de2440e"
+    }
+  },
+  "slice/hyd-barrel-cap": {
+    "input": "770170766920c1776dff854e182afd59ec2b90b59120f038f1b0ad2f17f79c55",
+    "outputs": {
+      "slices/hyd-barrel-cap.json": "f3e1d8510b7ebf024164d758f206d374c77ed6b88dc366688b67eb12499c70af"
+    }
+  },
+  "hyd-barrel-saddle": {
+    "input": "50c1f0e7d0253b2fe33abf338a587ccad86b836ba355d3b3f2efd568c5156e27",
+    "outputs": {
+      "solids/hyd-barrel-saddle.step": "8bb73bb48f2cf2a464f0917642035e7589d447af330001428862f406a1e1b8ce",
+      "solids/hyd-barrel-saddle.stl": "30970659e8e161838f3c9111807fc21bc68a26b20ce52c7da1cc6728ab25dcac"
+    }
+  },
+  "preview/hyd-barrel-saddle": {
+    "input": "1eef7c9c472af9b909a9b7f06fb40d4ddc4f560bcb689403f46b9eda13b690e6",
+    "outputs": {
+      "previews/hyd-barrel-saddle.png": "df15a5aa3c24749b024474dc21b5c5aafd1508ea6929481af8cde8c2722cd357"
+    }
+  },
+  "slice/hyd-barrel-saddle": {
+    "input": "c0bf389dc402d04cc3a86d86b68e3b27fad3c21e094ed22d9440bddd7cf0e341",
+    "outputs": {
+      "slices/hyd-barrel-saddle.json": "df9261a4a2fcc5589c4be7bbdfc8958d847acea65edbd3a9b3ab272975161fa3"
+    }
+  },
+  "hyd-carriage": {
+    "input": "115df347b817e96d967aa8b01a5026e481944ad8790c096d3745c1535505a324",
+    "outputs": {
+      "solids/hyd-carriage.step": "e0d6586e96035d65f9ff5f09831b8aa53265f31a1e0c05f9b48c150f01f9fa18",
+      "solids/hyd-carriage.stl": "c1cf2704fbfa415e326e202c2e8ea92a5f4549bbb0366db96fe9823de67f6168"
+    }
+  },
+  "preview/hyd-carriage": {
+    "input": "51d6e81223ecc9088e192a5f285e0aebf08bc330b1cad0e0f1a7d517c94d15d5",
+    "outputs": {
+      "previews/hyd-carriage.png": "d31f2305a6da42958182e1e6bccf9cb9048ade237f18d83b943f33a66d54d654"
+    }
+  },
+  "slice/hyd-carriage": {
+    "input": "10ba8dfdb718805d964b97e6b6abbbdbf64d65f3b4a075146cfc56418c57a497",
+    "outputs": {
+      "slices/hyd-carriage.json": "613328a1cb6d869911d18c5f986ac1361796878224cb7864904f7ceafc8971e0"
+    }
+  },
+  "hyd-end-block": {
+    "input": "85df68d681d3ca2a0c36e25ab91ec6b7453a0ced6f41b8bd9cd5aa8136225bcc",
+    "outputs": {
+      "solids/hyd-end-block.step": "85578e628272d79d1778357121fc53316bb009ed552e5fc83507aa11ad1a2fbe",
+      "solids/hyd-end-block.stl": "3a03c1ab2015a0501a0d3067ae96cb546562f49a9a630db19127584420ab3b02"
+    }
+  },
+  "preview/hyd-end-block": {
+    "input": "408a968768d6af8ad316b3490fdfafb67fb746e5c6b44c759d6f50b851c7506c",
+    "outputs": {
+      "previews/hyd-end-block.png": "485f4c1c775a179f7324099e7bb430ad3e6b38ba28f269ef7c27af4febfd3ab5"
+    }
+  },
+  "slice/hyd-end-block": {
+    "input": "8ee1e246744b5a9ef81cb98b0d1afc54caec5339142932c3be1bf1630c3b770c",
+    "outputs": {
+      "slices/hyd-end-block.json": "75db4d52a923eb97041ca6721ca9389c5dd330ae3e38a472528f7aa19e732119"
+    }
+  },
+  "hyd-finger": {
+    "input": "fdb6edb2e12c18b0c0d0850a6f17914c4456279994aa1bfc50169b5d8cab01bf",
+    "outputs": {
+      "solids/hyd-finger.step": "d3c6eb9ddf1e6be1a47a29a3ce347c92032418ab173996c971c8615594214579",
+      "solids/hyd-finger.stl": "2a4f4a88d30321169b6f8d68525c01f7f5e8706bfc562c9e93394f1f594fd119"
+    }
+  },
+  "preview/hyd-finger": {
+    "input": "6e468026647d58a3dbcbe02ce148f54f53641064ae8e6299dbc2800eb7978b9c",
+    "outputs": {
+      "previews/hyd-finger.png": "d1f0e1ac0ea81ba15fc760da79f2d34a6ffb961c794b85fd5118cf1f4be1cbef"
+    }
+  },
+  "slice/hyd-finger": {
+    "input": "7f94845fd6ea3132d595129c0069d771886572756b85259603726cbd09e5a1a6",
+    "outputs": {
+      "slices/hyd-finger.json": "648df208566d10fff7bc5ada061d2190d2bc4b6d6739748ff8bab5d135ff555b"
+    }
+  },
+  "hyd-rail-gauge": {
+    "input": "6e291bc627ff9df74278e89ad37bc33ab6854423fc46bb45e63de5f9f0aa8a11",
+    "outputs": {
+      "solids/hyd-rail-gauge.step": "2ddaa2b9ccfa0dd527a15f8fb65bff0635057a8bd32c8bf78dca3f850b316be3",
+      "solids/hyd-rail-gauge.stl": "1c16bcf0bd101aec4bca746832c077aa0186e6870aed1ff3601682f9e75fb5a5"
+    }
+  },
+  "preview/hyd-rail-gauge": {
+    "input": "336fbba249a797d3d46d4ea2a6a2bff5b0d239efcd8d7f600693f431b2ceb4a7",
+    "outputs": {
+      "previews/hyd-rail-gauge.png": "95ec84f98edb9355608cdfa806b4e547d16bc70cea6f57596033482d1de028f3"
+    }
+  },
+  "slice/hyd-rail-gauge": {
+    "input": "cefc367299ca7e204ebf74c8008b47d651a4f193ae498536ce3e2b46ff26d823",
+    "outputs": {
+      "slices/hyd-rail-gauge.json": "63e6ad2280a4e26be8e05e82af830775a46130611bb1ae39e25b318adca09538"
+    }
+  },
+  "mission-lever-arm": {
+    "input": "a33712425bb33ec3f7c25804159e0afb2db821d05e2658a00231e1248ab5e7f6",
+    "outputs": {
+      "solids/mission-lever-arm.step": "8ffbacf74470442b07b95bfd1d2caaaa873edf1c48cf2001d83cd3fa4c51253d",
+      "solids/mission-lever-arm.stl": "ec637d4b042504874db354a2cb6922c70a4a539121654416ade5b21b91f350b1"
+    }
+  },
+  "preview/mission-lever-arm": {
+    "input": "a269cc3ae8dd161045d7e05881d429f17acecba10adc7c8fa2fd8ebc52fc53b6",
+    "outputs": {
+      "previews/mission-lever-arm.png": "c58e03c7f6ed33d06f6b3c57bb9a7e7d303e3f24fcf7ac901cf867c9df41dd40"
+    }
+  },
+  "slice/mission-lever-arm": {
+    "input": "b0f7f3b61ec4c34d78e78045f0d7473b12d74d65ed74b9b8d19a6c9770e32960",
+    "outputs": {
+      "slices/mission-lever-arm.json": "b93ce143739b6afc3a44aa6a25660a617b74bafac47f7f3e390773274693bcec"
+    }
+  },
+  "mission-pivot-bush": {
+    "input": "ce6a994d6d7a3269e1c0f744a0fe054e6900f9a0f64b9b158caa4a2f279c1356",
+    "outputs": {
+      "solids/mission-pivot-bush.step": "abef9a0516e77264da401d224de5cc054116cee517a4c603406f184dc64108b8",
+      "solids/mission-pivot-bush.stl": "bb8f2a85414e24c6a26c2410a59a71738b3fdaec06191b750037c621e9d3eb52"
+    }
+  },
+  "preview/mission-pivot-bush": {
+    "input": "22f26424a5d4af02dc789d7d5c820b88b5a15302ce0b9fbd1bd054b31c81a336",
+    "outputs": {
+      "previews/mission-pivot-bush.png": "309a530a304dd0448b711c7fb7c0d3515adc73cc144b30fa633d1eb96855413c"
+    }
+  },
+  "slice/mission-pivot-bush": {
+    "input": "302474cf887f3cfb2fc8cb797d9b33628357dec74be5e006031ab2eb5a0c35bf",
+    "outputs": {
+      "slices/mission-pivot-bush.json": "bec232e959b749ed37ff63411b336367362a99830daaf812a33cefaa5704a281"
+    }
+  },
+  "mission-stop-plate": {
+    "input": "ce3bab1fb224d19eae8406f14e6124b29ef47e07ca11d0381f30ef2c31cfd969",
+    "outputs": {
+      "solids/mission-stop-plate.step": "ab317678427aa0f772225573f38a321b700599ce2929de0a1594fa74e14ade15",
+      "solids/mission-stop-plate.stl": "169c63a999aadb33692c0248ea1647c866350a6b928edc08eddbdd4630a764c3"
+    }
+  },
+  "preview/mission-stop-plate": {
+    "input": "3431e91abc928155460368784fa87de58c09831a425cfc81df839561c84697fe",
+    "outputs": {
+      "previews/mission-stop-plate.png": "c7a05c375eaf858653395872aaf372f21b21e6824446cc85456d1838f612185c"
+    }
+  },
+  "slice/mission-stop-plate": {
+    "input": "3d6c52b290093efa746da8902ce8c42dc2a166521ec96963b8b9394aac42191f",
+    "outputs": {
+      "slices/mission-stop-plate.json": "df65bcb4ba7a7b2901ba7d7df47c1c49c3bc6467d5108d0065e06c62aa0883d0"
+    }
+  },
+  "model-square": {
+    "input": "d6b6f9bf52ce3f178be3603b63bf60d468a933500c05f1bdebe904eb19719640",
+    "outputs": {
+      "solids/model-square.step": "7adbedd487576a29470ea32db9bdcd589653032172e7ee4ff6088f1f9eec80b8",
+      "solids/model-square.stl": "b5472a0d09964ecf6f040766f1aea068979a519fc760f3d6d01e00008e8577cf"
+    }
+  },
+  "preview/model-square": {
+    "input": "c3e32af172a5d2c7635c63449881f254aecfd9ad8902e18758904fbe63709a64",
+    "outputs": {
+      "previews/model-square.png": "bb11c6c9613d0e728badf62a0246b6997035cb6c30699569868aba9575897977"
+    }
+  },
+  "slice/model-square": {
+    "input": "ab3e64730cc6543aaef238f2d14e5487a38ea4e24446412f1bdb4f4af9b00495",
+    "outputs": {
+      "slices/model-square.json": "bfda2dbd3891b0e2c239b15416ee21c028d962368b050925ed259ae117f791c3"
+    }
+  },
+  "scr-pivot-bush": {
+    "input": "3f3c29152da1dec0989422167de5e526a2b1be52115f857e7d65a71b85a8869d",
+    "outputs": {
+      "solids/scr-pivot-bush.step": "8e6774272e98ad0e5c1c6eafcea22250e477616695dba34b2a6f6e5033b63c63",
+      "solids/scr-pivot-bush.stl": "763521888d0218d46a6f665c8564a1c8f8db81aa6b621581e17d6706b18b9a6c"
+    }
+  },
+  "preview/scr-pivot-bush": {
+    "input": "8c740ee3c8231d69e3847d9d86139552a75acf8c984877de66a07e86e5d9a513",
+    "outputs": {
+      "previews/scr-pivot-bush.png": "069d92f5fc61a63277703ec30e5758a387205c67781b9b32cafe2697ee1db519"
+    }
+  },
+  "slice/scr-pivot-bush": {
+    "input": "c66f85a3256ec0f607e89645b8a5d157ba5fbd087a082e5eb0bd3f486c2200df",
+    "outputs": {
+      "slices/scr-pivot-bush.json": "1801b09a917e5fcad043f62441507872dad3b6398bb3b58c3ffff1e82ff8154c"
+    }
+  },
+  "scr-shaft-cap": {
+    "input": "c075a0146cdf2669c5964d85a984f21a20d6a1b96dc3795c1f5bd82aa22ef447",
+    "outputs": {
+      "solids/scr-shaft-cap.step": "e953fd8bbeca65fd4ec402b0186785aa2b08358b685105868964cd15f164adfd",
+      "solids/scr-shaft-cap.stl": "b989e85a1c94367a27528f3f2c67c42b57b71062007c3d64b03ec39b8939d6db"
+    }
+  },
+  "preview/scr-shaft-cap": {
+    "input": "7f47b77d3917e950211f6a11d3fa68ac1324d35094d21eab63d073a8aa5472d6",
+    "outputs": {
+      "previews/scr-shaft-cap.png": "ea96fdc0f29a78dd88e6944f9c1ee9edd4a143121d9c5e46a065f563ca111cb0"
+    }
+  },
+  "slice/scr-shaft-cap": {
+    "input": "fc77f44f8849b5d904aad7200c9604bfaaecd0e94718a6c49ff1824b7217c159",
+    "outputs": {
+      "slices/scr-shaft-cap.json": "2aba0043f26d34a842d26f7048ebddc2550d43d9fae9238c460f06d17e438bf0"
+    }
+  },
+  "scr-steering-truck": {
+    "input": "eab804b0a7c4349b06c36161285ae3786cf6857aa59ff0197a329543a03272f3",
+    "outputs": {
+      "solids/scr-steering-truck.step": "468ebbb77f1b63932610a2300ebc7b13bb03890bea2016bb05c4206c4eec3941",
+      "solids/scr-steering-truck.stl": "9ff4ae537588107659e6d07dd48378886f4c867652befab1753728acbedd1bb6"
+    }
+  },
+  "preview/scr-steering-truck": {
+    "input": "6942b5c3af9351219ca7f1dffdbdce541021597a5106b0314eb03942ce371a14",
+    "outputs": {
+      "previews/scr-steering-truck.png": "1883332b06e4d9649c1dee5ec63b27c541ec4d828075527e6ec7eb410e4dcd70"
+    }
+  },
+  "slice/scr-steering-truck": {
+    "input": "237ca031aeb4d9692268b7b0878609c7aac2f9bd6a5068aafa41328b748bf67a",
+    "outputs": {
+      "slices/scr-steering-truck.json": "3468dfe9a753d05094dd839ec4327d499787bd544ba2e2143ad80517c1d23d40"
+    }
+  },
+  "scrambler-axle-square": {
+    "input": "99f37fe0ac1e32350908816334c7aeb9c4759db64ce9b1dbe1b69dfe46b76479",
+    "outputs": {
+      "solids/scrambler-axle-square.step": "7d4407c72a02b2327ac0ae59a550dbf87c13a704c6180776b2a21fd8efcd8180",
+      "solids/scrambler-axle-square.stl": "ae44a90ed027e97b2bffadb940843c00d93592c0ec7fcf7d0440d195cc9e91ec"
+    }
+  },
+  "preview/scrambler-axle-square": {
+    "input": "38c9910e7619937b998a99bff713f9a3d2e4f9c715633a52fa9ae54c26d16703",
+    "outputs": {
+      "previews/scrambler-axle-square.png": "e9e5e99ef57955e8e7f3a7974c22193109fc4b030ffb12278ad7843cd289f1a0"
+    }
+  },
+  "slice/scrambler-axle-square": {
+    "input": "323d8877c45dfc5aa8d6c4f3d814d661763f25f03727a0634a4fe8eb4908dd3b",
+    "outputs": {
+      "slices/scrambler-axle-square.json": "ce21c0d1e3a1ecc0fe16bcafd37309eaffc36d50e2aad11865bd5835d0d3bf09"
+    }
+  },
+  "sort-bridge": {
+    "input": "a5a22acb07b9a53e4437aaa7ff5a39a778d43d59e52ca6f16ab1007793bdb581",
+    "outputs": {
+      "solids/sort-bridge.step": "e7697f919cf72f4240e93be8945f464f4b16a89881fa578549cf8d29ed9c2c40",
+      "solids/sort-bridge.stl": "4c780bbc523fd081fb98cce15a394dfcda2211ad174cf7cadb7a4209fe46aab8"
+    }
+  },
+  "preview/sort-bridge": {
+    "input": "f5e3f525503df52b852d7792b85ce06f8df5dd217e2aaa5e6e6c7272421a4ae5",
+    "outputs": {
+      "previews/sort-bridge.png": "f2475d3148e46cd483b01acef75e58442b1b43c52aeab211b478828a488c1c09"
+    }
+  },
+  "slice/sort-bridge": {
+    "input": "f93e312f417a7ae03d2327180f9b3c96e939451028fb20b71b03fd9d104bd20a",
+    "outputs": {
+      "slices/sort-bridge.json": "38f52899207e536174c2a3fe33ccb9d38054016a200dd124eab55f9f155af184"
+    }
+  },
+  "sort-tray": {
+    "input": "0d665d6164af108d027018397b3bb169316e11ca3dbd06ff382ca519d1414bc1",
+    "outputs": {
+      "solids/sort-tray.step": "022f7acec016959eb2364f87546cf044d30b6e116ccccf95765f0cd34a1659cf",
+      "solids/sort-tray.stl": "3e63713b07e07fe6352a39bb22a45f8cabf50497174cbb207c11012541905998"
+    }
+  },
+  "preview/sort-tray": {
+    "input": "7f3d8ffa5203eab759cddfcd00d79af274c784256ceb5734553e2273b606988e",
+    "outputs": {
+      "previews/sort-tray.png": "3031b5d6e66609899101be7e6219dd6959813b03788832b08b7c388da8bfa4b9"
+    }
+  },
+  "slice/sort-tray": {
+    "input": "6e8217861f6c0fdd7f7aab4307ada0f6cd0e9dd6bc2b4a2a81ff3d203bd42428",
+    "outputs": {
+      "slices/sort-tray.json": "e5efa3cdd28768315417a895ac0d372a41c09ac4105e2f5f0fad2038a936cf1d"
+    }
+  },
+  "sorter-windows": {
+    "input": "0a7e09f74bd8cd6693a3132e7a2027e2caa92eaa0f69aee759a9d70adaa66a0b",
+    "outputs": {
+      "solids/sorter-windows.step": "1b0fb0a9ce97518c0c28dbf5213a30a214d1835e1e54a17e01d93874afb3fd5f",
+      "solids/sorter-windows.stl": "70ad957a1e5f8c5f07096179df9ea5601abc56a92b784534a74a85a3d592c91e"
+    }
+  },
+  "preview/sorter-windows": {
+    "input": "54ee8381a324502258f4023ef8cd245331128c69dd1f9ded04eee1915c6afe2b",
+    "outputs": {
+      "previews/sorter-windows.png": "d6bba03c1f753a0ed1d1c578a7d960a08aba63158b47ab9fa95987bd768bc4e7"
+    }
+  },
+  "slice/sorter-windows": {
+    "input": "cfd005c629641bc52dcd007922613980c1333c8420d6acd4e1691f971a43447d",
+    "outputs": {
+      "slices/sorter-windows.json": "102a27ac6688d5f8c28c39719d1210970eaa3e55151fb37e1fc0ea2d47035607"
+    }
+  },
+  "spacing-comb": {
+    "input": "fa838db5a8f974b180d1e422b249c39e4da924accfed7ff679b94e7d611d3130",
+    "outputs": {
+      "solids/spacing-comb.step": "c5c0a1f2d9bd3a60be6d34346d54faef62a7c5cd359fc58a931ab9be7db99d11",
+      "solids/spacing-comb.stl": "cd8257853d4755b6dbdbd767af12e996051d412bf7daeaabe17bef3ed209350d"
+    }
+  },
+  "preview/spacing-comb": {
+    "input": "65cd3e3b001b6d163429374f628bfd40ba3b70e356bce805625221a37bd0f0bb",
+    "outputs": {
+      "previews/spacing-comb.png": "29211c9cdd8336c2334bbe92a7e0efe684d9f940938f1e700264220b617ddae3"
+    }
+  },
+  "slice/spacing-comb": {
+    "input": "2c65915dadbb0f6589a74e23739cd93d5dd0c64c13f04c68716c2cc6a93f2f2b",
+    "outputs": {
+      "slices/spacing-comb.json": "d01497ab9a46f0cdc1bf5ff3d52752483709181532e58f33c0bb9355caab88d5"
+    }
+  },
+  "station-base": {
+    "input": "c23488f376697e87f1db10df35abef6446f11c190d9d86bafa4e6db0b7c8b879",
+    "outputs": {
+      "solids/station-base.step": "f4819e69b7b1b6b208b0faafc88a9fe497633cd72d7002b918e05297049173de",
+      "solids/station-base.stl": "9575bb3b3d9ac7cc98a4ae5212bf8abeafee9ccb2b3a99832350b3e9feb4ce2e"
+    }
+  },
+  "preview/station-base": {
+    "input": "139eb6ba2c6df61795d2f0beaf1fa32fa69812be3780e0523e8b4c95fb9e4be8",
+    "outputs": {
+      "previews/station-base.png": "0293c4e457c50b561b9183388c018cecafb6a284d79332047d1ef9b3d2702313"
+    }
+  },
+  "slice/station-base": {
+    "input": "033548c7327224d67052e02d4e794468bcce1b5d7ba59b652fc0612516001c49",
+    "outputs": {
+      "slices/station-base.json": "3f2334d18f06f993d8342a79f7b18434e19e24edc645861abe6d8d3fe2bf2392"
+    }
+  },
+  "station-pad": {
+    "input": "bc4c602971f241a60ac2ba82738a2a20454f43b0218727ffe2cd492f2841a8e1",
+    "outputs": {
+      "solids/station-pad.step": "a20b1aca0ce0db3a47491e39a10a0ab52d4d2d3eed8490490c7bc0af7f0937a7",
+      "solids/station-pad.stl": "5ef291f74b2768447dffa05dfb67f717acfa83825603f116f7a9dc3c6fb07188"
+    }
+  },
+  "preview/station-pad": {
+    "input": "a325b5077897c9bcc72d1734622794ddb9f54b0babbe33853c66b0dfe188f392",
+    "outputs": {
+      "previews/station-pad.png": "fc8921f4d8fed5b3103e07be841ac428ccfc41061d2ddc049edaa7dbcabc2c27"
+    }
+  },
+  "slice/station-pad": {
+    "input": "5942015edbe5a53e6814954a646b87c547291bdb06e34e5b6a23c28b02ee31dc",
+    "outputs": {
+      "slices/station-pad.json": "11b43f005606647a49b4e1810980935cd6676633a454c236fae9d09ba11de116"
+    }
+  },
+  "station-pin": {
+    "input": "1368c6473a964472726fb575a230bcbeb97f3ec71b2b06ff1e1249cab658e56d",
+    "outputs": {
+      "solids/station-pin.step": "0c1dfc092cc0440671803e540541fd1a2dce391f7ba17b58f243079fd7551980",
+      "solids/station-pin.stl": "9ac6649fc79097839c4158fc80b4d2ccd3b2a8476577caa23c39af2bfd028710"
+    }
+  },
+  "preview/station-pin": {
+    "input": "d0161d01ba6cd2013537fe78e0faba40c7231d791d0ddd23a75f870f039e6dd6",
+    "outputs": {
+      "previews/station-pin.png": "15ba45eb2da0af89109b16210995f8f0ea99dee25750be4fbdff9500c9d635bf"
+    }
+  },
+  "slice/station-pin": {
+    "input": "56761c4c1c00037d64d423aa2e6794fe5acf82e67429c1ddaf4a7571e9b949af",
+    "outputs": {
+      "slices/station-pin.json": "0c2f6c7ac808ac353e63e47ed9d083b633d3eee4ec23dd3dcf0d7ec0ed22d0c9"
+    }
+  },
+  "thermo-cup-locator": {
+    "input": "f4bb52555f4b57553e4e1f5cf61df3e83153e1abde09857ff5626cf363a3a956",
+    "outputs": {
+      "solids/thermo-cup-locator.step": "3ff1d952ad7938fe9b38fe02339f4a373479dd10c9314d1963ed1fbfc2339d9f",
+      "solids/thermo-cup-locator.stl": "67ab0c7eb00f2bdb0dc1ea022c52bf33b25f5ebcc9a9a92cd9ef8a2562a97588"
+    }
+  },
+  "preview/thermo-cup-locator": {
+    "input": "99ab6ea2f71a53bc6626f5610b02a497425d35e3b7dcdc83b7d83b1d36c0eec6",
+    "outputs": {
+      "previews/thermo-cup-locator.png": "71e584b5207c28deca477f197ca61189e70dbb064420b298626c134a43a040c3"
+    }
+  },
+  "slice/thermo-cup-locator": {
+    "input": "91188386fe8ab23fc937151669397c274de77c109073dedfd101487df3735a56",
+    "outputs": {
+      "slices/thermo-cup-locator.json": "d79dcc5cf06ea454fe2b5fc67a0df79c9c520799a0a2c190750eda6139d7e272"
+    }
+  },
+  "thermo-hem-form": {
+    "input": "ccca1fbc41667bbd7a9ba8ec060ce3b12bd365f64672487babd9f81c002faf9c",
+    "outputs": {
+      "solids/thermo-hem-form.step": "a72515b42a8d3a6f52a625a27fd8b96dcb86a9f3645d5eb8b505f7d853670e5f",
+      "solids/thermo-hem-form.stl": "b8a82a5233a1c76c8ca0bcabeceb731a252bc9501043d6a7e1481941a2ddfad5"
+    }
+  },
+  "preview/thermo-hem-form": {
+    "input": "89f983c6df0ed4817d66c1d6dc4ef4779a8bbae3b95de97853a83464d7d0c339",
+    "outputs": {
+      "previews/thermo-hem-form.png": "04dc1367d6a78c0e54e79dac815bda65c9e5e36fc3f8352bc57358831a2f989a"
+    }
+  },
+  "slice/thermo-hem-form": {
+    "input": "0fbfb3be47086e2cd091baa2927c8c4f0ed74e9c514754393d25d82b2145f3ec",
+    "outputs": {
+      "slices/thermo-hem-form.json": "dcf1bf51065d09f3c9da32c3fca58e1fe87d267b6967aa7ed8372dec27c51a1d"
+    }
+  },
+  "thermo-slope-block": {
+    "input": "b987bb8e40c3348c0e358269f225f32116a735e8feb7cf256d84c835d2475f06",
+    "outputs": {
+      "solids/thermo-slope-block.step": "7585c7388034706bcb7991eed7e8e11b231139cf64e862d70e2bb2d9bd2d14bf",
+      "solids/thermo-slope-block.stl": "177d6efd4b963fce8c3c4db1fdf010a08028eb649bb0c16bf2e26b5cd5a60951"
+    }
+  },
+  "preview/thermo-slope-block": {
+    "input": "5cf53336e402dfd42127bd3e15b98f131f0e6fd5f72b11994e51be29aafba794",
+    "outputs": {
+      "previews/thermo-slope-block.png": "30eb2c3d8feb440642915421346b165c78537e142dc1dd91e36df9da1e1cf5a5"
+    }
+  },
+  "slice/thermo-slope-block": {
+    "input": "93ab3e0a9abead053126c137fb7883c850804078422b29d7b4eb015f9317e6f3",
+    "outputs": {
+      "slices/thermo-slope-block.json": "daadeed6b06994045d33045ee00b0f077ddfb78ad9ac8fb338165965d3019274"
+    }
+  },
+  "thermo-stop-template": {
+    "input": "407590f7a828548513756b631ce6384c146da49771df8abe8aaabc6ff47d50a1",
+    "outputs": {
+      "solids/thermo-stop-template.step": "43a31744b96454d53f2a4e911b485c338e99667b0211f5bcd5aa78ab1fb13bc3",
+      "solids/thermo-stop-template.stl": "2c362fb36dd28571de094b550e0a8f92358f7ad53c32dff5b17591962db57978"
+    }
+  },
+  "preview/thermo-stop-template": {
+    "input": "7a85700726784319d2b43de842bfa9a03f388ea428d574985bc5ff6cad2f3dab",
+    "outputs": {
+      "previews/thermo-stop-template.png": "512ecc4f69f9cbe6e9885ffedffcf2e5de51774c0381fb198a590161ab1f05e9"
+    }
+  },
+  "slice/thermo-stop-template": {
+    "input": "cd5b4659b700094399a6228a8d31ba972f2d89497b7d0140270273406e03b865",
+    "outputs": {
+      "slices/thermo-stop-template.json": "80d6f12af8204876f9e6e9fe97c8efb79c2315bedfbcf2c0a82a35edc4b330e3"
+    }
+  },
+  "thermo-throat-square": {
+    "input": "9e5a0b2ec987253e4108428ecea243c35d1efc0e956632b35dd9e667d05e24ff",
+    "outputs": {
+      "solids/thermo-throat-square.step": "3fb473e6f864c844cddb12396dce25b0a6dce727a3e83caeb1008799c6bb881a",
+      "solids/thermo-throat-square.stl": "b04608fe6850c46b3d89d75b7a6adfa2187a894c7a8917fcb5fb4234ce79cb75"
+    }
+  },
+  "preview/thermo-throat-square": {
+    "input": "eab01e1263f528558ea24a85cd83a5acb4368ea4462a57107f14ed1d9dd016d8",
+    "outputs": {
+      "previews/thermo-throat-square.png": "8f0efcd0fb6944c48036c3ff546fa3774dc03320b4cfa87d73a56b530718dc2c"
+    }
+  },
+  "slice/thermo-throat-square": {
+    "input": "389eb99c675982fd2bbc66252b4da9004abcc5f38e24b7f6c249dac437e4c5cb",
+    "outputs": {
+      "slices/thermo-throat-square.json": "156255563ad6685f0ebaedef235a7419034e182784baf88bea7a735cb500e091"
+    }
+  },
+  "tie-stop": {
+    "input": "9d427c068f3703700467b741b79d7a4f48fce19557e3643c6812cde960415e65",
+    "outputs": {
+      "solids/tie-stop.step": "0bdf6b069c6acde1f72061b3d9aca07f8b5ef1784e0448c12fa6a62a148773c3",
+      "solids/tie-stop.stl": "43b5c32fd461ab6a75ed9f7a51770c212f36488ed257b471b9f528252125dcc1"
+    }
+  },
+  "preview/tie-stop": {
+    "input": "5c4bc712dcc13805142e6233565d4cfeeb260df9a2927a9726ca9df6ad4f34a7",
+    "outputs": {
+      "previews/tie-stop.png": "bf31feb4d44445707cc591ebfc24a723d91c9b3bbb5926f47b6f5cb58e8ff32d"
+    }
+  },
+  "slice/tie-stop": {
+    "input": "77ff8f4ab3765d2865f9b574dd581e7a8a4f827ac7591c09b1dc54eabd1308e0",
+    "outputs": {
+      "slices/tie-stop.json": "5a6a06394f40a4db966903cfa7d9770e4a00a8c7b55e47e2082be7d03e325337"
+    }
+  },
+  "water-ballast-tray": {
+    "input": "372cb51f16185df60eca696506014e175730bd186770d37736c135def5eb7e3f",
+    "outputs": {
+      "solids/water-ballast-tray.step": "5493cdb107ce53119ff82295127c18376f9fa8fbee77df1c34d7f1d6ae6a3ac7",
+      "solids/water-ballast-tray.stl": "e217ae3611126db8a7cbb2e0bc95feb9be8ddc882b2b9b51fcb94983367ef786"
+    }
+  },
+  "preview/water-ballast-tray": {
+    "input": "0b9ef0617cf17fc103475c54010c0d63157cb9bf51098b868f75cdf407109f4f",
+    "outputs": {
+      "previews/water-ballast-tray.png": "71f89892d38b71a887160b3e9d3d033d4b99bc881bd6366b64ec05249dbda4a2"
+    }
+  },
+  "slice/water-ballast-tray": {
+    "input": "57421290b59131ce72ac6d582ccbbf0af4e8fc2759f902b449e84fe50e4fcc5a",
+    "outputs": {
+      "slices/water-ballast-tray.json": "5cfe02f4159ed28d559aabde3912434aed80b6b9bec475332c198c04c434664c"
+    }
+  },
+  "water-float-body": {
+    "input": "77fa714626fc993351c55706eec804619f8bcafc5dee621de219adbfe75cf762",
+    "outputs": {
+      "solids/water-float-body.step": "b9f0dc01842fc33fd2f16c547b065836475e5f1bb9b3615c9b10995656dabfb7",
+      "solids/water-float-body.stl": "f76926f10fbf43b602c2a34a063e7a63a2977f93feaab98536c486e610019ab5"
+    }
+  },
+  "preview/water-float-body": {
+    "input": "968d25336ea8b05f5eb164d14285ef77fd80e2b6d545fcb6b0baf7572e157705",
+    "outputs": {
+      "previews/water-float-body.png": "de283d288bbc73a3a3f742990d1eb3d890aef96da77785ee0fb41b6c807ad344"
+    }
+  },
+  "slice/water-float-body": {
+    "input": "561cefd98627c3e2ba80d24729ff9e5a6a2f816c420ee9330217f17174e88a48",
+    "outputs": {
+      "slices/water-float-body.json": "51701f536afc90dce6cff79d9d931d7f74316d2c84c4ea635728df409e7d4ef2"
+    }
+  },
+  "water-float-cap": {
+    "input": "02861a3c1183d931564b2d03cee039f60cb1b831703245f390eeccc0700f5de2",
+    "outputs": {
+      "solids/water-float-cap.step": "29ad7236d868e4cc7ca4a7738d9cab0aa1c066a2198e6a0f51520c31bdd6a150",
+      "solids/water-float-cap.stl": "66f9a35933d9ad9075574dc582faaa6bd874ed8836244010566f7ca6f4483446"
+    }
+  },
+  "preview/water-float-cap": {
+    "input": "bdb89bd8dbf25485c96a4b603592c0135343a71c9a114b8bc68f150b175c6043",
+    "outputs": {
+      "previews/water-float-cap.png": "dbbd7e156c55f894f40281162c9f15c79ff506e96e6676de6eae092fdb2af98e"
+    }
+  },
+  "slice/water-float-cap": {
+    "input": "a6abd5e915e88b3eac8255dbb9f2a9bdd2fe1340cdae4260354d30173fc0477e",
+    "outputs": {
+      "slices/water-float-cap.json": "adeeb6ed2b61cbd90f85a27c15b1be3a6ec8d7841b48b6c96003deafdf322001"
+    }
+  },
+  "water-stem-coupon": {
+    "input": "a577adf8971e4acbbeda86f3fd8fa80b82e53a2f982b9b29be70f202e1b7b9e1",
+    "outputs": {
+      "solids/water-stem-coupon.step": "8c198944a3e1f25b2e4ffffd5c112156f971b450569d94980082d6e29ce975d8",
+      "solids/water-stem-coupon.stl": "2233ce9253d52f98803194f33eabf2e7e34a5624557c65c303279888b9ca6b92"
+    }
+  },
+  "preview/water-stem-coupon": {
+    "input": "e43fb039d1473baf2372b0fc93dd7e1405d8bd3f1800319ae08e10c452ea304b",
+    "outputs": {
+      "previews/water-stem-coupon.png": "d2770ec88c7ee7d6e8e55343330a4fdb14834652ce710d177507c53ad527a0f4"
+    }
+  },
+  "slice/water-stem-coupon": {
+    "input": "c6cfe145f2b12eafb963764dc9c2895d540c9d5dae4cac6dd96af5a265ad5998",
+    "outputs": {
+      "slices/water-stem-coupon.json": "fef92b9a6a5ef7c7ccd0e9885552b0de7b0e1329a3832bec6d12f848429dc7c5"
+    }
+  },
+  "water-stem-jig": {
+    "input": "bce748aff6c7597203e1b6ae99294ee032b5a270ac4e783dadae31b4003fc044",
+    "outputs": {
+      "solids/water-stem-jig.step": "6d08bd008c3cf70983ee736ca116f076c9d4689dcb5629271336cde50b8ec5ac",
+      "solids/water-stem-jig.stl": "91ff56d1b6fda16b7af57883fcd0d1156006eb52ce58bbe44083740c97045145"
+    }
+  },
+  "preview/water-stem-jig": {
+    "input": "6584aa207328da48965b7a675cc47bb4f0c9c35afa3946bf2894629772373ff8",
+    "outputs": {
+      "previews/water-stem-jig.png": "340fe6a2267b49039c6084a5d4d2b455d827f881b0b7457f0429d15ae4803b55"
+    }
+  },
+  "slice/water-stem-jig": {
+    "input": "85f2d60e997e6fb16ee486675163a0063b8ae057435fcb83346e7b8cd9562262",
+    "outputs": {
+      "slices/water-stem-jig.json": "fa96420460db62bf5930fbfb4f61fae4d39cf52eaf30ae7808ddea1cf36e9fe6"
+    }
+  },
+  "wing-post-comb": {
+    "input": "eb3f752719e35289dc24f84b83b8f2c6abd56841a251721581a586b1f2cd4ca9",
+    "outputs": {
+      "solids/wing-post-comb.step": "d10f32d06300d0228a09454c343d563abdcf8d1b5abaf06adba46b074643822c",
+      "solids/wing-post-comb.stl": "b8cfdaff9e8d6a122f4a7d06a7a4b493993c70cf8440b43ea00baa9f66fce230"
+    }
+  },
+  "preview/wing-post-comb": {
+    "input": "64d44d05b2ba38293b1865244f13c4d6f5d62ffb07ae84c2b4b67488d198ce1e",
+    "outputs": {
+      "previews/wing-post-comb.png": "7fbd15643647ce8e42e2e0dd67b5b9d0624b14f57014141242747cb82cbe75d3"
+    }
+  },
+  "slice/wing-post-comb": {
+    "input": "26d47110465fa8980a36fdf6892ce843ad737008bb0e818b8d9625b01fc91289",
+    "outputs": {
+      "slices/wing-post-comb.json": "86e0efd6a07bfc89401961821b166a298dcca829972be86ae7fb0c0289ca7801"
+    }
+  },
+  "wing-rib-template": {
+    "input": "615796cd1751e9f704f3ec32015300a97d1db6f385bbb929c38a7eb2ca730a7a",
+    "outputs": {
+      "solids/wing-rib-template.step": "f312c1cd24eda213d8140196e5bf60882909a2654e6aff41b848a7f1af5e2060",
+      "solids/wing-rib-template.stl": "0aaf725071683e96769fa40e64cc1467944f39a12fe47455564e68bb5a075b0a"
+    }
+  },
+  "preview/wing-rib-template": {
+    "input": "9fd2abacd3523603c5526c33e04553318fc17ab10caaa548ef7785ba7d9b1174",
+    "outputs": {
+      "previews/wing-rib-template.png": "3c5b7ca6c9729f2b56d7fcbde62d5716870aa616da2027ce93dd067667436afd"
+    }
+  },
+  "slice/wing-rib-template": {
+    "input": "0b297288fac88e24e85817b63080b86ab33ae1ddb433cbd2c24cd109ea3c34dc",
+    "outputs": {
+      "slices/wing-rib-template.json": "73c4f1aa81d2dd641c61d3878da4ba4e8c103d0c803bb9fef1238e0dc5a2f450"
+    }
+  },
+  "wing-tip-pattern": {
+    "input": "e64f0ee0d4090523962882e9fdea1014832fb51ea6deab253d66e8cdf24f0330",
+    "outputs": {
+      "solids/wing-tip-pattern.step": "4a36671d039a34a1f5ce55f140912c1cc9371e81d78bfb7484609e65f7e4416a",
+      "solids/wing-tip-pattern.stl": "55211189d35c27625b7b00af0dc98f449b7e0e55ef1f28fe2f52eb94e7b5dd4d"
+    }
+  },
+  "preview/wing-tip-pattern": {
+    "input": "9b1a4e6fa3995d0d6240c529352c8710b042dd7d27c6e4399d2211cd7e3cf84f",
+    "outputs": {
+      "previews/wing-tip-pattern.png": "be7c35a7521cec5d957f11d62f5e2b93bf71ab47859f9ccfcf5a57dc993976c1"
+    }
+  },
+  "slice/wing-tip-pattern": {
+    "input": "44588c1965341a1278c2531c3f839a96aa8a1f0b4820af6c7a500a328a4bbf34",
+    "outputs": {
+      "slices/wing-tip-pattern.json": "74e87e034b85449db14fb846ab136629ee073f79a827a15dc95f4d8cdbe43417"
+    }
+  },
+  "wright-tip-block": {
+    "input": "9584c0a299485b2201f9ea6218ae5c753e335224fc8d4abb997f93670479a2d6",
+    "outputs": {
+      "solids/wright-tip-block.step": "6d25d46803e46331656cb169639bd58d69b2f676a122b3dfcf833bbfe59b2a65",
+      "solids/wright-tip-block.stl": "c9e0e352e614bdbce7ac3df572fb15319d1d5d9bab2c967338a9716eab9d9b7f"
+    }
+  },
+  "preview/wright-tip-block": {
+    "input": "fd1478b47943420975429b8f9d50414e42a5ed01ddeb8de234d7d760e25363c5",
+    "outputs": {
+      "previews/wright-tip-block.png": "6d75b5bad66479984b6ed49f66370af9c4881893c0b2f3938ca281c245c34dd7"
+    }
+  },
+  "slice/wright-tip-block": {
+    "input": "49cee5d58053d65efea3c275d841979927fdcf72efc74d5438a0c9067e994679",
+    "outputs": {
+      "slices/wright-tip-block.json": "695838d968b26521b373df2ea07acb227db86f7130cea8c5247ba44b3eb11797"
+    }
+  },
+  "fits": {
+    "input": "68e8d1bccbc39e56e6521b2ef9905e498023e3bbfe8aa007832b3b6efe0abbd2",
+    "outputs": {
+      "assemblies/pin-fit.step": "d4f5f2ac11fcc7adc2185fa5eb290b4c86414c2463afec434d2fb306e207ae90",
+      "assemblies/track-joint.step": "56b9b5c83896fce54e1a87801aa9e65a53b3c23b52ccaaf7260cc6434aaff37b",
+      "assemblies/checksums.json": "c9bcd5e3dbfa65802b1ff93ba2772cb5a1e115c6ee9cf20172af8145df36c024"
+    }
+  },
+  "assembly/thermodynamics": {
+    "input": "599ef45a68e8fed3b3f3de962087ae5cf638cb893736c8c0f3e7ff9f4c80b9f2",
+    "outputs": {
+      "assemblies/thermodynamics.step": "35c05842a890ea74eccbf7105c5e8ba8ae968ab769e575debb501e324a28dc7a",
+      "assemblies/thermodynamics-fit.png": "fa763f974ed27e37b56207e51e760fb907c2bb88861df238b4b609ecf6e61e78",
+      "assemblies/thermodynamics-open.png": "d13b61900c73b5f9eaa676e94bb094ee2665934d37b096f54543eadc408b71a2"
+    }
+  },
+  "assembly/water-quality": {
+    "input": "3eafdab89de4df7f4d161f4afe52c8d113894741effe482d4b4b28779123ace8",
+    "outputs": {
+      "assemblies/water-quality.step": "2b22c45f5253bcb963333c8f35aba726e57fd56d4d9a10d53653b73c5b57cd46",
+      "assemblies/water-quality-fit.png": "a8676607388a3a1726a3a778905f7e07bc5762dd691bb4161e1202a9a63788b4",
+      "assemblies/water-quality-open.png": "c483894601add4c0115114f73d16c52be180fb7a6b2035f0a03968c341098851"
+    }
+  },
+  "assembly/hydraulics": {
+    "input": "35e998aacf9957daac40143560935a5b2b62af8203563f7d7d503133f8a0b487",
+    "outputs": {
+      "assemblies/hydraulics.step": "dc50cdca698aff94a1f4b3a02c845fc5d5ae2689eeceb2ccdefd83cc9147fe26",
+      "assemblies/hydraulics-fit.png": "97960b19a0573385882e716aa900663e0f58d48e9ff315a8280fa61b082869d8",
+      "assemblies/hydraulics-open.png": "faf5706d75483baf321773adb2d1a373d33851cf9523fa45dccd0ae32a29452f"
+    }
+  },
+  "assembly/roller-coaster-b": {
+    "input": "b7fcf40da8c78fd49b224f2658c85201246255f52f778657f8d0b9317c7299d9",
+    "outputs": {
+      "assemblies/roller-coaster-b.step": "99e79ba2ce9bfd4c8624bfbee78ab3a9bd2c649fa39ded676996c1416288bc06",
+      "assemblies/roller-coaster-b-fit.png": "2d87115ab06933949b91d43008891929663cb6786ccc5332c0567deff58f12c5",
+      "assemblies/roller-coaster-b-open.png": "82f7c71ba1cb5d8ab19a4563ea9cb4993f348ac04c0982036b8fc72d8cd1ac91"
+    }
+  },
+  "assembly/electric-vehicle-c": {
+    "input": "de85de7f3224c2410dda6e4336e26fa9fd4912c5ac92e38a5d60da2e28e82534",
+    "outputs": {
+      "assemblies/electric-vehicle-c.step": "c2670414fe51f6ade1d16b2bca929e55cb9e92615830c507554de8e9c8aa8dd6",
+      "assemblies/electric-vehicle-c-fit.png": "22bc8245cc841e7e6fd76b308cfc40cd3d09e5454f25df96199c1c1911002a70",
+      "assemblies/electric-vehicle-c-open.png": "e856d41d50ca04eaef48ed505f520587d0f2a58304906fba635881f19d3a471c"
+    }
+  },
+  "assembly/scrambler-b": {
+    "input": "861e42f3e77c395eee9c58ea148577faae4611e179b0a93ac83614c8172781a9",
+    "outputs": {
+      "assemblies/scrambler-b.step": "882f45aa58c109a54c5b5031550679b5a94e179c05449607697d66624887f611",
+      "assemblies/scrambler-b-fit.png": "ea3e407aa835fa273bda2e4922c5fcf25b23e4458f3dc67b5c2d92760cf7dc8a",
+      "assemblies/scrambler-b-open.png": "2fa4e6541b56698fc2c161e0e965c02b1cd7196ffb57b6fb73a478acb365c1df"
+    }
+  },
+  "assembly/hovercraft": {
+    "input": "4cddf391c4ebd3b3724e86ea9d4318d602cc61240ff5b453cc582eb09ca84968",
+    "outputs": {
+      "assemblies/hovercraft.step": "c397becdab51f46aef1062acadb309a57d6c1f944ece2fec887a3cbe0c7540fe",
+      "assemblies/hovercraft-fit.png": "2423a00cd64323eb8c7be89785863b1116790aeb600184fbfdc0ce1d392bdcea",
+      "assemblies/hovercraft-open.png": "eb7c79456263edaa9bbff3e0041055236092b5d3e1a9eca1700a7d4646d8b9ab"
+    }
+  },
+  "assembly/mission-possible-c": {
+    "input": "0732e561095e5a27d66122b834f8827ecc940a39f69b9e71dce0ad5885017447",
+    "outputs": {
+      "assemblies/mission-possible-c.step": "17a557f60793e39b1fd20544abb08c3ac4322e22618f110ceaf21530dca94929",
+      "assemblies/mission-possible-c-fit.png": "538e9f7af309ff6f6c4c9b8133ccc4fdfd878f8bbb0a84a5c350b20a4d0343e2",
+      "assemblies/mission-possible-c-open.png": "47e103786a088267dff8b359e7ac6a87b9f428c0a5c560802080ea500d1a8fa1"
+    }
+  },
+  "assembly/engineering-cad-c": {
+    "input": "7598e45c6c3658422ee33551e40187170f9a6657dc08231837212ec6e3721af7",
+    "outputs": {
+      "assemblies/engineering-cad-c.step": "a7ab28daec1b80ec427bf921dfc1f787a8dda5df15b3aa5efb07e686c4dbf802",
+      "assemblies/engineering-cad-c-fit.png": "3b103c31565697664df71109a34abbb7b518f9fd17abb02c02c1dfd1ac648b5e",
+      "assemblies/engineering-cad-c-open.png": "d73eca0eb164ff2d70ddce7a4011fb2e215537adb3faa2232315620f25b2801d"
+    }
+  },
+  "assembly/junkyard-challenge-c": {
+    "input": "0acea6e38d4ef7031b55c9cb08bc35865f805e2e0e6784a4940a2f20eea6d112",
+    "outputs": {
+      "assemblies/junkyard-challenge-c.step": "54d898483a18ba1376b64c9957d8e5c5e7817700ad0a845f6ab1ce97bbd1524c",
+      "assemblies/junkyard-challenge-c-fit.png": "acf856732ad30b21b7f13da45bd91f2f3dd67222f12d46e35412ac8a872ef59a",
+      "assemblies/junkyard-challenge-c-open.png": "75584f58f56c952097b32658c4bafc61cbea23be8a273e8abb7ddcd9298e7ada"
+    }
+  },
+  "assembly/protein-modeling-c": {
+    "input": "e02d468b7fa95978cb990bcd058b3b671cfb9822901dc03cdad10e4b30761155",
+    "outputs": {
+      "assemblies/protein-modeling-c.step": "1bb0acb01fac4ec2b1c1890f61b39d8640dbe38d858178e87c68debfaa4d09c3",
+      "assemblies/bench-card-fit.png": "5c1b23ee4fd545dcb28b8bea87c50e7579eb3c29d6e921e94ced39ad4af5b167",
+      "assemblies/bench-card-open.png": "55f141d6a352e67c1e7947955fc2216af78df2dd7979a59769816fb92ffedfa2"
+    }
+  },
+  "assembly/protein-builders-b": {
+    "input": "f3fac47f21ebd96633d8a0cb0cc9c62e3e8a2a0b64d444c87225ae563d79b32f",
+    "outputs": {
+      "assemblies/protein-builders-b.step": "836876077359b5c97630d4532da6f5a559e9a07f2eacb2189df2f178c1d5d499"
+    }
+  }
+}

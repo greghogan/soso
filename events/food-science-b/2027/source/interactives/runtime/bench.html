@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dairy bench rehearsal · {{event_name}}</title>
+<link rel="stylesheet" href="bench.css">
+<script defer src="bench.js"></script>
+</head>
+<body>
+<header class="model-header"></header>
+<header class="hero">
+<div class="wrap">
+<h1>Dairy bench rehearsal</h1>
+<p>Practice the task sequence, read a modeled result, and calculate the tournament score.</p>
+<nav aria-label="Guide links"><a href="../study-guide.html">Study guide</a><a href="../../exam-reference.pdf">Exam reference</a><a href="https://www.soinc.org/sites/default/files/uploaded_files/Food_Science_Experiment_Form_2027_Fillable.pdf">Official notebook form</a></nav>
+</div>
+</header>
+<main class="wrap">
+<section aria-labelledby="bench-title">
+<h2 id="bench-title">Run a lab sequence</h2>
+<p>Each result is a practice record. Record your own measurements and photos for the impounded notebook.</p>
+<div class="bench-grid">
+<div>
+<div class="controls">
+<label>Task <select id="task"></select></label>
+<label>Clock <select id="speed"><option value="quick">Compressed rehearsal</option><option value="real">Bench timing</option></select></label>
+</div>
+<ol id="steps"></ol>
+<p id="remaining" role="timer" aria-label="Stage time remaining">0:00</p>
+<div class="actions">
+<button type="button" id="advance">Start</button>
+<button type="button" id="reset">Reset lab</button>
+</div>
+<p id="lab-status" role="status"></p>
+</div>
+<aside class="exhibit">
+<h3 id="exhibit-title">Bench exhibit</h3>
+<figure>
+<img id="ice-illustration" src="../assets/diagrams/bag-heat.svg" alt="Nested ice cream bags with heat leaving the sealed dairy mixture into ice and brine.">
+<img id="curd-illustration" src="../assets/diagrams/curd-formation.svg" alt="Casein particles aggregate and drained whey collects below the cloth." hidden>
+<img id="butter-illustration" src="../assets/diagrams/butter-inversion.svg" alt="Cream, churning and worked butter have different fat and water arrangements." hidden>
+</figure>
+<div id="result" hidden>
+<h3>Read the modeled result</h3>
+<label>Sample <select id="trial"></select></label>
+<dl id="observations"></dl>
+<button type="button" id="use-score">Use this record in the scorecard</button>
+</div>
+</aside>
+</div>
+<p>Competition procedures and scoring follow {{rules_reference}}.</p>
+</section>
+<section aria-labelledby="score-title">
+<h2 id="score-title">Calculate a tournament score</h2>
+<p>Select the assigned labs and enter the measured results. Leave unassigned tasks clear. Use the cleanup points assessed by the supervisor.</p>
+<form id="score-form">
+<div class="score-grid">
+<fieldset>
+<legend>Ice cream</legend>
+<label class="check"><input type="checkbox" id="include-ice"> Task assigned</label>
+<label class="check"><input type="checkbox" id="pass"> Stands for five seconds</label>
+<label>Measured height (mm) <input type="number" id="height" min="0" step="any"></label>
+</fieldset>
+<fieldset>
+<legend>Curd mass</legend>
+<label class="check"><input type="checkbox" id="include-curd"> Task assigned</label>
+<label>Team curd (g) <input type="number" id="curd-team" min="0" step="any"></label>
+<label>Supervisor curd (g) <input type="number" id="curd-ref" min="0" step="any"></label>
+</fieldset>
+<fieldset>
+<legend>Butter mass</legend>
+<label class="check"><input type="checkbox" id="include-butter"> Task assigned</label>
+<label>Team butter (g) <input type="number" id="butter-team" min="0" step="any"></label>
+<label>Supervisor butter (g) <input type="number" id="butter-ref" min="0" step="any"></label>
+</fieldset>
+</div>
+<div class="score-grid other-points">
+<label>Notebook points (0–18) <input type="number" id="notebook" min="0" max="18" step="any" value="18"></label>
+<label>Written exam (%) <input type="number" id="exam" min="0" max="100" step="any" value="90"></label>
+<label>Assessed deduction (points) <input type="number" id="cleanup" min="0" step="any" value="0"></label>
+</div>
+<div class="actions">
+<button type="submit">Calculate score</button>
+<button type="button" id="sample">Load official example</button>
+<button type="reset">Reset scorecard</button>
+</div>
+<output id="points" aria-live="polite"></output>
+</form>
+</section>
+</main>
+</body>
+</html>

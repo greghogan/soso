@@ -1,0 +1,23 @@
+{
+  "name": "Junkyard Challenge C",
+  "year": 2027,
+  "division": "C",
+  "guides": [["build", "junkyard-build.json", "Build guide", "Build and calibrate a sliding beam or route a mixed coin batch through two gravity gates."]],
+  "covers": {"build": "assets/diagrams/build-cover.svg"},
+  "image_led_covers": ["build"],
+  "cover_questions": {"build": "Can your first build survive the timed run?"},
+  "cover_purposes": {"build": "Pack one kit, measure an unknown mass, and sort a mixed coin batch."},
+  "compact_print_sources": true,
+  "print_sources_in_columns": true,
+  "models": [{
+    "path": "interactives/rehearsal.html",
+    "title": "Timed mass and coin rehearsal",
+    "description": "Read a balance, compare scoring tiers, and enter the results of a three-bin audit."
+  }],
+  "interactive_descriptions": {
+    "build": "Rehearse the category clocks, predict a mass from calibration, and audit the three labeled bins."
+  },
+  "interactive_rules_reference": "2027 Division C rules, C70–C72, and September 22 corrections",
+  "interactive_rules_checked": "30 November 2026",
+  "introduction": "Plan a one-box kit, build either of two mechanical devices, and practice the measurement and scoring handoffs."
+}

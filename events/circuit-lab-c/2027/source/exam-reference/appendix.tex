@@ -1,0 +1,140 @@
+\clearpage
+\hypertarget{circuit-tab-6}{}
+\examheading{6 · Vectors and resistor design}{All levels · Signed components · Target resistance · SPDT}
+\begin{multicols}{2}
+\examsection{From diagram to components}
+\entry{Field first}{For each source, draw its contribution at the field point, directed away from a positive source or toward a negative one. The sign of the test charge does not change that field.}
+\formula{|E_i|=k|q_i|/r_i^2,\quad E_x=\sum E_{ix},\quad E_y=\sum E_{iy}}
+\entry{Signs}{For an angle from \(+x\), the component multipliers are \(\cos\theta\) and \(\sin\theta\). If the diagram gives an acute reference angle, attach signs from the drawing.}
+\formula{|E|=\sqrt{E_x^2+E_y^2},\quad \vec F=q_{\rm test}\vec E}
+\entry{Direction}{Compute a reference angle from the component ratio and state the quadrant. If exactly one component is zero, use the sign of the other to name the axis direction. If both are zero, the field has no direction.}
+\examsection{Worked: two sources}
+A \(+4.0\) nC charge lies \(0.30\) m west of P; a \(-2.0\) nC charge lies \(0.30\) m north of P. The two fields point east and north, respectively.
+\formula{E_x\simeq400\;\mathrm{N/C},\quad E_y\simeq200\;\mathrm{N/C}}
+\formula{|E|\simeq447\;\mathrm{N/C},\quad \theta\simeq26.6^\circ}
+Direction is north of east. For a \( -3.0\) nC test charge, the force is about \(1.34\,\mu\mathrm N\), \(26.6^\circ\) south of west. Round to requested precision.
+\columnbreak
+\examsection{Build a target resistance}
+\entry{Work backward}{A series group raises resistance above each component; a parallel group lowers it below each conducting branch. Choose a partial total, then solve for what remains.}
+\entry{Worked: 300 \(\Omega\)}{With one each of \(100\), \(300\), \(600\,\Omega\), use \(300\parallel600=200\,\Omega\), then add \(100\,\Omega\) in series. Check endpoints, not physical proximity.}
+\entry{Validate safely}{With power disconnected, meter across the two output terminals. Check for leftover paths, shorted rows and open wires. Compare the measured result with expected part tolerances.}
+\examsection{Three-way switch at a station}
+\entry{Topology}{For a low-voltage trainer, source and load attach to the two COM terminals. The remaining terminal pairs form two traveler paths. Trace COM-to-traveler continuity with power off if the terminals are unclear.}
+\entry{Four test cases}{Both positions selecting traveler 1: on. Both selecting traveler 2: on. Mixed selections: off (for straight-through traveler wiring). If one matching case fails, check that traveler and its contacts.}
+\end{multicols}
+\examsection{Two ways to check a resistor choice}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.18\linewidth}X>{\raggedright\arraybackslash}X@{}}
+\textbf{Design target}&\textbf{Relationship}&\textbf{Check}\\\hline
+Add a series part & \(R_{\rm add}=R_{\rm target}-R_{\rm existing}\) & The target must be larger than the existing resistance.\\
+Add a parallel part & \(\displaystyle R_{\rm add}=\frac{R_{\rm existing}R_{\rm target}}{R_{\rm existing}-R_{\rm target}}\) & The target must be smaller. A \(300\,\Omega\) branch becomes \(200\,\Omega\) with \(600\,\Omega\) in parallel.\\
+\end{tabularx}
+\clearpage
+\hypertarget{circuit-tab-7}{}
+\examheading{7 · Clocks, delays and memory}{State/National only · Mark the sampling edge before tracking Q}
+\begin{multicols}{2}
+\examsection{Clock and timing readout}
+\formula{f=1/T,\qquad \text{duty cycle}=t_{\mathrm{high}}/T}
+\entry{Edge}{An active rising edge is low to high, falling edge high to low. A flip-flop symbol commonly marks a clock input with a triangle and uses a bubble for falling-edge triggering.}
+\entry{Level versus edge}{An enabled latch can follow input throughout its transparent level; an edge-triggered flip-flop samples on the specified edge.}
+\entry{Propagation delay}{Time between a stated input and output threshold crossing; measure low-to-high and high-to-low separately. Rise/fall time is the duration of the output transition between stated thresholds, not delay.}
+\entry{Worked readout}{An input crosses 50\% at 20 ns. Output crosses 10\%, 50\%, 90\% at 24, 27, 32 ns. Low-to-high delay is 7 ns; 10--90\% rise time is 8 ns.}
+\entry{Race or glitch}{Reconverging paths can arrive at different times. For \(A\lor\overline A\), the steady value is one, but on a falling A the direct path can go low before the delayed inverted path goes high. Both gate inputs can then be low briefly.}
+\columnbreak
+\examsection{What does Q do at the edge?}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\textbf{Type}&\textbf{Next Q at active edge}\\\hline
+D & Sample D. Between edges, retain Q.\\
+T & Hold at 0; toggle at 1.\\
+JK & 00 hold; 01 reset; 10 set; 11 toggle.\\
+\end{tabularx}
+\entry{Reset}{An asynchronous reset overrides normal sampling while asserted. Check its polarity; a bar or bubble usually signals active-low operation.}
+\entry{Setup and hold}{D needs a stable interval on both sides of the active edge. If the specified interval is violated, do not assign a reliable sampled value from a perfect-looking sketch.}
+\examsection{Worked: capture instead of tracing D}
+Rising-edge D flip-flop; Q starts low. Clock rises at 10, 30 and 50 ns. D rises at 4 ns, falls at 16 ns, rises at 42 ns. Take clock-to-Q delay as 2 ns; assume timing requirements are met.
+\entry{Result}{Q rises at 12 ns, falls at 32 ns, and rises at 52 ns. The transitions of D at 16 ns and 42 ns do not immediately change Q.}
+\entry{Application}{Tied-high T (or D fed by \(\overline Q\)) toggles every active edge. A periodic input clock produces a divide-by-two Q frequency once initialized and operating within timing limits.}
+\end{multicols}
+\examsection{Read the required stable window}
+\begin{tikzpicture}[x=.45cm,y=.65cm,line width=.75pt]
+\fill[SOSOExamAccent!12] (6,0) rectangle (11,2);
+\draw[SOSOExamAccent,dashed] (9,0)--(9,2.15);
+\draw (0,.16)--(9,.16)--(9,.66)--(16,.66) node[right]{CLK};
+\draw (0,1.28)--(4,1.28)--(4,1.78)--(13,1.78)--(13,1.28)--(16,1.28) node[right]{D};
+\draw[<->] (6,.97)--(9,.97) node[midway,above,scale=.8]{setup};
+\draw[<->] (9,.97)--(11,.97) node[midway,above,scale=.8]{hold};
+\end{tikzpicture}
+\entry{Glitch versus capture}{A data transition inside the specified setup/hold interval prevents a guaranteed result. A low pulse entirely covering the interval can give a perfectly valid captured 0. Check the clock edge separately from any transition on D.}
+\clearpage
+\hypertarget{circuit-tab-8}{}
+\examheading{8 · Bipolar transistors}{State/National only · Check operating region before using beta}
+\begin{multicols}{2}
+\examsection{DC bias and gain}
+\entry{NPN}{Emitter arrow points out. In forward active mode, base is above emitter by a forward junction drop, and collector is above base.}
+\entry{PNP}{Emitter arrow points in. Reverse the NPN voltage relationships and use consistent current directions or magnitudes.}
+\formula{|I_E|=|I_B|+|I_C|,\qquad |I_C|=\beta|I_B|}
+\entry{Use beta only in forward active mode}{In cutoff the currents are negligible in the simple model; in saturation the load and supply constrain collector current and the active-region relation is not a prediction.}
+\entry{Typical approximations}{Silicon \(V_{BE}\sim0.7\) V (magnitude in conduction) and \(V_{CE,\mathrm{sat}}\sim0.2\) V for some NPN switches. Use supplied values first; both depend on device and operating conditions.}
+\examsection{Worked: choose the region}
+Emitter at 0 V. Collector through \(1.0\,\mathrm{k}\Omega\) to \(5.0\) V. Base through \(47\,\mathrm{k}\Omega\) to \(3.3\) V. With \(V_{BE}=0.7\) V, \(I_B\approx55\,\mu\mathrm A\). If \(\beta=100\), the active trial gives \(5.5\) mA, above the approximate \(4.8\) mA saturated-load current. Report saturation and estimate \(V_C\approx0.2\) V, not a negative collector voltage.
+\columnbreak
+\examsection{Read resistor-pull-up logic}
+\entry{Inverter}{Pull-up carries output toward the supply when the transistor is off. An asserted input turns on the pull-down and makes output low. Ground is the output reference.}
+\entry{Two inputs, series pull-downs}{A conducting ground path needs both switches on. Output is NAND in the ideal Boolean model.}
+\entry{Two inputs, parallel pull-downs}{Either switch can complete a ground path. Output is NOR in the ideal Boolean model.}
+\begin{tabularx}{\linewidth}{@{}ccXX@{}}
+\textbf{A}&\textbf{B}&\textbf{Series}&\textbf{Parallel}\\\hline
+0&0&1&1\\
+0&1&1&0\\
+1&0&1&0\\
+1&1&0&0\\\hline
+\end{tabularx}
+\entry{Boundary of the model}{The topology table assumes ideal transistor switches with adequate bias and a light output load. Real series BJT stages have shifted emitter voltages and finite low levels. Check the given diagram and voltage thresholds.}
+\entry{Quick discriminator}{Use \(A=0,B=1\) to distinguish NAND from NOR; \(00\) and \(11\) alone agree.}
+\end{multicols}
+\examsection{PNP high-side switch and output loading}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.23\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{If you see}&\textbf{Calculate or check}\\\hline
+Emitter at \(+V_S\) & A base below the emitter by a forward drop can turn the PNP on. A base near the emitter turns it off.\\
+Load from collector to ground & Saturation puts the collector near the positive rail, approximately \(V_S-|V_{EC,\mathrm{sat}}|\). A 5.0 V source, 0.2 V saturation drop and \(1.0\,\mathrm{k}\Omega\) load give 4.8 mA.\\
+Output stays low with both pull-down switches off & Check whether the receiving load to ground forms a divider with the pull-up. A \(10\,\mathrm{k}\Omega\) pull-up and \(15\,\mathrm{k}\Omega\) load give only 3.0 V from 5.0 V.\\
+\end{tabularx}
+\clearpage
+\hypertarget{circuit-tab-9}{}
+\examheading{9 · Ideal op-amps}{State/National only · Identify feedback before using the virtual short}
+\begin{multicols}{2}
+\examsection{The two ideal rules}
+\entry{Inputs}{Ideal input currents are zero. With negative feedback and linear operation, \(V_+\approx V_-\). That equality does not mean a conducting wire links the terminals.}
+\entry{Output limits}{Check supply rails first. An out-of-range calculated output means the assumed linear model is not self-consistent. Do not invoke \(V_+=V_-\) for an open-loop comparator.}
+\entry{Comparator}{Without negative feedback, output drives high if \(V_+>V_-\) and low if \(V_+<V_-\). Do not assign an ideal output from exact equality alone.}
+\examsection{Fast topology lookup}
+\entry{Follower}{Output wired to \(V_-\), source at \(V_+\). Linear output follows the input; the buffer draws no ideal input current.}
+\entry{Inverting}{Input enters through \(R_{\rm in}\) to \(V_-\); feedback resistor returns from output to \(V_-\); \(V_+=0\).}
+\formula{V_{\rm out}=-\frac{R_f}{R_{\rm in}}V_{\rm in}}
+\entry{Noninverting}{Source at \(V_+\); divider \(R_f\) from output to \(V_-\) and \(R_g\) from \(V_-\) to ground.}
+\formula{V_{\rm out}=\bigl(1+R_f/R_g\bigr)V_{\rm in}}
+\columnbreak
+\examsection{Inverting stage with a nonzero reference}
+If \(V_+=V_{\rm ref}\), use \(V_-=V_{\rm ref}\) and sum currents at the inverting node.
+\formula{\frac{V_{\rm in}-V_{\rm ref}}{R_{\rm in}}=\frac{V_{\rm ref}-V_{\rm out}}{R_f}}
+\formula{V_{\rm out}=V_{\rm ref}-\frac{R_f}{R_{\rm in}}(V_{\rm in}-V_{\rm ref})}
+\entry{Worked}{A 0--5 V ideal stage uses \(V_{\rm ref}=2.5\) V, \(R_{\rm in}=10\,\mathrm{k}\Omega\), \(R_f=20\,\mathrm{k}\Omega\). For \(V_{\rm in}=2.0\) V, \(V_{\rm out}=3.5\) V. At \(V_{\rm in}=4.0\) V the linear result is \(-0.5\) V, not realizable; in this ideal rail model it clips at 0 V.}
+\entry{Summing node}{With \(V_+=0\) and several input resistors, each input contributes \(-R_f V_i/R_i\). Add the contributions and check the output swing.}
+\examsection{Scope and rule trail}
+General network analysis and vector components apply at all levels. Pages 7--9 are State/National only. The September 30 \href{https://www.soinc.org/book/export/html/222}{clarification} focuses transistor logic on switch behavior. The October 28 clarification excludes the circular magnetic field around a wire. Rule basis: 2027 Division C manual, C16--C17.
+\end{multicols}
+\examsection{Check the inverting input after clipping}
+\begin{tikzpicture}[x=.59cm,y=.7cm,line width=.72pt]
+\draw (6,0)--(6,2.4)--(9.4,1.2)--cycle;
+\draw (0,1.8) node[left]{Signal}--(1,1.8)--(1.2,2.02)--(1.6,1.58)--(2,2.02)--(2.4,1.58)--(2.6,1.8)--(6,1.8);
+\draw (3.7,1.8)--(3.7,3.15)--(6.5,3.15)--(6.7,3.37)--(7.1,2.93)--(7.5,3.37)--(7.9,2.93)--(8.1,3.15)--(10.7,3.15)--(10.7,1.2);
+\draw (0,.6) node[left]{Reference}--(6,.6);
+\draw (9.4,1.2)--(12,1.2) node[right]{Output};
+\node[right] at (6,1.8) {\(-\)};
+\node[right] at (6,.6) {\(+\)};
+\node[above] at (1.8,2.06) {\(R_{\rm in}\)};
+\node[above] at (7.3,3.41) {\(R_f\)};
+\fill (3.7,1.8) circle (1.7pt);
+\fill (10.7,1.2) circle (1.7pt);
+\end{tikzpicture}
+\entry{Use the pinned output}{For the 4.0 V clipping case above, the inverting node sees 4.0 V through \(10\,\mathrm{k}\Omega\) and 0 V through \(20\,\mathrm{k}\Omega\). The node is 2.67 V, above the 2.50 V reference. That input difference is consistent with the amplifier driving low.}
+

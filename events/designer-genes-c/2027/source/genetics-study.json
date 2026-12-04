@@ -1,0 +1,861 @@
+{
+  "lessons": [
+    {
+      "id": "dgc-2027-format",
+      "chapter": "Designer Genes in 2027",
+      "title": "Prepare for crosses, mechanisms and evidence",
+      "deck": "Use the written or station format to connect a calculation with a defensible conclusion.",
+      "panels": [
+        [
+          "Equipment and scoring",
+          "Teams of up to two have approximately 50 minutes. Bring writing utensils, two Class II calculators and one US Letter team sheet with both sides available. A protector or lamination is permitted. Affixed labels and multiple sheets are prohibited. High score wins and preselected questions resolve ties."
+        ],
+        [
+          "Continuities and changes",
+          "The 2027 rules retain broad inheritance and evolutionary analysis. Nondisjunction is separately named. Gene expression places greater emphasis on eukaryotic regulation, RNA processing, translation and chromatin context. Remember the current division-specific limits on mapping, heritability, immune recombination, telomeres, mobile elements and advanced methods."
+        ],
+        [
+          "Practice from a supplied exhibit",
+          "When given a tree, expression plot, chromosome image or progeny table, name what was measured. Then connect that measurement to one conclusion and identify the observation that would distinguish a competing explanation."
+        ]
+      ],
+      "question": "A case says that RNA abundance doubled when a plant trait changed. What should you still establish before calling the RNA change a cause of the trait?",
+      "answer": "Check the time order, what changed besides RNA, and whether altering the relevant genetic function in a controlled comparison changes the trait. Bulk RNA abundance could be a consequence of the trait or a shift in cell composition.",
+      "sources": [
+        "GEN-RULE-C"
+      ]
+    },
+    {
+      "id": "gen-segregation",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-two-loci",
+      "include": "heredity"
+    },
+    {
+      "id": "dgc-three-loci",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Reduce a trihybrid problem into separate conditions",
+      "deck": "Multiply by locus only when gamete assortment is independent.",
+      "panels": [
+        [
+          "How many gametes?",
+          "AaBbCc can make eight equally frequent gametes when the loci assort independently. A full cross to another triple heterozygote has 64 cells, but each independent probability can often be obtained from three four-cell squares."
+        ],
+        [
+          "Worked exact pattern",
+          "For AaBbCc × AaBbCc with complete dominance, A_ bb C_ occurs with probability (3/4)(1/4)(3/4) = 9/64. “Exactly two dominant phenotypes” accepts three separate placements of the recessive locus. In this symmetrical example those classes total 27/64."
+        ],
+        [
+          "Avoid false symmetry",
+          "For AaBbCc × AabbCc, B_ has probability 1/2 while A_ and C_ each have probability 3/4. Exactly two dominant phenotypes cannot be obtained by multiplying a single choice by three unless the three classes have the same probability."
+        ]
+      ],
+      "question": "In AaBbCc × AabbCc, compute the probability of exactly two dominant phenotypes.",
+      "answer": "The recessive locus can be A, B or C. The three probabilities are 3/32, 9/32 and 3/32, totaling 15/32. The class with a recessive B has the greatest probability.",
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-progeny-data",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-probability",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-pedigrees",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-dominance-patterns",
+      "include": "heredity",
+      "chapter": "Crosses, probability and pedigrees"
+    },
+    {
+      "id": "dgc-gene-interaction",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Read epistasis as a genotype-to-phenotype rule",
+      "deck": "Predict how a changed gate redistributes the same 16 independent Punnett cells.",
+      "panels": [
+        [
+          "Masking in a pathway",
+          "Imagine a flower pigment requiring precursor A and an enzyme B. If aa eliminates precursor and bb eliminates enzyme, only A_B_ plants produce pigment. With two double heterozygous parents, the pigmented class is 9/16, and all other genotypes combine into 7/16."
+        ],
+        [
+          "Alternative interaction",
+          "Suppose a dominant inhibitor I suppresses pigment, while ii allows pigment from P_. In IiPp × IiPp, pigment requires iiP_, so 3/16 show pigment and 13/16 do not. The same two-locus segregation can fit several phenotype ratios. The gate determines how to pool the genotypes."
+        ],
+        [
+          "Design an informative comparison",
+          "If crosses produce a nonstandard ratio, compare parental phenotypes, cross direction, testcross classes and survival. Epistasis changes phenotype grouping. Linked loci change gamete combinations. A depleted phenotype class also can reflect viability."
+        ]
+      ],
+      "question": "In the dominant inhibitor model, the parents are both IiPp. Among pigment-free offspring, what fraction are ii?",
+      "answer": "The only unpigmented ii subgroup is iipp, which occurs in 1/16. The pigment-free group makes up 13/16, so the conditional fraction is 1/13.",
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-linkage",
+      "include": "heredity",
+      "chapter": "Crosses, probability and pedigrees"
+    },
+    {
+      "id": "dgc-two-point",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Convert short-interval recombination into map distance",
+      "deck": "State and Nationals · Keep distance on the chromosome distinct from the probability of a recombinant class.",
+      "panels": [
+        [
+          "Estimate a two-point distance",
+          "For short intervals, a 1% recombinant fraction corresponds approximately to 1 centimorgan. If 63 of 500 testcross progeny are recombinant, the estimate is 12.6 cM. This compares recombination between loci, not physical length in base pairs."
+        ],
+        [
+          "Why the estimate diverges for longer spans",
+          "A double crossover can restore the parental configuration at the endpoints. As separation increases, an observed two-point recombinant fraction approaches 50% in simple models. Distances across several short adjacent intervals can sum to more than 50 cM."
+        ],
+        [
+          "Use markers and support",
+          "If the parental phase was inferred only from progeny counts, selection or detection differences can mimic unequal distributions. Reciprocal classes and known controls help evaluate the assumption."
+        ]
+      ],
+      "question": "A short interval shows 34 recombinant offspring of 400. Estimate distance. Could a physical conversion to a fixed number of base pairs be used for any species or region?",
+      "answer": "34/400 = 0.085, giving about 8.5 cM. Recombination probability per physical length differs across regions, sexes and organisms, so the conversion is not universal.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-three-point",
+      "chapter": "Crosses, probability and pedigrees",
+      "title": "Infer the middle locus from recombinant progeny",
+      "deck": "Nationals only · Compare the most common and rarest reciprocal classes in a simple three-point testcross.",
+      "panels": [
+        [
+          "Identify classes",
+          "In this modeled dataset, ABC and abc are the largest reciprocal classes. AbC and aBc are the rarest. In the ideal short-interval cross, the latter are double crossovers. They differ from the corresponding parent only at B, so B is the middle locus."
+        ],
+        [
+          "Count each interval",
+          "For A–B, single crossovers give Abc and aBC. For B–C, they give ABc and abC. Add both double-crossover counts to both interval numerators because each double crossover involves both intervals. Here A–B gives (80 + 70 + 12 + 8)/1,000 = 17%. B–C gives (40 + 40 + 12 + 8)/1,000 = 10%."
+        ],
+        [
+          "Compare the outside markers",
+          "The two distances sum to about 27 cM along the map. A two-point A–C assay sees neither of the double crossover classes as recombinant and gives 23% here. Inspect sampling, viability and class-pair reciprocity before interpreting a real progeny set."
+        ]
+      ],
+      "question": "If crossing over in the two intervals occurred independently at the observed interval fractions, how many double crossovers would you expect among 1,000? Compare that estimate with the observed count.",
+      "answer": "The independent estimate is 0.17 × 0.10 × 1,000 = 17. The observed count is 20. Sampling variability matters, so the three-case difference by itself does not establish a biological interaction.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ],
+      "table": {
+        "headers": [
+          "Evidence class",
+          "Report 1",
+          "Report 2"
+        ],
+        "rows": [
+          [
+            "Most common",
+            "ABC · 380",
+            "abc · 370"
+          ],
+          [
+            "First single-crossover pair",
+            "Abc · 80",
+            "aBC · 70"
+          ],
+          [
+            "Second single-crossover pair",
+            "ABc · 40",
+            "abC · 40"
+          ],
+          [
+            "Rarest",
+            "AbC · 12",
+            "aBc · 8"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "gen-chromosome-count",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-karyotype",
+      "include": "heredity"
+    },
+    {
+      "id": "dgc-nondisjunction",
+      "chapter": "Chromosomes in division",
+      "title": "Distinguish two nondisjunction patterns",
+      "deck": "Use the distributions across products to infer which separation failed.",
+      "panels": [
+        [
+          "First-division failure",
+          "In the simple four-product model, if homologs fail to separate in meiosis I, two products receive both homologs and two receive neither. Their copy numbers for that chromosome are 2, 2, 0 and 0."
+        ],
+        [
+          "Second-division failure",
+          "If homologs separate normally and sister chromatids fail to separate in just one meiosis II cell, the resulting copy counts are 2, 0, 1 and 1. One first-division lineage produces the two usual gametes."
+        ],
+        [
+          "Differentiate with markers",
+          "When markers close to the centromere distinguish homologs and no crossover obscures the distinction, two different centromere identities in one product support a meiosis I error. Two copies of the same identity support a meiosis II error in that idealized case."
+        ]
+      ],
+      "question": "One gamete has two copies of the relevant chromosome. No other products or markers are known. Can the stage be determined?",
+      "answer": "No. Both types of nondisjunction can give a two-copy gamete. Counts from the other products or informative markers can distinguish the models.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-immune-segments",
+      "chapter": "Chromosomes in division",
+      "title": "Separate antigen recognition from antibody class",
+      "deck": "State and Nationals · Two kinds of somatic DNA rearrangement change different parts of an antibody lineage.",
+      "panels": [
+        [
+          "V(D)J recombination changes recognition",
+          "Developing immune cells use selected inherited variable-region segments to establish a receptor’s recognition region. Joining choices contribute to receptor diversity. This occurs in particular cell lineages and is distinct from meiotic assortment and crossing over."
+        ],
+        [
+          "Class switching changes the constant region",
+          "A B-cell lineage can retain the rearranged variable region and change the constant heavy-chain region. Constant region affects how the antibody interacts with other parts of the immune system. The switch can alter location or effector role while maintaining the same underlying specificity."
+        ],
+        [
+          "Reason from a readout",
+          "Two cells with the same rearranged variable-region profile and different antibody classes can fit class switching after a common lineage step. An antibody class alone cannot identify the recognition region."
+        ]
+      ],
+      "question": "A trainee says that changing from one antibody class to another necessarily produces a different antigen binding site. What measurement would discriminate the ideas?",
+      "answer": "Compare the variable region or directly test binding specificity for the two antibodies. A class-switch change should be evident in their constant regions even when the variable region and binding site are retained.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-JUNC"
+      ]
+    },
+    {
+      "id": "gen-dna-direction",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-fork",
+      "include": "heredity"
+    },
+    {
+      "id": "dgc-replication-systems",
+      "chapter": "DNA structure, copying and change",
+      "title": "Compare replication in chromosomes from three domains",
+      "deck": "Use initiation, strand synthesis, and completion as recurring problems.",
+      "panels": [
+        [
+          "Initiation and licensing",
+          "Bacteria commonly use a principal origin on their main chromosome. Many archaea have one or more origins with initiators related to eukaryotic ORC-family proteins. In eukaryotes, pre-replication complexes load helicases at many potential origins before S phase. Firing occurs under cell-cycle control. A licensed site may never fire in a given S phase."
+        ],
+        [
+          "Three versions of a conserved fork",
+          "Cells solve the same geometry with separate complementary templates, a moving helicase and polymerases that extend 5′ to 3′. The names and assignments of polymerases and accessory proteins differ among groups. In typical eukaryotic nuclear forks, polymerase alpha with primase starts synthesis and polymerases epsilon and delta contribute predominantly to leading and lagging copying, respectively. Assignments have exceptions."
+        ],
+        [
+          "Completion and fidelity",
+          "Forks converge and connections between new duplexes are resolved. A linear chromosome also has end-maintenance problems. Proofreading acts on a newly added base, while repair can correct errors later. Defects at initiation, fork progression and termination can produce different signatures on a time series."
+        ]
+      ],
+      "question": "A DNA copy-time display shows that some regions initiate early and others are copied only when forks from other origins arrive. What does the result say about the claim that every licensed origin fires?",
+      "answer": "The observation contradicts that claim for the sampled cells. Potential origins may be copied passively before they fire. Compare licensing evidence with observed initiation events.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-REPLICATION"
+      ]
+    },
+    {
+      "id": "gen-copy-evidence",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-packaging",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-mutations",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-uv-repair",
+      "include": "heredity",
+      "chapter": "DNA structure, copying and change"
+    },
+    {
+      "id": "dgc-repair-choice",
+      "chapter": "DNA structure, copying and change",
+      "title": "Match lesions to repair evidence",
+      "deck": "The structure of a lesion and availability of a template constrain the repair response.",
+      "panels": [
+        [
+          "Compare damaging agents",
+          "UV can generate bulky photoproducts or oxidative lesions. Ionizing radiation can damage bases and break strands. Intercalating agents insert between stacked bases and can disturb copying and promote small insertion or deletion errors. Different damage sources produce overlapping effects."
+        ],
+        [
+          "Repair a bulky lesion or a broken duplex",
+          "Nucleotide excision repair removes a short stretch containing a helix-distorting lesion and replaces it from the opposite strand. Nonhomologous end joining reconnects double-strand ends without a homologous template and can alter the junction. Homology-directed repair uses corresponding sequence information from an intact DNA molecule or region."
+        ],
+        [
+          "Context and result",
+          "A sister chromatid becomes available after replication, affecting which pathway is possible. Organisms differ in their pathway inventories and preferences. Some bacteria support homologous repair and some also support end joining. A restored junction and a small deletion can indicate different outcomes, but one read alone rarely proves the route."
+        ]
+      ],
+      "question": "A recovered plant chromosome has a short deletion precisely at a former double-strand break. Which broad interpretation is consistent with that evidence? Why is the inference limited?",
+      "answer": "An end-joining outcome with altered sequence at the junction is consistent. Other processes can also produce short deletions. An independent comparison of related repair products or pathway evidence would strengthen the attribution.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-telomere",
+      "chapter": "DNA structure, copying and change",
+      "title": "Explain why linear chromosome ends pose a copying problem",
+      "deck": "State and Nationals · Keep the problem of completing DNA synthesis distinct from protecting chromosome ends.",
+      "panels": [
+        [
+          "The missing starting point",
+          "At a linear chromosome end, removal of a terminal lagging-strand primer can expose a gap for which there is no adjacent upstream 3′ end. This geometry helps explain why ordinary copying alone cannot maintain terminal sequence indefinitely."
+        ],
+        [
+          "A way to extend an end",
+          "Telomerase uses an internal RNA template to extend a chromosome’s 3′ end with repeats. The extended DNA permits additional complementary-strand synthesis. Telomere-binding proteins also help distinguish natural ends from breaks."
+        ],
+        [
+          "Interpret a length series",
+          "A population of cells can show a length distribution rather than one end length. Compare matched division history and tissues. A decline in mean length can coexist with protection of many ends, while extremely short ends can matter more than the mean."
+        ]
+      ],
+      "question": "A cell sample preserves terminal repeat length over many divisions. Does the result by itself prove telomerase was active?",
+      "answer": "No. The stable lengths show effective maintenance under those conditions, not which mechanism produced it. Independent evidence on enzyme activity or another maintenance mechanism is needed.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-transcription",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-translation",
+      "include": "heredity"
+    },
+    {
+      "id": "dgc-euk-regulation",
+      "chapter": "Gene expression",
+      "title": "Locate a regulatory change in cis or trans",
+      "deck": "Use allele-specific evidence and multiple readouts to locate the effect.",
+      "panels": [
+        [
+          "DNA elements and diffusible molecules",
+          "Promoters, enhancers and silencers act through specific DNA regions. DNA-binding factors and other diffusible regulators can act from elsewhere. Chromatin accessibility and associated modifications can make the same DNA sequence more or less available for transcription. Riboswitches act through RNA structure in response to a binding signal."
+        ],
+        [
+          "Worked allele-specific inference",
+          "An F1 plant has both parental versions of a target locus in the same cells. One allele consistently yields more RNA than the other under a shared trans environment. A cis difference such as a linked regulatory variant is consistent, but mapping bias or differential RNA stability can imitate the pattern."
+        ],
+        [
+          "Different layers of regulation",
+          "Polymerase initiation, elongation and termination affect RNA production. RNA maturation and stability shape the RNA pool. Translation initiation, message availability and protein stability help determine functional protein abundance. A higher steady-state RNA count alone leaves those later steps unresolved."
+        ]
+      ],
+      "question": "In an F1 plant, both alleles increase RNA equally when a new diffusible signal is present. Does this support a cis difference between the alleles?",
+      "answer": "The equal response supports a shared trans influence. Both alleles can respond through similar cis sites. The observation alone does not demonstrate a cis difference, and it does not identify the signal or factor.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-reporter",
+      "chapter": "Gene expression",
+      "title": "Interpret a yeast two-hybrid reporter",
+      "deck": "A reporter signal tests an interaction hypothesis in the assay context.",
+      "panels": [
+        [
+          "Concept of the readout",
+          "The assay uses separated DNA-binding and transcription-activation functions. Association between the proteins being examined can bring those functions together, activating a reporter gene. The measured event is reporter output in the assay."
+        ],
+        [
+          "Two possibilities to check",
+          "One of the assay components may activate the readout on its own. A real interaction may also fail to give output if the proteins are missing, unstable or unable to adopt the relevant shape in the test context. Empty-partner and known-pair controls distinguish common alternatives."
+        ],
+        [
+          "Independent support",
+          "Expression of one reporter can support the interaction hypothesis. Independent protein association and evidence in the relevant tissue or compartment can test whether that interaction also matters in the organism."
+        ]
+      ],
+      "question": "A pair gives a positive reporter signal, but one component also gives signal without its partner. What is the nearest alternative explanation and what conclusion should you hold back?",
+      "answer": "The component may activate the reporter without the candidate interaction. The pair result alone cannot establish partner-specific association.",
+      "sources": [
+        "GEN-Y2H",
+        "GEN-CELLS"
+      ]
+    },
+    {
+      "id": "dgc-mobile",
+      "chapter": "Gene expression",
+      "title": "Compare classes of mobile elements by their intermediates",
+      "deck": "State and Nationals · Use insertion patterns to infer a class of movement.",
+      "panels": [
+        [
+          "Three broad categories",
+          "DNA transposons can move as DNA, with transposase participating in many types. Retrotransposons generally move through an RNA intermediate copied into DNA by reverse transcriptase. Retroviruses are infectious agents with an additional host-to-host phase, and their replication includes RNA-to-DNA copying."
+        ],
+        [
+          "What genome evidence can show",
+          "An insertion relative to a reference can change a gene or its regulatory context. New copies can increase abundance for copy-and-paste mechanisms. Some movement events preserve copy number, while selection and deletion can change the total afterward."
+        ],
+        [
+          "Distinguish history from function",
+          "A present sequence pattern can suggest a past insertion or duplication. It may remain inactive and still alter local DNA. Expression and phenotype evidence are needed to establish a current regulatory or trait effect."
+        ]
+      ],
+      "question": "A reference lineage has one copy of an element and a derived lineage has an additional homologous copy at a different location. Does that establish an RNA intermediate?",
+      "answer": "No. A copy gain fits several histories, including a retrotransposition event or other DNA duplication. Additional evidence such as the structure of the element and surrounding sites is needed to distinguish them.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "gen-hardy",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-frequency-change",
+      "include": "heredity"
+    },
+    {
+      "id": "gen-polygenic",
+      "include": "heredity",
+      "chapter": "Populations and selection"
+    },
+    {
+      "id": "dgc-maize-qtl",
+      "chapter": "Populations and selection",
+      "title": "What did selection reveal about maize kernel oil?",
+      "deck": "Compare observed marker associations with a simple factor-count estimate.",
+      "panels": [
+        [
+          "Observed study",
+          "The study crossed divergent Illinois maize selection populations and evaluated derived lines in replicated field trials. Laurie and colleagues report 500 derived lines, genotyped using 488 markers. Their selected statistical procedure detected roughly 50 quantitative trait loci, or QTL, associated with oil concentration."
+        ],
+        [
+          "Magnitude and limits",
+          "Detected QTL accounted for approximately half of the genetic variance in this analysis. Many effects were small and largely additive. A QTL is an interval inferred statistically. Several causal variants can lie within an interval, and some relevant regions may fall below detection."
+        ],
+        [
+          "Evidence for an additive model",
+          "A sustained shift in a selection experiment fits a trait affected by multiple segregating factors. Marker data and replicated measurements help distinguish competing explanations. Association by itself cannot supply an exact count of causal genes or their effects in another population."
+        ]
+      ],
+      "question": "If a different method finds 25 QTL explaining the same fraction of genetic variance, is it valid to say half as many genes control oil content in the same plants?",
+      "answer": "No. Detection and localization depend on the method, sample, markers and thresholds. A group of correlated markers can represent one region and an interval can contain several factors. Compare uncertainty and resolution before interpreting the different counts.",
+      "sources": [
+        "GEN-MAIZE"
+      ]
+    },
+    {
+      "id": "dgc-tree",
+      "chapter": "Populations and selection",
+      "title": "Trace duplication and speciation on a gene tree",
+      "deck": "The event at the last common ancestor of two copies defines the relationship.",
+      "panels": [
+        [
+          "Read nodes, not neighboring tips",
+          "A tree topology groups tips by common ancestors. Rotating descendants about a node preserves relationships. Branch lengths can represent estimated change or time if the figure supplies units. An unscaled tree uses geometry to show branching only."
+        ],
+        [
+          "Identify orthologs and paralogs",
+          "Homologs share ancestry. Orthologs diverged at a speciation event. Paralogs diverged at a gene duplication. A duplication before two species split can leave each species with two copies. Within-copy comparisons across species can be orthologous, and across-copy comparisons can be paralogous even when the genes come from different species."
+        ],
+        [
+          "From data to tree",
+          "Compare corresponding features, align homologous positions, estimate a topology and evaluate support. Distinguish nuclear gene, organellar and extrachromosomal histories. Inheritance, duplication or loss can produce a history for one element that differs from the species tree."
+        ]
+      ],
+      "question": "A duplication produced classes X1 and X2 before plant species A and B diverged. Classify A-X1 versus B-X1, and A-X1 versus B-X2.",
+      "answer": "A-X1 and B-X1 are orthologs because their last common ancestor split by speciation. A-X1 and B-X2 are paralogs because their last common ancestor split by duplication.",
+      "sources": [
+        "GEN-FITCH",
+        "GEN-NHGRI"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/gene-tree.svg",
+          "caption": "A duplication precedes two speciation nodes in this modeled gene family. Spacing carries no time units.",
+          "alt": "A root duplication branches into copies X1 and X2. A speciation node within each leads to species A and B tips.",
+          "after_panel": 1,
+          "width_pt": 430,
+          "print_width_pt": 430
+        }
+      ]
+    },
+    {
+      "id": "dgc-heritability",
+      "chapter": "Populations and selection",
+      "title": "Select the correct heritability denominator",
+      "deck": "State and Nationals · Broad, narrow and realized estimates describe different properties of a population.",
+      "panels": [
+        [
+          "Partition variation",
+          "Phenotypic variance includes genetic and environmental contributions under a stated model. Broad-sense heritability divides total genetic variance by phenotypic variance. Narrow-sense heritability divides additive genetic variance by the same phenotypic total. Dominance and interactions can contribute to the broad estimate."
+        ],
+        [
+          "Worked variance example",
+          "If measured total phenotypic variance is 32, modeled genetic variance is 20 and additive genetic variance is 12, broad sense is 20/32 = 0.625 and narrow sense is 12/32 = 0.375. These numbers describe variation in the studied population and conditions. They do not label a fraction of an individual phenotype."
+        ],
+        [
+          "Realized response",
+          "Compare the offspring mean change R with the parents’ selection differential S. If the starting population averages 12, chosen parents average 16 and offspring average 13.5, then S = 4, R = 1.5 and the realized estimate is R/S = 0.375. Check whether environments changed between generations."
+        ]
+      ],
+      "question": "Additive variance stays 12 while environmental variance increases by 8, taking total variance from 32 to 40. Predict the change in narrow-sense heritability.",
+      "answer": "It decreases from 12/32 = 0.375 to 12/40 = 0.30. The additive component can stay the same while the proportion of variation it explains drops.",
+      "sources": [
+        "GEN-MAIZE",
+        "GEN-NHGRI"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 1,
+          "tex": "H^2=\\frac{V_G}{V_P},\\qquad h^2=\\frac{V_A}{V_P},\\qquad h^2_{\\mathrm{realized}}=\\frac{R}{S}",
+          "mathml": "<mrow><msup><mi>H</mi><mn>2</mn></msup><mo>=</mo><mfrac><msub><mi>V</mi><mi>G</mi></msub><msub><mi>V</mi><mi>P</mi></msub></mfrac><mo>,</mo><mspace width=\"1em\"/><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><mfrac><msub><mi>V</mi><mi>A</mi></msub><msub><mi>V</mi><mi>P</mi></msub></mfrac><mo>,</mo><mspace width=\"1em\"/><msubsup><mi>h</mi><mtext>realized</mtext><mn>2</mn></msubsup><mo>=</mo><mfrac><mi>R</mi><mi>S</mi></mfrac></mrow>"
+        }
+      ]
+    },
+    {
+      "id": "gen-pcr-concept",
+      "include": "heredity",
+      "chapter": "Experimental readouts and gene function"
+    },
+    {
+      "id": "dgc-sequence-readouts",
+      "chapter": "Experimental readouts and gene function",
+      "title": "Choose the sequencing evidence that resolves an ambiguity",
+      "deck": "Short reads, long reads and targeted traces answer different questions.",
+      "panels": [
+        [
+          "Broad platform comparison",
+          "Illumina sequencing typically returns many short reads based on optical signals during base incorporation. Nanopore platforms infer bases from current changes as single molecules pass a pore and can return much longer reads. Read lengths, error patterns, and attainable coverage depend on the platform and dataset."
+        ],
+        [
+          "Worked repeat problem",
+          "If reads are shorter than an identical repeated segment, reads entirely inside it cannot independently identify the copy they came from. A read spanning the repeat and unique flanks can connect the particular copy to its neighborhood. High short-read depth by itself need not resolve the connection."
+        ],
+        [
+          "Targeted technologies",
+          "Sanger data can resolve base identity within a chosen region. Reverse-transcription qPCR measures a selected RNA target indirectly through copied DNA and quantitative cycle readouts under valid controls. Error-prone PCR deliberately increases copying errors for a varied set of products. For a plant survey, distinguish detecting one selected signal from characterizing whole-genome variation."
+        ]
+      ],
+      "question": "A plant marker exists as two nearly identical copies. Which type of supplied evidence better assigns a variant to the correct copy, fifty reads entirely inside the repeat or two long reads spanning distinct unique flanks?",
+      "answer": "The spanning reads can connect the variant with the unique flanks and identify its copy. Independent coverage, consistent assignments and appropriate quality checks still matter, especially if the conclusion rests on only two reads.",
+      "sources": [
+        "GEN-SEQ",
+        "GEN-SANGER",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-construct-evidence",
+      "chapter": "Experimental readouts and gene function",
+      "title": "Distinguish a DNA construct from evidence of expression",
+      "deck": "Interpret what PCR, an assembled sequence, and a protein readout each measure.",
+      "panels": [
+        [
+          "Levels of evidence",
+          "A cloned DNA insert can reside in a plasmid. Restriction enzymes cut at recognized regions. PCR can supply or detect targeted material. Assembly alternatives include overlap-based Gibson assembly and Golden Gate joining based on adjacent compatible ends. An insert’s presence alone does not establish orientation, correct junctions or expression."
+        ],
+        [
+          "Transient and stable expression",
+          "A transient readout measures expression during a limited observation window. Stable cell lines retain a genetic state that can be tracked across divisions. To distinguish them from data, compare measurements after multiple divisions and verify the persistent state separately."
+        ],
+        [
+          "Work from a supplied plant evidence panel",
+          "A comparison line has a candidate insert signal of expected apparent length but no detectable protein signal. Check whether the insert and both junctions were identified, whether RNA was present, and whether the protein control gave the expected output. A positive insert signal addresses only the DNA question."
+        ]
+      ],
+      "question": "A plant cell population shows a new reporter signal at the first timepoint. After ten divisions, the signal is absent in its descendants. Which interpretation fits more closely and what measurement would sharpen it?",
+      "answer": "The data fit transient expression more closely. Check whether the genetic state persisted and whether detection controls remained valid. A persistent sequence with a lost reporter signal could instead indicate silencing or an assay problem.",
+      "sources": [
+        "GEN-NHGRI",
+        "GEN-CELLS"
+      ]
+    },
+    {
+      "id": "dgc-function",
+      "chapter": "Experimental readouts and gene function",
+      "title": "Infer gene necessity and sufficiency from a comparison",
+      "deck": "Select controls for loss, reduction, restoration, and gain of activity.",
+      "panels": [
+        [
+          "Necessity is a loss test",
+          "A knockout disrupts a gene’s function. A knockdown reduces its activity or expression. If the trait changes when the function is removed, it supports necessity in that context, with specificity and developmental side effects to consider. A dose-sensitive effect can be detectable before complete loss."
+        ],
+        [
+          "Rescue and sufficiency",
+          "Returning the matching function and recovering a response strengthens a causal claim. To test sufficiency for a trait, introduce or observe the function in a context that otherwise lacks the response while keeping the rest comparable. Necessity and sufficiency can differ if a pathway needs multiple partners."
+        ],
+        [
+          "State and Nationals technique comparison",
+          "RNA interference can reduce a target RNA. Homologous recombination and Cre–Lox are associated with changes to DNA, with Cre acting on defined recognition sites. CRISPR-based systems can support targeted changes. Readouts should distinguish reduced expression, loss of a DNA sequence, and restoration of a phenotype."
+        ]
+      ],
+      "question": "In an illustrated pigment pathway, a loss line lacks blue pigment and a restored line regains it. Adding the same function to a second line with no precursor still gives no pigment. What is supported?",
+      "answer": "The function is supported as necessary for blue pigment in the original genetic background and the restoration strengthens that attribution. It is not sufficient in a line without precursor. The required substrate establishes a dependency on context.",
+      "sources": [
+        "GEN-CELLS",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-genome-assays",
+      "chapter": "Experimental readouts and gene function",
+      "title": "Match ChIP-seq, Hi-C and RNA-seq to the evidence needed",
+      "deck": "State and Nationals · Decide whether a plot represents chromatin occupancy, contacts, or transcripts.",
+      "panels": [
+        [
+          "Occupancy and proximity",
+          "ChIP-seq measures enrichment of protein-associated DNA or chromatin marks at genomic positions. A peak supports association, subject to specificity and controls. Hi-C measures contacts between pairs of genome regions. High contact frequency does not prove direct regulation."
+        ],
+        [
+          "Bulk and single-cell RNA",
+          "Bulk RNA-seq estimates abundance across a mixture. The same average can arise from different expression per cell or different cell proportions. Single-cell RNA-seq separates profiles, with sampling noise and missing observations."
+        ],
+        [
+          "Worked comparison",
+          "If a plant dataset shows doubled bulk abundance and the same RNA level within each matched cell type, a shift in cell composition can explain the bulk signal. ChIP-seq or Hi-C would address separate questions about occupancy or contacts."
+        ]
+      ],
+      "question": "A supplied chromatin contact map shows frequent contact between an enhancer region and a candidate gene. What further evidence would support that the enhancer increases expression?",
+      "answer": "Compare RNA output with valid controls after a change in the enhancer’s activity, or use independent allele-specific evidence. Contact is compatible with regulation but does not establish the direction or functional effect.",
+      "sources": [
+        "GEN-CHIP",
+        "GEN-HIC",
+        "GEN-SCRNA",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-station-phase",
+      "chapter": "Practice · Inheritance",
+      "title": "Station 1 · Detect phase and calculate a conditional trait",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "In a modeled testcross, the heterozygote contributes AB in 24 progeny, ab in 20, Ab in 78 and aB in 78. A and B are markers. Independent of these markers, Cc × Cc determines a second trait under complete dominance."
+        ],
+        [
+          "Questions",
+          [
+            "Assign the most likely phase and compute the recombinant fraction.",
+            "Find the probability of an AB gamete and a cc offspring at the second locus, using the observed gamete proportion.",
+            "Name an alternative to linkage that can make reciprocal classes unequal."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Ab/aB is the likely phase. Fraction = (24 + 20)/200 = 0.22.",
+            "4 points. Estimate 24/200 × 1/4 = 0.03 under independence.",
+            "3 points. Selection between gamete formation and scoring, scoring error, or chance can yield unequal counts. Independent evidence is needed to isolate the cause."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-NHGRI",
+        "GEN-CELLS"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "dgc-station-interaction",
+      "chapter": "Practice · Inheritance",
+      "title": "Station 2 · Map eight genotype classes into traits",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "A plant must have A_ and B_ for any pigment. Pigmented plants are blue if C_ and violet if cc. All loci assort independently. Both parents are AaBbCc."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate the expected fraction of pigment-free offspring.",
+            "Give both pigment-color probabilities and the ratio of blue to violet among pigmented plants.",
+            "Can the three phenotype counts alone determine which two genes form the initial gate? Give one informative additional comparison."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Chance of both A_ and B_ is 9/16, so pigment-free is 7/16.",
+            "4 points. Blue 9/16 × 3/4 = 27/64 and violet 9/16 × 1/4 = 9/64. Their ratio is 3:1.",
+            "3 points. They identify plausible pooled outcomes rather than specific gene identities. Compare crosses with known single-locus genotypes or independent molecular evidence."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-MENDEL",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-station-chromosomes",
+      "chapter": "Practice · Chromosomes and populations",
+      "title": "Station 3 · Distinguish a separation error and a copy history",
+      "deck": "7 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "A modeled meiosis produces gametes with copy counts 2, 0, 1, 1 for one chromosome. In a separate plant tree, an ancestral duplication predates the divergence of species S and T. Each species retains copies G1 and G2."
+        ],
+        [
+          "Questions",
+          [
+            "Which meiotic separation error most closely fits the supplied products?",
+            "Classify S-G1 versus T-G1 and S-G1 versus T-G2. Name the relevant ancestral event in each comparison.",
+            "Why can an organellar tree give a different branching history from a nuclear gene tree?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Meiosis II nondisjunction in one lineage, after homologs segregated in meiosis I.",
+            "4 points. S-G1 and T-G1 are orthologs. Their ancestral split was speciation. S-G1 and T-G2 are paralogs. Their ancestral split was duplication.",
+            "3 points. The elements can have different inheritance routes, and gene loss, hybridization, lineage sorting or other histories can differ across loci."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-CELLS",
+        "GEN-FITCH",
+        "GEN-NHGRI"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "dgc-station-inference",
+      "chapter": "Practice · Chromosomes and populations",
+      "title": "Station 4 · Check a response to selection",
+      "deck": "8 minutes · 10 points. State and Nationals.",
+      "panels": [
+        [
+          "Evidence",
+          "A modeled plant population has an initial mean seed mass of 20 units. Selected parents average 26. Their offspring average 22 in matched growing conditions. Estimated additive variance is 4 units squared, total genetic variance is 7 and total phenotype variance is 12."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate both variance-ratio heritabilities and the realized estimate.",
+            "What does agreement between narrow and realized estimates support in this comparison?",
+            "Explain how an unrecognized environmental difference between parent and offspring generation could distort R/S."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Broad sense 7/12 ≈ 0.58. Narrow sense 4/12 ≈ 0.33. Response R = 2 and selection differential S = 6, so realized heritability is 2/6 ≈ 0.33.",
+            "3 points. The values fit an additive response here, without implying equal effects at every locus.",
+            "3 points. Environment can shift R. Use matched conditions or a concurrent control line."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-MAIZE",
+        "GEN-NHGRI"
+      ]
+    },
+    {
+      "id": "dgc-station-seq",
+      "chapter": "Practice · Expression and evidence",
+      "title": "Station 5 · Resolve a copy assignment and a bulk expression signal",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "A repeated plant marker occurs at two positions with different flanking regions. Short reads cover the repeat but do not include either flank. Supplied long reads reach different flanks. A separate bulk RNA comparison shows doubled abundance, but matched cell types show the same per-cell abundance."
+        ],
+        [
+          "Questions",
+          [
+            "Which evidence can assign a variant within the repeat to a copy? Explain.",
+            "Give one explanation for the bulk observation. What evidence tests it?",
+            "What does a high Hi-C signal add to the expression case and what does it leave open?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. A spanning long read connects the variant to its distinct flank. Reads fully inside the repeated sequence cannot supply that link.",
+            "4 points. A larger fraction of high-expression cells could double the bulk signal. Compare cell-type fractions and their profiles in the sampled tissue.",
+            "3 points. More contacts support proximity, while the effect on RNA is still open."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-SEQ",
+        "GEN-SCRNA",
+        "GEN-HIC"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "dgc-station-function",
+      "chapter": "Practice · Expression and evidence",
+      "title": "Station 6 · Compare loss, rescue and a failed gain test",
+      "deck": "8 minutes · 10 points.",
+      "panels": [
+        [
+          "Evidence",
+          "A supplied plant pigment dataset compares a control at 100 relative units, a reduced-expression line at 60, a loss line at 5 and a restored line at 95. A different plant background lacking a required precursor remains at 5 with the same restored function."
+        ],
+        [
+          "Questions",
+          [
+            "Which contrast best supports a causal role for the lost function?",
+            "What distinguishes the reduced-expression result from the loss result? Does a track of pigment establish whether DNA or RNA changed?",
+            "Is the function sufficient by itself across both genetic backgrounds? Use the supplied evidence."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "3 points. Loss from 100 to 5 and recovery to 95 support a role for the restored function.",
+            "4 points. Reduction retains more pigment than loss. Pigment measures the outcome. Use DNA- or RNA-level evidence to identify what changed.",
+            "3 points. The output also needs precursor. The restored function alone is insufficient without it."
+          ]
+        ]
+      ],
+      "sources": [
+        "GEN-NHGRI",
+        "GEN-CELLS"
+      ]
+    }
+  ],
+  "lesson_imports": {
+    "heredity": "events/heredity-b/2027/source/genetics-study.json"
+  }
+}

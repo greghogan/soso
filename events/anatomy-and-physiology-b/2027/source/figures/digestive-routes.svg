@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title">
+<title id="title">The meal and secretions take different paths</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#162d39"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="0" fill="#fbfdfb" stroke="none" stroke-width="2"/>
+<text x="47" y="45" font-size="27" text-anchor="start" fill="#162d39" font-weight="700">Food pathway</text>
+<text x="600" y="45" font-size="27" text-anchor="start" fill="#162d39" font-weight="700">Accessory organs</text>
+<path d="M158 81V139C158 150 210 135 209 181S169 216 185 234H299V295H378" stroke="#1a6470" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="37" y="105" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">Esophagus</text>
+<text x="247" y="176" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">Stomach</text>
+<path d="M232 170L215 170" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="199" y="220" font-size="19" text-anchor="start" fill="#162d39" font-weight="400">Pylorus</text>
+<text x="313" y="278" font-size="22" text-anchor="start" fill="#162d39" font-weight="700">Duodenum</text>
+<text x="395" y="304" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">To jejunum</text>
+<rect x="619" y="83" width="198" height="36" rx="5" fill="#f7e9df" stroke="#1a6470" stroke-width="2"/><text x="718.0" y="108" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Liver</text>
+<rect x="581" y="148" width="236" height="36" rx="5" fill="#f7e9df" stroke="#1a6470" stroke-width="2"/><text x="699.0" y="173" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Gallbladder</text>
+<rect x="619" y="224" width="198" height="36" rx="5" fill="#f7e9df" stroke="#1a6470" stroke-width="2"/><text x="718.0" y="249" font-size="21" text-anchor="middle" fill="#162d39" font-weight="650">Pancreas</text>
+<path d="M619 101H551V220H347Q335 220 333 233H301" stroke="#162d39" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<path d="M581 166H551" stroke="#162d39" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<path d="M619 240H513V240H346Q337 240 333 233" stroke="#162d39" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<text x="426" y="203" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Bile</text>
+<text x="448" y="264" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Juice</text>
+<path d="M43 326L89 326" stroke="#1a6470" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="101" y="333" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Lumen</text>
+<path d="M216 326L263 326" stroke="#162d39" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="273" y="333" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Ducts</text>
+</svg>

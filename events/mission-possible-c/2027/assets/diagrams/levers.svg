@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img"><title>Three leverage classes with effort and load arms labeled</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="105" y="27" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="middle" font-weight="bold">First class</text>
+<text x="357" y="27" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="middle" font-weight="bold">Second class</text>
+<text x="605" y="27" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="middle" font-weight="bold">Third class</text>
+<line x1="28" y1="81" x2="182" y2="81" stroke="#176c6c" stroke-width="2"/>
+<circle cx="40" cy="81" r="6" fill="#a45522" stroke="none" stroke-width="2"/>
+<circle cx="191" cy="81" r="6" fill="#176c6c" stroke="none" stroke-width="2"/>
+<polygon points="119,81 107,105 131,105" fill="#f5e9d9" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<text x="40" y="62" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Effort</text>
+<text x="119" y="123" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Pivot</text>
+<text x="191" y="62" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Load</text>
+<text x="105" y="154" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">65 mm effort  ·  35 mm load</text>
+<line x1="280" y1="81" x2="434" y2="81" stroke="#176c6c" stroke-width="2"/>
+<circle cx="426" cy="81" r="6" fill="#a45522" stroke="none" stroke-width="2"/>
+<circle cx="352" cy="81" r="6" fill="#176c6c" stroke="none" stroke-width="2"/>
+<polygon points="292,81 280,105 304,105" fill="#f5e9d9" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<text x="426" y="62" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Effort</text>
+<text x="292" y="123" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Pivot</text>
+<text x="352" y="62" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Load</text>
+<text x="357" y="154" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">70 mm effort  ·  30 mm load</text>
+<line x1="528" y1="81" x2="682" y2="81" stroke="#176c6c" stroke-width="2"/>
+<circle cx="579" cy="81" r="6" fill="#a45522" stroke="none" stroke-width="2"/>
+<circle cx="678" cy="81" r="6" fill="#176c6c" stroke="none" stroke-width="2"/>
+<polygon points="538,81 526,105 550,105" fill="#f5e9d9" stroke="#173341" stroke-width="2" stroke-linejoin="round"/>
+<text x="579" y="62" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Effort</text>
+<text x="538" y="123" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Pivot</text>
+<text x="678" y="62" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">Load</text>
+<text x="605" y="154" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#173341" text-anchor="middle" font-weight="normal">25 mm effort  ·  65 mm load</text>
+<line x1="193" y1="181" x2="287" y2="181" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="435" y1="181" x2="537" y2="181" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

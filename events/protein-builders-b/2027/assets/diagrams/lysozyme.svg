@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="291" viewBox="0 0 720 291" role="img"><title>Projected lysozyme alpha-carbon trace and selected deposited sulfur bonds</title>
+<text x="22.00" y="25.00" text-anchor="start" fill="#163648" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="700">CHAIN A · 1LYZ</text>
+<polyline points="308.18,220.48 293.98,217.00 274.47,221.97 260.49,229.39 243.83,218.53 229.26,234.09 244.03,238.44 246.38,218.42 226.40,216.55 223.00,232.85 238.69,226.60 230.43,207.03 212.67,215.31 221.37,228.59 227.98,208.65 209.35,195.34 212.23,184.27 193.95,189.60 180.45,173.82 192.23,164.68 185.91,144.22 171.61,150.23 188.78,153.32 184.76,171.68 197.83,187.61 202.11,183.46 207.05,162.85 222.70,171.50 230.08,186.38 231.10,172.06 239.95,159.00 254.18,168.77 257.86,177.58 260.99,158.99 271.50,151.13 283.95,167.38 282.38,182.31 278.23,198.35 296.21,195.45 298.06,191.81 321.03,186.03 318.18,171.22 325.61,151.92 322.40,132.37 332.34,113.55 322.31,95.13 336.31,75.44 333.53,69.48 344.55,85.92 326.83,96.03 324.62,115.56 308.77,129.43 309.95,150.42 298.55,169.29 280.12,176.05 269.68,159.17 285.17,143.25 284.96,135.39 296.30,117.15 311.28,112.28 307.20,92.59 289.32,98.67 286.45,119.98 304.29,129.95 323.95,124.37 342.08,130.45 356.65,119.37 360.50,105.50 343.85,93.62 344.87,77.32 324.78,70.42 320.00,87.15 304.71,89.38 302.06,109.89 280.54,110.96 278.55,133.79 294.46,134.85 303.29,151.70 323.59,149.81 320.43,149.24 329.57,167.06 314.84,178.03 303.64,172.31 313.68,183.98 313.46,203.15 301.97,218.49 286.43,216.67 273.09,199.89 267.95,197.99 277.79,179.48 271.85,170.79 252.23,175.75 251.77,170.70 262.00,152.16 248.96,149.79 232.99,150.39 238.92,129.82 241.45,121.36 224.15,126.66 212.93,119.72 223.16,101.49 212.53,90.11 215.21,93.61 210.80,112.75 220.45,123.38 223.78,103.18 241.23,102.81 248.23,116.40 253.28,105.22 251.10,123.74 230.14,131.86 223.77,112.27 232.00,109.55 230.04,131.37 215.34,142.15 201.56,126.09 184.29,127.62 188.44,146.35 179.10,165.67 195.13,171.84 182.79,190.88 191.79,198.36 210.45,199.43 200.69,214.19 190.68,224.87 195.82,245.22 201.65,244.59 195.77,258.40 192.44,244.65" fill="none" stroke="#8ba3a5" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218.82 240.15L213.60 232.37" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="4.4"/>
+<path d="M306.24 136.09L318.94 132.99" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="4.4"/>
+<path d="M269.16 137.61L273.29 143.40" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="4.4"/>
+<path d="M51.00 42.00L229.26 234.09" fill="none" stroke="#536a71" stroke-linecap="round" stroke-width="1.3"/>
+<circle cx="229.26" cy="234.09" r="4.4" fill="#f2e2c9" stroke="#975424" stroke-width="2"/>
+<text x="41.00" y="47.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">6</text>
+<path d="M55.00 66.00L201.65 244.59" fill="none" stroke="#536a71" stroke-linecap="round" stroke-width="1.3"/>
+<circle cx="201.65" cy="244.59" r="4.4" fill="#f2e2c9" stroke="#975424" stroke-width="2"/>
+<text x="45.00" y="71.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">127</text>
+<path d="M379.00 27.00L304.29 129.95" fill="none" stroke="#536a71" stroke-linecap="round" stroke-width="1.3"/>
+<circle cx="304.29" cy="129.95" r="4.4" fill="#f2e2c9" stroke="#975424" stroke-width="2"/>
+<text x="369.00" y="32.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">64</text>
+<path d="M422.00 64.00L320.43 149.24" fill="none" stroke="#536a71" stroke-linecap="round" stroke-width="1.3"/>
+<circle cx="320.43" cy="149.24" r="4.4" fill="#f2e2c9" stroke="#975424" stroke-width="2"/>
+<text x="412.00" y="69.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">80</text>
+<path d="M463.00 122.00L278.55 133.79" fill="none" stroke="#536a71" stroke-linecap="round" stroke-width="1.3"/>
+<circle cx="278.55" cy="133.79" r="4.4" fill="#f2e2c9" stroke="#975424" stroke-width="2"/>
+<text x="453.00" y="127.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">76</text>
+<path d="M459.00 182.00L262.00 152.16" fill="none" stroke="#536a71" stroke-linecap="round" stroke-width="1.3"/>
+<circle cx="262.00" cy="152.16" r="4.4" fill="#f2e2c9" stroke="#975424" stroke-width="2"/>
+<text x="449.00" y="187.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">94</text>
+<text x="507.00" y="74.00" text-anchor="start" fill="#163648" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700">129 residues</text>
+<text x="507.00" y="105.00" text-anchor="start" fill="#163648" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">Cα backbone trace</text>
+<text x="507.00" y="135.00" text-anchor="start" fill="#975424" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">Selected S–S bonds</text>
+<path d="M512.00 146.00L544.00 146.00" fill="none" stroke="#975424" stroke-linecap="round" stroke-width="3.6"/>
+<text x="507.00" y="186.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400">Near in a projection</text>
+<text x="507.00" y="209.00" text-anchor="start" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400">can mean far in depth.</text>
+<text x="507.00" y="252.00" text-anchor="start" fill="#18716d" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400">See the measured spans.</text>
+</svg>

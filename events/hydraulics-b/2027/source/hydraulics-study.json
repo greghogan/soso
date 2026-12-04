@@ -1,0 +1,462 @@
+[
+  {
+    "id": "hyd-brief",
+    "chapter": "Density and fluids at rest",
+    "title": "What does the trial ask you to do?",
+    "deck": "Prepare independently for the written test and the battery run.",
+    "panels": [
+      [
+        "2027 national trial",
+        "A team of up to two gets approximately 50 minutes. Part I tests density and fluids. Part II uses a prebuilt hand-syringe device. Bring writing tools, up to two Class III calculators and an organized collection of paper notes. Paper notes have no page or paper-size limit and may be taken out of their container. Impound the device, tools and spare parts with all water already sealed in the hydraulic circuits."
+      ],
+      [
+        "Written scope and units",
+        "Expect questions from each of six areas: density measures, pressure and Pascal’s principle, gas laws, buoyancy and stability, hydraulic design, and viscosity and Bernoulli’s principle. The rules specify arithmetic, simple algebra and common geometric calculations. Use metric quantities and suitable significant figures unless directed otherwise."
+      ],
+      [
+        "Local formats and newer rules",
+        "Hydraulics first appears as a national featured trial in the available 2018–2027 Division B manuals in 2027. Local pilots may have used different rules. Virginia’s 2027 state trial has announced device testing only. Use the local tournament’s published instructions and the national rules for whichever portions it runs."
+      ]
+    ],
+    "question": "A coach prints five pages of formula and example notes and brings an extra bottle of water in the impound box. Which can the team use under the national format?",
+    "answer": "The paper collection is allowed. Needed water must already be sealed in the hydraulic circuits at impound. Spare water may not be impounded or requested.",
+    "sources": [
+      "HY-RULES",
+      "HY-TRIAL",
+      "HY-VA"
+    ]
+  },
+  {
+    "id": "hyd-density",
+    "chapter": "Density and fluids at rest",
+    "title": "Density depends on the numerator and denominator",
+    "deck": "Mass, count and area measurements answer different questions.",
+    "panels": [
+      [
+        "Mass, bulk and relative density",
+        "Mass density is mass divided by volume. Solids can have open pores, so specify whether the volume includes those pores. For a sealed hollow body that displaces water, use the total enclosed external volume to predict flotation. Relative density is the sample density divided by a stated reference density and has no units."
+      ],
+      [
+        "Read the dimensions before converting",
+        "A 48.0 g block occupies 60.0 cm^3. Its mean density is 0.800 g/cm^3, or 800 kg/m^3. A gram is one thousandth of a kilogram, and one cubic centimeter is one millionth of a cubic meter. One milliliter equals one cubic centimeter."
+      ],
+      [
+        "Count per volume, mass per area",
+        "A 4.0 mL sample has 1200 particles, about 300 particles/mL. A 12 g sheet cut to 0.040 m² has areal mass density 300 g/m². If asked for count per area, the numerator is a count instead. Always give the denominator’s dimensions."
+      ]
+    ],
+    "question": "Two sealed boxes each occupy 120 cm^3 externally. Their masses are 96 g and 132 g. Give the relative densities with water approximated as 1.00 g/cm^3. What measurement would be needed to obtain the wall material density?",
+    "answer": "The mean relative densities are 0.80 and 1.10. To obtain wall density, isolate or infer wall mass and measure the volume of the wall material, excluding the enclosed cavity. The external volume answers the flotation question.",
+    "sources": [
+      "HY-RULES",
+      "HY-STATIC"
+    ]
+  },
+  {
+    "id": "hyd-measure",
+    "chapter": "Density and fluids at rest",
+    "title": "Use a measured mass to infer liquid volume",
+    "deck": "A reference density responds to temperature.",
+    "panels": [
+      [
+        "A real calibration reference",
+        "NIST’s calibration procedure includes values for air-saturated water based on a metrology fit to experimental results. These entries are reference data at known temperatures. A mass reading converts to volume using the density at the water temperature, after subtracting the container’s mass."
+      ],
+      [
+        "Worked calibration",
+        "For a net water mass of 100.00 g, the 20 °C reference gives 100.18 mL, rounded to the nearest 0.01 mL. At 25 °C, the same mass gives 100.30 mL. Treating both as exactly 100.00 mL can matter in a precise calibration. Many competition examples give a rounded water density. Use the stated value and explain its precision."
+      ]
+    ],
+    "question": "At 15 °C and again at 25 °C you collect exactly 50.00 mL. Which has greater mass and by how much to the nearest 0.01 g? Why weigh the empty receiving vessel?",
+    "answer": "The colder sample has greater mass. 50.00 × (0.99909955 − 0.99704506) = 0.1027 g, or 0.10 g. Subtract the vessel to leave the sample mass. The finite precision does not make the printed reference values uncertain at the same scale.",
+    "sources": [
+      "HY-WATER",
+      "HY-STATIC"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Temperature (°C)",
+        "Air-saturated density (g/cm³)"
+      ],
+      "rows": [
+        [
+          "10",
+          "0.99969915"
+        ],
+        [
+          "15",
+          "0.99909955"
+        ],
+        [
+          "20",
+          "0.99820426"
+        ],
+        [
+          "25",
+          "0.99704506"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hyd-depth",
+    "chapter": "Density and fluids at rest",
+    "title": "Depth sets the pressure increment",
+    "deck": "Compare two readings in the same connected liquid.",
+    "panels": [
+      [
+        "Why pressure rises",
+        "The bottom of an imagined fluid column balances the pressure above it and the weight of the fluid in the column. For a fluid of constant density ρ, a depth h below a free surface adds ρgh. The column area cancels. In the same connected fluid at rest, equal elevations have equal pressure regardless of vessel shape."
+      ],
+      [
+        "Gauge, absolute and force",
+        "Gauge pressure subtracts the local atmospheric pressure. An open tank at the surface has zero gauge pressure. For 0.25 m of fresh water at 1000 kg/m³, the depth increment is about 2.45 kPa. With atmospheric pressure 101.3 kPa, absolute pressure is about 103.8 kPa. Across a 4.0 cm² flat patch with that uniform net pressure, the force is 0.98 N. If the patch has substantial vertical height, pressure varies across it."
+      ]
+    ],
+    "question": "Two openings in an open water tank sit 20 cm and 60 cm below the surface. What is the ratio of gauge pressures? What remains true if the tank is wide at the top and narrow at the bottom?",
+    "answer": "The deeper opening has three times the gauge pressure. Both are measured below the same free surface and the same density and gravity apply. The vessel width does not supply a correction.",
+    "sources": [
+      "HY-STATIC"
+    ],
+    "figure": {
+      "file": "source/figures/hyd-depth.svg",
+      "alt": "Two points in different widths at the same depth align. A lower point is labeled with higher gauge pressure.",
+      "caption": "Match depths measured from the same free surface. Vessel shape changes volume, while the marked depths control the pressure comparisons.",
+      "after_panel": 0,
+      "print_width_pt": 448,
+      "height_pt": 175
+    },
+    "display_equations": [
+      {
+        "tex": "p_{\\mathrm{abs}}=p_{\\mathrm{surface}}+\\rho gh",
+        "mathml": "<msub><mi>p</mi><mtext>abs</mtext></msub><mo>=</mo><msub><mi>p</mi><mtext>surface</mtext></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi>",
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "hyd-manometer",
+    "chapter": "Density and fluids at rest",
+    "title": "Read which side pushes the liquid down",
+    "deck": "A U-tube compares a gas with the atmosphere.",
+    "panels": [
+      [
+        "Compare heights in one connected fluid",
+        "At a horizontal level below both interfaces, the stationary manometer liquid has one pressure. Start at that shared level and move up each leg. The side with a shorter liquid column has higher gas pressure at its surface. Use the vertical difference between liquid surfaces. If the manometer fluid is water, a 7.0 cm difference corresponds to about 0.69 kPa."
+      ],
+      [
+        "A liquid transmitting a pressure change",
+        "Applying an extra pressure to a confined liquid transmits that increment throughout an ideal static system. Baseline pressure can still differ with height. When a horizontal section moves liquid fast, the driving pressure can also be spent overcoming drag. A manometer responds to the pressure present at its connection."
+      ]
+    ],
+    "question": "A sealed test chamber connected to the left leg makes that water surface 4.0 cm higher than the open right leg. Give the sign of the gauge pressure and estimate its magnitude.",
+    "answer": "The chamber is below atmospheric pressure. It pushes down less, so its liquid surface rises. The gauge pressure is about −0.39 kPa for 1000 kg/m³ water.",
+    "sources": [
+      "HY-STATIC"
+    ],
+    "figure": {
+      "file": "source/figures/hyd-manometer.svg",
+      "alt": "U-tube of water with open right leg. The right liquid level is 7 centimeters higher than the left level beneath the test gas.",
+      "caption": "Compare the observed surfaces against a common height. The gas on the left pushes the water farther down than atmospheric pressure on the right.",
+      "print_width_pt": 410,
+      "height_pt": 146,
+      "after_panel": 0
+    }
+  },
+  {
+    "id": "hyd-gas-state",
+    "chapter": "Gases, buoyancy and stability",
+    "title": "Read a gas state using absolute values",
+    "deck": "Pressure records the rate and momentum of molecular impacts.",
+    "panels": [
+      [
+        "State variables",
+        "An ideal gas treats molecules as small compared with the spaces between them. More frequent or harder impacts on the container walls increase pressure. In the equation, n is amount in moles and T is absolute temperature. Use 8.314 J per mole per kelvin with pascals and cubic meters, or 8.314 kPa·L per mole per kelvin with kPa and liters. Both unit systems have the same numerical value because 1 kPa·L = 1 J."
+      ],
+      [
+        "Worked example",
+        "A chamber holds 2.00 L of gas at 95.0 kPa absolute and 295 K. Dividing 190 J by 8.314 × 295 J/mol gives 0.0775 mol. If the gas molar mass is 28.97 g/mol, the sample mass is about 2.24 g and its density about 1.12 g/L. Gas density changes appreciably with pressure and temperature."
+      ]
+    ],
+    "question": "A closed sealed 1.50 L bottle contains gas at 20 °C and 101.3 kPa absolute. At 20 °C the gauge reads zero. Estimate the amount of gas.",
+    "answer": "Use 293.15 K and 101.3 kPa absolute. The result is about 0.0624 mol. A zero gauge reading means pressure matches the atmosphere.",
+    "sources": [
+      "HY-GAS"
+    ],
+    "display_equations": [
+      {
+        "tex": "pV=nRT",
+        "mathml": "<mi>p</mi><mi>V</mi><mo>=</mo><mi>n</mi><mi>R</mi><mi>T</mi>",
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "hyd-gas-laws",
+    "chapter": "Gases, buoyancy and stability",
+    "title": "Find the two variables that can change",
+    "deck": "A fixed-volume tank and a free piston respond differently to heating.",
+    "panels": [
+      [
+        "Worked example with a pressure gauge",
+        "A fixed amount of air starts at 101.3 kPa absolute. Slow compression at nearly constant temperature takes it from 30.0 mL to 20.0 mL. The final pressure is 152 kPa absolute. With the same atmosphere it is about 51 kPa gauge. If gas escapes past a seal, n is no longer constant. Quick compression can initially warm the air."
+      ],
+      [
+        "Heating and amount",
+        "A capped rigid vessel holds V and n fixed, so 300 K to 330 K raises its absolute pressure by 10%. A piston under a steady external load can slide to keep pressure nearly fixed, so its gas volume increases by 10% for that temperature change. Adding gas at the same pressure and temperature increases the space needed in proportion to amount."
+      ]
+    ],
+    "question": "A 600 mL flexible gas bag is held at nearly constant pressure and contains a fixed amount. It warms from 10 °C to 40 °C. Estimate the new volume. How would a rigid vessel respond at the same starting conditions?",
+    "answer": "Use Charles’s law: 600 × 313.15/283.15 ≈ 664 mL. In a rigid sealed vessel, Gay-Lussac’s relationship instead gives an absolute pressure about 1.106 times its initial value.",
+    "sources": [
+      "HY-GAS"
+    ],
+    "table": {
+      "compact": true,
+      "headers": [
+        "Still fixed",
+        "Law",
+        "Constant"
+      ],
+      "rows": [
+        [
+          "n and T",
+          "Boyle",
+          "pV"
+        ],
+        [
+          "n and p",
+          "Charles",
+          "V/T"
+        ],
+        [
+          "n and V",
+          "Gay-Lussac",
+          "p/T"
+        ],
+        [
+          "p and T",
+          "Avogadro",
+          "V/n"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hyd-buoyancy",
+    "chapter": "Gases, buoyancy and stability",
+    "title": "Compute the weight of displaced fluid",
+    "deck": "A floating object sets its own displaced volume.",
+    "panels": [
+      [
+        "A force from the pressure gradient",
+        "The lower surfaces of an immersed object generally experience greater pressure than upper surfaces. The net upward force is the weight of fluid displaced. The same reasoning applies in a gas. Use the fluid density and the immersed volume, then include weight, strings or other vertical forces in the balance."
+      ],
+      [
+        "Worked example in fresh water",
+        "A sealed object with external volume 200 cm³ and mass 150 g floats in 1.00 g/cm³ water. It displaces 150 cm³, or 75% of its volume. Fully submerged it displaces 200 cm³. Its buoyant force then exceeds its weight by the weight of 50 g, about 0.49 N. A downward force of that magnitude holds it under."
+      ]
+    ],
+    "question": "A fully submerged sealed 80 cm³ object has a mass of 100 g. What force and direction must a vertical tether supply to hold it in 1.00 g/cm³ water?",
+    "answer": "Buoyancy is the weight of 80 g of water. Gravity on the object corresponds to 100 g. The tether must supply an upward force equal to the weight of 20 g, about 0.20 N.",
+    "sources": [
+      "HY-STATIC"
+    ],
+    "display_equations": [
+      {
+        "tex": "F_{\\mathrm{b}}=\\rho_{\\mathrm{fluid}}gV_{\\mathrm{displaced}}",
+        "mathml": "<msub><mi>F</mi><mi>b</mi></msub><mo>=</mo><msub><mi>ρ</mi><mtext>fluid</mtext></msub><mi>g</mi><msub><mi>V</mi><mtext>displaced</mtext></msub>",
+        "after_panel": 0
+      }
+    ]
+  },
+  {
+    "id": "hyd-stability",
+    "chapter": "Gases, buoyancy and stability",
+    "title": "A force balance can still tip",
+    "deck": "Predict the torque after a small tilt.",
+    "panels": [
+      [
+        "Find both lines of action",
+        "Weight acts downward through the center of mass. The upward buoyant force acts through the centroid of the displaced fluid. When a floating shape leans, the submerged region changes. Its centroid can shift sideways. The two vertical forces then form a torque couple: check whether that torque increases or undoes the tilt."
+      ],
+      [
+        "Put ballast low and leave freeboard",
+        "Freeboard is the height from the waterline to the rim. Moving mass down often helps righting, and a wider waterline can move the buoyancy center farther when the hull inclines. Lower ballast is not a guarantee: a flooded hull loses an enclosed air volume, and a leaning open container can take on more water."
+      ]
+    ],
+    "question": "A floating tray carries 40 g of ballast. You move it from the base to a central mast without adding mass. Compare the upright draft and the initial resistance to tipping.",
+    "answer": "At upright equilibrium the total displaced volume stays the same, so the draft is unchanged for the same external shape. Raising the center of mass generally decreases the righting lever at a small tilt. Check geometry and freeboard for the actual tray.",
+    "sources": [
+      "HY-STATIC"
+    ],
+    "figure": {
+      "file": "source/figures/hyd-stability.svg",
+      "alt": "Upright and tilted hull sections. In the tilted hull the buoyant force shifts to the lower side and produces a righting moment.",
+      "caption": "The vertical forces are aligned upright. After a small tilt, the shifted center of displaced water can cause a righting torque.",
+      "after_panel": 0,
+      "print_width_pt": 448,
+      "height_pt": 175
+    }
+  },
+  {
+    "id": "hyd-syringes",
+    "chapter": "Hydraulics and flow",
+    "title": "A syringe pair trades force for stroke",
+    "deck": "The piston areas set both the pressure-to-force and the volume-to-travel ratios.",
+    "panels": [
+      [
+        "Follow the water volume",
+        "A hand pushes on the control piston. In an ideal liquid pair at matching height, the pressure increment is transmitted to the follower. A piston moving x displaces a volume equal to its area A times x. If the area of the follower is four times the area of the driver, the driver moves four times as far as the follower."
+      ],
+      [
+        "Worked mechanical advantage",
+        "Inside diameters of 12 mm and 18 mm give an area ratio of 2.25, because the area uses diameter squared. A driver pushed 36 mm at 6.0 N ideally delivers 16 mm of follower stroke and 13.5 N. The two ideal work products are about 0.22 J. A mechanism requiring 18 mm of stroke cannot use these readings unchanged, even if it only needs 10 N."
+      ],
+      [
+        "Choose dimensions from a requirement",
+        "Measure each syringe’s inner diameter or estimate its cross section from volume divided by marked travel. A labeled capacity tells how much volume one model can displace, but syringes with the same capacity can have different bore and travel. Check the loaded stroke from useful endpoints, including reserve at both ends."
+      ]
+    ],
+    "question": "A fixed driver has area 1.2 cm², 45 mm usable stroke and 9.0 N applied force. Choose a 1.8 cm² or 2.4 cm² follower if the mechanism needs 27 mm and 12 N. Compare both on the ideal assumptions.",
+    "answer": "The 1.8 cm² follower gives 30 mm and 13.5 N, just clearing both ideal targets. The 2.4 cm² follower gives 22.5 mm and 18 N, so it falls short on travel. Friction and compliance could erase the first candidate’s margin. Check loaded stroke and force.",
+    "sources": [
+      "HY-STATIC",
+      "HY-PURGE"
+    ],
+    "display_equations": [
+      {
+        "tex": "\\frac{F_{\\mathrm{out}}}{F_{\\mathrm{in}}}=\\frac{A_{\\mathrm{out}}}{A_{\\mathrm{in}}},\\qquad A_{\\mathrm{in}}x_{\\mathrm{in}}=A_{\\mathrm{out}}x_{\\mathrm{out}}",
+        "mathml": "<mfrac><msub><mi>F</mi><mtext>out</mtext></msub><msub><mi>F</mi><mtext>in</mtext></msub></mfrac><mo>=</mo><mfrac><msub><mi>A</mi><mtext>out</mtext></msub><msub><mi>A</mi><mtext>in</mtext></msub></mfrac><mspace width=\"1.5em\"/><msub><mi>A</mi><mtext>in</mtext></msub><msub><mi>x</mi><mtext>in</mtext></msub><mo>=</mo><msub><mi>A</mi><mtext>out</mtext></msub><msub><mi>x</mi><mtext>out</mtext></msub>",
+        "after_panel": 0
+      }
+    ],
+    "figure": {
+      "file": "source/figures/hyd-pistons.svg",
+      "alt": "Two horizontal syringe pistons have 12 and 18 millimeter bore diameters and are connected by a flexible water-filled tube.",
+      "caption": "The two pistons displace the same volume. In the worked example the larger face delivers greater ideal force over a shorter stroke.",
+      "print_width_pt": 410,
+      "height_pt": 146,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "hyd-components",
+    "chapter": "Hydraulics and flow",
+    "title": "Diagnose a delayed or weak follower",
+    "deck": "Tell pressure losses, elastic motion and mechanical interference apart.",
+    "panels": [
+      [
+        "Components in a circuit",
+        "A driver or pump moves fluid. Tubes route it, seals keep it inside, a valve can direct or isolate flow, and a cylinder applies force to a rod. An industrial reservoir allows volume exchange and can help dissipate heat. The trial pair uses a direct flexible connection and a closed water or air volume."
+      ],
+      [
+        "Compliance, friction and leakage",
+        "Compliance means volume or position changes under load. A trapped bubble compresses and soft tubing expands, storing some displacement temporarily. Seal stiction is static friction that must be broken before sliding. Internal leakage past a piston or external leakage at a connection can let the follower creep while the driver is held. A dribble at the tournament stops the run."
+      ],
+      [
+        "Three useful comparisons",
+        "Compare slow and fast strokes under the same load to reveal a rate-dependent restriction. Hold the driver still and watch the follower and joints to check creep or leakage. Test the actuator under the same load disconnected from the external linkage to detect pin misalignment or binding. Release pressure before disconnecting."
+      ],
+      [
+        "Worked comparison: springback and speed",
+        "Compare two practice pairs with the same 10.0 mm control bore, follower and external load. In these example records, Pair A takes 6.0 mm of slow input before the follower starts and gives back about 5 mm on release. Pair B engages within 1.0 mm of input, but the same loaded stroke takes 8 s in B versus 3 s in A at comparable applied force after engagement. With the driver held, neither follower moves measurably in 30 s and no joint is wet."
+      ],
+      [
+        "What the comparison isolates",
+        "The startup volume in Pair A is about 0.47 mL, from its 78.5 mm² bore area times 6.0 mm of travel. Most of that travel returning on release supports compliance rather than a large leak. Pair B points toward a restriction or a rate-dependent load. Compare an otherwise identical shorter tube with a gentler bend before changing the syringes. State the measured force, because unequal effort also changes timing."
+      ]
+    ],
+    "question": "A follower moves immediately when unloaded. Under load it starts late, then jumps; there are no wet fittings. What could distinguish a trapped bubble from sticking in a side-loaded guide?",
+    "answer": "Check whether a gradual input movement can be reversed elastically before the follower moves. Purge and repeat at matching load to test for trapped gas. Use a straight external load with the guide disconnected; a jump tied to guide direction or pin angle points toward friction or binding. Both faults can coexist.",
+    "sources": [
+      "HY-RULES",
+      "HY-STATIC",
+      "HY-PURGE"
+    ]
+  },
+  {
+    "id": "hyd-flow",
+    "chapter": "Hydraulics and flow",
+    "title": "Separate flow energy from viscous resistance",
+    "deck": "A constriction changes speed and can consume pressure.",
+    "panels": [
+      [
+        "Viscosity is a shear property",
+        "Viscosity measures resistance to layers sliding past one another. A thick syrup drains more slowly than water in a comparable setup. Density and viscosity are separate properties. Fluid near a tube wall must shear relative to faster fluid farther from the wall. A long narrow or kinked tube can make a piston slow under the same hand force."
+      ],
+      [
+        "Bernoulli’s principle",
+        "For steady, nearly incompressible flow along a streamline with negligible loss, pressure, motion and height exchange energy. In a level narrowing with the same volume passing each cross section per second, the average speed rises. An ideal narrower section has lower static pressure. A downstream widening can recover some static pressure, while real friction reduces the total available energy. A blocked tube at rest illustrates hydrostatics, with no speed term."
+      ],
+      [
+        "Compare two changes",
+        "Shortening a tube can lower loss with little effect on the ideal pressure balance at rest. Raising an outlet adds elevation and can reduce the energy available for motion. Always specify whether fluid is flowing and where the pressure is measured."
+      ]
+    ],
+    "question": "Both ends of an arrangement are at the same elevation. At steady flow a constriction speeds the water up; farther downstream the original width returns. Explain why the downstream gauge might read below the original upstream gauge, even though the speed is similar.",
+    "answer": "In the narrow section a higher speed trades against static pressure in the ideal model. In the restored width the speed returns, but real shear and disturbances dissipate some total energy. The downstream pressure then remains below the upstream pressure.",
+    "sources": [
+      "HY-RULES",
+      "HY-FLOW"
+    ],
+    "figure": {
+      "file": "source/figures/hyd-flow.svg",
+      "alt": "A straight pipe narrows, then widens again. An arrow and three pressure tap labels identify upstream, throat and downstream.",
+      "caption": "At equal elevation, compare the wider regions at similar speed and the throat at higher speed. Pressure recovery across the widening is incomplete when energy is dissipated.",
+      "after_panel": 0,
+      "print_width_pt": 448,
+      "height_pt": 175
+    },
+    "print_page_start": true
+  },
+  {
+    "id": "hyd-mock",
+    "chapter": "Written test rehearsal",
+    "title": "Eight problems for an 18-minute written rehearsal",
+    "deck": "Use a Class III calculator and the paper reference. Mark any formula that takes more than one lookup.",
+    "panels": [
+      [
+        "Pacing and evidence",
+        "Spend two minutes surveying the questions. Give each response its metric units and write the assumptions that decide which formula applies. Finish with a check for pressures entered as gauge instead of absolute, temperatures entered in Celsius, and any piston calculation that uses the diameter ratio directly."
+      ],
+      [
+        "Questions",
+        [
+          "A hollow sealed cylinder of external volume 85.0 mL has mass 71.4 g. Estimate its relative density in 20 °C water of density 0.998 g/mL.",
+          "A gate patch of area 3.00 cm² is 0.80 m below the water level. With air behind it at the same pressure as above the water, estimate the net force. Treat the patch as small.",
+          "A sealed rigid vessel reads 35.0 kPa gauge at 290 K. The atmosphere is 100 kPa. What does the gauge read at 319 K?",
+          "An object floats upright, and a small tilt makes the center of displaced fluid move to the lower side farther than the center of mass moves. Describe the resulting torque.",
+          "A 14 mm hydraulic driver pushes 40 mm. Will a 21 mm follower supply 18.0 mm of direct travel under the ideal assumptions? What can you change?",
+          "A long narrow tube makes a syringe slow when the follower moves. At equilibrium it holds the same load as a wide tube. Explain both results.",
+          "A balance reads 11.24 g with an empty cup and 61.13 g after filling it with air-saturated water at 25 °C. Use the NIST value 0.99704506 g/mL to find the collected volume. How far would 1.000 g/mL move your result?",
+          "A 12 mm driver takes up 5 mm of travel before its loaded follower starts. How many milliliters move during that initial travel? Describe one hold or rate comparison that can help locate the lost motion."
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "Bulk density = 71.4/85.0 = 0.840 g/mL. Relative to 0.998 g/mL water, it is 0.842, dimensionless.",
+          "Use 1000 kg/m³ × 9.81 m/s² × 0.80 m ≈ 7.85 kPa. Multiply by 0.000300 m² for about 2.4 N. Atmospheric pressure cancels.",
+          "Initial absolute pressure is 135.0 kPa. Multiply by 319/290 to get 148.5 kPa absolute, then subtract 100 kPa. The gauge reads about 49 kPa, with final precision based on the given local atmospheric pressure.",
+          "The upward buoyant force to the low side and downward weight to its other side form a righting torque, under the stated relative displacement.",
+          "40 × (14/21)^2 ≈ 17.8 mm, just short even before losses. Increase driver stroke or diameter, reduce follower diameter, or change the linkage. Recheck force and tolerance.",
+          "Viscous drag requires a larger pressure drop to sustain movement through the narrow tube. At static equilibrium the flow and its viscous loss are zero, so the static hydraulic balance can support the same load.",
+          "Net mass is 49.89 g. Using the reference gives 50.04 mL to the nearest 0.01 mL. Using 1.000 g/mL gives 49.89 mL, about 0.15 mL lower.",
+          "Area is about 113 mm². At 5 mm of motion the delivered volume is approximately 565 mm³, or 0.565 mL. If the follower stops creeping while you hold the driver but the lost motion springs back on reversal, check gas compression or tube expansion. Compare rates and inspect the seals to distinguish restrictions and leaks."
+        ]
+      ]
+    ],
+    "question": "Which listed problem would give a plausible numerical answer even if you used the wrong pressure convention? How would you catch that mistake before submitting?",
+    "answer": "Problem 3 can make 38.5 kPa look plausible by multiplying the gauge reading by the temperature ratio. First add the local 100 kPa atmospheric pressure to obtain 135 kPa absolute. It is the absolute pressure that scales with temperature. Subtract the same atmosphere only after scaling.",
+    "sources": [
+      "HY-RULES",
+      "HY-STATIC",
+      "HY-GAS",
+      "HY-FLOW",
+      "HY-WATER"
+    ],
+    "print_page_start": true
+  }
+]

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="252" viewBox="0 0 720 252" role="img"><title>Index Fixture station locations and section</title>
+<text x="26" y="19" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">TOP   +Y up   +X right</text>
+<rect x="26" y="32" width="303.1578947368421" height="192" fill="#f1f4f4" stroke="#153448" stroke-width="2"/>
+<text x="26" y="245" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Origin at lower left</text>
+<rect x="46.210526315789465" y="133.0526315789474" width="90.94736842105263" height="70.73684210526315" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="91.68421052631578" cy="168.42105263157896" r="20.210526315789473" fill="white" stroke="#153448" stroke-width="2"/>
+<circle cx="91.68421052631578" cy="168.42105263157896" r="17.684210526315788" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<text x="58.8421052631579" y="174.42105263157896" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">A</text>
+<rect x="202.8421052631579" y="138.10526315789474" width="96.0" height="65.68421052631578" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="250.8421052631579" cy="170.94736842105263" r="22.736842105263158" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<text x="215.4736842105263" y="176.94736842105263" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">B</text>
+<rect x="114.42105263157896" y="54.736842105263165" width="111.1578947368421" height="60.63157894736842" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="170.0" cy="85.05263157894737" r="17.684210526315788" fill="white" stroke="#153448" stroke-width="2"/>
+<circle cx="170.0" cy="85.05263157894737" r="15.157894736842104" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<text x="133.3684210526316" y="91.05263157894737" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">C</text>
+<path d="M381 10L381 242" stroke="#536773" stroke-width="1.7"/>
+<text x="405" y="19" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">SECTION   A   +Z up</text>
+<polygon points="404.7391304347826,153.2173913043478 404.7391304347826,77.04347826086956 468.2173913043478,77.04347826086956 468.2173913043478,89.73913043478261 493.60869565217394,89.73913043478261 493.60869565217394,153.2173913043478" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="402" y="153.2173913043478" width="91.6086956521739" height="50.78260869565217" fill="#f1f4f4" stroke="#153448" stroke-width="2"/>
+<polygon points="633.2608695652174,153.2173913043478 633.2608695652174,77.04347826086956 569.7826086956521,77.04347826086956 569.7826086956521,89.73913043478261 544.3913043478261,89.73913043478261 544.3913043478261,153.2173913043478" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="544.3913043478261" y="153.2173913043478" width="91.6086956521739" height="50.78260869565217" fill="#f1f4f4" stroke="#153448" stroke-width="2"/>
+<rect x="493.60869565217394" y="89.73913043478261" width="50.78260869565217" height="88.8695652173913" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<rect x="474.5652173913044" y="58.0" width="88.8695652173913" height="31.73913043478261" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<path d="M519 34L519 215" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M563.4347826086956 89.73913043478261L658 89.73913043478261" stroke="#536773" stroke-width="1.7"/>
+<text x="664" y="94.73913043478261" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Seat</text>
+<path d="M521 178.6086956521739L658 178.6086956521739" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="664" y="183.6086956521739" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Tip</text>
+<text x="405" y="245" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Pin extends into base</text>
+</svg>

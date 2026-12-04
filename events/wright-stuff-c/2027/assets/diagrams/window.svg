@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" width="720" height="230" role="img"><title>Ten-minute clock and two official flight paths</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="19" y="26" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Declare each launch before release</text>
+<line x1="40" y1="82" x2="681" y2="82" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="74" cy="82" r="5" fill="#173341" stroke="none" stroke-width="2"/>
+<circle cx="544" cy="82" r="5" fill="#173341" stroke="none" stroke-width="2"/>
+<text x="73" y="63" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">0:00 · Motors returned</text>
+<text x="547" y="63" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">10:00</text>
+<line x1="74" y1="82" x2="74" y2="202" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="544" y1="82" x2="544" y2="201" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="128" y1="112" x2="204" y2="112" stroke="#176c6c" stroke-width="2"/>
+<text x="218" y="118" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Optional declared trim</text>
+<line x1="215" y1="149" x2="395" y2="149" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="412" y="154" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">First official</text>
+<line x1="494" y1="188" x2="665" y2="188" stroke="#a45522" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="488" y="194" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="end" font-weight="normal">Second official</text>
+<text x="653" y="218" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#173341" text-anchor="middle" font-weight="normal">May finish later</text>
+</svg>

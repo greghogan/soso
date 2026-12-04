@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 248" width="720" height="248" role="img"><title>Separate winding station and wind-backoff curve</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="18" y="24" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Off-airframe winding</text>
+<text x="404" y="24" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Read torque at both points</text>
+<rect x="29" y="126" width="129" height="17" rx="1" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<path d="M56 173V146H96V171" stroke="#475c64" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="106" y="57" width="17" height="69" rx="1" fill="#f5e9d9" stroke="#173341" stroke-width="1.8"/>
+<path d="M123 79H145Q162 79 158 90" stroke="#173341" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 90Q218 105 276 89Q216 113 158 94" stroke="#a45522" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="169" y="73" width="101" height="53" rx="6" fill="none" stroke="#176c6c" stroke-width="1.8"/>
+<line x1="276" y1="89" x2="304" y2="89" stroke="#173341" stroke-width="2"/>
+<rect x="306" y="71" width="41" height="31" rx="2" fill="#e8f3ef" stroke="#176c6c" stroke-width="1.8"/>
+<path d="M344 76L358 58L375 61" stroke="#173341" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="202" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Clamped stooge</text>
+<text x="212" y="154" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Sleeve</text>
+<text x="325" y="127" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Winder</text>
+<line x1="428" y1="193" x2="688" y2="193" stroke="#475c64" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="428" y1="194" x2="428" y2="44" stroke="#475c64" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M432 187Q504 164 554 119T642 60" stroke="#176c6c" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="642" y1="60" x2="598" y2="112" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="642" cy="60" r="4" fill="#173341" stroke="none" stroke-width="2"/>
+<circle cx="598" cy="112" r="4" fill="#a45522" stroke="none" stroke-width="2"/>
+<text x="654" y="62" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Peak</text>
+<text x="572" y="135" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="middle" font-weight="normal">Launch</text>
+<text x="600" y="221" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">Motor turns</text>
+<text x="438" y="57" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#173341" text-anchor="start" font-weight="normal">Torque</text>
+</svg>

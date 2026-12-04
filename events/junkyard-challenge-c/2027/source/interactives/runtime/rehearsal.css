@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172e3b;
+  background: #edf3f3;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 64rem; margin: auto; padding: 1.15rem; }
+nav, .actions { display: flex; flex-wrap: wrap; gap: .7rem 1.15rem; }
+a { color: #075665; text-underline-offset: .15em; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.14; }
+h1 { margin-bottom: .5rem; }
+h2, .panel p:first-child { margin-top: 0; }
+p { line-height: 1.5; }
+.panel {
+  margin: 1rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid #b4c9ca;
+  border-radius: .55rem;
+  background: #fff;
+}
+.practice:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.practice > .panel { margin-top: 0; }
+#coin-cases:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+.inputs, .readings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .7rem; }
+.readings { padding: .6rem 0; border-block: 1px solid #bdd0d1; }
+dt { font-size: .95rem; }
+dd { margin: .25rem 0; font-weight: 700; }
+label { display: block; font-weight: 650; }
+input, select, button { color: inherit; font: inherit; }
+input[type=number], select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: .25rem;
+  padding: .43rem;
+  background: white;
+  border: 1px solid #789da1;
+  border-radius: .25rem;
+}
+.check { display: flex; align-items: baseline; gap: .45rem; margin-top: .7rem; font-weight: 500; }
+button {
+  padding: .46rem .7rem;
+  background: #075665;
+  color: white;
+  border: 1px solid #075665;
+  border-radius: .25rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:disabled { opacity: .46; cursor: default; }
+form > button { margin-top: .8rem; }
+:focus-visible { outline: 3px solid #9a520e; outline-offset: 3px; }
+#time { margin: .5rem 0; font-size: 2.2rem; font-variant-numeric: tabular-nums; font-weight: 750; }
+[role=status]:empty { display: none; }
+[role=status] { color: #103c48; font-weight: 700; }
+@media (max-width: 43rem) {
+  .practice:not([hidden]) { grid-template-columns: minmax(0,1fr); gap: 0; }
+}
+@media (max-width: 24rem) {
+  main { padding: .7rem; }
+  .panel { padding: .85rem; }
+  .actions { gap: .45rem; }
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="402" viewBox="0 0 760 402" role="img" aria-labelledby="title desc">
+<title id="title">Modeled tip drop at four free lengths</title><desc id="desc">Tip drop generally increases across 40, 60, 80 and 100 millimeter free lengths. Four trial markers and a mean bar appear at each length, with a diamond for the 50 millimeter point after a clamp slip.</desc>
+<defs><marker id="triangle" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="7" refY="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#1a5260"/></marker></defs>
+<rect width="760" height="402" rx="12" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142e41">
+<rect x="4" y="5" width="752" height="391" rx="10" fill="#f6faf9" stroke="#c1d4d6"/>
+<text x="26" y="39" font-size="23" font-weight="700">Free length and tip drop</text>
+<text x="26" y="64" font-size="15">Modeled training measurements · four fresh strips per length</text>
+<path d="M107 331.0H687" stroke="#bdd0d1"/>
+<text x="94" y="336.0" text-anchor="end" font-size="15">0</text>
+<path d="M107 290.5H687" stroke="#bdd0d1"/>
+<text x="94" y="295.5" text-anchor="end" font-size="15">10</text>
+<path d="M107 250.0H687" stroke="#bdd0d1"/>
+<text x="94" y="255.0" text-anchor="end" font-size="15">20</text>
+<path d="M107 209.5H687" stroke="#bdd0d1"/>
+<text x="94" y="214.5" text-anchor="end" font-size="15">30</text>
+<path d="M107 169.0H687" stroke="#bdd0d1"/>
+<text x="94" y="174.0" text-anchor="end" font-size="15">40</text>
+<path d="M107 128.5H687" stroke="#bdd0d1"/>
+<text x="94" y="133.5" text-anchor="end" font-size="15">50</text>
+<path d="M107 88.0H687" stroke="#bdd0d1"/>
+<text x="94" y="93.0" text-anchor="end" font-size="15">60</text>
+<path d="M179.0 331v7" stroke="#183644"/>
+<text x="179.0" y="356" text-anchor="middle" font-size="15">40</text>
+<path d="M323.0 331v7" stroke="#183644"/>
+<text x="323.0" y="356" text-anchor="middle" font-size="15">60</text>
+<path d="M467.0 331v7" stroke="#183644"/>
+<text x="467.0" y="356" text-anchor="middle" font-size="15">80</text>
+<path d="M611.0 331v7" stroke="#183644"/>
+<text x="611.0" y="356" text-anchor="middle" font-size="15">100</text>
+<path d="M107 88V331H687" fill="none" stroke="#183644" stroke-width="2"/>
+<text x="390" y="381" text-anchor="middle" font-size="17" font-weight="700">Free length (mm)</text>
+<text x="35" y="201" transform="rotate(-90 35 201)" text-anchor="middle" font-size="17" font-weight="700">Tip drop (mm)</text>
+<circle cx="167.0" cy="322.9" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="175.0" cy="318.85" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="183.0" cy="318.85" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="191.0" cy="322.9" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<path d="M159.0 320.875h40" stroke="#183644" stroke-width="3.6"/>
+<circle cx="311.0" cy="302.65" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="319.0" cy="298.6" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="327.0" cy="298.6" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="335.0" cy="294.55" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<path d="M303.0 298.6h40" stroke="#183644" stroke-width="3.6"/>
+<circle cx="455.0" cy="262.15" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="463.0" cy="258.1" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="471.0" cy="258.1" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="479.0" cy="254.05" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<path d="M447.0 258.1h40" stroke="#183644" stroke-width="3.6"/>
+<circle cx="599.0" cy="201.4" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="607.0" cy="193.3" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<circle cx="615.0" cy="189.25" r="4.0" fill="white" stroke="#176874" stroke-width="2"/>
+<path d="M623.0 121.5l7 7-7 7-7-7Z" fill="white" stroke="#8b4a2d" stroke-width="2"/>
+<path d="M634.0 128.5h18" stroke="#8b4a2d"/><text x="657.0" y="132.5" font-size="14">Clamp slip</text>
+<path d="M591.0 178.1125h40" stroke="#183644" stroke-width="3.6"/>
+<circle cx="134" cy="96" r="4" fill="white" stroke="#176874" stroke-width="2"/><text x="150" y="101" font-size="14">Each trial, spread sideways</text>
+<path d="M120 119h29" stroke="#183644" stroke-width="3.6"/><text x="157" y="124" font-size="14">Mean of four trials</text>
+</g></svg>

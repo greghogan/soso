@@ -1,0 +1,95 @@
+{
+  "sources": [
+    {
+      "id": "R01",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B5–B10, Boomilever, §§1–7",
+      "note": "Competition and construction requirements, apparatus, scoring, and materials."
+    },
+    {
+      "id": "R02",
+      "title": "Division B rule clarification entries",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Boomilever – Div B; October 1, 2026",
+      "note": "Laser-cut wood parts are permitted; material and construction requirements still apply."
+    },
+    {
+      "id": "R03",
+      "title": "Official rules corrections",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "locator": "2027 season",
+      "note": "Recheck for updates before competition."
+    },
+    {
+      "id": "R04",
+      "title": "Boomilever B event resources",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/boomilever-b",
+      "locator": "2027 overview and template",
+      "note": "The official template and build videos are separate resources; no template is reproduced here."
+    },
+    {
+      "id": "R05",
+      "title": "Eye protection policy",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/eye-protection",
+      "locator": "Category B",
+      "note": "Impact-rated eyewear and acceptable coverage."
+    },
+    {
+      "id": "R06",
+      "title": "2027 Boomilever template",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/BoomileverTemplate2027.NoDates.pdf",
+      "locator": "Sheets 1–6",
+      "note": "Side and plan fixture views and the official assembly outline. The guide uses its own practice datums."
+    },
+    {
+      "id": "R07",
+      "title": "2027 Boomilever B/C team checklist",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/scoresheets",
+      "locator": "Tech & Engineering · Boomilever B · October 20 checklist",
+      "note": "Check-in, supported load estimate, construction, bonus and scoring checks."
+    },
+    {
+      "id": "R08",
+      "title": "2027 Science Olympiad Boomilever Template Build & Test, revision C",
+      "author": "Science Olympiad TV",
+      "publication_date": "July 15, 2026",
+      "url": "https://www.youtube.com/watch?v=S4ldQFfr75U",
+      "locator": "3:31 and 3:57 assembly, 5:37 alignment, 8:30 and 8:55 Division B tests",
+      "note": "Two displayed Division B results and distinct fracture locations. The opening card identifies draft rules as the video's starting point."
+    },
+    {
+      "id": "S01",
+      "title": "Wood Handbook: Mechanical properties of wood",
+      "author": "USDA Forest Products Laboratory",
+      "url": "https://research.fs.usda.gov/treesearch/62244",
+      "publication_date": "2021",
+      "locator": "Chapter 5",
+      "note": "Anisotropy, variation, and the effects of defects and grain direction."
+    },
+    {
+      "id": "S02",
+      "title": "Wood Handbook: Wood adhesives",
+      "author": "USDA Forest Products Laboratory",
+      "url": "https://research.fs.usda.gov/treesearch/62250",
+      "publication_date": "2021",
+      "locator": "Chapter 10",
+      "note": "Surface fit, bonding, cure, and failure interpretation."
+    },
+    {
+      "id": "S03",
+      "title": "Engineering Statics: Trusses",
+      "author": "Daniel W. Baker and William Haynes",
+      "url": "https://engineeringstatics.org/Chapter_06-trusses.html",
+      "locator": "Chapter 6",
+      "note": "Idealized member forces, joint equilibrium, and the assumptions of pin-jointed truss models."
+    }
+  ]
+}

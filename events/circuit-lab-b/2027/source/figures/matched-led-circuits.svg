@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 330" role="img" aria-labelledby="title desc">
+<title id="title">Parallel LED branches compared with a series string</title>
+<desc id="desc">On the left each parallel branch has its own resistor and LED. On the right one resistor and two LEDs share a series path. All LEDs point from positive to negative rails.</desc>
+<rect width="690" height="330" fill="white"/>
+<defs>
+<g id="resistor"><path d="M0 -24v5l-8 5 16 5-16 5 16 5-16 5 16 5-8 5v8"/></g>
+<g id="led"><path d="M0 -21v8m-12 0h24L0 8zM-12 8h24M0 8v13M16 -5l13-13m-7 0h7v7M22 4l13-13m-7 0h7v7"/></g>
+</defs>
+<g fill="none" stroke="#173347" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M68 63h234M68 267h234M123 63v41m0 48v37m0 42v36M242 63v41m0 48v37m0 42v36"/>
+<use href="#resistor" transform="translate(123 128)"/><use href="#resistor" transform="translate(242 128)"/>
+<use href="#led" transform="translate(123 210)"/><use href="#led" transform="translate(242 210)"/>
+<path d="M411 63h211M411 267h211M508 63v21m0 48v22m0 42v14m0 42v15"/>
+<use href="#resistor" transform="translate(508 108)"/><use href="#led" transform="translate(508 175)"/><use href="#led" transform="translate(508 231)"/>
+</g>
+<g fill="#173347" font-family="sans-serif" font-size="16">
+<text x="42" y="69">+</text><text x="42" y="272">−</text><text x="385" y="69">+</text><text x="385" y="272">−</text>
+<text x="168" y="132">220 Ω</text><text x="283" y="132">220 Ω</text><text x="552" y="112">220 Ω</text>
+<text x="185" y="32" font-size="22" text-anchor="middle" font-weight="700">3.10 V · Parallel</text>
+<text x="520" y="32" font-size="22" text-anchor="middle" font-weight="700">4.80 V · Series</text>
+<text x="185" y="303" text-anchor="middle">One resistor per LED branch</text>
+<text x="520" y="303" text-anchor="middle">Same current through both LEDs</text>
+<circle cx="123" cy="63" r="4"/><circle cx="123" cy="267" r="4"/>
+<circle cx="242" cy="63" r="4"/><circle cx="242" cy="267" r="4"/>
+<circle cx="508" cy="63" r="4"/><circle cx="508" cy="267" r="4"/>
+</g>
+<path d="M345 30v280" stroke="#c4cdd3" stroke-width="2"/>
+</svg>

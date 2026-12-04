@@ -1,0 +1,15 @@
+{
+  "generated_illustrations": [
+    {
+      "path": "assets/illustrations/explore-watershed.jxl",
+      "sha256": "2122bdf1c014cb04df90c94fba84e30d97863766eac21d9321bcf90e58e56bf3",
+      "created": "2026-12-11",
+      "generator": "OpenAI image generation",
+      "reference_inputs": [],
+      "prompt": "Create one landscape 3:2 full bleed illustration for a high-end science textbook, no text or marks. An oblique aerial perspective looking upstream through a forested mountain watershed after a storm. Above, rain falls in narrow grey curtains over high ridges. Two distinct small headwater streams descend from separate wooded valleys at left and right, joining in a clean Y-shaped confluence near center, then a single broad gently meandering river flows toward the bottom foreground through a floodplain with a clearly detached crescent-shaped oxbow lake. Strong landform clarity, river flows downhill. No cutaway or buildings. Elegant precise painted natural history realism, luminous directional light, atmospheric depth, subtly textured true materials, refined limited palette of deep petrol shadow, teal and warm ochre sun, crystal clear structural edges, meticulous focal detail. Compose a unified specific scene all the way to the edges. No letters, captions, charts, border, frame, arrows, humans, numbers, logo or watermark.",
+      "modifications": "Lossless JPEG XL master. Matched decoded RGB bytes against the generated PNG. Numbered links are separate print and web overlays.",
+      "use": "Conceptual watershed. Some of the rain can enter the soil or return to the air.",
+      "visual_review": "2026-12-11. Examined the full source at 1536 × 1024. Use the schematic for reasoning about relationships only."
+    }
+  ]
+}

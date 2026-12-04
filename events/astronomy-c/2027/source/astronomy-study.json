@@ -1,0 +1,886 @@
+[
+  {
+    "id": "read-the-station",
+    "practice_id": "read-the-station-check",
+    "chapter": "From observation to evidence",
+    "title": "What did the instrument actually record?",
+    "deck": "Start each station by naming the observed quantity and the claim it can test.",
+    "panels": [
+      [
+        "An image is a measurement arranged on a grid",
+        "A telescope records counts in pixels over an exposure. After instrument corrections those counts can become calibrated brightnesses. A false-color image maps selected measurements to display colors. Read the filter, energy band, scale, orientation, and stretch before deciding what a feature represents. A stretched image can make faint structures visible without providing their calibrated fluxes."
+      ],
+      [
+        "Worked example",
+        "Two bright spots merge into one in a low-resolution X-ray image. A sharper image can locate them, while a time series can test for pulsations. Without a link between the timing and the positions, the measurement belongs to the blended field. At a FITS station, read the named header field and its unit. EXPTIME may be measured in seconds, while the displayed pixel scale comes from the world coordinate system. Zooming a display does not alter either quantity."
+      ],
+      [
+        "Team workflow",
+        "The 2027 event is approximately 50 minutes for up to two students. Read the quantities and units together, then divide independent questions. Record a claim followed by one measured clue and one important limitation. Rehearse with your permitted reference setup. The national clarification prohibits AI tools during competition. Save digital references offline and check the official rules for permitted devices and calculators."
+      ],
+      [
+        "What changed for 2027",
+        "The prior season followed stellar evolution from formation to destruction. This season puts those ideas inside normal and starburst galaxies and reintroduces galaxy rotation, Tully–Fisher distances, tidal interactions, and a new set of targets. Much of the radiation, stellar age, and binary reasoning transfers. The cover shows the Hubble view of M82 credited in the M82 timing lesson."
+      ]
+    ],
+    "question": "One FITS image is rendered with a linear stretch and a second with a logarithmic stretch. A faint halo appears only in the second. What could establish a real difference in halo brightness?",
+    "answer": "Compare calibrated data in the same band, with matching exposure treatment, units and sky-background subtraction. Changing the stretch by itself shows a display difference. Measure the same sky region and compare the uncertainty before claiming physical change.",
+    "sources": [
+      "rules",
+      "clarifications",
+      "practice",
+      "practice-key",
+      "fits",
+      "prior"
+    ]
+  },
+  {
+    "id": "thermal-radiation",
+    "practice_id": "thermal-radiation-check",
+    "chapter": "From observation to evidence",
+    "title": "Separate temperature, radius, and brightness",
+    "deck": "The shape of a thermal spectrum helps estimate temperature. Its total output also depends on area.",
+    "panels": [
+      [
+        "Read the peak with its units",
+        "A blackbody spectrum is an ideal thermal continuum. A hotter blackbody peaks at a shorter wavelength when plotted per unit wavelength. The numerical location of the peak is different on a plot per unit frequency. A real stellar spectrum contains lines and may be reddened by dust."
+      ],
+      [
+        "Account for the emitting area",
+        "A stellar surface emits energy per square meter at a rate proportional to the fourth power of effective temperature. Multiply by the area of a sphere for luminosity. Apparent flux then falls with distance as the light spreads over a growing sphere."
+      ],
+      [
+        "Worked example",
+        "At 5800 K the wavelength peak is about 500 nm. A star at 2900 K peaks near 1000 nm. If the cooler star has four times the radius, its surface area is 16 times greater while each square meter emits one sixteenth as much. Their idealized bolometric luminosities are equal."
+      ]
+    ],
+    "question": "An unresolved spectrum appears redder and the source appears fainter on a second observation. Give two explanations and an observation that could help separate them.",
+    "answer": "Cooling shifts a thermal peak redward and lowers surface emission at fixed radius. New or changing obscuration also preferentially suppresses short wavelengths. Compare temperature-sensitive line ratios or compare a relatively dust-insensitive infrared measurement with the optical decline before inferring cooling.",
+    "sources": [
+      "radiation",
+      "stars"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "\\lambda_{\\mathrm{peak}}=\\frac{b}{T},\\qquad L=4\\pi R^2\\sigma T^4,\\qquad F=\\frac{L}{4\\pi d^2}",
+        "mathml": "<msub><mi>λ</mi><mtext>peak</mtext></msub><mo>=</mo><mfrac><mi>b</mi><mi>T</mi></mfrac><mo>,</mo><mi>L</mi><mo>=</mo><mn>4</mn><mi>π</mi><msup><mi>R</mi><mn>2</mn></msup><mi>σ</mi><msup><mi>T</mi><mn>4</mn></msup><mo>,</mo><mi>F</mi><mo>=</mo><mfrac><mi>L</mi><mrow><mn>4</mn><mi>π</mi><msup><mi>d</mi><mn>2</mn></msup></mrow></mfrac>"
+      }
+    ]
+  },
+  {
+    "id": "lines-and-motion",
+    "practice_id": "lines-and-motion-check",
+    "chapter": "From observation to evidence",
+    "title": "Read what a line says about gas",
+    "deck": "Line identity, displacement, width, and strength answer different questions.",
+    "panels": [
+      [
+        "How the line forms",
+        "A cooler layer in front of a bright continuum can absorb photons at transition wavelengths. Excited low-density gas can emit at those wavelengths. Ionization and excitation depend on temperature and density. Hydrogen Balmer lines are strongest near type A among normal main-sequence stars, even though much hotter O stars also contain hydrogen."
+      ],
+      [
+        "Use several lines to separate causes",
+        "A consistent fractional displacement across identified lines suggests radial motion or redshift. Width can reflect thermal motion, rotation, turbulence, pressure, the instrument, or blends. Compare more than one line and use the instrumental resolution before interpreting a width. Check which wavelength frame the prompt gives."
+      ],
+      [
+        "Worked example",
+        "For an identified H-alpha rest wavelength of 656.3 nm and observed wavelength 658.3 nm, the fractional difference is about 0.00305. For a nonrelativistic radial Doppler shift this corresponds to recession at about 910 km/s. A redshift measurement alone does not identify the reason for motion."
+      ]
+    ],
+    "question": "Two galaxy spectra cover the same emission line. One shows opposite shifts on either side of the galaxy and the other shows a uniform redshift. Which evidence supports rotation, and what velocity still needs to be removed?",
+    "answer": "Opposite shifts about the galaxy’s center support rotation. Subtract the systemic velocity of the galaxy before treating the residual shifts as orbital motion. Account for inclination before interpreting the residual as the full tangential speed.",
+    "sources": [
+      "radiation",
+      "stars",
+      "m31-rotation"
+    ]
+  },
+  {
+    "id": "counts-to-flux",
+    "practice_id": "counts-to-flux-check",
+    "chapter": "From observation to evidence",
+    "title": "Turn an aperture count into a flux estimate",
+    "deck": "Subtract sky background and carry the exposure, energy band, and units through the calculation.",
+    "panels": [
+      [
+        "Make the same measurement on source and background",
+        "Use a region that encloses the object and a nearby control region in the same exposure and energy range. Count events in both. Scale the background counts by the ratio of usable source and background areas. Exposure maps, flagged pixels, overlaps, and a structured background can complicate the simple area scaling. Keep track of which correction the analysis tool has already applied."
+      ],
+      [
+        "Worked example with practice data",
+        "An X-ray source aperture contains 360 counts over 25 square arcseconds. A nearby aperture contains 200 counts over 100 square arcseconds. The source aperture contains an estimated 50 background counts, leaving 310 net counts. The 20.0 ks exposure gives 0.0155 count/s. If the specified conversion is 2.0 × 10^-11 erg per square centimeter per count, the energy flux is about 3.1 × 10^-13 erg per square centimeter per second."
+      ],
+      [
+        "Choose what the data can support",
+        "The conversion depends on the energy band, instrument response, and assumed spectrum. A calibrated flux and an independent distance permit a luminosity estimate under an isotropic-emission assumption. Nearby, unresolved sources can still contribute to the aperture. The FITS workflow in the national practice packet shows how a measurement can be tested against an independent analysis."
+      ]
+    ],
+    "question": "Keep the original count numbers, but assume the usable background area was 50 square arcseconds. Recompute net counts and flux. Which step changes, and why?",
+    "answer": "The background scale is 25/50 rather than 25/100. Subtract 100 counts, leaving 260. The new count rate is 0.0130 count/s and the flux is 2.6 × 10^-13 erg per square centimeter per second. The exposure and conversion stay fixed in this example. The smaller control area implies a greater background count density for the same 200 counts.",
+    "sources": [
+      "fits",
+      "practice",
+      "practice-key",
+      "m82-map"
+    ]
+  },
+  {
+    "id": "hr-diagram",
+    "practice_id": "hr-diagram-check",
+    "chapter": "Lives and populations of stars",
+    "title": "Read an H–R diagram in both directions",
+    "deck": "Stars can have the same temperature and radically different luminosities.",
+    "panels": [
+      [
+        "Find the axis conventions",
+        "On a Hertzsprung–Russell (H–R) diagram, temperature usually increases to the left. The vertical axis may show luminosity rising upward or absolute magnitude decreasing upward. A color–magnitude diagram places a filter difference on the horizontal axis. Among similar spectra, a larger blue-minus-red magnitude usually means a redder color. Dust can increase that color while making the star fainter."
+      ],
+      [
+        "Worked example",
+        "Two stars have the same temperature and differ in luminosity by a factor of 100. The more luminous star must have ten times the radius if both can be described by the same thermal surface flux. A cool, luminous upper-right object can be large. A hot, dim lower-left object can be a white dwarf."
+      ],
+      [
+        "Read a population",
+        "An isochrone predicts where equal-age stars of different masses lie for a given composition. A track follows one star over time. In a coeval cluster, the mass at the turnoff tends to decrease with age. An old turnoff is typically fainter when the distance, composition, and extinction are controlled."
+      ]
+    ],
+    "question": "Two open clusters have the same composition and distance, with negligible extinction. One has a brighter, bluer turnoff. Which is probably younger? Give a way the inference could fail in a messier field.",
+    "answer": "The brighter, bluer turnoff usually means the cluster is younger because more massive stars remain on its main sequence. Unresolved equal-brightness binaries sit about 0.75 mag brighter than a single star of the same component color. Foreground stars, differential reddening or unequal metallicity can also distort the comparison.",
+    "sources": [
+      "stars",
+      "hr",
+      "evolution",
+      "terzan"
+    ]
+  },
+  {
+    "id": "stellar-evolution",
+    "practice_id": "stellar-evolution-check",
+    "chapter": "Lives and populations of stars",
+    "title": "Follow the core through a star’s life",
+    "deck": "Fuel, gravity, and mass make different paths through the same diagram.",
+    "panels": [
+      [
+        "The main sequence is a physical state",
+        "A main-sequence star fuses hydrogen in its core. Gravity and the outward pressure gradient approximately balance. Higher-mass stars have more fuel but usually consume it much faster. A simple lifetime estimate divides available fuel by luminosity, with the usable fuel fraction and changing luminosity treated as caveats."
+      ],
+      [
+        "Low- and high-mass paths diverge",
+        "After core hydrogen depletion the core contracts, shell burning develops, and the envelope expands. A Sun-like star can fuse helium, lose its envelope, and leave a cooling white dwarf. Massive stars can burn successive fuels. If an iron-group core loses support, collapse can leave a neutron star or black hole. Binary mass exchange can change the envelope, core growth, and final remnant."
+      ],
+      [
+        "Worked example",
+        "In an illustrative pair, a star has twice the available fuel of another and ten times its luminosity. The constant-output estimate gives about one fifth the lifetime. Young clusters with luminous short-lived OB stars therefore imply recent star formation, even when older low-mass stars dominate the number count."
+      ]
+    ],
+    "question": "A galaxy contains numerous low-mass red stars and several clusters containing newly formed O stars. Is the galaxy necessarily young? What would constrain when it formed most of its stars?",
+    "answer": "The O stars establish recent formation in those clusters. The red stars alone may reflect ordinary long-lived low-mass stars, evolved giants, dust or some combination. A resolved color–magnitude diagram or appropriately modeled integrated spectra can constrain the distribution of ages. Recent activity and the age of the galaxy are separate questions.",
+    "sources": [
+      "evolution",
+      "remnants",
+      "hr"
+    ]
+  },
+  {
+    "id": "variables-and-phase",
+    "practice_id": "variables-and-phase-check",
+    "chapter": "Lives and populations of stars",
+    "title": "Find a clock in uneven observations",
+    "deck": "A period organizes observations by phase, even when the observations miss some cycles.",
+    "panels": [
+      [
+        "Compare mechanisms",
+        "Cepheids and RR Lyrae expand and contract because opacity changes in partially ionized stellar layers help drive pulsations. Classical Cepheids generally trace younger populations. RR Lyrae usually trace old populations and typically pulsate on shorter timescales. Calibrate luminosity using the right class, mode, band and, where required, metallicity. An eclipsing binary instead changes apparent light when one star blocks the other."
+      ],
+      [
+        "Worked example",
+        "Predict where a point 44 days after the chosen reference belongs on a folded light curve for a 30-day trial period. Subtract one whole cycle to get 14 days and divide by 30. Its phase is about 0.47. A good period aligns points from different cycles and remains plausible under reasonable changes to the observing sample."
+      ],
+      [
+        "Test the sampling",
+        "A gap in observations can hide a peak. Regular observing intervals can create aliases. On a magnitude plot, lower magnitude means a brighter star. For Andromeda’s classical Cepheid V1, the AAVSO and Hubble project reports a 31.4-day cycle. The companion plot provides an independent way to read the pattern."
+      ],
+      [
+        "Try two periods on measured data",
+        "The second exhibit folds 152 Cousins R observations on two periods. The 28-day trial mixes observations from different parts of the cycle. The 31.4-day trial brings many observations into a sharper rise and slower decline. Use all plotted points to judge the recurring shape, and check whether the turn near phase zero wraps across the right edge. The offline activity adds a third period and reports the scatter within phase bins."
+      ]
+    ],
+    "question": "A repeating curve has two dips of unequal depth separated by half the longer repeating interval. Why would folding on the shorter interval fail, and what is the likely source?",
+    "answer": "The short folding period places the deep and shallow dips at the same phase, increasing scatter or creating two levels. The longer interval keeps the two events distinct. Unequal eclipses are consistent with two stars that differ in their surface brightness or in how much light each eclipse blocks.",
+    "sources": [
+      "distance",
+      "v1",
+      "v1-research"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/opo1115e.jpg",
+        "source_id": "astro-c-opo1115e",
+        "caption": "Andromeda V1. Points are individual AAVSO observations, stars mark selected Hubble visits, and the smooth line shows the 31.4-day pattern. Use the dates and spacing to read the period. The vertical scale is qualitative in this exhibit.",
+        "alt": "Several cycles in the observed brightness of Andromeda V1, with AAVSO data points and four Hubble visits.",
+        "after_panel": 2,
+        "width_pt": 370,
+        "height_pt": 245,
+        "print_width_pt": 333
+      },
+      {
+        "file": "assets/diagrams/v1-fold-comparison.svg",
+        "caption": "The same 152 observed Cousins R magnitudes on two trial periods. These positions are digitized from Templeton et al., Figure 1. Observer offsets remain, so the fold includes real scatter.",
+        "alt": "Two phase plots compare a broad scatter at 28 days and a clearer repeating rise and fall at 31.4 days.",
+        "after_panel": 3,
+        "width_pt": 470,
+        "height_pt": 181,
+        "print_width_pt": 400
+      }
+    ]
+  },
+  {
+    "id": "terzan-populations",
+    "practice_id": "terzan-populations-check",
+    "chapter": "Lives and populations of stars",
+    "title": "Separate two turnoffs in Terzan 5",
+    "deck": "Filter out likely interlopers and correct for variable dust before fitting ages.",
+    "panels": [
+      [
+        "Make the comparison fair",
+        "Terzan 5 lies toward the dusty Galactic bulge. Use proper motions to identify likely members and make spatially varying extinction corrections before comparing sequences. Infrared filters help recover stars that optical data miss. In the diagram, each point is one selected star. The horizontal axis is the difference in two near-infrared magnitudes. The vertical magnitude increases downward."
+      ],
+      [
+        "Read the observations before the fitted curves",
+        "In the left panel, find the brighter, upper turnoff selection near magnitude 18.3–18.7 and the fainter, lower selection extending to magnitude 19.5. The right panel overlays models on the same observations. Zullo and colleagues fit ages of about 4.7 and 12.5 Gyr for these two principal populations. The ages depend on the stellar models, composition, extinction, and distance assumptions."
+      ],
+      [
+        "Cross-check a second kind of evidence",
+        "Different sequences at a common distance can suggest different formation epochs, but age and chemical abundance can both shift the diagram. Compare spectroscopic abundances, proper motions, and repeated photometric results. The paper also investigates additional candidate younger components using fainter-population selection and model fitting."
+      ]
+    ],
+    "question": "An uncorrected optical diagram shows a broad stripe slanting toward fainter, redder values. How could variable dust mimic population differences, and what would a stronger multi-population claim require?",
+    "answer": "Dust moves stars to fainter and generally redder values, and varying dust moves them by different amounts. Compare likely members using proper motions and extinction-corrected photometry, preferably with less dust-sensitive bands. Look for distinct turnoff and subgiant structures and corroborate with abundances. A wide stripe alone can be explained by uneven dust and crowding.",
+    "sources": [
+      "terzan",
+      "hr"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/terzan5-cmd-figure8.png",
+        "source_id": "astro-c-terzan-cmd",
+        "caption": "Observed Webb photometry from Zullo et al., Figure 8. Left shows the upper and lower fitting selections. Right shows the same points and two age models. In grayscale follow the vertical separation of the turnoff regions in the left panel.",
+        "alt": "Two near-infrared color–magnitude panels with two adjacent turnoff selections at different heights and corresponding fitted model curves.",
+        "after_panel": 0,
+        "width_pt": 470,
+        "height_pt": 232,
+        "print_width_pt": 443
+      }
+    ]
+  },
+  {
+    "id": "distances-and-dust",
+    "practice_id": "distances-and-dust-check",
+    "chapter": "The distance ladder",
+    "title": "Choose the rung and handle its error",
+    "deck": "Geometric distances, calibrated luminosities, and redshifts rely on different assumptions.",
+    "panels": [
+      [
+        "Parallax is a displacement",
+        "Annual parallax is half the full angular displacement along the major axis of the parallactic pattern when comparing opposing orbital phases. Proper motion is a secular drift across the sky. Fit the drift and the repeating annual displacement. In arcseconds, the inverse of a precise positive parallax is a distance in parsecs. Low signal-to-noise measurements require a statistical distance estimate."
+      ],
+      [
+        "Match the band and standard",
+        "Absolute magnitude is the apparent magnitude a source would have at 10 pc under the same band convention. A spectroscopic distance estimates absolute magnitude from spectral type and luminosity class or a calibrated model. Deduct extinction from the observed apparent magnitude before solving. A giant and a dwarf can have similar temperatures but different absolute magnitudes."
+      ],
+      [
+        "Gaia readback",
+        "The Gaia catalog gives Proxima Centauri a parallax of 768.0665 ± 0.0499 mas, as listed by SIMBAD. Inverting gives about 1.302 pc. The formal error propagates to about 0.000085 pc. This is the effect of the quoted random parallax uncertainty. It does not include a parallax zero-point correction or additional systematic uncertainty."
+      ],
+      [
+        "Worked example with uncertainty",
+        "A star has parallax 4.0 ± 0.2 milliarcseconds after correction. Convert to 0.0040 arcseconds. The distance is about 250 pc and its first-order fractional uncertainty is 0.2/4.0 = 5%, about 13 pc. A photometric check with m = 10.3, M = 3.0 and A = 0.3 yields a true modulus of 7.0 and approximately 251 pc. These illustrative estimates agree."
+      ]
+    ],
+    "question": "A star with m = 14.2 and A = 0.7 has plausible M values of +4.5 for a dwarf and +0.5 for a giant. Find both distance moduli and explain which auxiliary measurement is most useful.",
+    "answer": "The dwarf modulus is 9.0, giving about 631 pc. The giant modulus is 13.0, giving about 3981 pc. A luminosity-class diagnostic sensitive to surface gravity, or a reliable geometric parallax, can discriminate. An additional uncorrected color alone could mix temperature with dust.",
+    "sources": [
+      "distance",
+      "stars",
+      "proxima"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "d_{\\mathrm{pc}}=\\frac{1}{p_{\\mathrm{arcsec}}},\\qquad \\mu_0=m-A-M=5\\log_{10}\\!\\left(\\frac{d}{10\\,\\mathrm{pc}}\\right)",
+        "mathml": "<msub><mi>d</mi><mtext>pc</mtext></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>p</mi><mtext>arcsec</mtext></msub></mfrac><mo>,</mo><msub><mi>μ</mi><mn>0</mn></msub><mo>=</mo><mi>m</mi><mo>−</mo><mi>A</mi><mo>−</mo><mi>M</mi><mo>=</mo><mn>5</mn><msub><mi>log</mi><mn>10</mn></msub><mo>(</mo><mfrac><mi>d</mi><mrow><mn>10</mn><mtext> pc</mtext></mrow></mfrac><mo>)</mo>"
+      }
+    ]
+  },
+  {
+    "id": "distances-with-variables",
+    "practice_id": "distances-with-variables-check",
+    "chapter": "The distance ladder",
+    "title": "Turn a variable or explosion into a distance",
+    "deck": "Use a calibration only in the band and source class for which it was established.",
+    "panels": [
+      [
+        "Period and calibrated brightness",
+        "A period–luminosity relation gives the absolute magnitude of a correctly classified variable in a named band. For a common Cepheid calibration the slope is negative, so longer-period classical Cepheids have smaller absolute magnitudes. RR Lyrae often use an infrared period–luminosity–metallicity relation or an optical metallicity calibration. Read what the supplied relation actually uses."
+      ],
+      [
+        "The next rung uses a host distance",
+        "Type Ia supernovae are thermonuclear explosions of white dwarfs. Their peak luminosities are standardized using light-curve shape and color within a specified calibration. A host with a separately measured distance can anchor the supernova absolute scale. A calibrated explosion in a farther host can then extend the ladder."
+      ],
+      [
+        "Worked example using NGC 4536",
+        "Hatt and colleagues measured the red-giant branch tip at F814W apparent magnitude 27.02. Subtract 0.03 mag of extinction and the absolute magnitude −4.00. The true modulus is 30.99, giving 15.8 Mpc. The article reports 0.2 Mpc statistical and 0.4 Mpc systematic uncertainty. The near agreement with an earlier Cepheid determination depends on calibration, crowding and extinction treatment."
+      ]
+    ],
+    "question": "Use the measured host modulus of 30.99. If a practice supernova in that host has standardized, extinction-corrected peak apparent magnitude 11.80 in a specific band, what absolute magnitude does it imply? How far away is a matching event of corrected apparent magnitude 16.80?",
+    "answer": "Its absolute magnitude is 11.80 − 30.99 = −19.19. The second event is five magnitudes fainter, so it is ten times as far away, about 158 Mpc. The peak magnitudes for this question are practice values. The result assumes comparable standardized luminosities and the same band convention.",
+    "sources": [
+      "distance",
+      "ladder",
+      "ngc4536",
+      "remnants"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/potw1715a.jpg",
+        "source_id": "astro-c-potw1715a",
+        "caption": "NGC 4536. This optical Hubble portrait shows the structured disk. The distance exercise uses separate halo photometry, where crowding and dust are easier to manage.",
+        "alt": "Inclined spiral NGC 4536 with a bright center, patchy spiral arms, and dust.",
+        "after_panel": 1,
+        "width_pt": 365,
+        "height_pt": 195
+      }
+    ]
+  },
+  {
+    "id": "rotation-distance",
+    "practice_id": "rotation-distance-check",
+    "chapter": "The distance ladder",
+    "title": "Use rotation or redshift with their own limits",
+    "deck": "Line width has a geometrical correction. Recession has a reference frame and peculiar motions.",
+    "panels": [
+      [
+        "Tully–Fisher starts with a spiral’s rotation",
+        "The relation calibrates a spiral’s rotation scale against luminosity or baryonic mass. A full symmetric line width spans both sides. With a simple thin disk and stated conventions, divide width by twice the sine of the inclination to estimate the circular speed. A face-on galaxy has a small projected width, so inclination errors can dominate. Apply any correction only once."
+      ],
+      [
+        "Hubble’s law is a low-redshift tool",
+        "At low redshift, recession speed can be approximated by the speed of light times redshift. Dividing by the supplied Hubble constant estimates distance in the Hubble flow. Nearby peculiar velocities can be large compared with recession, and at higher redshift the distance definition and cosmological model matter."
+      ],
+      [
+        "Worked example",
+        "A disk with full width 346 km/s and inclination 60° gives about 200 km/s. A calibration that assigns M = −20.4, combined with corrected m = 13.1, yields modulus 33.5 and an approximate distance of 50 Mpc. A separate redshift of 0.012 gives roughly 51 Mpc with a Hubble constant of 70 km/s/Mpc. Close agreement is a consistency check under these example assumptions."
+      ]
+    ],
+    "question": "A nearby galaxy is blueshifted while another at z = 0.020 is in the Hubble flow. Explain why the first redshift cannot supply its distance by Hubble’s law. Estimate the distance to the second for a Hubble constant of 70 km/s/Mpc.",
+    "answer": "Nearby motion through the Local Group can dominate recession. A negative Hubble-law distance is evidence that the assumed use of the relation fails. For the more distant example, speed is about 6000 km/s and distance is approximately 86 Mpc. The estimate assumes small redshift and neglects peculiar velocity.",
+    "sources": [
+      "ladder",
+      "galaxies",
+      "m31-rotation"
+    ]
+  },
+  {
+    "id": "binary-orbits",
+    "practice_id": "binary-orbits-check",
+    "chapter": "Motion and gravity",
+    "title": "Use the separation, not one star’s orbit",
+    "deck": "Kepler’s third law links period and total mass when the semimajor axis is the relative orbit.",
+    "panels": [
+      [
+        "Start with the center of mass",
+        "The more massive star travels closer to the barycenter. The two distances from the barycenter add to the separation at a given instant. For elliptical orbits, use the semimajor axis of the relative orbit. Kepler’s second law expresses equal area in equal time, so an eccentric orbit moves fastest near periastron."
+      ],
+      [
+        "Connect to observation",
+        "An astrometric binary can give the angular size of the relative orbit. Multiply angular semimajor axis in arcseconds by distance in parsecs to get AU after fitting projection. In a double-lined spectroscopic binary, the smaller radial-velocity amplitude belongs to the more massive star. Inclination limits the masses recovered without independent geometry."
+      ],
+      [
+        "Worked example",
+        "The relative orbit measures 4 AU and the period is 4 years. In solar-system units the total mass is 4³/4² = 4 solar masses. If the secondary’s radial-velocity amplitude is three times the primary’s, the mass ratio is 3:1 and the stars have 3 and 1 solar masses."
+      ]
+    ],
+    "question": "A circular binary has a relative separation of 6 AU and period 6 years. The primary’s orbit about the barycenter has radius 2 AU. Find both masses, and explain what goes wrong if you use 2 AU in Kepler’s law.",
+    "answer": "The total is 6³/6² = 6 solar masses. The secondary’s radius is 4 AU, so the primary is twice as massive as the secondary. The masses are 4 and 2 solar masses. Putting 2 AU into the total-mass equation uses the primary’s orbit in place of the relative semimajor axis.",
+    "sources": [
+      "orbits"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 0,
+        "tex": "M_1+M_2=\\frac{4\\pi^2 a^3}{G P^2},\\qquad M_1a_1=M_2a_2",
+        "mathml": "<msub><mi>M</mi><mn>1</mn></msub><mo>+</mo><msub><mi>M</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>4</mn><msup><mi>π</mi><mn>2</mn></msup><msup><mi>a</mi><mn>3</mn></msup></mrow><mrow><mi>G</mi><msup><mi>P</mi><mn>2</mn></msup></mrow></mfrac><mo>,</mo><msub><mi>M</mi><mn>1</mn></msub><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><msub><mi>M</mi><mn>2</mn></msub><msub><mi>a</mi><mn>2</mn></msub>"
+      }
+    ]
+  },
+  {
+    "id": "andromeda-rotation",
+    "practice_id": "andromeda-rotation-check",
+    "chapter": "Motion and gravity",
+    "title": "Read the shape of a measured rotation curve",
+    "deck": "Neutral hydrogen gives a tracer of motion beyond the most prominent starlight.",
+    "panels": [
+      [
+        "From radio spectra to speed",
+        "Neutral hydrogen emits at a rest wavelength near 21 cm. Measure velocities across a disk, remove its systemic velocity, fit projection, and account for changes in disk orientation. A tilted-ring model describes patches at different radii with their own orientation. The approaching and receding halves can disagree because the galaxy departs from the simple model."
+      ],
+      [
+        "Worked reading of Andromeda",
+        "In Table 5, Chemin and colleagues report 264.4 ± 7.2 km/s at 11.80 kpc and 228.7 ± 1.7 km/s at 23.98 kpc. The spherical mass estimate grows by (23.98/11.80) × (228.7/264.4)², about 1.52. With all mass already interior to the first radius, the second speed would be only about 185 km/s. The quoted errors include the study’s treatment of differences between the two disk halves."
+      ],
+      [
+        "Distinguish the model from the result",
+        "A disk is flattened. An enclosed mass computed as r times v squared divided by G assumes spherical symmetry and is an order-of-magnitude guide here. Compare multiple tracers, approaching and receding solutions, gas and stellar mass models, and possible warps before treating fine features as real changes in the mass profile."
+      ]
+    ],
+    "question": "A fitted speed is 260 km/s at 12 kpc and 230 km/s at 24 kpc. By what factor does the spherical enclosed-mass estimate increase? Do these observations follow the prediction for a concentrated point mass?",
+    "answer": "The factor is (24/12) × (230/260)², about 1.56. If the enclosed mass were constant, the 24 kpc speed would be about 184 km/s. The decline in this example is shallower. The ratio uses a spherical approximation and is sensitive to the adopted gas geometry and measured velocity.",
+    "sources": [
+      "m31-rotation",
+      "orbits"
+    ],
+    "figures": [
+      {
+        "file": "assets/diagrams/m31-rotation.svg",
+        "width_pt": 465,
+        "height_pt": 219,
+        "after_panel": 0,
+        "caption": "Selected H I velocities and tabulated uncertainties from Chemin, Carignan and Foster (2009), Table 5. The dashed comparison assumes a point mass and matches the observed speed at 11.80 kpc.",
+        "alt": "Plot with measured black dots and uncertainty bars from 4 to 29 kpc. A dashed point-mass prediction falls more steeply beyond 12 kpc.",
+        "print_width_pt": 425
+      }
+    ]
+  },
+  {
+    "id": "m82-timing",
+    "practice_id": "m82-timing-check",
+    "chapter": "Compact objects and transients",
+    "title": "Find M82’s pulsar in a crowded field",
+    "deck": "Combine a fast clock in X-rays with a more sharply resolved map.",
+    "panels": [
+      [
+        "Two instruments answer different questions",
+        "NuSTAR’s observations found coherent pulsations near 1.37 s. Chandra separated sources within the central field and helped associate the pulsation with M82 X-2. The power spectrum measures excess variability power at a frequency and reports no sky position by itself. A bright source in the image need not be the source that varies."
+      ],
+      [
+        "Worked example",
+        "A peak near 0.73 Hz implies a period of roughly 1/0.73 = 1.37 s. A 2.5-day modulation of the pulse timing occurs on a much longer scale and gives evidence of orbital motion. Coherent spin pulsations and changing pulse arrival times support a magnetized neutron star accreting from a companion."
+      ],
+      [
+        "Avoid a luminosity shortcut",
+        "An ultraluminous X-ray source is defined observationally by its high inferred X-ray luminosity. It can contain a neutron star or a black hole. A high luminosity alone neither identifies the mass scale nor measures how isotropic the emission is. Distinguish X-2 from nearby X-1 and from SN 2014J."
+      ]
+    ],
+    "question": "Suppose M82 X-1 is the brighter source in a sharp image, and the pulse signal strengthens while X-2 brightens even though X-1 stays nearly steady. Which source is favored, and what uncertainty remains?",
+    "answer": "X-2 is favored because its changes track the pulse evidence. A timing measurement with adequate localization, or corroboration from multiple well-aligned observations, makes the assignment stronger. A single blended timing data set cannot fix position or exclude other coincident changes.",
+    "sources": [
+      "m82-map",
+      "m82-pulse"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/18072.png",
+        "source_id": "astro-c-m82-xray-localization",
+        "caption": "A resolved X-ray view identifies distinct M82 sources. Use the marked positions when comparing an unresolved or lower-resolution timing observation.",
+        "alt": "M82 central X-ray field with labels for X-1 and X-2.",
+        "after_panel": 0,
+        "width_pt": 460,
+        "height_pt": 210,
+        "print_width_pt": 368
+      },
+      {
+        "file": "assets/observations/heic0604a.jpg",
+        "source_id": "astro-c-heic0604a",
+        "caption": "Optical view of the host galaxy. The bright filaments above and below the disk trace the starburst’s large-scale environment. The X-ray measurements are needed to study the compact sources.",
+        "alt": "Inclined M82 starburst galaxy with long red filaments above and below the disk.",
+        "after_panel": 2,
+        "width_pt": 345,
+        "height_pt": 165
+      }
+    ]
+  },
+  {
+    "id": "transients-and-echoes",
+    "practice_id": "transients-and-echoes-check",
+    "chapter": "Compact objects and transients",
+    "title": "Separate an explosion from the echo it illuminates",
+    "deck": "Station questions can show different dates, bands, and physical locations in one panel.",
+    "panels": [
+      [
+        "A thermonuclear event in a starburst host",
+        "SN 2014J was a Type Ia supernova in M82. A dusty host can dim and redden the direct light. Light that travels from the explosion to a dust sheet and then to an observer follows a longer path. That scattered light can arrive after direct light and appear as an arc around the sightline."
+      ],
+      [
+        "Worked comparison",
+        "In the image sequence the point source fades while the surrounding arc becomes apparent at larger projected separation. A light echo maps different dust geometry at later delays. Its apparent motion across the image is not a measurement of ejecta speed. The pre-explosion Hubble context view marks the later transient’s position without showing the explosion."
+      ],
+      [
+        "Worked calculation",
+        "An echo detected a year after the direct flash has traveled approximately one light-year farther in total. It does not follow that the illuminated dust is one light-year from the supernova. The indirect path has a segment from the supernova to the dust and another from the dust to the telescope. Only their sum relative to the direct path sets the delay."
+      ],
+      [
+        "Compare with a collapse remnant",
+        "A core-collapse explosion follows the loss of support of a massive stellar core. A thermonuclear Type Ia disrupts a white dwarf in the usual scenario. Spectra, rise and decline, remnants and host environment give different evidence. A galaxy type or one bright optical point cannot classify an explosion on its own."
+      ]
+    ],
+    "question": "A late-time arc lies farther from the explosion in projection on the second image. What observation would help distinguish scattered explosion light from a new unrelated emission nebula?",
+    "answer": "Compare the arc’s evolving position and its spectrum to an earlier spectrum of the supernova, allowing for wavelength-dependent scattering and dust. A coherent delay pattern centered near the original source supports an echo. A persistent unrelated nebula would have its own spectrum and would not generally follow that geometry.",
+    "sources": [
+      "echo",
+      "remnants"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/opo1742a.jpg",
+        "source_id": "astro-c-sn2014j-light-echo",
+        "caption": "Hubble imaging follows the changing echo around SN 2014J. Compare the dated panels, keeping the fading central point separate from the arc.",
+        "alt": "A context image of M82 and dated Hubble close-ups showing an arc around the transient position.",
+        "after_panel": 1,
+        "width_pt": 460,
+        "height_pt": 230,
+        "print_width_pt": 372
+      },
+      {
+        "file": "assets/diagrams/echo-geometry.svg",
+        "caption": "Schematic cross-section. The direct ray and the scattered ray start in the same flash. The scattered path is longer. At a later time, the light reaching the telescope can have scattered from a different part of the dust sheet.",
+        "alt": "A dashed direct path and a solid longer path via dust connect a supernova to a telescope.",
+        "after_panel": 2,
+        "width_pt": 440,
+        "print_width_pt": 435,
+        "height_pt": 155
+      }
+    ]
+  },
+  {
+    "id": "messengers",
+    "practice_id": "messengers-check",
+    "chapter": "Compact objects and transients",
+    "title": "Combine independent messengers for GW170817",
+    "deck": "Arrival, localization, and spectrum can each rule out different alternatives.",
+    "panels": [
+      [
+        "Follow the inspiral",
+        "A gravitational-wave chirp rises in frequency as a compact binary spirals inward. The waveform constrains combinations of masses and distance, with orientation and distance partly degenerate. A short gamma-ray burst can occur when a relativistic outflow is visible. Delayed optical and infrared emission can come from radioactive decay in freshly synthesized ejecta."
+      ],
+      [
+        "Worked evidence chain",
+        "For GW170817, gravitational-wave data supported a neutron-star binary. A short gamma-ray burst arrived about 1.7 s after the merger signal. Optical identification in NGC 4993 improved the location and provided a host association. The fading and color evolution supported a kilonova interpretation."
+      ],
+      [
+        "Choose the channel",
+        "Gamma rays can trace prompt high-energy events, X-rays can trace hot gas and accretion, UV can reveal hot young stars, and IR can uncover obscured stellar populations. Radio observations include spectral-line gas measurements and synchrotron emission. Neutrinos probe some particle interactions or stellar collapses. Charged cosmic rays are deflected, so their arrival direction does not usually locate one nearby source directly."
+      ]
+    ],
+    "question": "In a future event, a gravitational-wave source has a broad sky localization and no detected short gamma-ray burst. Can a neutron-star merger still be plausible? What follow-up would improve the inference?",
+    "answer": "Yes. A gamma-ray jet may point away from the observer, and instrument coverage or sensitivity may be limited. Inspect waveform mass constraints, search the gravitational-wave localization for a fading optical/IR transient, and check its spectrum, color evolution and host. A nondetection constrains only the observable emission under the actual data limits.",
+    "sources": [
+      "gw",
+      "remnants"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/heic1717a.jpg",
+        "source_id": "astro-c-heic1717a",
+        "caption": "Optical follow-up places the transient in the field of NGC 4993. The host image and the gravitational waveform answer complementary questions.",
+        "alt": "Hubble photograph of NGC 4993 and the transient position.",
+        "after_panel": 1,
+        "width_pt": 460,
+        "height_pt": 210
+      }
+    ]
+  },
+  {
+    "id": "galaxy-context",
+    "practice_id": "galaxy-context-check",
+    "chapter": "Galaxies and their histories",
+    "title": "Distinguish shape from the rate of star formation",
+    "deck": "Inclination and wavelength affect what is visible. Starburst is a statement about activity.",
+    "panels": [
+      [
+        "Recognize a galaxy’s components",
+        "A disk can contain arms, dust, and a thin or thick stellar component. A central bulge is concentrated around the nucleus. A halo can contain old stars, streams and globular clusters. The view can be face-on, edge-on, or somewhere between. A smooth spheroid in one image can hide a disk in another band or on a different scale."
+      ],
+      [
+        "Worked comparison",
+        "Compare M31’s inclined disk and dusty structure with the prominent dust lane and bright central region of the Sombrero Galaxy. The dark lane traces obscuration along the line of sight. It is not an empty gap. Faint halo populations lie outside the strongest disk light and require exposures or tracers that can recover them."
+      ],
+      [
+        "Measure activity",
+        "A starburst forms stars unusually rapidly relative to an appropriate comparison such as its typical history or mass. H-alpha requires ionization from short-lived stars in the common star-formation interpretation, UV traces young stars over a broader interval, and dust reradiates absorbed light in the infrared. Background, obscuration, or an active nucleus can complicate single-band estimates."
+      ]
+    ],
+    "question": "One galaxy has faint observed UV emission and bright far infrared emission. Another has bright UV and weak infrared. Can you rank their star-formation rates from those statements?",
+    "answer": "The first could hide young stars behind dust, while the second may let more UV escape. Combine calibrated tracers with distance and extinction treatment, and check whether old stars or an active nucleus heat the dust. Apparent brightness rankings in two bands do not uniquely rank intrinsic star formation.",
+    "sources": [
+      "galaxies",
+      "stars"
+    ],
+    "compare_figures": "Compare how the disk crosses the line of sight",
+    "figures": [
+      {
+        "file": "assets/observations/heic2501a.jpg",
+        "source_id": "astro-c-heic2501a",
+        "caption": "M31. A wide Hubble mosaic samples the bright inclined disk and dust lanes; the halo extends beyond this footprint.",
+        "alt": "Inclined resolved spiral disk of Andromeda.",
+        "after_panel": 1,
+        "width_pt": 230,
+        "height_pt": 210
+      },
+      {
+        "file": "assets/observations/heic2506a.jpg",
+        "source_id": "astro-c-heic2506a",
+        "caption": "M104. A dense dust lane crosses the bright central region in the nearly edge-on view.",
+        "alt": "Sombrero Galaxy with a nearly horizontal dark dust lane.",
+        "after_panel": 1,
+        "width_pt": 230,
+        "height_pt": 210
+      }
+    ]
+  },
+  {
+    "id": "tidal-tails-and-rings",
+    "practice_id": "tidal-tails-and-rings-check",
+    "chapter": "Galaxies and their histories",
+    "title": "Read an encounter at more than one scale",
+    "deck": "Tails, bridges, rings, and winds can each be extended, but their geometry and gas motions tell different stories.",
+    "panels": [
+      [
+        "Tides act differentially",
+        "During a close encounter the companion’s gravitational pull is stronger on the nearer side. Orbital motion and tidal forces can stretch stars and gas into tails, draw bridges between bodies, and perturb spirals. Gas can shock and compress where streams converge, which can trigger star formation."
+      ],
+      [
+        "Worked comparison",
+        "The Antennae central view shows a dusty overlap region and bright young clusters. A field wide enough to show both tails addresses the extent of the interaction. Arp 147 and the Cartwheel exhibit rings. A collisional model can launch an outward density wave when a galaxy passes near the disk center. Material is compressed along the wave even though individual stars need not travel radially with it."
+      ],
+      [
+        "Choose a test",
+        "Use morphology to propose alternatives and spectroscopy to test kinematics. A wind can rise out of the disk along its minor axis with ionized or hot gas. Tidal tails can carry stars and cold gas along encounter-driven paths. Ring systems can have multiple causes, so look for a plausible intruder, ring expansion, or a different dynamical pattern."
+      ]
+    ],
+    "question": "An optical image shows a blue ring around a galaxy. Design a two-observation test of a collisional interpretation and name one plausible alternative.",
+    "answer": "Measure velocities across the ring to look for coherent radial expansion in addition to rotation. Use wide-field imaging and a redshift for a candidate companion to test for an associated perturber. An internally driven ring associated with a bar is an alternative. A single blue ring establishes recent star formation better than it establishes the cause.",
+    "sources": [
+      "galaxies",
+      "antennae"
+    ],
+    "compare_figures": "Compare the Antennae at two scales",
+    "figures": [
+      {
+        "file": "assets/observations/heic0615a.jpg",
+        "source_id": "astro-c-heic0615a",
+        "caption": "Antennae central field. Compare the bright clustered regions and the dusty overlap; this footprint misses much of the tails.",
+        "alt": "Two interacting galaxies with bright cluster knots and dark overlapping dust.",
+        "after_panel": 1,
+        "width_pt": 230,
+        "height_pt": 210
+      },
+      {
+        "file": "assets/observations/heic0615c.jpg",
+        "source_id": "astro-c-heic0615c",
+        "caption": "Wider ground-based view. Look for the two extended tails leaving the center of the pair. The field is about 17.6 by 11.8 arcminutes.",
+        "alt": "Wide ground image of the Antennae with two long curved tails extending from the central interaction.",
+        "after_panel": 1,
+        "width_pt": 230,
+        "height_pt": 170
+      }
+    ]
+  },
+  {
+    "id": "andromeda-fields",
+    "practice_id": "andromeda-fields-check",
+    "chapter": "Galaxies and their histories",
+    "title": "Read a small field in Andromeda’s halo",
+    "deck": "A deep field can separate stars that the panoramic view blends together.",
+    "panels": [
+      [
+        "Use the footprint",
+        "The Hubble halo field spans only about 3.1 by 3.5 arcminutes. At an illustrative distance of 780 kpc, one arcminute is about 0.227 kpc, so the footprint is roughly 0.70 by 0.79 kpc in projection. A wider disk mosaic provides location and context, while the small field provides deeper individual measurements."
+      ],
+      [
+        "Worked interpretation",
+        "An enlarged halo field resolves relatively sparse stars and some background galaxies. A foreground Milky Way star, an M31 star and a distant galaxy can share the same projected region. Compare multiband photometry, source shapes and astrometry when selecting candidates. Training on one dense spiral-arm image will miss the visual context of sparse fields."
+      ],
+      [
+        "Link to population inference",
+        "To estimate the age distribution, measure a population color–magnitude diagram and account for completeness, foreground contaminants, and populations along the line of sight. A single prominent object does not establish the typical age."
+      ]
+    ],
+    "question": "Two exposures of the halo have the same footprint. The shorter exposure detects few objects near the older turnoff. How might it bias a population estimate?",
+    "answer": "It can preferentially miss faint older turnoff stars, changing the apparent ratio of populations. Estimate completeness as a function of color, magnitude and crowding, then compare the samples over a shared detection range or model the missing stars.",
+    "sources": [
+      "m31-halo",
+      "hr"
+    ],
+    "figures": [
+      {
+        "file": "assets/observations/opo0315a.jpg",
+        "source_id": "astro-c-opo0315a",
+        "caption": "Hubble ACS halo field. Look for resolved point sources and small background galaxies. The source records the 3.06 by 3.51 arcminute field.",
+        "alt": "Deep narrow image of M31’s halo containing many resolved stars and faint extended background galaxies.",
+        "after_panel": 0,
+        "width_pt": 266,
+        "height_pt": 210
+      }
+    ]
+  },
+  {
+    "id": "evidence-atlas",
+    "practice_id": "evidence-atlas-check",
+    "chapter": "Recognition and transfer",
+    "title": "Compare young-star and feedback signatures",
+    "deck": "The same sort of bright cluster can appear in very different environments.",
+    "panels": [
+      [
+        "Follow a companion in M51",
+        "M51 has a grand-design spiral next to the smaller NGC 5195. Map the companion, arm and bridge geometry before inferring an encounter. Spectroscopy helps determine how material moves. A single image does not select an orbit or date a close pass."
+      ],
+      [
+        "Contrast NGC 1569 and MCG+07-33-027",
+        "NGC 1569 is a dwarf starburst with bright clusters and arcs of ionized gas. Test collective stellar feedback with velocity structure or hot gas. The face-on spiral MCG+07-33-027 shows prominent star-forming structure with no close interacting companion in this field. The lack of one in the field rules out only the obvious interpretation the image can test."
+      ],
+      [
+        "Use the right scale",
+        "A short-lived ionizing tracer can locate recent activity, while longer-lived UV-bright stars trace a wider stretch of recent history. Use distance to turn angular radii into physical radii and estimate a timescale only after checking projected motion and uncertainty."
+      ]
+    ],
+    "question": "You see filaments and bright knots in NGC 1569. Name observable evidence that would strengthen an expanding-shell interpretation and evidence still needed to estimate an age.",
+    "answer": "A split emission line centered around the local systemic velocity on an arc, with a consistent spatial velocity pattern, supports expansion. Measure an angular radius, distance and expansion speed, and account for projection. Radius divided by speed gives an approximate timescale if strong acceleration or deceleration has not dominated.",
+    "sources": [
+      "galaxies"
+    ],
+    "compare_figures": "Find the bright knots and compare their environment",
+    "figures": [
+      {
+        "file": "assets/observations/heic0402a.jpg",
+        "source_id": "astro-c-heic0402a",
+        "caption": "NGC 1569. Resolved bright clusters sit among arcs and filaments. Kinematics would help test whether they are expanding.",
+        "alt": "Irregular dwarf starburst with bright central clusters and extended filamentary arcs.",
+        "after_panel": 1,
+        "width_pt": 235,
+        "height_pt": 160
+      },
+      {
+        "file": "assets/observations/potw1628a.jpg",
+        "source_id": "astro-c-potw1628a",
+        "caption": "MCG+07-33-027. The face-on spiral places the star-forming knots in a disk context.",
+        "alt": "Face-on spiral displaying knots in a disk.",
+        "after_panel": 1,
+        "width_pt": 235,
+        "height_pt": 160
+      },
+      {
+        "file": "assets/observations/heic0506a.jpg",
+        "source_id": "astro-c-heic0506a",
+        "caption": "M51. Identify which spiral arm leads toward its projected companion and which observations would test a physical encounter.",
+        "alt": "Grand-design spiral next to conspicuous companion with a distorted connecting region.",
+        "after_panel": 0,
+        "width_pt": 355,
+        "height_pt": 170
+      }
+    ]
+  },
+  {
+    "id": "ring-atlas",
+    "practice_id": "ring-atlas-check",
+    "chapter": "Recognition and transfer",
+    "title": "Discriminate three disturbed disks",
+    "deck": "Use the arrangement of rings, companions, and gas rather than one color cue.",
+    "panels": [
+      [
+        "Arp 143",
+        "The bright, asymmetric, roughly triangular star-forming part belongs to NGC 2445. Compare it with the smoother NGC 2444 companion. An encounter can compress gas unevenly, so star formation need not form a circle."
+      ],
+      [
+        "Arp 147 and Cartwheel",
+        "Arp 147 has a clumpy ring next to a smoother, near-edge-on companion. The Cartwheel has a strong outer ring, a small inner ring and radial spokes. Its composite combines infrared bands. Consult the filter key before assigning a temperature or material to the image colors."
+      ],
+      [
+        "Test alternatives rather than memorizing silhouettes",
+        "The existence of a ring does not alone distinguish a collision from an internally driven resonance. Combine a plausible companion orbit, coherent ring expansion and evidence for current star formation. Distinguish the speed of the propagating pattern from motions of individual stars."
+      ]
+    ],
+    "question": "A field shows a clumpy ring and a smoother object to the side. Which roster example best fits? Give a second cue to distinguish it from the Cartwheel.",
+    "answer": "Arp 147 is the stronger match. Its side-by-side ring and smooth near-edge-on companion form the familiar pair. The Cartwheel’s prominent inner ring and radial spokes are stronger discriminators in a comparable view. Describe what is present in the given field before relying on the name.",
+    "sources": [
+      "galaxies"
+    ],
+    "compare_figures": "Compare the companion and the geometry of the star-forming region",
+    "figures": [
+      {
+        "file": "assets/observations/heic2201a.jpg",
+        "source_id": "astro-c-heic2201a",
+        "caption": "Arp 143. The young-star pattern is asymmetric and roughly triangular beside a smoother galaxy.",
+        "alt": "Triangular star-forming pattern near a smoother companion.",
+        "after_panel": 1,
+        "width_pt": 232,
+        "height_pt": 165
+      },
+      {
+        "file": "assets/observations/heic0820a.jpg",
+        "source_id": "astro-c-heic0820a",
+        "caption": "Arp 147. A clumpy ring lies beside a tilted, smoother companion.",
+        "alt": "Bright ring beside an elongated smoother companion.",
+        "after_panel": 1,
+        "width_pt": 232,
+        "height_pt": 165
+      },
+      {
+        "file": "assets/observations/weic2211a.jpg",
+        "source_id": "astro-c-weic2211a",
+        "caption": "Cartwheel. Inner and outer rings and connecting spokes can be identified without relying on their colors.",
+        "alt": "Ring galaxy with nested rings and radial spokes.",
+        "after_panel": 0,
+        "width_pt": 350,
+        "height_pt": 174
+      }
+    ]
+  },
+  {
+    "id": "mixed-stations",
+    "practice_id": "mixed-stations-check",
+    "chapter": "Recognition and transfer",
+    "title": "Solve a mixed station before opening the reference",
+    "deck": "These original prompts combine the measurements and decisions from earlier chapters.",
+    "panels": [
+      [
+        "A short two-person practice",
+        "Set twelve minutes for four prompts. Each partner works two, then swap to review units, assumptions and claims. Show calculations and name one observation that would resolve each ambiguity. The twelve minutes are a practice target. The exact question weighting and format are set by the tournament."
+      ],
+      [
+        "Questions",
+        [
+          "Imaging: An isolated red point source projects against Andromeda. Name two distinct explanations and one measurement that can distinguish them.",
+          "Timing: On a new light curve the shortest clear repeating feature is 16 days, but high and low maxima alternate. State the two candidate periods and how you would test them.",
+          "Galaxy dynamics: Derive a candidate circular speed from a full line width of 300 km/s at inclination 45°. A second team already has an inclination-corrected full width of 424 km/s. Reconcile the answers.",
+          "Extragalactic distance: A source with m = 23.4, A = 0.4, and M = −5.0 has a photometric distance. Calculate it and explain the direction of the error if dust is ignored."
+        ]
+      ],
+      [
+        "Show your work",
+        "For the two calculation prompts, write the equation first, then carry the given units through to the result. Sketch a trial fold for the timing prompt if the two periods are hard to visualize. After comparing answers, give yourself two minutes to repair the most consequential error from a clean start."
+      ],
+      [
+        "Check the logic",
+        "After you finish, compare with the worked reasoning. For missed points, decide whether the problem was an axis, a unit, a wrong equation, a misleading visual feature, or an unsupported conclusion."
+      ],
+      [
+        "Answers",
+        [
+          "A foreground cool dwarf and a reddened M31 source are plausible. Proper motion or reliable parallax could identify a foreground star. A spectrum or calibrated colors would add evidence.",
+          "Compare 16 and 32 days. Fold on both and inspect whether the alternating maxima separate at 32 days.",
+          "The circular speed is 300/(2 sin 45°), about 212 km/s. The corrected width gives 424/2, also 212 km/s. Applying sin again is a double correction.",
+          "The true modulus is 28.0, giving about 4.0 Mpc. Ignoring dust makes the modulus larger and overestimates the distance by about 20%."
+        ]
+      ]
+    ],
+    "question": "Score one point for the quantitative or identification result in each item and one for the reasoning. Which reference entry would have shortened your slowest search?",
+    "answer": "Use each explanation to check both the result and the evidence. A partner should be able to reproduce the units and explain the assumption.",
+    "sources": [
+      "practice",
+      "practice-key",
+      "distance",
+      "m31-rotation"
+    ]
+  }
+]

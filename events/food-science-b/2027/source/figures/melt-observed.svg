@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="252" viewBox="0 0 740 252" font-family="DejaVu Sans,sans-serif">
+<title>Melt observed</title>
+<rect x="0" y="0" width="740" height="252" rx="15" fill="#ecf4ef" stroke="none"/>
+<text x="63" y="33" text-anchor="start" font-size="21" font-weight="700" fill="#102f38">Mass retained after 45 min (%)</text>
+<path d="M123.0 54v158" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="123.0" y="236" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">0</text>
+<path d="M223.60000000000002 54v158" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223.60000000000002" y="236" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">20</text>
+<path d="M324.20000000000005 54v158" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="324.20000000000005" y="236" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">40</text>
+<path d="M424.8 54v158" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="424.8" y="236" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">60</text>
+<path d="M525.4000000000001 54v158" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="525.4000000000001" y="236" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">80</text>
+<path d="M626.0 54v158" fill="none" stroke="#718f92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="626.0" y="236" text-anchor="middle" font-size="16" font-weight="400" fill="#102f38">100</text>
+<text x="111" y="111" text-anchor="end" font-size="17" font-weight="700" fill="#102f38">Jersey</text>
+<rect x="123.0" y="95" width="462.5588" height="22" rx="3" fill="#176463" stroke="none"/>
+<path d="M581.2833 106H589.8343 M581.2833 99v14 M589.8343 99v14" fill="none" stroke="#102f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="585.5588" cy="106" r="4" fill="#fdfbf2" stroke="#102f38" stroke-width="1.4"/>
+<text x="585.8343" y="88" text-anchor="end" font-size="16" font-weight="700" fill="#102f38">91.96 ± 0.85</text>
+<text x="111" y="177" text-anchor="end" font-size="17" font-weight="700" fill="#102f38">Holstein</text>
+<rect x="123.0" y="161" width="55.782700000000006" height="22" rx="3" fill="#9e452d" stroke="none"/>
+<path d="M123.0 172H240.7523 M123.0 165v14 M240.7523 165v14" fill="none" stroke="#102f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="178.7827" cy="172" r="4" fill="#fdfbf2" stroke="#102f38" stroke-width="1.4"/>
+<text x="255.7523" y="154" text-anchor="start" font-size="16" font-weight="700" fill="#102f38">11.09 ± 12.32</text>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "name": "Remote Sensing C",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "remote-sensing-study.json",
+      "Study guide",
+      "Interpret satellite observations, trace climate processes, and model Earth’s energy budget."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/climate-orbit-cover.svg"
+  },
+  "cover_questions": {
+    "study": "What do satellites reveal about a changing climate?"
+  },
+  "cover_purposes": {
+    "study": "Compare the signals that measure clouds, oceans, atmospheric gases and heat."
+  },
+  "introduction": "Remote sensing connects measurements of radiation, motion and gravity to evidence about Earth’s climate.",
+  "interactive_descriptions": {
+    "study": "Use the offline energy-balance activity to test how albedo and infrared absorption change surface temperature and radiation to space."
+  },
+  "compact_print_sources": true,
+  "models": [
+    {
+      "path": "interactives/energy-balance.html",
+      "title": "Planetary energy balance",
+      "description": "Change albedo and infrared absorption. Compare surface temperature and both pathways for outgoing longwave."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "generated_illustrations": [
+    {
+      "path": "assets/illustrations/explore-leaf.jxl",
+      "sha256": "424794798c1394f7736ad2aba50761435e28504c269d5e2eab99efdccdc6aec4",
+      "created": "2026-12-11",
+      "generator": "OpenAI image generation",
+      "reference_inputs": [],
+      "prompt": "Create one landscape 3:2 full bleed illustration for a high-end science textbook, no text or marks. Looking across a gently curving green leaf in an extreme macro botanical illustration. The entire view is a luminous near-transparent leaf blade in backlight with a thick raised pale midrib crossing diagonally from lower left to upper right and progressively thinner secondary veins branching toward both edges, even finer reticulate veinlets forming a dense network of irregular small closed polygonal loops, vivid green leaf tissue between veins. Include a clearly visible natural serrated margin of the leaf against blurred dark shaded forest at far upper left. True leaf surface, no artificial cut edge, no drops or insects. Elegant precise painted natural history realism, luminous directional light, atmospheric depth, subtly textured true materials, refined limited palette of deep petrol shadow, teal and warm ochre sun, crystal clear structural edges, meticulous focal detail. Compose a unified specific scene all the way to the edges. No letters, captions, charts, border, frame, arrows, humans, numbers, logo or watermark.",
+      "modifications": "Lossless JPEG XL master. Matched decoded RGB bytes against the generated PNG. Numbered links are separate print and web overlays.",
+      "use": "Conceptual view. The two transport tissues run together in the veins.",
+      "visual_review": "2026-12-11. Examined the full source at 1536 × 1024. Use the schematic for reasoning about relationships only."
+    }
+  ]
+}

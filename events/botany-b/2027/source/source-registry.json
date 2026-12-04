@@ -1,0 +1,239 @@
+{
+  "sources": [
+    {
+      "id": "BOT-B-RULE",
+      "title": "2027 Division B Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "B11",
+      "note": "Competition scope, team reference allowance and possible assessment formats."
+    },
+    {
+      "id": "BOT-LAND-PLANTS-FAQ",
+      "title": "Botany land-plant comparison, October 6, 2026",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "locator": "Botany B and C official clarifications for §3.c",
+      "note": "Compare nonseed and seed-bearing groups within land plants."
+    },
+    {
+      "id": "BOT-LEAF-OPTICS",
+      "title": "Brassiceae leaf anatomy, optics and photosynthesis data",
+      "author": "Moges Retta and colleagues",
+      "url": "https://doi.org/10.5281/zenodo.11166971",
+      "locator": "Version 2, optical workbook, ave_355-770, B.Nigra / LL",
+      "note": "Measured leaf-disc reflection and transmission and the corresponding absorbed fraction. Data are CC BY 4.0."
+    },
+    {
+      "id": "BOT-BODY",
+      "title": "The plant body",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+      "note": "Shoot and root systems, tissues and growing regions."
+    },
+    {
+      "id": "BOT-ROOT",
+      "title": "Roots",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+      "note": "Root regions, radial organization and identification."
+    },
+    {
+      "id": "BOT-STEM",
+      "title": "Stems",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+      "note": "Stem organization, growth, cambium and modified stems."
+    },
+    {
+      "id": "BOT-LEAF",
+      "title": "Leaves",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+      "note": "Mesophyll, stomata and leaf structure."
+    },
+    {
+      "id": "BOT-WATER",
+      "title": "Transport of water and solutes in plants",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+      "note": "Water potential, transpiration and phloem pressure flow."
+    },
+    {
+      "id": "BOT-GROWTH",
+      "title": "Plant sensory systems and responses",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+      "note": "Tropisms, photoperiod and plant growth signals."
+    },
+    {
+      "id": "BOT-ORIGIN",
+      "title": "Early plant life",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+      "note": "Land plant traits, alternation of generations and ecological context."
+    },
+    {
+      "id": "BOT-ALGAE",
+      "title": "Green algae and the origins of land plants",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/25-2-green-algae-precursors-of-land-plants",
+      "note": "Relationships within green plants and cellular evidence."
+    },
+    {
+      "id": "BOT-MOSS",
+      "title": "Bryophytes",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes",
+      "note": "Moss, hornwort and liverwort life stages."
+    },
+    {
+      "id": "BOT-FERNS",
+      "title": "Seedless vascular plants",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants",
+      "note": "Lycophytes, ferns and diagnostic reproductive structures."
+    },
+    {
+      "id": "BOT-SEEDS",
+      "title": "Evolution of seed plants",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+      "note": "Pollen, ovules, seeds and changes in reproductive dependence on water."
+    },
+    {
+      "id": "BOT-FLOWER",
+      "title": "Reproductive development and structure",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+      "note": "Floral organs and reproductive structures across seed plants."
+    },
+    {
+      "id": "BOT-FERT",
+      "title": "Pollination and fertilization",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+      "note": "Pollination, double fertilization, seeds and fruits."
+    },
+    {
+      "id": "BOT-CLONE",
+      "title": "Asexual reproduction",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction",
+      "note": "Vegetative propagation and comparison with sexual life cycles."
+    },
+    {
+      "id": "BOT-PS-LIGHT",
+      "title": "The light-dependent reactions of photosynthesis",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+      "note": "Pigments, electron transfer and the proton gradient."
+    },
+    {
+      "id": "BOT-PS-CARBON",
+      "title": "Using light energy to make organic molecules",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+      "note": "Carbon fixation, regeneration, and C₄ and CAM comparisons."
+    },
+    {
+      "id": "BOT-INHERIT",
+      "title": "Laws of inheritance",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "note": "Expected proportions, independent assortment and linkage."
+    },
+    {
+      "id": "BOT-CYCLES",
+      "title": "Biogeochemical cycles",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles",
+      "note": "Carbon and nitrogen pools, fluxes and microbial transformations."
+    },
+    {
+      "id": "BOT-COMMUNITY",
+      "title": "Community ecology",
+      "author": "Mary Ann Clark, Matthew Douglas and Jung Choi, OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology",
+      "note": "Competition, resource partitioning and succession."
+    },
+    {
+      "id": "BOT-MUNCH",
+      "title": "Testing the Münch hypothesis of long distance phloem transport in plants",
+      "author": "Michael Knoblauch and colleagues",
+      "url": "https://doi.org/10.7554/eLife.15341",
+      "note": "Measured transport and pressure in morning glory, and the physical basis of pressure flow."
+    },
+    {
+      "id": "BOT-NUTRIENTS",
+      "title": "Plant Nutrient Deficiencies and Leaf Tissue Nutrient Concentrations",
+      "author": "USDA Agricultural Research Service",
+      "url": "https://www.ars.usda.gov/ARSUserFiles/50820500/Publications/FertilityManagement/trifold%20geranium%20deficiency.pdf",
+      "note": "Observed patterns of experimentally omitted nutrients in geranium. Patterns vary with species and conditions."
+    },
+    {
+      "id": "BOT-AGRONOMY",
+      "title": "National Agronomy Manual, Crop Production",
+      "author": "USDA Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/National-Agronomy-Manual.pdf",
+      "note": "Mobility of plant mineral nutrients and limits of visual deficiency diagnosis.",
+      "locator": "Part 503"
+    },
+    {
+      "id": "BOT-NASA-CARBON",
+      "title": "The Carbon Cycle",
+      "author": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+      "note": "Pools and fluxes through photosynthesis, respiration and decomposition."
+    },
+    {
+      "id": "BOT-GENETICS-FOOD",
+      "title": "Science and History of GMOs and Other Food Modification Processes",
+      "author": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/food/agricultural-biotechnology/science-and-history-gmos-and-other-food-modification-processes",
+      "note": "Conceptual separation of selective breeding and recent food biotechnology."
+    },
+    {
+      "id": "BOT-FERN-SMITHSONIAN",
+      "title": "Ferns, Spores, and Plant Reproduction",
+      "author": "Smithsonian National Museum of Natural History",
+      "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/ferns-spores-and-plant-reproduction",
+      "note": "Frond undersides, sori and their sporangia, with a life-cycle comparison."
+    },
+    {
+      "id": "BOT-FOSSIL",
+      "title": "A vascular conducting strand in the early land plant Cooksonia",
+      "author": "Dianne Edwards, K. L. Davies and L. Axe",
+      "url": "https://www.nature.com/articles/357683a0",
+      "note": "Tissue-level evidence from a fossil axis supplements the evidence from gross form and spores."
+    },
+    {
+      "id": "BOT-DEVONIAN",
+      "title": "An early Devonian flora from the Baviaanskloof Formation (Table Mountain Group) of South Africa",
+      "author": "Robert W. Gess and Cyrille Prestianni",
+      "url": "https://doi.org/10.1038/s41598-021-90180-z",
+      "note": "Remarks on fossil preservation and on distinguishing early plant forms from attached diagnostic structures."
+    },
+    {
+      "id": "BOT-KEW-HERBARIUM",
+      "title": "The Herbarium",
+      "author": "Royal Botanic Gardens, Kew",
+      "url": "https://www.kew.org/science/collections-and-resources/collections/herbarium",
+      "note": "How physical vouchers and their collection data anchor names, comparison and distribution evidence."
+    },
+    {
+      "id": "BOT-KEW-HISTORY",
+      "title": "A brief history of plants in books",
+      "author": "Royal Botanic Gardens, Kew",
+      "url": "https://www.kew.org/read-and-watch/a-brief-history-of-plants-in-books",
+      "note": "Changes in plant collection, classification and specimen access across centuries."
+    },
+    {
+      "id": "BOT-PLANT-DIAGNOSIS",
+      "title": "Diagnosing Plant Problems",
+      "author": "Cheryl A. Smith, USDA Forest Service proceedings",
+      "url": "https://www.fs.usda.gov/rm/pubs/rmrs_p057/rmrs_p057_015_017.pdf",
+      "note": "Use plant symptoms, field distribution and growing conditions in differential diagnosis."
+    }
+  ]
+}

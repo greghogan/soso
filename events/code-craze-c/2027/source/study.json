@@ -1,0 +1,357 @@
+{
+  "lessons": [
+    {
+      "id": "cc-event-c",
+      "chapter": "Trace algorithms and program state",
+      "title": "Prepare for three different kinds of performance",
+      "deck": "The current Division C course adds strings, data structures, quantum concepts, libraries and AI algorithms alongside the shared foundations.",
+      "panels": [
+        [
+          "Match the activity to the scoring signal",
+          "A gamified quiz can count accuracy and response time against the other teams. Individual quizzes measure accuracy, and the coding or debugging work may be assessed by an autograder or volunteer. The high total wins. National rules use the gamified time ranking for ties and leave section point weights to the competition module."
+        ],
+        [
+          "Plan around one device",
+          "Up to two students work on the supervisor’s CodeHS competition URL in about 50 minutes. Bring one Chrome-capable device unless the supervisor directs otherwise. One mouse and one keyboard may be brought, wired or wireless. Use only permitted, supplied resources. Copying unauthorized code can disqualify the team. Learning about AI in the practice module gives you no permission to use an AI tool during competition."
+        ],
+        [
+          "Update a 2026 rehearsal",
+          "In 2026 each participant brought a laptop and the rules described three equally weighted sections with suggested times. The 2027 rules call for one device per team and total points, and they give the annual practice module authority for topic scope. Check the division’s current sponsor course and the organizer’s instructions before assuming a particular stage or language."
+        ]
+      ],
+      "question": "Which activity rewards a faster correct response, and how does the national rule use that activity to resolve a tie?",
+      "answer": "The gamified quiz is the section that uses relative timing. The tiebreak uses its time ranking. An individual accuracy-only quiz does not acquire a time bonus because your team submitted quickly.",
+      "sources": [
+        "CC-RULES",
+        "CC-TRIALS",
+        "CC-COURSE",
+        "CC-HISTORICAL"
+      ]
+    },
+    {
+      "id": "cc-robot",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-input",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-branches",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-loops",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-sentinel",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-function",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-debug",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-learning",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-iris",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-cipher",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-authentication",
+      "include": "foundation"
+    },
+    {
+      "id": "cc-strings",
+      "chapter": "Manipulate sequences and structured data",
+      "title": "Track string indices, slices and replacements",
+      "deck": "A string is an ordered immutable sequence. Slicing selects a new string using half-open bounds.",
+      "panels": [
+        [
+          "Trace positions before writing a slice",
+          "For <code>signal = 'ORBIT'</code>, index 0 is O and −1 is T. The slice <code>signal[1:4]</code> spans indices 1, 2 and 3, so it is RBI. A slice whose stop exceeds the length is clipped. Positive or negative step controls the direction, and a step of zero raises ValueError."
+        ],
+        [
+          "Worked example · keep structured identifiers",
+          "Select the first and final three letters from an identifier that is guaranteed to have six or more characters.<program>\ndef short_code(key):\n    start = key[:3]\n    end = key[-3:]\n    return start + \"-\" + end\n\nprint(short_code(\"NORTH112\"))\n</program>The printed output is NOR-112. The original key stays unchanged."
+        ],
+        [
+          "Distinguish methods, iteration and normalization",
+          "A string’s upper, strip and replace methods produce strings you can assign or pass onward. Iterating over a string yields its characters. Equality can be case-sensitive, and a substring test does not locate which position matched. Normalize case only if the problem asks for it. Preserve spaces and punctuation if they have meaning."
+        ]
+      ],
+      "question": "For key AURORA, what does <code>key[-4:-1]</code> produce? Does assigning a new value to <code>key[0]</code> work?",
+      "answer": "Indices −4, −3 and −2 select ROR. Strings are immutable, so assigning to a position raises TypeError. Form a new string from the replacement and the relevant slices.",
+      "sources": [
+        "CC-PYTHON",
+        "CC-DATA",
+        "CC-COURSE"
+      ]
+    },
+    {
+      "id": "cc-collections",
+      "chapter": "Manipulate sequences and structured data",
+      "title": "Choose mutable storage without sharing unwanted state",
+      "deck": "A list can change in place. A tuple groups positions. A dictionary stores values under keys.",
+      "panels": [
+        [
+          "Choose the operation you need",
+          "Use <code>append</code> to add one item or <code>extend</code> to add items from another iterable. List methods such as <code>sort</code> mutate the object and return None. <code>sorted</code> produces a new list. A tuple’s item positions are fixed and can store a row-column coordinate. Tuple unpacking names the stored values explicitly."
+        ],
+        [
+          "Worked example · build independent rows",
+          "A 2 × 3 grid needs two distinct row objects. A comprehension builds a new row each time.<program>\nboard = [[0] * 3 for _ in range(2)]\nrow, column = (0, 2)\nboard[row][column] = 9\nprint(board)\n</program>The second row stays [0, 0, 0]. By contrast, <code>[[0] * 3] * 2</code> repeats references to one row."
+        ],
+        [
+          "Aggregate by key and make tie-breaking explicit",
+          "For a word count, add 1 to <code>counts.get(word, 0)</code>. If the output needs alphabetical ordering, sort the keys. For a highest-count tie with alphabetical preference, compare count and then word using an explicit sort key. The input order may differ from the desired result order. A shallow copy needs additional work when nested items must be independent."
+        ]
+      ],
+      "question": "A list variable and its alias both point to one object. What will the alias display after the original is sorted in place? What if the original variable instead receives <code>sorted(values)</code>?",
+      "answer": "After a mutating sort both names see the same reordered list. When one name is rebound to a new sorted list, the other still refers to the original list in its previous order.",
+      "sources": [
+        "CC-DATA",
+        "CC-COURSE"
+      ]
+    },
+    {
+      "id": "cc-ingest",
+      "chapter": "Manipulate sequences and structured data",
+      "title": "Separate cleaning, aggregation and verification",
+      "deck": "Small data pipelines become testable when every function has a narrowly stated input and output.",
+      "panels": [
+        [
+          "Convert fields once",
+          "A CSV reader handles quoted values that contain commas. Decode the table according to its header, trim only specified fields, and convert numbers where units and missing values are known. Preserve records rejected as malformed when the task asks for validation. A missing reading and a valid zero are different input cases."
+        ],
+        [
+          "Choose the library layer",
+          "Python supplies standard modules such as math, random, csv and statistics. NumPy and pandas are examples of third-party packages, so verify the permitted runtime before relying on them. Numeric arrays and tables help with vector arithmetic, filtering, grouping and summaries. Index and shape errors still require small tests. Plot labels should retain quantity and units."
+        ],
+        [
+          "Worked example · create a test for an empty filter",
+          "The contract returns None if no valid reading survives. Test the nonempty and empty branches directly.<program>\ndef mean_nonnegative(values):\n    usable = [value for value in values if value >= 0]\n    if not usable:\n        return None\n    return sum(usable) / len(usable)\n\nassert mean_nonnegative([4, -2, 0]) == 2\nassert mean_nonnegative([-2]) is None\n</program>"
+        ]
+      ],
+      "question": "A summary divides the sum of 0 and 4 by 1 after dropping values with <code>if value</code>. Which regular input was lost and how should the test express the contract?",
+      "answer": "Zero is false in a Boolean context, though it is a valid measured reading. Compare with the actual validity condition, such as <code>value >= 0</code>, or distinguish an explicit missing marker. The expected mean is 2.",
+      "sources": [
+        "CC-DATA",
+        "CC-ERRORS",
+        "CC-COURSE",
+        "CC-LIB"
+      ]
+    },
+    {
+      "id": "cc-graph",
+      "chapter": "Analyze search and learning algorithms",
+      "title": "Choose a graph search from the cost model",
+      "deck": "The first target found depends on the rule for removing a node from the frontier.",
+      "panels": [
+        [
+          "Compare stacks and queues",
+          "Depth-first search expands along paths using last-in first-out. It can find reachable nodes without first finding the fewest edges. Breadth-first search uses first-in first-out, so its queue processes the source, all nodes at distance 1, then all nodes at distance 2. Mark a node discovered when it is enqueued to avoid duplicate work. For an unweighted graph, the first distance assigned is minimal."
+        ],
+        [
+          "Work a cost counterexample",
+          "The path S → A → T has two edges of weight 5 each, costing 10. The route S → B → C → T has three unit-weight edges, costing 3. BFS minimizes edge count and returns the first route by depth. Dijkstra uses the best tentative total from S to choose the next expansion and returns cost 3 here. Its usual correctness guarantee requires nonnegative edge weights."
+        ],
+        [
+          "Use a heuristic suited to the task",
+          "Greedy best-first search prioritizes estimated distance to the goal alone. A* prioritizes cost already paid plus a heuristic estimate of remaining cost. For a four-direction unit-cost grid, Manhattan distance is a lower bound because each move changes one coordinate by one. With a consistent heuristic and correct graph handling, A* can find a shortest cost while exploring less than an uninformed search. Dijkstra is the zero-heuristic case."
+        ]
+      ],
+      "question": "A right-only or downward move costs one, and diagonal moves remain forbidden. The current cell (1, 2) can reach (4, 6). What heuristic lower bound follows from coordinates? How do obstacles affect this bound?",
+      "answer": "The row difference is 3 and the column difference is 4, so the Manhattan lower bound is 7 moves. Obstacles can eliminate all monotone routes or block the goal. They cannot create a route shorter than this bound.",
+      "sources": [
+        "CC-COURSE",
+        "CC-SEARCH"
+      ],
+      "figure": {
+        "file": "assets/diagrams/graph.svg",
+        "alt": "The route with fewer edges can have a higher total cost when edges are weighted.",
+        "caption": "The route with fewer edges can have a higher total cost when edges are weighted.",
+        "after_panel": 1,
+        "width_pt": 490,
+        "print_width_pt": 490
+      }
+    },
+    {
+      "id": "cc-algorithms",
+      "chapter": "Analyze search and learning algorithms",
+      "title": "Decide what a learning algorithm uses as evidence",
+      "deck": "A model’s representation decides which patterns it can express and what can mislead it.",
+      "panels": [
+        [
+          "Match method and output",
+          "Linear regression fits a numeric response, often by minimizing squared residuals. A classifier such as k-nearest neighbors votes using nearby labeled examples. Change the scale of one feature and that feature may dominate Euclidean distance. A decision tree learns feature tests that partition examples. A very deep tree can fit accidental details."
+        ],
+        [
+          "Distinguish the role of labels",
+          "A perceptron can form a decision boundary by thresholding a weighted sum of features. Hidden nonlinear layers let some networks express more complex boundaries. Clustering groups observations without fitting known class labels. Compare groups with labeled outcomes only if that is a separate evaluation step. Naming a cluster after seeing a class does not make it a supervised classifier."
+        ],
+        [
+          "Validate the model under a change",
+          "Use training observations to fit parameters, validation to tune choices such as number of neighbors, and reserved test data for the final check. Fit preprocessing such as centering and scaling to the training data. A model that improves on training while validation declines is a candidate for overfitting. A shortcut may also work on both splits if the same flaw affects both."
+        ]
+      ],
+      "question": "A two-feature distance uses petal length in centimeters and brightness on a 0–255 scale. Why might brightness determine nearly every neighbor? Give a train/test-safe comparison.",
+      "answer": "The numeric scale can dominate the distance even if brightness adds little useful signal. Fit scaling from the training data, apply it to validation and test without refitting, and compare predictions with a petal-length-only model on held-out observations.",
+      "sources": [
+        "CC-METRICS",
+        "CC-COURSE",
+        "CC-LEARN"
+      ]
+    },
+    {
+      "id": "cc-quantum",
+      "chapter": "Predict measurements in quantum circuits",
+      "title": "Distinguish amplitudes from observed probabilities",
+      "deck": "A gate changes quantum amplitudes. Measurement in a chosen basis samples outcomes using squared magnitudes.",
+      "panels": [
+        [
+          "Read one qubit in a basis",
+          "Write the state as α|0⟩ + β|1⟩. Computational-basis measurement reports a 0 with probability |α|² and a 1 with probability |β|², with the sum equal to one. A single result cannot establish both amplitudes. Running the same preparation repeatedly gives a distribution. A Hadamard gate maps the two basis states to superpositions with equal amplitude magnitudes. The sign at |1⟩ depends on the input."
+        ],
+        [
+          "Work an interference comparison",
+          "The two Hadamard outputs both give 50% for each bit if measured immediately. The minus sign matters when another gate acts. A second Hadamard makes the contributions add on the starting basis state and cancel on the other. Thus two Hadamards on |0⟩ produce |0⟩. Applying H, then Z, then H to |0⟩ produces |1⟩ because Z flips the phase of the |1⟩ component."
+        ],
+        [
+          "Track the order of gates and measurement",
+          "A circuit read left to right applies one gate after another. Measuring between gates changes the experiment. For H then measurement then H on |0⟩, the middle measurement leaves an ordinary random 0 or 1 basis state to which the second H is applied. Another measurement is 50/50. Keeping the middle state coherent allows interference instead."
+        ]
+      ],
+      "question": "Starting with |0⟩, compare a measurement after H with a measurement after H then H and no intermediate measurement. Give the two distributions.",
+      "answer": "After one H the results are 0 and 1 with probability one half each. After two H gates, 0 occurs with probability 1. The relative amplitudes can cancel even when the intermediate measurement probabilities look like an ordinary fair coin.",
+      "sources": [
+        "CC-QUBIT",
+        "CC-COURSE"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "H\\lvert 0\\rangle=\\frac{\\lvert 0\\rangle+\\lvert 1\\rangle}{\\sqrt{2}},\\qquad H\\lvert 1\\rangle=\\frac{\\lvert 0\\rangle-\\lvert 1\\rangle}{\\sqrt{2}}",
+          "mathml": "<mrow><mi>H</mi><mo>|</mo><mn>0</mn><mo>⟩</mo><mo>=</mo><mfrac><mrow><mo>|</mo><mn>0</mn><mo>⟩</mo><mo>+</mo><mo>|</mo><mn>1</mn><mo>⟩</mo></mrow><msqrt><mn>2</mn></msqrt></mfrac><mspace width=\"1.5em\"/><mi>H</mi><mo>|</mo><mn>1</mn><mo>⟩</mo><mo>=</mo><mfrac><mrow><mo>|</mo><mn>0</mn><mo>⟩</mo><mo>−</mo><mo>|</mo><mn>1</mn><mo>⟩</mo></mrow><msqrt><mn>2</mn></msqrt></mfrac></mrow>"
+        }
+      ],
+      "figure": {
+        "file": "assets/diagrams/qubit.svg",
+        "alt": "The same first Hadamard can be followed by immediate measurement or by another gate before measurement.",
+        "caption": "The same first Hadamard can be followed by immediate measurement or by another gate before measurement.",
+        "after_panel": 1,
+        "width_pt": 490,
+        "print_width_pt": 490
+      }
+    },
+    {
+      "id": "cc-quantum-two",
+      "chapter": "Predict measurements in quantum circuits",
+      "title": "Test for correlation across two quantum outcomes",
+      "deck": "A circuit may give evenly distributed outputs on each wire while restricting which pairs can occur.",
+      "panels": [
+        [
+          "Follow a controlled flip",
+          "A CNOT flips the target if the control is 1. Start |00⟩ with the first qubit as control. Applying H to that qubit gives equal amplitudes for |00⟩ and |10⟩. The CNOT keeps |00⟩ and maps |10⟩ to |11⟩. In this ideal circuit, a computational-basis measurement gives 00 or 11, each with probability one half."
+        ],
+        [
+          "Distinguish marginals and joint states",
+          "Each bit alone is evenly distributed, but the pair is perfectly correlated in this measurement. Two independent fair bits instead give all four pairs with one-quarter probability. Correlation in one basis alone would also be possible with a classical shared random bit. The entangled circuit prepares a coherent joint state, so experiments in additional bases matter when distinguishing preparations."
+        ],
+        [
+          "Connect the ideas to current applications",
+          "A quantum algorithm builds interference and correlations through gates and measures classical results. Quantum hardware has noise, so repetitions and error handling matter. Demonstrating a gate or simulator result does not establish a general speed advantage. Learn whether a proposed algorithm uses a meaningful problem size, state preparation and measured output."
+        ]
+      ],
+      "question": "If the target is measured as 1 after the ideal circuit above, what is the control result when both are measured in the computational basis?",
+      "answer": "The control is 1 with conditional probability 1, because only the pairs 00 and 11 are supported. The control considered alone before conditioning is still 50% 0 and 50% 1.",
+      "sources": [
+        "CC-QMULTI",
+        "CC-QUBIT",
+        "CC-COURSE"
+      ]
+    },
+    {
+      "id": "cc-retest-c",
+      "chapter": "Rehearse quiz, debugging and coding",
+      "title": "Create a test that separates two plausible repairs",
+      "deck": "When two changes repair the same example, use a second input whose output differs between them.",
+      "panels": [
+        [
+          "Worked example · reveal a grid alias before testing bounds",
+          "This function should mark one cell in a rectangular board. It repeats the same list reference for all rows.<program>\ndef single_mark(rows, cols, r, c):\n    board = [[0] * cols] * rows\n    board[r][c] = 1\n    return board\n</program>A 1 × 2 board at (0, 1) returns [[0, 1]] as expected. A 2 × 2 board at (0, 1) wrongly returns [[0, 1], [0, 1]]. The two-row case distinguishes independent row objects from repeated references."
+        ],
+        [
+          "Use a separate test for the bounds rule",
+          "In the rehearsal version, marks outside the board are ignored. A mark at (−1, 0) is useful because a naive list index silently reaches the last row. A mark at (2, 0) on a two-row board is also invalid, but an upper-only check may already reject it. Test both directions so one passing out-of-range case does not mask the second defect."
+        ],
+        [
+          "Retest ordinary and extreme cases",
+          "After fixing both items, check that two marks in different rows remain independent, duplicate positions stay 1, and a zero-column board returns lists of length zero. Run the public and edge modes after each change. The grader compares each returned value to the requested output and keeps the two defect classes separate."
+        ]
+      ],
+      "question": "Which single test detects both repeated rows and missing lower bounds if the intended result is all zeros? What additional valid-mark test isolates the alias?",
+      "answer": "Give a 2 × 2 board the single mark (−1, 0) and expect two all-zero rows. The combined errors can make both first-column cells 1. A valid mark (0, 1) on an otherwise empty 2 × 2 board isolates aliasing because every coordinate is in bounds.",
+      "sources": [
+        "CC-DATA",
+        "CC-ERRORS"
+      ],
+      "model": {
+        "path": "interactives/practice.html#coding",
+        "label": "Download the starter containing mark_grid"
+      }
+    },
+    {
+      "id": "cc-drill-c",
+      "chapter": "Rehearse quiz, debugging and coding",
+      "title": "Run a Division C rehearsal with edge cases",
+      "deck": "Combine code-reading speed with explicit checks of graph distance, type and sequence order.",
+      "panels": [
+        [
+          "Choose a role and time split",
+          "Use one teammate to read and trace. The other types, predicts expected outputs and puts the smallest failing case into the grader. In a 50-minute rehearsal, try 10 minutes for the quick quiz, 15 for code reading and debugging, 20 for the coding tasks and 5 for reruns. Check the actual tournament’s module flow before planning when to switch."
+        ],
+        [
+          "Define nearest_exit precisely",
+          "A rectangular grid has # walls, E exits, and traversable . cells. From a given (row, column), move orthogonally one cell at a time. Return the shortest number of moves to any E, or −1 when unreachable. An E start is distance zero. The start is always in bounds and never a wall. Suggested test grid has rows .#E, .#., ... with start (0, 0)."
+        ],
+        [
+          "Define badge_report precisely",
+          "Receive a list of badge strings. Strip leading and trailing spaces, normalize to uppercase, and discard empty results. Return the alphabetically sorted badges that occur at least <code>minimum</code> times, for positive minimum. The cleaned value may include interior spaces. Check duplicated casing, an empty list and values just below the count threshold. The repair exercise models a separate grid whose rows accidentally share one mutable list."
+        ]
+      ],
+      "question": [
+        "For the .#E, .#., ... grid with start (0, 0), what is the shortest exit distance and which route attains it?",
+        "Compute badge_report on [' a ', 'B', 'A', ' ', 'b', 'C'] with minimum 2."
+      ],
+      "answer": [
+        "The only route around the wall uses (1,0), (2,0), (2,1), (2,2), (1,2) and (0,2), which takes six moves.",
+        "The result is ['A', 'B']. Whitespace-only data is discarded. C occurs once and the two retained labels are sorted."
+      ],
+      "sources": [
+        "CC-RULES",
+        "CC-DATA",
+        "CC-SEARCH",
+        "CC-HISTORICAL"
+      ],
+      "model": {
+        "path": "interactives/practice.html#quiz",
+        "label": "Open the Division C timed rehearsal"
+      }
+    }
+  ],
+  "lesson_imports": {
+    "foundation": "events/code-craze-b/2027/source/study.json"
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Spines",
+    "photos": ["wq-photo-long-spined-urchin-variation", "wq-photo-pencil-urchin-variation"],
+    "descriptions": [
+      "Many dark needles radiate from each small round body and overlap those of its neighbors.",
+      "Heavy rods with rounded tips project from one central body. Smaller points fill the gaps."
+    ],
+    "question": "Which urchin has the thick, blunt primary spines of a pencil urchin?",
+    "answer": "B",
+    "reason": "Follow a spine from its base to its tip. The stout spines in B contrast with the fine needles of the long-spined black sea urchins in A. Compare proportions within each animal because the photos use different scales."
+  },
+  {
+    "title": "Spotted juveniles",
+    "photos": ["wq-photo-humpback-grouper-variation", "wq-photo-sweetlips-juvenile"],
+    "descriptions": [
+      "A pale fish points head down. Its outline curves steeply up from a small head over a dark-spotted back.",
+      "A brown fish has rounded fins and large white spots on its sides."
+    ],
+    "question": "Which juvenile shows the high arched back of a humpback grouper? Trace the outline from the head to the dorsal fin.",
+    "answer": "A",
+    "reason": "The small head in A rises into a high back covered in dark spots. The juvenile sweetlips in B has large pale spots and rounded fins. Sweetlips can change pattern as they grow, so compare the profiles before relying on spots."
+  },
+  {
+    "title": "Body length",
+    "photos": ["wq-photo-snapper", "wq-photo-snapper-night"],
+    "descriptions": [
+      "A yellow fish with blue stripes fills most of the frame from snout to tail. No scale is shown.",
+      "Pale bars cross the stripes on a fish seen against dark rock. No scale is shown."
+    ],
+    "question": "Which bluestripe snapper was longer in real life?",
+    "answer": "unknown",
+    "reason": "Neither frame provides a reliable scale. How much of the frame a fish fills depends on the camera view. The pale bars across the stripes in B show how the same species can look different at night."
+  },
+  {
+    "title": "Reef branches",
+    "photos": ["wq-photo-staghorn-coral", "wq-photo-sea-fan-mesh"],
+    "descriptions": [
+      "Thick orange branches fork and end in separate tips against blue water.",
+      "Slender branches repeatedly meet and enclose many small openings in a broad sheet."
+    ],
+    "question": "Which colony shows the fine, connected mesh of a sea fan? Trace a branch until it meets another.",
+    "answer": "B",
+    "reason": "In B, small branches reconnect to form a mesh. The staghorn coral in A has longer open branches. A branching outline alone would fit both colonies."
+  },
+  {
+    "title": "Claws and antennae",
+    "photos": ["wq-photo-banded-coral-shrimp", "wq-photo-spiny-lobster"],
+    "descriptions": [
+      "Two large red-and-white pincers extend below long pale feelers.",
+      "Striped walking legs flank a spiny head with thick antenna bases."
+    ],
+    "question": "Which animal shows the enlarged, banded claws of a banded coral shrimp?",
+    "answer": "A",
+    "reason": "Look below the long pale antennae in A for the red and white claws. In B, the spiny lobster also has striped appendages, but the thick antenna bases and spiny head provide a different combination of clues."
+  }
+]

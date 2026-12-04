@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Locator Fixture assembled plan</title>
+<text x="22" y="27" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">ASSEMBLED PLAN · TOP VIEW</text>
+<rect x="64" y="61.0" width="329.0" height="235.0" fill="#f6f8f8" stroke="#153448" stroke-width="2"/>
+<path d="M64 320L121 320" stroke="#126365" stroke-width="1.7"/>
+<path d="M40 296L40 242" stroke="#126365" stroke-width="1.7"/>
+<text x="129" y="326" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">+X</text>
+<text x="18" y="234" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">+Y</text>
+<rect x="103.16666666666666" y="131.5" width="164.5" height="117.5" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<text x="111.0" y="147.16666666666669" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" text-anchor="start">A</text>
+<rect x="275.5" y="111.91666666666669" width="78.33333333333333" height="54.83333333333333" fill="#f8e9d5" stroke="#153448" stroke-width="2"/>
+<text x="283.3333333333333" y="127.58333333333334" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" text-anchor="start">C</text>
+<circle cx="134.5" cy="202.0" r="15.666666666666666" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M113.83333333333333 202.0L155.16666666666666 202.0" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M134.5 181.33333333333334L134.5 222.66666666666666" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="236.33333333333331" cy="162.83333333333334" r="15.666666666666666" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M215.66666666666666 162.83333333333334L257.0 162.83333333333334" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M236.33333333333331 142.16666666666669L236.33333333333331 183.5" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="322.5" cy="139.33333333333334" r="15.666666666666666" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M301.8333333333333 139.33333333333334L343.1666666666667 139.33333333333334" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M322.5 118.66666666666667L322.5 160.0" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="134.5" cy="202.0" r="23.5" fill="#f8e9d5" stroke="#945421" stroke-width="2"/>
+<text x="134.5" y="208.0" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" text-anchor="middle">B</text>
+<text x="524" y="86" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">A</text>
+<text x="555" y="86" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Locator Plate</text>
+<text x="524" y="125" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">B</text>
+<text x="555" y="125" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Shoulder Pin</text>
+<text x="524" y="164" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" text-anchor="start">C</text>
+<text x="555" y="164" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Stop Block</text>
+</svg>

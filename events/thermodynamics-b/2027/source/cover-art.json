@@ -1,0 +1,10 @@
+{
+  "study": {
+    "path": "assets/illustrations/calorimetry-cover.jxl",
+    "purpose": "General calorimetry and heat retention; conceptual cutaway, not the competition device or a construction plan."
+  },
+  "build": {
+    "path": "assets/diagrams/heat-collector-cover.svg",
+    "purpose": "Concept B on the cover: a fixed four-panel metal reflector sends some lamp light toward the cup without touching it."
+  }
+}

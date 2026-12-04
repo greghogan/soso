@@ -1,0 +1,36 @@
+{
+  "name": "Heredity B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "genetics-study.json",
+      "Study guide",
+      "Explain inheritance, predict outcomes and interpret genetic evidence."
+    ]
+  ],
+  "compact_print_sources": true,
+  "covers": {
+    "study": "source/figures/heredity-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Which inheritance model fits these results?"
+  },
+  "cover_purposes": {
+    "study": "Follow chromosomes, test predictions and interpret genetic evidence."
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "models": [
+    {
+      "path": "interactives/testcross.html",
+      "title": "Which gametes are recombinant?",
+      "description": "Change allele phase and recombination. Read expected testcross classes and compare with independent assortment."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "The offline testcross activity compares progeny classes as phase and recombination change."
+  }
+}

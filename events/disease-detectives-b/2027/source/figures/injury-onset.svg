@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="302" viewBox="0 0 700 302">
+<rect x="0" y="0" width="700" height="302" rx="0" fill="#ffffff" stroke="none"/>
+<text x="34" y="25" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#193645" text-anchor="start">One cluster, two views of its timing</text>
+<path d="M63,233.0L666,233.0" fill="none" stroke="#dee6e3" stroke-width="1"/>
+<text x="53" y="238.0" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#53666c" text-anchor="end">0</text>
+<path d="M63,189.25L666,189.25" fill="none" stroke="#dee6e3" stroke-width="1"/>
+<text x="53" y="194.25" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#53666c" text-anchor="end">2</text>
+<path d="M63,145.5L666,145.5" fill="none" stroke="#dee6e3" stroke-width="1"/>
+<text x="53" y="150.5" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#53666c" text-anchor="end">4</text>
+<path d="M63,101.75L666,101.75" fill="none" stroke="#dee6e3" stroke-width="1"/>
+<text x="53" y="106.75" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#53666c" text-anchor="end">6</text>
+<path d="M63,58.0L666,58.0" fill="none" stroke="#dee6e3" stroke-width="1"/>
+<text x="53" y="63.0" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#53666c" text-anchor="end">8</text>
+<path d="M63,233L666,233" fill="none" stroke="#193645" stroke-width="2"/>
+<rect x="102" y="211.125" width="60" height="21.875" rx="0" fill="#ebefed" stroke="#193645"/>
+<text x="132" y="204.125" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">1</text>
+<text x="208" y="226.0" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">0</text>
+<text x="170" y="256" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#193645" text-anchor="middle">Day 1</text>
+<rect x="305" y="79.875" width="60" height="153.125" rx="0" fill="#ebefed" stroke="#193645"/>
+<text x="335" y="72.875" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">7</text>
+<rect x="381" y="211.125" width="60" height="21.875" rx="0" fill="#193645" stroke="#193645"/>
+<text x="411" y="204.125" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">1</text>
+<text x="373" y="256" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#193645" text-anchor="middle">Day 2</text>
+<rect x="506" y="211.125" width="60" height="21.875" rx="0" fill="#ebefed" stroke="#193645"/>
+<text x="536" y="204.125" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">1</text>
+<rect x="582" y="58.0" width="60" height="175.0" rx="0" fill="#193645" stroke="#193645"/>
+<text x="612" y="51.0" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#193645" text-anchor="middle">8</text>
+<text x="574" y="256" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#193645" text-anchor="middle">Day 3</text>
+<rect x="82" y="274" width="17" height="17" rx="0" fill="#ebefed" stroke="#193645"/>
+<text x="107" y="288" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#193645" text-anchor="start">Injuries by onset day</text>
+<rect x="398" y="274" width="17" height="17" rx="0" fill="#193645" stroke="#193645"/>
+<text x="423" y="288" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#193645" text-anchor="start">Reports by receipt day</text>
+</svg>

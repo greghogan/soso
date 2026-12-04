@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 214" role="img" aria-labelledby="title desc">
+  <title id="title">Nihilist scratch grids</title>
+  <desc id="desc">Three empty key offset boxes for slots 1 through 3, and a blank five by five square with rows and columns labeled 1 through 5.</desc>
+  <g fill="#233c48" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-size="17">
+    <text x="120" y="23" font-weight="bold">Additive key offsets</text>
+    <text x="61" y="58">Slot 1</text><text x="121" y="58">Slot 2</text><text x="181" y="58">Slot 3</text>
+    <text x="434" y="23" font-weight="bold">Reconstructed square</text>
+    <text x="375" y="51">1</text><text x="342" y="79">1</text>
+    <text x="405" y="51">2</text><text x="342" y="109">2</text>
+    <text x="435" y="51">3</text><text x="342" y="139">3</text>
+    <text x="465" y="51">4</text><text x="342" y="169">4</text>
+    <text x="495" y="51">5</text><text x="342" y="199">5</text>
+  </g>
+  <g stroke="#36505c" stroke-width="1.5" fill="none">
+    <path d="M31 68H211V108H31Z M91 68V108 M151 68V108"/>
+    <path d="M360 58H510V208H360Z M390 58V208 M420 58V208 M450 58V208 M480 58V208 M360 88H510 M360 118H510 M360 148H510 M360 178H510"/>
+  </g>
+</svg>

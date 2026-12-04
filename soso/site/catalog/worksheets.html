@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Printable worksheets · SOSO $year</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8f5;color:#17333f;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{width:min(94%,1040px);margin:auto;padding:42px 16px}
+h1{font:normal clamp(2.3rem,5vw,3.5rem)/1.06 Georgia,serif;letter-spacing:-.035em;margin:.4rem 0 .8rem}header b{font-size:.78rem;letter-spacing:.13em;color:#00686d}
+p{margin:.6em 0}a{color:#00636b;text-underline-offset:3px}a:hover{color:#993b15}a:focus-visible,summary:focus-visible{outline:3px solid #bb6124;outline-offset:4px}
+details{margin:1.3rem 0;padding:.8rem 1.15rem;background:#e4efeb;border-left:4px solid #14747c;font-size:.94rem}summary{font-weight:680;cursor:pointer}details p{max-width:92ch}
+form{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin:1.6rem 0 .8rem}input,select{font:inherit;color:inherit;border:1px solid #8fa7a6;background:white;border-radius:5px;padding:.62rem .78rem;min-width:0;max-width:100%}input{flex:1;min-width:min(220px,100%)}output{font-size:.9rem;color:#40606b;font-variant-numeric:tabular-nums;min-width:5rem;text-align:right}
+ul{margin:0;padding:0;list-style:none;border-top:2px solid #16616a}li{display:grid;grid-template-columns:30% 1fr auto;gap:1.1rem;align-items:center;padding:1rem .85rem;border-bottom:1px solid #ccd9d7;background:white}
+li[hidden]{display:none}li:hover{background:#f1f7f5}small{display:block;color:#4a6169;margin-top:.12rem}li a{font-weight:550}
+.status,.ext{font-size:.79rem;color:#4a6169;white-space:nowrap}.status{padding:.18rem .56rem;border-radius:4px}.flight{background:#dcefed;color:#005a55;font-weight:650}.draft{background:#f9ecd8;color:#80481a}.ext{display:inline-block;font-size:.72rem;margin-left:5px}footer{font-size:.88rem;margin-top:1rem;color:#4a6169}
+@media(max-width:690px){main{width:100%;padding:1.35rem 1rem}li{grid-template-columns:1fr;gap:.5rem}li a{grid-column:1/-1;grid-row:2}input{flex-basis:100%}select{flex:1}output{text-align:right}details{padding:.78rem}strong{line-height:1.2;display:block}}
+</style></head><body><main><header><b>SOSO &nbsp; / &nbsp; $year</b><h1>Printable worksheets</h1>
+<p>Choose a title to open a one-page PDF. Print on US Letter at actual size. Each sheet opens in a new tab. Print or save it from the PDF viewer.</p></header>
+
+<form hidden role="search"><input type="search" aria-label="Find an event or worksheet" placeholder="Find an event or worksheet"><select aria-label="Filter worksheets"><option value="">All worksheets</option><option value="build">Build guides</option><option value="study">Study guides</option><option value="flight">Flight logs</option></select><output aria-live="polite">$total sheets</output></form>
+<ul>$rows</ul><p id="empty" hidden>No matches. Clear the search or choose all worksheets.</p><footer>$build_count build worksheets and $study_count study worksheets · All sheets work offline. Official resources require internet access. <a href="LICENSE.md">License</a></footer></main>
+<script>
+const form=document.querySelector("form"),q=form.querySelector("input"),f=form.querySelector("select"),list=[...document.querySelectorAll("li")];
+form.hidden=false;
+function filter(){let n=0;const terms=q.value.toLowerCase().trim().split(/\s+/);for(const row of list){row.hidden=!!((f.value&&f.value!==row.dataset.kind&&f.value!==row.dataset.use)||!terms.every(t=>row.textContent.toLowerCase().includes(t)));if(!row.hidden)n++}document.querySelector("output").value=n+(n===1?" sheet":" sheets");document.querySelector("#empty").hidden=n>0}
+form.addEventListener("input",filter);form.addEventListener("change",filter);form.addEventListener("submit",e=>e.preventDefault());filter()
+</script></body></html>

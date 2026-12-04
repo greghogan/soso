@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 455" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="820" height="455" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<rect x="110" y="76" width="634" height="282" fill="#fff" stroke="#a8babd" stroke-width="2" rx="0" />
+<line x1="110" y1="76.0" x2="744" y2="76.0" stroke="#a8babd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="103" y="82.0" font-size="17" font-weight="400" text-anchor="end" fill="#465b62">500</text>
+<line x1="110" y1="140.7835820350633" x2="744" y2="140.7835820350633" stroke="#a8babd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="103" y="146.7835820350633" font-size="17" font-weight="400" text-anchor="end" fill="#465b62">600</text>
+<line x1="110" y1="198.2544597158926" x2="744" y2="198.2544597158926" stroke="#a8babd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="103" y="204.2544597158926" font-size="17" font-weight="400" text-anchor="end" fill="#465b62">700</text>
+<line x1="110" y1="274.3392836841476" x2="744" y2="274.3392836841476" stroke="#a8babd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="103" y="280.3392836841476" font-size="17" font-weight="400" text-anchor="end" fill="#465b62">850</text>
+<line x1="110" y1="308.81848126320347" x2="744" y2="308.81848126320347" stroke="#a8babd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="103" y="314.81848126320347" font-size="17" font-weight="400" text-anchor="end" fill="#465b62">925</text>
+<line x1="110" y1="341.35523440743566" x2="744" y2="341.35523440743566" stroke="#a8babd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="103" y="347.35523440743566" font-size="17" font-weight="400" text-anchor="end" fill="#465b62">1000</text>
+<line x1="172.15686274509804" y1="76" x2="172.15686274509804" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="172.15686274509804" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">-20</text>
+<line x1="234.31372549019608" y1="76" x2="234.31372549019608" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="234.31372549019608" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">-15</text>
+<line x1="296.47058823529414" y1="76" x2="296.47058823529414" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="296.47058823529414" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">-10</text>
+<line x1="358.62745098039215" y1="76" x2="358.62745098039215" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="358.62745098039215" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">-5</text>
+<line x1="420.78431372549016" y1="76" x2="420.78431372549016" y2="358" stroke="#20363b" stroke-width="1.6" />
+<text x="420.78431372549016" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">0</text>
+<line x1="482.94117647058823" y1="76" x2="482.94117647058823" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="482.94117647058823" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">5</text>
+<line x1="545.0980392156863" y1="76" x2="545.0980392156863" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="545.0980392156863" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">10</text>
+<line x1="607.2549019607843" y1="76" x2="607.2549019607843" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="607.2549019607843" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">15</text>
+<line x1="669.4117647058823" y1="76" x2="669.4117647058823" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="669.4117647058823" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">20</text>
+<line x1="731.5686274509803" y1="76" x2="731.5686274509803" y2="358" stroke="#a8babd" stroke-width="1" />
+<text x="731.5686274509803" y="381" font-size="17" font-weight="400" text-anchor="middle" fill="#465b62">25</text>
+<path d="M661.95,334.99 L640.82,332.85 L633.36,328.99 L633.36,328.79 L644.55,321.18 L638.33,313.98 L634.60,308.82 L622.17,299.34 L603.53,284.79 L589.85,274.34 L567.47,255.87 L550.07,242.15 L548.83,241.54 L522.72,227.21 L496.62,212.98 L486.67,207.97 L477.97,198.81 L476.73,198.25 L459.32,190.02 L455.59,184.67 L454.35,182.79 L441.92,176.02 L435.70,170.60 L428.24,165.12 L420.78,161.04 L417.05,156.65 L407.11,145.62 L402.14,142.72 L384.73,130.97 L382.25,128.88 L379.76,127.23 L364.84,119.69 L358.63,115.10 L347.44,105.55 L326.31,101.37 L257.93,87.72 L198.26,76.00" fill="none" stroke="#465b62" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M676.87,334.99 L664.44,332.85 L656.98,328.99 L656.98,328.79 L664.44,321.18 L656.98,313.98 L652.01,308.82 L638.33,299.34 L617.20,284.79 L602.28,274.34 L578.66,255.87 L560.02,242.15 L558.77,241.54 L536.40,227.21 L514.02,212.98 L505.32,207.97 L494.13,198.81 L492.89,198.25 L482.94,190.02 L477.97,184.67 L475.48,182.79 L465.54,176.02 L456.84,170.60 L448.13,165.12 L443.16,161.04 L438.19,156.65 L423.27,145.62 L419.54,142.72 L407.11,130.97 L403.38,128.88 L399.65,127.23 L394.68,119.69 L385.98,115.10 L367.33,105.55 L361.11,101.37 L339.98,87.72 L322.58,76.00" fill="none" stroke="#096875" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="427.0" y="57" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Lincoln, Illinois · June 22, 2026 · 00 UTC</text>
+<text x="427.0" y="404" font-size="18" font-weight="400" text-anchor="middle" fill="#20363b">Temperature (°C)</text>
+<text x="110" y="25" font-size="19" font-weight="700" text-anchor="start" fill="#20363b">Pressure (hPa)</text>
+<ellipse cx="602.2823529411764" cy="274.3392836841476" rx="3.8" ry="3.8" fill="#096875" stroke="#096875" stroke-width="2"/>
+<ellipse cx="589.8509803921568" cy="274.3392836841476" rx="3" ry="3" fill="#fff" stroke="#465b62" stroke-width="2"/>
+<line x1="606.2823529411764" y1="274.3392836841476" x2="640" y2="274.3392836841476" stroke="#465b62" stroke-width="1.2" />
+<text x="652" y="280.3392836841476" font-size="17" font-weight="400" text-anchor="start" fill="#20363b">14.6 / 13.6</text>
+<ellipse cx="492.8862745098039" cy="198.2544597158926" rx="3.8" ry="3.8" fill="#096875" stroke="#096875" stroke-width="2"/>
+<ellipse cx="476.72549019607845" cy="198.2544597158926" rx="3" ry="3" fill="#fff" stroke="#465b62" stroke-width="2"/>
+<line x1="496.8862745098039" y1="198.2544597158926" x2="640" y2="198.2544597158926" stroke="#465b62" stroke-width="1.2" />
+<text x="652" y="204.2544597158926" font-size="17" font-weight="400" text-anchor="start" fill="#20363b">5.8 / 4.5</text>
+<line x1="170" y1="429" x2="210" y2="429" stroke="#096875" stroke-width="4" />
+<text x="220" y="435" font-size="18" font-weight="400" text-anchor="start" fill="#20363b">Temperature</text>
+<line x1="405" y1="429" x2="445" y2="429" stroke="#465b62" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="455" y="435" font-size="18" font-weight="400" text-anchor="start" fill="#20363b">Dew point</text>
+</svg>

@@ -1,0 +1,538 @@
+{
+  "lessons": [
+    {
+      "id": "botc-2027-format",
+      "chapter": "Botany in 2027",
+      "title": "Read specimens, diagrams and measurements",
+      "deck": "Botany moves from the published trial section to the regular event slate.",
+      "panels": [
+        [
+          "Format and materials",
+          "The test can use a written paper or a series of stations. A team of up to two has approximately 50 minutes and may bring writing utensils, two Class II calculators and one US Letter sheet printed on both sides. A protector or lamination is permitted. Extra sheets and affixed labels are prohibited."
+        ],
+        [
+          "Returning from the 2026 trial",
+          "The 2026 trial already used one team sheet and two Class II calculators. The 2027 event keeps that allowance and the written-or-station format. The October clarification specifies which land-plant groups to compare. Photographs, slides and graphs are all plausible evidence at a station."
+        ],
+        [
+          "Look for a diagnostic structure",
+          "At a microscope or photo station, identify the orientation and name the visible character that supports the answer. A broken or sterile plant fragment may lack the reproductive structures that distinguish two groups. Use supplied measurements or additional views to resolve the alternatives."
+        ],
+        [
+          "Group the land plants",
+          "Within embryophytes (land plants), the 2027 clarification compares nonseed plants with seed-bearing plants. Mosses and ferns fall on the nonseed side of this comparison, even though they differ in whether they have true vascular tissues. The older word cryptogam has also been applied more broadly to unrelated groups."
+        ],
+        [
+          "Additional Division C work",
+          "Use the same plant structure and function skills while comparing horticulture, aquaculture, plant chemistry, medicinal and environmental evidence, and the dimensions of plant diversity."
+        ]
+      ],
+      "question": "A specimen has vascular tissue and clusters of sporangia on the underside of a frond. Does it fit the seed-bearing or nonseed side of the competition comparison? What character does vascular tissue help you distinguish?",
+      "answer": "The clusters of sporangia on the frond support a fern and hence a nonseed land plant in this comparison. Vascular tissue distinguishes the fern from nonvascular land-plant groups such as mosses. Seed plants also contain vascular tissue, so that feature alone does not identify a fern.",
+      "sources": [
+        "BOT-C-RULE",
+        "BOT-LAND-PLANTS-FAQ"
+      ]
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-cell"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-root"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-stem-bundles"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-secondary-growth"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-leaf-section"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-tropisms"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-xylem"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-phloem"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-gas-exchange"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-land-tree"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-nonseed-specimens"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-seed-lines"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-fossil-evidence"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-plant-life-cycle"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-flower-seed"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-inheritance"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-vegetative"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-leaf-optics"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-light-reactions"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-carbon-fixation"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-c3-c4-cam"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-botany-history"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-element-cycles"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-competition"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-products-and-selection"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-deficiency"
+    },
+    {
+      "include": "botany-b",
+      "id": "bot-plant-health"
+    },
+    {
+      "id": "botc-horticulture",
+      "chapter": "Horticulture and aquaculture",
+      "title": "Identify storage structures and compare their uses in propagation",
+      "deck": "A layered leaf base and a solid swollen stem can both look like a bulb from outside.",
+      "panels": [
+        [
+          "Compare what is swollen",
+          "A true bulb has fleshy leaf bases attached to a short compressed stem. A corm is largely a solid swollen stem with a bud and basal region. A stem tuber stores reserves in a swollen stem and can carry distinct buds. Rhizomes are horizontal stems with nodes, often underground. Runners extend along or close to the surface. Some swollen roots store reserves but do not have stem nodes."
+        ],
+        [
+          "Choose evidence that checks a proposed method",
+          "For propagation, ask where the viable bud or meristem is, whether new roots can form, and whether the desired trait should be preserved in a clone. A cutting can produce adventitious roots. In grafting, the scion and rootstock retain different origins. Vegetative descendants can preserve stock characteristics that would segregate in sexual seed families."
+        ],
+        [
+          "Track horticultural outcomes separately",
+          "Percentage of specimens that root, time to establishment, survival after transfer and uniformity of later growth answer different questions. A treatment yielding early roots may still give poorer final establishment. Compare matched plants of similar size and initial health."
+        ]
+      ],
+      "question": "Specimen A has fleshy layers around a tiny basal axis. B is solid with one main bud and a basal plate. Identify the two organs, and name an observation that would compare their practical propagation success.",
+      "answer": "A is a true bulb and B is consistent with a corm. Follow the percentage of matched planted units that produce a healthy rooted shoot and survive to an agreed endpoint. Count independent units rather than each leaf or root.",
+      "sources": [
+        "BOT-C-HORT",
+        "BOT-STEM",
+        "BOT-CLONE"
+      ]
+    },
+    {
+      "id": "botc-aquaculture",
+      "chapter": "Horticulture and aquaculture",
+      "title": "Explain how circulation and light affect an aquatic culture",
+      "deck": "Record whether the system grows rooted plants, photosynthetic seaweed, animals or some combination.",
+      "panels": [
+        [
+          "Locate the resource path",
+          "Horticulture can grow crops with roots in a nutrient solution. Controlled root-zone oxygen and ion availability still matter. Marine seaweed aquaculture can grow algae in flowing water, where light and dissolved nutrients move differently from care in a terrestrial bed. In integrated systems, plant or algal uptake can use some nutrients released by cultivated animals, subject to growth and harvest."
+        ],
+        [
+          "Compare day and night",
+          "During sufficient illumination, photosynthesis can increase dissolved oxygen locally. Respiration consumes oxygen on both sides of the day-night cycle. Organic matter that breaks down can add oxygen demand. Compare pre-dawn and afternoon measurements along with conditions and current."
+        ],
+        [
+          "Make a nutrient balance",
+          "If sampled input water carries a larger nutrient load than sampled output, the compartment lost that much from water over the interval. Biomass can temporarily hold nutrients. Harvest exports nutrients from the system, while decaying tissue can return some."
+        ]
+      ],
+      "question": "A managed tank reads 9 mg/L dissolved oxygen late in the afternoon and 4 mg/L before dawn. The seaweed grew during the trial. Can the afternoon reading establish adequate oxygen around the clock? What comparison would test whether nutrient uptake also lowered the outgoing nutrient load?",
+      "answer": "The pre-dawn measurement reveals a lower part of the daily cycle, so the afternoon reading alone is insufficient. Measure inlet and outlet nutrient concentration and water flow over matched periods, and compare with a suitable reference. Growth shows accumulation but does not quantify all input and output pathways.",
+      "sources": [
+        "BOT-C-AQUA",
+        "BOT-CYCLES"
+      ]
+    },
+    {
+      "id": "botc-plant-biochemistry",
+      "chapter": "Plant chemistry and environmental evidence",
+      "title": "Connect a plant compound to measurable function",
+      "deck": "A chromatogram separates components. A functional test asks what those components do.",
+      "panels": [
+        [
+          "Use two independent measurements",
+          "A pigment’s absorption spectrum measures light interaction. A chromatogram separates compounds based on their interactions with the mobile and stationary phases. A spot position or retention time can help match a reference under identical conditions. Similar migration alone does not establish chemical identity."
+        ],
+        [
+          "Distinguish roles in the plant",
+          "Carbohydrates, amino acids and lipids participate in core growth and energy processes. Plants also produce specialized metabolites involved in signaling, color and environmental interactions. Chlorophylls capture light and carotenoids both absorb light and help protect photosynthetic systems. Some flavonoids can absorb ultraviolet light."
+        ],
+        [
+          "Read an experimental comparison",
+          "In classic Arabidopsis research, lines with changed phenolic profiles had altered responses to UV-B. A comparison of growth or injury with and without UV can support a protective role for the profile. If a line differs in several compounds, the comparison does not isolate one molecule’s effect."
+        ]
+      ],
+      "question": "An extract has a strong ultraviolet absorption band. A variant missing the band grows similarly under low UV but shows more injury under high UV. What role does this evidence support, and why would two peaks changing together matter?",
+      "answer": "It supports a protective effect associated with the changed profile under higher UV. If two compounds change together, either or both could contribute. Distinct independent evidence would be needed to isolate the responsible compound and its mechanism.",
+      "sources": [
+        "BOT-PS-LIGHT",
+        "BOT-C-PIGMENTS"
+      ]
+    },
+    {
+      "id": "botc-medicine",
+      "chapter": "Plant chemistry and environmental evidence",
+      "title": "Compare the evidence behind a medicinal plant claim",
+      "deck": "Ethnobotanical knowledge can suggest a question. Clinical evidence measures outcomes with a defined preparation.",
+      "panels": [
+        [
+          "Keep preparation and outcome attached",
+          "A leaf, root, extract and purified compound can contain different substances or concentrations. Evidence about one preparation cannot automatically be transferred to another. A laboratory interaction, an animal response and a patient outcome answer different questions."
+        ],
+        [
+          "Read reports as comparisons",
+          "A controlled clinical trial can compare outcomes against placebo or another treatment. Look for sample size, uncertainty, follow-up, observed benefits and adverse effects. Some well-known plant products have long histories of use but limited clinical evidence for a particular claim."
+        ],
+        [
+          "Compare a concrete claim",
+          "Asian ginseng illustrates why product identity and the measured outcome matter. The NCCIH summary describes several proposed uses, variation across studies and limits to the evidence. Discuss what the studies establish without inferring personal treatment advice."
+        ]
+      ],
+      "question": "A traditional report describes more energy after taking a plant preparation. A small trial of a related species measures a blood marker but does not measure fatigue. Which result would directly address the original outcome?",
+      "answer": "A controlled study of defined material from the relevant species measuring change in fatigue or a prespecified energy-related outcome would directly address it. The blood-marker result can support a different claim and may help motivate later work.",
+      "sources": [
+        "BOT-C-GINSENG"
+      ]
+    },
+    {
+      "id": "botc-wetland-management",
+      "chapter": "Plant chemistry and environmental evidence",
+      "title": "Calculate nutrient load and separate capture from removal",
+      "deck": "Water concentration and total nutrient export can change in different directions when flow changes.",
+      "panels": [
+        [
+          "Calculate the amount passing a boundary",
+          "Multiply concentration in mg/L by water flow in L/day to estimate load in mg/day. Over variable flow, calculate loads across comparable intervals. A lower concentration at a higher discharge can still export as much nutrient."
+        ],
+        [
+          "Identify where the nutrient went",
+          "Vegetation can hold nutrients in new tissues, and sediment or microbes can store or transform them. Temporary storage can later reverse. Harvest can export tissue-bound nutrients. USGS pulse-flow wetland research used a nitrogen tracer to distinguish storage from gaseous losses."
+        ],
+        [
+          "Decide what counts as a restoration outcome",
+          "Track establishment, persistence and effects on a target such as nutrient export or bank stability. Species choice and hydrology can affect outcomes. Upstream conditions and untreated comparison sites help separate a restoration effect from a wet or dry year."
+        ]
+      ],
+      "question": "A wetland inlet carries 5 mg/L at 80 L/day. Its outlet carries 3 mg/L at 110 L/day. Calculate the two loads and the apparent reduction. Can the measurements show whether plant uptake or another process explains the reduction?",
+      "answer": "They are 400 and 330 mg/day, for an apparent reduction of 70 mg/day. Measuring the outlet does not partition uptake, storage, gaseous loss and other unmeasured flows. Track plant tissue or other pathway evidence before assigning the cause.",
+      "sources": [
+        "BOT-C-WETLAND",
+        "BOT-CYCLES"
+      ]
+    },
+    {
+      "id": "botc-cordgrass-biomass",
+      "chapter": "Growth and plant diversity",
+      "title": "Separate variation among donors from repeated measurements",
+      "deck": "A greenhouse experiment compares a cordgrass hybrid with a genome-duplicated descendant under four conditions.",
+      "panels": [
+        [
+          "Follow the two levels of replication",
+          "A ramet is one potentially independent plant unit from a clonal individual. Several ramets from one donor can reveal variation among its units, and each donor may differ from the others. Group ramets by donor within a treatment before comparing donor means. Giving each donor equal weight avoids treating a donor with more measured ramets as several extra independent genotypes."
+        ],
+        [
+          "Compare water at fixed carbon dioxide",
+          "Within ambient CO₂, subtract the drought mean from the well-watered mean to compare absolute biomass loss. The hybrid’s mean decreases from 13.98 g to 5.09 g, or about 64% relative to its well-watered mean. Keep species, ploidy, treatment and the measurement of biomass separate in the interpretation."
+        ],
+        [
+          "Look across both factors",
+          "There are water and CO₂ contrasts within each cytotype. One contrast can differ in size between the two levels of the other factor. To judge whether an apparent interaction is reliable, examine donor-level spread and the original replication and analysis. This greenhouse result alone does not establish which plants will spread more quickly in a salt marsh."
+        ]
+      ],
+      "table": {
+        "compact": true,
+        "headers": [
+          "CO₂ condition",
+          "Water condition",
+          "Hybrid (g)",
+          "Allopolyploid (g)"
+        ],
+        "rows": [
+          [
+            "Ambient",
+            "Well watered",
+            "13.98",
+            "9.25"
+          ],
+          [
+            "Ambient",
+            "Drought",
+            "5.09",
+            "4.06"
+          ],
+          [
+            "Elevated",
+            "Well watered",
+            "12.84",
+            "8.79"
+          ],
+          [
+            "Elevated",
+            "Drought",
+            "6.73",
+            "5.70"
+          ]
+        ]
+      },
+      "note": "Source: Granse and colleagues, PANGAEA, CC BY 4.0. These study-guide summaries average three donor means per cell and omit missing biomass values within donors.",
+      "question": "For the allopolyploid at ambient CO₂, calculate the biomass decrease as a fraction of the well-watered mean. What does the observed comparison support, and what would you need to assess whether drought sensitivity differs across cytotypes?",
+      "answer": "The decrease is (9.25 − 4.06) / 9.25, or about 0.56. In the supplied summaries, drought reduces biomass in both cytotypes at ambient CO₂. To infer different sensitivity, compare replicated donor-level responses with their variation under the same conditions. Comparing rounded means alone cannot establish a reliable interaction or a general effect of genome duplication.",
+      "sources": [
+        "BOT-C-CORDGRASS"
+      ]
+    },
+    {
+      "id": "botc-diversity",
+      "chapter": "Growth and plant diversity",
+      "title": "Separate richness, evenness, ploidy and long-term stability",
+      "deck": "Counting species, comparing abundances and measuring chromosome sets describe different patterns.",
+      "panels": [
+        [
+          "Compare diversity at the right scale",
+          "Species richness counts the species present. Evenness asks whether their abundances are similar. Genetic diversity compares inherited variants within or among populations. Ploidy is the number of chromosome sets in an individual. A set of equally abundant species can still contain low genetic variation within each species."
+        ],
+        [
+          "Choose a matched stability measure",
+          "Repeated biomass measurements can distinguish a high one-year yield from consistent production over time. In a long-running Minnesota grassland experiment, richer plant mixtures had more stable aggregate biomass under the tested conditions. Different species’ responses can offset one another at the whole-plot level."
+        ],
+        [
+          "Connect scale back to management",
+          "An intervention can improve the number of plants established without preserving rare species or genetic diversity. Choose an outcome that fits the management goal, and separate the initial establishment measure from evidence of persistence."
+        ]
+      ],
+      "question": "Two four-species plots contain 100 plants each. The first has counts 25, 25, 25, 25, and the second 91, 3, 3, 3. Compare richness and evenness. Does the information alone determine genetic diversity or next year’s stability?",
+      "answer": "Both have richness four. The first is more even. Counts alone establish neither within-species genetic variation nor long-term performance. Those require genetic or replicated time-series evidence at the relevant scale.",
+      "sources": [
+        "BOT-C-STABILITY",
+        "BOT-C-CORDGRASS"
+      ]
+    },
+    {
+      "id": "botc-station-structure",
+      "chapter": "Scored practice stations",
+      "title": "Station 1 · Classify reproductive views and compatible outcomes",
+      "deck": "10 minutes · 13 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "Photo A is an unfamiliar field specimen. Botanical slide B shows a short axis surrounded by fleshy layered leaf bases. Flower C receives compatible pollen and has haploid chromosome number 12."
+        ],
+        [
+          "Questions",
+          [
+            "Identify the group in photo A. Which visible structures belong to the sporophyte, and which generation produced the egg?",
+            "Identify the storage organ in B and explain how a corm would differ internally.",
+            "Give the usual chromosome counts of C’s embryo and its endosperm precursor. State the separate fusions."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "5 points. Moss. The taller stalks and terminal capsules are sporophyte structures. The gametophyte produces the egg.",
+            "4 points. B is a true bulb. Fleshy leaf bases supply much of its volume. A corm is largely a solid swollen stem.",
+            "4 points. Embryo 24 after sperm–egg fusion. Endosperm precursor typically 36 after the other sperm joins the central cell containing two haploid maternal sets."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-MOSS",
+        "BOT-C-HORT",
+        "BOT-FERT"
+      ],
+      "figures": [
+        {
+          "file": "../../botany-b/2027/assets/specimens/practice-moss.jpg",
+          "source_id": "botany-practice-moss",
+          "caption": "Exhibit A. Compare the growth supporting each upright stalk with its tip.",
+          "alt": "Thin stalks emerge above a low tuft and carry rounded dark tips.",
+          "print_width_pt": 252
+        }
+      ]
+    },
+    {
+      "id": "botc-station-physiology",
+      "chapter": "Scored practice stations",
+      "title": "Station 2 · Distinguish acid storage from transport limitation",
+      "deck": "9 minutes · 11 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "Plant P takes in most of its CO₂ during the dark period and stores more organic acid by dawn. A second plant has negligible night uptake. Under strong daytime light its net uptake rises when chamber CO₂ is increased. A growth treatment also increases the humidity around both plants."
+        ],
+        [
+          "Questions",
+          [
+            "Identify the pathway most consistent with P and explain the role of the stored acid.",
+            "What can the CO₂ manipulation establish about the second plant, and what does it leave unresolved?",
+            "At fixed leaf temperature and stomatal conductance, predict the initial effect of higher humidity on transpiration. Explain one reason measured loss could differ."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. CAM. Night capture stores carbon in organic acids, which can release it near daytime carbon fixation.",
+            "4 points. CO₂ availability or its linked processes constrained measured net uptake at high light. The result does not identify the pathway or establish which factor limits uptake at every irradiance.",
+            "3 points. Higher humidity reduces the vapor gradient and tends to lower loss. Stomatal aperture, leaf temperature or boundary-layer conditions may change in the real setup."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-PS-CARBON",
+        "BOT-WATER"
+      ]
+    },
+    {
+      "id": "botc-station-water",
+      "chapter": "Scored practice stations",
+      "title": "Station 3 · Read a nutrient budget and a time series",
+      "deck": "9 minutes · 11 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "Model inlet flow is 200 L/day with nitrate 3.0 mg/L. Model outlet flow is 240 L/day with nitrate 2.5 mg/L. Dissolved oxygen in an adjacent culture is 4 mg/L at dawn and 8 mg/L in the afternoon. Plant tissue nitrogen rises during the study."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate the inlet and outlet nitrate loads. Does concentration alone give the direction of change in nutrient export?",
+            "Does increasing plant nitrogen establish long-term removal from the whole system? Give an example of evidence that would support lasting export or transformation.",
+            "Why are both oxygen measurements informative? Name one process that can raise daytime oxygen and one that consumes oxygen overnight."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Inlet and outlet are each 600 mg/day. Lower outlet concentration accompanies higher flow and does not lower the calculated load.",
+            "4 points. Tissue nitrogen is a storage observation. Harvest measurements could show export. A tracer indicating conversion to gaseous nitrogen could show another removal path.",
+            "3 points. One afternoon measurement can miss a pre-dawn minimum. Photosynthesis can raise daytime oxygen, and respiration or microbial decomposition consumes it overnight."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-C-WETLAND",
+        "BOT-C-AQUA",
+        "BOT-CYCLES"
+      ]
+    },
+    {
+      "id": "botc-station-replication",
+      "chapter": "Scored practice stations",
+      "title": "Station 4 · Compare treatments and count independent donors",
+      "deck": "9 minutes · 11 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "In the measured cordgrass case, the hybrid’s drought means are 5.09 g under ambient CO₂ and 6.73 g under elevated CO₂. The corresponding well-watered means are 13.98 and 12.84 g. Each cell is the mean of three donor means."
+        ],
+        [
+          "Questions",
+          [
+            "Calculate the difference due to CO₂ between the two drought means, then between the two well-watered means. Keep signs.",
+            "What does the difference in those two contrasts suggest checking? What information would help?",
+            "One cell has three donors sampled with four ramets each. Explain why its 12 biomass values are not 12 independent genotypes."
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Elevated minus ambient gives +1.64 g in drought and −1.14 g when well watered.",
+            "4 points. It suggests checking for a water-by-CO₂ interaction. Compare donor-level variation and the experimental design and analysis.",
+            "3 points. Ramets from one donor are related clonal units. Multiple ramets inform that donor’s mean, while three donors provide the genotype-level replication."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-C-CORDGRASS"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "botc-station-chemistry",
+      "chapter": "Scored practice stations",
+      "title": "Station 5 · Evaluate three claims about plants",
+      "deck": "9 minutes · 11 points.",
+      "panels": [
+        [
+          "Supplied evidence",
+          "A plant extract shows a high absorption peak and a lower ultraviolet peak that has no measurement of its effect on growth. In a separate model, a related species has a published laboratory response to a purified compound. A restoration site establishes many individuals but nearly all belong to one species."
+        ],
+        [
+          "Questions",
+          [
+            "Name evidence for assigning a role in UV protection to the lower peak beyond the optical observation.",
+            "Can the laboratory observation establish a patient benefit from the original plant extract? Specify the closest comparison needed.",
+            "Which property of community diversity is demonstrably low despite high establishment? What extra evidence would tell whether persistence improved?"
+          ]
+        ],
+        [
+          "Answers",
+          [
+            "4 points. Compare replicated plant performance under matched UV conditions with and without variation in the relevant compounds. Distinguish absorption from reduced injury.",
+            "4 points. The result concerns a different species, preparation and outcome. A controlled clinical comparison of defined relevant material would need to measure the claimed patient outcome.",
+            "3 points. Evenness is low. Repeated abundance, survival or establishment records across seasons and a comparable reference would support interpretation of persistence."
+          ]
+        ]
+      ],
+      "sources": [
+        "BOT-C-PIGMENTS",
+        "BOT-C-GINSENG",
+        "BOT-C-STABILITY"
+      ]
+    }
+  ],
+  "lesson_imports": {
+    "botany-b": "events/botany-b/2027/source/botany-study.json"
+  }
+}

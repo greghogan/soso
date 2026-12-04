@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 367" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="367" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<rect x="324" y="210" width="104" height="105" fill="#d3d5cc" stroke="#20363b" stroke-width="2" rx="0" />
+<text x="376" y="259" font-size="20" font-weight="700" text-anchor="middle" fill="#20363b">Device</text>
+<text x="376" y="285" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">25 × 25 cm</text>
+<polygon points="376.00,210.00 313.00,100.88 439.00,100.88" fill="#d9eaed" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<line x1="376" y1="210" x2="313.0" y2="100.88079912316073" stroke="#20363b" stroke-width="4" />
+<line x1="376" y1="210" x2="439.0" y2="100.88079912316074" stroke="#20363b" stroke-width="4" />
+<polygon points="397.00,173.63 418.00,137.25 454.37,158.25 433.37,194.63" fill="#e0dac8" stroke="#20363b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="360.0" y="187.8134665205268" width="11" height="8" fill="#fff" stroke="#20363b" stroke-width="2" rx="1" />
+<rect x="346.35" y="164.1709729972116" width="11" height="8" fill="#fff" stroke="#20363b" stroke-width="2" rx="1" />
+<rect x="332.7" y="140.52847947389643" width="11" height="8" fill="#20363b" stroke="#20363b" stroke-width="2" rx="1" />
+<rect x="315.90000000000003" y="111.43002590673929" width="11" height="8" fill="#fff" stroke="#20363b" stroke-width="2" rx="1" />
+<ellipse cx="376" cy="210" rx="4" ry="4" fill="#20363b" stroke="#20363b" stroke-width="2"/>
+<text x="40" y="29" font-size="24" font-weight="700" text-anchor="start" fill="#20363b">60° example</text>
+<text x="54" y="78" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Start tape</text>
+<line x1="171" y1="74" x2="318" y2="103" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="53" y="127" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Marked unmovable</text>
+<line x1="278" y1="126" x2="333" y2="145" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="484" y="64" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Finish tape</text>
+<line x1="477" y1="72" x2="430" y2="114" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="530" y="137" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Goal · 10 × 10 cm</text>
+<line x1="522" y1="139" x2="441" y2="176" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="510" y="198" font-size="22" font-weight="400" text-anchor="start" fill="#20363b">Finish zone</text>
+<text x="469" y="263" font-size="22" font-weight="400" text-anchor="start" fill="#20363b">Front midpoint</text>
+<line x1="464" y1="246" x2="383" y2="213" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="398" y="346" font-size="19" font-weight="400" text-anchor="middle" fill="#20363b">The two goal corners on the finish tape are 10 and 20 cm from the midpoint.</text>
+</svg>

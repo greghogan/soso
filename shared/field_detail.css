@@ -1,0 +1,23 @@
+
+/* Full photographs and registered details share one normalized rectangle. */
+.field-plate .field-images {display:grid;align-items:start;gap:.5rem}
+.field-prompt {font:700 .95rem/1.45 system-ui,sans-serif;margin-block-end:.6rem}
+.field-plate.wide-figure .field-images {grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+.field-plate .figure-enlarge,.field-viewport {display:block;position:relative}
+.field-plate .figure-enlarge span {
+  position:absolute;pointer-events:none;border:2px solid white;
+  box-shadow:0 0 0 1px #071522,inset 0 0 0 1px #071522
+}
+.field-viewport {overflow:hidden}
+.field-viewport img {position:absolute;max-width:none;height:auto}
+.field-label {
+  display:flex;align-items:center;justify-content:space-between;
+  background:var(--ink);color:white;font: .85rem/1.4 system-ui,sans-serif
+}
+.field-label strong {padding:.3rem .5rem}
+.field-ruler {
+  display:grid;flex:none;position:relative;place-items:center;margin-inline-end:.55rem;
+  border-inline:2px solid;height:1rem;font-size:.8rem;line-height:1rem;
+}
+.field-ruler::before {content:"";position:absolute;width:100%;border-top:2px solid}
+.field-ruler span {position:relative;background:var(--ink);padding-inline:.25rem}

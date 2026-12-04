@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Locator Plate top and front views</title>
+<text x="18" y="24" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">TOP · XY</text>
+<text x="18" y="216" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">FRONT · XZ</text>
+<rect x="100" y="48.0" width="190.4" height="136.0" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="136.26666666666665" cy="129.6" r="31.733333333333334" fill="#f8e9d5" stroke="#945421" stroke-width="2"/>
+<circle cx="136.26666666666665" cy="129.6" r="18.133333333333333" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M113.13333333333333 129.6L159.39999999999998 129.6" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M136.26666666666665 106.46666666666667L136.26666666666665 152.73333333333332" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="254.13333333333333" cy="84.26666666666667" r="18.133333333333333" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M231.0 84.26666666666667L277.26666666666665 84.26666666666667" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M254.13333333333333 61.133333333333326L254.13333333333333 107.4" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="100" y="291.8" width="190.4" height="27.2" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M118.13333333333333 319.0L118.13333333333333 300.8666666666667" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M154.4 319.0L154.4 300.8666666666667" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M104.53333333333333 291.8L104.53333333333333 300.8666666666667" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M104.53333333333333 300.8666666666667L118.13333333333333 300.8666666666667" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M154.4 291.8L154.4 300.8666666666667" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M168.0 300.8666666666667L154.4 300.8666666666667" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M236.0 319.0L236.0 291.8" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M272.26666666666665 319.0L272.26666666666665 291.8" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M100 336L290.4 336" stroke="#536773" stroke-width="1.7"/>
+<path d="M100 331L100 341" stroke="#536773" stroke-width="1.7"/>
+<path d="M290.4 331L290.4 341" stroke="#536773" stroke-width="1.7"/>
+<text x="195.2" y="357" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">42</text>
+<path d="M100 184L70 184" stroke="#126365" stroke-width="1.7"/>
+<path d="M100 184L100 196" stroke="#126365" stroke-width="1.7"/>
+<text x="90" y="177" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="normal" text-anchor="end">0</text>
+<text x="498" y="69" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">Overall X × Y × Z</text>
+<text x="498" y="99" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="normal" text-anchor="start">42 × 30 × 6 mm</text>
+<text x="498" y="143" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">2 × Ø8 through</text>
+<text x="498" y="169" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Ø14 × 2 deep</text>
+<text x="498" y="195" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">at (8, 12) only</text>
+</svg>

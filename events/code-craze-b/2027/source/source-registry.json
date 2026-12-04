@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "id": "CC-RULES",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B63, §§1–4"
+    },
+    {
+      "id": "CC-COURSE",
+      "title": "Science Olympiad Code Craze course, B",
+      "url": "https://codehs.com/course/ScienceOlympiadMS/explore",
+      "author": "CodeHS",
+      "locator": "2026–27 course outline"
+    },
+    {
+      "id": "CC-HISTORICAL",
+      "title": "CodeHS 2025–26 practice module, B",
+      "url": "https://codehs.com/course/26665/module/43325",
+      "author": "CodeHS",
+      "locator": "Public historical activity formats and names"
+    },
+    {
+      "id": "CC-TRIALS",
+      "title": "National featured trial resources",
+      "url": "https://www.soinc.org/learn/trial-events",
+      "author": "Science Olympiad",
+      "locator": "Code Craze listing, practice and registration resources"
+    },
+    {
+      "id": "CC-PYTHON",
+      "title": "The Python tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "author": "Python Software Foundation",
+      "locator": "Types, console input, output and expressions"
+    },
+    {
+      "id": "CC-CONTROL",
+      "title": "Control flow tools",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "author": "Python Software Foundation",
+      "locator": "Branch choice, ranges, loops and functions"
+    },
+    {
+      "id": "CC-ERRORS",
+      "title": "Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html",
+      "author": "Python Software Foundation",
+      "locator": "Syntax, runtime errors and specific handlers"
+    },
+    {
+      "id": "CC-CRYPTO",
+      "title": "Cryptographic standards and guidelines",
+      "url": "https://csrc.nist.gov/Projects/cryptographic-standards-and-guidelines",
+      "author": "NIST",
+      "locator": "Encryption, hashes, signatures and key management"
+    },
+    {
+      "id": "CC-TLS",
+      "title": "The TLS Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "author": "Eric Rescorla and IETF",
+      "locator": "Handshake, authentication and record protection"
+    },
+    {
+      "id": "CC-IRIS",
+      "title": "Iris dataset",
+      "url": "https://doi.org/10.24432/C56C76",
+      "author": "R. A. Fisher",
+      "locator": "UCI original data, subset of 20 observations for plot",
+      "note": "CC BY 4.0. Selected petal lengths for every fifth versicolor and virginica row; summarized and plotted."
+    },
+    {
+      "id": "CC-METRICS",
+      "title": "Classification metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "author": "Google",
+      "locator": "False positives, precision and recall"
+    },
+    {
+      "id": "CC-AIRISK",
+      "title": "Artificial Intelligence Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "author": "NIST",
+      "locator": "Trustworthiness, risks and evaluation"
+    }
+  ]
+}

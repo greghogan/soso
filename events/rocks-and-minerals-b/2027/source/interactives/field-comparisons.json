@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Crystal faces",
+    "photos": ["rm-sheet-photo-fluorite-grown-octahedron", "rm-sheet-photo-fluorite-cleavage"],
+    "descriptions": [
+      "A pale angular crystal sits on the side of a long dark prism.",
+      "A single pinkish piece has triangular faces and tiny steps near the edges."
+    ],
+    "question": "Both fluorites have triangular faces. Which one is still attached to a second crystal, giving you a clue that it grew there?",
+    "answer": "A",
+    "reason": "In A, the pale fluorite sits on a long quartz crystal. B is a detached cleavage fragment. Both growth and breakage can produce an octahedron, so its outline alone cannot tell you how the faces formed."
+  },
+  {
+    "title": "Pebble outlines",
+    "photos": ["rm-photo-breccia", "rm-photo-conglomerate"],
+    "descriptions": [
+      "Pale fragments with straight edges and sharp corners stand out against darker material.",
+      "The largest pale fragments have curved edges all the way around."
+    ],
+    "question": "Which sample has the better evidence for conglomerate? Trace the edges of three large fragments.",
+    "answer": "B",
+    "reason": "The rounded outlines in B contrast with the angular fragments in the breccia in A. You would still want a scale to check gravel size. Rounding alone won’t tell you how far a fragment traveled in one flood."
+  },
+  {
+    "title": "Metallic surfaces",
+    "photos": ["rm-photo-hematite", "rm-photo-magnetite"],
+    "descriptions": [
+      "A glossy dark specimen has smooth rounded lobes stacked in a mound.",
+      "Shiny gray crystals with triangular faces project from a rough surface."
+    ],
+    "question": "Which photo demonstrates that the specimen attracts a magnet?",
+    "answer": "unknown",
+    "reason": "The rounded lobes in A belong to hematite. The triangular faces in B belong to magnetite. These shapes are clues to identity, but neither image shows a magnet test. Ask for that observation."
+  },
+  {
+    "title": "Feldspar faces",
+    "photos": ["rm-photo-microcline", "rm-photo-plagioclase-striations"],
+    "descriptions": [
+      "Flat blue-green faces meet at sharp edges on a blocky specimen.",
+      "Fine bright streaks run side by side across a reflective gray face."
+    ],
+    "question": "Which feldspar shows closely spaced parallel lines on a shiny face, a clue to repeated twinning?",
+    "answer": "B",
+    "reason": "Trace the bright parallel lines on the labradorite in B. The blue-green block in A is amazonite, a variety of microcline. Missing lines in one view would be weak evidence against plagioclase. Ask for another face under oblique light."
+  },
+  {
+    "title": "Shell fragments",
+    "photos": ["rm-photo-coquina", "rm-photo-fossiliferous-limestone"],
+    "descriptions": [
+      "Curved pale pieces crowd together with little space between them.",
+      "A large pale oval and scattered smaller fragments interrupt a continuous dark background."
+    ],
+    "question": "Which rock consists mostly of shell fragments? Compare how much continuous material surrounds them.",
+    "answer": "A",
+    "reason": "Coquina in A has shell pieces packed together across the specimen. In B, one large fossil stands out, but much of the rock is fine, dark material. A single conspicuous fossil can distract you from what makes up most of the rock."
+  }
+]

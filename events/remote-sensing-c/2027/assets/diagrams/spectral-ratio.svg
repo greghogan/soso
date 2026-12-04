@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="DejaVu Sans, sans-serif">
+<rect width="900" height="340" rx="14" fill="#f3f7f4"/>
+<path d="M97 52v225h744" stroke="#203944" stroke-width="3" fill="none"/>
+<rect x="260" y="50" width="70" height="226" fill="#cde3e1"/>
+<rect x="560" y="50" width="90" height="226" fill="#e9dcc5"/>
+<path d="M100 103H829" stroke="#243b47" stroke-opacity=".6" stroke-width="3" stroke-dasharray="10 9" fill="none"/>
+<path d="M101 110 C213 110 437 107 514 110 S572 191 604 191 S641 112 697 110 H827" stroke="#286878" stroke-width="4.5" fill="none"/>
+<path d="M101 114 C213 114 437 111 514 114 S572 239 604 239 S641 117 697 114 H827" stroke="#9c502e" stroke-width="4.5" stroke-dasharray="14 7" fill="none"/>
+<g fill="#1e3741" font-size="20" font-weight="bold">
+  <text x="295" y="41" text-anchor="middle">Comparison band</text>
+  <text x="605" y="41" text-anchor="middle">Absorption band</text>
+  <text x="790" y="311" text-anchor="middle">Wavelength</text>
+  <text x="39" y="196" transform="rotate(-90 39 196)">Reflectance</text>
+</g>
+<g font-size="19" font-weight="bold"><text x="670" y="176" fill="#286878">Shallower dip</text><text x="670" y="237" fill="#843f26">Deeper dip</text></g>
+</svg>

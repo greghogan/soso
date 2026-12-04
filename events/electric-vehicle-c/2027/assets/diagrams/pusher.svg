@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 238" width="720" height="238" role="img"><title>Dimensioned pusher entrance and low contact band</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#173341"/></marker></defs>
+<text x="16" y="25" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Plan · travel to the right</text>
+<line x1="34" y1="123" x2="326" y2="123" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="50,59 252,41 280,41 290,48 287,59 262,61 229,81 229,165 262,185 287,187 290,198 280,205 252,205 50,187" fill="#e8f3ef" stroke="#176c6c" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="259" cy="123" r="30" fill="white" stroke="#176c6c" stroke-width="2"/>
+<line x1="229" y1="81" x2="229" y2="165" stroke="#a45522" stroke-width="2"/>
+<line x1="205" y1="81" x2="205" y2="165" stroke="#173341" stroke-width="2"/>
+<line x1="198" y1="81" x2="212" y2="81" stroke="#173341" stroke-width="2"/>
+<line x1="198" y1="165" x2="212" y2="165" stroke="#173341" stroke-width="2"/>
+<text x="190" y="118" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="end" font-weight="normal">80 mm</text>
+<text x="190" y="137" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="end" font-weight="normal">flat land</text>
+<line x1="321" y1="49" x2="321" y2="197" stroke="#173341" stroke-width="2"/>
+<line x1="313" y1="49" x2="330" y2="49" stroke="#173341" stroke-width="2"/>
+<line x1="313" y1="197" x2="330" y2="197" stroke="#173341" stroke-width="2"/>
+<text x="334" y="122" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">140 mm</text>
+<text x="334" y="140" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">opening</text>
+<text x="16" y="222" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#a45522" text-anchor="start" font-weight="normal">Round both lead edges.</text>
+<text x="428" y="25" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#173341" text-anchor="start" font-weight="bold">Side · low contact band</text>
+<line x1="416" y1="205" x2="705" y2="205" stroke="#475c64" stroke-width="2"/>
+<text x="693" y="228" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="end" font-weight="normal">Floor</text>
+<rect x="589" y="47" width="64" height="158" rx="14" fill="#f4f8f7" stroke="#176c6c" stroke-width="1.8"/>
+<rect x="608" y="32" width="27" height="16" rx="3" fill="#e8f3ef" stroke="#176c6c" stroke-width="1.8"/>
+<rect x="418" y="167" width="171" height="19" rx="2" fill="#f5e9d9" stroke="#a45522" stroke-width="1.8"/>
+<line x1="543" y1="167" x2="543" y2="205" stroke="#475c64" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="462" y="145" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#173341" text-anchor="start" font-weight="normal">20–40 mm</text>
+<line x1="515" y1="149" x2="543" y2="165" stroke="#173341" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

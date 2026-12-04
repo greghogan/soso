@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Pressure during quiet breathing</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#162d39"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="0" fill="#fbfdfb" stroke="none" stroke-width="2"/>
+<text x="110" y="55" font-size="22" text-anchor="start" fill="#162d39" font-weight="700">Pressure relative to air (cm H₂O)</text>
+<text x="448.5" y="319" font-size="21" text-anchor="middle" fill="#162d39" font-weight="400">Time through one quiet breath (s)</text>
+<path d="M112 266.0L785 266.0" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102" y="273.0" font-size="19" text-anchor="end" fill="#162d39" font-weight="400">−8</text>
+<path d="M112 225.6L785 225.6" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102" y="232.6" font-size="19" text-anchor="end" fill="#162d39" font-weight="400">−6</text>
+<path d="M112 185.2L785 185.2" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102" y="192.2" font-size="19" text-anchor="end" fill="#162d39" font-weight="400">−4</text>
+<path d="M112 144.8L785 144.8" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102" y="151.8" font-size="19" text-anchor="end" fill="#162d39" font-weight="400">−2</text>
+<path d="M112 104.4L785 104.4" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102" y="111.4" font-size="19" text-anchor="end" fill="#162d39" font-weight="400">0</text>
+<path d="M112 64.0L785 64.0" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102" y="71.0" font-size="19" text-anchor="end" fill="#162d39" font-weight="400">2</text>
+<path d="M112.0 64L112.0 266" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112.0" y="290" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">0</text>
+<path d="M280.25 64L280.25 266" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="280.25" y="290" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">1</text>
+<path d="M448.5 64L448.5 266" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="448.5" y="290" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">2</text>
+<path d="M616.75 64L616.75 266" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="616.75" y="290" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">3</text>
+<path d="M785.0 64L785.0 266" stroke="#c9d6d8" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="785.0" y="290" font-size="19" text-anchor="middle" fill="#162d39" font-weight="400">4</text>
+<path d="M112 64V266H785" stroke="#162d39" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 104.4L785 104.4" stroke="#c9d6d8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M112.0 104.4 L118.7 105.7 L125.5 107.0 L132.2 108.3 L138.9 109.6 L145.7 110.8 L152.4 112.1 L159.1 113.3 L165.8 114.4 L172.6 115.5 L179.3 116.6 L186.0 117.7 L192.8 118.6 L199.5 119.6 L206.2 120.4 L212.9 121.2 L219.7 122.0 L226.4 122.6 L233.1 123.2 L239.9 123.7 L246.6 124.2 L253.3 124.6 L260.1 124.8 L266.8 125.0 L273.5 125.2 L280.2 125.2 L287.0 125.2 L293.7 125.0 L300.4 124.8 L307.2 124.6 L313.9 124.2 L320.6 123.7 L327.4 123.2 L334.1 122.6 L340.8 122.0 L347.5 121.2 L354.3 120.4 L361.0 119.6 L367.7 118.6 L374.5 117.7 L381.2 116.6 L387.9 115.5 L394.7 114.4 L401.4 113.3 L408.1 112.1 L414.9 110.8 L421.6 109.6 L428.3 108.3 L435.0 107.0 L441.8 105.7 L448.5 104.4 L455.2 103.1 L462.0 101.8 L468.7 100.5 L475.4 99.2 L482.2 98.0 L488.9 96.7 L495.6 95.5 L502.3 94.4 L509.1 93.3 L515.8 92.2 L522.5 91.1 L529.3 90.2 L536.0 89.2 L542.7 88.4 L549.5 87.6 L556.2 86.8 L562.9 86.2 L569.6 85.6 L576.4 85.1 L583.1 84.6 L589.8 84.2 L596.6 84.0 L603.3 83.8 L610.0 83.6 L616.8 83.6 L623.5 83.6 L630.2 83.8 L636.9 84.0 L643.7 84.2 L650.4 84.6 L657.1 85.1 L663.9 85.6 L670.6 86.2 L677.3 86.8 L684.0 87.6 L690.8 88.4 L697.5 89.2 L704.2 90.2 L711.0 91.1 L717.7 92.2 L724.4 93.3 L731.2 94.4 L737.9 95.5 L744.6 96.7 L751.4 98.0 L758.1 99.2 L764.8 100.5 L771.5 101.8 L778.3 103.1 L785.0 104.4" stroke="#1a6470" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112.0 205.4 L118.7 205.4 L125.5 205.6 L132.2 205.8 L138.9 206.2 L145.7 206.6 L152.4 207.1 L159.1 207.8 L165.8 208.5 L172.6 209.3 L179.3 210.1 L186.0 211.1 L192.8 212.1 L199.5 213.2 L206.2 214.4 L212.9 215.6 L219.7 216.9 L226.4 218.2 L233.1 219.6 L239.9 221.0 L246.6 222.5 L253.3 224.0 L260.1 225.5 L266.8 227.0 L273.5 228.6 L280.2 230.1 L287.0 231.7 L293.7 233.2 L300.4 234.8 L307.2 236.3 L313.9 237.8 L320.6 239.3 L327.4 240.7 L334.1 242.1 L340.8 243.4 L347.5 244.7 L354.3 245.9 L361.0 247.1 L367.7 248.2 L374.5 249.2 L381.2 250.2 L387.9 251.0 L394.7 251.8 L401.4 252.5 L408.1 253.2 L414.9 253.7 L421.6 254.1 L428.3 254.5 L435.0 254.7 L441.8 254.8 L448.5 254.9 L455.2 254.8 L462.0 254.7 L468.7 254.5 L475.4 254.1 L482.2 253.7 L488.9 253.2 L495.6 252.5 L502.3 251.8 L509.1 251.0 L515.8 250.2 L522.5 249.2 L529.3 248.2 L536.0 247.1 L542.7 245.9 L549.5 244.7 L556.2 243.4 L562.9 242.1 L569.6 240.7 L576.4 239.3 L583.1 237.8 L589.8 236.3 L596.6 234.8 L603.3 233.2 L610.0 231.7 L616.8 230.1 L623.5 228.6 L630.2 227.0 L636.9 225.5 L643.7 224.0 L650.4 222.5 L657.1 221.0 L663.9 219.6 L670.6 218.2 L677.3 216.9 L684.0 215.6 L690.8 214.4 L697.5 213.2 L704.2 212.1 L711.0 211.1 L717.7 210.1 L724.4 209.3 L731.2 208.5 L737.9 207.8 L744.6 207.1 L751.4 206.6 L758.1 206.2 L764.8 205.8 L771.5 205.6 L778.3 205.4 L785.0 205.4" stroke="#a84834" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="11 8"/>
+<text x="153" y="31" font-size="23" text-anchor="start" fill="#162d39" font-weight="700">Inspiration</text>
+<text x="531" y="31" font-size="23" text-anchor="start" fill="#162d39" font-weight="700">Expiration</text>
+<text x="600" y="119" font-size="21" text-anchor="start" fill="#1a6470" font-weight="700">Alveolar</text>
+<text x="187" y="204" font-size="21" text-anchor="start" fill="#a84834" font-weight="700">Pleural</text>
+<path d="M448.5 65L448.5 267" stroke="#162d39" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+</svg>

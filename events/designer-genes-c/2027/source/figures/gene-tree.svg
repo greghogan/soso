@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="253" viewBox="0 0 700 253">
+<rect x="0" y="0" width="700" height="253" fill="white" stroke="none" rx="0"/>
+<path d="M103 125H194 M194 72V188 M194 72H370 M194 188H370 M370 38V105 M370 154V221 M370 38H534 M370 105H534 M370 154H534 M370 221H534" fill="none" stroke="#243754" stroke-width="3" />
+<circle cx="194" cy="125" r="7" fill="#ffd79f" stroke="#243754" stroke-width="2"/>
+<circle cx="370" cy="72" r="7" fill="#276957" stroke="none" stroke-width="2"/>
+<circle cx="370" cy="188" r="7" fill="#276957" stroke="none" stroke-width="2"/>
+<text x="187" y="148" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="end" font-weight="700">Duplication</text>
+<text x="357" y="59" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="end" font-weight="400">Speciation</text>
+<text x="357" y="175" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="end" font-weight="400">Speciation</text>
+<text x="549" y="43" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="start" font-weight="700">Species A · X1</text>
+<text x="549" y="110" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="start" font-weight="700">Species B · X1</text>
+<text x="549" y="159" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="start" font-weight="700">Species A · X2</text>
+<text x="549" y="226" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243754" text-anchor="start" font-weight="700">Species B · X2</text>
+</svg>

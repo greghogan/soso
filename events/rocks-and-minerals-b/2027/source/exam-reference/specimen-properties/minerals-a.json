@@ -1,0 +1,886 @@
+{
+  "aventurine": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Vitreous to granular, with glittering inclusions.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Translucent to opaque.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Massive, granular aggregate with reflective inclusions.",
+    "composition": "Crystalline silicon dioxide (SiO₂).",
+    "color": "Usually green; red or brown material also occurs.",
+    "best_clue": "Tiny flakes twinkle individually as the stone turns, rather than giving one sweeping band.",
+    "lookalike": "Amazonite may be green but cleaves; tiger’s eye has a moving band.",
+    "formation": "Inclusions within a granular quartz aggregate.",
+    "special": "Aventurescence is light reflected from plate-like inclusions, often green mica.",
+    "uses": "Ornamental carving, beads and cabochons.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "agate-chalcedony": {
+    "hardness": "About 6.5–7 (Mohs).",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Waxy to vitreous.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.6 specific gravity; varies with porosity and inclusions.",
+    "transparency": "Translucent to nearly opaque.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Nodular, layered or mammillary; no large individual crystals.",
+    "composition": "Microfibrous silica, predominantly SiO₂; may include moganite.",
+    "color": "White, gray, blue or many warm colors; bands vary.",
+    "best_clue": "A waxy, fine-grained silica mass; agate is the banded variety, not a separate species.",
+    "lookalike": "Jasper is commonly opaque; both can be patterned, so translucent bands are helpful but not universal.",
+    "formation": "Silica-rich fluids commonly fill cavities or fractures; bands can mark repeated growth.",
+    "special": "The microscopic grains are not visible to the naked eye.",
+    "uses": "Cabochons, beads, polished slabs and ornamental objects.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "amethyst": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Vitreous on a fresh face.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Transparent to translucent.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Trigonal; often six-sided prisms with pointed terminations, or massive.",
+    "composition": "Crystalline silicon dioxide (SiO₂).",
+    "color": "Pale lilac to deep purple; may be color-zoned.",
+    "best_clue": "Purple color plus quartz hardness and pointed, commonly six-sided crystals.",
+    "lookalike": "Purple fluorite is much softer and has cleavage; color alone is weak evidence.",
+    "formation": "Quartz commonly grows in veins and geode cavities; iron-related color centers contribute purple.",
+    "special": "Purple intensity and zoning vary; the exact treatment history is not visible reliably.",
+    "uses": "Faceted gems, geode display and beads.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "citrine": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Vitreous on a fresh face.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Transparent to translucent.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Trigonal; often six-sided prisms with pointed terminations, or massive.",
+    "composition": "Crystalline silicon dioxide (SiO₂).",
+    "color": "Yellow through orange-brown.",
+    "best_clue": "Yellow to orange quartz with hardness near 7 and no useful cleavage.",
+    "lookalike": "Yellow calcite has rhombohedral cleavage and Mohs 3; yellow glass is generally softer.",
+    "formation": "Occurs as colored quartz crystals; heat treatment of other quartz varieties is common in commerce.",
+    "special": "Appearance alone does not establish natural versus treated origin.",
+    "uses": "Faceted stones, jewelry and beads.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "jasper": {
+    "hardness": "About 6.5–7 (Mohs).",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Dull to waxy; takes polish.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.6 specific gravity; varies with inclusions.",
+    "transparency": "Opaque.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Massive fine-grained aggregate.",
+    "composition": "Microcrystalline silica rich in SiO₂; pigments and inclusions vary.",
+    "color": "Often red, brown, yellow or green; mottled or banded.",
+    "best_clue": "Opaque, patterned silica with a hard, curved fracture surface.",
+    "lookalike": "Agate often has translucent bands. Fine-grained chert and jasper can grade into each other.",
+    "formation": "Fine-grained silica incorporates pigments and inclusions, commonly iron oxides.",
+    "special": "Color and pattern vary and do not decide an identification alone.",
+    "uses": "Polished stone, slabs, carvings and jewelry.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "milky-quartz": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Vitreous on a fresh face.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Translucent to opaque.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Massive masses or cloudy prisms.",
+    "composition": "Crystalline silicon dioxide (SiO₂).",
+    "color": "Cloudy white, not clear.",
+    "best_clue": "Cloudy white quartz with Mohs 7 and no useful cleavage.",
+    "lookalike": "White calcite is softer and cleaves into rhombohedra; milky quartz does not.",
+    "formation": "Occurs in veins and massive quartz bodies; abundant microscopic inclusions can scatter light.",
+    "special": "White streak is not a good discriminator from many pale minerals.",
+    "uses": "Ornamental stone; silica-bearing vein material.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "opal": {
+    "color": "White, black, gray, orange and other body colors.",
+    "hardness": "5–6.5 (Mohs).",
+    "streak": "White; not usually decisive.",
+    "luster": "Vitreous, waxy or dull.",
+    "cleavage_fracture": "No cleavage; commonly curved fracture.",
+    "heft": "Often about 2.0–2.2 specific gravity, but variable and lighter than quartz.",
+    "transparency": "Transparent to opaque, depending on variety.",
+    "tenacity": "Brittle; can craze.",
+    "habit": "Massive, nodular, botryoidal or seams; no crystal faces expected.",
+    "composition": "Hydrated, structurally disordered silica (SiO₂·nH₂O); a mineraloid.",
+    "special": "Precious opal shows moving spectral patches; common opal lacks this effect.",
+    "formation": "Silica-bearing fluids deposit opal in cavities and fractures, commonly in altered rock.",
+    "uses": "Cabochons, jewelry and ornamental stone.",
+    "best_clue": "Play-of-color when present; otherwise weigh low heft, waxy surface and lower hardness than quartz.",
+    "lookalike": "Chalcedony is usually harder and denser. Glass imitations can occur.",
+    "sources": [
+      {
+        "title": "GIA: Opal",
+        "url": "https://www.gia.edu/opal"
+      },
+      {
+        "title": "JDMIS Gem Reference: opal",
+        "url": "https://gem.jdmis.edu.sg/materials/opal"
+      }
+    ]
+  },
+  "rock-crystal": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Vitreous on a fresh face.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Transparent; inclusions can reduce clarity.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Trigonal; often six-sided prisms with pointed terminations, or massive.",
+    "composition": "Crystalline silicon dioxide (SiO₂).",
+    "color": "Colorless when clean; inclusions or fractures may cloud it.",
+    "best_clue": "Clear hard quartz without cleavage; prisms with pointed ends can support the identification.",
+    "lookalike": "Glass can be clear with curved fractures too, but is usually softer; calcite cleaves and may double an image.",
+    "formation": "Common in open cavities and hydrothermal veins.",
+    "special": "Piezoelectricity is a crystal property, not a hand-sample station test.",
+    "uses": "Ornamental crystals and faceted gems; industrial quartz crystals commonly use grown material.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "rose-quartz": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Vitreous on a fresh face.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Mostly translucent.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Usually massive; distinct pink crystals are unusual.",
+    "composition": "Crystalline silicon dioxide (SiO₂).",
+    "color": "Usually soft pink, sometimes deeper rose.",
+    "best_clue": "Massive pink, cloudy quartz; hardness near 7 and no cleavage distinguish it from pink feldspar.",
+    "lookalike": "Pink potassium feldspar shows cleavage; rhodochrosite is softer and cleaves.",
+    "formation": "Massive rose quartz is common in granitic pegmatites.",
+    "special": "Inclusions can cause the color in massive rose quartz; rare pink crystals need not have the same cause.",
+    "uses": "Beads, carvings and cabochons.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "smoky-quartz": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Vitreous on a fresh face.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Transparent to translucent.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Trigonal; often six-sided prisms with pointed terminations, or massive.",
+    "composition": "Crystalline silicon dioxide (SiO₂).",
+    "color": "Smoky gray through brown to nearly black.",
+    "best_clue": "See a smoky tint through a thin edge; check hardness and a fracture without cleavage.",
+    "lookalike": "Dark glass can resemble it, but is generally softer; dark feldspar still shows cleavage.",
+    "formation": "Quartz commonly forms in granitic environments and veins; irradiation-related defects can cause the smoky color.",
+    "special": "Color can also be induced; darkness does not prove natural origin.",
+    "uses": "Faceted stones, carvings and specimen display.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "tigers-eye": {
+    "hardness": "7 (Mohs)",
+    "streak": "White powder; a hard crystal may groove the plate without yielding a useful streak.",
+    "luster": "Silky sheen; polished surface vitreous.",
+    "cleavage_fracture": "No useful hand-sample cleavage; typically curved, shell-like fracture.",
+    "heft": "About 2.65 specific gravity for crystalline quartz.",
+    "transparency": "Usually opaque.",
+    "tenacity": "Brittle; massive aggregates can be tougher than single crystals.",
+    "habit": "Massive aggregate with a fine parallel fibrous texture.",
+    "composition": "Quartz-rich fibrous material (dominantly SiO₂); iron-bearing material can affect color.",
+    "color": "Most often golden-brown with alternating light and dark bands.",
+    "best_clue": "A bright band sweeps across a polished surface as it turns.",
+    "lookalike": "Aventurine flashes as dispersed flakes rather than one band; fibrous material need not be handled destructively.",
+    "formation": "Fibrous silica-rich aggregate with aligned structure; oxidation can give yellow-brown hues.",
+    "special": "Directional sheen is chatoyancy; rough pieces may show it less clearly.",
+    "uses": "Cabochons, beads and ornamental carvings.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Quartz",
+        "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "USGS: Natural Gemstones",
+        "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html"
+      }
+    ]
+  },
+  "albite": {
+    "color": "White or gray most often; pale colors vary.",
+    "hardness": "6–6.5 (Mohs).",
+    "streak": "White.",
+    "luster": "Glassy, pearly on cleavage.",
+    "cleavage_fracture": "Two principal cleavage directions close to 90°; fracture irregular to curved.",
+    "heft": "About 2.60–2.65 specific gravity.",
+    "transparency": "Transparent to translucent.",
+    "tenacity": "Brittle.",
+    "habit": "Tabular or blocky grains and crystals; twin lamellae can occur.",
+    "composition": "NaAlSi₃O₈; sodium end member of plagioclase feldspar.",
+    "special": "Fine parallel twinning lines support plagioclase; not diagnostic of albite by themselves.",
+    "formation": "Common in granites and pegmatites; also occurs with alteration and in metamorphic rocks.",
+    "uses": "Sodium-rich feldspar is used in glass and ceramics.",
+    "best_clue": "Pale blocky feldspar with near-square cleavage and sometimes fine twin lines; chemistry is needed for confident end-member ID.",
+    "lookalike": "Quartz lacks useful cleavage; other plagioclases share albitic twinning.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Albite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/albite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "USGS: Feldspar commodity summary",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-feldspar.pdf"
+      }
+    ]
+  },
+  "labradorite": {
+    "color": "Gray to dark gray, also pale; blue, green or gold flashes may appear at certain angles.",
+    "hardness": "6–6.5 (Mohs).",
+    "streak": "White.",
+    "luster": "Vitreous; cleavage faces may look pearly.",
+    "cleavage_fracture": "Two good directions close to 90°; may show fine parallel twins on a cleavage face.",
+    "heft": "About 2.65–2.75 specific gravity.",
+    "transparency": "Transparent to translucent; some rough specimens appear nearly opaque.",
+    "tenacity": "Brittle.",
+    "habit": "Blocky plagioclase or tabular grains.",
+    "composition": "Intermediate calcium–sodium plagioclase, roughly 50–70% anorthite component.",
+    "special": "Angle-dependent color flash is labradorescence; it is not present in every specimen.",
+    "formation": "Common in mafic rocks and anorthosite.",
+    "uses": "Gem and decorative facing stone.",
+    "best_clue": "Inspect a gray blocky grain at several angles for a broad moving flash, then look for plagioclase cleavage.",
+    "lookalike": "Moonstone has a floating optical glow; ordinary plagioclase may share cleavage but lacks a strong flash.",
+    "sources": [
+      {
+        "title": "JDMIS Gem Reference: Labradorite",
+        "url": "https://gem.jdmis.edu.sg/materials/labradorite"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      }
+    ]
+  },
+  "amazonite": {
+    "color": "Blue-green to green; often mottled or white-streaked within the specimen.",
+    "hardness": "6–6.5 (Mohs).",
+    "streak": "White (powder, not the pale internal markings).",
+    "luster": "Vitreous; pearly on cleavage.",
+    "cleavage_fracture": "Two good cleavages near 90°; irregular fracture between them.",
+    "heft": "About 2.54–2.57 specific gravity for microcline.",
+    "transparency": "Usually translucent at thin edges to opaque in thick pieces.",
+    "tenacity": "Brittle.",
+    "habit": "Blocky or prismatic crystals and cleavage fragments.",
+    "composition": "KAlSi₃O₈; blue-green variety of microcline potassium feldspar.",
+    "special": "Microcline can show grid-like twinning under magnification with crossed polarizers; not required for a rough visual ID.",
+    "formation": "Commonly grows in pegmatites; microcline is also common in felsic plutonic rocks.",
+    "uses": "Beads, carvings and decorative material.",
+    "best_clue": "Blue-green color combined with the near-square cleavage of potassium feldspar.",
+    "lookalike": "Green aventurine shows dispersed sparkles and quartz fracture; turquoise is usually massive and lacks these cleavage surfaces.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Microcline",
+        "url": "https://www.handbookofmineralogy.org/pdfs/microcline.pdf"
+      },
+      {
+        "title": "JDMIS Gem Reference: quartz varieties",
+        "url": "https://gem.jdmis.edu.sg/materials/quartz"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      }
+    ]
+  },
+  "orthoclase-microcline": {
+    "color": "Cream, pink, salmon, white or gray; some microcline is blue-green.",
+    "hardness": "6–6.5 (Mohs).",
+    "streak": "White.",
+    "luster": "Vitreous; cleavage faces can be pearly.",
+    "cleavage_fracture": "Two principal directions near 90°; uneven to curved fracture outside cleavage.",
+    "heft": "About 2.54–2.63 specific gravity across these specimens.",
+    "transparency": "Transparent to translucent in clean pieces; cloudy samples common.",
+    "tenacity": "Brittle.",
+    "habit": "Blocky, short-prismatic or tabular; twins and pale perthite intergrowths may occur.",
+    "composition": "Both KAlSi₃O₈. Orthoclase is monoclinic; microcline is triclinic.",
+    "special": "Hand sample often cannot resolve these two. Under crossed polarizers, grid-like twinning supports microcline.",
+    "formation": "Common in granite and pegmatite; also other felsic or alkali-rich plutonic rocks.",
+    "uses": "Feldspar is used in glass and ceramics.",
+    "best_clue": "Near-square cleavage plus hardness near 6; color suggests but does not prove potassium feldspar.",
+    "lookalike": "Pink need not be potassium feldspar. Fine parallel twin lines favor plagioclase (see Albite photo inset); quartz lacks two cleavage directions.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Orthoclase",
+        "url": "https://www.handbookofmineralogy.org/pdfs/orthoclase.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Microcline",
+        "url": "https://www.handbookofmineralogy.org/pdfs/microcline.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "USGS: Feldspar commodity summary",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-feldspar.pdf"
+      }
+    ]
+  },
+  "biotite": {
+    "color": "Brown to nearly black in thick pieces; thin sheets can be brown or greenish.",
+    "hardness": "About 2.5–3 (Mohs) for common dark mica.",
+    "streak": "Generally pale gray or white powder; not the black body color.",
+    "luster": "Glassy to pearly on sheets.",
+    "cleavage_fracture": "One very strong basal cleavage into thin sheets.",
+    "heft": "About 2.8–3.3 specific gravity; Fe-rich end heavier.",
+    "transparency": "Translucent in thin flakes; thick stacks can look opaque.",
+    "tenacity": "Thin sheets bend and tend to spring back.",
+    "habit": "Sheet-like stacks, flakes or pseudohexagonal books.",
+    "composition": "Dark Fe–Mg mica series; not a single fixed formula. Annite is an iron-rich member.",
+    "special": "Dark mica can split into translucent flakes; no attraction to a magnet is needed for ID.",
+    "formation": "Common in igneous rocks and schists or gneisses; composition varies with setting.",
+    "uses": "Important rock-forming mineral and petrographic indicator.",
+    "best_clue": "Dark, elastic sheets and one perfect cleavage direction.",
+    "lookalike": "Muscovite is generally paler in thin sheets; dark hornblende has two intersecting directions, not sheets.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Annite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/annite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Phlogopite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/phlogopite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      }
+    ]
+  },
+  "lepidolite": {
+    "color": "Often lilac, pink, gray-violet or purple; pale or colorless material exists.",
+    "hardness": "2.5–4 (Mohs).",
+    "streak": "Pale or white; visually non-diagnostic.",
+    "luster": "Pearly to vitreous.",
+    "cleavage_fracture": "One perfect basal direction; cleaves to mica sheets.",
+    "heft": "About 2.8–2.9 measured specific gravity in the Handbook; varies with composition.",
+    "transparency": "Transparent to translucent; fine aggregates are cloudier.",
+    "tenacity": "Thin flakes are flexible and elastic.",
+    "habit": "Small scaly flakes, tabular crystals or granular plumose masses.",
+    "composition": "Lithium-rich mica name covering related compositions, often between trilithionite and polylithionite.",
+    "special": "Lilac is a useful hint, not a measurement of lithium content.",
+    "formation": "Occurs in lithium-rich granitic pegmatites, including replacement of earlier mica.",
+    "uses": "Lithium-bearing resource and ornamental material.",
+    "best_clue": "Lilac scaly aggregate with mica-like sheet cleavage.",
+    "lookalike": "Purple fluorite breaks along intersecting cleavage faces rather than an elastic sheet; muscovite is typically much paler.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Lepidolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/lepidolite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      }
+    ]
+  },
+  "muscovite": {
+    "color": "Colorless, silvery, cream or pale brown; some specimens are greenish.",
+    "hardness": "About 2.5 across the common broad face; can test harder on an edge.",
+    "streak": "White.",
+    "luster": "Vitreous to pearly; shiny broad faces.",
+    "cleavage_fracture": "One perfect basal cleavage into thin sheets.",
+    "heft": "About 2.77–2.88 specific gravity.",
+    "transparency": "Thin sheets transparent to translucent.",
+    "tenacity": "Flexible, elastic sheets; cohesive in stacks.",
+    "habit": "Platy flakes, tabular crystals, or pseudohexagonal books.",
+    "composition": "KAl₂(AlSi₃O₁₀)(OH)₂ ideally; a potassium-aluminum mica.",
+    "special": "Different scratch results on broad face and edge are plausible.",
+    "formation": "Common in granite, pegmatite, slate, phyllite and mica schist.",
+    "uses": "Electrical and thermal insulation; ground mica as a filler.",
+    "best_clue": "Pale clear, springy cleavage sheets.",
+    "lookalike": "Biotite typically has darker leaves; talc is softer and does not make these springy clear sheets.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Muscovite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/muscovite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "University of Minnesota: Muscovite",
+        "url": "https://commonminerals.esci.umn.edu/minerals-g-m/muscovite"
+      }
+    ]
+  },
+  "actinolite": {
+    "color": "Commonly green through gray-green.",
+    "hardness": "5–6 (Mohs); use only supplied results for questionable fibrous material.",
+    "streak": "White when a result is supplied.",
+    "luster": "Vitreous; silky in some aggregates.",
+    "cleavage_fracture": "Two amphibole cleavages near 56° and 124° where discernible.",
+    "heft": "About 3.03–3.24 specific gravity, varying with Fe.",
+    "transparency": "Transparent to translucent crystal material.",
+    "tenacity": "Brittle crystals; dense interlocking nephrite-type aggregates can be tough.",
+    "habit": "Elongated blade-like crystals or bundles; some forms fibrous.",
+    "composition": "Ca₂(Mg,Fe)₅Si₈O₂₂(OH)₂ ideally; part of the tremolite–actinolite series.",
+    "special": "Asbestiform varieties exist. Observe only; do not produce dust, scratch or break suspect material.",
+    "formation": "Common in lower-grade metamorphism of Mg-rich rocks and in contact-metamorphic material.",
+    "uses": "Tough compact actinolite–tremolite aggregates can form nephrite jade.",
+    "best_clue": "Green elongate amphibole with non-right-angle cleavage where visible.",
+    "lookalike": "Paler tremolite shares structure; hornblende overlaps in color; distinction may need supplied evidence.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Actinolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/actinolite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Tremolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/tremolite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "ATSDR: Asbestos and Your Health",
+        "url": "https://www.atsdr.cdc.gov/asbestos/about/"
+      }
+    ]
+  },
+  "hornblende": {
+    "color": "Usually dark green, brown-black or nearly black.",
+    "hardness": "Usually about 5–6 (Mohs).",
+    "streak": "Pale gray to white; commonly a weak clue.",
+    "luster": "Vitreous; some cleavage faces appear pearly.",
+    "cleavage_fracture": "Two prominent directions near 56° and 124°.",
+    "heft": "Around 3.1–3.3 specific gravity for these common end members.",
+    "transparency": "Thin clean areas can transmit light; thick fragments often look opaque.",
+    "tenacity": "Brittle.",
+    "habit": "Prismatic or elongate grains; cross-section often shows steep and shallow angles.",
+    "composition": "Common name for closely related calcium-bearing amphiboles with variable Fe, Mg and Al.",
+    "special": "Color alone cannot establish an exact amphibole species.",
+    "formation": "Occurs in amphibolites, other metamorphic rocks and many intermediate to felsic igneous rocks.",
+    "uses": "Common rock-forming mineral and petrographic indicator.",
+    "best_clue": "Dark prism with two cleavage faces clearly far from right angles.",
+    "lookalike": "Augite commonly has stubby grains and cleavage near 90°; biotite splits into sheets.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Magnesiohornblende",
+        "url": "https://www.handbookofmineralogy.org/pdfs/magnesiohornblende.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Ferrohornblende",
+        "url": "https://www.handbookofmineralogy.org/pdfs/ferrohornblende.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      }
+    ]
+  },
+  "tremolite": {
+    "color": "Typically white or pale gray; can be pale green or lavender.",
+    "hardness": "5–6 (Mohs); observation only for suspect fibers.",
+    "streak": "Pale or white, when a supplied result is given.",
+    "luster": "Vitreous; may look silky in aggregates.",
+    "cleavage_fracture": "Two strong amphibole directions near 56° and 124° where visible.",
+    "heft": "About 2.99–3.03 specific gravity for measured mineral material.",
+    "transparency": "Transparent to translucent crystal material.",
+    "tenacity": "Brittle; some interlocked aggregates are tough.",
+    "habit": "Elongated prismatic or blade-like crystals, radiating bundles, or fibrous.",
+    "composition": "Ca₂Mg₅Si₈O₂₂(OH)₂ ideally; Mg-rich end of the tremolite–actinolite series.",
+    "special": "Asbestiform varieties exist. Observe only; do not scratch, break or produce dust.",
+    "formation": "Metamorphosed Mg- and Ca-rich siliceous sediments; can occur in dolomitic marble.",
+    "uses": "Nephrite can be composed predominantly of compact tremolite–actinolite.",
+    "best_clue": "Pale elongate amphibole, reinforced by the characteristic cleavage angles.",
+    "lookalike": "Actinolite is often greener but color overlaps; wollastonite can also be pale and bladed.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Tremolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/tremolite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Actinolite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/actinolite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "ATSDR: Asbestos and Your Health",
+        "url": "https://www.atsdr.cdc.gov/asbestos/about/"
+      }
+    ]
+  },
+  "augite": {
+    "color": "Dark green, greenish black, black or brown.",
+    "hardness": "5.5–6 (Mohs).",
+    "streak": "Gray-green; weak in some hard specimens.",
+    "luster": "Vitreous to dull or resinous.",
+    "cleavage_fracture": "Two strong directions close to 90° (about 87° and 93°); fracture uneven to curved.",
+    "heft": "About 3.19–3.56 specific gravity.",
+    "transparency": "Transparent at thin edges to opaque in thick pieces.",
+    "tenacity": "Brittle.",
+    "habit": "Commonly short or stout prisms with near-square shapes; granular masses.",
+    "composition": "Ca-rich clinopyroxene with variable Mg, Fe and Al; not a single fixed specimen composition.",
+    "special": "Cleavage is identified from actual fresh breaks, not arbitrary crystal-face intersections.",
+    "formation": "Common in basalt and gabbro, and in some ultramafic and metamorphic rocks.",
+    "uses": "Important rock-forming mineral and indicator of mafic assemblages.",
+    "best_clue": "Dark near-square cleavage or short, blocky pyroxene grains.",
+    "lookalike": "Hornblende typically elongates more and has cleavage near 56° and 124°.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Augite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/augite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      }
+    ]
+  },
+  "almandine": {
+    "color": "Deep red, reddish brown or nearly black; thin edges may transmit red.",
+    "hardness": "7–7.5 (Mohs).",
+    "streak": "White powder; a hard crystal may scratch the plate instead.",
+    "luster": "Vitreous to resinous.",
+    "cleavage_fracture": "No good cleavage; may show parting; curved to uneven fracture.",
+    "heft": "End member about 4.32 specific gravity; mixtures can differ.",
+    "transparency": "Transparent to translucent; thick dark crystals transmit little light.",
+    "tenacity": "Brittle.",
+    "habit": "Commonly dodecahedral or trapezohedral grains in schist, also granular.",
+    "composition": "Fe₃Al₂(SiO₄)₃ ideally; Fe-rich garnet with common substitutions.",
+    "special": "Red color alone is not proof of almandine; garnet chemistry can overlap visually.",
+    "formation": "Common in mica schist and gneiss formed by regional metamorphism; also in other rocks.",
+    "uses": "Gem material; industrial garnet is used for abrasives and waterjet cutting.",
+    "best_clue": "Hard, comparatively heavy reddish garnet without good cleavage.",
+    "lookalike": "Grossular may be green or orange and is often less dense; other red garnets may require compositional evidence.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Almandine",
+        "url": "https://www.handbookofmineralogy.org/pdfs/almandine.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Grossular",
+        "url": "https://www.handbookofmineralogy.org/pdfs/grossular.pdf"
+      },
+      {
+        "title": "USGS: Garnet commodity summary",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-garnet.pdf"
+      }
+    ]
+  },
+  "grossular": {
+    "color": "Often green, yellow-green, honey-brown or orange; clear, pale and pink material also occur.",
+    "hardness": "6.5–7 (Mohs).",
+    "streak": "White powder; hard material may only mark the streak plate mechanically.",
+    "luster": "Vitreous to resinous.",
+    "cleavage_fracture": "No reliable cleavage; rare parting; irregular to curved fracture.",
+    "heft": "End member about 3.59 specific gravity; substitutions matter.",
+    "transparency": "Transparent to opaque.",
+    "tenacity": "Brittle.",
+    "habit": "Commonly dodecahedra or trapezohedra, also clusters or grains.",
+    "composition": "Ca₃Al₂(SiO₄)₃ ideally; calcium-aluminum garnet.",
+    "special": "Green is only one appearance. Gem names include tsavorite and hessonite.",
+    "formation": "Often forms in calcium-rich rocks during contact or regional metamorphism, including skarns.",
+    "uses": "Gem varieties and ornamental specimens.",
+    "best_clue": "Garnet habit with no good cleavage in a calcium-rich setting; likely less dense than almandine.",
+    "lookalike": "Almandine is commonly deeper red and heavier, but color alone cannot establish composition.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Grossular",
+        "url": "https://www.handbookofmineralogy.org/pdfs/grossular.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Almandine",
+        "url": "https://www.handbookofmineralogy.org/pdfs/almandine.pdf"
+      },
+      {
+        "title": "USGS: Garnet commodity summary",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-garnet.pdf"
+      },
+      {
+        "title": "GIA: Garnet Quality Factors",
+        "url": "https://www.gia.edu/garnet-quality-factor"
+      }
+    ]
+  },
+  "calcite": {
+    "color": "Colorless or white is common; gray, yellow, pink and other colors possible.",
+    "hardness": "3 (Mohs standard).",
+    "streak": "White.",
+    "luster": "Vitreous; cleavage faces may be pearly.",
+    "cleavage_fracture": "Three excellent rhombohedral directions, not right angles; curved fracture can also occur.",
+    "heft": "About 2.71 specific gravity.",
+    "transparency": "Transparent to opaque.",
+    "tenacity": "Brittle.",
+    "habit": "Rhombohedra, pointed crystals, granular material, or stalactitic masses.",
+    "composition": "CaCO₃; distinct structure from aragonite.",
+    "special": "Supplied dilute-acid response is often vigorous on fresh calcite; clear crystals may show double refraction. UV response varies.",
+    "formation": "Major component of limestone and marble, also cave deposits, veins and cement in sediments.",
+    "uses": "Lime, cement, fillers and selected optical applications.",
+    "best_clue": "Mohs 3 and a three-direction rhombohedral break; supplied bubbling evidence supports carbonate.",
+    "lookalike": "Dolomite often has weaker supplied acid response and Mohs 3.5–4. Aragonite shares chemistry but not the same cleavage quality.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Calcite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/calcite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Aragonite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/aragonite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Dolomite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/dolomite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "USGS: Calcite and Soils",
+        "url": "https://pubs.usgs.gov/sir/2017/5118/elements/Calcite/Clct_txt.html"
+      }
+    ]
+  },
+  "aragonite": {
+    "color": "Colorless or white, with brown and assorted pale colors possible.",
+    "hardness": "3.5–4 (Mohs).",
+    "streak": "White.",
+    "luster": "Vitreous; can appear more resinous on broken surfaces.",
+    "cleavage_fracture": "One distinct and other imperfect directions, not the strong calcite-like rhombohedral pattern.",
+    "heft": "About 2.95 specific gravity.",
+    "transparency": "Transparent to translucent.",
+    "tenacity": "Brittle.",
+    "habit": "Elongate prisms, radiating needles, fibrous aggregates or pseudohexagonal twins.",
+    "composition": "CaCO₃; orthorhombic polymorph of calcite.",
+    "special": "A supplied positive carbonate reaction does not by itself distinguish the polymorphs.",
+    "formation": "Precipitates in warm marine settings, occurs in many shells, and can form in caves or veins.",
+    "uses": "Shell and pearl material; mineral specimen use.",
+    "best_clue": "Often needle-like or clustered; greater hardness and density than calcite provide better support than habit alone.",
+    "lookalike": "Calcite has better rhombohedral cleavage and lower hardness. Clear or fine aragonite may need supplied data.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Aragonite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/aragonite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Calcite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/calcite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      }
+    ]
+  },
+  "azurite": {
+    "color": "Deep azure blue to lighter blue; commonly beside green malachite.",
+    "hardness": "3.5–4 (Mohs).",
+    "streak": "Pale blue.",
+    "luster": "Vitreous to dull in earthy masses.",
+    "cleavage_fracture": "One strong but interrupted cleavage with other weaker directions; curved fracture possible.",
+    "heft": "About 3.77 specific gravity.",
+    "transparency": "Transparent to translucent crystals; thick earthy material looks opaque.",
+    "tenacity": "Brittle.",
+    "habit": "Short prismatic, tabular or earthy/nodular aggregates.",
+    "composition": "Cu₃(CO₃)₂(OH)₂, a basic copper carbonate.",
+    "special": "Blue streak separates it from green malachite; copper carbonates can be intermixed.",
+    "formation": "Forms in oxidized zones of copper deposits, often with malachite.",
+    "uses": "Copper ore in some deposits; historical blue pigment and collector mineral.",
+    "best_clue": "Deep blue with a pale blue streak where supplied; green material in the same matrix may be malachite.",
+    "lookalike": "Lapis bearing lazurite can be blue but is usually a mixed rock; malachite gives a green streak.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Azurite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/azurite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Malachite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/malachite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "Smithsonian: Azurite copper ore and pigment",
+        "url": "https://collections.si.edu/search/detail/edanmdm%3Anmnheducation_17174014"
+      }
+    ]
+  },
+  "dolomite": {
+    "color": "Colorless, white, cream, pink or brown.",
+    "hardness": "3.5–4 (Mohs).",
+    "streak": "White.",
+    "luster": "Vitreous to pearly.",
+    "cleavage_fracture": "Three excellent rhombohedral directions, not right angles; curved fracture possible.",
+    "heft": "About 2.86 specific gravity.",
+    "transparency": "Transparent to translucent.",
+    "tenacity": "Brittle.",
+    "habit": "Rhombohedral crystals, commonly curved saddle-like faces, or granular masses.",
+    "composition": "CaMg(CO₃)₂; the mineral name differs from dolostone, a rock rich in it.",
+    "special": "A supplied dilute-acid result is commonly weak on an intact surface; powder can give a clearer reported reaction.",
+    "formation": "Forms during replacement or alteration of limestone and in some hydrothermal or sedimentary settings.",
+    "uses": "Dolomitic aggregate, agricultural amendment and industrial magnesium-bearing feedstock.",
+    "best_clue": "Calcite-like rhombs with higher hardness and a weaker supplied response on an intact face.",
+    "lookalike": "Calcite is Mohs 3 and typically fizzes more readily in supplied results; pink color alone is not diagnostic.",
+    "sources": [
+      {
+        "title": "Handbook of Mineralogy: Dolomite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/dolomite.pdf"
+      },
+      {
+        "title": "Handbook of Mineralogy: Calcite",
+        "url": "https://www.handbookofmineralogy.org/pdfs/calcite.pdf"
+      },
+      {
+        "title": "Mineralogical Society of America: Mineral ID Key",
+        "url": "https://msaweb.org/mineral-id-key/"
+      },
+      {
+        "title": "USGS: Limestone Industrial Commodity",
+        "url": "https://pubs.usgs.gov/fs/2008/3089/"
+      }
+    ]
+  }
+}

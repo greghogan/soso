@@ -1,0 +1,480 @@
+[
+  {
+    "id": "widi-format",
+    "chapter": "Read the model",
+    "title": "Separate observation, writing and construction",
+    "deck": "One partner observes the target and writes assembly directions. The other reconstructs it from those directions.",
+    "panels": [
+      [
+        "Plan around two clocks",
+        "The writer has 25 minutes and brings a writing utensil. The supervisor hands the written description to the other teammate for a 20-minute build with the supplied materials. The approximate 50-minute event includes the changeover. The writer gains no timing advantage by turning in early. Construction time breaks ties after scoring."
+      ],
+      [
+        "Know what is supplied",
+        "There is no competition reference sheet. The written directions you produce during your session are the builder’s handoff. The supervisor gives every writer the same model design, possibly with several writers sharing a display. The writer may touch it only if authorized. Prepare to describe a model that you can see from one or more permitted views without handling it."
+      ],
+      [
+        "Carry over from 2026",
+        "The phase lengths, writing provisions and scoring criteria are substantially unchanged from 2026. Material choice can change from the previous year. A team comfortable only with snap blocks needs to transfer its method to clips, loops and loose parts."
+      ]
+    ],
+    "question": "A writer finishes at minute 18 and the builder completes an equally accurate reconstruction at minute 17. The other builder completes it at minute 14. Which time decides the tie?",
+    "answer": "The 14-minute build wins this tie under the current rule. Writer time is irrelevant. Accuracy comes first, so compare build times only once the scores and applicable ranks are tied.",
+    "sources": [
+      "W-RULES",
+      "W-2026",
+      "W-LOGISTICS"
+    ]
+  },
+  {
+    "id": "widi-frame",
+    "chapter": "Read the model",
+    "title": "Set a frame that survives the handoff",
+    "deck": "Give the assembly a front, a top and a direction the other person can reproduce.",
+    "panels": [
+      [
+        "Use landmarks to rule out a reflection",
+        "On a rectangular base, an asymmetric feature such as a cut corner or preprinted mark sets a stable face and edge. Number rows away from the builder and columns left to right from that position. If either teammate walks around the model, the parts retain their original row and column."
+      ],
+      [
+        "Worked example",
+        "“Put the face with the dot up. Turn the cut corner to the far left. Starting at the near edge, place the short teal block at the second marked position in the left column.” The dot selects the top face. The cut corner selects the rotation. The block location is defined in that frame."
+      ],
+      [
+        "Round bases and local frames",
+        "On a round base, name a mark at 6 o’clock, specify viewing from above and use 3 o’clock on the right. A subassembly can have a separate frame, but translate it back to the base at attachment. “The handle faces the dotted corner” stays true while the builder is holding the part."
+      ]
+    ],
+    "question": "A round base has two equal red marks opposite each other and one narrow notch between them. How would you define 6 o’clock so that a right-edge component cannot slide to the wrong half?",
+    "answer": "First specify which face is up. Set the unique notch itself at 6 o’clock, or choose the red mark clockwise from the notch as seen from above. Using just “the red mark” leaves a 180-degree ambiguity.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-NC"
+    ],
+    "figure": {
+      "file": "assets/diagrams/frame-check.svg",
+      "alt": "Two layouts on the same asymmetric base. The colored rectangles exchange lateral positions in the second.",
+      "caption": "Both bases have the cut corner far left and dot near right. The swapped parts are therefore a left–right error, even though their spacing still matches.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "widi-inventory",
+    "chapter": "Read the model",
+    "title": "Identify a piece before locating it",
+    "deck": "Distinguish parts by features the builder can inspect in the loose kit.",
+    "panels": [
+      [
+        "Use shape, size and type",
+        "List color after a distinguishing noun when multiple objects share a color. “Thin red one-by-two plate” distinguishes a plate from a full-height red brick with the same footprint. “Small black clip, wire handles” separates it from a black paper clip. A shape name may need one physical cue, such as a closed ring or flat jaw."
+      ],
+      [
+        "Name identical pieces by role",
+        "Two identical blue supports have no individual identity until placed. Label them the near support and the far support, or use the part of the model each supports. Then all future references to “far support” have a single physical target. A spare remains spare until the directions give it a job."
+      ],
+      [
+        "Construct a size comparison",
+        "Estimate against a repeated feature such as one stud pitch or a known short stick in the kit. Give a relative backup for a continuous position, such as halfway across the gap. Using two independent cues catches a mistaken unit or a piece that looked larger because it was nearer to you."
+      ]
+    ],
+    "question": "The kit contains a 1 × 4 red plate and a 1 × 4 red brick. The upper face of the red connector is level with the first thin step above the build deck. What details should the writer include?",
+    "answer": "Give its color, four-stud length and one-stud width, then state that it is a thin plate. Describe the one-plate rise relative to the deck and name the host. A footprint alone leaves two candidates.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-NC"
+    ]
+  },
+  {
+    "id": "widi-coordinates",
+    "chapter": "Read the model",
+    "title": "Specify an origin, footprint and endpoint",
+    "deck": "A position names where to start. A footprint states which way the part extends and where it stops.",
+    "panels": [
+      [
+        "Count occupied positions",
+        "“Put the near-left stud of the two-by-three plate at row 4, column 2. Its long side runs left to right.” In this frame the plate occupies rows 4 and 5 and columns 2 through 4, inclusive. To move from column 2 to column 4 takes two gaps, although three stud positions are included."
+      ],
+      [
+        "Use plan and height together",
+        "Describe a location against the base and the vertical contact against the host: “row 4, columns 2–4, across the top of the white brick.” The same plan location could identify a stack at several levels. The join tells the builder which level is meant."
+      ],
+      [
+        "Use line and face in loose materials",
+        "“Center the contact on the near edge, with about a quarter of the card projecting.” Clarify which edges overlap, whether the seam is flush, which face shows and whether a projecting tip points toward or away from the landmark."
+      ]
+    ],
+    "question": "A 1 × 3 piece starts at row 6, column 4 and runs toward the near edge. Which positions does it occupy? What additional phrase describes the intended level?",
+    "answer": "It occupies rows 6, 5 and 4 in column 4. Name where to connect it, such as “press onto the upper studs of the tall white piece.” The row–column positions do not give an elevation.",
+    "sources": [
+      "W-NOTES",
+      "W-NC"
+    ]
+  },
+  {
+    "id": "widi-orientation",
+    "chapter": "Read the model",
+    "title": "Read faces, axes and hidden overlaps",
+    "deck": "A piece can be in the right place and still point the wrong way, expose the wrong face or grip the wrong layers.",
+    "panels": [
+      [
+        "Give both axis and end",
+        "A 1 × 4 strip can run near to far with either end near you. If one end has a hole, write “hole toward the near edge.” For a triangular wedge, “flat face down, narrow tip to the far right” specifies both roll and yaw. Symmetric pieces need fewer words because some rotations produce the same shape."
+      ],
+      [
+        "Infer only the supported contact",
+        "Two layers appear to meet in an overhead view. Look along the edge for a visible lip, gap or thickness change. A clip might grip an intermediate sheet that is hidden by a wider top card. If you cannot see the contact, use the least speculative procedure consistent with visible evidence and flag the uncertainty in words if useful."
+      ],
+      [
+        "Track cavities and free ends",
+        "For a cup, name the opening and its direction. For a loop, state how many turns, what passes through the loop and which free end extends farther. For a binder clip, report the jaw edge, layers gripped and which wire handle folds or projects."
+      ]
+    ],
+    "question": "A narrow tab runs across a board with its printed arrow toward the left. In the reconstruction the tab sits at the same spot and the arrow points right. What descriptor would catch this error?",
+    "answer": "The tab already has the correct axis. State which end points where, such as “arrowhead toward the left edge of the base, print facing up.” That rules out the half-turn while also preserving the visible face.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-BERKELEY"
+    ]
+  },
+  {
+    "id": "widi-steps",
+    "chapter": "Write a buildable sequence",
+    "title": "Write in dependency order",
+    "deck": "An instruction is ready when the builder can identify every part and reach every contact it uses.",
+    "panels": [
+      [
+        "Build the stable references first",
+        "Establish the base and frame, then load-bearing hosts and inner layers. Attach pieces that block access last. A loose module can be built separately if you say how and where to transfer it. Never make a later step silently change the point of view."
+      ],
+      [
+        "Worked example",
+        "“Lay the flat white card with the notch on the right. Set the long blue strip across its center. Stack the small amber rectangle on the blue strip with its long edge flush. Clip the three layers together along their right edge.” Each sentence establishes a reference or performs one action on a named host. The clip goes on after all the layers are in place."
+      ],
+      [
+        "Catch return trips while writing",
+        "Underline a word for a normal editing purpose if useful, or insert a numbered sentence in the margin as prose. If you need to change an earlier position, make the final instruction explicit. The builder should not have to choose between two conflicting versions."
+      ]
+    ],
+    "question": "A model has a band around a cup, a stick pressed under that band, and a narrow clip on the exposed tip. The clip is wider than the gap beneath the band. Order the operations.",
+    "answer": "Set the cup orientation, place the band, slide the plain stick under the band and then attach the clip. Sliding after clipping would force disassembly or strain the band. Name which side and end of the stick stay exposed.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-NC"
+    ]
+  },
+  {
+    "id": "widi-sentence",
+    "chapter": "Write a buildable sequence",
+    "title": "Compress without losing a scored feature",
+    "deck": "A short build sentence can name the part, tell where it goes and specify the join.",
+    "panels": [
+      [
+        "Give the builder an action",
+        "Use ordinary verbs such as press, slide, wrap, thread, grip, rest or align. “On the right” could mean nearby, attached to a face or extending off the edge. “Grip the top two cards with the silver clip at the middle of their right edge” fixes both contact and location."
+      ],
+      [
+        "Carry the critical dimensions",
+        "One useful sequence is part, action, host, position, orientation and check. Leave out a field only if the part is symmetric or the context determines it. Break a long instruction at the next physical action. If two green pieces go on opposite sides, specify each relation in words and name subsequent hardware after its host."
+      ],
+      [
+        "Edit for one reading",
+        "Replace vague comparisons such as “parallel to it” when two possible reference pieces are nearby. Replace “same as the last side” when the first side has an asymmetry. “At the other corner of the same near edge” is shorter than a new viewpoint and less likely to produce a reflection."
+      ]
+    ],
+    "question": "Rewrite “Attach the small one just like on the other side” for a short clip that belongs at the base’s far-right corner with its upper handle folded inward.",
+    "answer": "“Grip the base’s far-right corner with the short clip. Keep the upper wire handle folded onto the base.” If the reference corner has other cards stacked on it, say which layers the clip grips.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-NC"
+    ]
+  },
+  {
+    "id": "widi-prose",
+    "chapter": "Write a buildable sequence",
+    "title": "Use prose for geometry and corrections",
+    "deck": "The purpose of a mark matters. A symbol in a sentence can name geometry, while a little picture can change a team’s ranking.",
+    "panels": [
+      [
+        "Stay inside the written description",
+        "Words, numerals and single letters can appear in context. The 2027 rules permit contextual abbreviations and editing, punctuation and scientific symbols. Clear phrases such as “set the arm at 45° above the base” carry geometry in prose. A legible abbreviation can save time and can be expanded if a teammate might misread it."
+      ],
+      [
+        "Distinguish description from depiction",
+        "A spatial arrangement of characters can depict a model just as a drawn line can. Write the relevant rows and columns in sentences rather than sketching a grid or arranging letters to show where things go. Replace hand-drawn arrows showing joins with verbs and endpoints."
+      ],
+      [
+        "Know the consequences",
+        "A drawn subsection is a Tier 2 violation. A drawing of the entire model disqualifies the team. Those are scoring rules, even if a drawing would otherwise make assembly easier. The examples and model views in this guide are practice materials for learning the terminology."
+      ]
+    ],
+    "question": "A writer plans to draw two short lines meeting at the joint where the reader should hold an arm at a diagonal. How could the geometry be conveyed as a written instruction?",
+    "answer": "Write “Pivot the arm upward to about 45° above the base, with the free end toward the far-right corner.” It states the angle, its baseline and a direction in text. The drawing of the joint would depict a subsection.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES"
+    ]
+  },
+  {
+    "id": "widi-writer-clock",
+    "chapter": "Write a buildable sequence",
+    "title": "Spend the writing clock on ambiguity",
+    "deck": "Preserve time for details that would otherwise force the builder to guess.",
+    "panels": [
+      [
+        "Set a first-pass budget",
+        "In a 25-minute rehearsal, try 4 minutes to identify the frame and clusters, 15 minutes to write, and 6 minutes to audit. These are training targets. Reallocate time after a blind build shows where your instructions fail. If you can see several sides, compare them early and record what stays fixed from view to view."
+      ],
+      [
+        "Check counts, repeats and reversals",
+        "Read for missing size, words that can point to two hosts, direction changes and seams now hidden by a covering. When a repeated piece includes an exception, say it. Check that corrections are legible without hearing the writer’s voice."
+      ],
+      [
+        "Protect the minimum complete sequence",
+        "If time is short, write one complete sentence for each remaining major attachment. Then add finer checks. A 12-part build with the final step missing can lose points for every part depending on that step. Record points lost, not just the number of lines you managed to write."
+      ]
+    ],
+    "question": "You have three minutes left. The written steps orient the model and place the base and four posts. A roof, spare-looking brace and face-up label remain. How would you allocate the remaining time?",
+    "answer": "First deliver the roof and brace connections as executable text, including which posts they join. Give the label exact face and position, then reread the vulnerable contact and check handwriting. This gets all three steps onto the handoff before polishing. Which needs the most time depends on the ambiguities you saw.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-NC"
+    ]
+  },
+  {
+    "id": "widi-builder-clock",
+    "chapter": "Build and inspect",
+    "title": "Map the paper onto the loose parts",
+    "deck": "A short sort and an explicit orientation save larger rebuilds later.",
+    "panels": [
+      [
+        "Read for a dependency before pressing things together",
+        "Find the base, frame and first host in the directions. Lay the candidate parts close by and compare sizes and faces. Keep initially unused parts separate from placed ones. If a later instruction names the underside or a trapped loop, keep that joint accessible until its dependent piece goes on."
+      ],
+      [
+        "Use checkpoints, not a wholesale restart",
+        "After the frame and two or three anchor parts, compare once with the written positions. Before finishing, check an off-center detail and the face of any asymmetrical part. If an early host is wrong but the module attached to it has the correct shape, move the host and its attached module together when feasible."
+      ],
+      [
+        "Use the clock where it pays",
+        "A 20-minute rehearsal might reserve 2 minutes for orientation and sorting, 14 minutes for assembly and 4 minutes to inspect. A quick stop helps only in a scoring tie. If a low-risk move restores a missed relationship before time expires, completing it is often worth more than finishing early."
+      ]
+    ],
+    "question": "A correctly built three-piece module sits one stud too far to the right. A late piece must touch that module and a fixed corner. What is the smallest useful correction?",
+    "answer": "Lift and reseat the module as a unit one stud to the left, then recheck both contacts for the late piece. If it is held by a connection that prevents this, disconnect only the joint needed to move the module. Preserve its verified internal geometry.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES"
+    ]
+  },
+  {
+    "id": "widi-score",
+    "chapter": "Build and inspect",
+    "title": "Score placement and connection separately",
+    "deck": "A misplaced support can still carry a correctly built subassembly.",
+    "panels": [
+      [
+        "Check the feature that was actually scored",
+        "The rule names size, color, location, orientation and connection where applicable. A piece can meet one criterion while missing another. Correct connections beyond an incorrect connection can still count. Unused parts carry no penalty; omitting a required feature can still forfeit its available point."
+      ],
+      [
+        "Worked example",
+        "A blue support is one stud right of its target. An amber cap is correctly attached to the near-left stud on that support. In a practice key that scores base-relative location and correct host contact separately, the cap misses its base-relative location but earns its contact point. Check the team’s actual attachment before making deductions."
+      ],
+      [
+        "Read real rubrics at the right scale",
+        "Michigan’s 2023 key split 81 one-point checks across three sections. Its cup assembly distinguished attachment, face, axial direction and extent on individual parts. Berkeley’s 2026 rubric scored several details on one line, including the location of a clip and the position of each handle. Those keys reflect their own models. The national rules do not set their point totals as an event-wide maximum."
+      ]
+    ],
+    "question": "Your neighbor builds a clip stack at the right edge, 8 mm too far forward for the ±3 mm practice tolerance. Its jaw grips all the correct layers, and its handles match. Which checks change?",
+    "answer": "The position check fails. Award the applicable jaw-contact and handle checks because each independently matches. Award the correct clip-type check if it is the assigned clip. Do not convert the combined observation into an all-or-nothing row.",
+    "sources": [
+      "W-RULES",
+      "W-MI-RUBRIC",
+      "W-BERKELEY"
+    ],
+    "figure": {
+      "file": "assets/diagrams/connection-score.svg",
+      "alt": "The same amber cap sits on the left end of a blue support in both side views. The support and cap are shifted to the right in the second.",
+      "caption": "The cap is attached correctly in both assemblies. Its location relative to the base differs in the reconstruction.",
+      "after_panel": 0,
+      "width_pt": 450,
+      "print_width_pt": 450
+    }
+  },
+  {
+    "id": "widi-diagnose",
+    "chapter": "Build and inspect",
+    "title": "Trace a miss to the handoff or the build",
+    "deck": "Use the original model, written directions and reconstruction as three separate pieces of evidence.",
+    "panels": [
+      [
+        "Compare all three in order",
+        "For each failed check, ask whether the target detail was visible, whether the writing uniquely specifies it and whether the builder followed that reading. A missing face cue belongs to observation or writing. A clear face cue obeyed by turning the wrong part suggests sorting or execution. A build overturned after placing an upper layer calls for a stability or sequencing change."
+      ],
+      [
+        "Change one thing before the next blind test",
+        "If the base frame was interpreted backward, change the opening description before overhauling the rest. If your teammates mark every box except small gaps and protrusions, train offset description with a new model. Swap roles on a different model to check whether the error is repeated team-wide."
+      ],
+      [
+        "Use a published spread carefully",
+        "Michigan’s 2023 Division B organizer graph places 12 of 28 teams in its central 56–64 raw-score bin, with one team in the highest displayed 72–80 bin. Its separate key offers 81 points. The spread illustrates that partial builds differ materially. It does not predict your score on a different fixture or rubric."
+      ]
+    ],
+    "question": "A printed instruction says “attach the clip to the coral card and base at the far edge.” The builder grips the right edge instead. The base was set up backward earlier. What evidence separates a mistaken frame from ignoring the sentence?",
+    "answer": "Set the base back to the author’s frame and map where the builder thought the far edge was. If the builder’s chosen edge was far in that different frame, fix the initial orientation first. If no reading of their chosen frame makes the right edge the far edge, look at execution or another conflicting step.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-MI-SCORES",
+      "W-MI-RUBRIC"
+    ]
+  },
+  {
+    "id": "widi-profile",
+    "chapter": "Run a scored rehearsal",
+    "title": "Run a blind practice with two kits",
+    "deck": "The coach keeps the target and answer key separate from the builder’s table.",
+    "panels": [
+      [
+        "Prepare the two materials sets",
+        "Open the companion Practice stations page and select Prepare. Use its cut list or part inventory to make each model and an identical loose kit, including listed spares. Select Writer for a page with writing space. The physical model supplies the writer’s visual evidence. A separate model view can be opened for a screen-based author exercise."
+      ],
+      [
+        "Separate the rooms or tables",
+        "When the writing clock ends, collect the directions and transfer only those pages to the builder’s station with the loose kit. The Builder page contains only session information. Keep the model, kit list and key at the coach’s table. Stop and record the construction duration before inspecting the build."
+      ],
+      [
+        "Choose a sequence and an unfamiliar follow-up",
+        "Offset bridge scores 38 checks on discrete locations and contacts at several heights. Clipped layers scores 33 checks on edges, faces, overlaps and handles. Run the second in the opposite roles. After both, build a fresh model using one familiar connection and one new material. Keep the new key out of both trainees’ view."
+      ]
+    ],
+    "question": "You have one snap-block set. Can the writer and builder complete a meaningful blind trial with it?",
+    "answer": "Yes, if a coach records the exact target and score criteria, lets the writer see the assembled model, then dismantles it before providing the loose kit to the builder. The builder should not see setup or disassembly. Compare the result against the recorded model and key.",
+    "sources": [
+      "W-RULES",
+      "W-LOGISTICS",
+      "W-MI-RUBRIC",
+      "W-BERKELEY"
+    ]
+  },
+  {
+    "id": "widi-compare",
+    "chapter": "Run a scored rehearsal",
+    "title": "Compare losses across materials",
+    "deck": "A practice score becomes diagnostic when it identifies a repeatable failure pattern.",
+    "panels": [
+      [
+        "Separate accuracy from build time",
+        "Record earned and available checks for each station and elapsed construction time. Raw points from different keys are not directly comparable. Even percent scores measure different contact and orientation problems, so also classify misses by role and by physical feature."
+      ],
+      [
+        "Worked comparison",
+        "A practice build earns 33 of 38 on snap blocks, and 27 of 33 on cards. Four of the five snap-block misses involve wrong stud offsets, and four of the six card misses involve clip handles. Build a short transfer station that isolates each skill. Later compare a second blind build with similar criteria and a new layout."
+      ],
+      [
+        "Make changes testable",
+        "Pair a proposed change with an observed failure. For the clip group, add an explicit “upper handle toward the model, lower handle away” sentence and give a fresh setup to a reader. For offsets, repeat the exercises using a declared origin and an inclusive count. Watch for improvement on the failure category along with total score."
+      ]
+    ],
+    "question": "In a second run the team earns one more point and finishes two minutes sooner, but still reverses the upper and lower handles. Which conclusion is supported?",
+    "answer": "The total and elapsed time improved on that run. The handle error remains. Check whether a third unfamiliar model with the same handle distinction resolves it before dropping the handle practice.",
+    "sources": [
+      "W-RULES",
+      "W-MI-RUBRIC",
+      "W-BERKELEY"
+    ],
+    "worksheet": {
+      "id": "widi-debrief",
+      "title": "Blind-build debrief",
+      "purpose": "Use one sheet per full timed practice. Fill it in after judging, while both model and reconstruction are still available.",
+      "paragraph_gap_pt": 6,
+      "sections": [
+        {
+          "kind": "fields",
+          "title": "Session",
+          "fields": [
+            {
+              "label": "Model and roles",
+              "lines": 1
+            },
+            {
+              "label": "Points earned and available; elapsed build time",
+              "lines": 1
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Checks to investigate",
+          "columns": [
+            "Check missed",
+            "Exact wording or omission",
+            "What the builder did",
+            "Next instruction or action"
+          ],
+          "widths": [
+            0.2,
+            0.31,
+            0.24,
+            0.25
+          ],
+          "rows": 5,
+          "row_height_pt": 38
+        },
+        {
+          "kind": "fields",
+          "title": "Next blind run",
+          "fields": [
+            {
+              "label": "Change one behavior",
+              "lines": 1
+            },
+            {
+              "label": "Choose a new detail that can test it",
+              "lines": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "widi-repair",
+    "chapter": "Run a scored rehearsal",
+    "title": "Rebuild a failed handoff in three edits",
+    "deck": "An awkward reconstruction can have one early cause. Isolate that choice before adding words to every step.",
+    "panels": [
+      [
+        "A practice target with two plausible readings",
+        "A rectangular base has a slit at the far-left corner and a dot near right. In the target a blue stalk sits one hole to the right of the slit. Its socket points up. A short orange arm plugs into the stalk and points toward the dot. A white clip grips the top of the arm, with its opening aimed right."
+      ],
+      [
+        "The directions and the retained build",
+        "The note reads “Turn the slit to the left and put the stalk in the next hole. Set the arm toward the dot. Put the clip on the arm.” The builder puts the slit near left, looks for the next hole from their side and places the stalk toward the far edge. The arm points toward the dot and is seated. The clip grips the underside of the arm with its opening to the left."
+      ],
+      [
+        "Score the defect where it occurs",
+        "The opening frame left two rotations plausible. The stalk sentence also omits which direction to count and which end faces up. The second sentence correctly sets the arm’s attachment and direction relative to the build; moving the module may keep those features. The clip sentence leaves both the face and opening direction unspecified. Preserve useful language while repairing the uncertain steps."
+      ],
+      [
+        "Test with an observer who has seen neither version",
+        "Have a second team handle the same kit from a different table orientation. Give them only the revised note. Score the base frame, stalk location, arm direction and clip face separately. Record any question they had to resolve silently. A model assembled correctly from an ambiguous description can still uncover a risk if the builder identifies a lucky guess."
+      ]
+    ],
+    "question": "Write three sentences that repair the opening, the stalk and the clip. Which observation would tell you the builder understood your frame instead of getting the stalk location right by chance?",
+    "answer": "Set the base with the dot near right and the slit far left. Place the blue stalk one hole to the right of the slit, with its socket up. Grip the top of the orange arm with the white clip, opening toward the right edge of the base. Keep the original arm sentence between the stalk and clip steps. The observer should see the builder use both landmarks before moving the stalk. For a stronger check, ask them after scoring to identify which edge they counted along and how they would decide if the kit arrived rotated half a turn. They should recover the same in-model hole from either starting position.",
+    "sources": [
+      "W-RULES",
+      "W-NOTES",
+      "W-NC"
+    ]
+  }
+]

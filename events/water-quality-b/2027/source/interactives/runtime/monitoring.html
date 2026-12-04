@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Read a monitoring dataset | {{event_name}} 2027</title><link rel="stylesheet" href="practice.css"></head><body><header class="model-header"><a class="brand" href="../index.html">{{event_name}}</a></header><main><h1>Read a monitoring dataset</h1><p>Original fictional estuary observations, collected at equal depth shortly before sunrise. Use the comparison to propose a testable explanation, not a diagnosis from one number.</p>
+<table class="observations"><caption>Two stations after heavy rain</caption><thead>
+<tr><th scope="col">Measurement</th><th scope="col">Upstream reference</th><th scope="col">Near outfall</th></tr></thead><tbody>
+<tr><th scope="row">Temperature (°C)</th><td>26</td><td>26</td></tr>
+<tr><th scope="row">Salinity (ppt, reported by lab)</th><td>18</td><td>17</td></tr>
+<tr><th scope="row">Dissolved oxygen (mg/L)</th><td>6.2</td><td>2.7</td></tr>
+<tr><th scope="row">Turbidity (NTU)</th><td>8</td><td>42</td></tr>
+<tr><th scope="row">Nitrate (mg/L&nbsp;as&nbsp;N)</th><td>0.3</td><td>2.1</td></tr></tbody></table>
+<form id="claim">
+<fieldset>
+<legend>Which conclusion is best supported?</legend>
+<label><input type="radio" name="conclusion" value="cause">The outfall has conclusively killed the reef.</label>
+<label><input type="radio" name="conclusion" value="compare">Conditions differ and are consistent with runoff and oxygen demand; more measurements are needed.</label>
+<label><input type="radio" name="conclusion" value="safe">Both stations are safe because their temperature is equal.</label>
+</fieldset>
+</form>
+<button id="check">Explain</button><p id="feedback" class="feedback" aria-live="polite"></p><details><summary>Design the next measurements</summary><p>Repeat stations before and after rain and across the daily oxygen cycle. Add replicates, flow and source information, nutrient forms and biological observations. Algal growth and decomposition can connect nutrient inputs and oxygen demand, but these observations alone neither prove the source nor measure reef mortality. Compare context-appropriate baselines rather than a universal safe/unsafe cutoff.</p></details><button id="reset">Reset</button></main><footer>Independent SOSO learning material. Not affiliated with or endorsed by Science Olympiad.</footer><script>
+const claims=document.getElementById('claim'),feedback=document.getElementById('feedback');
+claims.onchange=()=>{feedback.textContent='';};
+document.getElementById('check').onclick=()=>{
+ const select=claims.elements.conclusion;
+ feedback.textContent=select.value==='compare'?'Supported. The station comparison identifies an association and motivates further tests, not proof of a particular source or ecological outcome.':select.value==='cause'?'Too strong: no reef mortality or causal source was measured. Correlation is a clue, not a completed causal test.':select.value==='safe'?'Equal temperature does not erase differences in oxygen, particles and nutrients. Safety also depends on organisms, exposure and context.':'Select a claim first.';
+};
+document.getElementById('reset').onclick=()=>{
+ claims.reset();feedback.textContent='';document.querySelectorAll('details').forEach(d=>d.open=false);};</script></body></html>

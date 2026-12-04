@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circuit Lab B · Divider fault station</title>
+  <link rel="stylesheet" href="meter.css">
+  <script src="meter.js" defer></script>
+</head>
+<body>
+  <header class="model-header"></header>
+  <main>
+    <h1>Divider fault station</h1>
+    <p>A 9.00 V trainer normally feeds a 1.00 kΩ upper resistor and a 2.00 kΩ lower resistor. Each simulated board has one fault. Boards A and B give the same midpoint reading, so a second type of measurement is needed to distinguish them.</p>
+    <section class="bench" aria-label="Circuit and meter">
+      <figure>
+        <svg viewBox="0 0 360 245" role="img" aria-label="P is the positive rail. The upper resistor connects P to midpoint M. The lower resistor connects M to negative rail N.">
+          <path d="M124 30v25m0 32v26m0 6v26m0 32v29M124 30H64v67m0 38v71h60" fill="none" stroke="#1d4e46" stroke-width="3"/>
+          <path d="M46 97h36m-28 12h20m-28 13h36m-28 13h20" stroke="#1d4e46" stroke-width="3"/>
+          <path d="M113 55h22v32h-22zm0 90h22v32h-22z" fill="#e7efec" stroke="#1d4e46" stroke-width="2"/>
+          <g fill="#1d4e46"><circle cx="124" cy="30" r="4"/><circle cx="124" cy="116" r="5"/><circle cx="124" cy="206" r="4"/></g>
+          <g fill="#172e29" font-family="system-ui, sans-serif" font-size="16">
+            <text x="146" y="35">P · positive rail</text><text x="146" y="76">Upper · 1.00 kΩ</text>
+            <text x="146" y="121">M · midpoint</text><text x="146" y="166">Lower · 2.00 kΩ</text>
+            <text x="146" y="212">N · negative rail</text>
+          </g>
+        </svg>
+        <figcaption>Healthy connections. The source or one connection differs on each board.</figcaption>
+      </figure>
+      <form id="meter" hidden>
+        <h2>Meter</h2>
+        <div class="fields">
+          <label>Board
+            <select id="board">
+              <option value="a">Board A</option><option value="b">Board B</option><option value="c">Board C</option>
+            </select>
+          </label>
+          <label>Mode
+            <select id="mode"><option value="voltage">DC volts</option><option value="resistance">Resistance</option></select>
+          </label>
+        </div>
+        <label class="power"><input id="power" type="checkbox" checked> Supply connected</label>
+        <div id="voltage-probes" class="fields">
+          <label>Red probe
+            <select id="red"><option value="m">M</option><option value="p">P</option><option value="n">N</option></select>
+          </label>
+          <label>Black probe
+            <select id="black"><option value="n">N</option><option value="m">M</option><option value="p">P</option></select>
+          </label>
+        </div>
+        <label id="resistance-probes" hidden>Isolated test points
+          <select id="isolation">
+            <option value="upper">Upper branch assembly</option>
+            <option value="lower">Lower branch assembly</option>
+            <option value="leads">Touch the probes together</option>
+          </select>
+        </label>
+        <p id="resistance-note" hidden>Lift one end of the branch assembly while retaining its internal connections and any bypass.</p>
+        <button type="submit">Take reading</button>
+        <output id="reading" aria-live="polite"></output>
+      </form>
+    </section>
+    <section id="results" class="results" hidden aria-label="Measurements and diagnosis">
+      <div>
+        <h2>Measurements</h2>
+        <ol id="log"></ol>
+      </div>
+      <form id="diagnosis">
+        <h2>Diagnosis</h2>
+        <label>Fault
+          <select id="fault" required>
+            <option value="">Choose a fault</option>
+            <option value="upper-bypass">Upper resistor bypass</option>
+            <option value="lower-open">Open lower return</option>
+            <option value="low-supply">Low supply voltage</option>
+          </select>
+        </label>
+        <button type="submit">Check diagnosis</button>
+        <output id="diagnostic" aria-live="polite"></output>
+      </form>
+    </section>
+    <details>
+      <summary>Modeled readings for paper practice</summary>
+      <p>A and B both give +9.00 V at P and M relative to N. With the supply disconnected, the isolated upper branch on A reads 0.20 Ω, the same as the shorted probes. B reads 1.000 kΩ at the upper branch and OL at the lower branch. C gives +6.00 V at P and +4.00 V at M relative to N.</p>
+      <p>The DC voltmeter in this model has no appreciable loading. OL represents a disconnected path on the modeled resistance range.</p>
+    </details>
+  </main>
+</body>
+</html>

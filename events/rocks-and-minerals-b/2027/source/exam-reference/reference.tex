@@ -1,0 +1,183 @@
+\documentclass[10pt,letterpaper,twoside]{article}
+\usepackage[margin=@@FRONT_MARGIN@@,headsep=0.13in,footskip=0.26in]{geometry}
+\usepackage{multicol,tabularx,graphicx,tikz}
+@@STYLE@@
+\hypersetup{pdftitle={2027 Rocks and Minerals B Exam Reference}}
+\input{@@NOTICE@@}
+\examsetup{Rocks and Minerals B}{2027}{1}{rocks-and-minerals-b}
+\fancyfoot[R]{\sffamily\footnotesize\hyperlink{minerals}{General knowledge}\enspace ·\enspace\hyperlink{az-finder}{A–Z evidence}\enspace ·\enspace\hyperlink{color-finder}{Color photo finder}}
+\newcommand{\duplexheading}[3]{%
+  {\fontsize{22}{25}\selectfont\bfseries #1\par}%
+  {\large #2\hfill\small #3\par}\smallskip\hrule\medskip
+}
+% Register print-safe vectors to the existing Fig. 11.5B panel crop.
+\newcommand{\garnetedge}[1]{%
+  \begin{tikzpicture}
+    \node[anchor=south west,inner sep=0,outer sep=0] (photo) at (0,0) {#1};
+    \begin{scope}[x={(photo.south east)},y={(photo.north west)},
+      line cap=round,line join=round]
+      \clip (0,0) rectangle (1,1);
+      \foreach \ink/\stroke in {black/2.4pt,white/1pt} {
+        \draw[\ink,line width=\stroke]
+          (0,.53) -- (.08,.53) -- (.113,.51) -- (.163,.40)
+          -- (.18,.389) -- (.224,.419) -- (.25,.414) -- (.294,.365)
+          -- (.327,.356) -- (.399,.382) -- (.469,.392) -- (.51,.356)
+          -- (.562,.366) -- (.65,.399) -- (.735,.43) -- (.795,.482)
+          -- (.858,.507) -- (.899,.495);
+        \draw[\ink,line width=\stroke]
+          (.35,.86) -- (.17,.64) -- (.195,.646)
+          (.17,.64) -- (.183,.691)
+          (.35,.86) -- (.248,.542) -- (.274,.58)
+          (.248,.542) -- (.249,.601);
+      }
+    \end{scope}
+  \end{tikzpicture}%
+}
+% Roomy, monochrome rules for rapid scanning of named property rows.
+\newenvironment{specimenproperties}{%
+  \par\noindent
+  \renewcommand{\arraystretch}{1.18}%
+  \setlength{\extrarowheight}{2pt}%
+  \setlength{\arrayrulewidth}{.4pt}%
+  \tabularx{\linewidth}{|>{\raggedright\arraybackslash\bfseries}p{.23\linewidth}|>{\raggedright\arraybackslash}X|}%
+}{\endtabularx\par}
+\setlength\parindent{0pt}
+\setlength\parskip{3pt}
+\setlength\columnsep{0.24in}
+\newcommand{\sheet}[3]{\hypertarget{#1}{}\examheading{#2}{#3}}
+\renewcommand{\examsectionfont}{\fontsize{10.4}{12}\selectfont}
+\let\topic\examsection
+\newcommand{\specimen}[2]{\noindent\begin{minipage}{\linewidth}\raggedright\textbf{#1}\par#2\end{minipage}\par\vspace{1.3pt}}
+\newcommand{\indexkey}{\textbf{S} = State and National; \textbf{+} = additional clues specified for the entry. Unmarked entries are within scope at all levels, not a promise that a specimen alone is sufficient. \textbf{!} = hazardous material or edge; see Mineral evidence. Names link to the reusable sheet. Print lookup: find the same name under Minerals or Rocks.}
+\begin{document}
+\pdfbookmark[0]{General knowledge}{bm-general}\sheet{minerals}{1\enspace Mineral evidence}{Scratch tests, cleavage and properties that separate lookalikes.}
+{\small \hyperlink{rocks}{2 Rock textures and structures} \enspace \hyperlink{hardness}{3 Hardness scale} \enspace \hyperlink{process}{4 Processes and filing} \enspace \hyperlink{color-finder}{Color photo finder}\par @@NAV@@}\par
+{\small \textbf{Photo plates:} @@MINERAL_PHOTOS@@. Printed photographs show examples; verify the unknown with test evidence.}\par
+\begin{multicols}{2}\normalsize\raggedcolumns\raggedright
+\topic{Luster, hardness, streak and heft}
+\textbf{Appearance:} metallic, vitreous (glassy), earthy or pearly luster. Compare transparency at a thin edge and crystal shape at a clear termination.
+
+\textbf{Hardness:} scratch test is relative. A colored transfer mark is not a groove. Fingernail about 2.5; glass about 5.5. Mohs: talc 1, gypsum 2, calcite 3, fluorite 4, apatite 5, orthoclase 6, quartz 7, topaz 8, corundum 9, diamond 10. A one-step change is not a constant physical difference.
+
+\textbf{Streak:} powder color. Hard grains may gouge a plate without leaving useful powder. \textbf{Specific gravity:} specimen density relative to water; mass in g divided by displaced volume in mL gives a near numerical equivalent.
+
+\topic{Breaks and lookalikes}
+\textbf{One plane direction:} mica sheets. \textbf{Two near 90°:} feldspars and many pyroxenes. \textbf{Two near 60°/120°:} many amphiboles. \textbf{Three at 90°:} halite, galena. \textbf{Three oblique:} calcite. \textbf{Four:} fluorite. Parallel faces count as one family. For augite vs. hornblende, find both families and look down their shared edge. A slanted view can make a near-right angle look acute.
+
+\textbf{Conchoidal:} curved breaks (quartz, chert, obsidian). Hackly: jagged (native copper). Do not infer cleavage from a growth face.
+
+\textbf{Quartz vs. calcite:} 7 and curved fracture vs. 3 and oblique cleavage. \textbf{Pyrite vs. chalcopyrite:} about 6–6.5 vs. 3.5–4. \textbf{Hematite vs. magnetite:} red-brown streak vs. dark streak with strong magnetism. \textbf{Pale dense species:} barite about 4.5~g/cm\textsuperscript{3}; celestine about 4.0. Hardness overlaps. Read the supplied density of the mineral phase.
+
+\topic{Special evidence and safety}
+Use reported or permitted observations. No tasting or acid testing at competition. Use supplied observations for lead ores (galena, pyromorphite, vanadinite), stibnite, suspect fibrous tremolite, actinolite or serpentinite, or sharp obsidian. Do not crush, scratch, streak or powder these specimens. Calcite often fizzes strongly in described dilute acid; intact dolomite reacts weakly. Clear calcite can show double refraction. Reported UV glow can vary. Quartz can respond electrically to stress; radioactivity needs instrument evidence.
+
+\columnbreak
+\topic{Growth vocabulary}
+\textbf{Individual:} acicular (needles), bladed (elongate and flat), tabular (plate), prismatic (elongate prism), cubic (cube), octahedral (eight faces), dodecahedral (12 faces), hexagonal (six-sided outline), hopper (recessed steps), doubly terminated (formed ends), twinned (related orientations).
+
+\textbf{Aggregate:} botryoidal (grapelike), dendritic (branching), druzy (tiny crystal coating), geodic (lined cavity), massive (no distinct forms), micaceous (flakes), pisolitic (coarse coated grains), radiating (from a center), rosette (petallike), stalactitic (pendant growth).
+
+\topic{Chemistry at a glance}
+Native element C vs. oxide Fe\textsubscript{2}O\textsubscript{3}, sulfide FeS\textsubscript{2}, halide NaCl, sulfate CaSO\textsubscript{4}·2H\textsubscript{2}O, carbonate CaCO\textsubscript{3}, apatite-group phosphate. Silicate structures: isolated (olivine), single chain (pyroxene), double chain (amphibole), sheets (mica), framework (feldspar and quartz). Rhodonite is a pyroxenoid, not a pyroxene.
+
+\textbf{Polymorphs:} graphite/diamond, calcite/aragonite, orthoclase/microcline, Al\textsubscript{2}SiO\textsubscript{5} minerals: andalusite (relatively low pressure), kyanite (higher pressure), sillimanite (higher temperature); interpretation depends on bulk rock and conditions. A variety differs within material already identified: amethyst is purple quartz. Opal is noncrystalline hydrated silica.
+
+\topic{Settings, uses and gems}
+Melt crystallization; hot-fluid veins and alteration; salts precipitating as water evaporates and brine concentrates; metamorphic mineral reactions; weathering and biological precipitation. Look for the adjacent rock or associated minerals rather than assuming one origin.
+
+\textbf{Ore examples:} Cu chalcopyrite, Fe hematite/magnetite, Zn sphalerite, Pb galena. \textbf{Uses:} gypsum plaster, quartz abrasive/timing, graphite lubricant/electrode. \textbf{Gems:} beryl (emerald, aquamarine, morganite); spodumene (kunzite, hiddenite); olivine (peridot); corundum (ruby, sapphire). Pearl is biogenic; amber is fossil resin.
+\end{multicols}
+{\small\textbf{Alternate names:} @@MINERAL_ALIASES@@.\par}
+\clearpage
+\sheet{rocks}{2\enspace Rock textures and structures}{Use texture, composition, and context separately.}
+{\small \hyperlink{minerals}{1 Mineral evidence} \enspace @@NAV@@}\par
+{\small \textbf{Photo plates:} @@ROCK_PHOTOS@@.}\par
+\begin{multicols}{2}\normalsize\raggedcolumns\raggedright
+\topic{Igneous: grain size and composition}
+\textbf{Coarse → fine:} granite/rhyolite (felsic), diorite/andesite (intermediate), gabbro/basalt (mafic). Coarse olivine-rich peridotite is ultramafic. Syenite is rich in alkali feldspar and usually has little quartz. Use minerals or composition; overall color is not the classifier.
+
+\textbf{Phaneritic:} visible interlocking crystals. \textbf{Aphanitic:} mostly too fine to see. \textbf{Porphyritic:} large crystals in a finer groundmass. \textbf{Pegmatitic:} unusually large crystals. \textbf{Glassy:} little crystal growth. \textbf{Vesicular:} bubble cavities. \textbf{Pyroclastic:} erupted fragments, such as ash in tuff.
+
+\textbf{Bowen:} typical cooling proceeds olivine, pyroxene, amphibole, biotite as conditions permit, beside a continuous Ca-rich to Na-rich plagioclase branch. Evolved melts can crystallize K-feldspar, muscovite and quartz later. Removing early crystals changes melt chemistry.
+
+\textbf{Setting clues:} spreading ridges commonly produce basalt; hotspots can also produce basalt. Subduction-related volatiles can aid melting; arcs erupt varied magmas. Coarse intrusive grains indicate growth below the surface, not a unique tectonic setting.
+
+\topic{Sedimentary: material and deposition}
+\textbf{Gravel (>2 mm):} rounded conglomerate vs. angular breccia. \textbf{Sand (about 0.0625–2 mm):} sandstone. \textbf{Finer:} siltstone or mud-rich rock; shale is fissile. Sorting compares grain sizes; rounding compares corners. Recycling can preserve old rounding. Red sandstone can be quartz-rich; abundant feldspar grains, not the red color, point to arkose.
+
+\textbf{Other routes:} halite/gypsum from evaporating solutions, coquina from coarse shells, chalk from fine carbonate skeletons, chert from fine silica, coal from altered organic material. Biochemical and chemical pathways can overlap.
+
+\columnbreak
+\topic{Metamorphic: fabric and parent}
+\textbf{Mud-rich progression:} slate (planar cleavage) → phyllite (tiny aligned minerals, sheen) → schist (visible aligned flakes) → gneiss (segregated light/dark bands). Common, not required. The same name can have multiple protoliths.
+
+\textbf{Likely parents:} limestone/dolostone → marble; quartz-rich sandstone → quartzite; basalt/gabbro → amphibolite under suitable conditions; ultramafic rock → serpentinite by fluid-assisted alteration. Hornfels often forms near an intrusion. Contact heating and broad regional burial/deformation can make different mineral assemblages.
+
+\textbf{Two quartz-rich rocks under the microscope:}
+\hyperlink{gallery-quartz-sandstone-1}{Quartz Sandstone}: trace the rounded outlines of several sand grains; blue epoxy fills the space between them.
+\hyperlink{gallery-quartzite-2}{Quartzite}: trace the interlocking edges of neighboring quartz crystals. Compare boundaries, not colors: the views use different lighting, and neither photograph shows how a hand specimen breaks.
+
+\topic{Structures and relative time}
+\textbf{Cross-bed:} migrating sediment bedform; restore bed orientation before inferring transport. \textbf{Fining-upward grade:} grain size may decrease as flow wanes. Subtle straight layers can be confused with foliation. \textbf{Ripples:} asymmetry can indicate flow; symmetry can indicate waves. \textbf{Mud cracks:} wet sediment shrank during drying.
+
+\textbf{Sequence:} beds commonly youngest on top unless overturned. A dike is younger than beds it cuts; a fault is younger than features it offsets. Inferences are conditional on context and orientation.
+
+\topic{Rock cycle and limits of photographs}
+Melt → cool and crystallize. Expose → weather and erode → transport and deposit → lithify. Heat, pressure, fluids and time → transform in the solid state. Uplift and erosion expose any type; paths do not form one mandatory loop.
+
+\textbf{Pores:} vesicles have bubble walls. Weathering and dissolution can also make holes. \textbf{Depositional setting:} Grain size constrains transport energy. Use sorting, structures and fossils to distinguish river (fluvial), lake (lacustrine), beach and wind-blown (aeolian) deposits.
+
+\topic{Source trail}
+\href{https://soinc.org/rules-2027}{Official rules} · \href{https://www.soinc.org/book/export/html/222}{Official FAQ} ·
+\href{https://handbookofmineralogy.org/}{Handbook of Mineralogy} · \href{https://www.nps.gov/subjects/geology/how-rocks-are-classified.htm}{NPS rock classification}.
+\end{multicols}
+{\small\textbf{Alternate names:} @@ROCK_ALIASES@@.\par}
+\clearpage
+\sheet{hardness}{3\enspace Mohs hardness and comparison tests}{Use scratch evidence reported by the event or from safe, permitted comparisons.}
+\topic{Mohs ladder}
+\begingroup\renewcommand{\arraystretch}{1.45}
+\begin{tabularx}{\linewidth}{@{}r l X@{}}
+\textbf{Mohs} & \textbf{Reference mineral} & \textbf{How to use the boundary}\\\hline
+1 & Talc & Very soft; easily scratched by fingernail.\\
+2 & Gypsum & Still below a typical fingernail (about 2.5).\\
+3 & Calcite & Above a typical fingernail; below fluorite.\\
+4 & Fluorite & Between the calcite and apatite standards.\\
+5 & Apatite & Below common glass (about 5.5).\\
+6 & Orthoclase & Above common glass; below quartz.\\
+7 & Quartz & Useful upper comparison for many common framework silicates.\\
+8 & Topaz & Harder than quartz but softer than corundum.\\
+9 & Corundum & Scratches the lower standards, not diamond.\\
+10 & Diamond & Highest reference mineral on the Mohs scale.\\
+\end{tabularx}\endgroup
+\topic{Make the test distinguish two likely names}
+\begin{itemize}
+\item A specimen that scratches calcite and is scratched by fluorite falls between 3 and 4, assuming fresh test surfaces and genuine grooves.
+\item Wipe away deposited powder before reading the mark. Compare the actual specimen surface, not its weathered crust, coating, or attached grains.
+\item A mixed rock need not have one hardness: compare the named grains when possible. Kyanite is direction-dependent.
+\item For unknown lead ores, suspect fibrous samples, and sharp glassy material, use provided observations rather than making dust or fresh surfaces.
+\end{itemize}
+\topic{Evidence that hardness cannot settle}
+Calcite and a lookalike can break differently even when surface texture is unclear. Hematite and magnetite may both look dark, so use reported streak and magnetism. A common Mohs number alone rarely identifies a specimen.
+\clearpage
+\sheet{process}{4\enspace Formation processes and binder setup}{Connect an observable feature to a process without claiming more than the evidence shows.}
+\topic{Process clues}
+\begingroup\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\bfseries}p{.24\linewidth}>{\raggedright\arraybackslash}X@{}}
+Melt cools & Interlocking grains form as crystals grow. Coarse grains commonly reflect slower cooling; glass reflects cooling without substantial crystal growth. A vesicle is a bubble cavity, not a crystal.\\
+Material is transported & Broken grains may be sorted or rounded as they move. Diagnose grain size, sorting and rounding separately; old grains can inherit earlier rounding.\\
+Sediment becomes rock & Compaction and cement fill or reduce space between grains. Shell material, mineral precipitation and organic accumulation offer other routes to sedimentary rock.\\
+Minerals precipitate & Evaporation concentrates brine; changing temperature or chemistry can also precipitate minerals from fluids. The process alone does not imply a single mineral.\\
+Rock changes in place & Heat, pressure, fluids and deformation can recrystallize solids. Aligned minerals and distinct layers suggest different fabrics; not all metamorphic rocks are foliated.\\
+Rock is exposed again & Uplift and erosion expose different kinds of rock. Weathering can change mineral appearance, so compare a clean surface or use supplied evidence.\\
+\end{tabularx}\endgroup
+\topic{Find an entry in two steps}
+Use the color photo finder for a candidate name, or search the A–Z evidence index by name or alias. File the duplex sheets under Minerals and Rocks, alphabetized by the large name printed on both faces. The sheets are intentionally not tied to a printed page number or a competition season.
+\textbf{2027 slash names:} Either listed name counts for identification. A follow-up question may still distinguish different materials. The rules also accept potassium feldspar for Orthoclase/Microcline and match Rock Salt to Halite and Rock Gypsum to Gypsum. \href{https://www.soinc.org/when-there-slash-2027-rocks-and-minerals-list-should-each-rocksminerals-be-treated-separate-0}{Official clarification}.
+\topic{Print and replace}
+Print double-sided on US Letter and flip on the long edge. Keep both sides of the property sheet together, and file any same-name photo supplements directly behind it. Replace a property sheet or a photo supplement without reprinting the whole binder. The seasonal roster and scope notes are in the front index, not on the reusable sheets.
+@@INDEX@@
+@@ATLAS@@
+@@COLORS@@
+\newgeometry{inner=@@INNER_MARGIN@@,outer=@@OUTER_MARGIN@@,top=0.53in,bottom=0.53in}
+@@SPECIMEN_SHEETS@@
+\end{document}

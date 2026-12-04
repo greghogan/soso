@@ -1,0 +1,484 @@
+{
+  "Locator Fixture": {
+    "parts": [
+      {
+        "name": "Fixture Base",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 39113.62842102152,
+        "mass_g": 105.60679673675811,
+        "center_mm": [
+          41.979438171507326,
+          29.917752686029328,
+          3.999999999999999
+        ],
+        "offset_mm": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Locator Plate",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 6749.469095373834,
+        "mass_g": 18.22356655750935,
+        "center_mm": [
+          31.399362743749364,
+          26.91342485974664,
+          10.938559577884712
+        ],
+        "offset_mm": [
+          10,
+          12,
+          8
+        ]
+      },
+      {
+        "name": "Shoulder Pin",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 955.044166691297,
+        "mass_g": 7.497096708526682,
+        "center_mm": [
+          18.0,
+          24.0,
+          10.31578947368421
+        ],
+        "offset_mm": [
+          18,
+          24,
+          2
+        ]
+      },
+      {
+        "name": "Stop Block",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 3631.2213157661395,
+        "mass_g": 28.505087328764198,
+        "center_mm": [
+          64.47324095176218,
+          40.0,
+          16.167222337324826
+        ],
+        "offset_mm": [
+          54,
+          33,
+          8
+        ]
+      }
+    ],
+    "mass_g": 159.83254733155835,
+    "center_mm": [
+      43.659977844824446,
+      31.095734336269924,
+      7.257303538744708
+    ]
+  },
+  "Gauge Fixture": {
+    "parts": [
+      {
+        "name": "Gauge Base",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 79634.69035085128,
+        "mass_g": 215.01366394729843,
+        "center_mm": [
+          55.83588778481645,
+          35.779079710329846,
+          4.999999999999999
+        ],
+        "offset_mm": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Guide Rail",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 12861.805328941535,
+        "mass_g": 100.96517183219105,
+        "center_mm": [
+          49.457250074706586,
+          21.0,
+          15.529429252944928
+        ],
+        "offset_mm": [
+          15,
+          12,
+          10
+        ]
+      },
+      {
+        "name": "Flanged Bushing",
+        "material": "Brass",
+        "density_kg_m3": 8500,
+        "volume_mm3": 2667.2121628977343,
+        "mass_g": 22.67130338463074,
+        "center_mm": [
+          82.0,
+          49.0,
+          17.047703180212014
+        ],
+        "offset_mm": [
+          82,
+          49,
+          10
+        ]
+      },
+      {
+        "name": "Key",
+        "material": "ABS",
+        "density_kg_m3": 1040,
+        "volume_mm3": 1204.601776313845,
+        "mass_g": 1.2527858473663989,
+        "center_mm": [
+          47.23517603688412,
+          21.0,
+          19.610301497694742
+        ],
+        "offset_mm": [
+          33,
+          17,
+          17
+        ]
+      },
+      {
+        "name": "Weight Block",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 10314.513322353838,
+        "mass_g": 80.96892958047762,
+        "center_mm": [
+          24.139609107574586,
+          53.7284263450147,
+          19.232149908339775
+        ],
+        "offset_mm": [
+          10,
+          43,
+          10
+        ]
+      },
+      {
+        "name": "Cross Pin",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 1457.698991265664,
+        "mass_g": 11.442937081435462,
+        "center_mm": [
+          82.0,
+          49.0,
+          21.724137931034484
+        ],
+        "offset_mm": [
+          82,
+          49,
+          8
+        ]
+      }
+    ],
+    "mass_g": 432.31479167339967,
+    "center_mm": [
+      50.44944233406325,
+      36.689697854406646,
+      11.241474037924723
+    ]
+  },
+  "Index Fixture": {
+    "parts": [
+      {
+        "name": "Index Base",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 71703.36293856408,
+        "mass_g": 193.599079934123,
+        "center_mm": [
+          59.946021469696774,
+          38.185069246753926,
+          4.0
+        ],
+        "offset_mm": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Pad A",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 11191.221315766139,
+        "mass_g": 30.216297552568573,
+        "center_mm": [
+          26.0,
+          22.0,
+          13.865254699985364
+        ],
+        "offset_mm": [
+          8.0,
+          8.0,
+          8
+        ]
+      },
+      {
+        "name": "Pin A",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 1473.4069545336129,
+        "mass_g": 11.56624459308886,
+        "center_mm": [
+          26.0,
+          22.0,
+          15.96268656716418
+        ],
+        "offset_mm": [
+          26,
+          22,
+          4
+        ]
+      },
+      {
+        "name": "Pad B",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 14551.362938564083,
+        "mass_g": 39.288679934123024,
+        "center_mm": [
+          89.0,
+          21.0,
+          16.0
+        ],
+        "offset_mm": [
+          70.0,
+          8.0,
+          8
+        ]
+      },
+      {
+        "name": "Pin B",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 3019.0705400997913,
+        "mass_g": 23.699703739783363,
+        "center_mm": [
+          89.0,
+          21.0,
+          20.821540062434966
+        ],
+        "offset_mm": [
+          89,
+          21,
+          5
+        ]
+      },
+      {
+        "name": "Pad C",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 9900.265542746143,
+        "mass_g": 26.730716965414587,
+        "center_mm": [
+          57.0,
+          55.0,
+          12.866723886464392
+        ],
+        "offset_mm": [
+          35.0,
+          43.0,
+          8
+        ]
+      },
+      {
+        "name": "Pin C",
+        "material": "Steel",
+        "density_kg_m3": 7850,
+        "volume_mm3": 791.6813487046279,
+        "mass_g": 6.21469858733133,
+        "center_mm": [
+          57.0,
+          55.0,
+          13.571428571428571
+        ],
+        "offset_mm": [
+          57,
+          55,
+          3
+        ]
+      }
+    ],
+    "mass_g": 331.31542130643277,
+    "center_mm": [
+      60.89573329233991,
+      34.54884191026823,
+      8.838537033165954
+    ]
+  },
+  "Bridge Fixture": {
+    "parts": [
+      {
+        "name": "Bridge Base",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 116578.23031791278,
+        "mass_g": 314.76122185836454,
+        "center_mm": [
+          70.9199633571747,
+          41.91457368425716,
+          5.0
+        ],
+        "offset_mm": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Pad D",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 12473.58422418587,
+        "mass_g": 33.67867740530185,
+        "center_mm": [
+          26.0,
+          21.0,
+          16.688323673537298
+        ],
+        "offset_mm": [
+          9.0,
+          6.0,
+          10
+        ]
+      },
+      {
+        "name": "Pin D",
+        "material": "Brass",
+        "density_kg_m3": 8500,
+        "volume_mm3": 2569.822790636451,
+        "mass_g": 21.843493720409832,
+        "center_mm": [
+          26.0,
+          21.0,
+          17.770171149144254
+        ],
+        "offset_mm": [
+          26,
+          21,
+          4
+        ]
+      },
+      {
+        "name": "Pad E",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 16115.132801517424,
+        "mass_g": 43.51085856409705,
+        "center_mm": [
+          97.0,
+          24.0,
+          15.89277929131855
+        ],
+        "offset_mm": [
+          72.0,
+          10.0,
+          10
+        ]
+      },
+      {
+        "name": "Pin E",
+        "material": "Brass",
+        "density_kg_m3": 8500,
+        "volume_mm3": 1002.1680564951439,
+        "mass_g": 8.518428480208723,
+        "center_mm": [
+          97.0,
+          24.0,
+          17.960815047021946
+        ],
+        "offset_mm": [
+          97,
+          24,
+          5
+        ]
+      },
+      {
+        "name": "Pad F",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 26017.876260917918,
+        "mass_g": 70.24826590447837,
+        "center_mm": [
+          44.0,
+          62.0,
+          19.74884526877075
+        ],
+        "offset_mm": [
+          15.0,
+          50.0,
+          10
+        ]
+      },
+      {
+        "name": "Pin F",
+        "material": "Brass",
+        "density_kg_m3": 8500,
+        "volume_mm3": 2123.7166338267,
+        "mass_g": 18.05159138752695,
+        "center_mm": [
+          44.0,
+          62.0,
+          23.35207100591716
+        ],
+        "offset_mm": [
+          44,
+          62,
+          7
+        ]
+      },
+      {
+        "name": "Pad G",
+        "material": "Aluminum",
+        "density_kg_m3": 2700,
+        "volume_mm3": 15583.539967061512,
+        "mass_g": 42.07555791106608,
+        "center_mm": [
+          116.0,
+          61.0,
+          17.5
+        ],
+        "offset_mm": [
+          98.0,
+          45.0,
+          10
+        ]
+      },
+      {
+        "name": "Pin G",
+        "material": "Brass",
+        "density_kg_m3": 8500,
+        "volume_mm3": 4762.654462842126,
+        "mass_g": 40.482562934158075,
+        "center_mm": [
+          116.0,
+          61.0,
+          20.291556728232194
+        ],
+        "offset_mm": [
+          116,
+          61,
+          2
+        ]
+      }
+    ],
+    "mass_g": 593.1706581656115,
+    "center_mm": [
+      71.26988965140625,
+      44.03182637803933,
+      11.354500364444243
+    ]
+  }
+}

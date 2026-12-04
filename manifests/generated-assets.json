@@ -1,0 +1,2678 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Bridge Base.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Bridge Base.step",
+      "sha256": "fdea976b5994bb976b84bb366a9acfb06fa02f6160cec6ea561666d25c30882d",
+      "checksums": {
+        "size": 29913,
+        "md5": "7bbc0fc3dfdb33f2d76b986e5e0aa24b",
+        "sha1": "0eeb2ce4945162282f78a6857097d68869429fda",
+        "crc32c": "fe7640dd"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Bridge Fixture.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Bridge Fixture.step",
+      "sha256": "7fd4048698786031d72aba6a7874cdb2fdf622a7648e36177383743292143fea",
+      "checksums": {
+        "size": 181934,
+        "md5": "81d91a5e70b110669f0f0ce2033d597e",
+        "sha1": "f1f9542c278a28748ecf1a63fbb1f1d7c1018c75",
+        "crc32c": "0242b34e"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad D.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad D.step",
+      "sha256": "5ce3771edee31260e61836e7117aab2b3022c423eebd5a901ebeeeb4a54d1faa",
+      "checksums": {
+        "size": 23438,
+        "md5": "045bd62e396293082a0ab6369b078da9",
+        "sha1": "11a892f7e7481bf2b51ac785643d3684c0971714",
+        "crc32c": "df0a0109"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad E.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad E.step",
+      "sha256": "c7454cc8c720acefc90d7144f9861f6fc0d7a9d65d03010fab39a6ea4af31378",
+      "checksums": {
+        "size": 23432,
+        "md5": "55c0cc66d10750ca95b0510589903458",
+        "sha1": "f36ef0b4b578ca50472ca3573f53f2d2d7a0b8ee",
+        "crc32c": "0f43f2e8"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad F.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad F.step",
+      "sha256": "d36137ba36fd72b6f19a8ce369288c2a7533be20ab0a2120c50b49e04506eec2",
+      "checksums": {
+        "size": 23430,
+        "md5": "ed9b2cd626c33bf561c543daa5d9febd",
+        "sha1": "34807fe008734b5df9ed31288e3a4e639480de85",
+        "crc32c": "5ec9f915"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad G.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pad G.step",
+      "sha256": "f43f2df3c75c735641badf1210790bc854c59c10afe40a2d0af2dae2d0ccce4e",
+      "checksums": {
+        "size": 19023,
+        "md5": "39302bebdff48ef2d6fb31d8f2cd7cea",
+        "sha1": "6f1fe835d46643662b74af08177c06f8eb652b37",
+        "crc32c": "1edfe0c7"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin D.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin D.step",
+      "sha256": "53a7bfba60a7bbe8ae4f54402c07a7411c50e918f43f245774a6bdfaeaf7a3e4",
+      "checksums": {
+        "size": 13594,
+        "md5": "1c48ce3ea48127d67898896b3c3a6389",
+        "sha1": "eb8bad7e10db2c3fb5f4d1a65a134118c472ff69",
+        "crc32c": "3324aa79"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin E.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin E.step",
+      "sha256": "0c5155f426448589486dd935fbd0ff55649472aa3747f46b9c9e1342b99bbe3a",
+      "checksums": {
+        "size": 13582,
+        "md5": "928845cd1ef96b12fd4ae827568afc9d",
+        "sha1": "2cce1932698014c87d61f98e72c2cb7c5091f9f0",
+        "crc32c": "64b66771"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin F.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin F.step",
+      "sha256": "466e08ac8dbf8e7a53dd2404e48d6bb1a5e08504959c7b172a8578afd907578b",
+      "checksums": {
+        "size": 13592,
+        "md5": "c8d08fbe9aa0584d184098a5eb59bee1",
+        "sha1": "abdb774f49f8fff5ea24648d15ce1b223ab280cd",
+        "crc32c": "d6ff944f"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin G.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Bridge Fixture/Pin G.step",
+      "sha256": "495355eb8626098014ca103c4ed3ae8a3e200aea8b9827b00eae3fc49295084c",
+      "checksums": {
+        "size": 13604,
+        "md5": "33c4401657ed57e2ed39b163801acfb6",
+        "sha1": "8c192c6fd1512839d65325616a9e6f69c916c958",
+        "crc32c": "7d82411a"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Cross Pin.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Cross Pin.step",
+      "sha256": "368323b70edf15eb5e29f48b5617a306461be025e68c19533633609f850fc844",
+      "checksums": {
+        "size": 9669,
+        "md5": "cf42dfcd579e2e3e3df856bc913d2de4",
+        "sha1": "44491037df811c68eaadd613abdb5d80f26f3cae",
+        "crc32c": "87f926ce"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Flanged Bushing.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Flanged Bushing.step",
+      "sha256": "cb194109251f4b43f29669a479c15f404ea64f9d38af101818bdfeb52f182d1b",
+      "checksums": {
+        "size": 13337,
+        "md5": "81c260ceee6766f41091b294c50a80ad",
+        "sha1": "e55eda11bf3d28da50943e947a251b34b46cc17c",
+        "crc32c": "8667c72c"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Gauge Base.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Gauge Base.step",
+      "sha256": "6824f1f6741f230c2ebc650e9c92082a1d277a2fa377926e0de7ced4a94aaf4b",
+      "checksums": {
+        "size": 22657,
+        "md5": "882010e81732cc512e3e66f4b0c0cb94",
+        "sha1": "4567ea57fcc330b4a1195cc4c87df309e5c3f673",
+        "crc32c": "e30e7e0c"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Gauge Fixture.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Gauge Fixture.step",
+      "sha256": "bdbf46635a3383697ce525447c1d283f0b020c2d3279e319f9f115649a274174",
+      "checksums": {
+        "size": 139017,
+        "md5": "43212d2afb2a0e2dcb979bc9a37c09f8",
+        "sha1": "789a173affc7b2c0c6700ccbf3aba1238d2915d9",
+        "crc32c": "040220dd"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Guide Rail.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Guide Rail.step",
+      "sha256": "d4140049a497dff6cb013888943e973a8b30ca7eab175d8672f78d0e9daa585f",
+      "checksums": {
+        "size": 32866,
+        "md5": "0ed637df55b08d669ef60d53c4f9a6af",
+        "sha1": "6c4f946efa18ac02ab19f32b3738d97418a833ed",
+        "crc32c": "46d71ada"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Key.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Key.step",
+      "sha256": "1ba6cfe64356b423282ca8cf1c2fca838a8cea40712e5e5ef2209f8ad7493710",
+      "checksums": {
+        "size": 21577,
+        "md5": "30d4ded38bc28b2476c7a7aa1182f1e3",
+        "sha1": "b7fac466c34393f1c05599ac7299fbdbe3ea16dd",
+        "crc32c": "41c60587"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Weight Block.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Gauge Fixture/Weight Block.step",
+      "sha256": "8ebca14221949c9bfb326b4503d17fbba9793392163a35a30a42b1255808ad73",
+      "checksums": {
+        "size": 32671,
+        "md5": "e0c84aad7e2c3f1a6a547c3288a4105e",
+        "sha1": "0b480bffa5d9ac997a11708b79e910be21280142",
+        "crc32c": "a2c440d9"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Index Base.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Index Base.step",
+      "sha256": "960d424e0003f087d0e710ab066dfc8dcaa15bc9d613f4961088b217e6a3d04b",
+      "checksums": {
+        "size": 26256,
+        "md5": "00c826cd07b7ca356c3c3373b533c43a",
+        "sha1": "bc12218a91b0cc714be4ea83c15b2c9be8352809",
+        "crc32c": "d7b40f52"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Index Fixture.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Index Fixture.step",
+      "sha256": "5ea9990ba5cff3f0238d56e0dbec81acadb77cc231fe39fb39439c4a6abbc07c",
+      "checksums": {
+        "size": 126768,
+        "md5": "c49552da17be04f7cbcb52b03a188ca2",
+        "sha1": "d9a9c3156ceff9a72751ca97c0a1b65753f26bee",
+        "crc32c": "987185a0"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pad A.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pad A.step",
+      "sha256": "e7763c2effa5e628437216c99653cd8e7aec3c5ed1ad65bb61bdd2710db0e54f",
+      "checksums": {
+        "size": 23430,
+        "md5": "40268b05062b19443c69c173c2397b27",
+        "sha1": "97f42af943d20ef55d693440c426584a529379d9",
+        "crc32c": "4df5ca99"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pad B.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pad B.step",
+      "sha256": "0abe54771d90ba503e4b0c79943aff4577489f27ad6473417784f2d9f5dadc56",
+      "checksums": {
+        "size": 19023,
+        "md5": "3f032386f24fd22e86200ae96a354462",
+        "sha1": "946bdbdf11e9fb98f8cfb87f4db2a5e06c25ffca",
+        "crc32c": "16ef16ed"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pad C.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pad C.step",
+      "sha256": "53e56adfb9a2129e7d17375bbb8628609ae4fa31d702de889319b4aae3092814",
+      "checksums": {
+        "size": 23424,
+        "md5": "c9c6a3563b1ecfc1d11c3e84dfec25d8",
+        "sha1": "5eddd136bad7f0ca082a71d2ac40f8b58fb93d84",
+        "crc32c": "7bfbd274"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pin A.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pin A.step",
+      "sha256": "695127ecf6b382bab0eddba304ad7d78da6b09a0c6261439ea50813e747530d2",
+      "checksums": {
+        "size": 9659,
+        "md5": "5b2a021a6725391f5de69fe2023a418f",
+        "sha1": "ec0bae30cbcff204b2e98fe13170afc9b8a61f66",
+        "crc32c": "85351a9c"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pin B.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pin B.step",
+      "sha256": "fe4b39b4fa5a7f99630db0f5aec0d90b721fe8222e1b32130f22ece5cc3424bd",
+      "checksums": {
+        "size": 9671,
+        "md5": "f70ff1e501e84d06d89ff10dcd10d794",
+        "sha1": "ec3f34d415c13a68b77bc3a9ead76859806c924f",
+        "crc32c": "c1bd1a37"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pin C.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Index Fixture/Pin C.step",
+      "sha256": "5bbccb509bd6ec5750e83c49ef28b89b215076cce879411a972e21f323ec1796",
+      "checksums": {
+        "size": 9671,
+        "md5": "7dfcf064337ad1b8842dbcc3b9454b52",
+        "sha1": "d7fbe30d3d4c5dc50d0bc2e85c83e2b547302c4d",
+        "crc32c": "9a1047be"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Fixture Base.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Fixture Base.step",
+      "sha256": "ccf6bc5e6ab97a742031006d832b1a90c13bd0a4e41a096822e416feb63c01c6",
+      "checksums": {
+        "size": 26243,
+        "md5": "07d5091f4436d29ed7e26fef1065981a",
+        "sha1": "c58040faaaa92f415870a3c6d9bb42d9f9aaecae",
+        "crc32c": "3ac11d9c"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Locator Fixture.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Locator Fixture.step",
+      "sha256": "f6af494e574f0aa44e713aba8ca939d8152d210ded99b1a907cab4f629e3a890",
+      "checksums": {
+        "size": 92604,
+        "md5": "ea09c8d38d258e10af9c00aa12da53ea",
+        "sha1": "14017dba379ee29e23a96c8ac9c0429d2f7eb870",
+        "crc32c": "39d3c546"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Locator Plate.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Locator Plate.step",
+      "sha256": "945c3785a68a7d54568a57b112f4e5727f62d900afcb734f66dfaea24aa41e9d",
+      "checksums": {
+        "size": 27019,
+        "md5": "565763822dfa1fa13c750891e4b1c6ed",
+        "sha1": "f35bdc56d9556b4d76a50474fe9e857727db9d81",
+        "crc32c": "59119ebf"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Shoulder Pin.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Shoulder Pin.step",
+      "sha256": "67be9763baa5cda1853551f6a217b1fedbe2803068c6748ba45d8f3767fac0b8",
+      "checksums": {
+        "size": 9669,
+        "md5": "a595c4324204b921b477dac3cc3201a7",
+        "sha1": "9750f830e221bb8dc114fb7001a66c3c6c373698",
+        "crc32c": "29b2e23b"
+      }
+    },
+    {
+      "id": "generated/events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Stop Block.step",
+      "path": "events/engineering-cad-c/2027/assets/fixtures/Locator Fixture/Stop Block.step",
+      "sha256": "181bf51a55f0deae4249d2de1863ab4f9a72169988bb4f1a7cabd009ed28b564",
+      "checksums": {
+        "size": 25658,
+        "md5": "756a0d0eef6d240280d0ebf2403d33c8",
+        "sha1": "9e57857098359d8e7b1e97ea5ecc8e4573e56103",
+        "crc32c": "737c97cf"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/bench-card-fit.png",
+      "path": "shared/print-lab/assemblies/bench-card-fit.png",
+      "sha256": "5c1b23ee4fd545dcb28b8bea87c50e7579eb3c29d6e921e94ced39ad4af5b167",
+      "checksums": {
+        "size": 36264,
+        "md5": "25f9ad19ff6f293214d48fc414ad2430",
+        "sha1": "578566e1dde26d68aad0fb0e85659209a4cd3c79",
+        "crc32c": "ddb92341"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/bench-card-open.png",
+      "path": "shared/print-lab/assemblies/bench-card-open.png",
+      "sha256": "55f141d6a352e67c1e7947955fc2216af78df2dd7979a59769816fb92ffedfa2",
+      "checksums": {
+        "size": 33446,
+        "md5": "c26a9198d54db20b10e811fc754ebce8",
+        "sha1": "517f4d016db883acbdeee86284f070e3df1b57c6",
+        "crc32c": "ea37915a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/electric-vehicle-c-fit.png",
+      "path": "shared/print-lab/assemblies/electric-vehicle-c-fit.png",
+      "sha256": "22bc8245cc841e7e6fd76b308cfc40cd3d09e5454f25df96199c1c1911002a70",
+      "checksums": {
+        "size": 51942,
+        "md5": "710caac2965a1037cf110713a30da18f",
+        "sha1": "e1053537dc0c42df17a00338cf9259ee199014d3",
+        "crc32c": "76d65172"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/electric-vehicle-c-open.png",
+      "path": "shared/print-lab/assemblies/electric-vehicle-c-open.png",
+      "sha256": "e856d41d50ca04eaef48ed505f520587d0f2a58304906fba635881f19d3a471c",
+      "checksums": {
+        "size": 64676,
+        "md5": "971f2992eb3292aba33581db6ddba991",
+        "sha1": "630adac8be1a6666feb21d4bba882d49b337165e",
+        "crc32c": "bdd4c6c1"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/electric-vehicle-c.step",
+      "path": "shared/print-lab/assemblies/electric-vehicle-c.step",
+      "sha256": "c2670414fe51f6ade1d16b2bca929e55cb9e92615830c507554de8e9c8aa8dd6",
+      "checksums": {
+        "size": 117673,
+        "md5": "115276a984073d03bf614cc83cf05709",
+        "sha1": "747749aee71ad78cb3722669c7315aab3150321f",
+        "crc32c": "0fbc71f8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/engineering-cad-c-fit.png",
+      "path": "shared/print-lab/assemblies/engineering-cad-c-fit.png",
+      "sha256": "3b103c31565697664df71109a34abbb7b518f9fd17abb02c02c1dfd1ac648b5e",
+      "checksums": {
+        "size": 47016,
+        "md5": "925ae065a0bd63c4fa092b71c5fb7ff1",
+        "sha1": "6d7b0b61fc19a867c3da9ff83d1a78b9f4e2da1b",
+        "crc32c": "8d3a531f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/engineering-cad-c-open.png",
+      "path": "shared/print-lab/assemblies/engineering-cad-c-open.png",
+      "sha256": "d73eca0eb164ff2d70ddce7a4011fb2e215537adb3faa2232315620f25b2801d",
+      "checksums": {
+        "size": 39242,
+        "md5": "5dbefedcb47075f1debb267883a17325",
+        "sha1": "cd7a62c5aa38c4c68204f8bde3279cc671f4c53b",
+        "crc32c": "d340529e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/engineering-cad-c.step",
+      "path": "shared/print-lab/assemblies/engineering-cad-c.step",
+      "sha256": "a7ab28daec1b80ec427bf921dfc1f787a8dda5df15b3aa5efb07e686c4dbf802",
+      "checksums": {
+        "size": 57914,
+        "md5": "7073a701d3effe43132d6e92f4894b5b",
+        "sha1": "d75ecc0bb61b860d3a486e195ec4eea006ce59cf",
+        "crc32c": "e377910c"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/hovercraft-fit.png",
+      "path": "shared/print-lab/assemblies/hovercraft-fit.png",
+      "sha256": "2423a00cd64323eb8c7be89785863b1116790aeb600184fbfdc0ce1d392bdcea",
+      "checksums": {
+        "size": 89431,
+        "md5": "53751ecad66f025ee3a988cf94a1f4e8",
+        "sha1": "d57c2e5117e261d015ee9c01e2a68b3d9cc17718",
+        "crc32c": "71d54a30"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/hovercraft-open.png",
+      "path": "shared/print-lab/assemblies/hovercraft-open.png",
+      "sha256": "eb7c79456263edaa9bbff3e0041055236092b5d3e1a9eca1700a7d4646d8b9ab",
+      "checksums": {
+        "size": 79979,
+        "md5": "575bcf261a36129e73f97fd4bbba25e4",
+        "sha1": "89acd969e2c55afc3ca97cb49636c7718dc81b82",
+        "crc32c": "d069a8b0"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/hovercraft.step",
+      "path": "shared/print-lab/assemblies/hovercraft.step",
+      "sha256": "c397becdab51f46aef1062acadb309a57d6c1f944ece2fec887a3cbe0c7540fe",
+      "checksums": {
+        "size": 355408,
+        "md5": "ff8d2bca78f43273d64728ee458bf716",
+        "sha1": "2c5ac42367c282a7e36a6027083a8e84c549f807",
+        "crc32c": "07787c9a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/hydraulics-fit.png",
+      "path": "shared/print-lab/assemblies/hydraulics-fit.png",
+      "sha256": "97960b19a0573385882e716aa900663e0f58d48e9ff315a8280fa61b082869d8",
+      "checksums": {
+        "size": 22381,
+        "md5": "6aa24a4dd617a21efa71018318030fa7",
+        "sha1": "b24fb69d312043fe001e1759223bf4df1e17cd3e",
+        "crc32c": "1c87f0b0"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/hydraulics-open.png",
+      "path": "shared/print-lab/assemblies/hydraulics-open.png",
+      "sha256": "faf5706d75483baf321773adb2d1a373d33851cf9523fa45dccd0ae32a29452f",
+      "checksums": {
+        "size": 19968,
+        "md5": "c065ab52f71af68cdd29147de87f3825",
+        "sha1": "fd9b635621108a0af549a73fa53f81192d69b235",
+        "crc32c": "4ad9c6cc"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/hydraulics.step",
+      "path": "shared/print-lab/assemblies/hydraulics.step",
+      "sha256": "dc50cdca698aff94a1f4b3a02c845fc5d5ae2689eeceb2ccdefd83cc9147fe26",
+      "checksums": {
+        "size": 235554,
+        "md5": "503308bf1e37fc69c3f97cae982f997a",
+        "sha1": "f2f8a08756b63edb0cf64f4b762b28c7da1ba2e5",
+        "crc32c": "495049b9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/junkyard-challenge-c-fit.png",
+      "path": "shared/print-lab/assemblies/junkyard-challenge-c-fit.png",
+      "sha256": "acf856732ad30b21b7f13da45bd91f2f3dd67222f12d46e35412ac8a872ef59a",
+      "checksums": {
+        "size": 94191,
+        "md5": "c8e3edc07f84a2e6dc64981f878a31b7",
+        "sha1": "0c1521988bd3aca500de2607c669f71e6d1e3af2",
+        "crc32c": "8c152b61"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/junkyard-challenge-c-open.png",
+      "path": "shared/print-lab/assemblies/junkyard-challenge-c-open.png",
+      "sha256": "75584f58f56c952097b32658c4bafc61cbea23be8a273e8abb7ddcd9298e7ada",
+      "checksums": {
+        "size": 106216,
+        "md5": "7381ed2c106ba465e2088606fb0cea79",
+        "sha1": "1c9458b611b09a75122e4a0722b0edd3d95cf4ac",
+        "crc32c": "fad9820d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/junkyard-challenge-c.step",
+      "path": "shared/print-lab/assemblies/junkyard-challenge-c.step",
+      "sha256": "54d898483a18ba1376b64c9957d8e5c5e7817700ad0a845f6ab1ce97bbd1524c",
+      "checksums": {
+        "size": 354793,
+        "md5": "80371ad1d66b1c7de56e186e073a945c",
+        "sha1": "dc632584e536a3d7c16690af033bde40f75b2579",
+        "crc32c": "9f700add"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/mission-possible-c-fit.png",
+      "path": "shared/print-lab/assemblies/mission-possible-c-fit.png",
+      "sha256": "538e9f7af309ff6f6c4c9b8133ccc4fdfd878f8bbb0a84a5c350b20a4d0343e2",
+      "checksums": {
+        "size": 82551,
+        "md5": "2f079dd59fb35716f3d4d488256fdc97",
+        "sha1": "45cc6e797db70a2cb3e0f5234d947d900aacc811",
+        "crc32c": "49f6871e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/mission-possible-c-open.png",
+      "path": "shared/print-lab/assemblies/mission-possible-c-open.png",
+      "sha256": "47e103786a088267dff8b359e7ac6a87b9f428c0a5c560802080ea500d1a8fa1",
+      "checksums": {
+        "size": 74849,
+        "md5": "73776a1249e9e856c050fafc6823448c",
+        "sha1": "bacd732176cc9d3b6c1d6e8ee4ac03465b553ca4",
+        "crc32c": "d348976a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/mission-possible-c.step",
+      "path": "shared/print-lab/assemblies/mission-possible-c.step",
+      "sha256": "17a557f60793e39b1fd20544abb08c3ac4322e22618f110ceaf21530dca94929",
+      "checksums": {
+        "size": 234016,
+        "md5": "0711ef34effcdab0b0c788c181c19f96",
+        "sha1": "02148d1a55e138cdc98e32ca9584f3127fbf77d6",
+        "crc32c": "77040644"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/pin-fit.step",
+      "path": "shared/print-lab/assemblies/pin-fit.step",
+      "sha256": "d4f5f2ac11fcc7adc2185fa5eb290b4c86414c2463afec434d2fb306e207ae90",
+      "checksums": {
+        "size": 46210,
+        "md5": "832298023900b9680cac4b51de7ded96",
+        "sha1": "ac5a51284dded8eb141bfb8a46e1a2822087295c",
+        "crc32c": "0241671f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/protein-builders-b.step",
+      "path": "shared/print-lab/assemblies/protein-builders-b.step",
+      "sha256": "836876077359b5c97630d4532da6f5a559e9a07f2eacb2189df2f178c1d5d499",
+      "checksums": {
+        "size": 114746,
+        "md5": "a1792ba02e7285593c8088e7824eb6ef",
+        "sha1": "427c8d9e78078eba65605c35de91de015e199e3f",
+        "crc32c": "7baf9c44"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/protein-modeling-c.step",
+      "path": "shared/print-lab/assemblies/protein-modeling-c.step",
+      "sha256": "1bb0acb01fac4ec2b1c1890f61b39d8640dbe38d858178e87c68debfaa4d09c3",
+      "checksums": {
+        "size": 114746,
+        "md5": "24831e172ff7a9dec75fb09063a4dbb9",
+        "sha1": "0f8bacf0ff1f68f9d8cda33f245b6e394cbed11b",
+        "crc32c": "3f810c8b"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/roller-coaster-b-fit.png",
+      "path": "shared/print-lab/assemblies/roller-coaster-b-fit.png",
+      "sha256": "2d87115ab06933949b91d43008891929663cb6786ccc5332c0567deff58f12c5",
+      "checksums": {
+        "size": 103169,
+        "md5": "d6ed7bf362ce804745f4a83d1151a61c",
+        "sha1": "909a6f1e3f2b2f5fcfc2af10fd582b2ac035cb42",
+        "crc32c": "9f11a4a9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/roller-coaster-b-open.png",
+      "path": "shared/print-lab/assemblies/roller-coaster-b-open.png",
+      "sha256": "82f7c71ba1cb5d8ab19a4563ea9cb4993f348ac04c0982036b8fc72d8cd1ac91",
+      "checksums": {
+        "size": 93082,
+        "md5": "43844eae0d493f9f5b566765b7575ebc",
+        "sha1": "ec6df0321407bf28b42a82d71a68800242833219",
+        "crc32c": "d571a68d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/roller-coaster-b.step",
+      "path": "shared/print-lab/assemblies/roller-coaster-b.step",
+      "sha256": "99e79ba2ce9bfd4c8624bfbee78ab3a9bd2c649fa39ded676996c1416288bc06",
+      "checksums": {
+        "size": 329428,
+        "md5": "d1fb8d92c91d265dccef891ab33a4500",
+        "sha1": "ced34f8e4bb33e4532394cfbffa3ca3a0dfd3aab",
+        "crc32c": "3823019a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/scrambler-b-fit.png",
+      "path": "shared/print-lab/assemblies/scrambler-b-fit.png",
+      "sha256": "ea3e407aa835fa273bda2e4922c5fcf25b23e4458f3dc67b5c2d92760cf7dc8a",
+      "checksums": {
+        "size": 63031,
+        "md5": "815928c6ccf11a783c28cc5610d9874f",
+        "sha1": "6e9b46fd4115432ce0598189c6aa119b999bf08f",
+        "crc32c": "67d8efd8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/scrambler-b-open.png",
+      "path": "shared/print-lab/assemblies/scrambler-b-open.png",
+      "sha256": "2fa4e6541b56698fc2c161e0e965c02b1cd7196ffb57b6fb73a478acb365c1df",
+      "checksums": {
+        "size": 64791,
+        "md5": "5d68bdecda2242fd4060ff2e245918cf",
+        "sha1": "a2d45abd7668d21072b79fa354cd22c2a90f9bd2",
+        "crc32c": "a55c6f52"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/scrambler-b.step",
+      "path": "shared/print-lab/assemblies/scrambler-b.step",
+      "sha256": "882f45aa58c109a54c5b5031550679b5a94e179c05449607697d66624887f611",
+      "checksums": {
+        "size": 302588,
+        "md5": "979ff0be9880f50dd172d2fba3f60bcd",
+        "sha1": "2d4e41c4f3ce72a345866a6b4d95739379815e21",
+        "crc32c": "320f50dc"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/thermodynamics-fit.png",
+      "path": "shared/print-lab/assemblies/thermodynamics-fit.png",
+      "sha256": "fa763f974ed27e37b56207e51e760fb907c2bb88861df238b4b609ecf6e61e78",
+      "checksums": {
+        "size": 89185,
+        "md5": "a7d2411476553c64bc383a8c3e7a1678",
+        "sha1": "bd0d248f6e8e457095bde90412bc7210dc6b82e5",
+        "crc32c": "e47762c1"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/thermodynamics-open.png",
+      "path": "shared/print-lab/assemblies/thermodynamics-open.png",
+      "sha256": "d13b61900c73b5f9eaa676e94bb094ee2665934d37b096f54543eadc408b71a2",
+      "checksums": {
+        "size": 83953,
+        "md5": "5197da062c2b48c842880aaca7638aa2",
+        "sha1": "801744b3ee2a3fe03cebf334aa044a131c3cf5f1",
+        "crc32c": "ab58c02d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/thermodynamics.step",
+      "path": "shared/print-lab/assemblies/thermodynamics.step",
+      "sha256": "35c05842a890ea74eccbf7105c5e8ba8ae968ab769e575debb501e324a28dc7a",
+      "checksums": {
+        "size": 356177,
+        "md5": "f711a84ac1f959a3932648f1e73b1afc",
+        "sha1": "a2205b8cf8893732c3415e64501f5d9026bbc9ac",
+        "crc32c": "8ea90d56"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/track-joint.step",
+      "path": "shared/print-lab/assemblies/track-joint.step",
+      "sha256": "56b9b5c83896fce54e1a87801aa9e65a53b3c23b52ccaaf7260cc6434aaff37b",
+      "checksums": {
+        "size": 266257,
+        "md5": "d4f20b8c763ee1d7167e002c10ebca4c",
+        "sha1": "c41f848ef24e118aec922e32fb139e936473fa78",
+        "crc32c": "3bbe5350"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/water-quality-fit.png",
+      "path": "shared/print-lab/assemblies/water-quality-fit.png",
+      "sha256": "a8676607388a3a1726a3a778905f7e07bc5762dd691bb4161e1202a9a63788b4",
+      "checksums": {
+        "size": 25791,
+        "md5": "81aca3af69c40aab507d008519af874a",
+        "sha1": "e2fdcb545d01d4759738e834d153a9dacd6e44ec",
+        "crc32c": "61df7d65"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/water-quality-open.png",
+      "path": "shared/print-lab/assemblies/water-quality-open.png",
+      "sha256": "c483894601add4c0115114f73d16c52be180fb7a6b2035f0a03968c341098851",
+      "checksums": {
+        "size": 44877,
+        "md5": "dda78955c8fe1bddfad54d70796ca79d",
+        "sha1": "73f647544c71237f7a7494c119750125109a30a3",
+        "crc32c": "14ae1c71"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/assemblies/water-quality.step",
+      "path": "shared/print-lab/assemblies/water-quality.step",
+      "sha256": "2b22c45f5253bcb963333c8f35aba726e57fd56d4d9a10d53653b73c5b57cd46",
+      "checksums": {
+        "size": 52412,
+        "md5": "ecc5d6758abcb3f04921cd7366ff3f6e",
+        "sha1": "351897165cdfe8bc4e3910ffc9634927a0f539c9",
+        "crc32c": "c215e359"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/axle-v-block.png",
+      "path": "shared/print-lab/previews/axle-v-block.png",
+      "sha256": "8a7cbf758143594843050a4c7f9cb306e99ed4f30969bd9699bcaa09a2830eb1",
+      "checksums": {
+        "size": 49727,
+        "md5": "87cf1c2383016ee65b0b4e98520fbe43",
+        "sha1": "226a5f8e233d10d8daef630d943f30b19e528bf8",
+        "crc32c": "e84bab03"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/bench-card-foot.png",
+      "path": "shared/print-lab/previews/bench-card-foot.png",
+      "sha256": "58cf5ee145cff84f48898f1166c2f846e8e3defde1d3d2da57881bf24c044f3d",
+      "checksums": {
+        "size": 85170,
+        "md5": "295c0197983a809147675f9dd8a7771c",
+        "sha1": "2a54fe2e816149c18a7fec709c90d17618489156",
+        "crc32c": "fd1d3f96"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/bench-card.png",
+      "path": "shared/print-lab/previews/bench-card.png",
+      "sha256": "f3852ee31d4ea4eec34be109f0e38924d11751cf7a018c1b0776fec942a10433",
+      "checksums": {
+        "size": 46491,
+        "md5": "ef65d25bfa36d32887ed3d72aa4e4dea",
+        "sha1": "a16ae6f3804efa069c4e9b857ee42bacf65ba945",
+        "crc32c": "ffdea711"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/boom-pad-locator.png",
+      "path": "shared/print-lab/previews/boom-pad-locator.png",
+      "sha256": "50fccef79de2e2a66d7848ce92a4c45996dead6ff99327ce422877e719f46ab9",
+      "checksums": {
+        "size": 67492,
+        "md5": "ab6ed800ddf6d8bebe887ee369d4d550",
+        "sha1": "66d84a84761526fe07fa2f7367fb62abd7e37f4a",
+        "crc32c": "7935c83f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/boomilever-seat-spacer.png",
+      "path": "shared/print-lab/previews/boomilever-seat-spacer.png",
+      "sha256": "d3924d6e9894c58fb74bb9a1129ba92899d3778f7b50fdbe3dd30ddd31e66375",
+      "checksums": {
+        "size": 64607,
+        "md5": "9e7b6d1097bb7d817bafa478877facc8",
+        "sha1": "217a073a49b2cb8c09e578a84314f7fe29861e0d",
+        "crc32c": "c05fc93a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/bore-ladder.png",
+      "path": "shared/print-lab/previews/bore-ladder.png",
+      "sha256": "14262f03a915678242886ed09dd7e79268d4bc537e85802f3fdc9eec1e7f1138",
+      "checksums": {
+        "size": 74440,
+        "md5": "369fafeab0c70da4d3bdf370b49b7e62",
+        "sha1": "b322e986b8e254ecba1efed21cd32709e1a41189",
+        "crc32c": "3d3dc267"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/canopy-corner-template.png",
+      "path": "shared/print-lab/previews/canopy-corner-template.png",
+      "sha256": "d2842c12a4299c78c24747a070abac27e059040b43c5766d8057b25778160296",
+      "checksums": {
+        "size": 46103,
+        "md5": "a14a3b8eee0df668397bcbbf8de8ff3c",
+        "sha1": "24c32f70c1ab4817b3abc10d7c2e10a267d4c062",
+        "crc32c": "e944176f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/chute-card-former.png",
+      "path": "shared/print-lab/previews/chute-card-former.png",
+      "sha256": "9c4a6575ddf7e7031187e25a9d9eaa9f9795eb8780b726aa6eb1d523bade9aa2",
+      "checksums": {
+        "size": 62905,
+        "md5": "bf69eb4ea350b4d7c48f49f09d502075",
+        "sha1": "a39bc33deb3ae502e0d4cc58a622ffa8c488da32",
+        "crc32c": "96a3fcd6"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/chute-line-comb.png",
+      "path": "shared/print-lab/previews/chute-line-comb.png",
+      "sha256": "101bead3516762ed4455ad03cb3eeccfa37190e4b1afc2f00bfc4c2cb6d16244",
+      "checksums": {
+        "size": 76599,
+        "md5": "efc9f4e0af87e9e76a4b53fe8a8de0f8",
+        "sha1": "596cfbe72ffa2c2c5ff6e062205f8f335718fa33",
+        "crc32c": "8b4d7916"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/coaster-entry.png",
+      "path": "shared/print-lab/previews/coaster-entry.png",
+      "sha256": "a9b404104f66058770fac9774cf98f2e52c0dfcbe8577838c53d30bb8c96dbe9",
+      "checksums": {
+        "size": 66692,
+        "md5": "1d17029933ee636421b6aea7ed078fce",
+        "sha1": "cd67a991f51db3cf3bb41b7b20f4974f77ba722d",
+        "crc32c": "e002f509"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/coaster-exit.png",
+      "path": "shared/print-lab/previews/coaster-exit.png",
+      "sha256": "48d69be1d528951a0355d6cc1c6907a86ce165a48f0b63a94dd7e7739350b34c",
+      "checksums": {
+        "size": 68321,
+        "md5": "00bbd7db88febde0b4a945c83b73cfb6",
+        "sha1": "4c7ecfe46232116813970f3af6864e23c571f5bf",
+        "crc32c": "dba3fb28"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/coaster-joint-saddle.png",
+      "path": "shared/print-lab/previews/coaster-joint-saddle.png",
+      "sha256": "c5396f765b5723139954b8fa2a9942d28247e882b38f1ab4103cc394e5a0092b",
+      "checksums": {
+        "size": 101497,
+        "md5": "8d098c4f841668cee8fc810a3a6a6337",
+        "sha1": "b91a340ea4bef881ce3cbb2d7a2c1026755aaf7d",
+        "crc32c": "9fe59088"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/coaster-return.png",
+      "path": "shared/print-lab/previews/coaster-return.png",
+      "sha256": "392b517c001dac99e6ad31c925bb1e41239822a2c84244154522df3f3ffa1f77",
+      "checksums": {
+        "size": 86391,
+        "md5": "19ce5a8862fc450807bab17a401500b3",
+        "sha1": "5426eb901c24e6f56d574882bc50e44c44ca96d1",
+        "crc32c": "c5281ad8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/coaster-track-coupon.png",
+      "path": "shared/print-lab/previews/coaster-track-coupon.png",
+      "sha256": "70796fb626998db1fa2814e3bb2422e99a9421e99c46150a759e76efc85102bd",
+      "checksums": {
+        "size": 62850,
+        "md5": "861477670c0428ea0efff4e90cd50aa3",
+        "sha1": "88de38a455257d3d09c37bf191b849efefeed500",
+        "crc32c": "c640daf4"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/coin-throat.png",
+      "path": "shared/print-lab/previews/coin-throat.png",
+      "sha256": "96d06678225932ba2eb04a95b3800768a426522dd832e233bf04342296307beb",
+      "checksums": {
+        "size": 58959,
+        "md5": "cea85570f354e8fd8bb90e8f4204f477",
+        "sha1": "838b0ec18748d006253dd27a071c35b6033f57a3",
+        "crc32c": "fc29065e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/cross-pin.png",
+      "path": "shared/print-lab/previews/cross-pin.png",
+      "sha256": "723f7acdcf5d2f4d678584d08a7d4b783b5df19a9a5e8d9d82d7928e146bad6e",
+      "checksums": {
+        "size": 29443,
+        "md5": "9cb3447c3e75da3190b116e6dcc01fc6",
+        "sha1": "772076bb41abf6cb9859fc73f0519c580acb5569",
+        "crc32c": "2612e754"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/ev-bearing-body.png",
+      "path": "shared/print-lab/previews/ev-bearing-body.png",
+      "sha256": "2b6ce37ec7efb0363ed5b88c44da8c1195c58482a4e1179be7625cd2168cc904",
+      "checksums": {
+        "size": 70905,
+        "md5": "ebd38c1646fd08fc534e34d930ee1c1a",
+        "sha1": "e0702ea3b223c0a4d570bfb85b903563820dea6c",
+        "crc32c": "486ff785"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/ev-bearing-cap.png",
+      "path": "shared/print-lab/previews/ev-bearing-cap.png",
+      "sha256": "0be322c06cec7757a6952024ba44e001da75921953747b7921bf4cfd8ab614af",
+      "checksums": {
+        "size": 94161,
+        "md5": "e614d99207275d2ed6f0700322c63451",
+        "sha1": "9bf657fcc0f769c81a992f7d95ea01721fed0afb",
+        "crc32c": "85cdc250"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/flight-balance-stand.png",
+      "path": "shared/print-lab/previews/flight-balance-stand.png",
+      "sha256": "cc2ab6f65026b26966ad86e9aa7b11f329a3d7b24a5006d0681f99f04a1702ba",
+      "checksums": {
+        "size": 69178,
+        "md5": "dad342807f5292ecd5b8ddede215d6c7",
+        "sha1": "8391abf75b579e98f6e66fb3ce686e80c850c189",
+        "crc32c": "07edcac0"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/glider-tip-jig.png",
+      "path": "shared/print-lab/previews/glider-tip-jig.png",
+      "sha256": "5bc6a8fe49dd061aa7610298a9f578b1adfd97acd790b4054ee9576c411862e1",
+      "checksums": {
+        "size": 64854,
+        "md5": "4d9f02c8ce2ee1ef082f3cbe6d35466d",
+        "sha1": "48d14eac78b35ec568be3ee3802f390e46e8fd2e",
+        "crc32c": "0851e943"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hover-roll-keeper.png",
+      "path": "shared/print-lab/previews/hover-roll-keeper.png",
+      "sha256": "3fd724be39f07dd2a1e2d59443ab6c2713756243752e979f807b6b90e78256d7",
+      "checksums": {
+        "size": 59489,
+        "md5": "482b7a900316d002a35e204583a1bc3e",
+        "sha1": "9657dab359d49df61990885569087c9d1c85f7ac",
+        "crc32c": "1a40dae5"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hover-roll-tray.png",
+      "path": "shared/print-lab/previews/hover-roll-tray.png",
+      "sha256": "94941359cdbddcebf4175e5238c12cae884be3bc13ad7657df57ba0730b8ae04",
+      "checksums": {
+        "size": 98308,
+        "md5": "8f3eaaf3261da7ce47e7039796f0821b",
+        "sha1": "e0999fb1ff033e7c832ca5692fc5fd449d640b79",
+        "crc32c": "ce9a799e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hover-shutter-gauge.png",
+      "path": "shared/print-lab/previews/hover-shutter-gauge.png",
+      "sha256": "6c8e0b7a88390caa8cf7830b9a335dde4639477692226ebc2b5cc78c5c18409a",
+      "checksums": {
+        "size": 89713,
+        "md5": "cafaba0480456c275b81a061945bbc65",
+        "sha1": "8b7f7ec1b62209063633f6b927074cfcb4f15bc7",
+        "crc32c": "a050abd3"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hyd-barrel-cap.png",
+      "path": "shared/print-lab/previews/hyd-barrel-cap.png",
+      "sha256": "8bca126574d8d9ac82a35ba7007302c97cc71923cd062ac8a741d76f5de2440e",
+      "checksums": {
+        "size": 56334,
+        "md5": "9624bb84969bfa918b2310cd4afc809d",
+        "sha1": "b82918e1bf6e50b34df2b20787e72a722540ad2a",
+        "crc32c": "1d960362"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hyd-barrel-saddle.png",
+      "path": "shared/print-lab/previews/hyd-barrel-saddle.png",
+      "sha256": "df15a5aa3c24749b024474dc21b5c5aafd1508ea6929481af8cde8c2722cd357",
+      "checksums": {
+        "size": 86194,
+        "md5": "ef98e8da0ad3b498c79faca1b457bfa6",
+        "sha1": "14ab9b0717b53155ffdab9f8654d8e8b83c421b9",
+        "crc32c": "2f0d34a0"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hyd-carriage.png",
+      "path": "shared/print-lab/previews/hyd-carriage.png",
+      "sha256": "d31f2305a6da42958182e1e6bccf9cb9048ade237f18d83b943f33a66d54d654",
+      "checksums": {
+        "size": 52433,
+        "md5": "1d7db93b443687968a38df45a712b9c2",
+        "sha1": "c25a9079388d42bda854659cc0aeb2081b5d6f05",
+        "crc32c": "98acfc15"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hyd-end-block.png",
+      "path": "shared/print-lab/previews/hyd-end-block.png",
+      "sha256": "485f4c1c775a179f7324099e7bb430ad3e6b38ba28f269ef7c27af4febfd3ab5",
+      "checksums": {
+        "size": 48280,
+        "md5": "95769e4e1087810acf4aaf40731d489a",
+        "sha1": "32450473c1f1eaec636954a5a0b7742c040b8538",
+        "crc32c": "6907f269"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hyd-finger.png",
+      "path": "shared/print-lab/previews/hyd-finger.png",
+      "sha256": "d1f0e1ac0ea81ba15fc760da79f2d34a6ffb961c794b85fd5118cf1f4be1cbef",
+      "checksums": {
+        "size": 42831,
+        "md5": "2e3db7f23431c04a330e51acc7b3e55b",
+        "sha1": "f3cbc5c124abce3a283e2d4e54d975eb58b1677c",
+        "crc32c": "0362b1e4"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/hyd-rail-gauge.png",
+      "path": "shared/print-lab/previews/hyd-rail-gauge.png",
+      "sha256": "95ec84f98edb9355608cdfa806b4e547d16bc70cea6f57596033482d1de028f3",
+      "checksums": {
+        "size": 61572,
+        "md5": "bae193d9cbcdd60997d109daf91add9b",
+        "sha1": "b49737d218a93e88b70009440b02082a22a3ec14",
+        "crc32c": "1b5f9ea6"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/mission-lever-arm.png",
+      "path": "shared/print-lab/previews/mission-lever-arm.png",
+      "sha256": "c58e03c7f6ed33d06f6b3c57bb9a7e7d303e3f24fcf7ac901cf867c9df41dd40",
+      "checksums": {
+        "size": 55246,
+        "md5": "713328d6ac1b9956b8649f9e1c869f5f",
+        "sha1": "cbbd377646e4d5fe92b9a9a6b224842f73b3cebb",
+        "crc32c": "773f9f90"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/mission-pivot-bush.png",
+      "path": "shared/print-lab/previews/mission-pivot-bush.png",
+      "sha256": "309a530a304dd0448b711c7fb7c0d3515adc73cc144b30fa633d1eb96855413c",
+      "checksums": {
+        "size": 76206,
+        "md5": "d6cd7d00a0f4a34504c38ccebd7bec3e",
+        "sha1": "b6801378dbea9699a0011bdb7106da815a8a6c57",
+        "crc32c": "2f7f1cbc"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/mission-stop-plate.png",
+      "path": "shared/print-lab/previews/mission-stop-plate.png",
+      "sha256": "c7a05c375eaf858653395872aaf372f21b21e6824446cc85456d1838f612185c",
+      "checksums": {
+        "size": 91912,
+        "md5": "58abe06e91bf7abc7260c483f24859d9",
+        "sha1": "fcc8216c5e9d0f829180c5213fa6a4fdc7279e57",
+        "crc32c": "af7966ef"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/model-square.png",
+      "path": "shared/print-lab/previews/model-square.png",
+      "sha256": "bb11c6c9613d0e728badf62a0246b6997035cb6c30699569868aba9575897977",
+      "checksums": {
+        "size": 42754,
+        "md5": "b8893d3160319019bde31ffe6fbbe9db",
+        "sha1": "4b526b436599db269046de4dd9089635f9c88497",
+        "crc32c": "9d01c499"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/scr-pivot-bush.png",
+      "path": "shared/print-lab/previews/scr-pivot-bush.png",
+      "sha256": "069d92f5fc61a63277703ec30e5758a387205c67781b9b32cafe2697ee1db519",
+      "checksums": {
+        "size": 75465,
+        "md5": "392439055afb03ec99f8263081bb4e58",
+        "sha1": "67d6c97dcbcde5678b0a580700db59db643111fc",
+        "crc32c": "7730b2ca"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/scr-shaft-cap.png",
+      "path": "shared/print-lab/previews/scr-shaft-cap.png",
+      "sha256": "ea96fdc0f29a78dd88e6944f9c1ee9edd4a143121d9c5e46a065f563ca111cb0",
+      "checksums": {
+        "size": 61722,
+        "md5": "729b72965241156dedff09e1c3e8abb6",
+        "sha1": "ffeaa4b580b5dffc6087f52a349b8c8a6272c951",
+        "crc32c": "04ca5cef"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/scr-steering-truck.png",
+      "path": "shared/print-lab/previews/scr-steering-truck.png",
+      "sha256": "1883332b06e4d9649c1dee5ec63b27c541ec4d828075527e6ec7eb410e4dcd70",
+      "checksums": {
+        "size": 74804,
+        "md5": "75734a72393678a3f3427d2b873a7acf",
+        "sha1": "87330d29222c9e3dbf9ed49404adf03579a1e51d",
+        "crc32c": "c4728dc0"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/scrambler-axle-square.png",
+      "path": "shared/print-lab/previews/scrambler-axle-square.png",
+      "sha256": "e9e5e99ef57955e8e7f3a7974c22193109fc4b030ffb12278ad7843cd289f1a0",
+      "checksums": {
+        "size": 110105,
+        "md5": "58c61182b227c84c87efb460ed0a66da",
+        "sha1": "9915ae4b18db30e9626b8936789086e483c251fb",
+        "crc32c": "a1fd3fe6"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/sort-bridge.png",
+      "path": "shared/print-lab/previews/sort-bridge.png",
+      "sha256": "f2475d3148e46cd483b01acef75e58442b1b43c52aeab211b478828a488c1c09",
+      "checksums": {
+        "size": 38805,
+        "md5": "b991236f9fbfacf81b263620770a288a",
+        "sha1": "97952cc370b31fd508b77768ce5a9d7a49925620",
+        "crc32c": "957efea9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/sort-tray.png",
+      "path": "shared/print-lab/previews/sort-tray.png",
+      "sha256": "3031b5d6e66609899101be7e6219dd6959813b03788832b08b7c388da8bfa4b9",
+      "checksums": {
+        "size": 82601,
+        "md5": "85948a39add8428a6da90be765482317",
+        "sha1": "8927389404871092055bd3240749dee03959fd2f",
+        "crc32c": "737d4ebb"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/sorter-windows.png",
+      "path": "shared/print-lab/previews/sorter-windows.png",
+      "sha256": "d6bba03c1f753a0ed1d1c578a7d960a08aba63158b47ab9fa95987bd768bc4e7",
+      "checksums": {
+        "size": 75225,
+        "md5": "27058462b70122ebbe2a282aea0bf668",
+        "sha1": "e4d1d9af17bea4eff6370112b663e704f716f5f7",
+        "crc32c": "29b8573e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/spacing-comb.png",
+      "path": "shared/print-lab/previews/spacing-comb.png",
+      "sha256": "29211c9cdd8336c2334bbe92a7e0efe684d9f940938f1e700264220b617ddae3",
+      "checksums": {
+        "size": 46978,
+        "md5": "f6c9183e89591aea3dbb310d905fa6e6",
+        "sha1": "fae9d74c249268f26b6cb616c07f5ca12e1c3c3c",
+        "crc32c": "79dc0395"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/station-base.png",
+      "path": "shared/print-lab/previews/station-base.png",
+      "sha256": "0293c4e457c50b561b9183388c018cecafb6a284d79332047d1ef9b3d2702313",
+      "checksums": {
+        "size": 45288,
+        "md5": "246adb36afea32c3fd3b80b7f884ba01",
+        "sha1": "7fa69116d787f8b29f88df3e8584d3f3db7e48d3",
+        "crc32c": "d4b8988b"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/station-pad.png",
+      "path": "shared/print-lab/previews/station-pad.png",
+      "sha256": "fc8921f4d8fed5b3103e07be841ac428ccfc41061d2ddc049edaa7dbcabc2c27",
+      "checksums": {
+        "size": 55110,
+        "md5": "2900592db4a9c83f3604c6963858b184",
+        "sha1": "b31875dedb374b2e2358f698a28587f0213f90c9",
+        "crc32c": "41d9182b"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/station-pin.png",
+      "path": "shared/print-lab/previews/station-pin.png",
+      "sha256": "15ba45eb2da0af89109b16210995f8f0ea99dee25750be4fbdff9500c9d635bf",
+      "checksums": {
+        "size": 42958,
+        "md5": "940e5f9bda4c771239afae30ca2e5b67",
+        "sha1": "24ce023fa55e4932b49f3957ff4bb984bee0815f",
+        "crc32c": "ffcf6289"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/thermo-cup-locator.png",
+      "path": "shared/print-lab/previews/thermo-cup-locator.png",
+      "sha256": "71e584b5207c28deca477f197ca61189e70dbb064420b298626c134a43a040c3",
+      "checksums": {
+        "size": 82694,
+        "md5": "b129c99a3d691f9470bc2e118331d18c",
+        "sha1": "71b9109bc5b35ef1cb64f5925233f07d70c36d26",
+        "crc32c": "5969f477"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/thermo-hem-form.png",
+      "path": "shared/print-lab/previews/thermo-hem-form.png",
+      "sha256": "04dc1367d6a78c0e54e79dac815bda65c9e5e36fc3f8352bc57358831a2f989a",
+      "checksums": {
+        "size": 78837,
+        "md5": "53692f297e0453e146b9d3cf982206da",
+        "sha1": "7b8cd34aeb9145bee59654b05b18dc389e8cea6f",
+        "crc32c": "88a4f200"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/thermo-slope-block.png",
+      "path": "shared/print-lab/previews/thermo-slope-block.png",
+      "sha256": "30eb2c3d8feb440642915421346b165c78537e142dc1dd91e36df9da1e1cf5a5",
+      "checksums": {
+        "size": 48426,
+        "md5": "c3a282b8e7ad7e915bb9cd828f456501",
+        "sha1": "2e7aa1d7b06f0586cf6db9161b03d0ff78d4adb6",
+        "crc32c": "77c98116"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/thermo-stop-template.png",
+      "path": "shared/print-lab/previews/thermo-stop-template.png",
+      "sha256": "512ecc4f69f9cbe6e9885ffedffcf2e5de51774c0381fb198a590161ab1f05e9",
+      "checksums": {
+        "size": 77793,
+        "md5": "54d92b8d114456d7dc97161a895131ab",
+        "sha1": "a3aa85e2f648de16e7899762b59d92f747b56962",
+        "crc32c": "09f9cb60"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/thermo-throat-square.png",
+      "path": "shared/print-lab/previews/thermo-throat-square.png",
+      "sha256": "8f0efcd0fb6944c48036c3ff546fa3774dc03320b4cfa87d73a56b530718dc2c",
+      "checksums": {
+        "size": 88766,
+        "md5": "8530040a32f57b38d5867162829ecc24",
+        "sha1": "5d2227bb52a9f04af131ca54ab635cb42668f5fb",
+        "crc32c": "b5849c5b"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/tie-stop.png",
+      "path": "shared/print-lab/previews/tie-stop.png",
+      "sha256": "bf31feb4d44445707cc591ebfc24a723d91c9b3bbb5926f47b6f5cb58e8ff32d",
+      "checksums": {
+        "size": 81356,
+        "md5": "b37f49b4cc407597ea317ae4d912f1ec",
+        "sha1": "2dcaaab054dc033b220027aa6196c43919b2ca03",
+        "crc32c": "9ca3f896"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/water-ballast-tray.png",
+      "path": "shared/print-lab/previews/water-ballast-tray.png",
+      "sha256": "71f89892d38b71a887160b3e9d3d033d4b99bc881bd6366b64ec05249dbda4a2",
+      "checksums": {
+        "size": 108715,
+        "md5": "f1fc5c8eae21400caddee918475b5fa0",
+        "sha1": "31df537907cfe83cda6215b31dfa4dcd8395547a",
+        "crc32c": "64f6b35d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/water-float-body.png",
+      "path": "shared/print-lab/previews/water-float-body.png",
+      "sha256": "de283d288bbc73a3a3f742990d1eb3d890aef96da77785ee0fb41b6c807ad344",
+      "checksums": {
+        "size": 50978,
+        "md5": "7d470c5246de3a56cd19d07e98af3d74",
+        "sha1": "fff7cac739644bc16ef49e961262d749e70ab028",
+        "crc32c": "31a85adf"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/water-float-cap.png",
+      "path": "shared/print-lab/previews/water-float-cap.png",
+      "sha256": "dbbd7e156c55f894f40281162c9f15c79ff506e96e6676de6eae092fdb2af98e",
+      "checksums": {
+        "size": 126764,
+        "md5": "b134fdb1d28bb359a3cf32340cec976c",
+        "sha1": "628d8b1b6a577395011137e54392c862ce3ded7a",
+        "crc32c": "355664e9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/water-stem-coupon.png",
+      "path": "shared/print-lab/previews/water-stem-coupon.png",
+      "sha256": "d2770ec88c7ee7d6e8e55343330a4fdb14834652ce710d177507c53ad527a0f4",
+      "checksums": {
+        "size": 75835,
+        "md5": "fa6b35cee40f9f90ddfc51b2ae1b3232",
+        "sha1": "d810ebaaa15105bc006b98ba020e53eef0e97632",
+        "crc32c": "c164b544"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/water-stem-jig.png",
+      "path": "shared/print-lab/previews/water-stem-jig.png",
+      "sha256": "340fe6a2267b49039c6084a5d4d2b455d827f881b0b7457f0429d15ae4803b55",
+      "checksums": {
+        "size": 100574,
+        "md5": "3af3956487bf058c1cd8ea0aec9eece8",
+        "sha1": "1e5432b09e80f9e0c4c6c4b5ce4588767f8b52b4",
+        "crc32c": "bd5d9712"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/wing-post-comb.png",
+      "path": "shared/print-lab/previews/wing-post-comb.png",
+      "sha256": "7fbd15643647ce8e42e2e0dd67b5b9d0624b14f57014141242747cb82cbe75d3",
+      "checksums": {
+        "size": 62182,
+        "md5": "4b7a4f14579db274880a3dfa396bd9a7",
+        "sha1": "5c7f8a3a83b68d15020ab436b6823e76e811f93c",
+        "crc32c": "a6be4630"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/wing-rib-template.png",
+      "path": "shared/print-lab/previews/wing-rib-template.png",
+      "sha256": "3c5b7ca6c9729f2b56d7fcbde62d5716870aa616da2027ce93dd067667436afd",
+      "checksums": {
+        "size": 56294,
+        "md5": "73cd758e5463717984b5e808c66661d1",
+        "sha1": "fe069ecca5a0b1efc1e26f4f65a91f81301c7f91",
+        "crc32c": "b49dee6d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/wing-tip-pattern.png",
+      "path": "shared/print-lab/previews/wing-tip-pattern.png",
+      "sha256": "be7c35a7521cec5d957f11d62f5e2b93bf71ab47859f9ccfcf5a57dc993976c1",
+      "checksums": {
+        "size": 65498,
+        "md5": "4d13d291108a4b73d3121600c6e1d8a5",
+        "sha1": "736870ef743349d82943265a86bc26b8dcfb991d",
+        "crc32c": "45733942"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/previews/wright-tip-block.png",
+      "path": "shared/print-lab/previews/wright-tip-block.png",
+      "sha256": "6d75b5bad66479984b6ed49f66370af9c4881893c0b2f3938ca281c245c34dd7",
+      "checksums": {
+        "size": 72043,
+        "md5": "366b694f75ae26720e06cec5ec595881",
+        "sha1": "e1c8222af28db2a6ba9691642b9cdda1ae2a2a95",
+        "crc32c": "06147812"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/axle-v-block.step",
+      "path": "shared/print-lab/solids/axle-v-block.step",
+      "sha256": "722310436e39344518431c24dbaf0f38a87e71de701fc8877369300dd5c7813d",
+      "checksums": {
+        "size": 26273,
+        "md5": "e6bae1f9ab64c225ff45cef98ab96c77",
+        "sha1": "358384094c8c603cd169d92e52b90919b7897cc7",
+        "crc32c": "783f417e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/axle-v-block.stl",
+      "path": "shared/print-lab/solids/axle-v-block.stl",
+      "sha256": "a60ee0f6062d1bd8cdf9a8ccc522b27fc7c4f86939c2f086478f1c4e7aa4482e",
+      "checksums": {
+        "size": 1284,
+        "md5": "e4bbd6f7e6d7e10b9743b56911edf8b5",
+        "sha1": "356bd083332bc4d3e986e5b73ae6f054752878ef",
+        "crc32c": "53c6bb4a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/bench-card-foot.step",
+      "path": "shared/print-lab/solids/bench-card-foot.step",
+      "sha256": "4266f18768daa7d8048b7da9abc1fe7b76c198fad14ed085a9a401a9ccd6c114",
+      "checksums": {
+        "size": 87826,
+        "md5": "404c0134149e80f64f9dd5ddc6befb04",
+        "sha1": "c08765c8dfd4f01901eb7c0efeeb0271313f5caa",
+        "crc32c": "85a7e159"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/bench-card-foot.stl",
+      "path": "shared/print-lab/solids/bench-card-foot.stl",
+      "sha256": "305698260c74512a12e3f22402ef8d6a88c4f760ea11a9c09f62381d4060a463",
+      "checksums": {
+        "size": 4684,
+        "md5": "76581f87942a927035164a87fb533eb1",
+        "sha1": "8cd3a78bafba79d6dd96b92b7f110b4f6df74472",
+        "crc32c": "aa41e435"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/bench-card.step",
+      "path": "shared/print-lab/solids/bench-card.step",
+      "sha256": "8208f17b568f2dfd2419c7979f3a5b3a554d4e5378138d37830e7e42a3fd0837",
+      "checksums": {
+        "size": 26652,
+        "md5": "8784eba701caa98d8a41d65c0e2312cc",
+        "sha1": "f623930de41258c4903ba49d812a70a6a063df5b",
+        "crc32c": "a5efed76"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/bench-card.stl",
+      "path": "shared/print-lab/solids/bench-card.stl",
+      "sha256": "59fb5aff25c7c315afab9a035b05c87801f3eeca0fdf3d293f4c9534eb1d38e6",
+      "checksums": {
+        "size": 1284,
+        "md5": "0971cdd262dc2d49cee66c2a048bd47a",
+        "sha1": "889fb7d0b7300cb59cd99f447f26c9546f342864",
+        "crc32c": "cc72db5f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/boom-pad-locator.step",
+      "path": "shared/print-lab/solids/boom-pad-locator.step",
+      "sha256": "9f9392808676e95ce245d7f26870c412f7cdf124fd6ae401a412f6f522b5f1b0",
+      "checksums": {
+        "size": 217036,
+        "md5": "7f3276f16e450fa41c84ff50c503c20c",
+        "sha1": "717afca2619d282469224771ed4b6c5c289996e2",
+        "crc32c": "b6d8385c"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/boom-pad-locator.stl",
+      "path": "shared/print-lab/solids/boom-pad-locator.stl",
+      "sha256": "e11d54b226acadd703f611f1598152d4f2dd4746a29c9ce54beb03c9fb8da71d",
+      "checksums": {
+        "size": 362884,
+        "md5": "ba7e9771ba2f60c422e4bd79e35e4a67",
+        "sha1": "6114cb2d2f808ec05168e5fe55873a378263f62f",
+        "crc32c": "914c9cd4"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/boomilever-seat-spacer.step",
+      "path": "shared/print-lab/solids/boomilever-seat-spacer.step",
+      "sha256": "65da2051709030120abf03436bfd299a41676b0aee79bc5a08889b5724db6a6a",
+      "checksums": {
+        "size": 89118,
+        "md5": "2d439c20351ebfa1b44f9e31240c82c9",
+        "sha1": "9f5038fab28792819f2edfaf8d8383d2968f9ce1",
+        "crc32c": "066ca6f8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/boomilever-seat-spacer.stl",
+      "path": "shared/print-lab/solids/boomilever-seat-spacer.stl",
+      "sha256": "b41c229d871fd08ce015780879f89fbefb4b9f24acf64008ab57ffea2f6776ac",
+      "checksums": {
+        "size": 229284,
+        "md5": "9e9e12a5901bfd3a7ee17fe283aeda8a",
+        "sha1": "24cb22ed63a17d5c5ebdffe4f19e4288cb900121",
+        "crc32c": "e50ebe11"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/bore-ladder.step",
+      "path": "shared/print-lab/solids/bore-ladder.step",
+      "sha256": "dd88a3ebd69f3fda72719b029e70dfcf2637d2e22b9123002bf77b1114c81a53",
+      "checksums": {
+        "size": 33873,
+        "md5": "f68f0c38a280d979ceab4590ed296511",
+        "sha1": "e3312cf138cfdbaa5c80857a3ad0d8c3bc0b8b16",
+        "crc32c": "e930d631"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/bore-ladder.stl",
+      "path": "shared/print-lab/solids/bore-ladder.stl",
+      "sha256": "feab69e2f110c8ed3a68335e505c42e4dfbb21d801d056645052df032effe444",
+      "checksums": {
+        "size": 102484,
+        "md5": "430ebcdb1fa0cfa6846a268514a20b22",
+        "sha1": "c833e8229cf7481d9c5cc79b9a6f61eedd4efa32",
+        "crc32c": "a6ff92c2"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/canopy-corner-template.step",
+      "path": "shared/print-lab/solids/canopy-corner-template.step",
+      "sha256": "2ec8bca5870e68707ee7a5a859bc25bbfdef598fd5f63f3f2f0a5f5c6c0f0974",
+      "checksums": {
+        "size": 35583,
+        "md5": "ac63b52c10d4913d1bb399e332e37412",
+        "sha1": "40bb859dec5923d2f2c38e3b4ef862ed5be93689",
+        "crc32c": "303bd6d5"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/canopy-corner-template.stl",
+      "path": "shared/print-lab/solids/canopy-corner-template.stl",
+      "sha256": "8871badcd95c6a480fb121b7057086ddb0f6beaf7d709221c7b5ce31b3893972",
+      "checksums": {
+        "size": 26884,
+        "md5": "46ea492a6a298a21e115309f940225d2",
+        "sha1": "d5bb1b62109160c3aa0edbf74d951bbb750ab0ab",
+        "crc32c": "8d6e7cc9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/chute-card-former.step",
+      "path": "shared/print-lab/solids/chute-card-former.step",
+      "sha256": "05e904b26e2b74008d6fe30d98dacbb85a794684a02b38651a9f30eb31517f6a",
+      "checksums": {
+        "size": 83324,
+        "md5": "ce265762360db8f152517982ecf4d3dd",
+        "sha1": "a0e1856ff21c0d4918aa2599779145013b02caf7",
+        "crc32c": "bde2a77a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/chute-card-former.stl",
+      "path": "shared/print-lab/solids/chute-card-former.stl",
+      "sha256": "04ad59a4f84b8ab9ea4a46d6c9d679d073a5e2fd148fdc3486b3f4f545341c5f",
+      "checksums": {
+        "size": 54084,
+        "md5": "b9c13e09635d6a7eebd2bf4ac60afbe6",
+        "sha1": "f641c631897aa4151a49c3d2f718a10778d572ad",
+        "crc32c": "b9b27713"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/chute-line-comb.step",
+      "path": "shared/print-lab/solids/chute-line-comb.step",
+      "sha256": "bceac4520d0c398ab054ebb4c7a05939594bb10888117cfc571fba100229403b",
+      "checksums": {
+        "size": 218897,
+        "md5": "d29a13f29f70b13f71a99d63ae507a9f",
+        "sha1": "f9de361e44f7b96a014cdf7a42cdd34a8adab898",
+        "crc32c": "ad796a33"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/chute-line-comb.stl",
+      "path": "shared/print-lab/solids/chute-line-comb.stl",
+      "sha256": "1de880851ab7e118a6d05ea16d1632c1aec0efaa087171c7375dd21ba1280d23",
+      "checksums": {
+        "size": 86684,
+        "md5": "7cc567b1d04991540722ad2d28a93ac0",
+        "sha1": "8885a8786504d1ffa29d699d520a905fba88af1f",
+        "crc32c": "d6690372"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-entry.step",
+      "path": "shared/print-lab/solids/coaster-entry.step",
+      "sha256": "e1727e279dc1a2d3d2f5a09ada045fe5a8e67a3299723ce45ac72c2bbd0a50eb",
+      "checksums": {
+        "size": 77798,
+        "md5": "6e7b72ea60212bff6f9c26bc62d3660f",
+        "sha1": "bf5a270ae79cd198164d4360a00f1df043c932cf",
+        "crc32c": "53256997"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-entry.stl",
+      "path": "shared/print-lab/solids/coaster-entry.stl",
+      "sha256": "729db2492b95cd5eceb3d3ed9656cfde55bcee8281508eacd7e9882cca1e5b9d",
+      "checksums": {
+        "size": 53884,
+        "md5": "70acd5d939220ee2aaad709c330e6b52",
+        "sha1": "ed91fec75845118d42a1bc462402e5d7d94f804e",
+        "crc32c": "878a4447"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-exit.step",
+      "path": "shared/print-lab/solids/coaster-exit.step",
+      "sha256": "8e54e3dd51283c638d74b4790e7744549cef044812dcccf9cfba236c35df48a3",
+      "checksums": {
+        "size": 77811,
+        "md5": "abc74c610aa4ddb217eff620717c98de",
+        "sha1": "1a74aa7d4e8c8febafa0c61ffdd6070771cc99f6",
+        "crc32c": "6dea90b5"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-exit.stl",
+      "path": "shared/print-lab/solids/coaster-exit.stl",
+      "sha256": "ceb37ba72224cf609ac012536a2d0558b18af285d59798ed5a501a879ccf7ee4",
+      "checksums": {
+        "size": 55084,
+        "md5": "26a7b3d11789ed8df6260af772cdf902",
+        "sha1": "c6caca420efbed9ec7c8b5f89ebed3c74cbcfb24",
+        "crc32c": "fb231d69"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-joint-saddle.step",
+      "path": "shared/print-lab/solids/coaster-joint-saddle.step",
+      "sha256": "3a467950936ed5baa399bf464ac61323be7167b17f245f49e806ccfad4599d60",
+      "checksums": {
+        "size": 83491,
+        "md5": "6404803f79bf7004b7869b0dfd5ae9ab",
+        "sha1": "bb883f09af771b4d7e240907a053c40a89d6854a",
+        "crc32c": "1a1bcd36"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-joint-saddle.stl",
+      "path": "shared/print-lab/solids/coaster-joint-saddle.stl",
+      "sha256": "c476ee283c0a09f0477d58764c35785a808b32640bd67d745d356fb4ca1fd718",
+      "checksums": {
+        "size": 204684,
+        "md5": "bb86ee6efc7b4b01af1ba9c75a7afab7",
+        "sha1": "bea98a722096c4d8fc18502540f4e9b34e54ca55",
+        "crc32c": "388d9ea3"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-return.step",
+      "path": "shared/print-lab/solids/coaster-return.step",
+      "sha256": "2eb3b045fb1e12ca0dbd0705a7b87458dfcc8d741a0ef588c95c8aba6211071b",
+      "checksums": {
+        "size": 166019,
+        "md5": "a96a3e00ce89299aa67bf63c9c8a7ee2",
+        "sha1": "ea0e3af5bfa35a2a54f01cbe5966a97d75f16e1e",
+        "crc32c": "e3634f48"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-return.stl",
+      "path": "shared/print-lab/solids/coaster-return.stl",
+      "sha256": "cda42f3c15855e3f7df8cdb80e59b497ab8581e9432b25b68b66c93dbd9c1cbf",
+      "checksums": {
+        "size": 381884,
+        "md5": "128ebb3fa3e4c479ff3954af42b0a44e",
+        "sha1": "4261293cacdd3f233a73a173201dd45dc64f9827",
+        "crc32c": "f72cf70e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-track-coupon.step",
+      "path": "shared/print-lab/solids/coaster-track-coupon.step",
+      "sha256": "ec4be365678005f7315f728ff3ecec38dbf09238824851452c8dd73303967384",
+      "checksums": {
+        "size": 87782,
+        "md5": "1650d80eb84003e2aff9d3f67a9b4d41",
+        "sha1": "a4a95bae8cbed006e8077103c027761b9eec9480",
+        "crc32c": "cc0ae636"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coaster-track-coupon.stl",
+      "path": "shared/print-lab/solids/coaster-track-coupon.stl",
+      "sha256": "fa75620279a6bf1eb68e42530327aee45d87ad5c15abf299bfc6b66d0bc4cd4e",
+      "checksums": {
+        "size": 54284,
+        "md5": "a4d7ec5263227596145ff0b2d0983d7f",
+        "sha1": "e5eef836afd129fde84109862777621342c1fe52",
+        "crc32c": "319c4c3d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coin-throat.step",
+      "path": "shared/print-lab/solids/coin-throat.step",
+      "sha256": "af5e07c975c75fd34775aa9b51ab9f2d0107ee9e0c28d5a03100506d541fabc7",
+      "checksums": {
+        "size": 44377,
+        "md5": "7e146b61e93736e08c3952da84318ca3",
+        "sha1": "2f1d041f3a9b36ad5aa357933d4b42af82887221",
+        "crc32c": "909a8c42"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/coin-throat.stl",
+      "path": "shared/print-lab/solids/coin-throat.stl",
+      "sha256": "cec74b28b6750f23f4074296e3cd1bf8f5ffdb6898b673713696a7c2e0b2de79",
+      "checksums": {
+        "size": 2484,
+        "md5": "c8b7179ccfac6de4e378f327dff427cc",
+        "sha1": "dc0b3a12e17b8ed1e4153b42281939431ce0c793",
+        "crc32c": "11a3574d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/cross-pin.step",
+      "path": "shared/print-lab/solids/cross-pin.step",
+      "sha256": "64fcc5e4c4ca0a76ba5ba611233642c20c70a4de4f6fccb789c7f4b4bfda2a02",
+      "checksums": {
+        "size": 9662,
+        "md5": "c18a0df8ee209ef69385029fefb4c22d",
+        "sha1": "29e325f995b7002b0ed88550e525b54cea7937ee",
+        "crc32c": "c6ce7dbc"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/cross-pin.stl",
+      "path": "shared/print-lab/solids/cross-pin.stl",
+      "sha256": "d945a8647ab9de44c2af4504b7dc02a4ce823c0f76d78b5fd98ed3a5f37bf7c6",
+      "checksums": {
+        "size": 50284,
+        "md5": "944fa9204aa81ea939f3e8e8cf45ae38",
+        "sha1": "1d5db8f33864bd7bdea3b376c0932706c051131e",
+        "crc32c": "dc061e53"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/ev-bearing-body.step",
+      "path": "shared/print-lab/solids/ev-bearing-body.step",
+      "sha256": "5ff8edb231c0898e6fc47652d8362ab938e85edbb0b838d2165190611f1a5b5d",
+      "checksums": {
+        "size": 58904,
+        "md5": "7806db63d3d3e2f40c1ce8f69ef595c7",
+        "sha1": "77d96bab0df5c0fb8486a17935fb7bb087cddb14",
+        "crc32c": "dffc473f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/ev-bearing-body.stl",
+      "path": "shared/print-lab/solids/ev-bearing-body.stl",
+      "sha256": "ee6d8da0f2fd4a616379ea4cc7129878b3e96013b9865e58d11471a8866fabbe",
+      "checksums": {
+        "size": 178484,
+        "md5": "808f7bbfcf22c96b1c349c487da85ab6",
+        "sha1": "cc1cb3d5526676a3ebfc2df326a80c1310334e58",
+        "crc32c": "e48dfff7"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/ev-bearing-cap.step",
+      "path": "shared/print-lab/solids/ev-bearing-cap.step",
+      "sha256": "3424a8d101ac61ad85dad45eb496d5fe87e85ce0f1ecb109a40449ba8f5320bd",
+      "checksums": {
+        "size": 52457,
+        "md5": "c0ed21daeefc8b27132fc084163001f1",
+        "sha1": "276b49563e946480c3b128f29532c3aa83e4daf6",
+        "crc32c": "d0991823"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/ev-bearing-cap.stl",
+      "path": "shared/print-lab/solids/ev-bearing-cap.stl",
+      "sha256": "a8f8f7198708d149139937056973c251b944e54181107cb54f9b2056a24b5738",
+      "checksums": {
+        "size": 153684,
+        "md5": "ddafdc12850e426159b449a294a142ef",
+        "sha1": "808ed32fb91aa1a3eb0dda0695d4f8fa76ec2918",
+        "crc32c": "a057dd1c"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/flight-balance-stand.step",
+      "path": "shared/print-lab/solids/flight-balance-stand.step",
+      "sha256": "457e8b448722814aa00b3c4003f2e6a95aff61fe6342d6b9eedd8a6ef6fa2f2c",
+      "checksums": {
+        "size": 119488,
+        "md5": "b276b37638ab58b71cbcfeb56443fa80",
+        "sha1": "b8a5d06a8410361905498a5be67be79f78013d2d",
+        "crc32c": "4dc95461"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/flight-balance-stand.stl",
+      "path": "shared/print-lab/solids/flight-balance-stand.stl",
+      "sha256": "3bcb11854381ec6c04966676f9831faef19f4ba2c739db54881c4b50799fe87d",
+      "checksums": {
+        "size": 76884,
+        "md5": "5acf17b924702d4e232d456aaf86a1eb",
+        "sha1": "4eaca9a0a4e42fedf2e3bde95abd262fc3328777",
+        "crc32c": "78125bc5"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/glider-tip-jig.step",
+      "path": "shared/print-lab/solids/glider-tip-jig.step",
+      "sha256": "9cfdf31878a84cffc936b0c0ecc3ac0de1c5fc35710c050738a73eb7b26cd9a4",
+      "checksums": {
+        "size": 80664,
+        "md5": "23021fd3304312d25422391a60494198",
+        "sha1": "2ebed34d9bfdf7fc689afd7e2cceb6caaec59dfc",
+        "crc32c": "181813d6"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/glider-tip-jig.stl",
+      "path": "shared/print-lab/solids/glider-tip-jig.stl",
+      "sha256": "6009a0516ecd9c2ae0e4d939da7b01ce88d895e3c720f769b4d2cec5b1006634",
+      "checksums": {
+        "size": 30284,
+        "md5": "146cecba0655a74ed089da1d48a7ac47",
+        "sha1": "a34727f291d74212f987b4667bbfefbc999438fc",
+        "crc32c": "b1a231e8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hover-roll-keeper.step",
+      "path": "shared/print-lab/solids/hover-roll-keeper.step",
+      "sha256": "4ce86b409915bf0e01f17418686a636ced42ecf4b56d39bc4ef6d0708908e3d6",
+      "checksums": {
+        "size": 48947,
+        "md5": "74a8941fa418ed6f1cd64b1738f50b40",
+        "sha1": "a6354a3e60d9e81642860b770491a4b24604d655",
+        "crc32c": "dc3a7048"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hover-roll-keeper.stl",
+      "path": "shared/print-lab/solids/hover-roll-keeper.stl",
+      "sha256": "107697793f97f39257fb6f08bb9e7944721bb63e67804e75ecab8a9b40ceb59b",
+      "checksums": {
+        "size": 102484,
+        "md5": "08355710353ccc80934052200e07ada3",
+        "sha1": "b77b950a255ffa7aae9af00dbfd1166198e16cb7",
+        "crc32c": "2bd56f8e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hover-roll-tray.step",
+      "path": "shared/print-lab/solids/hover-roll-tray.step",
+      "sha256": "6cb2c5b3949d35392d62adf6e0e1f030a8b6677ba198a703fa2f66f520a67c40",
+      "checksums": {
+        "size": 310184,
+        "md5": "12f5a91d40931495bc70f5991540a65d",
+        "sha1": "de000053e0d12d2100d06ae9c3b896a1b7f84a01",
+        "crc32c": "c451e361"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hover-roll-tray.stl",
+      "path": "shared/print-lab/solids/hover-roll-tray.stl",
+      "sha256": "5ac865ef7f2075348021435968556d47017973e37d7a621e27934809fab30581",
+      "checksums": {
+        "size": 314984,
+        "md5": "db9d93551ed8ffda33867e12db9590d8",
+        "sha1": "ee7f97324e4157809b95ef31a2c6f80d15cd8fcd",
+        "crc32c": "1e78b667"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hover-shutter-gauge.step",
+      "path": "shared/print-lab/solids/hover-shutter-gauge.step",
+      "sha256": "0ead010d6550656b8ea13e409c49e2bccf714a89e167b33d3667a856247c6739",
+      "checksums": {
+        "size": 92561,
+        "md5": "879ca83b431c04f31556b5f38494932b",
+        "sha1": "25b2f3014b8a3e4c3375f4f29be74cc5bbdb81f5",
+        "crc32c": "0b1eb42e"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hover-shutter-gauge.stl",
+      "path": "shared/print-lab/solids/hover-shutter-gauge.stl",
+      "sha256": "f71ccd1300623db4e4b9dedbbe06c02de6ecabe7a99e4feafa27711c472b7d01",
+      "checksums": {
+        "size": 532684,
+        "md5": "191517cedeffd9ccc0f7e434bb9544fc",
+        "sha1": "7e426f8a243c1c11f42b816bc5e20017bde23805",
+        "crc32c": "27f01103"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-barrel-cap.step",
+      "path": "shared/print-lab/solids/hyd-barrel-cap.step",
+      "sha256": "eb770eb9fc69a0a5f6aa18e46f6b28b3cd19d2eb0d238e4b1e03d489b3e2ba0c",
+      "checksums": {
+        "size": 53425,
+        "md5": "7a8cad4c4cb8f2a7cb6d99e6675e70ce",
+        "sha1": "e7e21de13ab213a3193b19bba4684645feb6cc65",
+        "crc32c": "885e1e96"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-barrel-cap.stl",
+      "path": "shared/print-lab/solids/hyd-barrel-cap.stl",
+      "sha256": "220b4be4194594f8d19ccce4f05b670e3a35a20c88a9054f32107ef98cac3188",
+      "checksums": {
+        "size": 90284,
+        "md5": "dcc307b506ccab679300317973069876",
+        "sha1": "14ec220495c7414979be295fd5fee32635a96bf6",
+        "crc32c": "61ba5b67"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-barrel-saddle.step",
+      "path": "shared/print-lab/solids/hyd-barrel-saddle.step",
+      "sha256": "8bb73bb48f2cf2a464f0917642035e7589d447af330001428862f406a1e1b8ce",
+      "checksums": {
+        "size": 60271,
+        "md5": "0cd76b13959323627174a5757d4a3959",
+        "sha1": "46e7fab44adb04a6149f1f55320664e6cb11c1a0",
+        "crc32c": "9854694c"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-barrel-saddle.stl",
+      "path": "shared/print-lab/solids/hyd-barrel-saddle.stl",
+      "sha256": "30970659e8e161838f3c9111807fc21bc68a26b20ce52c7da1cc6728ab25dcac",
+      "checksums": {
+        "size": 122184,
+        "md5": "21bae56697c8f07d4568c85ccf3f9155",
+        "sha1": "4ab62a535d019adb936ce5fd222410fb0633d6e5",
+        "crc32c": "a58ea97d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-carriage.step",
+      "path": "shared/print-lab/solids/hyd-carriage.step",
+      "sha256": "e0d6586e96035d65f9ff5f09831b8aa53265f31a1e0c05f9b48c150f01f9fa18",
+      "checksums": {
+        "size": 59401,
+        "md5": "af87217a6ec9cc95a559153f046f01dd",
+        "sha1": "026083a1ce98ff69a9d73374a214f0e07b5aea20",
+        "crc32c": "9a7ce97c"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-carriage.stl",
+      "path": "shared/print-lab/solids/hyd-carriage.stl",
+      "sha256": "c1cf2704fbfa415e326e202c2e8ea92a5f4549bbb0366db96fe9823de67f6168",
+      "checksums": {
+        "size": 147484,
+        "md5": "3b8654fb46e2652f5c82d2b3b628841e",
+        "sha1": "1244d1e05ea1faa2041a29f82c829289b159297c",
+        "crc32c": "1794789a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-end-block.step",
+      "path": "shared/print-lab/solids/hyd-end-block.step",
+      "sha256": "85578e628272d79d1778357121fc53316bb009ed552e5fc83507aa11ad1a2fbe",
+      "checksums": {
+        "size": 51657,
+        "md5": "03ef8f9643644237b7a3aed227e3d86d",
+        "sha1": "c2c384e13337bff56fbd0ed4610b5f626d480dde",
+        "crc32c": "afb6ab46"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-end-block.stl",
+      "path": "shared/print-lab/solids/hyd-end-block.stl",
+      "sha256": "3a03c1ab2015a0501a0d3067ae96cb546562f49a9a630db19127584420ab3b02",
+      "checksums": {
+        "size": 96684,
+        "md5": "e898b38b4bba4e9045e3607b9adc045d",
+        "sha1": "5e36b632d0579de8dc4a366fd6b0606208d6a6d0",
+        "crc32c": "90ad6046"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-finger.step",
+      "path": "shared/print-lab/solids/hyd-finger.step",
+      "sha256": "d3c6eb9ddf1e6be1a47a29a3ce347c92032418ab173996c971c8615594214579",
+      "checksums": {
+        "size": 163778,
+        "md5": "d83442c9dd496b922ac5e3166f04c509",
+        "sha1": "1b940df868421182b8ac1ebff0c2bb29392e469c",
+        "crc32c": "45b54d81"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-finger.stl",
+      "path": "shared/print-lab/solids/hyd-finger.stl",
+      "sha256": "2a4f4a88d30321169b6f8d68525c01f7f5e8706bfc562c9e93394f1f594fd119",
+      "checksums": {
+        "size": 1337484,
+        "md5": "2a5b5ad4037c14deb710cea97af48a5a",
+        "sha1": "5ce655699e20b4453b074383f2908297afea6e51",
+        "crc32c": "5d64d09d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-rail-gauge.step",
+      "path": "shared/print-lab/solids/hyd-rail-gauge.step",
+      "sha256": "2ddaa2b9ccfa0dd527a15f8fb65bff0635057a8bd32c8bf78dca3f850b316be3",
+      "checksums": {
+        "size": 76645,
+        "md5": "0edc535224415b6260e3eaffd26eb049",
+        "sha1": "1830f7cd85388e3dca1439f0539de80ddfb6a1ee",
+        "crc32c": "c3271174"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/hyd-rail-gauge.stl",
+      "path": "shared/print-lab/solids/hyd-rail-gauge.stl",
+      "sha256": "1c16bcf0bd101aec4bca746832c077aa0186e6870aed1ff3601682f9e75fb5a5",
+      "checksums": {
+        "size": 103884,
+        "md5": "3e96c9ba27f9cd2f163084730b33216d",
+        "sha1": "373f46f07963ab63a4bfc6198956736124fb7cff",
+        "crc32c": "e328506a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/mission-lever-arm.step",
+      "path": "shared/print-lab/solids/mission-lever-arm.step",
+      "sha256": "8ffbacf74470442b07b95bfd1d2caaaa873edf1c48cf2001d83cd3fa4c51253d",
+      "checksums": {
+        "size": 85881,
+        "md5": "5ad7b795e961b07f0f9587fea9f7f756",
+        "sha1": "ef7df871a0e8f27a29b992a3f3f72e9dd457d2bb",
+        "crc32c": "4e3490d1"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/mission-lever-arm.stl",
+      "path": "shared/print-lab/solids/mission-lever-arm.stl",
+      "sha256": "ec637d4b042504874db354a2cb6922c70a4a539121654416ade5b21b91f350b1",
+      "checksums": {
+        "size": 255284,
+        "md5": "3c42867249763ca38807f367b43f51ed",
+        "sha1": "df863e6aa6a3fd214c63836853ccb1889ec2d77e",
+        "crc32c": "787305d8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/mission-pivot-bush.step",
+      "path": "shared/print-lab/solids/mission-pivot-bush.step",
+      "sha256": "abef9a0516e77264da401d224de5cc054116cee517a4c603406f184dc64108b8",
+      "checksums": {
+        "size": 13925,
+        "md5": "cbc2ea60cf9e6842af1de35d7e51802d",
+        "sha1": "9e9860f6c24c3b626aa5be875c9cdad53561c88f",
+        "crc32c": "8fce05d9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/mission-pivot-bush.stl",
+      "path": "shared/print-lab/solids/mission-pivot-bush.stl",
+      "sha256": "bb8f2a85414e24c6a26c2410a59a71738b3fdaec06191b750037c621e9d3eb52",
+      "checksums": {
+        "size": 75684,
+        "md5": "9f782fa2eacffc6b535810cf1f6c9ea6",
+        "sha1": "b3df0406bd2ffe6da63339875a93c66aea225c39",
+        "crc32c": "d4cc3c7d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/mission-stop-plate.step",
+      "path": "shared/print-lab/solids/mission-stop-plate.step",
+      "sha256": "ab317678427aa0f772225573f38a321b700599ce2929de0a1594fa74e14ade15",
+      "checksums": {
+        "size": 128992,
+        "md5": "305744b1cdca6e930de989ce7edea775",
+        "sha1": "710495136affa74c4cf020534c46fc26b9f82f73",
+        "crc32c": "5419b7f8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/mission-stop-plate.stl",
+      "path": "shared/print-lab/solids/mission-stop-plate.stl",
+      "sha256": "169c63a999aadb33692c0248ea1647c866350a6b928edc08eddbdd4630a764c3",
+      "checksums": {
+        "size": 268884,
+        "md5": "80ad63613c2c43e9fe0acc11598aa754",
+        "sha1": "df1c34cf94d15abdef0747431a5e87b0afef9758",
+        "crc32c": "cd666f84"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/model-square.step",
+      "path": "shared/print-lab/solids/model-square.step",
+      "sha256": "7adbedd487576a29470ea32db9bdcd589653032172e7ee4ff6088f1f9eec80b8",
+      "checksums": {
+        "size": 22413,
+        "md5": "9a65476e222c74252ad86714008358a8",
+        "sha1": "5123d230ef0900db3c9460f421f64473ec6a2fed",
+        "crc32c": "8147cbbb"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/model-square.stl",
+      "path": "shared/print-lab/solids/model-square.stl",
+      "sha256": "b5472a0d09964ecf6f040766f1aea068979a519fc760f3d6d01e00008e8577cf",
+      "checksums": {
+        "size": 1084,
+        "md5": "717bbe66fbc760a49d74ecb0230b25a3",
+        "sha1": "4c048b1b3efd8c252efda0524e9dae6270c92ef4",
+        "crc32c": "939c2b11"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scr-pivot-bush.step",
+      "path": "shared/print-lab/solids/scr-pivot-bush.step",
+      "sha256": "8e6774272e98ad0e5c1c6eafcea22250e477616695dba34b2a6f6e5033b63c63",
+      "checksums": {
+        "size": 13377,
+        "md5": "50c271c0b1198038ef15dc89c835a759",
+        "sha1": "95f49039a5bb83baa992ece2215706628e8494bb",
+        "crc32c": "b4f01fd9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scr-pivot-bush.stl",
+      "path": "shared/print-lab/solids/scr-pivot-bush.stl",
+      "sha256": "763521888d0218d46a6f665c8564a1c8f8db81aa6b621581e17d6706b18b9a6c",
+      "checksums": {
+        "size": 75684,
+        "md5": "445daf525f48819b6b9ca40417c5186d",
+        "sha1": "3017cd12d3f0d0413e96956c36a31bb33a184f6a",
+        "crc32c": "4343cc2d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scr-shaft-cap.step",
+      "path": "shared/print-lab/solids/scr-shaft-cap.step",
+      "sha256": "e953fd8bbeca65fd4ec402b0186785aa2b08358b685105868964cd15f164adfd",
+      "checksums": {
+        "size": 46409,
+        "md5": "9a0bf63cc96b0ef56a19b2fc18aa9013",
+        "sha1": "455cec5f88bac64a045896b8afdd857a127a46bc",
+        "crc32c": "b54226dd"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scr-shaft-cap.stl",
+      "path": "shared/print-lab/solids/scr-shaft-cap.stl",
+      "sha256": "b989e85a1c94367a27528f3f2c67c42b57b71062007c3d64b03ec39b8939d6db",
+      "checksums": {
+        "size": 89284,
+        "md5": "79801cb5deace0a94811878735d13792",
+        "sha1": "8048bb2ddc00b02a213103ddcc97ae9979f97860",
+        "crc32c": "f65d4b9a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scr-steering-truck.step",
+      "path": "shared/print-lab/solids/scr-steering-truck.step",
+      "sha256": "468ebbb77f1b63932610a2300ebc7b13bb03890bea2016bb05c4206c4eec3941",
+      "checksums": {
+        "size": 184993,
+        "md5": "1355f3c71eae164bfd582268fd9fb8b4",
+        "sha1": "ae84612b2e1a52dd12f9056cf81e44ec4c2e796b",
+        "crc32c": "c3f575ba"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scr-steering-truck.stl",
+      "path": "shared/print-lab/solids/scr-steering-truck.stl",
+      "sha256": "9ff4ae537588107659e6d07dd48378886f4c867652befab1753728acbedd1bb6",
+      "checksums": {
+        "size": 358684,
+        "md5": "59c847b9e750ba74e2eb70838bb38ce8",
+        "sha1": "9af13fbb7377fa5e0cde610a8316f18499b5bb74",
+        "crc32c": "78479b1f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scrambler-axle-square.step",
+      "path": "shared/print-lab/solids/scrambler-axle-square.step",
+      "sha256": "7d4407c72a02b2327ac0ae59a550dbf87c13a704c6180776b2a21fd8efcd8180",
+      "checksums": {
+        "size": 96404,
+        "md5": "36ee5876f825b63ab45e6de0a026a4f6",
+        "sha1": "332e3947a982fce1bc812ea557dbbd828d8d4dc7",
+        "crc32c": "25c9ef15"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/scrambler-axle-square.stl",
+      "path": "shared/print-lab/solids/scrambler-axle-square.stl",
+      "sha256": "ae44a90ed027e97b2bffadb940843c00d93592c0ec7fcf7d0440d195cc9e91ec",
+      "checksums": {
+        "size": 55284,
+        "md5": "4d6acedfa606018061269f7f6304b060",
+        "sha1": "31014ef155923343d3a7544d76f23c771317b4bb",
+        "crc32c": "742c12ec"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/sort-bridge.step",
+      "path": "shared/print-lab/solids/sort-bridge.step",
+      "sha256": "e7697f919cf72f4240e93be8945f464f4b16a89881fa578549cf8d29ed9c2c40",
+      "checksums": {
+        "size": 81046,
+        "md5": "b3b3996ae9e08f9bdf79e6fc5b2f0540",
+        "sha1": "484e34e22adca3ac4785d4052a6eff27c165f63e",
+        "crc32c": "fc4c978f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/sort-bridge.stl",
+      "path": "shared/print-lab/solids/sort-bridge.stl",
+      "sha256": "4c780bbc523fd081fb98cce15a394dfcda2211ad174cf7cadb7a4209fe46aab8",
+      "checksums": {
+        "size": 4284,
+        "md5": "afffdaf6a6a379eaf93a346e69ee7a66",
+        "sha1": "9d7b608ec25756768c03e5df93cf227dbc5d5573",
+        "crc32c": "3402a114"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/sort-tray.step",
+      "path": "shared/print-lab/solids/sort-tray.step",
+      "sha256": "022f7acec016959eb2364f87546cf044d30b6e116ccccf95765f0cd34a1659cf",
+      "checksums": {
+        "size": 30383,
+        "md5": "3da997457a2bea6262c4c3f978501147",
+        "sha1": "00267942456566820445e2f2e59e6f439190af93",
+        "crc32c": "2ce8d40f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/sort-tray.stl",
+      "path": "shared/print-lab/solids/sort-tray.stl",
+      "sha256": "3e63713b07e07fe6352a39bb22a45f8cabf50497174cbb207c11012541905998",
+      "checksums": {
+        "size": 1484,
+        "md5": "f77833c3f9be55d06e36a40199d1c72d",
+        "sha1": "99a9cedab753b9c5e6ab54fb41aadb86d14d1a67",
+        "crc32c": "ffbb7f92"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/sorter-windows.step",
+      "path": "shared/print-lab/solids/sorter-windows.step",
+      "sha256": "1b0fb0a9ce97518c0c28dbf5213a30a214d1835e1e54a17e01d93874afb3fd5f",
+      "checksums": {
+        "size": 48312,
+        "md5": "11e45eb47fa6a69fba8997978781e32f",
+        "sha1": "aebc83b3646d0fa3e7d968ccfa873adae9d040d5",
+        "crc32c": "b9193ffe"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/sorter-windows.stl",
+      "path": "shared/print-lab/solids/sorter-windows.stl",
+      "sha256": "70ad957a1e5f8c5f07096179df9ea5601abc56a92b784534a74a85a3d592c91e",
+      "checksums": {
+        "size": 2884,
+        "md5": "31c178db5a7e446fa2280f52e8ef8cab",
+        "sha1": "b08fc072326a3d9fb00a1105962d58ed437c3472",
+        "crc32c": "9f759f72"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/spacing-comb.step",
+      "path": "shared/print-lab/solids/spacing-comb.step",
+      "sha256": "c5c0a1f2d9bd3a60be6d34346d54faef62a7c5cd359fc58a931ab9be7db99d11",
+      "checksums": {
+        "size": 46419,
+        "md5": "4890d64e913065e240abe68f63bb0704",
+        "sha1": "a84f848eef3a4f158392695046880206b5d1d07d",
+        "crc32c": "c94aab18"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/spacing-comb.stl",
+      "path": "shared/print-lab/solids/spacing-comb.stl",
+      "sha256": "cd8257853d4755b6dbdbd767af12e996051d412bf7daeaabe17bef3ed209350d",
+      "checksums": {
+        "size": 2484,
+        "md5": "9f8371af94105fb0726c0cd727010bd4",
+        "sha1": "f88dc7e6fc6f7d0463ab01270c9c55172ad9e789",
+        "crc32c": "7fad3106"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/station-base.step",
+      "path": "shared/print-lab/solids/station-base.step",
+      "sha256": "f4819e69b7b1b6b208b0faafc88a9fe497633cd72d7002b918e05297049173de",
+      "checksums": {
+        "size": 20220,
+        "md5": "fe75618dfc9528150bcf93e44fe75353",
+        "sha1": "1e2149b733f2ab9445bd108a3e5b527f173ad3ee",
+        "crc32c": "889fa399"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/station-base.stl",
+      "path": "shared/print-lab/solids/station-base.stl",
+      "sha256": "9575bb3b3d9ac7cc98a4ae5212bf8abeafee9ccb2b3a99832350b3e9feb4ce2e",
+      "checksums": {
+        "size": 26084,
+        "md5": "59e457fa50de4e335bdce1f5667fe515",
+        "sha1": "6a196b10bd0c21a0fbfd6b0bfdca485a950d7979",
+        "crc32c": "34aed781"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/station-pad.step",
+      "path": "shared/print-lab/solids/station-pad.step",
+      "sha256": "a20b1aca0ce0db3a47491e39a10a0ab52d4d2d3eed8490490c7bc0af7f0937a7",
+      "checksums": {
+        "size": 24106,
+        "md5": "de1a4013e2d7e7dbb5be38a683c7ca02",
+        "sha1": "d9ea1f7f1507ccc4eb0a835daed0f620a334fe48",
+        "crc32c": "61e770bb"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/station-pad.stl",
+      "path": "shared/print-lab/solids/station-pad.stl",
+      "sha256": "5ef291f74b2768447dffa05dfb67f717acfa83825603f116f7a9dc3c6fb07188",
+      "checksums": {
+        "size": 51284,
+        "md5": "7cbddeb527d15cf7fc7df3f5a83837a5",
+        "sha1": "4c026658e3c306b8a15196ce8bf0bfb921cd655e",
+        "crc32c": "6e514b7a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/station-pin.step",
+      "path": "shared/print-lab/solids/station-pin.step",
+      "sha256": "0c1dfc092cc0440671803e540541fd1a2dce391f7ba17b58f243079fd7551980",
+      "checksums": {
+        "size": 9652,
+        "md5": "5b14ad4e34f91137d14a88619d88f550",
+        "sha1": "424291ed334bbe648095f14762901a3f5c238dfa",
+        "crc32c": "6b2434a9"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/station-pin.stl",
+      "path": "shared/print-lab/solids/station-pin.stl",
+      "sha256": "9ac6649fc79097839c4158fc80b4d2ccd3b2a8476577caa23c39af2bfd028710",
+      "checksums": {
+        "size": 50284,
+        "md5": "5a48510492e202a15bc391113b3e421f",
+        "sha1": "af8c13484eb7d3b05530c279bc947b0b4ceab948",
+        "crc32c": "6d2e4537"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-cup-locator.step",
+      "path": "shared/print-lab/solids/thermo-cup-locator.step",
+      "sha256": "3ff1d952ad7938fe9b38fe02339f4a373479dd10c9314d1963ed1fbfc2339d9f",
+      "checksums": {
+        "size": 195733,
+        "md5": "4805d79390a18b030f2495aaeec655e3",
+        "sha1": "51acad85529dfc5a877ef2b8e873486524671b36",
+        "crc32c": "62df280b"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-cup-locator.stl",
+      "path": "shared/print-lab/solids/thermo-cup-locator.stl",
+      "sha256": "67ab0c7eb00f2bdb0dc1ea022c52bf33b25f5ebcc9a9a92cd9ef8a2562a97588",
+      "checksums": {
+        "size": 1058484,
+        "md5": "4a42da420da102199c47629254582b8f",
+        "sha1": "d2a965bc2fb547c59ec4cbe6b0c3ae07baf459ab",
+        "crc32c": "8ee76f8f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-hem-form.step",
+      "path": "shared/print-lab/solids/thermo-hem-form.step",
+      "sha256": "a72515b42a8d3a6f52a625a27fd8b96dcb86a9f3645d5eb8b505f7d853670e5f",
+      "checksums": {
+        "size": 63587,
+        "md5": "d96fe501d08d5f7e078bcd742d5fb30a",
+        "sha1": "042b85241af8375dafdf3f42c90806110b2d5915",
+        "crc32c": "c39e84aa"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-hem-form.stl",
+      "path": "shared/print-lab/solids/thermo-hem-form.stl",
+      "sha256": "b8a82a5233a1c76c8ca0bcabeceb731a252bc9501043d6a7e1481941a2ddfad5",
+      "checksums": {
+        "size": 84884,
+        "md5": "de8b3b031c1a9412e7e107d3e2df126e",
+        "sha1": "d58bfb1a744ebd1482bbc98662a8515c9260e92b",
+        "crc32c": "c8f98cf8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-slope-block.step",
+      "path": "shared/print-lab/solids/thermo-slope-block.step",
+      "sha256": "7585c7388034706bcb7991eed7e8e11b231139cf64e862d70e2bb2d9bd2d14bf",
+      "checksums": {
+        "size": 42219,
+        "md5": "86c29a7fdedb2bebef9da8e5b4ee655d",
+        "sha1": "cbc16c1f58c4a11fb7d3823a579db3cf80fed2dd",
+        "crc32c": "b7eba6a5"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-slope-block.stl",
+      "path": "shared/print-lab/solids/thermo-slope-block.stl",
+      "sha256": "177d6efd4b963fce8c3c4db1fdf010a08028eb649bb0c16bf2e26b5cd5a60951",
+      "checksums": {
+        "size": 27084,
+        "md5": "14f44bb62e416dbd82ebed278120326d",
+        "sha1": "06b3c2a3d93c5553ac246b209877c22ad2628045",
+        "crc32c": "fccb95d2"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-stop-template.step",
+      "path": "shared/print-lab/solids/thermo-stop-template.step",
+      "sha256": "43a31744b96454d53f2a4e911b485c338e99667b0211f5bcd5aa78ab1fb13bc3",
+      "checksums": {
+        "size": 146858,
+        "md5": "f4f4838283dd72933c8829e26c33868d",
+        "sha1": "608d7fe9992fd9a208c5a9e9faf2e39155fe9ad4",
+        "crc32c": "4e98b0e0"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-stop-template.stl",
+      "path": "shared/print-lab/solids/thermo-stop-template.stl",
+      "sha256": "2c362fb36dd28571de094b550e0a8f92358f7ad53c32dff5b17591962db57978",
+      "checksums": {
+        "size": 141484,
+        "md5": "ca0e4cd44c00a98c0fe73184e0597695",
+        "sha1": "3cd308a5b4e7ab6454cee0ef7b1efb7b792bd111",
+        "crc32c": "0e55419d"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-throat-square.step",
+      "path": "shared/print-lab/solids/thermo-throat-square.step",
+      "sha256": "3fb473e6f864c844cddb12396dce25b0a6dce727a3e83caeb1008799c6bb881a",
+      "checksums": {
+        "size": 107226,
+        "md5": "207feb084101c34e6f21367814574968",
+        "sha1": "e272d15b26ee62c9c0827172a631805190d4de93",
+        "crc32c": "7928d6b7"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/thermo-throat-square.stl",
+      "path": "shared/print-lab/solids/thermo-throat-square.stl",
+      "sha256": "b04608fe6850c46b3d89d75b7a6adfa2187a894c7a8917fcb5fb4234ce79cb75",
+      "checksums": {
+        "size": 156484,
+        "md5": "ab5f3c976deaac400d6b65400141c0b6",
+        "sha1": "735ce33684625db3486fce85f25435a35089fab2",
+        "crc32c": "f9cb35be"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/tie-stop.step",
+      "path": "shared/print-lab/solids/tie-stop.step",
+      "sha256": "0bdf6b069c6acde1f72061b3d9aca07f8b5ef1784e0448c12fa6a62a148773c3",
+      "checksums": {
+        "size": 49689,
+        "md5": "1ba78fa6857d6d4db94f0fe9a9dfe750",
+        "sha1": "e15d1915256830502d1ab94232901753ea42ee28",
+        "crc32c": "cefc49da"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/tie-stop.stl",
+      "path": "shared/print-lab/solids/tie-stop.stl",
+      "sha256": "43b5c32fd461ab6a75ed9f7a51770c212f36488ed257b471b9f528252125dcc1",
+      "checksums": {
+        "size": 2684,
+        "md5": "7d3d583fde042af4947b51fabac3329e",
+        "sha1": "5246e94fd76f8104555667e67bcf0621382117e2",
+        "crc32c": "d5749af1"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-ballast-tray.step",
+      "path": "shared/print-lab/solids/water-ballast-tray.step",
+      "sha256": "5493cdb107ce53119ff82295127c18376f9fa8fbee77df1c34d7f1d6ae6a3ac7",
+      "checksums": {
+        "size": 16370,
+        "md5": "d5e8c949e8c28adfd93aae5d5e2763d3",
+        "sha1": "5cc9374256481fb41e9e5e93e8ecdbca2674058e",
+        "crc32c": "9595f16b"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-ballast-tray.stl",
+      "path": "shared/print-lab/solids/water-ballast-tray.stl",
+      "sha256": "e217ae3611126db8a7cbb2e0bc95feb9be8ddc882b2b9b51fcb94983367ef786",
+      "checksums": {
+        "size": 100684,
+        "md5": "faf88a4ff92e18179d3b7eea29de0360",
+        "sha1": "54d7f88045f443239f14df55a522a6e237789b2b",
+        "crc32c": "295e69d8"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-float-body.step",
+      "path": "shared/print-lab/solids/water-float-body.step",
+      "sha256": "b9f0dc01842fc33fd2f16c547b065836475e5f1bb9b3615c9b10995656dabfb7",
+      "checksums": {
+        "size": 10278,
+        "md5": "420f182ab0a13b5bdbc9f1177542f9a7",
+        "sha1": "8a487422e24547dfc449694c05908ed361098722",
+        "crc32c": "7a1e84a7"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-float-body.stl",
+      "path": "shared/print-lab/solids/water-float-body.stl",
+      "sha256": "f76926f10fbf43b602c2a34a063e7a63a2977f93feaab98536c486e610019ab5",
+      "checksums": {
+        "size": 50284,
+        "md5": "5913b6fd80c59ec36356540cb0710c34",
+        "sha1": "c48b45c662a179ff5c012be11ca13071abd24dbc",
+        "crc32c": "3d15276a"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-float-cap.step",
+      "path": "shared/print-lab/solids/water-float-cap.step",
+      "sha256": "29ad7236d868e4cc7ca4a7738d9cab0aa1c066a2198e6a0f51520c31bdd6a150",
+      "checksums": {
+        "size": 21405,
+        "md5": "9cebbcff0acc12657009aad9235ec126",
+        "sha1": "7c9f90432b94b4baffc910a663ae718c4299c805",
+        "crc32c": "c39d1356"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-float-cap.stl",
+      "path": "shared/print-lab/solids/water-float-cap.stl",
+      "sha256": "66f9a35933d9ad9075574dc582faaa6bd874ed8836244010566f7ca6f4483446",
+      "checksums": {
+        "size": 126084,
+        "md5": "56c5ac0dcb1f96c3131744480191c50f",
+        "sha1": "f5b3e4d6bfb02b5f338d2f6d8adceb69a55f4102",
+        "crc32c": "067ae3b1"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-stem-coupon.step",
+      "path": "shared/print-lab/solids/water-stem-coupon.step",
+      "sha256": "8c198944a3e1f25b2e4ffffd5c112156f971b450569d94980082d6e29ce975d8",
+      "checksums": {
+        "size": 66738,
+        "md5": "c433d24e7493529ce38d101f6361ec16",
+        "sha1": "1ac59f0a0315a69d90dc0a29d4feb53aa5b400fb",
+        "crc32c": "f4a0a467"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-stem-coupon.stl",
+      "path": "shared/print-lab/solids/water-stem-coupon.stl",
+      "sha256": "2233ce9253d52f98803194f33eabf2e7e34a5624557c65c303279888b9ca6b92",
+      "checksums": {
+        "size": 253684,
+        "md5": "e48abe11ccbee07673672bd052a64a87",
+        "sha1": "ea9e5f4bccc7c4d4e66b69ac348ba0b1621a9df5",
+        "crc32c": "8433846f"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-stem-jig.step",
+      "path": "shared/print-lab/solids/water-stem-jig.step",
+      "sha256": "6d08bd008c3cf70983ee736ca116f076c9d4689dcb5629271336cde50b8ec5ac",
+      "checksums": {
+        "size": 89563,
+        "md5": "1628a7b3f3d65d2cc3837cbe698cfa21",
+        "sha1": "84d73c3bc58610c207333fd6af7e50655c16d0a8",
+        "crc32c": "33698faf"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/water-stem-jig.stl",
+      "path": "shared/print-lab/solids/water-stem-jig.stl",
+      "sha256": "91ff56d1b6fda16b7af57883fcd0d1156006eb52ce58bbe44083740c97045145",
+      "checksums": {
+        "size": 155784,
+        "md5": "9a7856cfacf493f07bc5997c452ded63",
+        "sha1": "9541b4129a3dc9d5e5ecdb9f23eccbd56b6cbfce",
+        "crc32c": "723bdb44"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wing-post-comb.step",
+      "path": "shared/print-lab/solids/wing-post-comb.step",
+      "sha256": "d10f32d06300d0228a09454c343d563abdcf8d1b5abaf06adba46b074643822c",
+      "checksums": {
+        "size": 99951,
+        "md5": "fe377f9004f64983fbc43645fcb0ebf3",
+        "sha1": "04ac8c6bf23c81e8b7d780ee534954424e6cba8d",
+        "crc32c": "10550804"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wing-post-comb.stl",
+      "path": "shared/print-lab/solids/wing-post-comb.stl",
+      "sha256": "b8cfdaff9e8d6a122f4a7d06a7a4b493993c70cf8440b43ea00baa9f66fce230",
+      "checksums": {
+        "size": 54884,
+        "md5": "f9fbfdd219a1ea1b788ae9212271894b",
+        "sha1": "41b25f25944078388ba15e0995efd7ea47cdec40",
+        "crc32c": "2a1fc2b2"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wing-rib-template.step",
+      "path": "shared/print-lab/solids/wing-rib-template.step",
+      "sha256": "f312c1cd24eda213d8140196e5bf60882909a2654e6aff41b848a7f1af5e2060",
+      "checksums": {
+        "size": 282948,
+        "md5": "cc9e2cd9396e2fd23be899b6a2a80cd3",
+        "sha1": "ecc180081882090e69ec676cded9624a32df7d26",
+        "crc32c": "fee56208"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wing-rib-template.stl",
+      "path": "shared/print-lab/solids/wing-rib-template.stl",
+      "sha256": "0aaf725071683e96769fa40e64cc1467944f39a12fe47455564e68bb5a075b0a",
+      "checksums": {
+        "size": 39684,
+        "md5": "c71411eb84fe0a0ee46e6f3e66798074",
+        "sha1": "957b4b0de4a72f762c825803f8d66f444bfe8efa",
+        "crc32c": "1ce955fc"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wing-tip-pattern.step",
+      "path": "shared/print-lab/solids/wing-tip-pattern.step",
+      "sha256": "4a36671d039a34a1f5ce55f140912c1cc9371e81d78bfb7484609e65f7e4416a",
+      "checksums": {
+        "size": 61869,
+        "md5": "56acb74c2ff1b26620ec168291b565b4",
+        "sha1": "3ecdabdbb1b0c92cd5d97ea6df41f9cce99dc944",
+        "crc32c": "81214e69"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wing-tip-pattern.stl",
+      "path": "shared/print-lab/solids/wing-tip-pattern.stl",
+      "sha256": "55211189d35c27625b7b00af0dc98f449b7e0e55ef1f28fe2f52eb94e7b5dd4d",
+      "checksums": {
+        "size": 28284,
+        "md5": "509cea9e461e049da4f5c6c5d8cca110",
+        "sha1": "76bffc4d211a0d404a59b7c213310f34f8c7300a",
+        "crc32c": "c9462e15"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wright-tip-block.step",
+      "path": "shared/print-lab/solids/wright-tip-block.step",
+      "sha256": "6d25d46803e46331656cb169639bd58d69b2f676a122b3dfcf833bbfe59b2a65",
+      "checksums": {
+        "size": 75253,
+        "md5": "fe92921380e5a0eb6d3a351ae4866946",
+        "sha1": "9c97025d13ca584b2dceca05a9da8183a716d92c",
+        "crc32c": "d7977f45"
+      }
+    },
+    {
+      "id": "generated/shared/print-lab/solids/wright-tip-block.stl",
+      "path": "shared/print-lab/solids/wright-tip-block.stl",
+      "sha256": "c9e0e352e614bdbce7ac3df572fb15319d1d5d9bab2c967338a9716eab9d9b7f",
+      "checksums": {
+        "size": 28884,
+        "md5": "9f3505e35a372727a04f4f3a9c63be37",
+        "sha1": "5c53c5c3848fe95349bcbcd75ddb34731230f322",
+        "crc32c": "1081d256"
+      }
+    }
+  ]
+}

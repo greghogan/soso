@@ -1,0 +1,15 @@
+{
+  "generated_illustrations": [
+    {
+      "path": "assets/illustrations/explore-strata.jxl",
+      "sha256": "9a9d3d1d737696e5e14b160aed6041f443299e8cd435b84f44c1145c0a6449ff",
+      "created": "2026-12-11",
+      "generator": "OpenAI image generation",
+      "reference_inputs": [],
+      "prompt": "Create one landscape 3:2 full bleed illustration for a high-end science textbook, no text or marks. A geological landscape, a cliff face in late afternoon sun revealing an unambiguous angular unconformity. A horizontal erosion boundary across the middle of the cliff cuts cleanly across the tops of steeply inclined, planar parallel lower beds of alternating dark charcoal shale and warm tan sandstone, all dipping toward the right. Higher layers are entirely flat horizontal parallel reddish sandstone strata resting on the older tilted layers. See beds head-on, the outcrop fills most of the frame. Small blue sky above and a few sparse dry shrubs and fallen blocks below. No folds. Elegant precise painted natural history realism, luminous directional light, atmospheric depth, subtly textured true materials, refined limited palette of deep petrol shadow, teal and warm ochre sun, crystal clear structural edges, meticulous focal detail. Compose a unified specific scene all the way to the edges. No letters, captions, charts, border, frame, arrows, humans, numbers, logo or watermark.",
+      "modifications": "Lossless JPEG XL master. Matched decoded RGB bytes against the generated PNG. Numbered links are separate print and web overlays.",
+      "use": "Conceptual outcrop. Assume the beds started level and have not overturned.",
+      "visual_review": "2026-12-11. Examined the full source at 1536 × 1024. Use the schematic for reasoning about relationships only."
+    }
+  ]
+}

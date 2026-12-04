@@ -1,0 +1,41 @@
+{
+  "name": "Code Craze B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "study.json",
+      "Study guide",
+      "Trace Python programs, test the output contract and interpret AI and cryptography questions."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/cover.svg"
+  },
+  "image_led_covers": [
+    "study"
+  ],
+  "cover_questions": {
+    "study": "What happens on the next line?"
+  },
+  "cover_purposes": {
+    "study": "Trace each state change. Test a boundary case before you submit."
+  },
+  "models": [
+    {
+      "title": "Quiz, trace and coding lab",
+      "path": "interactives/practice.html",
+      "description": "Try an original timed quiz, inspect program state, and test starter Python scripts on your computer."
+    }
+  ],
+  "compact_print_sources": true,
+  "print_sources_in_columns": true,
+  "introduction": "Trace Python programs, test the output contract and interpret AI and cryptography questions.",
+  "interactive_runtime": "../../../shared/code-craze-2027/runtime",
+  "interactive_rules_reference": "2027 Division B manual, B63, §§2–4",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "Use the offline quiz, trace and coding lab with the downloadable Python practice files."
+  }
+}

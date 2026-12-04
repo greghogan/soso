@@ -1,0 +1,4 @@
+{
+  "station": {"pin_mm": 8, "diametral_play_mm": 0.4},
+  "gauge": {"pin_mm": 8.0, "allowances_mm": [0.0, 0.2, 0.4, 0.6], "pitch_mm": 15.0, "width_mm": 18.0, "head_height_mm": 4.0}
+}

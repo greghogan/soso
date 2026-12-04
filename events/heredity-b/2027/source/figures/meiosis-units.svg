@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="150" viewBox="0 0 700 150">
+<rect x="0" y="0" width="700" height="150" fill="white" stroke="none" rx="0"/>
+<text x="120" y="24" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#243754" text-anchor="middle" font-weight="700">After S phase</text>
+<text x="346" y="24" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#243754" text-anchor="middle" font-weight="700">After meiosis I</text>
+<text x="570" y="24" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#243754" text-anchor="middle" font-weight="700">After meiosis II</text>
+<path d="M208 75H229 M222 68L229 75L222 82 M445 75H466 M459 68L466 75L459 82" fill="none" stroke="#526271" stroke-width="2" />
+<rect x="61" y="47" width="118" height="68" fill="#f6f9f8" stroke="#243754" rx="32"/>
+<rect x="287" y="47" width="52" height="68" fill="#f6f9f8" stroke="#243754" rx="24"/>
+<rect x="350" y="47" width="52" height="68" fill="#f6f9f8" stroke="#243754" rx="24"/>
+<path d="M90 64L106 99 M106 64L90 99" fill="none" stroke="#243754" stroke-width="5" stroke-linecap="round"/>
+<path d="M134 64L150 99 M150 64L134 99" fill="none" stroke="#276957" stroke-width="5" stroke-linecap="round"/>
+<path d="M305 64L321 99 M321 64L305 99" fill="none" stroke="#243754" stroke-width="5" stroke-linecap="round"/>
+<path d="M368 64L384 99 M384 64L368 99" fill="none" stroke="#276957" stroke-width="5" stroke-linecap="round"/>
+<rect x="489" y="53" width="34" height="54" fill="#f6f9f8" stroke="#243754" rx="16"/>
+<path d="M506 66V94" fill="none" stroke="#243754" stroke-width="5" stroke-linecap="round"/>
+<rect x="531" y="53" width="34" height="54" fill="#f6f9f8" stroke="#243754" rx="16"/>
+<path d="M548 66V94" fill="none" stroke="#243754" stroke-width="5" stroke-linecap="round"/>
+<rect x="573" y="53" width="34" height="54" fill="#f6f9f8" stroke="#243754" rx="16"/>
+<path d="M590 66V94" fill="none" stroke="#276957" stroke-width="5" stroke-linecap="round"/>
+<rect x="615" y="53" width="34" height="54" fill="#f6f9f8" stroke="#243754" rx="16"/>
+<path d="M632 66V94" fill="none" stroke="#276957" stroke-width="5" stroke-linecap="round"/>
+<text x="120" y="139" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#526271" text-anchor="middle" font-weight="400">2 chromosomes per cell</text>
+<text x="346" y="139" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#526271" text-anchor="middle" font-weight="400">1 duplicated per cell</text>
+<text x="570" y="139" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#526271" text-anchor="middle" font-weight="400">1 chromosome per cell</text>
+<text x="78" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">A</text>
+<text x="163" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">a</text>
+<text x="303" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">A</text>
+<text x="366" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">a</text>
+<text x="496" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">A</text>
+<text x="538" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">A</text>
+<text x="580" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">a</text>
+<text x="622" y="62" font-family="DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" fill="#243754">a</text>
+</svg>

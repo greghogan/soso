@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "id": "BOT-C-RULE",
+      "title": "2027 Division C Rules Manual",
+      "author": "Science Olympiad",
+      "url": "https://www.soinc.org/rules-2027",
+      "locator": "C13",
+      "note": "Competition scope, team reference allowance and possible assessment formats."
+    },
+    {
+      "id": "BOT-C-CORDGRASS",
+      "title": "Cordgrass cytotypes under drought and elevated carbon dioxide",
+      "author": "Dirk Granse and colleagues",
+      "url": "https://doi.org/10.1594/PANGAEA.973270",
+      "locator": "Greenhouse experiment, total biomass and donor fields",
+      "note": "Observed ramet biomass from three donors per cytotype and treatment cell. Data are CC BY 4.0."
+    },
+    {
+      "id": "BOT-C-HORT",
+      "title": "Planting bulbs, tubers and rhizomes",
+      "author": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-bulbs-tubers-and-rhizomes",
+      "note": "Diagnostic storage organs and their different structures."
+    },
+    {
+      "id": "BOT-C-AQUA",
+      "title": "Seaweed Aquaculture",
+      "author": "NOAA Fisheries",
+      "url": "https://www.fisheries.noaa.gov/national/aquaculture/seaweed-aquaculture",
+      "note": "Seaweed products, culture contexts and nutrient uptake."
+    },
+    {
+      "id": "BOT-C-WETLAND",
+      "title": "Tracking the fate of nitrate through pulse-flow wetlands",
+      "author": "U.S. Geological Survey and study authors",
+      "url": "https://www.usgs.gov/publications/tracking-fate-nitrate-through-pulse-flow-wetlands-a-mesocosm-scale-15n-enrichment",
+      "note": "Pulse-flow wetland tracer distinguishes temporary assimilation from gaseous loss."
+    },
+    {
+      "id": "BOT-C-STABILITY",
+      "title": "Biodiversity and ecosystem stability in a decade-long grassland experiment",
+      "author": "David Tilman, Peter Reich and Johannes Knops",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16738658/",
+      "note": "Plot species richness and aboveground biomass stability across years."
+    },
+    {
+      "id": "BOT-C-GINSENG",
+      "title": "Asian Ginseng",
+      "author": "National Center for Complementary and Integrative Health",
+      "url": "https://www.nccih.nih.gov/health/asian-ginseng",
+      "note": "Comparison of traditional uses, limited trial evidence and possible interactions."
+    },
+    {
+      "id": "BOT-C-PIGMENTS",
+      "title": "Arabidopsis flavonoid mutants are hypersensitive to UV-B irradiation",
+      "author": "J. Li and colleagues",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC160260/",
+      "note": "Comparisons of plant phenolic profiles and UV-B sensitivity in research lines."
+    }
+  ]
+}

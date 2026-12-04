@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "id": "JC-RULES",
+      "title": "2027 Division C Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "C70–C72, Junkyard Challenge C"
+    },
+    {
+      "id": "JC-CORRECTIONS",
+      "title": "Official 2027 rules corrections",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "author": "Science Olympiad",
+      "locator": "September 22, rules 5.a.v.(2) and 5.b.v.(5)"
+    },
+    {
+      "id": "JC-TRIAL",
+      "title": "2027 featured trials",
+      "url": "https://www.soinc.org/learn/trial-events",
+      "author": "Science Olympiad",
+      "locator": "Featured trial listing"
+    },
+    {
+      "id": "JC-WI-FAQ",
+      "title": "Wisconsin Junkyard Challenge FAQ",
+      "url": "https://docs.google.com/document/d/1iaoynAJWWR-wYXn6QNUT8NoovvoHrAH__0xl5v5KIFs/edit?usp=sharing",
+      "author": "Wisconsin Science Olympiad",
+      "locator": "2027 Division C, questions 1 through 4",
+      "note": "State organizer guidance on device parts, tools and permitted preparation; no Category 2 equation."
+    },
+    {
+      "id": "JC-EYE",
+      "title": "Eye protection policy",
+      "url": "https://www.soinc.org/eye-protection",
+      "author": "Science Olympiad",
+      "locator": "Category B impact protection"
+    },
+    {
+      "id": "JC-HIST",
+      "title": "National Junkyard Challenge archive",
+      "url": "https://www.soinc.org/junkyard-challenge-c",
+      "author": "Science Olympiad",
+      "locator": "2009 balance and coin challenge packets and scoresheets"
+    },
+    {
+      "id": "JC-MINT",
+      "title": "Coin specifications",
+      "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications",
+      "author": "United States Mint",
+      "locator": "Circulating dime, nickel and quarter dimensions and nominal masses"
+    },
+    {
+      "id": "JC-WEAR",
+      "title": "Alternative metals study",
+      "url": "https://www.usmint.gov/content/dam/usmint/reports/ctcr-alternative-metals-study-2012-08-31.pdf#page=107",
+      "author": "United States Mint",
+      "locator": "Table 2-35, mean weight changes in a wear test"
+    },
+    {
+      "id": "JC-TORQUE",
+      "title": "Examples of static equilibrium",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "author": "OpenStax",
+      "locator": "University Physics Volume 1, example 12.3, The Torque Balance"
+    },
+    {
+      "id": "JC-TOOLS",
+      "title": "Building and tools policy",
+      "url": "https://www.soinc.org/building-and-tools-policy",
+      "author": "Science Olympiad",
+      "locator": "Student construction and tool-use policy"
+    },
+    {
+      "id": "JC-PRECISION",
+      "title": "Significant figures policy",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/SO%20SIGNIFICANT%20FIGURES%20FINAL12-5-12.pdf",
+      "author": "Science Olympiad",
+      "locator": "Recording precision and rounding conventions"
+    }
+  ]
+}

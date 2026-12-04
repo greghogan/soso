@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="274" viewBox="0 0 720 274" role="img"><title>Sequential positions stay in order as one chain bends</title>
+<text x="19.00" y="26.00" text-anchor="start" fill="#163648" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="700">PRIMARY ORDER</text>
+<polyline points="75.00,84.00 176.00,84.00 277.00,84.00 378.00,84.00 479.00,84.00" fill="none" stroke="#163648" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="19.00" y="155.00" text-anchor="start" fill="#163648" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="700">THE SAME CHAIN BENT</text>
+<polyline points="78.00,213.00 180.00,178.00 285.00,178.00 374.00,213.00 489.00,212.00" fill="none" stroke="#163648" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="75.00" cy="84.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="75.00" y="89.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">1</text>
+<circle cx="176.00" cy="84.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="176.00" y="89.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">2</text>
+<circle cx="277.00" cy="84.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="277.00" y="89.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">3</text>
+<circle cx="378.00" cy="84.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="378.00" y="89.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">4</text>
+<circle cx="479.00" cy="84.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="479.00" y="89.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">5</text>
+<text x="50.00" y="90.00" text-anchor="end" fill="#163648" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">N</text>
+<text x="504.00" y="90.00" text-anchor="start" fill="#163648" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">C</text>
+<circle cx="78.00" cy="213.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="78.00" y="218.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">1</text>
+<circle cx="180.00" cy="178.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="180.00" y="183.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">2</text>
+<circle cx="285.00" cy="178.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="285.00" y="183.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">3</text>
+<circle cx="374.00" cy="213.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="374.00" y="218.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">4</text>
+<circle cx="489.00" cy="212.00" r="14" fill="#dcefeb" stroke="#163648" stroke-width="2"/>
+<text x="489.00" y="217.00" text-anchor="middle" fill="#163648" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700">5</text>
+<text x="53.00" y="219.00" text-anchor="end" fill="#163648" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">N</text>
+<text x="514.00" y="218.00" text-anchor="start" fill="#163648" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">C</text>
+<text x="564.00" y="84.00" text-anchor="start" fill="#163648" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700">Sequence</text>
+<text x="564.00" y="113.00" text-anchor="start" fill="#163648" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400">1 → 2 → 3 → 4 → 5</text>
+<text x="564.00" y="200.00" text-anchor="start" fill="#163648" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400">Order retained.</text>
+<text x="564.00" y="227.00" text-anchor="start" fill="#163648" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400">Positions move.</text>
+</svg>

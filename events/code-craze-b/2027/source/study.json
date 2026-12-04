@@ -1,0 +1,381 @@
+{
+  "lessons": [
+    {
+      "id": "cc-event-b",
+      "chapter": "Trace algorithms and program state",
+      "title": "Prepare for three different kinds of performance",
+      "deck": "The current Division B course teaches programming, AI, cryptography and Python through functions and exceptions.",
+      "panels": [
+        [
+          "Match the activity to the scoring signal",
+          "A gamified quiz can count accuracy and response time against the other teams. Individual quizzes measure accuracy, and the coding or debugging work may be assessed by an autograder or volunteer. The high total wins. National rules use the gamified time ranking for ties and leave section point weights to the competition module."
+        ],
+        [
+          "Plan around one device",
+          "Up to two students work on the supervisor’s CodeHS competition URL in about 50 minutes. Bring one Chrome-capable device unless the supervisor directs otherwise. One mouse and one keyboard may be brought, wired or wireless. Use only permitted, supplied resources. Copying unauthorized code can disqualify the team. Learning about AI in the practice module gives you no permission to use an AI tool during competition."
+        ],
+        [
+          "Update a 2026 rehearsal",
+          "In 2026 each participant brought a laptop and the rules described three equally weighted sections with suggested times. The 2027 rules call for one device per team and total points, and they give the annual practice module authority for topic scope. Check the division’s current sponsor course and the organizer’s instructions before assuming a particular stage or language."
+        ]
+      ],
+      "question": "Which activity rewards a faster correct response, and how does the national rule use that activity to resolve a tie?",
+      "answer": "The gamified quiz is the section that uses relative timing. The tiebreak uses its time ranking. An individual accuracy-only quiz does not acquire a time bonus because your team submitted quickly.",
+      "sources": [
+        "CC-RULES",
+        "CC-TRIALS",
+        "CC-COURSE",
+        "CC-HISTORICAL"
+      ]
+    },
+    {
+      "id": "cc-robot",
+      "chapter": "Trace algorithms and program state",
+      "title": "Trace a robot’s complete state",
+      "deck": "A move changes the position. A turn changes the heading. A condition can depend on both.",
+      "panels": [
+        [
+          "Track a small grid",
+          "Let rows increase downward and columns to the right. A robot at (2, 2) faces east. Its first move reaches (2, 3). A left turn points it north. Moving north now reaches (1, 3). Keep a separate record of the position, heading and items carried. Mark whether the test occurs before a move or after it."
+        ],
+        [
+          "Decompose a repeating task",
+          "For an L-shaped route with two straight corridors, define a procedure that advances while the front is clear. After the first corridor, turn left once and apply the same procedure. If you call the detector at the first blocked cell, ensure the robot is still at the last legal position. Loops end when the condition changes, so identify which action makes that happen."
+        ],
+        [
+          "Check a condition after a heading change",
+          "A robot that tests front clearance after turning is sensing a different adjacent cell. Suppose east is blocked and north is open. A left turn may make a previously false condition true without changing the location. In the illustration the walls are outside the board. A boundary test must precede a move that could hit one."
+        ]
+      ],
+      "question": "Starting at (1, 1) facing north, a robot turns left three times and moves one cell. Columns increase east and no intervening cell is blocked. What is its final position and direction?",
+      "answer": "Three left turns take north → west → south → east. The move leaves the row at 1 and increases the column to 2, so it ends at (1, 2), facing east.",
+      "sources": [
+        "CC-COURSE",
+        "CC-CONTROL"
+      ],
+      "figure": {
+        "file": "assets/diagrams/robot.svg",
+        "alt": "Track direction when the robot turns at (2, 3) and faces its next cell.",
+        "caption": "Track direction when the robot turns at (2, 3) and faces its next cell.",
+        "after_panel": 1,
+        "width_pt": 490,
+        "print_width_pt": 490
+      }
+    },
+    {
+      "id": "cc-input",
+      "chapter": "Turn an input contract into Python",
+      "title": "Follow the data type from input to output",
+      "deck": "Code may be syntactically valid and still use the wrong operation or print the wrong format.",
+      "panels": [
+        [
+          "Convert at the boundary",
+          "Python input supplies text with its trailing newline removed. Parse integer data with <code>int</code>. With two entered values of 7 and 4, joining the raw strings produces 74, while adding the converted integers produces 11. Read the contract to decide whether spaces, a prompt, label or extra newline belong in the output."
+        ],
+        [
+          "Worked example · compute full packs and remaining units",
+          "This program reads an inventory count and reports full packs of four and left-over units.<program>\nquantity = int(input())\nfull_packs = quantity // 4\nleft_over = quantity % 4\nprint(full_packs, left_over)\n</program>For input 15, the printed line is <code>3 3</code>. Integer floor division gives 3 full packs and the remainder has the same units as the input count."
+        ],
+        [
+          "Choose numeric comparisons deliberately",
+          "Ordinary division produces a floating-point number. Floor division rounds downward, and the remainder matches the division identity. For negative integers, <code>-3 // 2</code> is −2 and <code>-3 % 2</code> is 1. Python’s binary floating-point can approximate decimal fractions. Follow the stated rounding or output precision and round only where requested."
+        ]
+      ],
+      "question": "There are 27 tickets. Why can an autograder reject the printed line “full=6 left=3” when the expected line is “6 3”?",
+      "answer": "It is a different output string. Both values are mathematically right, but the output contract requires just the numbers in order, separated by a space.",
+      "sources": [
+        "CC-PYTHON",
+        "CC-CONTROL"
+      ]
+    },
+    {
+      "id": "cc-branches",
+      "chapter": "Turn an input contract into Python",
+      "title": "Put the boundary case inside the right branch",
+      "deck": "Each branch represents a set of inputs. Choose representative, boundary and just-outside examples.",
+      "panels": [
+        [
+          "Read a condition as a set",
+          "For valid readings from 0 to 100 inclusive, both bounds must hold. Python can express that as <code>0 <= reading <= 100</code> regardless of the order in which readings arrive. Combining the bounds with or would incorrectly accept every number. An if/elif chain stops after the first true branch, so test narrow cases first when they overlap broad cases."
+        ],
+        [
+          "Worked example · distinguish the top two bands",
+          "The threshold of 80 includes 80. A test of 79, 80 and 81 confirms the intended edge.<program>\nif score >= 80:\n    print(\"advanced\")\nelif score >= 50:\n    print(\"practice\")\nelse:\n    print(\"retry\")\n</program>"
+        ],
+        [
+          "Use the detector without a duplicate effect",
+          "Two independent if statements can both run. A score of 95 satisfies both thresholds. Separate conditions are useful when effects can coexist. Use an exclusive chain if the task expects one label. Short-circuit operators can also protect a later expression. Check that a divisor is nonzero before attempting the division in a compound condition."
+        ]
+      ],
+      "question": "Predict the output for score 80 if the <code>elif</code> is incorrectly changed to a second <code>if</code> and the other lines remain in place.",
+      "answer": "It prints advanced and then practice, each on a new line. The score satisfies both independent conditions. The else belongs to the second if, so retry is absent.",
+      "sources": [
+        "CC-CONTROL",
+        "CC-PYTHON"
+      ]
+    },
+    {
+      "id": "cc-loops",
+      "chapter": "Turn an input contract into Python",
+      "title": "Choose the loop endpoint and maintain a sum",
+      "deck": "Decide what the loop will process and what each accumulated value means after one more item.",
+      "panels": [
+        [
+          "Trace the invariant",
+          "An invariant is a relationship true each time control returns to the loop boundary. With an accumulated sum, total represents the sum of the numbers already processed. A zero initial value satisfies that definition before any data. A loop over <code>range(1, 5)</code> processes 1, 2, 3 and 4. A count of zero can skip the entire body."
+        ],
+        [
+          "Worked example · skip negative probe readings",
+          "For inputs 8, −3, 0 and 6, the total is 14. Zero is a valid contribution and the negative reading is skipped.<program>\ntotal = 0\nfor _ in range(4):\n    reading = int(input())\n    if reading < 0:\n        continue\n    total += reading\nprint(total)\n</program>"
+        ],
+        [
+          "Decide what ends the loop",
+          "Break leaves the innermost loop. Continue starts its next iteration. A while loop controlled by an input sentinel must read a new value along each continuing path. If you skip invalid data before updating a loop variable, a repeating invalid value can trap the computation. For nested loops, write which loop repeats fastest and test a one-row example."
+        ]
+      ],
+      "question": "For inputs 6, −1, 8 and 2, predict the total if the continue is replaced with break.",
+      "answer": "The total is 6. The second input ends the loop and the last two readings never reach the accumulation.",
+      "sources": [
+        "CC-CONTROL"
+      ],
+      "model": {
+        "path": "interactives/practice.html#trace",
+        "label": "Trace a working loop one reading at a time"
+      }
+    },
+    {
+      "id": "cc-sentinel",
+      "chapter": "Turn an input contract into Python",
+      "title": "Give every continuing path a fresh input",
+      "deck": "An input sentinel belongs to the control protocol. Decide whether it can also be a valid data value.",
+      "panels": [
+        [
+          "Plan the update before the first iteration",
+          "If a stream can contain any integer, reserve a nonnumeric word such as END as its terminator. Read the raw string, test the sentinel, then convert a data item. Testing after conversion would attempt to parse END and raise an exception. If an error can be skipped, update the input before the next condition check."
+        ],
+        [
+          "Worked example · count readings including zero",
+          "The stream contains integer lines followed by END. Here zero passes the predicate and increments the count.<program>\ncount = 0\nwhile True:\n    item = input()\n    if item == \"END\":\n        break\n    reading = int(item)\n    if reading < 0:\n        continue\n    count += 1\nprint(count)\n</program>For 2, −1, 0 and END on separate lines, the program prints 2. An END on the first line prints 0."
+        ],
+        [
+          "Distinguish empty from missing",
+          "An empty stream ended by the sentinel and a broken stream missing the sentinel have different contracts. With guaranteed END, no extra handling is necessary. If end-of-file is also permitted, specify and test how the program responds. An explicit condition protects against silently discarding zero or counting the sentinel as a measurement."
+        ]
+      ],
+      "question": "If <code>item = input()</code> is moved before the loop and omitted from the loop body, what happens when the first data line is −1?",
+      "answer": "The unchanged item is parsed as −1 again and again. Continue skips the addition and returns control to the start with the same item. Reading a fresh item before every attempted iteration avoids that trap.",
+      "sources": [
+        "CC-CONTROL",
+        "CC-ERRORS"
+      ]
+    },
+    {
+      "id": "cc-function",
+      "chapter": "Turn an input contract into Python",
+      "title": "Separate a reusable calculation from display",
+      "deck": "A function input is the caller’s argument. Its return value can be used in another calculation or passed to an autograder.",
+      "panels": [
+        [
+          "Inspect the contract",
+          "From a function signature, identify the number and types of arguments and the promised return value. Function-local names do not automatically update names outside the function. Use explicit return values for simple reusable calculations. A print in the body creates a display effect. With no executed return statement, the function returns <code>None</code>."
+        ],
+        [
+          "Worked example · compare scores without rounding early",
+          "The <code>ratio</code> function accepts nonnegative earned points and a positive total, and its caller chooses formatting.<program>\ndef ratio(earned, possible):\n    return earned / possible\n\nproportion = ratio(9, 12)\nprint(f\"{proportion:.2f}\")\n</program>"
+        ],
+        [
+          "Handle an exception at the source",
+          "If the input must be a number, catch <code>ValueError</code> close to conversion if the task requires recovery. If the contract guarantees numeric input, unnecessary recovery can obscure a defect. Division by zero raises <code>ZeroDivisionError</code>. Handle a legitimate empty case before division if its output is specified. Keep test types as well as values visible."
+        ]
+      ],
+      "question": "A grader invokes <code>double(7)</code> and expects 14. The function displays 14 and the grader receives None. What small change is required?",
+      "answer": "Return the integer result from the function. Remove the display call unless the specification also calls for one. Check the behavior of any separate caller that wants to display the result.",
+      "sources": [
+        "CC-PYTHON",
+        "CC-CONTROL",
+        "CC-ERRORS"
+      ]
+    },
+    {
+      "id": "cc-debug",
+      "chapter": "Turn an input contract into Python",
+      "title": "Find the first value that disagrees with the contract",
+      "deck": "A test case is most informative when it separates two possible causes.",
+      "panels": [
+        [
+          "Identify the failure class",
+          "A parser error prevents execution. A runtime error stops on an executed operation. A logic error can finish and print an incorrect answer. Handle the reported exception at its originating line before changing later logic. When a branch is never entered, verify the exact input value and predicate."
+        ],
+        [
+          "Worked example · catch an omitted upper endpoint",
+          "Suppose a function should include every whole number from 1 through n. The body looks plausible until you test n = 1.<program>\ndef total_through(n):\n    total = 0\n    for value in range(1, n):\n        total += value\n    return total\n</program>It returns 0 when n = 1 because the upper bound is excluded. Expanding the stop to n + 1 fixes the first discrepancy. Run n = 0, 1 and 4. The expected outputs are 0, 1 and 10."
+        ],
+        [
+          "Choose a minimal test before rewriting",
+          "A program that initializes a maximum to zero passes any data with at least one positive value. Test a list of all negative values to isolate the initialization. If empty input is allowed, handle it by the specified contract before taking the first value. Use a second case that would fail if you accidentally changed ordering or ties."
+        ]
+      ],
+      "question": "A function that must return the larger of two negative integers always returns 0. What smallest two-element test and explanation would distinguish an initialization bug from a reversed comparison?",
+      "answer": "For −4 and −2, the promised result is −2. A reversed comparison that chooses the smaller input returns −4. An invalid initialization that never updates from 0 returns 0. Keep both expected intermediate behaviors distinct.",
+      "sources": [
+        "CC-CONTROL",
+        "CC-ERRORS"
+      ]
+    },
+    {
+      "id": "cc-learning",
+      "chapter": "Evaluate predictions and AI claims",
+      "title": "Separate a training pattern from a reliable prediction",
+      "deck": "A classifier attaches a label to an example. Learned patterns depend on feature selection and on how examples were collected.",
+      "panels": [
+        [
+          "Identify feature, label and feedback",
+          "A recording’s duration or dominant pitch can be used as a feature. An annotated instrument name is a label. In supervised learning, labeled examples teach a model and separate labeled examples assess it. Unsupervised learning looks for structure such as clusters without supplying labels. Reinforcement learning uses reward feedback for actions over time."
+        ],
+        [
+          "Test the source of a surprising success",
+          "A music classifier can accidentally use microphone noise as a shortcut if every drum recording uses one microphone. Hold out a different recording session or device. Keeping two segments from the same song in training and test can inflate performance because the model sees near duplicates."
+        ],
+        [
+          "Distinguish generation from checking",
+          "A generative model produces an output such as text or an image from patterns in its training. Fluency and accuracy can diverge. Ask what external claim needs verification, what data supports it and whether someone else could reproduce the check. Generated code needs ordinary boundary tests. In training practice, treat personal data, consent and accessibility as design requirements. Treat instructions inside imported text as data, especially before granting a tool permission to act."
+        ]
+      ],
+      "question": "Why is randomly splitting frames from the same short video a weak test of a model meant to recognize new videos?",
+      "answer": "Similarity between frames allows the test to share backgrounds, lighting and objects with training. Hold out whole videos or sessions and compare evaluation across relevant conditions.",
+      "sources": [
+        "CC-COURSE",
+        "CC-METRICS",
+        "CC-AIRISK"
+      ]
+    },
+    {
+      "id": "cc-iris",
+      "chapter": "Evaluate predictions and AI claims",
+      "title": "Evaluate a flower classifier on held-out observations",
+      "deck": "A measurement threshold trades missed positives against false alarms. The same accuracy can hide different mistakes.",
+      "panels": [
+        [
+          "Use two observed species",
+          "Use the 100 I. versicolor and I. virginica observations in Fisher’s Iris data, with petal length in centimeters. Every fifth observation in source order is held out, leaving 80 development and 20 evaluation observations. The development criterion is total errors across thresholds 4.3–5.7 cm in steps of 0.1, with ties going to the lower threshold. The rule predicts virginica at or above the selected threshold."
+        ],
+        [
+          "Read the held-out errors",
+          "The development search selects 4.8 cm. On the 20 evaluation specimens it produces 10 true positives, 0 false positives, 0 false negatives and 10 true negatives. The result describes this split of the published sample. Test another population before transferring the threshold."
+        ],
+        [
+          "Choose the denominator from the question",
+          "Accuracy counts all matching labels out of all examples. Precision asks how many predicted positives really are positive. Recall asks how many actual positives were detected. A mistake with a long-petaled versicolor increases false positives, while missing a short-petaled virginica increases false negatives. Raise the threshold if false alarms cost more and check how many detections you lose."
+        ]
+      ],
+      "question": "Compare 4.6 cm, with TP 10, FP 1, FN 0, TN 9, with 5.2 cm, with TP 7, FP 0, FN 3, TN 10. Which metric improves when the threshold rises?",
+      "answer": "Precision changes from 10/11 to 7/7, while recall changes from 10/10 to 7/10. The higher threshold accepts fewer false alarms but misses more virginica examples.",
+      "sources": [
+        "CC-IRIS",
+        "CC-METRICS"
+      ],
+      "figure": {
+        "file": "assets/diagrams/iris.svg",
+        "alt": "Fisher’s 20 held-out Iris observations via UCI (CC BY 4.0). Stacked markers represent repeated petal lengths.",
+        "caption": "Fisher’s 20 held-out Iris observations via UCI (CC BY 4.0). Stacked markers represent repeated petal lengths.",
+        "after_panel": 1,
+        "width_pt": 490,
+        "print_width_pt": 490
+      },
+      "model": {
+        "path": "interactives/practice.html#classifier",
+        "label": "Change the threshold on the observed Iris sample"
+      }
+    },
+    {
+      "id": "cc-cipher",
+      "chapter": "Identify the protection a system gives",
+      "title": "Work with a toy cipher and identify what its key does",
+      "deck": "A reversible mapping changes a message into ciphertext. The key tells the two parties which mapping to apply.",
+      "panels": [
+        [
+          "Contrast a Caesar shift with modern protection",
+          "Number A through Z from 0 through 25. For a shift of 5, J’s position 9 becomes 14, O. A shift can wrap around the end. Apply modulo 26 after adding the key to encrypt. To decrypt, subtract the same key before taking the remainder. This is a toy cipher with only 26 shifts, including identity."
+        ],
+        [
+          "Follow several letters across the boundary",
+          "With shift 5, W is 22 and becomes 27 modulo 26, or B. Applying the same shift letter by letter changes WAVE to BFAJ. Recover W by reading B as 1, subtracting 5 and taking the nonnegative remainder 22. Symbols outside the specified alphabet stay as written if the activity defines that behavior."
+        ],
+        [
+          "Name the goal before choosing a tool",
+          "Confidentiality is about keeping content private. An integrity check detects change. Authentication establishes the identity or origin claimed by a sender or system. A toy shift is a way to practice representing messages and reasoning about keys. Modern confidentiality uses vetted algorithms and proper key management."
+        ]
+      ],
+      "question": "Under shift 5, what is the ciphertext for ZEBRA? What operation recovers Z from its first ciphertext letter?",
+      "answer": "EJGWF. Z at 25 moves to 30 modulo 26, or E at 4. Subtract 5 from 4 and take modulo 26 to recover 25.",
+      "sources": [
+        "CC-CRYPTO",
+        "CC-COURSE"
+      ]
+    },
+    {
+      "id": "cc-authentication",
+      "chapter": "Identify the protection a system gives",
+      "title": "Distinguish encryption, hashing, signatures and authentication",
+      "deck": "The same file can be encrypted for privacy and separately checked for origin or integrity.",
+      "panels": [
+        [
+          "Match the goal to a key arrangement",
+          "Symmetric encryption uses a shared secret. Public-key systems use a key pair and support roles such as establishing shared session keys or signing. A common arrangement uses a public key to check the server’s handshake signature and then uses symmetric keys to protect application data."
+        ],
+        [
+          "Compare a fingerprint with proof of origin",
+          "A cryptographic hash maps data to a fixed-size digest for a chosen algorithm. A digest comparison can check whether bytes match an authenticated expected value. A digest supplied alongside the same untrusted file does not prove origin. A digital signature binds a verification key to a signed message. Verify which entity controls that key and whether the signer is trusted for the task."
+        ],
+        [
+          "Read a certificate and authentication factors",
+          "A certificate can bind a domain name to a public key under a trust chain. A valid connection also requires the matching identity and validity conditions. Authentication factors include things a user knows, has or is. A password and a second password remain one factor category. Pairing a memorized password with a security key uses two categories."
+        ]
+      ],
+      "question": "A file and its checksum are received from the same unauthenticated source. What additional evidence would help verify the publisher and why?",
+      "answer": "Obtain a trusted digest separately or verify a signature using a trusted publisher key. Recomputing a matching checksum from the same channel only establishes consistency with what that channel claimed.",
+      "sources": [
+        "CC-CRYPTO",
+        "CC-TLS",
+        "CC-COURSE"
+      ]
+    },
+    {
+      "id": "cc-drill-b",
+      "chapter": "Rehearse quiz, debugging and coding",
+      "title": "Run a Division B mock on one device",
+      "deck": "Practice quick questions, deliberate traces and real code with a single keyboard.",
+      "panels": [
+        [
+          "Choose a rehearsal time budget",
+          "Assign a driver to type and a navigator to trace and propose tests. For a 50-minute practice, use 10 minutes for the quick quiz, 15 for individual quiz and debugging, 20 for the coding tasks and 5 to rerun boundary checks. This timing is a practice choice. During competition follow the supervisor’s module and scoring."
+        ],
+        [
+          "Read the longest-streak specification",
+          "Implement <code>longest_streak(readings, ceiling)</code>. Readings are integers in order. Return the longest number of consecutive readings at or below the ceiling. An empty list returns zero. For [4, 2, 1, 7, 4] at ceiling 4 the result is 3. At a failing value reset the current streak. Track the best separately so a trailing short run does not replace it."
+        ],
+        [
+          "Cross-check a package-count result",
+          "Implement <code>packs_needed(quantity, capacity)</code> for nonnegative quantity and positive capacity. Return the smallest integer number of packs that can hold all units. Check (0, 4), (8, 4), (9, 4), and a quantity too large to represent exactly as a float. Test your functions with the downloadable local Python harness after using the browser quiz. The separate repair exercise counts all qualifying readings, including a reading exactly at zero."
+        ]
+      ],
+      "question": [
+        "At ceiling 6, predict the answer for [7, 6, 6, 7, 4, 8, 2]. Give the values of current and best immediately after the second 7.",
+        "Why would a pack formula that always adds one after floor division fail on (12, 4)? Give a correct integer expression."
+      ],
+      "answer": [
+        "The best streak is 2. The second 7 resets current to 0, while best stays 2. The later qualifying readings are isolated.",
+        "Twelve fits in exactly three packs. Floor division plus one would return four. For positive capacity, add capacity minus one before floor division, or add one to the quotient only when the remainder is nonzero."
+      ],
+      "sources": [
+        "CC-RULES",
+        "CC-CONTROL",
+        "CC-HISTORICAL"
+      ],
+      "model": {
+        "path": "interactives/practice.html#quiz",
+        "label": "Open the Division B timed rehearsal"
+      }
+    }
+  ]
+}

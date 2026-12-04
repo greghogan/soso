@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="312" viewBox="0 0 720 312" role="img"><title>Projected faces and an aligned bore axis</title>
+<text x="24" y="31" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">TOP · XY</text>
+<rect x="104" y="51" width="276" height="101" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="171" cy="101" r="18" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M148 101L194 101" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M171 78L171 124" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="311" cy="101" r="18" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M288 101L334 101" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M311 78L311 124" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="171" cy="101" r="29" fill="none" stroke="#945421" stroke-width="2"/>
+<path d="M171 133L171 214" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M311 133L311 214" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="24" y="208" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">FRONT · XZ</text>
+<rect x="104" y="228" width="276" height="40" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M153 228L153 268" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M189 228L189 268" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M293 228L293 268" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M329 228L329 268" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="420" y="92" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="normal" text-anchor="start">Concentric top circles</text>
+<text x="420" y="118" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="normal" text-anchor="start">share an X–Y axis.</text>
+<text x="420" y="223" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="normal" text-anchor="start">Hidden edges show the</text>
+<text x="420" y="248" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="normal" text-anchor="start">bore below the entry face.</text>
+<path d="M104 289L162 289" stroke="#126365" stroke-width="1.7"/>
+<text x="170" y="295" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">+X</text>
+<path d="M84 266L84 234" stroke="#126365" stroke-width="1.7"/>
+<text x="68" y="226" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">+Z</text>
+</svg>

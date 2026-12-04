@@ -1,0 +1,31 @@
+{
+  "name": "Chemistry Lab C",
+  "year": 2027,
+  "division": "C",
+  "guides": [
+    ["study", "chemistry-lab-study.json", "Study guide", "Connect gas measurements and reaction traces to the models that explain them."]
+  ],
+  "covers": {
+    "study": "source/figures/chemistry-lab-cover.svg"
+  },
+  "compact_print_sources": true,
+  "image_led_covers": ["study"],
+  "cover_questions": {
+    "study": "What can a pressure trace tell you about a reaction?"
+  },
+  "cover_purposes": {
+    "study": "Gas laws, atmospheric observations and the kinetics behind a measured signal."
+  },
+  "models": [
+    {
+      "path": "interactives/trace.html",
+      "title": "Pressure and rate lab",
+      "description": "Compare pressure traces for the same reaction and infer a rate from the readings."
+    }
+  ],
+  "interactive_rules_reference": "2027 Division C rules, C14–C15",
+  "interactive_rules_checked": "30 November 2026",
+  "interactive_descriptions": {
+    "study": "Compare headspace and temperature while following the same modeled gas-producing reaction."
+  }
+}

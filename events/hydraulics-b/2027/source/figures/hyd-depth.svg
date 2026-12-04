@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 277" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
+<rect x="0" y="0" width="800" height="277" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
+<path d="M105 50 L132 234 H642 L725 50 Z" fill="#d9eaed" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M105 41 L132 234 H642 L729 44 M107 50 H725" fill="none" stroke="#20363b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="139" y1="119" x2="660" y2="119" stroke="#a8babd" stroke-width="2" stroke-dasharray="7 6"/>
+<ellipse cx="251" cy="119" rx="5" ry="5" fill="#20363b" stroke="#20363b" stroke-width="2"/>
+<line x1="139" y1="195" x2="660" y2="195" stroke="#a8babd" stroke-width="2" stroke-dasharray="7 6"/>
+<ellipse cx="251" cy="195" rx="5" ry="5" fill="#20363b" stroke="#20363b" stroke-width="2"/>
+<ellipse cx="611" cy="119" rx="5" ry="5" fill="#20363b" stroke="#20363b" stroke-width="2"/>
+<text x="381" y="38" font-size="24" font-weight="700" text-anchor="middle" fill="#20363b">Open to the same atmosphere</text>
+<text x="253" y="106" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">A</text>
+<text x="611" y="106" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">B</text>
+<text x="251" y="183" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">C</text>
+<text x="400" y="148" font-size="22" font-weight="400" text-anchor="middle" fill="#20363b">A and B have equal pressure</text>
+<text x="413" y="222" font-size="22" font-weight="400" text-anchor="middle" fill="#20363b">C has higher pressure</text>
+</svg>

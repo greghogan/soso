@@ -1,0 +1,356 @@
+{
+  "axle-v-block": {
+    "copies": 2,
+    "g": 3.73,
+    "seconds": 1152,
+    "mesh": "a60ee0f6062d1bd8cdf9a8ccc522b27fc7c4f86939c2f086478f1c4e7aa4482e"
+  },
+  "bench-card": {
+    "copies": 2,
+    "g": 1.11,
+    "seconds": 556,
+    "mesh": "59fb5aff25c7c315afab9a035b05c87801f3eeca0fdf3d293f4c9534eb1d38e6"
+  },
+  "bench-card-foot": {
+    "copies": 2,
+    "g": 4.01,
+    "seconds": 1186,
+    "mesh": "305698260c74512a12e3f22402ef8d6a88c4f760ea11a9c09f62381d4060a463"
+  },
+  "boom-pad-locator": {
+    "copies": 1,
+    "g": 8.77,
+    "seconds": 3348,
+    "mesh": "e11d54b226acadd703f611f1598152d4f2dd4746a29c9ce54beb03c9fb8da71d"
+  },
+  "boomilever-seat-spacer": {
+    "copies": 1,
+    "g": 5.01,
+    "seconds": 1981,
+    "mesh": "b41c229d871fd08ce015780879f89fbefb4b9f24acf64008ab57ffea2f6776ac"
+  },
+  "bore-ladder": {
+    "copies": 1,
+    "g": 3.84,
+    "seconds": 1661,
+    "mesh": "feab69e2f110c8ed3a68335e505c42e4dfbb21d801d056645052df032effe444"
+  },
+  "canopy-corner-template": {
+    "copies": 1,
+    "g": 8.73,
+    "seconds": 3383,
+    "mesh": "8871badcd95c6a480fb121b7057086ddb0f6beaf7d709221c7b5ce31b3893972"
+  },
+  "chute-card-former": {
+    "copies": 1,
+    "g": 7.27,
+    "seconds": 2091,
+    "mesh": "04ad59a4f84b8ab9ea4a46d6c9d679d073a5e2fd148fdc3486b3f4f545341c5f"
+  },
+  "chute-line-comb": {
+    "copies": 2,
+    "g": 4.57,
+    "seconds": 1764,
+    "mesh": "1de880851ab7e118a6d05ea16d1632c1aec0efaa087171c7375dd21ba1280d23"
+  },
+  "coaster-entry": {
+    "copies": 1,
+    "g": 10.06,
+    "seconds": 3550,
+    "mesh": "729db2492b95cd5eceb3d3ed9656cfde55bcee8281508eacd7e9882cca1e5b9d"
+  },
+  "coaster-exit": {
+    "copies": 1,
+    "g": 6.04,
+    "seconds": 2620,
+    "mesh": "ceb37ba72224cf609ac012536a2d0558b18af285d59798ed5a501a879ccf7ee4"
+  },
+  "coaster-joint-saddle": {
+    "copies": 1,
+    "g": 11.46,
+    "seconds": 4259,
+    "mesh": "c476ee283c0a09f0477d58764c35785a808b32640bd67d745d356fb4ca1fd718"
+  },
+  "coaster-return": {
+    "copies": 1,
+    "g": 26.19,
+    "seconds": 8031,
+    "mesh": "cda42f3c15855e3f7df8cdb80e59b497ab8581e9432b25b68b66c93dbd9c1cbf"
+  },
+  "coaster-track-coupon": {
+    "copies": 2,
+    "g": 12.59,
+    "seconds": 4446,
+    "mesh": "fa75620279a6bf1eb68e42530327aee45d87ad5c15abf299bfc6b66d0bc4cd4e"
+  },
+  "coin-throat": {
+    "copies": 1,
+    "g": 2.49,
+    "seconds": 842,
+    "mesh": "cec74b28b6750f23f4074296e3cd1bf8f5ffdb6898b673713696a7c2e0b2de79"
+  },
+  "cross-pin": {
+    "copies": 1,
+    "g": 1.68,
+    "seconds": 1047,
+    "mesh": "d945a8647ab9de44c2af4504b7dc02a4ce823c0f76d78b5fd98ed3a5f37bf7c6"
+  },
+  "ev-bearing-body": {
+    "copies": 2,
+    "g": 6.22,
+    "seconds": 2314,
+    "mesh": "ee6d8da0f2fd4a616379ea4cc7129878b3e96013b9865e58d11471a8866fabbe"
+  },
+  "ev-bearing-cap": {
+    "copies": 2,
+    "g": 2.82,
+    "seconds": 1178,
+    "mesh": "a8f8f7198708d149139937056973c251b944e54181107cb54f9b2056a24b5738"
+  },
+  "flight-balance-stand": {
+    "copies": 1,
+    "g": 10.88,
+    "seconds": 6010,
+    "mesh": "3bcb11854381ec6c04966676f9831faef19f4ba2c739db54881c4b50799fe87d"
+  },
+  "glider-tip-jig": {
+    "copies": 2,
+    "g": 6.16,
+    "seconds": 1830,
+    "mesh": "6009a0516ecd9c2ae0e4d939da7b01ce88d895e3c720f769b4d2cec5b1006634"
+  },
+  "hover-roll-keeper": {
+    "copies": 2,
+    "g": 1.34,
+    "seconds": 521,
+    "mesh": "107697793f97f39257fb6f08bb9e7944721bb63e67804e75ecab8a9b40ceb59b"
+  },
+  "hover-roll-tray": {
+    "copies": 2,
+    "g": 12.24,
+    "seconds": 5369,
+    "mesh": "5ac865ef7f2075348021435968556d47017973e37d7a621e27934809fab30581"
+  },
+  "hover-shutter-gauge": {
+    "copies": 1,
+    "g": 5.23,
+    "seconds": 2152,
+    "mesh": "f71ccd1300623db4e4b9dedbbe06c02de6ecabe7a99e4feafa27711c472b7d01"
+  },
+  "hyd-barrel-cap": {
+    "copies": 2,
+    "g": 4.14,
+    "seconds": 1530,
+    "mesh": "220b4be4194594f8d19ccce4f05b670e3a35a20c88a9054f32107ef98cac3188"
+  },
+  "hyd-barrel-saddle": {
+    "copies": 2,
+    "g": 10.59,
+    "seconds": 3273,
+    "mesh": "30970659e8e161838f3c9111807fc21bc68a26b20ce52c7da1cc6728ab25dcac"
+  },
+  "hyd-carriage": {
+    "copies": 1,
+    "g": 7.67,
+    "seconds": 3087,
+    "mesh": "c1cf2704fbfa415e326e202c2e8ea92a5f4549bbb0366db96fe9823de67f6168"
+  },
+  "hyd-end-block": {
+    "copies": 2,
+    "g": 7.09,
+    "seconds": 2519,
+    "mesh": "3a03c1ab2015a0501a0d3067ae96cb546562f49a9a630db19127584420ab3b02"
+  },
+  "hyd-finger": {
+    "copies": 1,
+    "g": 3.49,
+    "seconds": 1166,
+    "mesh": "2a4f4a88d30321169b6f8d68525c01f7f5e8706bfc562c9e93394f1f594fd119"
+  },
+  "hyd-rail-gauge": {
+    "copies": 1,
+    "g": 5.73,
+    "seconds": 1995,
+    "mesh": "1c16bcf0bd101aec4bca746832c077aa0186e6870aed1ff3601682f9e75fb5a5"
+  },
+  "mission-lever-arm": {
+    "copies": 3,
+    "g": 5.03,
+    "seconds": 2067,
+    "mesh": "ec637d4b042504874db354a2cb6922c70a4a539121654416ade5b21b91f350b1"
+  },
+  "mission-pivot-bush": {
+    "copies": 3,
+    "g": 0.51,
+    "seconds": 319,
+    "mesh": "bb8f2a85414e24c6a26c2410a59a71738b3fdaec06191b750037c621e9d3eb52"
+  },
+  "mission-stop-plate": {
+    "copies": 3,
+    "g": 5.37,
+    "seconds": 2294,
+    "mesh": "169c63a999aadb33692c0248ea1647c866350a6b928edc08eddbdd4630a764c3"
+  },
+  "model-square": {
+    "copies": 1,
+    "g": 1.4,
+    "seconds": 475,
+    "mesh": "b5472a0d09964ecf6f040766f1aea068979a519fc760f3d6d01e00008e8577cf"
+  },
+  "scr-pivot-bush": {
+    "copies": 1,
+    "g": 0.98,
+    "seconds": 564,
+    "mesh": "763521888d0218d46a6f665c8564a1c8f8db81aa6b621581e17d6706b18b9a6c"
+  },
+  "scr-shaft-cap": {
+    "copies": 2,
+    "g": 2.71,
+    "seconds": 1040,
+    "mesh": "b989e85a1c94367a27528f3f2c67c42b57b71062007c3d64b03ec39b8939d6db"
+  },
+  "scr-steering-truck": {
+    "copies": 1,
+    "g": 20.79,
+    "seconds": 7568,
+    "mesh": "9ff4ae537588107659e6d07dd48378886f4c867652befab1753728acbedd1bb6"
+  },
+  "scrambler-axle-square": {
+    "copies": 1,
+    "g": 10.47,
+    "seconds": 3411,
+    "mesh": "ae44a90ed027e97b2bffadb940843c00d93592c0ec7fcf7d0440d195cc9e91ec"
+  },
+  "sort-bridge": {
+    "copies": 3,
+    "g": 5.03,
+    "seconds": 2775,
+    "mesh": "4c780bbc523fd081fb98cce15a394dfcda2211ad174cf7cadb7a4209fe46aab8"
+  },
+  "sort-tray": {
+    "copies": 2,
+    "g": 8.94,
+    "seconds": 3561,
+    "mesh": "3e63713b07e07fe6352a39bb22a45f8cabf50497174cbb207c11012541905998"
+  },
+  "sorter-windows": {
+    "copies": 1,
+    "g": 10.11,
+    "seconds": 3649,
+    "mesh": "70ad957a1e5f8c5f07096179df9ea5601abc56a92b784534a74a85a3d592c91e"
+  },
+  "spacing-comb": {
+    "copies": 1,
+    "g": 4.72,
+    "seconds": 1751,
+    "mesh": "cd8257853d4755b6dbdbd767af12e996051d412bf7daeaabe17bef3ed209350d"
+  },
+  "station-base": {
+    "copies": 1,
+    "g": 8.7,
+    "seconds": 2778,
+    "mesh": "9575bb3b3d9ac7cc98a4ae5212bf8abeafee9ccb2b3a99832350b3e9feb4ce2e"
+  },
+  "station-pad": {
+    "copies": 1,
+    "g": 6.74,
+    "seconds": 2095,
+    "mesh": "5ef291f74b2768447dffa05dfb67f717acfa83825603f116f7a9dc3c6fb07188"
+  },
+  "station-pin": {
+    "copies": 1,
+    "g": 1.52,
+    "seconds": 881,
+    "mesh": "9ac6649fc79097839c4158fc80b4d2ccd3b2a8476577caa23c39af2bfd028710"
+  },
+  "thermo-cup-locator": {
+    "copies": 1,
+    "g": 7.97,
+    "seconds": 4208,
+    "mesh": "67ab0c7eb00f2bdb0dc1ea022c52bf33b25f5ebcc9a9a92cd9ef8a2562a97588"
+  },
+  "thermo-hem-form": {
+    "copies": 1,
+    "g": 8.94,
+    "seconds": 3072,
+    "mesh": "b8a82a5233a1c76c8ca0bcabeceb731a252bc9501043d6a7e1481941a2ddfad5"
+  },
+  "thermo-slope-block": {
+    "copies": 2,
+    "g": 5.67,
+    "seconds": 1513,
+    "mesh": "177d6efd4b963fce8c3c4db1fdf010a08028eb649bb0c16bf2e26b5cd5a60951"
+  },
+  "thermo-stop-template": {
+    "copies": 1,
+    "g": 2.63,
+    "seconds": 1300,
+    "mesh": "2c362fb36dd28571de094b550e0a8f92358f7ad53c32dff5b17591962db57978"
+  },
+  "thermo-throat-square": {
+    "copies": 1,
+    "g": 6.9,
+    "seconds": 2907,
+    "mesh": "b04608fe6850c46b3d89d75b7a6adfa2187a894c7a8917fcb5fb4234ce79cb75"
+  },
+  "tie-stop": {
+    "copies": 1,
+    "g": 3.19,
+    "seconds": 1199,
+    "mesh": "43b5c32fd461ab6a75ed9f7a51770c212f36488ed257b471b9f528252125dcc1"
+  },
+  "water-ballast-tray": {
+    "copies": 1,
+    "g": 1.25,
+    "seconds": 564,
+    "mesh": "e217ae3611126db8a7cbb2e0bc95feb9be8ddc882b2b9b51fcb94983367ef786"
+  },
+  "water-float-body": {
+    "copies": 1,
+    "g": 3.87,
+    "seconds": 1324,
+    "mesh": "f76926f10fbf43b602c2a34a063e7a63a2977f93feaab98536c486e610019ab5"
+  },
+  "water-float-cap": {
+    "copies": 1,
+    "g": 1.99,
+    "seconds": 837,
+    "mesh": "66f9a35933d9ad9075574dc582faaa6bd874ed8836244010566f7ca6f4483446"
+  },
+  "water-stem-coupon": {
+    "copies": 1,
+    "g": 6.29,
+    "seconds": 2522,
+    "mesh": "2233ce9253d52f98803194f33eabf2e7e34a5624557c65c303279888b9ca6b92"
+  },
+  "water-stem-jig": {
+    "copies": 1,
+    "g": 7.77,
+    "seconds": 3788,
+    "mesh": "91ff56d1b6fda16b7af57883fcd0d1156006eb52ce58bbe44083740c97045145"
+  },
+  "wing-post-comb": {
+    "copies": 1,
+    "g": 4.01,
+    "seconds": 1366,
+    "mesh": "b8cfdaff9e8d6a122f4a7d06a7a4b493993c70cf8440b43ea00baa9f66fce230"
+  },
+  "wing-rib-template": {
+    "copies": 1,
+    "g": 3.63,
+    "seconds": 1314,
+    "mesh": "0aaf725071683e96769fa40e64cc1467944f39a12fe47455564e68bb5a075b0a"
+  },
+  "wing-tip-pattern": {
+    "copies": 1,
+    "g": 2.84,
+    "seconds": 1059,
+    "mesh": "55211189d35c27625b7b00af0dc98f449b7e0e55ef1f28fe2f52eb94e7b5dd4d"
+  },
+  "wright-tip-block": {
+    "copies": 2,
+    "g": 7.16,
+    "seconds": 2983,
+    "mesh": "c9e0e352e614bdbce7ac3df572fb15319d1d5d9bab2c967338a9716eab9d9b7f"
+  }
+}

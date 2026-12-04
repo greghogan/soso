@@ -1,0 +1,42 @@
+{
+  "name": "Write It Do It B",
+  "division": "B",
+  "year": 2027,
+  "guides": [
+    [
+      "study",
+      "widi-study.json",
+      "Study guide",
+      "Describe unfamiliar models in words and reproduce them under a separate build clock."
+    ]
+  ],
+  "covers": {
+    "study": "assets/diagrams/widi-cover.svg"
+  },
+  "cover_questions": {
+    "study": "Could a partner rebuild it from your words?"
+  },
+  "cover_purposes": {
+    "study": "Describe exact positions, faces and connections. Run two blind, scored builds."
+  },
+  "introduction": "Translate a physical model into a written sequence that another person can assemble and check.",
+  "models": [
+    {
+      "path": "interactives/practice.html",
+      "title": "Blind-build practice stations",
+      "description": "Set up two physical models. Print role pages, time each phase and score the finished build."
+    }
+  ],
+  "interactive_descriptions": {
+    "study": "The offline practice includes an offset snap-block bridge and a layered cardstock station, with separate coach, writer, builder and scoring views."
+  },
+  "compact_print_sources": true,
+  "image_led_covers": [
+    "study"
+  ],
+  "interactive_assets": [
+    "assets/diagrams/bridge-station.svg",
+    "assets/diagrams/clips-station.svg"
+  ],
+  "interactive_rules_reference": "2027 Division B manual, Write It Do It B61 §§2–4"
+}

@@ -1,0 +1,507 @@
+[
+  {
+    "id": "protein-event-format",
+    "chapter": "The 2027 competition",
+    "title": "Plan for the model score and the written score",
+    "deck": "Two competitors, approximately 50 minutes on site and a pre-built physical model to impound.",
+    "panels": [
+      [
+        "Separate the score denominators",
+        "The model contributes approximately 40% of the event score. The written exam, including JUDE visualization, contributes approximately 60%. Regional model scoring focuses on accuracy of the backbone fold. At State, roughly 20% of the model score concerns functional features. At Nationals, roughly 30% of the model score concerns side chains that help explain stabilizing interactions. Preselected written questions break ties."
+      ],
+      [
+        "Worked example · 100-point practice scale",
+        "Suppose a team earns 32 of 40 model points and 45 of 60 exam points. The practice total is 77. A National-style feature allocation of 30% of 40 model points would be about 12 event points. The numbers are for planning and do not prescribe a supervisor’s point allocations."
+      ],
+      [
+        "Set up for the written exam",
+        "The team brings one Wi-Fi browser device and writing utensils. The supervisor supplies access to the JUDE Jmol environment. The October clarifications also allow the Jmol Quick Reference Sheet on the device. Each participant may use one two-sided US Letter sheet, and teammates may make different sheets. A sheet may be laminated or in a taped sheet protector. Use no attached notes or labels. The clarification excludes calculators and other device resources. Use this companion offline guide during practice."
+      ],
+      [
+        "Returning from the 2026 trial",
+        "The two-part weighting carries forward. The assigned structure and exam topic change, the model legend is now on 8.5 × 5.5 in paper, and the current rules specify manual folding of the backbone. Check the current volume and impound requirements before taking a model to a tournament."
+      ]
+    ],
+    "question": "On a 100-point practice scale, what does the State-level 20% feature allocation correspond to? Which printed reference and digital tools could a teammate use at the exam?",
+    "answer": "Approximately eight points, because 20% applies to the 40-point model portion. Each participant may use one duplex Letter sheet. The team’s device is for supervisor-provided JUDE and the allowed Jmol Quick Reference Sheet.",
+    "sources": [
+      "R01",
+      "R02",
+      "R03"
+    ]
+  },
+  {
+    "id": "backbone-and-direction",
+    "chapter": "From the chain to the fold",
+    "title": "Read a chain in the right direction",
+    "deck": "Explain why a ribbon can change shape without changing the protein's primary structure.",
+    "panels": [
+      [
+        "Read the model",
+        "A polypeptide has a repeating backbone and a variable side chain at each alpha carbon. Primary structure is the ordered residue sequence, conventionally read from N to C, not the order residues happen to appear on a screen. In a projection, two distant portions of the chain may cross without connecting. Trace continuity first, then inspect the three-dimensional view."
+      ],
+      [
+        "Worked example",
+        "If labels 8 and 21 touch in a model, their proximity is spatial. They have twelve residues between them along the chain: 9 through 20."
+      ]
+    ],
+    "question": "You can see labels 15 and 19 on either side of an apparently empty gap. Name the intervening sequence positions and give two reasons the intervening backbone may not be visible.",
+    "answer": "Positions 16, 17 and 18 lie between them. A rotation may reveal a segment hidden behind another part; alternatively, that segment may be missing from the experimental model because the data did not support coordinates there. Neither explanation says the residues are absent from the specimen's sequence.",
+    "sources": [
+      "S01"
+    ],
+    "practice_id": "backbone-count-between"
+  },
+  {
+    "id": "secondary-structure-and-evidence",
+    "chapter": "From the chain to the fold",
+    "title": "Two patterns from the same backbone",
+    "deck": "Recognize helices and sheets and identify what stabilizes them.",
+    "panels": [
+      [
+        "Read the model",
+        "An alpha helix follows a regular coil; backbone carbonyl oxygen commonly hydrogen bonds to the backbone N–H four residues farther along the chain. A beta sheet uses hydrogen bonds between neighboring strands. Two such strands may belong to the same chain even when they are far apart in sequence. A ribbon arrow shows the direction of a beta strand, not the direction of an intermolecular force."
+      ],
+      [
+        "Read the turn and the strand order",
+        "A typical α helix advances roughly 1.5 Å per residue with about 3.6 residues per turn. A β strand is extended. Its arrow points toward the C-terminal end of that strand. A neighboring arrow can be parallel or antiparallel. Short turns may bring sequential strands together, and a sheet can also include a strand from much farther away along the chain."
+      ],
+      [
+        "Worked example",
+        "In a six-residue helical stretch, the corresponding within-stretch i to i+4 pairs are 1 with 5 and 2 with 6. The real helix also depends on its geometry and may interact with residues outside that stretch."
+      ]
+    ],
+    "question": "Two adjacent arrows point in opposite directions. A teammate calls this quaternary structure. What does the cartoon support, and what else must you check?",
+    "answer": "The two beta strands are antiparallel. Check chain identity or trace their connections. One chain can fold back to form both strands; the arrows alone do not establish that multiple protein subunits are involved.",
+    "sources": [
+      "S01",
+      "S-THERMO"
+    ],
+    "practice_id": "beta-sheet-arrow-test"
+  },
+  {
+    "id": "side-chain-context",
+    "chapter": "From the chain to the fold",
+    "title": "Predict an interaction without overclaiming",
+    "deck": "Use chemical environment rather than color or one lookup rule to explain stability.",
+    "panels": [
+      [
+        "Read the model",
+        "Nonpolar surface area often becomes less exposed when a soluble protein folds in water. Charged groups can interact with water or nearby countercharges. Polar groups can donate or accept particular hydrogen bonds, depending on their atoms and geometry. These are trends, not a guarantee that every hydrophobic side chain is buried or every charged one exposed."
+      ],
+      [
+        "Separate donor, acceptor and charge",
+        "A carbonyl oxygen accepts a hydrogen bond. A backbone N–H can donate one. Histidine can gain or lose a proton over a range relevant to many proteins. A cysteine–cysteine disulfide is covalent. A pair of close Cα atoms tells you where to look for a possible contact, but the participating atoms matter."
+      ],
+      [
+        "Worked example",
+        "A buried carboxylate near a positively charged group may be stabilized by that contact. The same two groups on a water-exposed surface do not give the same evidence because water, other ions and the local geometry also matter."
+      ]
+    ],
+    "question": "A drawing places two labeled groups close together. What should you find out before calling their contact a salt bridge?",
+    "answer": "Check which atoms approach, their distance in three dimensions and whether the groups plausibly carry opposite charges in the environment. Apparent closeness in a projection, or the colors alone, is not enough.",
+    "sources": [
+      "S01"
+    ],
+    "practice_id": "charged-neighbor-observation"
+  },
+  {
+    "id": "folding-free-energy",
+    "chapter": "From the chain to the fold",
+    "title": "Explain what favors a fold in water",
+    "deck": "Combine molecular contacts, water interactions and conformational freedom.",
+    "panels": [
+      [
+        "A folded structure is an ensemble",
+        "A sequence can occupy several shapes, with some states more likely under a given set of conditions. A folded soluble protein often packs nonpolar side chains together and exposes polar or charged groups to water. Exposed nonpolar groups affect surrounding water. When these surfaces become buried, the water can access more arrangements. The folded chain itself usually has fewer conformations than the unfolded chain."
+      ],
+      [
+        "Balance contributions",
+        "Hydrogen bonds, electrostatic interactions and short-range packing contribute to the stability of a structure. Measure the balance at a specified temperature, pH and solvent composition. Buried charges without compatible partners can be costly. A bond visible in one static model does not reveal the full free-energy change for folding."
+      ],
+      [
+        "Worked comparison · a reversible change",
+        "Suppose a purified, benign protein loses its usual circular-dichroism signal on heating and regains that signal on cooling. The change supports reversible loss and recovery of secondary structure. It does not establish cleavage or re-formation of peptide bonds. A single structural signal also leaves open whether all tertiary contacts recovered."
+      ]
+    ],
+    "question": "Two versions of a soluble protein show the same folded shape in a crystal. Under the same solution conditions one unfolds at a lower temperature. Can the image establish which interaction caused the difference?",
+    "answer": "The measured transition supports a difference in thermal stability under those conditions. The images constrain plausible structural explanations but omit much of the solvent and conformational ensemble. A candidate contact would need evidence that distinguishes it from other changes.",
+    "sources": [
+      "S01",
+      "S-THERMO",
+      "S-CRYSTAL"
+    ]
+  },
+  {
+    "id": "myoglobin-model-reading",
+    "chapter": "From the chain to the fold",
+    "title": "One oxygen-binding protein, three views",
+    "deck": "Select a representation suited to a question and distinguish a nonprotein component from a subunit.",
+    "panels": [
+      [
+        "Read the model",
+        "Myoglobin is a single polypeptide carrying an iron-containing heme group. A cartoon emphasizes its helices and their arrangement; a backbone trace retains chain direction; a representation showing atoms is better for distinguishing heme and the nearby atoms. A display mode changes what you see, not the underlying structure."
+      ],
+      [
+        "Worked example",
+        "To test whether the heme is another polypeptide chain, look for a second repeating peptide backbone rather than relying on color. The presence of a chemically distinct group does not by itself create quaternary structure."
+      ]
+    ],
+    "question": "You have to circle the heme, then describe the fold around it. Which view would you start with for each task, and what is one claim the views alone do not justify?",
+    "answer": "Use an atom or ligand-highlight view to locate heme and a cartoon to describe helix arrangement; a combined view can relate the two. A static depiction does not measure how rapidly oxygen binds or is released.",
+    "sources": [
+      "S02"
+    ],
+    "practice_id": "choose-myoglobin-view"
+  },
+  {
+    "id": "ubiquitin-distance",
+    "chapter": "Coordinates as evidence",
+    "title": "Which residues are near in space but far in sequence?",
+    "deck": "Compare a count along the backbone with a straight-line atom distance.",
+    "panels": [
+      [
+        "Use the same chain and atom in each entry",
+        "These coordinates are the alpha carbons of five residues in chain A of human ubiquitin, structure 1UBQ. The diagram only shows strand direction, not atom positions. The tails of the arrows point toward the N end of their strands. The numbers are labels along one chain."
+      ],
+      [
+        "Worked example: Phe 4 and Thr 66",
+        "They are 62 sequence steps apart. Subtract Phe 4 coordinates from Thr 66: −3.560, −0.674 and +2.694 Å. Square, add, then take the square root: the distance is 4.52 Å. At 2 mm per Å, that comes to about 9.0 mm between the marked atoms. The two positions are not neighbors in sequence even though their backbone atoms are close in the fold."
+      ]
+    ],
+    "question": "Rank the four other residues by sequence separation from Phe 4, then by straight-line distance. Which of the compared residues at least five steps away is closest? What can you not infer from that distance alone?",
+    "answer": "Sequence: Val 5, Thr 14, Glu 34, Thr 66. Distance: Val 5 (3.82 Å), Thr 66 (4.52 Å), Thr 14 (4.62 Å), Glu 34 (13.39 Å). Thr 66 is the closest of the compared residues at least five steps away. An alpha-carbon distance alone does not identify a hydrogen bond or say which side-chain atoms are closest. Coordinate digits are not a measurement-error estimate.",
+    "sources": [
+      "S03",
+      "S04",
+      "S12"
+    ],
+    "figure": {
+      "file": "figures/ubiquitin-sheet-neighbors.svg",
+      "caption": "Strands 1–7 and 64–72 run in the same direction; 10–17 runs in the opposite direction. This is a schematic subset of the sheet. Strand ranges and direction follow the 1UBQ sheet records from Vijay-Kumar, Bugg and Cook, via RCSB PDB.",
+      "alt": "Strands 1–7 and 64–72 run in the same direction; 10–17 runs in the opposite direction. This is a schematic subset of the sheet.",
+      "width_pt": 440,
+      "height_pt": 175,
+      "after_panel": 1
+    },
+    "table": {
+      "compact": true,
+      "headers": [
+        "Residue",
+        "x (Å)",
+        "y (Å)",
+        "z (Å)"
+      ],
+      "rows": [
+        [
+          "Phe 4",
+          "26.772",
+          "33.436",
+          "9.197"
+        ],
+        [
+          "Val 5",
+          "28.605",
+          "33.965",
+          "12.503"
+        ],
+        [
+          "Thr 14",
+          "30.505",
+          "33.884",
+          "6.512"
+        ],
+        [
+          "Glu 34",
+          "39.676",
+          "35.547",
+          "12.072"
+        ],
+        [
+          "Thr 66",
+          "23.212",
+          "32.762",
+          "11.891"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "asymmetric-unit-and-assembly",
+    "chapter": "Coordinates as evidence",
+    "title": "Do four pictures of chains mean there are four chain types?",
+    "deck": "Count protein-chain copies separately from the number of distinct chains.",
+    "panels": [
+      [
+        "Separate the two views",
+        "The asymmetric unit is the portion of a crystal structure that generates the rest by crystal symmetry. A biological assembly represents the molecules thought to function together. A given deposited unit can contain less than, the same as, or more than one biological assembly. Determine what the viewer is showing before counting. Heme is a nonprotein component and is not part of this protein-chain count."
+      ],
+      [
+        "Worked example: assemble trout hemoglobin",
+        "For rainbow trout (1OUT), the deposited pair has one alpha and one beta chain. A crystallographic rotation supplies a second copy of that pair. One biological assembly therefore has four protein chains, but only two chain types. The operation changes placement and orientation, not the internal fold of a copied chain. In human 2HHB the four protein chains of one tetramer are already present in the deposited unit."
+      ]
+    ],
+    "question": "A view of bar-headed goose hemoglobin (1HV4) shows eight protein chains. How many would you count in one assembly? What do you check before describing the eight-chain picture?",
+    "answer": "One biological assembly has two alpha and two beta copies (four protein chains). The asymmetric unit contains two tetramers. Select the assembly view and distinguish how many protein chains are displayed from how many belong to one biological assembly. Seeing eight in one view alone does not establish that eight function as one complex.",
+    "sources": [
+      "S05",
+      "S06",
+      "S07",
+      "S08"
+    ],
+    "figure": {
+      "file": "figures/hemoglobin-assembly-practice.svg",
+      "caption": "Count the deposited protein chains on the left, then sketch one biological assembly in each blank space. Shapes indicate chain type, not atomic structure. Assembly counts from RCSB PDB entries 1OUT, 2HHB and 1HV4.",
+      "alt": "Three hemoglobin models show two, four and eight deposited protein chains. The right column is blank for sketching one assembly for each.",
+      "width_pt": 440,
+      "height_pt": 175,
+      "after_panel": 1
+    }
+  },
+  {
+    "id": "choose-evidence",
+    "chapter": "Coordinates as evidence",
+    "title": "Which representation can answer the question?",
+    "deck": "Pick the representation before reading a conclusion into it.",
+    "panels": [
+      [
+        "Cartoon, backbone, atoms",
+        "A cartoon reduces a molecule to coils and arrows; it is good for tracing secondary-structure elements across the fold. A backbone trace can reveal local chain direction and gaps. Atom representations let you select a particular atom and measure a distance, at the cost of more visual clutter. An atom or segment omitted from a deposited model is not necessarily absent from the sample."
+      ],
+      [
+        "Worked example: one short distance",
+        "A nearby pair of alpha carbons is evidence that two backbone positions are spatially close. To propose a hydrogen bond, identify the proposed donor, acceptor and their local geometry. A ribbon view can suggest where to look. It cannot show that a bond formed or that contact strength was measured."
+      ]
+    ],
+    "question": "Two separately colored regions touch in a cartoon. Give two checks before saying that they are different protein subunits in one interacting complex.",
+    "answer": "First inspect chain identities and connectivity; a color change may mark a region in the same chain. Then check which assembly is selected. If claiming a contact, name atoms or surfaces and inspect the three-dimensional relationship rather than relying on the projected colors.",
+    "sources": [
+      "S01",
+      "S05",
+      "S12"
+    ]
+  },
+  {
+    "id": "rotation-or-conformation",
+    "chapter": "Coordinates as evidence",
+    "title": "Did the view change, or did the fold move?",
+    "deck": "A rigid motion preserves distances inside a structure.",
+    "panels": [
+      [
+        "Compare the same points",
+        "A and B are in one region of a schematic protein, and T is across a gap. The table gives invented model coordinates in a plane, in arbitrary units. These are not distances measured on a screenshot."
+      ],
+      [
+        "Read a real structural comparison",
+        "PDB-101 compares two structures of pig citrate synthase: 1CTS in an open conformation and 2CTS in a closed one. Deposited structures can show that the shapes differ; two structures alone do not show the path or speed of the change."
+      ]
+    ],
+    "tables": [
+      {
+        "compact": true,
+        "headers": [
+          "Panel",
+          "A (x, y)",
+          "B (x, y)",
+          "T (x, y)"
+        ],
+        "rows": [
+          [
+            "1",
+            "(0, 0)",
+            "(6, 8)",
+            "(16, 8)"
+          ],
+          [
+            "2",
+            "(20, 10)",
+            "(12, 16)",
+            "(12, 26)"
+          ],
+          [
+            "3",
+            "(0, 0)",
+            "(6, 8)",
+            "(9, 12)"
+          ]
+        ]
+      }
+    ],
+    "question": "Which panel can be made by rotating and shifting panel 1 without bending it? Which shows a change inside the model? Name one distance that settles the second question.",
+    "answer": [
+      "A–B is 10 in all three panels. B–T is 10 in panels 1 and 2, and 5 in panel 3. A–T is about 17.89 in the first two and 15 in the third. A 90° counterclockwise rotation of panel 1 followed by a shift 20 units right and 10 units up gives panel 2. Panel 3 cannot be made by any rigid motion of panel 1: B–T alone rules that out.",
+      "A tilted view of a 3D structure can still change the apparent distances on a flat screen. In a viewer, compare distances in 3D between corresponding atom identities in the same chains, matching the residue and atom labels rather than measuring the pixels."
+    ],
+    "sources": [
+      {
+        "id": "S-citrate-open-closed",
+        "title": "Citrate synthase: open and closed conformations",
+        "author": "RCSB PDB-101",
+        "url": "https://pdb101.rcsb.org/motm/093"
+      },
+      {
+        "id": "S-citrate-1cts",
+        "title": "PDB 1CTS: pig citrate synthase",
+        "url": "https://www.rcsb.org/structure/1CTS"
+      },
+      {
+        "id": "S-citrate-2cts",
+        "title": "PDB 2CTS: pig citrate synthase",
+        "url": "https://www.rcsb.org/structure/2CTS"
+      }
+    ]
+  },
+  {
+    "id": "density-and-flexibility",
+    "chapter": "Coordinates as evidence",
+    "title": "Decide whether a model supplies the atoms you need",
+    "deck": "Treat resolution, occupancy and the modeled sequence as separate information.",
+    "panels": [
+      [
+        "What a coordinate entry represents",
+        "In crystallography, a model is fitted to data from diffraction. The coordinates are the fitted atom positions. Occupancy describes the fraction assigned to an atom or modeled conformation. Alternate positions may share a residue number but have different identifiers. A flexible segment can be poorly resolved even when nearby secondary structure is clear."
+      ],
+      [
+        "Worked example · 1UBQ ends",
+        "The human ubiquitin paper reports a 1.8 Å structure and notes ambiguity or larger thermal motion in the last four residues. The folded core and moving end therefore support different levels of confidence. A distance between well-resolved core landmarks and a flexible end is a feature of the model, so include the state and atom labels when reporting it."
+      ],
+      [
+        "Compare stable landmarks",
+        "When comparing two entries, match their chain identities and the residues by sequence context. Align stable regions. Rotation of the full model preserves distances. A change in straight-line distance between identical labels after that alignment supports a conformational difference between the sampled states."
+      ]
+    ],
+    "question": "You compare positions from two entries. In one, the side chain has alternate conformations A and B. In the other, only the backbone is modeled at that residue. What comparison can you still make, and what would be unsupported?",
+    "answer": "Compare corresponding backbone atoms if both entries contain them and the alignment is suitable. You cannot infer an unchanged side-chain orientation or report a side-chain atom distance in the entry lacking that atom. Report which alternate conformer was used if you quote geometry from the first model.",
+    "sources": [
+      "S03",
+      "S04",
+      "S12",
+      "S-CRYSTAL"
+    ]
+  },
+  {
+    "id": "ligand-binding-evidence",
+    "chapter": "From structure to function",
+    "title": "Distinguish a fitted ligand from a measured affinity",
+    "deck": "Use the ligand and side-chain identities to explain one plausible contact.",
+    "panels": [
+      [
+        "Find the interacting groups",
+        "A ligand is a molecule or ion that binds a macromolecule. Locate the intended ligand by its label and chemical context. In myoglobin, heme sits in a largely nonpolar pocket. A histidine nitrogen coordinates the heme iron. That contact involves the atom on the side chain, so a Cα measurement describes a different geometry."
+      ],
+      [
+        "Controlled comparisons",
+        "A distance can help evaluate a contact. To establish relative binding affinity, compare equilibrium measurements on the same scale under matched conditions. For a simple one-site binding model, the dissociation constant is the free ligand concentration at half occupancy. A smaller value indicates tighter binding under those conditions. In the expression below, brackets indicate concentrations, P is free protein, L is free ligand, PL is their bound complex, and θ is fractional occupancy."
+      ],
+      [
+        "Worked example · fictional binding data",
+        "Two samples give dissociation constants of 4 μM and 20 μM for the same ligand under matched conditions. The 4 μM sample reaches half occupancy at one-fifth the free ligand concentration. These equilibrium values leave the rates of binding and release undetermined."
+      ]
+    ],
+    "question": "A cartoon of state A shows a larger-looking pocket than state B. State B reaches half occupancy at 3 μM and state A at 12 μM. Which has tighter binding and what does the image alone establish?",
+    "answer": "B has the lower dissociation constant, by a factor of four under matched conditions. The display may suggest a shape difference after orientation and representation are matched. It cannot determine which microscopic interaction accounts for the affinity.",
+    "sources": [
+      "S02",
+      "S05",
+      "S12",
+      "S-BINDING"
+    ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "K_{\\mathrm d}=\\frac{[P][L]}{[PL]}\\,,\\qquad \\theta=\\frac{[L]}{K_{\\mathrm d}+[L]}",
+        "mathml": "<mrow><msub><mi>K</mi><mi mathvariant=\"normal\">d</mi></msub><mo>=</mo><mfrac><mrow><mo>[</mo><mi>P</mi><mo>]</mo><mo>[</mo><mi>L</mi><mo>]</mo></mrow><mrow><mo>[</mo><mi>P</mi><mi>L</mi><mo>]</mo></mrow></mfrac><mo>,</mo><mspace width=\"1em\"/><mi>θ</mi><mo>=</mo><mfrac><mrow><mo>[</mo><mi>L</mi><mo>]</mo></mrow><mrow><msub><mi>K</mi><mi mathvariant=\"normal\">d</mi></msub><mo>+</mo><mo>[</mo><mi>L</mi><mo>]</mo></mrow></mfrac></mrow>"
+      }
+    ]
+  },
+  {
+    "id": "influenza-and-immune-response",
+    "chapter": "From structure to function",
+    "title": "Connect influenza surface proteins to immune recognition",
+    "deck": "Explain the distinction among an antigen, an antibody and the cell it helps protect.",
+    "panels": [
+      [
+        "Infection as a sequence of events",
+        "Influenza is an enveloped RNA virus. Infection begins with attachment and entry into a susceptible cell. Viral genetic information is then expressed and copied using the host cell. New particles assemble and are released. Hemagglutinin and neuraminidase are two different viral surface proteins. A single observation of attachment does not establish productive infection."
+      ],
+      [
+        "Two parts of immune defense",
+        "Physical barriers and rapid innate responses act early. Adaptive responses recognize particular antigens. B-cell descendants called plasma cells secrete antibodies. Antibodies can bind viral antigens and interfere with infection. Some T cells recognize infected cells. Memory cells can support a faster response on later exposure."
+      ],
+      [
+        "State/National · attachment vocabulary",
+        "Sialic acid can occur at the outer end of sugars on a cell surface. Influenza hemagglutinin recognizes sialic-acid-containing receptors during attachment. A structure can suggest an attachment mechanism, while infection and disease depend on additional steps and biological context."
+      ],
+      [
+        "Worked comparison · fictional results",
+        "A baseline report shows antibodies attached to their matching antigen. An independent report compares protection against infection with a suitable control under the same conditions. The first result supports recognition. The second is the kind of evidence needed to support protection. Protection can also be defined by a different outcome, such as reduced severity, so identify the outcome before comparing two claims."
+      ]
+    ],
+    "question": "One observation shows an antibody binding a flu surface protein. What type of recognition does that establish? Which additional conclusion about protection would require other evidence?",
+    "answer": "It establishes antigen recognition under those conditions. Protection requires independent evidence that binding interferes with infection, reduces disease, or supports another protective response. Binding by itself is not a measure of the population’s protection.",
+    "sources": [
+      "R01",
+      "S-IMMUNE",
+      "S-ANTIGEN",
+      "S-HOW-FLU"
+    ],
+    "figure": {
+      "file": "source/figures/immune-evidence.svg",
+      "print_width_pt": 491,
+      "width_pt": 491,
+      "height_pt": 120,
+      "after_panel": 3,
+      "alt": "Two evidence paths. Antibody attached to antigen supports recognition. A lower incidence of infection against a matched control supports protection under the studied conditions.",
+      "caption": "SOSO evidence comparison based on the immune-response concepts in Janeway et al. and CDC’s influenza education resources."
+    }
+  },
+  {
+    "id": "protein-written-circuit",
+    "chapter": "Written practice",
+    "title": "Solve four structure and function questions in twelve minutes",
+    "deck": "Use the reference sheet for this original mixed practice. Attempt all four before opening the explanations.",
+    "panels": [
+      [
+        "Pacing",
+        "Use roughly three minutes per question. Write one comparison and its justification. For the strand question, sketch the three arrows in order. Use the space below the prompts for calculations and sketches."
+      ],
+      [
+        "Questions",
+        [
+          "An unfamiliar cartoon shows three arrows from chain A pointing up, down and up and two helices from chain A. Which arrows imply antiparallel neighboring strands if all three strands occupy adjacent positions? Which level of structure is described by arranging the whole chain?",
+          "In one table, corresponding atoms M and N differ by 3, 4 and 0 Å in the first model and by 0, 0 and 8 Å in the second. Could a rotation alone explain the change? Preserve the atom label and report both distances.",
+          "Two copies of the same polypeptide plus two bound nonprotein ligands appear in one biological assembly. Count the chains, chain types and ligands. What view would help determine if both ligands approach the same side-chain type?",
+          "A figure caption reports that an antibody recognizes a surface antigen. What does that support? Name one observation needed to conclude that infection was prevented."
+        ]
+      ],
+      [
+        "Score your written comparison after trying all four",
+        [
+          "Award a point for each of the two named structures or relationships in question 1.",
+          "In question 2, award one point for the two distances with units, one for the correct rotation decision and one for matching atom identities.",
+          "In question 3, award one point for each of the three counts and one point for the representation.",
+          "In question 4, award one point for classifying the observation and one for identifying a separate outcome that would need evidence."
+        ]
+      ],
+      [
+        "Answers",
+        [
+          "Each pair of immediate neighboring arrows is antiparallel. The arrangement of the entire one-chain fold is tertiary structure.",
+          "Distances are 5 Å and 8 Å. Rigid rotation preserves distance. Verify that the entries match actual atom identities before inferring a shape change.",
+          "Two chain copies, one chain type, two ligands. Pick an atom representation with the ligand and residue identities marked for each chain.",
+          "Antigen recognition. An independent readout that distinguishes successful infection from attachment or binding would test protection."
+        ]
+      ]
+    ],
+    "question": "Which part of your answer to question 3 changes if one displayed protein chain belongs to a symmetry-related second assembly?",
+    "answer": "The display still shows two chain copies, but the assembly being counted contains only its own protein chain. Check what assembly each ligand belongs to before giving a ligand count per assembly.",
+    "sources": [
+      "S01",
+      "S03",
+      "S05",
+      "S12",
+      "S-IMMUNE"
+    ],
+    "print_page_start": true
+  }
+]

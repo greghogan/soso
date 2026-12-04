@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title">
+<title id="title">The conducting airways lead to gas exchange</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#162d39"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="0" fill="#fbfdfb" stroke="none" stroke-width="2"/>
+<text x="34" y="46" font-size="27" text-anchor="start" fill="#162d39" font-weight="700">Conducting airways</text>
+<text x="570" y="46" font-size="27" text-anchor="start" fill="#162d39" font-weight="700">Respiratory zone</text>
+<path d="M495 65L495 320" stroke="#c9d6d8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<path d="M110 111H182Q218 111 218 146V182M218 182L165 234M218 182L277 232M165 234L136 265M165 234L193 266M277 232L245 266M277 232L310 265M310 265L371 265" stroke="#1a6470" stroke-width="15" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55 111H104" stroke="#1a6470" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M386 265L466 265" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="40" y="89" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Nose / mouth</text>
+<text x="237" y="152" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">Trachea</text>
+<text x="42" y="230" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">Bronchi</text>
+<text x="268" y="314" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">Bronchioles</text>
+<path d="M490 265H565Q584 265 601 238L628 208" stroke="#1a6470" stroke-width="10" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="688" cy="174" r="68" fill="#e5f1ef" stroke="#1a6470" stroke-width="4"/>
+<circle cx="632" cy="211" r="25" fill="#e5f1ef" stroke="#1a6470" stroke-width="3"/>
+<path d="M618 112C668 62 779 96 785 160S755 257 697 267" stroke="#a84834" stroke-width="10" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="685" y="180" font-size="23" text-anchor="middle" fill="#162d39" font-weight="700">Alveolus</text>
+<text x="743" y="86" font-size="22" text-anchor="middle" fill="#162d39" font-weight="400">Capillary</text>
+<path d="M737 154L775 154" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="800" y="160" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">O₂</text>
+<path d="M773 202L735 208" stroke="#162d39" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="800" y="218" font-size="22" text-anchor="start" fill="#162d39" font-weight="400">CO₂</text>
+<text x="510" y="309" font-size="21" text-anchor="start" fill="#162d39" font-weight="400">Thin, moist exchange surface</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "shared_consumers": {
+    "shared/code-craze-": ["code-craze-b", "code-craze-c"],
+    "shared/physics_c_": ["thermodynamics-c", "circuit-lab-c"],
+    "shared/hydraulics-": ["hydraulics-b", "hydraulics-c"]
+  },
+  "tests": ["events/*/*/source/interactives/test-*.cjs"],
+  "web_only": ["shared/*.css", "soso/guides/web_*.py", "*/source/interactives/*.js", "*/source/interactives/*.css", "*/source/interactives/*.cjs", "soso/guides/templates/*.css", "soso/guides/templates/*.js", "shared/field_comparison.py", "*/source/interactives/runtime/*.html", "soso/guides/html.py", "soso/guides/templates/*.html"],
+  "exam_only": ["*/source/exam-reference/*", "shared/physics_c_*", "soso/references/*", "shared/exam-reference-style.tex"],
+  "print_only": ["soso/guides/print_*.py", "soso/guides/latex.py", "soso/guides/templates/*.tex"],
+  "exam_guide_inputs": {"remote-sensing-b": ["study"], "rocks-and-minerals-b": ["*"]},
+  "diagram_guide_inputs": {"engineering-cad-c": ["*"], "protein-builders-b": ["*"]},
+  "guide_builders": ["@root/soso/guides/render.py", "source/build_guides.py", "source/build.py"]
+}

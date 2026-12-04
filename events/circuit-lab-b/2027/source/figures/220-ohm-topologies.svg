@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 246" role="img" aria-labelledby="title desc">
+ <title id="title">Two ways to build a nominal 220 ohm network</title>
+ <desc id="desc">A: 100 ohms from X to N, then parallel 180 and 360 ohm resistors from N to Y. B: 100 ohms from X to N then 470 ohms from N to Y; a separate 360 ohm branch connects X directly to Y.</desc>
+ <rect width="720" height="246" fill="#fff"/>
+ <path d="M359 16v214" stroke="#9ba5aa" stroke-width="1.5"/>
+ <g fill="none" stroke="#162631" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M38 112H58l5-9 8 18 8-18 8 18 8-18 8 18 5-9H143 M143 112V83h55l5-9 8 18 8-18 8 18 8-18 8 18 5-9h47v29h24 M143 112v54h55l5-9 8 18 8-18 8 18 8-18 8 18 5-9h47v-54"/>
+  <path d="M397 112h17V83h35l5-9 8 18 8-18 8 18 8-18 8 18 5-9h79l5-9 8 18 8-18 8 18 8-18 8 18 5-9h39v29h15 M414 112v54h101l5-9 8 18 8-18 8 18 8-18 8 18 5-9h102v-54"/>
+ </g>
+ <g fill="#162631">
+  <circle cx="143" cy="112" r="4.3"/><circle cx="295" cy="112" r="4.3"/>
+  <circle cx="414" cy="112" r="4.3"/><circle cx="539" cy="83" r="4.3"/><circle cx="667" cy="112" r="4.3"/>
+ </g>
+ <g fill="#fff" stroke="#162631" stroke-width="2.4">
+  <circle cx="38" cy="112" r="4.8"/><circle cx="319" cy="112" r="4.8"/><circle cx="397" cy="112" r="4.8"/><circle cx="682" cy="112" r="4.8"/>
+ </g>
+ <g font-family="DejaVu Sans, sans-serif" fill="#162631" text-anchor="middle" font-size="17">
+  <text x="180" y="31" font-size="20" font-weight="bold">A. Series with a parallel pair</text>
+  <text x="540" y="31" font-size="20" font-weight="bold">B. Parallel with a series path</text>
+  <text x="83" y="93">100 Ω</text><text x="223" y="65">180 Ω</text><text x="223" y="199">360 Ω</text>
+  <text x="474" y="65">100 Ω</text><text x="603" y="65">470 Ω</text><text x="540" y="199">360 Ω</text>
+  <g font-weight="bold">
+   <text x="38" y="138">X</text><text x="158" y="124">N</text><text x="319" y="138">Y</text>
+   <text x="393" y="138">X</text><text x="539" y="109">N</text><text x="684" y="138">Y</text>
+   <text x="180" y="228">X–Y: 220.00 Ω</text><text x="540" y="228">X–Y: 220.65 Ω</text>
+  </g>
+ </g>
+</svg>

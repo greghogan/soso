@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Observed Chesapeake Bay profiles | {{event_name}} 2027</title>
+  <link rel="stylesheet" href="practice.css">
+  <link rel="stylesheet" href="profiles.css">
+</head>
+<body class="profiles">
+<header><a href="../index.html">{{event_name}}</a></header>
+<main>
+  <h1>How far did low oxygen rise?</h1>
+  <p>Compare two Maryland DNR profiles from station CB4.3C. Find the first measured depth below 2 mg/L on each visit and decide which comparison tests a temperature-only explanation.</p>
+  <div class="profile-layout">
+    <figure>
+      <div class="profile-chart" tabindex="0" role="region" aria-label="Chesapeake Bay depth charts">
+        <img src="../assets/diagrams/chesapeake-profiles.svg" alt="Dissolved oxygen, salinity and temperature at measured depths in July and August. Point values next to the oxygen comparison line are available in the table below.">
+      </div>
+      <figcaption>Maryland DNR measurements in the <a href="https://datahub.chesapeakebay.net/Home/FileDownloads">Chesapeake Bay Program 2024 tidal workbook</a>. Symbols show observed depths.</figcaption>
+      <details>
+        <summary>Read the point values</summary>
+        <table>
+          <caption>Dissolved oxygen around 2 mg/L</caption>
+          <thead><tr><th scope="col">Depth (m)</th><th scope="col">July DO (mg/L)</th><th scope="col">August DO (mg/L)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">9</th><td>6.5</td><td>2.3</td></tr>
+            <tr><th scope="row">10</th><td>5.5</td><td>0.9</td></tr>
+            <tr><th scope="row">12</th><td>3.3</td><td>0.4</td></tr>
+            <tr><th scope="row">13</th><td>1.8</td><td>0.4</td></tr>
+          </tbody>
+        </table>
+        <p>On August 27, temperature at 0.5 m and 15 m was 25.5 and 25.7 °C. Salinity was 9.59 and 15.34 ppt. Oxygen was 8.6 and 0.3 mg/L.</p>
+      </details>
+    </figure>
+    <form id="profile-task">
+      <label for="shift">How many meters shallower was the first sampled depth below 2 mg/L in August?</label>
+      <input type="number" name="shift" id="shift" min="0" max="30" step="0.1" required>
+      <fieldset>
+        <legend>Which comparison best tests a temperature-only explanation?</legend>
+        <label><input type="radio" name="claim" value="may" required> Compare the surface samples between dates.</label>
+        <label><input type="radio" name="claim" value="vertical"> Compare the nearly equal temperatures at 0.5 m and 15 m in August against their oxygen readings.</label>
+        <label><input type="radio" name="claim" value="threshold"> Compare the 2 mg/L line to the salinity number at 10 m.</label>
+      </fieldset>
+      <button type="submit">Check answers</button>
+      <button type="reset">Reset</button>
+      <p id="profile-feedback" class="feedback" aria-live="polite" hidden></p>
+    </form>
+  </div>
+  <details>
+    <summary>What would distinguish supply from demand?</summary>
+    <p>Repeat profiles alongside wind and flow history to test changes in vertical renewal. Add oxygen-demand or respiration measurements to test consumption. The profiles show both stratification and low deep oxygen. They give no direct estimate of the share caused by each process or the size of the bay-wide low-oxygen area.</p>
+  </details>
+</main>
+<script>
+const form = document.getElementById('profile-task');
+const feedback = document.getElementById('profile-feedback');
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const answers = new FormData(form);
+  const shift = Number(answers.get('shift'));
+  const claim = answers.get('claim');
+  const estimate = shift === 3
+    ? 'Correct. The first measured depths below 2 mg/L were 13 m in July and 10 m in August.'
+    : 'Use the first point on each profile below 2 mg/L. The difference is 13 − 10 = 3 m.';
+  const interpretation = claim === 'vertical'
+    ? 'The matched August profile is nearly uniform in temperature, yet oxygen falls from 8.6 to 0.3 mg/L. Salinity rises with depth.'
+    : 'Compare the two August depths with nearly equal temperatures. They differ sharply in oxygen and salinity.';
+  feedback.textContent = estimate + ' ' + interpretation;
+  feedback.hidden = false;
+});
+
+form.addEventListener('reset', () => {
+  feedback.hidden = true;
+  feedback.textContent = '';
+});
+</script>
+</body>
+</html>

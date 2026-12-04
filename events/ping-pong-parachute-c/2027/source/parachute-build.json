@@ -1,0 +1,63 @@
+{
+  "lesson_imports": {
+    "shared": "events/ping-pong-parachute-b/2027/source/parachute-build.json"
+  },
+  "lessons": [
+    {
+      "include": "shared",
+      "id": "ppp-mission"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-fit"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-carrier"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-pattern"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-pack"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-drag"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-observed"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-height"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-trial"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-margin"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-sequence"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-score"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-revise"
+    },
+    {
+      "include": "shared",
+      "id": "ppp-paired-decision"
+    }
+  ]
+}

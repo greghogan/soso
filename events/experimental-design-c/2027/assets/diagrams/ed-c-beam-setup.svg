@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="346" viewBox="0 0 760 346" role="img" aria-labelledby="title desc">
+<title id="title">Two views of the cantilever experiment</title><desc id="desc">Side view shows fixed edge at left and the difference between unloaded and loaded tip heights at right. A top view locates the same load and read mark on the strip centerline.</desc>
+<defs><marker id="triangle" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="7" refY="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#1a5260"/></marker></defs>
+<rect width="760" height="346" rx="12" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142e41">
+<rect x="4" y="5" width="752" height="336" rx="10" fill="#f2f7f7" stroke="#c1d4d6"/>
+<path d="M13 195H746" stroke="#a1bfc4"/>
+<text x="25" y="32" font-size="20" font-weight="700">Side view · read the two heights at the same mark</text>
+<rect x="60" y="94" width="135" height="48" fill="#45646e"/>
+<text x="127" y="120" text-anchor="middle" font-size="15" fill="white">Rigid support</text>
+<rect x="142" y="59" width="39" height="34" rx="4" fill="#273a4c"/>
+<path d="M166 65L219 48" stroke="#273a4c" stroke-width="1.6"/>
+<text x="226" y="52" font-size="15">Clamp, centered on fixed line</text>
+<path d="M188 90H558" fill="none" stroke="#176874" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M188 90Q318 91 437 113T558 141" fill="none" stroke="#176874" stroke-width="4"/>
+<path d="M558 89v55" stroke="#783d24" stroke-width="2"/>
+<circle cx="558" cy="141" r="6" fill="#783d24"/>
+<rect x="540" y="144" width="35" height="16" rx="4" fill="#8b4e30"/>
+<text x="582" y="154" font-size="15">Same tip load</text>
+<path d="M564 90H639M564 141H639" stroke="#637b86" stroke-dasharray="4 4"/>
+<path d="M639 94v43" fill="none" stroke="#1a5260" stroke-width="2" marker-start="url(#triangle)" marker-end="url(#triangle)"/>
+<text x="656" y="122" font-size="15">Drop</text>
+<path d="M200 173H551" stroke="#1a5260" stroke-width="1.4" marker-start="url(#triangle)" marker-end="url(#triangle)"/>
+<text x="375" y="165" text-anchor="middle" font-size="16" font-weight="700">Free length L</text>
+<text x="25" y="224" font-size="20" font-weight="700">Top view · align the strip and tip load</text>
+<rect x="63" y="245" width="132" height="66" fill="#45646e"/>
+<rect x="142" y="263" width="420" height="30" rx="3" fill="#d2ebe7" stroke="#176874" stroke-width="2"/>
+<rect x="145" y="254" width="39" height="49" fill="#273a4c" opacity=".92"/>
+<path d="M194 243v76" stroke="#176874" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M194 278H565" stroke="#176874" stroke-width="1.7" stroke-dasharray="6 4"/>
+<circle cx="559" cy="278" r="7" fill="#783d24"/>
+<text x="216" y="325" font-size="15">Reference edge</text>
+<path d="M199 316L214 321" stroke="#176874" stroke-width="1.5"/>
+<path d="M567 279H613" stroke="#783d24" stroke-width="1.5"/>
+<text x="621" y="282" font-size="15">Tip and load mark</text>
+</g></svg>

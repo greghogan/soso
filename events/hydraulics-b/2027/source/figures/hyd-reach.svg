@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#102d3d">
+<title>Reach lever at midstroke and at both stops</title>
+<desc>The rail lies 150 mm from P. The pin can travel along the rail from about 14 to 336 mm. The slot is formed between 4.5 mm holes centered 145 and 224 mm from P.</desc>
+<rect width="900" height="390" fill="#eff6f5"/>
+<path d="M518 16V374" stroke="#9ab5ba" stroke-width="2"/>
+<text x="20" y="33" font-weight="700" font-size="22">1   Swing the full arm</text>
+<text x="537" y="33" font-weight="700" font-size="22">2   Mark from P in mm</text>
+<g text-anchor="middle">
+ <text x="99" y="123">14 mm</text><text x="328" y="123">175 mm</text><text x="421" y="123">336 mm</text>
+</g>
+<rect x="85" y="137" width="382" height="22" fill="#cadfe0" stroke="#102d3d" stroke-width="2"/>
+<path d="M88 138L296.6 332.1M432 138L223.4 332.1" stroke="#516a77" stroke-dasharray="7 5" stroke-width="3" fill="none"/>
+<rect x="250" y="63" width="20" height="285" rx="3" fill="#006d70"/>
+<path d="M260 74V153" stroke="#fff" stroke-linecap="round" stroke-width="6"/>
+<g fill="#102d3d"><circle cx="99" cy="148" r="6"/><circle cx="260" cy="148" r="6"/><circle cx="421" cy="148" r="6"/></g>
+<path d="M212 253A66 66 0 0 1 249 233M271 233A66 66 0 0 1 308 253" fill="none" stroke="#985b16" stroke-width="3"/>
+<text x="190" y="220">47°</text><text x="294" y="220">47°</text>
+<circle cx="260" cy="298" r="7" fill="white" stroke="#102d3d" stroke-width="3"/>
+<text x="281" y="300" font-weight="700">P</text>
+<path d="M90 338H260" stroke="#985b16" stroke-width="10"/>
+<g fill="white" stroke="#102d3d" stroke-width="3"><circle cx="90" cy="338" r="7"/><circle cx="260" cy="338" r="7"/></g>
+<text x="34" y="372">Barrel pivot</text>
+<text x="238" y="372">Handle pin</text>
+<path d="M469 148H491V298H444M483 156L491 148L499 156M483 290L491 298L499 290" fill="none" stroke="#102d3d" stroke-width="2"/>
+<text x="475" y="267" transform="rotate(-90 475 267)">150 mm</text>
+<text x="535" y="76">End detail · 4.5 mm slot</text>
+<g stroke="#102d3d" stroke-width="2" fill="none">
+ <path d="M547 169H818V216H547L555 205L547 194L555 181Z" fill="#c7e3df"/>
+ <rect x="587.5" y="186.9" width="208.75" height="11.25" rx="5.625" fill="#fff"/>
+ <path d="M593 195V143H556M791 195V143H735M818 217V250H810"/>
+</g>
+<text x="555" y="133">145</text>
+<text x="735" y="133">224</text>
+<text x="535" y="252">Arm end</text><text x="749" y="253">235</text>
+<text x="535" y="298">Outer cut edge at 226.25</text>
+<text x="535" y="332" font-weight="700">8.75 mm of solid stock</text>
+<text x="535" y="362">Limit travel with stops.</text>
+</svg>

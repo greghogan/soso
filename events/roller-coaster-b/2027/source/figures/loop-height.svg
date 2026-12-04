@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="550" viewBox="0 0 920 550" role="img" aria-labelledby="title desc">
+<title id="title">One loop, two different measurements</title><desc id="desc">The physical loop height used for scoring is measured from the touching track intersection vertically to the inside top. A separate circular ball-center path defines radius R. Force diagrams compare gravity and track push with gravity alone at the contact threshold.</desc>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#17252e}.h{font-size:31px;font-weight:bold}.s{font-size:23px;font-weight:bold}.t{font-size:19px}.note{font-size:17px}.guide{stroke:#77898c;stroke-width:1.6;stroke-dasharray:5 4}.ink{fill:none;stroke:#293d44;stroke-width:2}.force{stroke:#293d44;stroke-width:3;marker-end:url(#arrow)}</style>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#293d44"/></marker></defs><rect width="920" height="550" fill="white"/>
+<text x="23" y="40" class="h">One loop, two different measurements</text>
+<path d="M461 69V336" stroke="#b2bfc1"/><text x="23" y="87" class="s">A. Score the physical track</text>
+<text x="23" y="115" class="t">Side view of an open track</text>
+<path d="M39 294C92 292 157 273 219 246C312 202 305 144 238 142C176 141 149 222 219 246C270 266 307 279 332 281" fill="none" stroke="#365868" stroke-width="7" stroke-linecap="round"/>
+<path class="guide" d="M238 146H391 M219 246H391"/><path d="M377 148V244" class="ink" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<circle cx="238" cy="146" r="4" fill="#17252e"/><circle cx="219" cy="246" r="5" fill="#17252e"/><text x="25" y="163" class="t">Highest inside</text><text x="25" y="186" class="t">point</text><path class="ink" d="M153 159L225 147"/>
+<text x="25" y="231" class="t">Track sections</text><text x="25" y="253" class="t">touch: POI</text><path class="ink" d="M123 249L209 246"/>
+<rect x="334" y="183" width="99" height="26" fill="white"/><text x="340" y="203" class="t">12.8 cm</text><text x="23" y="330" class="t">Successful loop: 12 whole cm × 3 = 36 points.</text>
+<text x="486" y="87" class="s">B. Model the moving ball</text><text x="486" y="115" class="t">Ideal circular path of the ball’s center</text>
+<circle cx="620" cy="216" r="67" fill="none" stroke="#28576b" stroke-width="3" stroke-dasharray="7 4"/><circle cx="620" cy="149" r="9" fill="#dfb974" stroke="#293d44" stroke-width="2"/><circle cx="620" cy="149" r="2.5" fill="#293d44"/><circle cx="620" cy="216" r="3" fill="#293d44"/><path class="ink" d="M620 216H685" marker-end="url(#arrow)"/><text x="643" y="206" class="s">R</text>
+<path class="guide" d="M632 149H735 M627 283H735"/><path class="ink" d="M725 151V281" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="741" y="221" class="s">2R</text>
+<text x="486" y="330" class="t">Center rise is 2R. This is not the scoring height.</text>
+<path d="M23 351H894" stroke="#a1b0b2"/><text x="23" y="381" class="s">At the top: what supplies the inward acceleration?</text>
+<g><circle cx="64" cy="422" r="17" fill="#dfb974" stroke="#293d44" stroke-width="2"/><path d="M57 420V465" class="force"/><path d="M71 420V451" class="force"/><text x="95" y="425" class="t">Faster than the threshold:</text><text x="95" y="452" class="t">gravity pulls; the track pushes inward.</text></g>
+<g><circle cx="498" cy="422" r="17" fill="#dfb974" stroke="#293d44" stroke-width="2"/><path d="M498 420V465" class="force"/><text x="529" y="425" class="t">Just maintaining contact:</text><text x="529" y="452" class="t">gravity alone; v²/R = g.</text></g>
+<text x="23" y="502" class="t">On one smooth surface, a solid sphere released from rest needs a center height of 2.7R</text>
+<text x="23" y="528" class="t">above the bottom of its circular path. Losses make this a starting estimate, not a guarantee.</text></svg>

@@ -1,0 +1,76 @@
+:root {
+    color-scheme: light;
+    font: 1rem/1.5 system-ui, sans-serif;
+    --ink: #102d3d;
+    --accent: #006d70;
+    --rule: #b5cdcc;
+    --sea: #eff6f5;
+    color: var(--ink);
+    accent-color: var(--accent);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 74rem; padding: 1.5rem clamp(1rem,4vw,2.5rem) 4rem; margin: auto; }
+h1, h2 { line-height: 1.1; letter-spacing: -.025em; }
+h1 { font-size: clamp(2rem,4vw,3.25rem); margin: 0 0 .35em; max-width: 35ch; }
+h2 { margin: 1.5rem 0 .6em; }
+p { font: 1.14rem/1.5 Georgia, serif; max-width: 76ch; margin: .6rem 0 1rem; }
+.eyebrow { color: var(--accent); font: 700 .8rem/1.4 system-ui,sans-serif; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 .7rem; }
+.experiment { display: grid; gap: 2rem; grid-template-columns: minmax(19rem,2fr) 3fr; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+fieldset { min-width: 0; margin: 0; border: none; padding: 0; }
+legend { font-size: 1.3rem; font-weight: 700; margin-bottom: 1.25rem; padding: 0; }
+label, .result span { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; }
+label { font-weight: 600; }
+output { min-width: 4ch; color: var(--accent); font-weight: 700; }
+input { width: 100%; display: block; margin: .4rem 0 1rem; height: 1.75rem; }
+button { background: white; color: var(--accent); font: 600 .95rem/1.25 system-ui,sans-serif; cursor: pointer; min-height: 2.75rem; border: 1px solid var(--rule); border-radius: .2rem; }
+button:hover { background: var(--sea); }
+.presets { display: grid; grid-template-columns: 1fr 1fr; gap: .65rem; }
+button[aria-pressed=true] { background: var(--accent); color: white; border-color: var(--accent); }
+button[type=reset] { border: none; padding: 0; text-decoration: underline; text-underline-offset: .2em; }
+.result { margin-top: .6rem; padding: .75rem 1rem; background: var(--sea); }
+.result span { flex-wrap: wrap; font-size: .9rem; }
+.result strong { font-size: 1.12rem; }
+figure { margin: 0; }
+.flux, .space, .ground { display: grid; grid-template-columns: repeat(3,1fr); align-items: center; text-align: center; font-size: clamp(.88rem,1.3vw,1rem); line-height: 1.28; }
+.flux { grid-template-rows: auto 5.8rem auto 5.8rem auto; background: var(--sea); }
+.space, .ground { align-items: end; grid-column: 1/-1; padding: .95rem 0; color: white; background: #102d3d; }
+.ground { grid-row: 5; background: #105759; }
+.space strong, .ground strong { display: block; font-size: 1.35em; margin-top: .2em; }
+.atmosphere { grid-row: 3; grid-column: 1/-1; background: #c1dfdd; padding: .85rem .6rem .85rem 33.33%; }
+.solar { grid-column: 1; grid-row: 2/5; background: #b26b08; z-index: 1; }
+#direct-arrow { grid-column: 2; grid-row: 2; }
+#layer-arrow { grid-column: 3; grid-row: 2; }
+#emission-arrow { grid-column: 2; grid-row: 4; }
+#return-arrow { grid-column: 3; grid-row: 4; }
+.arrow {
+    justify-self: center;
+    height: calc(100% - .85rem);
+    width: var(--fraction);
+    clip-path: polygon(0 1.2rem,50% 0,100% 1.2rem,80% 1.2rem,80% 100%,20% 100%,20% 1.2rem);
+}
+.arrow:not(.solar) { background: var(--accent); }
+.down { transform: rotate(180deg); }
+figcaption { margin-top: .5rem; color: #455e67; font-size: .92rem; }
+table { border-collapse: collapse; width: 100%; text-align: left; }
+th, td { padding: .55rem .4rem; vertical-align: middle; border-bottom: 1px solid var(--rule); }
+:is(output, .flux, .result, td) { font-variant-numeric: tabular-nums; }
+meter { width: 100%; min-width: 2rem; }
+details { background: var(--sea); border-left: 3px solid var(--accent); max-width: 50rem; }
+details p { padding: .5rem 1rem 1rem; margin: 0; }
+summary { padding: .7rem 1rem; color: var(--accent); font-weight: 650; cursor: pointer; }
+a { color: var(--accent); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #ad5a00; outline-offset: 3px; }
+@media(max-width: 52rem) {
+    main { max-width: 42rem; }
+    .experiment { grid-template-columns: 1fr; gap: 1rem; padding-top: 1rem; }
+    .flux { grid-template-rows: auto 4rem auto 4rem auto; }
+    .space div, .ground div { padding-inline: .25rem; }
+    legend { margin-bottom: .6rem; }
+    input { margin-bottom: .4rem; }
+}
+@media(max-width: 30rem) {
+    th, td { padding-inline: .2rem; font-size: .9rem; }
+}
+
+sup { font-size: .72em; line-height: 0; }

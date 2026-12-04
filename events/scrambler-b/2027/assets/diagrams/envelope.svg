@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 273">
+<title>Ready-to-run envelope and egg tip start datum</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<text x="25" y="28" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Ready to run · plan</text>
+<text x="505" y="28" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">From the side</text>
+<rect x="45" y="64" width="378" height="153" fill="#f8fbfa" stroke="#8e9da3"/>
+<path d="M45,237 L423,237" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="234" y="259" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">880 mm footprint</text>
+<path d="M29,64 L29,217" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text transform="rotate(-90 20 142)" x="20" y="142" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">360 mm</text>
+<path d="M55,81 L414,81" fill="none" stroke="#1d6575" stroke-width="5" stroke-linejoin="round" />
+<path d="M55,200 L414,200" fill="none" stroke="#1d6575" stroke-width="5" stroke-linejoin="round" />
+<path d="M55,110 L419,110" fill="none" stroke="#8e9da3" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M55,171 L419,171" fill="none" stroke="#8e9da3" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="65" y="118" width="158" height="45" fill="#f1d5a6" stroke="#1c333f"/>
+<rect x="218" y="130" width="15" height="21" fill="#a87548" stroke="#1c333f"/>
+<path d="M233,136 Q241,125 261,140 Q242,156 233,146Z" fill="#fff5dd" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<circle cx="261" cy="140" r="4" fill="#1c333f" stroke="#1c333f" stroke-width="1.6"/>
+<text x="270" y="132" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Start dot</text>
+<rect x="350" y="175" width="62" height="39" fill="#e5eef0" stroke="#1d6575"/>
+<circle cx="379" cy="194" r="16" fill="#b98b5a" stroke="#1c333f" stroke-width="1.6"/>
+<text x="341" y="168" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Floor cushion</text>
+<path d="M442,33 L442,249" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M473,216 L758,216" fill="none" stroke="#1c333f" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="512" y="209" width="181" height="7" fill="#bdcfcc" stroke="#1c333f"/>
+<path d="M672,210 V48 H695 V210" fill="none" stroke="#1d6575" stroke-width="5" stroke-linejoin="round" />
+<rect x="654" y="188" width="58" height="20" fill="#d1e0de" stroke="#1d6575"/>
+<rect x="677" y="74" width="38" height="28" fill="#f1d5a6" stroke="#1c333f"/>
+<path d="M696,73 L696,49" fill="none" stroke="#1c333f" stroke-width="1.2" stroke-linejoin="round" />
+<circle cx="695" cy="48" r="6" fill="#d1e0de" stroke="#1c333f" stroke-width="1.6"/>
+<path d="M513,200 H613 L615,193 635,193 643,200 Z" fill="#f1d5a6" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
+<circle cx="536" cy="207" r="9" fill="#dde4e6" stroke="#1c333f" stroke-width="1.6"/>
+<circle cx="601" cy="207" r="9" fill="#dde4e6" stroke="#1c333f" stroke-width="1.6"/>
+<path d="M744,50 L744,215" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text transform="rotate(-90 731 132)" x="731" y="132" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">790 mm</text>
+<text x="580" y="237" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Complete launcher and cart</text>
+
+</svg>

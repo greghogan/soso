@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "id": "W-RULES",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B61, §§1–4"
+    },
+    {
+      "id": "W-2026",
+      "title": "2026 Division B Rules Manual",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/Science_Olympiad_Div_B_Rules_2026_for_Web_Secured.pdf",
+      "author": "Science Olympiad",
+      "locator": "B61, returning-event comparison"
+    },
+    {
+      "id": "W-NOTES",
+      "title": "Write It Do It notes and sample setups",
+      "url": "https://www.soinc.org/sites/default/files/uploaded_files/WIDI%20Notes.pptx",
+      "author": "Science Olympiad",
+      "locator": "Slides 3, 8, 10–19; materials, directions and rubric examples"
+    },
+    {
+      "id": "W-LOGISTICS",
+      "title": "2027 Event Logistics Resource",
+      "url": "https://drive.google.com/file/d/1hEm1Edn2m_0c5-hAFRr8PufZR1N6PDGr/view",
+      "author": "Science Olympiad",
+      "locator": "Write It Do It B rows in preparation, venue, supplies and output tabs"
+    },
+    {
+      "id": "W-NC",
+      "title": "Write It Do It coaches clinic notes",
+      "url": "https://ncscienceolympiad.ncsu.edu/wp-content/uploads/2018/11/WIDICoachesClinicNotesOct2018.pdf",
+      "author": "Anne and Katie Helm",
+      "locator": "NC Science Olympiad, pp. 1–2, frame, count and instruction order"
+    },
+    {
+      "id": "W-MI-RUBRIC",
+      "title": "2023 Michigan Invitational scoring rubric",
+      "url": "https://drive.google.com/file/d/13UzFPPETh088eQhUzK1xCSL7NpBR5wME/view",
+      "author": "University of Michigan Science Olympiad",
+      "locator": "Division B, 81 one-point checks"
+    },
+    {
+      "id": "W-MI-SCORES",
+      "title": "2023 Michigan Invitational raw-score distribution",
+      "url": "https://drive.google.com/file/d/1IjDGinKhgJg121gdFsULSnaMbWf7z29z/view",
+      "author": "University of Michigan Science Olympiad",
+      "locator": "Division B, 28 team counts from five displayed bins"
+    },
+    {
+      "id": "W-BERKELEY",
+      "title": "2026 Berkeley Invitational scoring rubric",
+      "url": "https://drive.google.com/file/d/1qnxjKOZDBodEQjVQ8nkIzc85gDsKREL7/view",
+      "author": "Science Olympiad at Berkeley",
+      "locator": "Division B, clip, cup and face sections and model photo"
+    }
+  ]
+}

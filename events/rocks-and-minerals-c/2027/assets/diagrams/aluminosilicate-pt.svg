@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 323" role="img" aria-labelledby="title">
+  <title id="title">Schematic aluminum silicate phase diagram</title>
+  <style>
+    text {font-family: 'DejaVu Sans', sans-serif; fill:#172e3c; font-size:19px}
+    .axis {fill:none; stroke:#263e4b; stroke-width:2.5}
+    .grid {fill:none; stroke:#b2c2c8; stroke-width:1; stroke-dasharray:5 5}
+    .guide {fill:none; stroke:#365d68; stroke-width:1.6; stroke-dasharray:5 4}
+    .line {fill:none; stroke:#153e4d; stroke-width:3; stroke-linejoin:round}
+    .field {font-weight:700}
+    .small {font-size:16px}
+    .path {fill:none; stroke:#116d70; stroke-width:3.5; stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#116d70"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+<path d="M87 24H374L337 164L87 218Z" fill="#dcecee"/>
+<path d="M87 218L337 164L371 260H87Z" fill="#f3eddb"/>
+<path d="M374 24H620V260H371L337 164Z" fill="#eee8f0"/>
+<path d="M87 218L337 164L374 24M337 164L371 260" class="line"/>
+<path d="M83 19V260H632" class="axis"/>
+<path d="M182 104H524V221" class="path" marker-end="url(#arrow)"/>
+<path d="M182 228H468" class="path" stroke-dasharray="5 6" marker-end="url(#arrow)"/>
+<circle cx="337" cy="164" r="5" fill="#153e4d"/>
+<circle cx="180" cy="104" r="6" fill="#116d70"/><circle cx="180" cy="228" r="6" fill="#116d70"/>
+<text x="154" y="111" class="small">K</text><text x="154" y="235" class="small">A</text>
+<text x="186" y="78" class="field">Kyanite</text>
+<text x="211" y="211" class="field">Andalusite</text>
+<text x="466" y="150" class="field">Sillimanite</text>
+<text x="348" y="183" class="small">Triple point</text>
+<text x="24" y="146" transform="rotate(-90 24 146)" text-anchor="middle">Pressure</text>
+<text x="363" y="298" text-anchor="middle">Temperature</text>
+</svg>

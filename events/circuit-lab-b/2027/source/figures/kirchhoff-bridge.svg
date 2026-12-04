@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+ <title id="title">Five-resistor bridge circuit</title>
+ <desc id="desc">The upper rail S is at six volts, lower rail G at zero. A connects up through one kilohm and down through four. B connects up through four kilohms and down through one. Two kilohms joins A to B.</desc>
+ <rect width="600" height="315" fill="#fff"/>
+ <defs>
+  <path id="vertical" d="M0 0v29l-8 5 16 8-16 8 16 8-16 8 8 5v36"/>
+ </defs>
+ <g fill="none" stroke="#162631" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M300 32v18H170m130 0h130M170 264h260m-130 0v17"/>
+  <use href="#vertical" x="170" y="50"/><use href="#vertical" x="430" y="50"/>
+  <use href="#vertical" x="170" y="157"/><use href="#vertical" x="430" y="157"/>
+  <path d="M170 157h95l8-8 10 16 10-16 10 16 10-16 10 16 8-8h99"/>
+  <path d="M286 281h28m-24 6h20m-16 6h12"/>
+ </g>
+ <g fill="#162631">
+  <circle cx="170" cy="157" r="5"/><circle cx="430" cy="157" r="5"/>
+  <circle cx="300" cy="50" r="4.2"/><circle cx="300" cy="264" r="4.2"/>
+  <circle cx="300" cy="32" r="4" fill="#fff" stroke="#162631" stroke-width="2"/>
+ </g>
+ <g fill="#162631" font-family="DejaVu Sans,sans-serif" font-size="19" text-anchor="middle">
+  <text x="300" y="22" font-weight="bold">S · +6.00 V</text>
+  <text x="300" y="310" font-weight="bold">G · 0 V</text>
+  <text x="114" y="107">1.00 kΩ</text><text x="114" y="215">4.00 kΩ</text>
+  <text x="486" y="107">4.00 kΩ</text><text x="486" y="215">1.00 kΩ</text>
+  <text x="300" y="132">2.00 kΩ</text>
+  <text x="146" y="164" font-weight="bold">A</text><text x="454" y="164" font-weight="bold">B</text>
+ </g>
+</svg>

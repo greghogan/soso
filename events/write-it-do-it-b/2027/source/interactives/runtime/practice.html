@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Print and run two blind Write It Do It practice stations, with separate role pages and an itemized scoring key.">
+  <title>Blind-build practice stations · {{event_name}}</title>
+  <link rel="stylesheet" href="practice.css">
+  <script src="stations.js" defer></script>
+  <script src="practice.js" defer></script>
+</head>
+<body>
+  <header class="model-header">
+    <nav class="soso-nav" aria-label="Breadcrumb"><a data-soso-home href="../../../../../index.html">SOSO</a> <span aria-hidden="true">›</span>
+      <a data-soso-year="2027" href="../../../../../index.html#year-2027">2027</a> <span aria-hidden="true">›</span>
+      <a href="../index.html">{{event_name}}</a></nav>
+    <h1>Blind-build practice stations</h1>
+    <p>Set up a target and a loose kit. Give the builder the written handoff and the loose kit.</p>
+  </header>
+  <main>
+    <div class="controls">
+      <label for="station">Practice station <select id="station"></select></label>
+      <div class="roles" role="group" aria-label="Practice role">
+        <button type="button" data-role="prepare" aria-pressed="true">Prepare</button>
+        <button type="button" data-role="writer" aria-pressed="false">Writer</button>
+        <button type="button" data-role="builder" aria-pressed="false">Builder</button>
+        <button type="button" data-role="score" aria-pressed="false">Score</button>
+      </div>
+      <button type="button" id="print">Print this view</button>
+    </div>
+    <section id="sheet" aria-labelledby="sheet-title"></section>
+    <noscript>Enable JavaScript to choose a role sheet and use the practice clocks.</noscript>
+  </main>
+  <footer>Rehearsal format uses the {{rules_reference}}. Station models and point values are original practice materials.</footer>
+
+  <template id="bridge-figure">
+    <img src="../assets/diagrams/bridge-station.svg" alt="Overhead and edge views of a studded base, two supports, a bridge and its cap, and the other attachments.">
+    <a class="enlarge" href="../assets/diagrams/bridge-station.svg" target="_blank" rel="noopener">Enlarge model views</a>
+  </template>
+  <template id="clips-figure">
+    <img src="../assets/diagrams/clips-station.svg" alt="Overhead and separated edge views of a clipped-corner base, four cardstock rectangles, and three clips.">
+    <a class="enlarge" href="../assets/diagrams/clips-station.svg" target="_blank" rel="noopener">Enlarge model views</a>
+  </template>
+  <template id="prepare-sheet">
+    <div class="sheet-body prepare-grid">
+      <div>
+        <h3>Materials for one set</h3>
+        <ul data-kit></ul>
+        <h3>Model setup</h3>
+        <ol data-setup></ol>
+      </div>
+      <figure data-figure></figure>
+    </div>
+    <p class="sheet-note">Print this page for setup and the Score view for judging. Keep both with the facilitator.</p>
+  </template>
+  <template id="writer-sheet">
+    <div class="sheet-body">
+      <p>Observe the model under the facilitator’s display conditions. Write assembly directions in words. Hand these pages to the facilitator when time is called.</p>
+      <div data-clock></div>
+      <details class="screen-model">
+        <summary>Open the model views for screen practice</summary>
+        <figure data-figure></figure>
+      </details>
+      <div class="writing-lines" aria-hidden="true"></div>
+    </div>
+  </template>
+  <template id="builder-sheet">
+    <div class="sheet-body">
+      <p>Use the part kit and the written directions handed to you. Tell the facilitator when the build is ready for scoring.</p>
+      <div data-clock></div>
+      <div class="print-fields"><p>Team</p><p>Start time</p><p>Finish time</p></div>
+    </div>
+  </template>
+  <template id="score-sheet">
+    <div class="sheet-body">
+      <p data-rubric-intro></p>
+      <p>Check each criterion that matches. A missing or unused piece does not incur a separate penalty. Review the written pages for the applicable drawing rule before comparing scores and build time.</p>
+      <div class="score-summary">
+        <output id="points" aria-live="polite"></output>
+        <label for="build-seconds">Build time in seconds <input type="number" id="build-seconds" min="0" max="1200" step="1" inputmode="numeric" placeholder="0–1200"></label>
+        <label for="rank">Written directions
+          <select id="rank">
+            <option value="">Not yet reviewed</option>
+            <option value="clear">Free of drawings</option>
+            <option value="tier2">Tier 2, subsection drawn</option>
+            <option value="dq">Disqualified, entire model drawn</option>
+          </select>
+        </label>
+        <button type="button" id="clear-score">Clear judging marks</button>
+      </div>
+      <p class="print-record" data-print-record></p>
+      <div data-rubric class="rubric"></div>
+    </div>
+  </template>
+  <template id="phase-clock">
+    <div class="clock">
+      <output aria-label="Time remaining" aria-live="off"></output>
+      <span data-clock-status role="status"></span>
+      <button type="button" data-clock-toggle>Start</button>
+      <button type="button" data-clock-stop disabled>Finish phase</button>
+      <button type="button" data-clock-reset disabled>Reset clock</button>
+    </div>
+  </template>
+</body>
+</html>

@@ -1,0 +1,1079 @@
+{
+  "lessons": [
+    {
+      "id": "clc-format",
+      "chapter": "At the competition bench",
+      "title": "Two subjects, equal points",
+      "deck": "Prepare to measure, explain and calculate under the 2027 rules.",
+      "panels": [
+        [
+          "Two kinds of work",
+          "Last season paired stoichiometry and kinetics. The 2027 weighted themes are kinetics and gases, with mole and yield calculations still on the syllabus. Chemistry Lab C runs about 50 minutes for a team of up to two. Expect a gases activity and a kinetics activity at minimum, with half the points assigned to each topic. Tasks may involve direct measurements, supplied graphs or tables, observations from a running experiment, or written questions. If probes are used, the supervisor may demonstrate them and then provide data."
+        ],
+        [
+          "Equipment and reference",
+          "Each participant brings a writing utensil and may bring one Class III calculator and one US Letter sheet printed on both sides. Lamination or a tape-sealed sheet protector is permitted. The October 28 clarification allows partners’ sheets to have different content. Pack from the Division C list on C73. It identifies the equipment teams can bring and for which the supervisor does not provide a substitute. The supervisor supplies needed reagents, additional glassware and references."
+        ],
+        [
+          "Protective clothing and scoring",
+          "Bring Category C goggles, a lab coat or apron, and clothing covering skin from neck to wrists and toes. Wear loose pants and tie back shoulder-length or longer hair. Gloves are optional unless the host specifies a type. Follow the supervisor’s directions on handling, disposal and cleanup. Preselected questions break ties; elapsed time never scores or breaks a tie. The supervisor may deduct up to 10% for improper cleanup. The rules separately allow a penalty for prohibited equipment."
+        ]
+      ],
+      "question": "Your first activity is paper interpretation of pressure data. Your second is a reaction observation. Can those fulfill the two-topic structure? Does finishing first settle a tie?",
+      "answer": "Yes, if the first task covers gases and the second covers kinetics. Both are permitted activity formats. Time may be limited at stations. Scoring and tiebreaks use the assigned work and preselected questions.",
+      "sources": [
+        "CL-RULE",
+        "CL-FAQ",
+        "CL-EVENT",
+        "CL-EXPECT"
+      ]
+    },
+    {
+      "id": "clc-measure",
+      "chapter": "At the competition bench",
+      "title": "Record what the instrument measured",
+      "deck": "Separate scale readings, calibrations, repeatability and arithmetic.",
+      "panels": [
+        [
+          "Match the instrument to the quantity",
+          "Read a concave aqueous meniscus at eye level at its bottom. A beaker is mainly for holding or mixing. A graduated cylinder gives a more useful reading for a volume within its scale. A mass by difference uses the same container before and after transfer. Handle hot or otherwise restricted apparatus only as the supervisor directs."
+        ],
+        [
+          "Keep the original readings",
+          "Write units, settings, time zero and raw readings. A sensor may report gauge or absolute pressure, millivolts or a concentration derived from calibration. Record its display and zeroing convention. For an optical trace, a blank identifies the baseline under the same optical conditions. A flat line at the instrument ceiling can represent overrange."
+        ],
+        [
+          "Worked uncertainty decision",
+          "Three repeated readings are 10.1, 10.2 and 10.1 mL. Repeatability near 0.1 mL tells you about scatter. If the scale’s calibration is high by 0.3 mL, the repeats can still cluster and all be high. Averaging reduces some random variation but keeps a shared offset."
+        ]
+      ],
+      "question": "A 100 mL cylinder reads 31.4 mL from above and 30.9 mL at eye level. Both readings are written to 0.1 mL. Which should enter the calculation, and what kind of error explains the difference?",
+      "answer": "Use the eye-level reading if the meniscus was read correctly. The difference is parallax, a viewing-geometry effect. Reporting a tenth of a milliliter does not remove that bias.",
+      "sources": [
+        "CL-RULE",
+        "CL-EXPECT",
+        "CL-OPEN-GENERAL"
+      ]
+    },
+    {
+      "id": "clc-ions",
+      "chapter": "At the competition bench",
+      "title": "Names, charges and neutral formulas",
+      "deck": "Use charge balance without changing the identity of a polyatomic ion.",
+      "panels": [
+        [
+          "Regional patterns",
+          "For common main-group monatomic ions, Group 1 forms +1, Group 2 +2, aluminum +3, and simple Group 15, 16 and 17 anions commonly have −3, −2 and −1 charges. Apply that shortcut to familiar simple ions. Polyatomic groups have a fixed internal composition and can carry a positive charge, as in ammonium."
+        ],
+        [
+          "Build and name the formula",
+          "Al³⁺ and SO₄²⁻ combine in a 2:3 ratio, so aluminum sulfate is Al₂(SO₄)₃. Parentheses multiply the entire sulfate ion. A Roman numeral in iron(III) states the iron ion charge. Fe(NO₃)₂ has two nitrates and therefore contains iron(II)."
+        ],
+        [
+          "Oxyanion families · State/National",
+          "In the chlorine family, hypochlorite ClO⁻, chlorite ClO₂⁻, chlorate ClO₃⁻ and perchlorate ClO₄⁻ increase oxygen count in that order. The comparison applies within the family. Chromate and dichromate differ in chromium as well as oxygen count. Peroxide O₂²⁻ is a distinct ion from oxide O²⁻."
+        ]
+      ],
+      "question": "Write ammonium phosphate. Then identify the metal oxidation state in Cu(ClO₂)₂ and name the anion.",
+      "answer": "(NH₄)₃PO₄ balances three +1 charges against −3. Two chlorites contribute −2, so the metal is copper(II). Chlorite is ClO₂⁻. Chlorate would be ClO₃⁻.",
+      "sources": [
+        "CL-RULE",
+        "CL-OPEN-GENERAL"
+      ],
+      "table": {
+        "headers": [
+          "Level",
+          "Positive ions",
+          "Negative ions"
+        ],
+        "rows": [
+          [
+            "Regional",
+            "Main-group ions, NH₄⁺",
+            "Main-group ions, CH₃COO⁻, HCO₃⁻, CO₃²⁻, CN⁻, OH⁻, NO₃⁻, PO₄³⁻, SO₄²⁻"
+          ],
+          [
+            "Also at State/National",
+            "Cu⁺, Cu²⁺, Fe²⁺, Fe³⁺, Ag⁺, Zn²⁺ and other common variable charges",
+            "CrO₄²⁻, Cr₂O₇²⁻, MnO₄⁻, O₂²⁻, SCN⁻ and oxyanion names"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "clc-stoichiometry",
+      "chapter": "At the competition bench",
+      "title": "Moles, limiting amounts and percent yield",
+      "deck": "Convert each measurement before using coefficients.",
+      "panels": [
+        [
+          "Amount is the common unit",
+          "Convert mass to moles with n = m/M and solution concentration to moles using n = cV in liters. A balanced coefficient ratio applies to amounts, not masses or concentrations. For each available reactant, divide moles by its coefficient. The smallest result limits the possible reaction extent."
+        ],
+        [
+          "Worked calculation",
+          "In a paper model 2A + B → 3C, 0.0400 mol A and 0.0300 mol B allow extents of 0.0200 and 0.0300 mol. A limits. The theoretical yield is 3 × 0.0200 = 0.0600 mol C. If the recovered product is 0.0528 mol, percent yield is 88.0%. Use the same units for both yields."
+        ],
+        [
+          "When the result exceeds 100%",
+          "Contamination, retained solvent, measuring the wrong product fraction, or assigning the wrong limiting reactant can produce an apparent yield above 100%. A rapid reaction can still have low recovery. Rate, product yield and measurement bias describe different parts of the result."
+        ]
+      ],
+      "question": "In the same reaction, the inputs are 0.090 mol A and 0.030 mol B. You recover 0.0765 mol C. Identify the limit and calculate the yield.",
+      "answer": "B limits the extent to 0.030 mol. The theoretical C yield is 0.090 mol and 0.0765/0.090 gives 85% to two significant figures.",
+      "sources": [
+        "CL-RULE",
+        "CL-OPEN-GENERAL"
+      ]
+    },
+    {
+      "id": "clc-particles",
+      "chapter": "Gases and the atmosphere",
+      "title": "Pressure, temperature and molecular motion",
+      "deck": "Connect a pressure reading to collisions and the temperature scale.",
+      "panels": [
+        [
+          "Pressure from momentum",
+          "A molecule reverses part of its momentum when it hits a wall and rebounds. The wall receives that momentum. The combined force per unit area is pressure. At the same volume, adding molecules increases the number of impacts. At the same temperature, compressing a fixed amount increases the impact frequency per area."
+        ],
+        [
+          "Temperature tracks kinetic energy",
+          "In the ideal-gas model average translational kinetic energy per molecule is 3kBT/2. All ideal gases at a common temperature have the same mean translational kinetic energy per molecule, while lighter molecules have a larger root-mean-square speed."
+        ],
+        [
+          "Read the pressure reference",
+          "Absolute pressure is measured from vacuum. Gauge pressure is measured relative to ambient pressure. Add the local barometer reading to a signed gauge reading. With an ambient 97.0 kPa and a −3.0 kPa gauge reading, the absolute pressure is 94.0 kPa."
+        ]
+      ],
+      "question": "At the same temperature and volume, a container of pure He is replaced by the same number of Ar atoms. Predict pressure and typical speed.",
+      "answer": "The ideal pressure is unchanged because n, T and V are unchanged. The Ar atoms have lower rms speed because their mass is higher at the same mean kinetic energy.",
+      "sources": [
+        "CL-OPEN-GAS"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/gas-particles.svg",
+          "caption": "A smaller volume raises the density of impacts for a fixed amount of gas at the same temperature. Arrows identify motion rather than force scale.",
+          "alt": "Two piston chambers show the same number of particles at different volumes. Both sets of motion arrows have comparable length.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "clc-ideal",
+      "chapter": "Gases and the atmosphere",
+      "title": "Calculate with the ideal gas law",
+      "deck": "Use kelvin, an absolute pressure and one consistent set of units.",
+      "panels": [
+        [
+          "A single state",
+          "PV = nRT joins absolute pressure, total gas volume, number of moles and absolute temperature. Use R = 8.314 L·kPa/(mol·K) with liters and kPa or 0.082057 L·atm/(mol·K) with liters and atm. A temperature of 22.0 °C is 295.15 K. One atmosphere is 101.325 kPa."
+        ],
+        [
+          "Worked amount",
+          "A 0.650 L dry sample at 102.0 kPa and 298.0 K has n = (102.0 × 0.650)/(8.314 × 298.0) = 0.0268 mol. Its amount comes from the sample conditions. At 273.15 K the reference molar volume is about 22.41 L/mol at 1 atm or 22.71 L/mol at 100 kPa. Use the stated standard."
+        ],
+        [
+          "Two states and amount changes",
+          "PV/(nT) is constant in the model. If a fixed sample goes from 301 to 331 K and from 0.80 to 0.92 L, P₂/P₁ = (331/301)(0.80/0.92) ≈ 0.956. If a valve allows gas to enter or leave, include the amount ratio or define the system again."
+        ]
+      ],
+      "question": "A 250 mL bulb holds dry gas at 0.950 atm and 35.0 °C. What amount is present? How many times too large would the result be if you entered 250 for V with the L·atm form of R?",
+      "answer": "n = (0.950 × 0.250)/(0.082057 × 308.15) = 0.00939 mol given 0.250 L. Entering 250 introduces a factor of 1,000.",
+      "sources": [
+        "CL-OPEN-GAS",
+        "CL-RULE"
+      ]
+    },
+    {
+      "id": "clc-gas-laws",
+      "chapter": "Gases and the atmosphere",
+      "title": "Choose the controlled gas relationship",
+      "deck": "Use the plotted axes and the quantities held constant.",
+      "panels": [
+        [
+          "Fixed amount",
+          "Boyle: with n and T fixed, P ∝ 1/V. Charles: with n and P fixed, V ∝ T. Gay-Lussac: with n and V fixed, P ∝ T. A P against V plot is curved for Boyle’s law. A P against 1/V plot is linear under the same conditions."
+        ],
+        [
+          "Changing the amount",
+          "Avogadro: with P and T fixed, V ∝ n. At the same T and P a 1.00 L sample of methane and a 1.00 L sample of nitrogen contain equal moles in the ideal approximation. Their masses differ because the molecules have different molar masses."
+        ],
+        [
+          "Check the axis origin",
+          "A sealed rigid vessel at 100 kPa and 300 K reaches 110 kPa at 330 K in the ideal model. A line of pressure against °C has an offset because adding 273.15 converts that axis to kelvin. Its intercept at zero Celsius is ordinary pressure at 273.15 K."
+        ]
+      ],
+      "question": "An experiment uses a freely moving piston and a constant external weight. The sealed sample warms from 280 to 315 K. Which law is tested if the piston slides freely, and what is V₂/V₁?",
+      "answer": "Use Charles’s law if equilibrium pressure stays constant. V₂/V₁ = 315/280 = 1.125. A sticking piston would violate the fixed-pressure assumption during its motion.",
+      "sources": [
+        "CL-OPEN-GAS",
+        "CL-RULE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/gas-laws.svg",
+          "caption": "Sketches of expected gas-law trends. The variable on the horizontal axis determines whether the Boyle relationship looks curved or linear.",
+          "alt": "Three panels show falling pressure versus volume, rising pressure versus inverse volume, and rising pressure versus kelvin in a rigid vessel.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "clc-boyle-residual",
+      "chapter": "Gases and the atmosphere",
+      "title": "Find the volume hidden from the ruler",
+      "deck": "Use measured nitrogen pressures to check a volume correction and investigate a low final reading.",
+      "panels": [
+        [
+          "Correct the pressure and the volume",
+          "John Eix published student readings at 11 syringe settings, once during compression and again during expansion. For each setting average the two gauge pressures, then add the reported atmospheric pressure of 101.1 kPa. Add 4.3 ± 0.3 mL to the syringe reading for the separately measured gauge and connector volume. This extra space is the dead volume."
+        ],
+        [
+          "Check whether PV stays steady",
+          "At 33.0 mL, the absolute pressure from the two readings is 172.6 kPa before rounding. Including the gauge gives 172.6 × 0.0373 ≈ 6.44 kPa·L. Using the syringe volume alone gives 5.70 kPa·L. After correction, the first ten products average 6.44 kPa·L and span 6.37–6.50 kPa·L. The final reading still falls below that group."
+        ],
+        [
+          "Estimate the hidden volume from a fit",
+          "At fixed temperature and gas amount, plot 1/P against syringe volume. The line has slope m and intercept b. Their ratio estimates the dead volume. A least-squares fit to the first ten settings gives m = 1.56 × 10⁻⁴ kPa⁻¹·mL⁻¹ and b = 6.48 × 10⁻⁴ kPa⁻¹, for about 4.16 mL. Including the last setting changes the estimate to 6.50 mL. Compare both with the independently measured 4.3 ± 0.3 mL."
+        ]
+      ],
+      "question": [
+        "Use 6.44 kPa·L to predict the absolute pressure at 30.0 mL. Convert the two gauge readings in that row to an observed absolute pressure. Subtract the prediction from the observation, and describe a follow-up that could help explain the difference.",
+        "In a separate trial, pressure is 121 kPa just after compression and 116 kPa once the gas and probe settle. At the final temperature the pressure holds near 116 kPa. Which reading suits the isothermal fit, and how does the hold change your interpretation?"
+      ],
+      "answer": [
+        "The gas occupies 0.0343 L. The prediction is 6.44/0.0343 ≈ 188 kPa. Averaging the gauge readings and adding 101.1 kPa gives about 174 kPa, so the residual is about −14 kPa. The pressure readings alone cannot tell whether temperature, a leak or measurement bias explains the difference. Repeat the last setting with a longer equilibration time and monitor whether pressure drifts after temperature stabilizes. Check the gauge against a reference if the difference persists.",
+        "Use 116 kPa. Brief heating or probe settling can explain the initial high reading. The later hold weakens the explanation that a continuing leak caused the drop, though losses below the probe resolution could escape detection."
+      ],
+      "sources": [
+        "CL-EIX-NITROGEN",
+        "CL-OPEN-GAS",
+        "CL-EXPECT"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/boyle-nitrogen.svg",
+          "caption": "All 11 settings reconstructed from John Eix, Chem 13 News, Fig. 3. Adding the measured gauge volume largely flattens the first ten products. At 30 mL, both calculations still give a low result.",
+          "alt": "Plot of pressure times volume versus syringe reading. Filled circles using total volume cluster near 6.44 kilopascal-liters from 33 to 60 milliliters and fall to 5.98 at 30 milliliters. Open diamonds using syringe volume alone lie below that group and fall toward lower volumes.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 425
+        }
+      ],
+      "display_equations": [
+        {
+          "after_panel": 2,
+          "tex": "\\frac{1}{P}=\\frac{V_{\\mathrm{syr}}+V_{\\mathrm{dead}}}{nRT},\\qquad V_{\\mathrm{dead}}=\\frac{b}{m}",
+          "mathml": "<mfrac><mn>1</mn><mi>P</mi></mfrac><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mtext>syr</mtext></msub><mo>+</mo><msub><mi>V</mi><mtext>dead</mtext></msub></mrow><mrow><mi>n</mi><mi>R</mi><mi>T</mi></mrow></mfrac><mo>,</mo><mspace width='1em'/><msub><mi>V</mi><mtext>dead</mtext></msub><mo>=</mo><mfrac><mi>b</mi><mi>m</mi></mfrac>"
+        }
+      ],
+      "table": {
+        "headers": [
+          "Syringe volume (mL)",
+          "Compression (kPa gauge)",
+          "Expansion (kPa gauge)"
+        ],
+        "rows": [
+          [
+            "60.0",
+            "0",
+            "0.0"
+          ],
+          [
+            "45.0",
+            "31.0",
+            "29.0"
+          ],
+          [
+            "33.0",
+            "72.0",
+            "71.0"
+          ],
+          [
+            "30.0",
+            "74",
+            "72.5"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "clc-partial",
+      "chapter": "Gases and the atmosphere",
+      "title": "Separate partial pressures in a mixture",
+      "deck": "Dalton’s law connects the total pressure to composition.",
+      "panels": [
+        [
+          "Every gas fills the same volume",
+          "Each ideal component of a mixture contributes Pᵢ = nᵢRT/V. Add the partial pressures to obtain total pressure. Dividing by Ptotal gives Pᵢ/Ptotal = nᵢ/ntotal = xᵢ, the mole fraction. In an ideal mixture volume fraction also equals mole fraction."
+        ],
+        [
+          "Worked mixture",
+          "A gas sample has 0.78 mol N₂, 0.21 mol O₂ and 0.01 mol other ideal gas for a total of 1.00 mol. At 98.0 kPa, the oxygen partial pressure is 0.21 × 98.0 = 20.58 kPa before rounding. At the same fraction and lower ambient pressure, the oxygen partial pressure falls."
+        ],
+        [
+          "Parts per million",
+          "For dilute gases, 420 ppm by mole means x = 420 × 10⁻⁶, so at 100 kPa the partial pressure is 0.0420 kPa. NOAA reports dry-air CO₂ mole fractions. Adding water without changing the CO₂ amount changes the denominator for a wet-air fraction."
+        ]
+      ],
+      "question": "A dry mixture has 25.0 kPa of A and 75.0 kPa of B. What is the mole fraction of A? Does its mass fraction follow without molar masses?",
+      "answer": "xA = 25.0/100.0 = 0.250. To find mass fraction, weight each mole amount by its own molar mass.",
+      "sources": [
+        "CL-OPEN-GAS",
+        "CL-NOAA"
+      ]
+    },
+    {
+      "id": "clc-wet",
+      "chapter": "Gases and the atmosphere",
+      "title": "Correct a gas collected over water",
+      "deck": "Subtract vapor pressure only after establishing the gas pressure.",
+      "panels": [
+        [
+          "Pressure balance before composition",
+          "At equal inside and outside water levels in an open water bath, the collected gas total pressure equals ambient pressure. If the water inside is higher by h, the gas total pressure is lower than ambient by ρgh. If the inside level is lower, the gas pressure is higher by ρgh."
+        ],
+        [
+          "Where the water vapor goes",
+          "If the mixture is equilibrated with liquid water, use the saturation water vapor pressure at the measured temperature. At 25.0 °C it is about 3.17 kPa. Subtract it from the gas total pressure to find the partial pressure of the dry component. Some gases dissolve appreciably in water. Pressure correction accounts for vapor in the gas phase, while dissolution changes how much gas remains in that phase."
+        ],
+        [
+          "Worked collection reading",
+          "Equal levels, 100.1 kPa ambient pressure, 25.0 °C and 62.0 mL give Pdry = 96.93 kPa. Then n = (96.93 × 0.0620)/(8.314 × 298.15) = 0.00242 mol dry gas. Use the measured temperature both for vapor pressure and for n."
+        ]
+      ],
+      "question": "At 20.0 °C, water vapor pressure is 2.34 kPa. The water inside the collection tube is 10.0 cm higher, with 100.0 kPa ambient pressure. Taking the water head as 0.981 kPa, find the dry-gas partial pressure.",
+      "answer": "The total inside gas pressure is 99.019 kPa. After subtracting 2.34 kPa for water vapor, the dry-gas pressure is approximately 96.7 kPa at the precision of the ambient reading.",
+      "sources": [
+        "CL-OPEN-GAS",
+        "CL-WATER"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/water-levels.svg",
+          "caption": "A higher inside water level corresponds to lower gas pressure. Evaluate the level correction before subtracting water vapor.",
+          "alt": "Two collection tubes show equal water levels and a higher inside meniscus. A marked arrow spans the inside-to-outside height difference.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "clc-density",
+      "chapter": "Gases and the atmosphere",
+      "title": "Determine density and molar mass",
+      "deck": "Pressure, temperature and volume establish the moles behind a small mass change.",
+      "panels": [
+        [
+          "Derive both forms",
+          "Start with n = m/M and PV = nRT. M = mRT/PV is convenient if you measured mass by difference and collected a known volume. With density d = m/V, the equivalent form is d = PM/RT. At equal T and P two ideal gases have densities in the ratio of their molar masses."
+        ],
+        [
+          "Worked identification",
+          "A dry gas adds 0.361 g to a 0.200 L vessel at 101.0 kPa and 296.0 K. M = 0.361 × 8.314 × 296.0 / (101.0 × 0.200) = 44.0 g/mol. CO₂ and N₂O are both near 44 g/mol. Composition needs another observation."
+        ],
+        [
+          "The baseline for a mass difference",
+          "An evacuated vessel and a vessel initially full of room air give different mass differences. If you replace the existing air, the observed change equals the incoming mass minus the expelled air mass. To compare small differences, keep the exterior dry and use the same container."
+        ]
+      ],
+      "question": "Two dry samples at the same volume, pressure and temperature have masses 0.160 and 0.220 g after correcting for the vessel. The lighter has molar mass 32.0 g/mol. Find the other molar mass and name one reason it might fail to identify the gas.",
+      "answer": "The ratio is 0.220/0.160, giving 44.0 g/mol. Several pure gases or a mixture can share this apparent molar mass.",
+      "sources": [
+        "CL-OPEN-GAS",
+        "CL-RULE"
+      ]
+    },
+    {
+      "id": "clc-graham",
+      "chapter": "Gases and the atmosphere",
+      "title": "Effusion ratios and diffusion evidence",
+      "deck": "The square-root mass relation compares like conditions.",
+      "panels": [
+        [
+          "Effusion",
+          "A molecule occasionally exits through a hole much smaller than its mean free path. For comparable orifices at the same temperature and starting pressure, Graham’s relation gives the rate of A relative to B. Divide the molar mass of B by that of A and take the square root. The speed scaling follows from the average kinetic energy. For the same amount transferred, the time ratio is the inverse of the rate ratio."
+        ],
+        [
+          "Worked ratio",
+          "Helium has M ≈ 4.00 g/mol and argon has M ≈ 39.95 g/mol. The square root of 39.95/4.00 gives a helium-to-argon rate ratio of 3.16. If helium takes 19.0 s to transfer a given amount, argon would take about 60.0 s under the same conditions."
+        ],
+        [
+          "Diffusion",
+          "Gases also spread by random motion through collisions in another gas. Molar mass helps predict trends. Pairwise collision behavior, airflow, concentration gradients, reaction or detection thresholds and geometry can change the observed travel ratio. The first color at a detector is an arrival criterion."
+        ]
+      ],
+      "question": "Through nominally identical small orifices, 0.0100 mol of A escapes in 10.0 s and the same amount of B in 15.0 s. If MB = 36.0 g/mol, estimate MA.",
+      "answer": "The rate ratio A/B is 15.0/10.0 = 1.50. Squaring gives MB/MA = 2.25, so MA = 16.0 g/mol under the Graham model.",
+      "sources": [
+        "CL-OPEN-GAS",
+        "CL-RULE"
+      ],
+      "display_equations": [
+        {
+          "after_panel": 0,
+          "tex": "\\frac{r_A}{r_B}=\\sqrt{\\frac{M_B}{M_A}}",
+          "mathml": "<mfrac><msub><mi>r</mi><mi>A</mi></msub><msub><mi>r</mi><mi>B</mi></msub></mfrac><mo>=</mo><msqrt><mfrac><msub><mi>M</mi><mi>B</mi></msub><msub><mi>M</mi><mi>A</mi></msub></mfrac></msqrt>"
+        }
+      ]
+    },
+    {
+      "id": "clc-real-gases",
+      "chapter": "Gases and the atmosphere",
+      "title": "When the ideal approximation changes",
+      "deck": "Enrichment · Distinguish attractions from crowded molecular volume.",
+      "panels": [
+        [
+          "Compressibility factor",
+          "Z = PV/(nRT). An ideal sample has Z = 1. Attractions can lower the pressure at fixed n, T and V, producing Z below 1. At high density the excluded volume of particles becomes important and can raise Z. Many gases approach ideal behavior at sufficiently low density."
+        ],
+        [
+          "Diagnose a measured discrepancy",
+          "An indicated Z of 0.94 from a single run could reflect real interactions, a leak, temperature disequilibrium or an error in P, V or n. Compare lower-pressure data, reverse the compression path and repeat equilibration. Different effects need distinct controls."
+        ],
+        [
+          "Worked consequence",
+          "For a measured PV and temperature with Z = 0.94, nactual = nideal/0.94, about 6.4% higher. Applying an ideal formula for molar mass at the same measured mass would give a molar mass about 6.4% above the corrected result."
+        ]
+      ],
+      "question": "At fixed temperature three calibrated runs at decreasing gas density give Z = 0.90, 0.97 and 1.00. What behavior does the series support, and what still has to be controlled?",
+      "answer": "It supports a low-density limit close to ideal and an attractive contribution at the denser tested states. Stable amount, thermal equilibrium and calibration are still needed to attribute the pattern to molecular interactions.",
+      "sources": [
+        "CL-OPEN-GAS"
+      ]
+    },
+    {
+      "id": "clc-greenhouse",
+      "chapter": "Gases and the atmosphere",
+      "title": "Trace infrared absorption and read the CO₂ record",
+      "deck": "Separate a measured change in air composition from the energy mechanism.",
+      "panels": [
+        [
+          "From surface radiation to space",
+          "The surface and atmosphere emit infrared radiation. Molecules including CO₂, H₂O and CH₄ absorb and emit it at characteristic bands. Increasing a greenhouse gas can raise the effective emission altitude for some wavelengths. If that higher layer is colder, it initially emits less energy to space, and the system warms toward a new energy balance."
+        ],
+        [
+          "Observed NOAA annual means",
+          "The table uses annual mean dry-air CO₂ mole fractions from NOAA’s Mauna Loa series. These are calibrated measurements averaged at a long-running observing site. A four-year selection documents the long change in that series. To infer a global value, use geographically distributed observations."
+        ],
+        [
+          "Worked comparison",
+          "From 1960 to 2024 the selected values increased by 107.70 ppm. Relative to 1960 that is about 34.0%. The two dates are 64 years apart and the mean endpoint-to-endpoint increase is 1.68 ppm per year. This arithmetic gives a mean over the interval. It does not tell you the growth rate of every year."
+        ]
+      ],
+      "question": "Calculate the mean endpoint increase from 1990 to 2020. Which additional type of evidence would help establish the infrared mechanism?",
+      "answer": "(414.21 − 354.45)/30 = 1.992 ppm per year. Laboratory absorption spectra and observed outgoing infrared spectra can test wavelength-specific effects. The concentration series establishes composition at the observing site.",
+      "sources": [
+        "CL-NOAA",
+        "CL-IPCC",
+        "CL-RULE"
+      ],
+      "table": {
+        "headers": [
+          "Year",
+          "Annual mean, ppm"
+        ],
+        "rows": [
+          [
+            "1960",
+            "316.91"
+          ],
+          [
+            "1990",
+            "354.45"
+          ],
+          [
+            "2020",
+            "414.21"
+          ],
+          [
+            "2024",
+            "424.61"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "clc-ozone",
+      "chapter": "Gases and the atmosphere",
+      "title": "Read ozone columns and ozone-hole area",
+      "deck": "Catalytic loss changes ultraviolet shielding. Area and minimum column measure different properties.",
+      "panels": [
+        [
+          "Sunlight and catalytic loss",
+          "Stratospheric ozone absorbs ultraviolet radiation. Long-lived chlorine- and bromine-containing compounds can deliver halogens to the stratosphere. Under cold Antarctic winter conditions, polar stratospheric clouds favor conversion of chlorine reservoirs to forms that become reactive as sunlight returns. A catalytic cycle regenerates its reactive species, allowing repeated ozone loss."
+        ],
+        [
+          "Dobson units and area",
+          "One Dobson unit is 0.01 mm of pure ozone compressed to standard reference conditions. NASA Ozone Watch counts the area with less than 220 DU for its Antarctic ozone-hole area. A smaller ozone column allows more biologically harmful UV-B at the ground under otherwise similar conditions. Ozone also interacts with radiation and can affect stratospheric temperature and circulation."
+        ],
+        [
+          "Observed Antarctic extrema",
+          "The table gives NASA’s maximum area and minimum ozone for two years. Each extremum has its own date. A larger area means the threshold extended farther on its maximum day. A lower minimum means the thinnest measured column became thinner on its minimum day. Year-to-year polar weather changes these indicators, so an inference about recovery needs more years and supporting mechanism evidence."
+        ]
+      ],
+      "question": "Did the thinnest 2024 column occur on the date of the largest 2024 area? Calculate the pure-ozone thickness equivalent of its minimum column.",
+      "answer": "No. The annual area maximum was on September 28 and the minimum column on October 5. The equivalent compressed thickness is 107 × 0.01 = 1.07 mm.",
+      "sources": [
+        "CL-OZONE",
+        "CL-WMO",
+        "CL-RULE"
+      ],
+      "table": {
+        "headers": [
+          "Year",
+          "Maximum area and date",
+          "Minimum column and date"
+        ],
+        "rows": [
+          [
+            "2023",
+            "26.0 million km², Sep 21",
+            "99 DU, Oct 3"
+          ],
+          [
+            "2024",
+            "22.4 million km², Sep 28",
+            "107 DU, Oct 5"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "clc-rates",
+      "chapter": "Kinetics from signals to models",
+      "title": "Read a rate from the right slope",
+      "deck": "Distinguish species rates, reaction rate and the time window.",
+      "panels": [
+        [
+          "The slope carries the sign",
+          "For 2A → B, A decreases and B increases. At constant volume, v = −½ d[A]/dt = d[B]/dt. This normalization makes v agree for both species despite different coefficients. A straight line between two data points gives an interval-average rate. The tangent gives an instantaneous rate."
+        ],
+        [
+          "Worked average and initial estimate",
+          "The modeled A concentration drops from 0.120 to 0.100 mol/L in the first 20.0 s. The average disappearance rate is 1.00 × 10⁻³ mol/(L·s), while v is 5.00 × 10⁻⁴ mol/(L·s). If the curve’s magnitude decreases over that period, that average falls below the initial rate."
+        ],
+        [
+          "Where the clock starts",
+          "For a fast reaction, the interval between mixing and the first recorded point can matter. Define when time zero occurs. Use early readings that the sensor can resolve, and check whether an initial interval captures mixing or detector lag. Extra zeroes after a noisy slope do not increase its precision."
+        ]
+      ],
+      "question": "B increases from 0.0140 to 0.0200 mol/L in 12.0 s for 2A → B. Find average v and the signed average rate of change of [A].",
+      "answer": "Average v = (0.0200 − 0.0140)/12.0 = 5.00 × 10⁻⁴ mol/(L·s). The A slope is twice this magnitude with a negative sign, −1.00 × 10⁻³ mol/(L·s).",
+      "sources": [
+        "CL-OPEN-RATE",
+        "CL-RULE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/rate-curves.svg",
+          "caption": "The secant gives the interval average. An early tangent is steeper on this modeled reactant curve.",
+          "alt": "A decreasing concentration curve with a dotted secant between two readings and a solid initial tangent.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "clc-proxy",
+      "chapter": "Kinetics from signals to models",
+      "title": "Convert gas volume into a reaction rate",
+      "deck": "A probe reports a signal. A model connects it to a species amount.",
+      "panels": [
+        [
+          "Pressure and volume proxies",
+          "In a fixed headspace at constant temperature, an increase in dry partial pressure corresponds to Δn = VΔP/(RT). With collection near constant T and P, use Δn = PΔV/(RT). CO₂ or another product can stay dissolved. Leakage, changing temperature or water-vapor pressure can alter a pressure reading independently of production."
+        ],
+        [
+          "Worked trace",
+          "A modeled product volume rises by 12.0 mL in 15.0 s at a dry-gas pressure of 99.0 kPa and 298 K. Δn = (99.0 × 0.0120)/(8.314 × 298) = 4.79 × 10⁻⁴ mol. Average formation is 3.20 × 10⁻⁵ mol/s. For 0.0500 L of reaction solution, the corresponding concentration rate is 6.39 × 10⁻⁴ mol/(L·s)."
+        ],
+        [
+          "Watch for a false plateau",
+          "If the displayed pressure hits the probe’s maximum while a second sensor keeps climbing, the first trace cannot show the endpoint. If both curves flatten below their limits, compare remaining reactants and watch for gas losses. A volume trace may respond late while bubbles leave the liquid."
+        ]
+      ],
+      "question": "Two mixtures use 50 mL and 100 mL of solution and produce the same initial dry gas volume slope at the same T and P. How do their molar production rates and solution-volume-normalized rates compare?",
+      "answer": "The same volume slope gives the same mol/s. Dividing by reaction solution volume makes the 50 mL trial’s concentration-normalized rate twice as large.",
+      "sources": [
+        "CL-OPEN-GAS",
+        "CL-OPEN-RATE",
+        "CL-EXPECT"
+      ],
+      "model": {
+        "path": "interactives/trace.html",
+        "label": "Compare headspace pressure and gas-production rate."
+      }
+    },
+    {
+      "id": "clc-conditions",
+      "chapter": "Kinetics from signals to models",
+      "title": "Test temperature, concentration and exposed area",
+      "deck": "A comparison isolates one change and records its effects on slope and yield.",
+      "panels": [
+        [
+          "Temperature and concentration",
+          "At higher temperature more collisions can cross the barrier, and the rate constant often rises. Raising a relevant reactant’s concentration can change collision frequency and thus the rate. To compare concentration while keeping total volume fixed, account for dilution after mixing. Reaction order is an observed relationship."
+        ],
+        [
+          "Particles and exposed area",
+          "At fixed mass, finely divided solid often exposes more surface to liquid than large pieces. The initial rate can increase for a reaction at the surface. Wetting, agglomeration, mixing and transport can change the accessible area. Record particle preparation and stirring consistently."
+        ],
+        [
+          "Worked controlled comparison",
+          "An instructor’s model data give early slopes of 6.0 and 10.0 mL/min for coarse and fine samples of equal mass and composition. Final volumes are 42 and 43 mL within a 2 mL per-trial resolution. The data support a rate difference under those conditions. Within resolution, the collected amounts agree."
+        ]
+      ],
+      "question": "A powdered sample was also tested at a higher temperature. Its slope is higher. Describe the additional comparisons needed to test the separate effects.",
+      "answer": "Compare powder and coarse samples at the same temperature and compare temperatures using the same particle preparation. A full two-by-two comparison can reveal if the particle effect depends on temperature. Hold mass and solution composition fixed and repeat measurements.",
+      "sources": [
+        "CL-OPEN-RATE",
+        "CL-RULE"
+      ]
+    },
+    {
+      "id": "clc-catalysis",
+      "chapter": "Kinetics from signals to models",
+      "title": "A catalyst changes a route",
+      "deck": "Use a reaction-coordinate diagram and separate the barrier from the products.",
+      "panels": [
+        [
+          "Compare paths with the same endpoints",
+          "A catalyst participates in one or more steps and is regenerated over the catalytic cycle. The catalyzed path can have multiple steps and intermediates. At the same temperature a catalyst speeds approach to equilibrium and leaves the equilibrium constant for the net reaction unchanged."
+        ],
+        [
+          "Read the axes",
+          "A local energy barrier is the difference between a transition-state peak and the preceding reactant state or intermediate. The separation between starting and ending energy levels is a reaction enthalpy only on an appropriate enthalpy diagram. A reaction-coordinate axis describes progress through structures, with no implied time spacing."
+        ],
+        [
+          "Worked test",
+          "An observed faster endpoint after adding a catalyst can reflect the new route. Check a blank with the same added solvent or ionic environment, measure an initial slope, and compare final compositions after equilibration. If the additive is consumed in proportion to product and is never regenerated, revisit its label."
+        ]
+      ],
+      "question": "In a reversible reaction, a catalyst doubles the early forward rate under the starting composition. Does this establish twice the equilibrium yield? What happens to equilibration from the product side?",
+      "answer": "The new path speeds equilibration without shifting the equilibrium composition at the same temperature. A catalyst can also accelerate the approach from the product side. The initial measured forward speed does not determine final yield.",
+      "sources": [
+        "CL-OPEN-RATE",
+        "CL-RULE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/catalyst-path.svg",
+          "caption": "The routes share the starting and ending energies. Two peaks in the catalyzed route enclose an intermediate.",
+          "alt": "A dashed single high energy peak is compared with a lower solid route showing two peaks and a valley.",
+          "after_panel": 0,
+          "full_width": true,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "clc-initial-rates",
+      "chapter": "Kinetics from signals to models",
+      "title": "Infer orders from initial-rate comparisons",
+      "deck": "State/National · Change one starting concentration at a time.",
+      "panels": [
+        [
+          "Write the comparison",
+          "Use rate = k[A]ᵐ[B]ⁿ for a tested concentration range and a fixed temperature. If only [A] changes, v₂/v₁ = ([A]₂/[A]₁)ᵐ. Find m by taking the logarithm of the rate ratio divided by the logarithm of the concentration ratio. Then use a pair at fixed [A] for n."
+        ],
+        [
+          "Worked fit",
+          "Runs 1 and 2 double [A] and quadruple v, so m = 2. Runs 2 and 3 double [B] at fixed [A], with no observed change in v, so n = 0 over this modeled range. From run 1, k = (1.20 × 10⁻⁴)/(0.0500)² = 0.0480 L/(mol·s). The sum of the exponents determines the units of k."
+        ],
+        [
+          "Validate a new condition",
+          "Predict a rate at concentrations outside the fitting pairs but within the tested range, or use held-out measurements. If changing both inputs masks an effect, construct a pair that isolates it. An overall equation gives the conservation ratios for species rates and cannot by itself supply these exponents."
+        ]
+      ],
+      "question": "At 0.150 M A and 0.075 M B, what modeled rate follows from the fit? What does order zero in B say about a run with no B present?",
+      "answer": "v = 0.0480 × (0.150)² = 1.08 × 10⁻³ M/s. The observed zero order describes the tested range. Consuming B requires some B, so a zero-B run may follow a different limiting regime.",
+      "sources": [
+        "CL-OPEN-RATE",
+        "CL-RULE"
+      ],
+      "table": {
+        "headers": [
+          "Run",
+          "[A]₀, M",
+          "[B]₀, M",
+          "Initial v, M/s"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.0500",
+            "0.0500",
+            "1.20 × 10⁻⁴"
+          ],
+          [
+            "2",
+            "0.100",
+            "0.0500",
+            "4.80 × 10⁻⁴"
+          ],
+          [
+            "3",
+            "0.100",
+            "0.100",
+            "4.80 × 10⁻⁴"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "clc-integrated",
+      "chapter": "Kinetics from signals to models",
+      "title": "Use the time law to distinguish orders",
+      "deck": "State/National · Test the transformed plots against the original concentrations.",
+      "panels": [
+        [
+          "From differential to integrated",
+          "For a disappearance law −d[A]/dt = k[A]ᵐ, integrating joins concentration to elapsed time. The linear plot and its slope differ for each m. Use natural logarithms for first-order fits and reciprocal concentration for second-order fits. These forms assume a single tracked reactant with the stated law over the interval."
+        ],
+        [
+          "Worked half-life clues",
+          "A concentration halves from 0.080 M to 0.040 M in 10 min and again to 0.020 M after another 10 min. This matches first-order decay with k = ln 2 / (10 min) = 0.0693 min⁻¹. A second-order half-life would double as starting concentration halves, and a zero-order half-life would halve."
+        ],
+        [
+          "Fit and check",
+          "Use all valid readings. Concentrations near zero have large relative error and can distort log or reciprocal plots. After choosing a candidate, back-calculate expected [A] and inspect observed minus predicted concentration, including early and late points. A systematic residual can reveal a change in model or a baseline error."
+        ]
+      ],
+      "question": "An A-only second-order run has 0.100 M initially and 0.0500 M after 20.0 s. Find k and the predicted time to 0.0250 M.",
+      "answer": "k = (1/0.0500 − 1/0.100)/20.0 = 0.500 M⁻¹ s⁻¹. The total time from the start is (40.0 − 10.0)/0.500 = 60.0 s. The second halving takes 40.0 s.",
+      "sources": [
+        "CL-OPEN-RATE",
+        "CL-RULE"
+      ],
+      "table": {
+        "headers": [
+          "Order",
+          "Linear ordinate at time t",
+          "Slope",
+          "Half-life from [A]₀"
+        ],
+        "rows": [
+          [
+            "0",
+            "[A]",
+            "−k",
+            "[A]₀/(2k)"
+          ],
+          [
+            "1",
+            "ln([A]/[A]₀)",
+            "−k",
+            "ln 2/k"
+          ],
+          [
+            "2",
+            "1/[A]",
+            "+k",
+            "1/(k[A]₀)"
+          ]
+        ],
+        "compact": true
+      }
+    },
+    {
+      "id": "clc-excess",
+      "chapter": "Kinetics from signals to models",
+      "title": "Explain apparent first-order behavior",
+      "deck": "State/National · Compare the amount consumed with the excess at mixing.",
+      "panels": [
+        [
+          "Conditions for the simplification",
+          "If v = k[A][B] and B changes negligibly while A is consumed, the curve can follow a first-order form in A with kobs ≈ k[B]₀. This is commonly called pseudo-first order. Its fitted constant has time⁻¹ units, whereas k for the full law has concentration⁻¹ time⁻¹ units."
+        ],
+        [
+          "Worked check",
+          "With 0.00100 M A and 0.100 M B in a one-to-one reaction, even full consumption of A changes B by about 1%. If the fit gives kobs = 0.0200 s⁻¹, k ≈ 0.200 M⁻¹ s⁻¹. Repeating with B at 0.200 M should roughly double kobs when all other conditions are held."
+        ],
+        [
+          "When the assumption fails",
+          "If one-to-one A and B begin at 0.080 and 0.100 M, consuming half the A reduces B by 40%. A single exponential based on constant B will drift away. The shape of the residuals and kobs across the trials can expose the simplification."
+        ]
+      ],
+      "question": "A first-order-looking trace uses 0.0010 M A and 0.050 M B in a one-to-one reaction. Its kobs is 0.060 s⁻¹. Estimate k and the maximum fractional decrease in B.",
+      "answer": "k ≈ 0.060/0.050 = 1.2 M⁻¹ s⁻¹. B can decrease by at most 0.0010/0.050 = 0.020, or 2.0%, over the trace.",
+      "sources": [
+        "CL-OPEN-RATE"
+      ]
+    },
+    {
+      "id": "clc-arrhenius",
+      "chapter": "Kinetics from signals to models",
+      "title": "Compare rate constants to estimate activation energy",
+      "deck": "State/National · Use reciprocal kelvin and a slope with a sign.",
+      "panels": [
+        [
+          "The Arrhenius model",
+          "k = A exp(−Ea/RT). At constant mechanism and approximately constant A, ln k against 1/T has slope −Ea/R. Use kelvin and the same rate-law units for every k. Taking the logarithm of a ratio removes those units in a two-temperature calculation."
+        ],
+        [
+          "Worked slope from two points",
+          "At 293.15 K, k = 0.045 s⁻¹. At 313.15 K, k = 0.135 s⁻¹. ln(0.135/0.045) = 1.099. Use Ea = R ln(k₂/k₁)/(1/T₁ − 1/T₂) with R = 8.314 J/(mol·K). The result is about 42 kJ/mol."
+        ],
+        [
+          "Use several temperatures when available",
+          "Inspect the trend and residuals. A changing mechanism, a mixing-limited run, or drift between the nominal and actual sample temperatures can bend the plot. Two points always define a line. A measured slope applies to the given conditions and chosen rate law."
+        ]
+      ],
+      "question": "A fit of ln k against 1/T returns −6100 K. Find Ea in kJ/mol. Would using base-10 log directly with −R times slope give the same value?",
+      "answer": "Ea = 6100 × 8.314 = 50.7 kJ/mol. For log₁₀ the slope is −Ea/(2.303R), so the conversion must use 2.303R.",
+      "sources": [
+        "CL-OPEN-RATE",
+        "CL-RULE"
+      ]
+    },
+    {
+      "id": "clc-mechanisms",
+      "chapter": "Kinetics from signals to models",
+      "title": "Test whether elementary steps fit the evidence",
+      "deck": "State/National · Check the net equation and independently measured order.",
+      "panels": [
+        [
+          "Sum the steps",
+          "An intermediate forms and is subsequently consumed. A catalyst enters the mechanism and is regenerated. Both cancel in the net equation. The exponents of a specified elementary step follow its reactant molecularity. The exponents of the observed overall law require data."
+        ],
+        [
+          "Worked slow-first model",
+          "Consider A + B → I slow, then I + B → P fast. The net reaction is A + 2B → P. The simple slow-first model predicts rate = k₁[A][B]. It fits experimental first order in each reactant even though B has net coefficient two. Another mechanism could fit the same law."
+        ],
+        [
+          "When an intermediate appears in the law",
+          "If A + B and I exchange rapidly in both directions, followed by slow I + B → P, the slow step gives v = k₂[I][B]. A fast pre-equilibrium gives [I] ≈ K[A][B] in the concentration model. Substituting predicts v ≈ k₂K[A][B]². Doubling B then predicts a factor of four, rather than two for the first model."
+        ]
+      ],
+      "question": "The observed law for A + 2B → P is first order in A and second order in B. Which model fits, and what inference remains open?",
+      "answer": "The pre-equilibrium model has the predicted exponents. Agreement makes it consistent with the measurements over their range. It does not uniquely establish the elementary steps. Measuring the intermediate or testing a different condition could distinguish further models.",
+      "sources": [
+        "CL-OPEN-RATE",
+        "CL-RULE"
+      ]
+    },
+    {
+      "id": "clc-measured-activation",
+      "chapter": "Kinetics from signals to models",
+      "title": "Compare activation energies from an optical experiment",
+      "deck": "State/National · An observed change in Arrhenius slope can reveal a change in the dominant steps.",
+      "panels": [
+        [
+          "What the instrument tracked",
+          "Hutchinson and colleagues monitored the disappearance of pyrrole-2-carboxylate by UV absorbance. Figure 2 shows their approximately linear plot of ln(absorbance at time t divided by its initial value) at one condition. That form estimates a rate constant if absorbance tracks the remaining reactant and other absorbing contributions have been handled."
+        ],
+        [
+          "Two measured slope ranges",
+          "Using rates at several temperatures, their instructor estimated 72.6 ± 6.3 kJ/mol at the higher of two acid concentrations and 89.0 ± 5.2 kJ/mol at the lower one. Those are slope-derived values from Table II. The higher-concentration case has a less steep negative slope, near −8,730 K rather than −10,700 K."
+        ],
+        [
+          "Interpret before assigning a mechanism",
+          "The estimates differ by 16.4 kJ/mol. The authors compared the shift with existing evidence for different rate-determining steps. Two fitted slopes describe a pattern. Independent rate-versus-acidity or species measurements are needed to distinguish changes in mechanism from other explanations."
+        ],
+        [
+          "Read the reported spread",
+          "The displayed ranges are 66.3–78.9 and 83.8–94.2 kJ/mol. This graphical comparison uses the reported ± values. To test a quantitative difference, identify how uncertainties were calculated, whether conditions share measurements or fitted parameters, and how reproducible the slopes are between experimental runs."
+        ]
+      ],
+      "question": "Which of these two conditions would have the larger change in ln k over the same narrow interval in reciprocal temperature? Can you infer which condition reacts faster at a particular temperature from both activation energies alone?",
+      "answer": "The lower acid concentration has the larger apparent activation energy and steeper absolute slope, so its ln k changes more. Comparing rates at a particular temperature also needs an intercept or one measured k for each condition.",
+      "sources": [
+        "CL-HUTCHINSON",
+        "CL-OPEN-RATE"
+      ],
+      "figures": [
+        {
+          "file": "source/figures/measured-activation.svg",
+          "caption": "Original chart of two measurements from Hutchinson et al., Table II. Whiskers show the values reported beside each estimate.",
+          "alt": "The high acid concentration gives 72.6 plus or minus 6.3 kilojoules per mole. The lower concentration gives 89.0 plus or minus 5.2.",
+          "after_panel": 1,
+          "full_width": true,
+          "print_width_pt": 425
+        }
+      ]
+    },
+    {
+      "id": "clc-gas-station",
+      "chapter": "Two-activity rehearsal",
+      "title": "Gases activity · a wet sample and a pressure check",
+      "deck": "25 points · Suggested half of the team rehearsal. The observations are modeled.",
+      "panels": [
+        [
+          "Case notes",
+          "A gas is collected over water. At the time of reading the room barometer shows 99.8 kPa and the sample is 25.0 °C. The inside meniscus is 6.0 cm higher than the outside water. Use water density 998 kg/m³, g = 9.81 m/s² and water vapor pressure 3.17 kPa. The observed gas volume is 75.0 mL, and a separate corrected mass difference gives 0.130 g dry gas."
+        ],
+        [
+          "Pressure probe check",
+          "An independent dry-air trial uses a fixed amount of air with a fixed calibrated total volume. It reaches 99.0 kPa at 290 K and 109.2 kPa at 320 K, after stabilization. All pressures in this trial are absolute. Set aside time to justify the assumptions in your calculation."
+        ]
+      ],
+      "question": [
+        "6 points. Calculate the pressure head, state its sign in Ptotal and find the dry-gas pressure.",
+        "7 points. Calculate the dry-gas amount and molar mass. Give one reason molar mass alone cannot establish its identity.",
+        "6 points. Predict the pressure of the separate dry-air trial at 320 K and compare it to the observed value. Name the gas law.",
+        "6 points. Predict the sign of the molar mass error if water vapor is ignored. Explain what a slow pressure fall after temperature stabilizes could indicate in a fixed-volume trial."
+      ],
+      "answer": [
+        "ρgh = (998)(9.81)(0.060) = 587 Pa or 0.587 kPa. Higher water inside means subtract. Pdry = 99.8 − 0.587 − 3.17 ≈ 96.0 kPa. Award 2 points each for head, direction and dry pressure.",
+        "n = (96.04)(0.0750)/((8.314)(298.15)) = 0.00291 mol. M = 0.130/n = 44.7 g/mol. Different species or mixtures can share an apparent mass. Award 3 for amount, 3 for molar mass, 1 for the limitation.",
+        "Gay-Lussac at constant n and V gives 99.0 × 320/290 = 109.24 kPa. The prediction agrees at the displayed precision. Award 2 each for law and conditions, calculation, and comparison.",
+        "Including water vapor raises the pressure assigned to dry gas, raising inferred n and lowering inferred M. A continued fall at stable T and V could indicate an outward leak at positive gauge pressure or sensor drift. Award 4 for direction and reasoning, 2 for a plausible diagnosis."
+      ],
+      "sources": [
+        "CL-RULE",
+        "CL-OPEN-GAS",
+        "CL-WATER"
+      ],
+      "print_page_start": true
+    },
+    {
+      "id": "clc-regional-kinetics",
+      "chapter": "Two-activity rehearsal",
+      "title": "Regional kinetics activity · compare three traces",
+      "deck": "25 points · Pair this activity with the gases activity for a Regional rehearsal. The data are modeled.",
+      "panels": [
+        [
+          "Case notes",
+          "Three supervised demonstration trials use the same mass and composition of solid and yield the same gas. Collecting conditions are matched. Runs start together at time zero. A and B differ only in particle size. C uses coarse particles at a warmer starting temperature than A. The volume resolution is 1 mL."
+        ],
+        [
+          "Read the trace window",
+          "The provided times are 10, 30 and 180 s. Treat V = 0 mL at the shared start. Each trial has a modeled 180 s near-endpoint reading."
+        ]
+      ],
+      "question": [
+        "6 points. Compute the average gas volume rate in mL/s for A and B over the first 10 s. Identify the faster one.",
+        "6 points. Calculate the average gas volume rate for C from 10 to 30 s. Compare the result with C over the first 10 s and explain one chemical or physical reason it can fall.",
+        "7 points. Compare B and A at 180 s. What can these readings establish about particle size and yield? Give a likely reason for the early rate difference.",
+        "6 points. Describe a fourth trial that would test whether particle size has the same effect at the warmer temperature. Specify the comparison and two controls."
+      ],
+      "answer": [
+        "A gives 6/10 = 0.6 mL/s and B gives 11/10 = 1.1 mL/s. B is faster in the stated window. Award 2 points for each value and 2 for the comparison with units.",
+        "C adds 9 mL in 20 s, giving about 0.45 mL/s, down from 0.9 mL/s over the first 10 s. Reactants or accessible surface can decline as the reaction proceeds. Award 3 points for the rate, 1 for comparison, 2 for a plausible explanation.",
+        "A reads 38 mL and B 39 mL. At 1 mL resolution and with no repeated measurements, that small difference does not establish a yield change. Fine particles can expose more surface at matched mass and therefore increase early formation. Award 2 points for the readings, 2 for the limit of the comparison, 3 for mechanism.",
+        "Use fine particles at the same starting temperature as C and compare with C using the same interval. Appropriate controls include solid mass, solution concentration and amount, mixing, and apparatus. Award 2 for trial, 2 for comparison, 2 for controls."
+      ],
+      "sources": [
+        "CL-RULE",
+        "CL-OPEN-RATE",
+        "CL-EXPECT"
+      ],
+      "table": {
+        "headers": [
+          "Run",
+          "Solid and T",
+          "V at 10 s, mL",
+          "V at 30 s, mL",
+          "V at 180 s, mL"
+        ],
+        "rows": [
+          [
+            "A",
+            "Coarse, 293 K",
+            "6",
+            "13",
+            "38"
+          ],
+          [
+            "B",
+            "Fine, 293 K",
+            "11",
+            "22",
+            "39"
+          ],
+          [
+            "C",
+            "Coarse, 305 K",
+            "9",
+            "18",
+            "39"
+          ]
+        ],
+        "compact": true
+      },
+      "print_page_start": true
+    },
+    {
+      "id": "clc-kinetics-station",
+      "chapter": "Two-activity rehearsal",
+      "title": "Kinetics activity · diagnose a proxy and fit a law",
+      "deck": "25 points · State/National. Supply the model, the rate units and the evidence. The readings are modeled.",
+      "panels": [
+        [
+          "Case notes",
+          "A one-to-one model produces one mole of gas per mole of product. The three initial rates below were computed from an instructor-provided gas signal under the same conditions. Run 1 later gives 0.0400 M of unreacted A initially, 0.0200 M at 20 s and 0.0100 M at 40 s, measured independently. In a duplicate run, the pressure display reaches its upper bound at 65 s."
+        ],
+        [
+          "Temperature comparison",
+          "A separate series holds the same excess B while varying temperature. Its fitted first-order kobs is 0.0347 s⁻¹ at 291 K and 0.0694 s⁻¹ at 311 K. Use R = 8.314 J/(mol·K) and assume a common mechanism over the range."
+        ],
+        [
+          "Practice with released keys",
+          "After scoring this original station, compare two earlier invitational keys. On page 3 of the GullSO key, find the separate credit for setting up and evaluating a kinetics equation. On pages 5–6 of the Hawk & Hornet key, trace how lab data support the rate law and the units of its constant. Use the 2027 manual for this season’s topic weights."
+        ]
+      ],
+      "question": [
+        "7 points. Infer the orders in A and B from the initial-rate trials and compute k with units.",
+        "6 points. Identify the behavior of the time course and estimate an observed first-order constant from it. Explain how this can coexist with the initial-rate result.",
+        "7 points. Estimate the apparent activation energy from the temperature series. Explain why reciprocal Celsius would be inappropriate.",
+        "5 points. Explain what the 65 s plateau can establish and propose one follow-up measurement."
+      ],
+      "answer": [
+        "Doubling A at fixed B doubles rate, and doubling B at fixed A also doubles it. v = k[A][B]. In run 1, divide 0.001388 M/s by the product of 0.0400 M and 1.00 M. This gives 0.0347 M⁻¹ s⁻¹. Award 2 points per order and 3 for k and units.",
+        "The equal 20 s half-lives match a first-order trace, with kobs = ln 2/20 s = 0.0347 s⁻¹. Holding B effectively constant would give k[B]₀ ≈ 0.0347 s⁻¹. In a closed one-to-one batch, B would fall from 1.00 to 0.970 M by 40 s, giving about a 3% decrease in B. The approximation is plausible at that precision. Award 2 points each for behavior, kobs and the conditional explanation.",
+        "Ea = 8.314 ln 2/(1/291 − 1/311) ≈ 26.1 kJ/mol. The Arrhenius model uses absolute temperature. Award 3 points for the relation, 3 for arithmetic and units, 1 for kelvin.",
+        "The saturated pressure display cannot establish that production stopped. Use a suitable range or a second concentration measurement at and after 65 s. Award 3 points for recognizing overrange and 2 for a follow-up."
+      ],
+      "sources": [
+        "CL-RULE",
+        "CL-OPEN-RATE",
+        "CL-EXPECT",
+        "CL-GULL-KEY",
+        "CL-HAWK-KEY"
+      ],
+      "table": {
+        "headers": [
+          "Run",
+          "Starting [A], M",
+          "Starting [B], M",
+          "Initial rate, M/s"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.0400",
+            "1.00",
+            "0.001388"
+          ],
+          [
+            "2",
+            "0.0800",
+            "1.00",
+            "0.002776"
+          ],
+          [
+            "3",
+            "0.0400",
+            "2.00",
+            "0.002776"
+          ]
+        ],
+        "compact": true
+      },
+      "print_page_start": true
+    }
+  ]
+}

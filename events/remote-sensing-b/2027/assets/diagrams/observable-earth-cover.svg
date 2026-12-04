@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+<title id="title">Earth viewed in several ways from orbit</title>
+<desc id="desc">Three panels share the same stylized coastline, with visible reflectance, infrared bands, and contours from a derived elevation product. The elevation panel is not a spectral band.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1"><stop stop-color="#091929"/><stop offset="1" stop-color="#173952"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#17566b"/><stop offset="1" stop-color="#0a304c"/></linearGradient>
+  <linearGradient id="terrain" x2="1" y2="1"><stop stop-color="#a2ba69"/><stop offset="1" stop-color="#386d67"/></linearGradient>
+  <linearGradient id="infrared" x2="1" y2="1"><stop stop-color="#e5a4a5"/><stop offset="1" stop-color="#9d376c"/></linearGradient>
+  <path id="land" d="M0 0H264V128Q218 118 190 143T141 170Q122 176 129 197T105 231Q78 247 60 237T18 264L0 287Z"/>
+  <path id="plume" d="M83 241Q130 221 166 220T230 252Q208 283 161 279T83 241Z"/>
+  <path id="river" d="M209 -8Q218 37 179 53T165 104Q195 130 158 155T124 171Q118 181 129 197T105 231Q81 249 69 240"/>
+  <path id="ridge" d="M-25 98Q21 60 61 67T125 44Q174 8 200 38Q219 59 242 10"/>
+  <clipPath id="frame"><rect width="264" height="288" rx="10"/></clipPath>
+</defs>
+<rect width="900" height="550" rx="18" fill="url(#background)"/>
+<g fill="none" stroke="#88becd" opacity=".36">
+  <circle cx="450" cy="39" r="155"/><circle cx="450" cy="39" r="208"/>
+  <path d="M0 111H900M0 445H900"/>
+</g>
+<g fill="none" stroke="#bfdfed" stroke-width="2.5" stroke-dasharray="7 7" opacity=".56">
+  <path d="M436 91L153 192M450 93L450 192"/>
+</g>
+<g transform="translate(450 70) rotate(-16)">
+  <rect x="-65" y="-12" width="46" height="24" rx="3" fill="#538cac" stroke="#b6d6e9" stroke-width="2"/>
+  <rect x="19" y="-12" width="46" height="24" rx="3" fill="#538cac" stroke="#b6d6e9" stroke-width="2"/>
+  <path d="M-53 -11V11M-39 -11V11M-25 -11V11M25 -11V11M39 -11V11M53 -11V11" stroke="#b6d6e9"/>
+  <rect x="-20" y="-18" width="40" height="36" rx="5" fill="#f3dba0"/>
+  <path d="M-14 23Q0 37 14 23" fill="#f2f6f8"/>
+  <circle r="6" fill="#23445c"/>
+</g>
+<g transform="translate(21 156)" clip-path="url(#frame)">
+  <rect width="264" height="288" fill="url(#water)"/>
+  <use xlink:href="#plume" fill="#3b9ea7" opacity=".46"/>
+  <use xlink:href="#land" fill="url(#terrain)" stroke="#cbd59e" stroke-width="3"/>
+  <g fill="none" stroke="#215951" stroke-width="13" opacity=".62">
+    <use xlink:href="#ridge"/><use xlink:href="#ridge" transform="translate(-17 43)"/>
+  </g>
+  <g fill="#d8c69b" opacity=".85"><path d="M7 143L49 126L60 148L17 168Z"/><path d="M54 125L103 105L111 129L64 147Z"/><path d="M22 175L63 157L74 180L31 199Z"/></g>
+  <use xlink:href="#river" fill="none" stroke="#66bdc6" stroke-width="7"/>
+</g>
+<g transform="translate(318 156)" clip-path="url(#frame)">
+  <rect width="264" height="288" fill="#192a4a"/>
+  <use xlink:href="#plume" fill="#527b96" opacity=".7"/>
+  <use xlink:href="#land" fill="url(#infrared)" stroke="#f5c5c0" stroke-width="3"/>
+  <g fill="none" stroke="#671d51" stroke-width="13" opacity=".73">
+    <use xlink:href="#ridge"/><use xlink:href="#ridge" transform="translate(-17 43)"/>
+  </g>
+  <g fill="#e2a37f"><path d="M7 143L49 126L60 148L17 168Z"/><path d="M54 125L103 105L111 129L64 147Z"/><path d="M22 175L63 157L74 180L31 199Z"/></g>
+  <use xlink:href="#river" fill="none" stroke="#334b6c" stroke-width="7"/>
+</g>
+<g transform="translate(615 156)" clip-path="url(#frame)">
+  <rect width="264" height="288" fill="#19334b"/>
+  <use xlink:href="#land" fill="#284c59" stroke="#a7dfd3" stroke-width="3"/>
+  <g fill="none" stroke="#b0d9cb" stroke-width="2" opacity=".8">
+    <use xlink:href="#ridge" transform="translate(-22 -12)"/><use xlink:href="#ridge" transform="translate(-16 0)"/>
+    <use xlink:href="#ridge" transform="translate(-10 12)"/><use xlink:href="#ridge" transform="translate(-4 24)"/>
+    <use xlink:href="#ridge" transform="translate(2 36)"/><use xlink:href="#ridge" transform="translate(8 48)"/>
+    <use xlink:href="#ridge" transform="translate(14 60)"/><use xlink:href="#ridge" transform="translate(20 72)"/>
+  </g>
+  <use xlink:href="#river" fill="none" stroke="#81a8b7" stroke-width="4"/>
+</g>
+<g text-anchor="middle" fill="#eff7fb" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="bold">
+  <text x="153" y="487">Visible light</text><text x="450" y="487">Infrared bands</text><text x="747" y="487">Elevation product</text>
+</g>
+<text x="450" y="524" text-anchor="middle" fill="#b6d8e6" font-family="DejaVu Sans, sans-serif" font-size="17">One place can yield different evidence</text>
+</svg>

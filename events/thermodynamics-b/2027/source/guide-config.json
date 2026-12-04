@@ -1,0 +1,40 @@
+{
+  "name": "Thermodynamics B",
+  "year": 2027,
+  "division": "B",
+  "guides": [
+    [
+      "study",
+      "thermodynamics-study.json",
+      "Study guide",
+      "Understand energy, temperature, and heat transfer."
+    ],
+    [
+      "build",
+      "thermodynamics-build.json",
+      "Build guide",
+      "Connect the apparatus, design choices, and measurements."
+    ]
+  ],
+  "covers": {
+    "study": "assets/illustrations/calorimetry-cover.jxl",
+    "build": "assets/diagrams/heat-collector-cover.svg"
+  },
+  "cover_purposes": {
+    "study": "Follow a system boundary, explain a mechanism, and test your reasoning."
+  },
+  "interactive_descriptions": {
+    "study": "The companion offline web guide contains adjustable geometry and heat-flow models, each with its assumptions visible.",
+    "build": "The companion offline web guide contains adjustable geometry and heat-flow models, each with its assumptions visible."
+  },
+  "interactive_rules_reference": "Division B manual, printed B56–B58",
+  "interactive_rules_checked": "30 October 2026",
+  "introduction": "Thermodynamics B brings energy, heat transfer, and measurement into one investigation.",
+  "landing_heading": "Learn the physics.\nTest the design.",
+  "model_section": "model-links.html",
+  "interactive_assets": [
+    "assets/diagrams/geometry-default.svg",
+    "assets/diagrams/geometry-removal.svg",
+    "assets/diagrams/heat-flow-default.svg"
+  ]
+}

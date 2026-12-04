@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 495" font-family="DejaVu Sans,sans-serif">
+  <title>From reading a stream valley to measuring a slope</title>
+  <desc>In plan view four contours point upstream. Elevation falls from 180 to 120 meters along the flow. In a separate profile, a slope rises from 120 to 170 meters over a horizontal distance of 500 meters.</desc>
+  <rect width="1000" height="495" fill="#f1f7f5"/>
+  <g fill="#102d3d" font-size="28" font-weight="700">
+    <text x="20" y="42">1   Trace the stream</text>
+    <text x="525" y="42">2   Separate rise and run</text>
+  </g>
+  <path stroke="#adbfbd" stroke-width="2" d="M500 20V475"/>
+  <g transform="translate(20 73)">
+    <rect width="452" height="321" fill="#d8e8d5"/>
+    <path fill="#d9dca7" d="M0 0H452V265 Q359 280 303 238L252 214L185 249Q125 272 0 296Z"/>
+    <path fill="#e4cc91" d="M0 0H452V201Q372 210 312 190L236 154L168 190Q95 216 0 218Z"/>
+    <path fill="#e7ba7c" d="M0 0H452V139Q375 155 298 132L219 94L145 140Q88 157 0 152Z"/>
+    <path fill="#d8a16c" d="M0 0H452V80Q355 91 265 65L205 29L123 83Q65 99 0 95Z"/>
+    <g stroke="#5a452b" stroke-width="3" fill="none" stroke-linejoin="round">
+      <path d="M0 296Q125 272 185 249L252 214L303 238Q359 280 452 265"/>
+      <path d="M0 218Q95 216 168 190L236 154L312 190Q372 210 452 201"/>
+      <path d="M0 152Q88 157 145 140L219 94L298 132Q375 155 452 139"/>
+      <path d="M0 95Q65 99 123 83L205 29L265 65Q355 91 452 80"/>
+    </g>
+    <g fill="#fff">
+      <rect x="337" y="60" width="106" height="40" rx="5"/>
+      <rect x="337" y="126" width="106" height="40" rx="5"/>
+      <rect x="337" y="184" width="106" height="40" rx="5"/>
+      <rect x="337" y="246" width="106" height="40" rx="5"/>
+    </g>
+    <g fill="#102d3d" font-size="26" text-anchor="middle" font-weight="700">
+      <text x="390" y="89">180 m</text><text x="390" y="155">160 m</text>
+      <text x="390" y="213">140 m</text><text x="390" y="275">120 m</text>
+    </g>
+    <path d="M198 0Q201 12 205 29C218 77 204 75 219 94S224 133 236 154S241 195 252 214Q260 236 264 256T284 321" fill="none" stroke="#fff" stroke-width="17"/>
+    <path d="M198 0Q201 12 205 29C218 77 204 75 219 94S224 133 236 154S241 195 252 214Q260 236 264 256T284 321" fill="none" stroke="#07527f" stroke-width="11"/>
+    <path d="M220 246L236 300M216 288L236 300L246 280" fill="none" stroke="#07527f" stroke-width="5" stroke-linejoin="round"/>
+    <text x="126" y="310" font-size="28" font-weight="700" fill="#074366">Flow</text>
+  </g>
+  <g transform="translate(525 73)">
+    <rect width="455" height="321" fill="#dcebee"/>
+    <path d="M0 240H60L373 68H455V321H0Z" fill="#d1bb90"/>
+    <path d="M0 240H60L373 68H455" stroke="#5d4a31" stroke-width="5" fill="none"/>
+    <path d="M60 240H373V68" stroke="#102d3d" stroke-width="3.5" fill="none" stroke-dasharray="8 6"/>
+    <path d="M60 227V254M353 240V220H373" fill="none" stroke="#102d3d" stroke-width="3"/>
+    <g fill="#102d3d" font-size="26" font-weight="700">
+      <circle cx="60" cy="240" r="7"/><circle cx="373" cy="68" r="7"/>
+      <text x="11" y="214">120 m</text><text x="332" y="47">170 m</text>
+      <text x="215" y="280" text-anchor="middle">500 m run</text>
+      <text x="413" y="152" text-anchor="middle">50 m</text><text x="413" y="184" text-anchor="middle">rise</text>
+    </g>
+    <text x="20" y="40" fill="#102d3d" font-size="22">Separate profile</text>
+    <text x="20" y="69" fill="#102d3d" font-size="22">Vertical scale enlarged</text>
+  </g>
+  <g font-size="25" fill="#102d3d" text-anchor="middle">
+    <text x="245" y="437">The V points upstream.</text>
+    <text x="245" y="472">Height drops 20 m per interval.</text>
+    <text x="750" y="437">Divide rise by horizontal run.</text>
+    <text x="750" y="472" font-weight="700">50 ÷ 500 = 0.10 = 10%</text>
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+\RequirePackage{fix-cm}
+\documentclass[9pt,letterpaper]{extarticle}
+\usepackage[margin=.40in,top=.37in,bottom=.43in,footskip=16pt]{geometry}
+\usepackage{lmodern,amsmath}
+@@STYLE@@
+\input{@@NOTICE@@}
+\examsetup{Disease Detectives B}{2027}{2}{disease-detectives-b}
+\hypersetup{pdftitle={Disease Detectives B 2027 Exam Reference}}
+\setlength{\parskip}{2.3pt}
+\setlength{\emergencystretch}{12pt}
+\newcommand{\entry}[2]{\par\vspace{.7pt}\textbf{#1}\enspace#2\par}
+\newenvironment{columns}{\noindent\begin{minipage}[t]{.483\textwidth}\raggedright}{\end{minipage}\par}
+\newcommand{\rightcolumn}{\end{minipage}\hfill\begin{minipage}[t]{.483\textwidth}\raggedright}
+\begin{document}\fontsize{11.2}{13.6}\selectfont
+\examheading{1 · Surveillance and outbreak investigation}{Person, place and time define the case. Trace the comparison through to the denominator and possible bias.}
+\begin{columns}
+\examsection{Health and detection}
+\entry{Natural history}{Course without intervention: susceptibility, initiating exposure, possible subclinical stage, clinical disease, outcome. Spectrum describes the range of severity.}
+\entry{Expected frequency}{Endemic is usual occurrence. An outbreak exceeds expectation in a defined population, place and time. Pandemic describes geographic extent. A cluster can motivate checking expectation.}
+\entry{Surveillance cycle}{Collect, analyze, interpret, disseminate, link to action. A dashboard trend can reflect changed coverage, eligibility, delays or reporting practice.}
+\entry{Reporting designs}{Passive receives routine submissions. Active solicits records. Sentinel monitors selected sites. Syndromic uses early signals or provisional categories. Sentinel sites may report actively or passively.}
+\entry{\href{https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm}{Attributes}}{Sensitivity \(=\) captured true cases / all true cases. Positive predictive value \(=\) true positives / all flagged cases. Timeliness is delay. Representativeness concerns the population covered. Also check data quality, simplicity, flexibility, acceptability and stability.}
+\examsection{Investigate a cluster}
+\entry{Case definition}{Specify who, where, when, and outcome criteria. Use probable and confirmed categories when useful. Keep the candidate exposure outside the definition.}
+\entry{\href{https://www.cdc.gov/field-epi-manual/php/chapters/index.html}{Workflow}}{Verify the outcome and excess, define and identify cases, describe, propose hypotheses, evaluate, refine, control and communicate. Urgent control and evidence collection can overlap.}
+\entry{Line list and curve}{One row per case; keep onset and report dates separate. Plot onset in contiguous time bins. A compact peak can suggest a short common exposure. Repeated peaks need timing and exposure evidence to distinguish causes.}
+\entry{Map and laboratory evidence}{Compare a spot map against attendance or population. Supplied PFGE bands and SNP distances suggest related cases. PulseNet compares patterns across jurisdictions. Confirmation requires supporting epidemiology.}
+\entry{Triad}{Agent, host, environment. A reservoir, exit, route, entry and susceptible host help locate prevention points. A vector is living. A fomite is inanimate.}
+\rightcolumn
+\examsection{\href{https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html}{Study design}}
+\entry{Cohort}{Select a roster or exposure groups and ascertain the outcomes. Known at-risk group sizes allow direct risk estimates. Retrospective cohorts use earlier records.}
+\entry{Case--control}{Select by outcome, then compare earlier exposure odds. Controls represent the population that produced the cases. Sampled row fractions usually cannot estimate risks.}
+\entry{Cross-sectional and ecological}{Snapshot can estimate prevalence, with temporal order sometimes unclear. Group-level findings do not establish the same association among individuals.}
+\entry{Experiment}{Investigators assign an intervention. Random allocation helps balance baseline factors. Follow-up and measurement still matter.}
+\examsection{\href{https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html}{Two-by-two comparisons}}
+\(\begin{array}{l|rr}
+ & \text{outcome} & \text{no outcome}\\ \hline
+\text{exposed} & a & b\\
+\text{unexposed} & c & d
+\end{array}\)
+\entry{Risk ratio}{\(RR=[a/(a+b)]/[c/(c+d)]\). State the reference group and time window. Risk difference subtracts the two risks.}
+\entry{Odds ratio}{\(OR=ad/(bc)\), or exposure odds in cases divided by exposure odds in controls. A zero cell can prevent an ordinary finite estimate.}
+\examsection{Causation}
+\entry{\href{https://pmc.ncbi.nlm.nih.gov/articles/PMC1898525/}{Hill viewpoints}}{Temporality, strength, consistency, specificity, gradient, plausibility, coherence, experiment, analogy. Several independent kinds of evidence may strengthen a judgment.}
+\entry{Compare frameworks}{Koch: agent-specific causal evidence. Evans: expanded population and temporal evidence. DAG: draw assumed arrows. Component causes form complete sufficient sets. GRADE: evaluate certainty for an outcome across studies.}
+\end{columns}
+\newpage\fontsize{11.5}{14}\selectfont
+\examheading{2 · Frequency, comparisons and prevention}{Name the numerator, the eligible denominator and the time window before interpreting a number.}
+\begin{columns}
+\examsection{Risk and rate denominators}
+\entry{Incidence proportion}{New cases divided by number initially at risk in a closed group with complete follow-up. Attack rate is a brief outbreak risk. An incidence rate instead divides new cases or events by eligible person-time.}
+\entry{Prevalence}{Existing cases / population at the specified instant for point prevalence. Period prevalence counts anyone affected during the window using its specified base. Longer duration can raise prevalence without more incident cases.}
+\entry{Mortality}{Cause-specific deaths / population at risk or person-time. All-cause mortality uses all deaths. Case fatality uses deaths among a defined group of cases / those cases. Proportionate mortality uses cause deaths / all deaths.}
+\entry{Example}{20 condition deaths among 400 cases, 250 total deaths and 50,000 people gives 5\% case fatality, 8\% proportionate mortality, and 40 condition deaths per 100,000 people for the period.}
+\entry{Standardized unit}{Visits, people, sessions and person-time answer different questions. A rate difference retains the input unit. A risk difference of \(0.06\) is six percentage points.}
+\examsection{Control and prevention}
+\entry{Level}{Primary prevents onset. Secondary detects early disease and limits progression. Tertiary limits disability or complications after established disease. Primordial prevention changes conditions where risk factors first develop. Name the outcome.}
+\entry{Scope and metrics}{Whole-population versus high-risk approaches. Pair a process measure such as coverage with an outcome measure such as events per eligible person-time or sessions. Match calendar and case definitions.}
+\entry{\href{https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5309a1.htm}{CO alarm example}}{109/124 is the share of symptomatic identified cases without a functioning alarm reported. Risk by alarm status requires the numbers of people at risk in each group. Detection can differ with alarm status.}
+\rightcolumn
+\examsection{State and National applications}
+\entry{Confounding}{A common cause of exposure and outcome can distort a crude contrast. Compare within relevant groups. A causal diagram helps distinguish a common cause from a downstream pathway.}
+\entry{Selection bias}{Who gets included, retained, or referred changes the contrast. Use comparable sources and evaluate follow-up.}
+\entry{Information bias and chance}{Check measurement and reporting across groups. More observations can improve precision while systematic measurement errors persist.}
+\entry{\href{https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section6.html}{Vaccine efficacy and effectiveness}}{Typically controlled trials versus real-world studies. Match the outcome and follow-up. \(\mathrm{VE}=100\%(1-RR)\). An eligible case--control estimator can use \(1-OR\) with design assumptions.}
+\entry{Worked protection}{8/800 compared with 24/800 gives \(RR=1/3\), \(\mathrm{VE}\approx67\%\) and absolute risk reduction of two percentage points.}
+\entry{Herd immunity}{Indirect protection arises when immunity reduces exposure for others. Uneven coverage can leave groups with greater residual risk.}
+\examsection{Patterns from observed exhibits}
+\entry{Case composition}{A reported-case share can rise as detection improves. Compare matched eligibility, capture and denominators before attributing a change to population risk.}
+\entry{Emergency visits}{\href{https://www.cdc.gov/mmwr/volumes/73/wr/mm7315a1.htm}{CDC's heat indicator} has all emergency department visits in its denominator. A larger share can coincide with a changed mix of visits or sites. It does not give resident incidence.}
+\entry{\href{https://doi.org/10.1289/EHP4163}{Football policies}}{Divide events by estimated athlete-exposures. A comparison adjusted for weather and season answers a different question from a crude table ratio. Check absolute and relative comparisons.}
+\end{columns}
+\end{document}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 355" font-family="DejaVu Sans,sans-serif">
+  <title>Why the planet receives a mean solar flux of S divided by four</title>
+  <desc>A disk and globe of equal radius R. The disk facing the Sun intercepts power S times pi R squared. The sphere has four times the disk's area. Dividing intercepted power by the sphere's area gives a global mean incident flux of S divided by four.</desc>
+  <defs>
+    <radialGradient id="sea" cx=".29" cy=".24" r=".76">
+      <stop stop-color="#d5ede8"/><stop offset="1" stop-color="#74b4b8"/>
+    </radialGradient>
+    <pattern id="sunlight" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#ffdfa5"/>
+      <circle cx="11" cy="11" r="3" fill="#d29649"/>
+    </pattern>
+  </defs>
+  <rect width="980" height="355" fill="#eff6f5"/>
+  <path d="M490 17V251" stroke="#adc1c2" stroke-width="2"/>
+  <g fill="#102d3d" font-size="28" font-weight="700">
+    <text x="19" y="40">1   Intercept sunlight</text>
+    <text x="518" y="40">2   Average over Earth</text>
+  </g>
+  <!-- Both radii are 89 drawing units. The projection at left is seen from the Sun. -->
+  <circle cx="112" cy="157" r="89" fill="url(#sunlight)" stroke="#925617" stroke-width="4"/>
+  <path d="M112 157H201" stroke="#102d3d" stroke-width="4"/>
+  <circle cx="112" cy="157" r="6" fill="#102d3d"/>
+  <text x="155" y="145" text-anchor="middle" fill="#102d3d" font-size="28" font-weight="700">R</text>
+  <g transform="translate(610 157)" stroke="#185462" stroke-width="2.5" fill="none">
+    <circle r="89" fill="url(#sea)" stroke-width="4"/>
+    <ellipse rx="47" ry="89"/>
+    <path d="M-89 0H89 M0 -89V89 M-77 -44.5H77 M-77 44.5H77"/>
+    <path d="M0 0H89" stroke="#102d3d" stroke-width="5"/>
+    <circle r="6" stroke="none" fill="#102d3d"/>
+    <rect x="24" y="-38" width="40" height="33" fill="#e1f5f2" stroke="none" rx="4"/>
+    <text x="44" y="-12" text-anchor="middle" fill="#102d3d" stroke="none" font-size="28" font-weight="700">R</text>
+  </g>
+  <g font-size="25" fill="#102d3d">
+    <text x="222" y="101">Disk facing</text><text x="222" y="135">the Sun</text>
+    <text x="222" y="187" font-size="30" font-weight="700">Area = πR<tspan dy="-12" font-size="21">2</tspan></text>
+    <text x="222" y="226">Power = S × πR<tspan dy="-10" font-size="18">2</tspan></text>
+    <text x="720" y="101">Whole sphere,</text><text x="720" y="135">day and night</text>
+    <text x="720" y="187" font-size="30" font-weight="700">Area = 4πR<tspan dy="-12" font-size="21">2</tspan></text>
+    <text x="720" y="226">Same total power</text>
+  </g>
+  <rect y="265" width="980" height="90" fill="#d6eae7"/>
+  <g font-size="26" fill="#102d3d">
+    <text x="20" y="301" font-weight="700">3   Find the mean incident flux</text>
+    <text x="20" y="337">Divide power by surface area.</text>
+    <g font-size="30" text-anchor="middle" font-weight="700">
+      <text x="663" y="301">S × πR<tspan dy="-12" font-size="21">2</tspan></text>
+      <path d="M584 310H742" stroke="#102d3d" stroke-width="3"/>
+      <text x="663" y="344">4πR<tspan dy="-12" font-size="21">2</tspan></text>
+      <text x="782" y="320">=</text>
+      <text x="852" y="301">S</text>
+      <path d="M824 310H880" stroke="#102d3d" stroke-width="3"/>
+      <text x="852" y="344">4</text>
+    </g>
+  </g>
+</svg>

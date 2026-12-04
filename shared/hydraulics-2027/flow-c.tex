@@ -1,0 +1,33 @@
+\clearpage
+\examheading{4 · Division C flow equations}{Identify whether viscosity, inertia, or an elevation change matters}
+\begin{multicols}{2}
+\examsection{Conservation and energy}
+\formula{Q=A\bar v,\qquad A_1\bar v_1=A_2\bar v_2}
+\entry{\href{https://openstax.org/books/college-physics-2e/pages/12-introduction-to-fluid-dynamics-and-its-biological-and-medical-applications}{Continuity}}{Steady incompressible flow with one path. At a junction add volume flow rates, not speeds. In a gas with appreciable density change conserve mass rate.}
+\formula{p+\tfrac12\rho v^2+\rho gz=\text{constant}}
+\entry{Bernoulli}{Compare on one streamline for steady, incompressible, inviscid flow. Add pumps and losses explicitly if supplied. Don't silently apply the ideal equation across a long, narrow, lossy tube.}
+\examsection{Worked: contraction}
+Steady water passes from 8 mm inside diameter at \(0.20\,\mathrm{m/s}\) into 4 mm at the same elevation. Area quarters, so speed is \(0.80\,\mathrm{m/s}\). With \(\rho=1000\,\mathrm{kg/m^3}\), the ideal static pressure drop is:
+\formula{\tfrac12(1000)(0.80^2-0.20^2)=300\,\mathrm{Pa}}
+A real narrow tube can continue losing pressure even where mean speed is constant. That loss is not represented in the ideal formula.
+\columnbreak
+\examsection{\href{https://www.damtp.cam.ac.uk/user/tong/fluids/Reynolds.pdf}{Viscosity regimes}}
+\formula{\mathrm{Re}=\rho \bar vD/\mu}
+\entry{Read the inputs}{Use pipe inside diameter \(D\), mean speed, density and dynamic viscosity \(\mu\) in \(\mathrm{Pa\,s}\). Reynolds number is dimensionless. Use the provided regime thresholds; transition can depend on disturbances.}
+\formula{\Delta p=\frac{8\mu LQ}{\pi r^4}}
+\entry{Hagen--Poiseuille}{Fully developed, steady, laminar Newtonian flow in a round straight tube. Use inside radius. At fixed \(Q\), half the radius takes sixteen times the pressure drop. Don't extend across elbows or valve passages.}
+\formula{F_d=6\pi\mu rv}
+\entry{Stokes drag}{Small particle Reynolds number and an isolated sphere. \(v\) is speed relative to liquid; drag opposes relative motion. At terminal settling speed, balance weight against both buoyancy and drag.}
+\entry{Worked check}{For a slowly settling denser sphere, \(6\pi\mu rv=(\rho_s-\rho_f)(4\pi r^3/3)g\). At fixed densities and viscosity, doubling radius gives four times the speed only while Stokes assumptions hold.}
+\end{multicols}
+
+\examsection{Pick a model from the givens}
+\begin{tabularx}{\linewidth}{@{}p{.33\linewidth}>{\raggedright\arraybackslash}X@{}}
+\textbf{Station gives}&\textbf{First move}\\\hline
+Collected volume or split flow&Convert \(1\,\mathrm{mL/s}=10^{-6}\,\mathrm{m^3/s}\), then use \(Q=\Delta V/\Delta t\). Subtract known branches from total flow.\\
+Pressure taps at different heights&Use the same pressure reference and elevation datum. An ideal recovery from a drop in speed can be partially offset by a rise in height or by losses.\\
+Two tubes of different bore&Write \(r=D/2\). At equal flow, compare the drops as \(L/r^4\) at the same viscosity. At equal pressure, compare flow as \(r^4/L\), then calculate a separate Reynolds number for each tube.\\
+Settling sphere near a wall&Compute the unbounded estimate below as a baseline. Confinement can slow a sphere even when \(\mathrm{Re}_{\mathrm{particle}}\ll1\). An uncorrected speed can then imply too large a viscosity.\\
+\end{tabularx}
+\formula{v_{\mathrm{t}}=\frac{2(\rho_{\mathrm{s}}-\rho_{\mathrm{f}})gr^2}{9\mu},\qquad
+\mathrm{Re}_{\mathrm{particle}}=\frac{\rho_{\mathrm{f}}v_{\mathrm{t}}(2r)}{\mu}}

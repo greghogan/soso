@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="286" viewBox="0 0 720 286" role="img"><title>Counterbore shoulder contacts the floor at assembly Z equals 12</title>
+<text x="23" y="28" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">SECTION THROUGH THE SHOULDER PIN</text>
+<polygon points="61,160 220,160 220,141 191,141 191,116 61,116" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<polygon points="282,160 441,160 441,116 311,116 311,141 282,141" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<rect x="61" y="160" width="159" height="65" fill="#f1f5f5" stroke="#153448" stroke-width="2"/>
+<rect x="282" y="160" width="159" height="65" fill="#f1f5f5" stroke="#153448" stroke-width="2"/>
+<polygon points="196,97 306,97 306,141 282,141 282,207 220,207 220,141 196,141" fill="#f8e9d5" stroke="#945421" stroke-width="2"/>
+<path d="M251 73L251 244" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M308 141L485 141" stroke="#945421" stroke-width="1.7"/>
+<text x="493" y="146" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Seat at global Z = 12</text>
+<path d="M441 160L485 176" stroke="#536773" stroke-width="1.7"/>
+<text x="493" y="182" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Top of base · Z = 8</text>
+<text x="61" y="263" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="normal" text-anchor="start">The shank shares the bore axis. The underside of the head sets height.</text>
+</svg>

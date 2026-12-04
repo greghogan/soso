@@ -1,0 +1,116 @@
+{
+  "sources": [
+    {
+      "id": "G-RULE",
+      "title": "2027 Division B Rules Manual",
+      "url": "https://www.soinc.org/rules-2027",
+      "author": "Science Olympiad",
+      "locator": "B22–B24, §§1–7"
+    },
+    {
+      "id": "G-CORRECT",
+      "title": "National rules corrections",
+      "url": "https://www.soinc.org/events/rules-corrections",
+      "author": "Science Olympiad",
+      "locator": "22 September 2026, B §4.d.iv"
+    },
+    {
+      "id": "G-FAQ",
+      "title": "National Division B rule clarifications",
+      "url": "https://www.soinc.org/book/export/html/222",
+      "author": "Science Olympiad",
+      "locator": "Elastic Launched Glider §6, November 5 and 30, 2026"
+    },
+    {
+      "id": "G-BOOK",
+      "title": "2027 flight scoring workbook",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027ElasticLaunchedGliderB_scoresheet.xlsx",
+      "author": "Science Olympiad",
+      "locator": "20 October file, scoring row 8"
+    },
+    {
+      "id": "G-CHECK",
+      "title": "2027 team checklist",
+      "url": "https://github.com/Southern-Califonia-Science-Olympiad/scoresheets/releases/latest/download/2027ElasticLaunchedGliderB_checklist.pdf",
+      "author": "Science Olympiad",
+      "locator": "Box, nose, mass, handle and log"
+    },
+    {
+      "id": "G-HISTORY",
+      "title": "2021 measurement and bonus diagram",
+      "url": "https://soinc.org/sites/default/files/uploaded_files/21Elastic.launched.glider.diagram.v2.pdf",
+      "author": "Science Olympiad",
+      "locator": "Historical span gauge, mass and configuration bonuses"
+    },
+    {
+      "id": "G-OVERVIEW",
+      "title": "Glider overview for 2026–27",
+      "url": "https://www.freeflight.org/wp-content/uploads/2026/09/Glider-Overview-2026-27.pdf",
+      "author": "Brian Turnbull, NFFS",
+      "locator": "Stock selection, kit types and practice room"
+    },
+    {
+      "id": "G-FIXED-BUILD",
+      "title": "Building a basic non-flapper glider",
+      "url": "https://www.freeflight.org/wp-content/uploads/2026/09/Building-tips-for-basic-non-flapper-glider.pdf",
+      "author": "Brian Turnbull, NFFS",
+      "locator": "Wing stock, decalage, tips and assembly"
+    },
+    {
+      "id": "G-FIXED-TRIM",
+      "title": "Launching and trimming a basic non-flapper glider",
+      "url": "https://www.freeflight.org/wp-content/uploads/2026/09/Launching-and-trimming-a-basic-non-flapper-glider.pdf",
+      "author": "Brian Turnbull, NFFS",
+      "locator": "Initial balance, hand glides and first elastic launch"
+    },
+    {
+      "id": "G-FLAPPER",
+      "title": "Launching and trimming a flapper glider",
+      "url": "https://www.freeflight.org/wp-content/uploads/2026/10/Launching-and-trimming-a-flapper-glider.pdf",
+      "author": "Brian Turnbull, NFFS",
+      "locator": "Low-power launches, bank and symmetric trim"
+    },
+    {
+      "id": "G-NASA",
+      "title": "Lift to drag ratio",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-l-d-ratio/",
+      "author": "NASA Glenn",
+      "locator": "Glide slope and the steady-glide force balance"
+    },
+    {
+      "id": "G-WORK",
+      "title": "Kinetic energy and the work–energy theorem",
+      "url": "https://openstax.org/books/college-physics-2e/pages/7-2-kinetic-energy-and-the-work-energy-theorem",
+      "author": "OpenStax",
+      "locator": "Work with varying force and kinetic energy"
+    },
+    {
+      "id": "G-VIDEO",
+      "title": "2027 joint flight-event guide",
+      "url": "https://www.youtube.com/watch?v=HmXR_Lf1qPk&t=17s",
+      "author": "Science Olympiad TV",
+      "locator": "0:17–0:40, lidless box and display glider"
+    },
+    {
+      "id": "G-NFFS-VIDEO",
+      "title": "Elastic Launched Glider season overview",
+      "url": "https://www.youtube.com/watch?v=iNqwD4hBI74&t=585s",
+      "author": "Brian Turnbull, NFFS",
+      "locator": "About 9:45, tail boom and airframe"
+    },
+    {
+      "id": "G-FLIGHT",
+      "title": "Indoor glider flight demonstration",
+      "url": "https://www.youtube.com/watch?v=yYnUHsxhPi8&t=3s",
+      "author": "J&H Aerospace",
+      "locator": "0:03–0:26, continuous fixture launch, glide and landing"
+    },
+    {
+      "id": "G-FLAP-BUILD",
+      "title": "Super Protege assembly instructions",
+      "url": "https://jhaerospace.com/wp-content/uploads/2026/08/SuperProtege2027-manual-1.pdf",
+      "author": "J&H Aerospace",
+      "locator": "Flexible rear wing panels, glued interface and trim"
+    }
+  ]
+}

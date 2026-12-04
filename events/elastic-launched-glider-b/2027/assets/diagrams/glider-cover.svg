@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792">
+<title>A balsa free-flight glider with raised tip panels</title>
+<defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10252f"/><stop offset=".57" stop-color="#214854"/><stop offset="1" stop-color="#142d36"/></linearGradient>
+ <linearGradient id="wood" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff0c7"/><stop offset=".52" stop-color="#edc68a"/><stop offset="1" stop-color="#bd854f"/></linearGradient>
+ <linearGradient id="woodShade" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#eec88f"/><stop offset="1" stop-color="#aa764b"/></linearGradient>
+ <clipPath id="wing"><path d="M67 459 Q68 452 87 439 L174 355 374 416 532 404 Q545 410 538 420 L495 472 348 495 130 508 66 476 Z"/></clipPath>
+ </defs>
+ <path d="M0 0H612V792H0Z" fill="url(#sky)"/>
+ <path d="M0 638 612 654V792H0Z" fill="#152c35"/>
+ <path d="M0 369 612 225 M0 401 612 257 M0 430 612 286 M0 534 612 490 M0 562 612 521 M0 591 612 551 M0 621 612 581"
+ stroke="#48737c" stroke-width="1.1" fill="none" opacity=".53"/>
+ <path d="M50 657 Q143 606 260 622 T566 574 M0 678 Q180 636 308 646 T612 570 M0 687 612 690"
+ stroke="#669198" opacity=".35" fill="none"/>
+ <path d="M49 584 Q156 558 260 571 Q427 579 570 534" fill="none" stroke="#98c9c4" stroke-width="2.1" stroke-dasharray="6 7" opacity=".66"/>
+ <path d="M109 559 Q98 556 106 543 L136 527 515 355 520 360 146 543 Q122 560 109 559Z" fill="url(#woodShade)" stroke="#5c4537" stroke-width="1.8"/>
+ <path d="M441 387 442 349 512 353 513 360Z" fill="url(#woodShade)" stroke="#6f5034" stroke-width="1.3"/>
+ <path d="M418 374 462 363 553 380 531 396 452 392Z" fill="url(#wood)" stroke="#6f5034" stroke-width="1.5"/>
+ <path d="M67 459 Q68 452 87 439 L174 355 374 416 532 404 Q545 410 538 420 L495 472 348 495 130 508 66 476 Z"
+ fill="url(#wood)" stroke="#926338" stroke-width="2.2"/>
+ <path d="M67 459 153 461 347 477 508 451 532 404 538 420 495 472 348 495 130 508 66 476Z"
+ fill="#b98146" opacity=".33"/>
+ <path d="M114 423 178 442 357 477 M154 373 221 401 432 428 536 409 M92 445 164 462 309 472 M185 366 380 424 533 414
+ M106 453 203 469 338 485 511 456 M91 459 183 480 336 490 502 464 M143 405 201 422 380 454 527 434
+ M147 397 220 416 396 447 533 426 M154 391 234 416 382 439"
+ stroke="#99683b" stroke-width="1.15" fill="none" opacity=".43" clip-path="url(#wing)"/>
+ <path d="M130 508 144 464 220 370 M348 495 377 416 M495 472 476 408" fill="none" stroke="#9e7246" stroke-width="2"/>
+ <path d="M82 444 174 357 373 418 533 405" fill="none" stroke="#ffebbc" stroke-width="3" opacity=".85"/>
+ <path d="M130 535 L143 549 145 556 139 560 134 558" stroke="#263b3d" stroke-width="2.6" fill="none"/>
+ 
+</svg>

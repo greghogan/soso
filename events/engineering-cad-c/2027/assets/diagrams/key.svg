@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>Key top and front views</title>
+<text x="18" y="24" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">TOP · XY</text>
+<text x="18" y="216" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">FRONT · XZ</text>
+<rect x="100" y="136" width="192" height="48" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<circle cx="148" cy="160" r="12.0" fill="white" stroke="#153448" stroke-width="2"/>
+<path d="M131.0 160L165.0 160" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M148 143.0L148 177.0" stroke="#126365" stroke-width="1.7" stroke-dasharray="6 5"/>
+<polygon points="100,319 292,319 292,301 100,277" fill="#dbebed" stroke="#153448" stroke-width="2"/>
+<path d="M136.0 319L136.0 281.5" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M160.0 319L160.0 284.5" stroke="#536773" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M100 336L292 336" stroke="#536773" stroke-width="1.7"/>
+<path d="M100 331L100 341" stroke="#536773" stroke-width="1.7"/>
+<path d="M292 331L292 341" stroke="#536773" stroke-width="1.7"/>
+<text x="196.0" y="357" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="middle">32</text>
+<path d="M100 184L70 184" stroke="#126365" stroke-width="1.7"/>
+<path d="M100 184L100 196" stroke="#126365" stroke-width="1.7"/>
+<text x="90" y="177" fill="#126365" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="normal" text-anchor="end">0</text>
+<text x="498" y="69" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" text-anchor="start">Overall X × Y × Z</text>
+<text x="498" y="99" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="normal" text-anchor="start">32 × 8 × 7 mm</text>
+<text x="498" y="143" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Left height 7 mm</text>
+<text x="498" y="169" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Right height 3 mm</text>
+<text x="498" y="195" fill="#153448" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Vertical Ø4 through</text>
+</svg>

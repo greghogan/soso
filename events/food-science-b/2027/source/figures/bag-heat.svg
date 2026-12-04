@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="273" viewBox="0 0 740 273" font-family="DejaVu Sans,sans-serif">
+<title>Bag heat</title>
+<rect x="0" y="0" width="740" height="273" rx="15" fill="#ecf4ef" stroke="none"/>
+<path d="M87 31H555L523 236Q329 264 117 233Z" fill="#ccded9" stroke="#102f38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 118Q289 93 532 118L519 231Q333 257 122 229Z" fill="#7eabb1" stroke="#214c56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M206 62H434L422 187Q338 211 224 188Z" fill="#fffdf4" stroke="#102f38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M219 137Q334 110 429 137L422 187Q339 209 224 187Z" fill="#efcb91" stroke="#855633" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126 133l20 1 5 19 -19 7 -12 -8z" fill="#f8fcf8" stroke="#477d98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M149 191l20 1 5 19 -19 7 -12 -8z" fill="#f8fcf8" stroke="#477d98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 99l20 1 5 19 -19 7 -12 -8z" fill="#f8fcf8" stroke="#477d98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M456 137l20 1 5 19 -19 7 -12 -8z" fill="#f8fcf8" stroke="#477d98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M481 185l20 1 5 19 -19 7 -12 -8z" fill="#f8fcf8" stroke="#477d98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 216l20 1 5 19 -19 7 -12 -8z" fill="#f8fcf8" stroke="#477d98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M259 214l20 1 5 19 -19 7 -12 -8z" fill="#f8fcf8" stroke="#477d98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M229 166L183 169 M192.2 162.9L183 169L192.9 173.8" fill="none" stroke="#9e452d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M412 167L461 169 M451.2 174.1L461 169L451.7 163.1" fill="none" stroke="#9e452d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M326 196L326 225 M320.5 215.5L326 225L331.5 215.5" fill="none" stroke="#9e452d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="326" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#102f38">Sealed inner bag</text>
+<text x="325" y="156" text-anchor="middle" font-size="19" font-weight="700" fill="#102f38">Milk + sugar</text>
+<text x="590" y="111" text-anchor="start" font-size="18" font-weight="700" fill="#102f38">Ice + brine</text>
+<path d="M582 124L505 132 M513.9 125.6L505 132L515.1 136.4" fill="none" stroke="#176463" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="172" text-anchor="start" font-size="18" font-weight="700" fill="#9e452d">Heat out</text>
+<path d="M111 41H535M218 72H426" fill="none" stroke="#102f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

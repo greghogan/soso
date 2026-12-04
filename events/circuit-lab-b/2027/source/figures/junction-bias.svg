@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 858 262" role="img" aria-labelledby="title desc">
+  <title id="title">How voltage changes the depleted region in a silicon junction</title>
+  <desc id="desc">Three diagrams show a depletion region at equilibrium, narrower with p positive, and wider with n positive. Negative fixed acceptor ions are on the p side. Positive fixed donor ions are on the n side.</desc>
+  <defs>
+    <g id="layers">
+      <rect x="0" y="0" width="112" height="77" fill="#f7e4d3"/>
+      <rect x="112" y="0" width="112" height="77" fill="#dce9f6"/>
+      <rect x="0" y="0" width="224" height="77" fill="none" stroke="#768686" stroke-width="1.5"/>
+      <text x="20" y="30">p</text><text x="191" y="30">n</text>
+    </g>
+    <g id="ions" font-size="18" text-anchor="middle">
+      <text x="104" y="30">−</text><text x="120" y="30">+</text>
+      <text x="104" y="62">−</text><text x="120" y="62">+</text>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="856" height="260" rx="12" fill="#fbfdfb" stroke="#bbc9c3"/>
+  <g fill="#193231" font-family="DejaVu Sans,sans-serif" font-size="17">
+    <g transform="translate(27 92)">
+      <text y="-57" font-size="20" font-weight="bold">At equilibrium</text>
+      <text y="-31">No applied voltage</text>
+      <use href="#layers"/>
+      <rect x="83" y="1" width="58" height="75" fill="#fff" opacity=".54" stroke="#657c82" stroke-dasharray="4 3"/>
+      <use href="#ions"/>
+      <text y="106">Depleted region forms.</text>
+    </g>
+    <g transform="translate(316 92)">
+      <text y="-57" font-size="20" font-weight="bold">Forward bias</text>
+      <text y="-31">p is positive relative to n</text>
+      <use href="#layers"/>
+      <rect x="96" y="1" width="32" height="75" fill="#fff" opacity=".54" stroke="#657c82" stroke-dasharray="4 3"/>
+      <use href="#ions"/>
+      <text y="106">Narrower region.</text>
+    </g>
+    <g transform="translate(605 92)">
+      <text y="-57" font-size="20" font-weight="bold">Reverse bias</text>
+      <text y="-31">n is positive relative to p</text>
+      <use href="#layers"/>
+      <rect x="62" y="1" width="100" height="75" fill="#fff" opacity=".54" stroke="#657c82" stroke-dasharray="4 3"/>
+      <use href="#ions"/>
+      <text x="83" y="46" text-anchor="middle" font-size="18">−</text><text x="141" y="46" text-anchor="middle" font-size="18">+</text>
+      <text y="106">Wider region.</text>
+    </g>
+    <path d="M27 217h802" stroke="#b7c5c4"/>
+    <text x="27" y="242" font-size="15">The − and + symbols mark fixed ions in the depleted region. Mobile charge carriers are omitted.</text>
+  </g>
+</svg>
