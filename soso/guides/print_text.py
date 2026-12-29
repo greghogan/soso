@@ -81,6 +81,7 @@ class PrintText:
             ("≈", r"\(\approx\)"),
             ("≤", r"\(\le\)"),
             ("≥", r"\(\ge\)"),
+            ("√", r"\(\surd\)"),
             ("−", "-"),
             ("→", r"\(\to\)"),
             ("↔", r"\(\leftrightarrow\)"),
@@ -150,10 +151,38 @@ class PrintText:
     def panel_tex(self, p):
         steps = self.content.numbered_steps(p)
         content = self.numbered_tex(steps) if steps else self.para(p[1])
-        head = (
-            "\\workedhead{" if str(p[0]).lower().startswith("worked") else "\\subhead{"
-        )
-        out = (head + self.tx(p[0]) + "}\n" if p[0] else "") + content
+        kind = self.content.panel_kind(p)
+        if kind == "worked":
+            head = ("\\workedhead{" + self.tx(p[0]) + "}\n") if p[0] else ""
+            return "\\begin{workedbox}\n" + head + content.rstrip() + "\n\\end{workedbox}\n"
+        callouts = {
+            "safety": ("Gold", "WarmBg", "Safety"),
+            "rule": ("Gold", "WarmBg", "Rule check"),
+            "print": ("Ink", "SlateBg", "3D-printing note"),
+            "theory": ("Teal", "SlateBg", "Why it works"),
+        }
+        if kind in callouts:
+            accent, bg, badge = callouts[kind]
+            head = (
+                "{\\sffamily\\fontsize{10.5}{13}\\selectfont\\bfseries "
+                + self.tx(p[0])
+                + "}\\par\\nobreak\\vspace{2pt}\n"
+                if p[0]
+                else ""
+            )
+            return (
+                "\\begin{calloutbox}{"
+                + accent
+                + "}{"
+                + bg
+                + "}{"
+                + badge
+                + "}\n"
+                + head
+                + content.rstrip()
+                + "\n\\end{calloutbox}\n"
+            )
+        out = ("\\subhead{" + self.tx(p[0]) + "}\n" if p[0] else "") + content
         # A construction sequence is a usable instruction unit, not isolated steps.
         return (
             r"\begin{samepage}" + out + r"\end{samepage}" + "\n"

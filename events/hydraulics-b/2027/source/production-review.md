@@ -51,3 +51,36 @@ The isolated candidate retained 16 pages. Inspected every changed page at full 9
 No apparatus was built, loaded or tested for leaks. Verify clearances with a full-size pattern. This author review covers the staged build guide. Release checks and independent review are separate.
 
 A second reviewer checked the final changed pages, calculations and model tests. No unresolved issue was reported.
+
+## Visual, language, layout, and DfAM pilot · December 19, 2026
+
+- Adopted the shared breakable monochrome-safe card components (`workedbox`,
+  `thinkbox`, `calloutbox`) and upgraded `hyd-build-cover.svg` to a
+  rule-accurate full-bleed 612 × 792 isometric vector cover (`image_led_covers`)
+  placing all four 9 V batteries strictly outside the 25 × 25 cm device box
+  along the start tape. Generated and registered conceptual mechanism close-up
+  `assets/illustrations/hydraulics-mechanism.png` (1344 × 756) with provenance
+  recorded in `source/image-provenance.json`, `manifests/rights-inventory.json`,
+  and `manifests/raster-masters.json`. (Rejected initial generated cover
+  candidates that placed a battery inside the device box rather than using
+  flawed artwork.)
+- Repaired geometry and label issues across `hyd-field.svg`, `hyd-deck.svg`
+  (correcting the overhanging top deck and vertical pivot alignment over the
+  front edge), `hyd-reach.svg`, and `hyd-sweep.svg`.
+- Rewrote all 11 canonical build lessons (9 shared with Hydraulics C) in
+  clear student-facing language while preserving all canonical IDs,
+  worksheets, sources, and 2027 national/Virginia scoring rules; added
+  battery overturning-moment derivation ($\mu_s h_{\text{contact}} < w/2$),
+  slotted-lever nonlinear velocity/force kinematics, crank toggle-lock
+  limits, Boyle’s-law air-bubble compliance and stick-slip stiction analysis,
+  numbered vertical-purge bleeding steps, and PETG/PLA DfAM rules linked to
+  all six Print Lab models (`hyd-rail-gauge`, `hyd-end-block`, `hyd-carriage`,
+  `hyd-finger`, `hyd-barrel-saddle`, `hyd-barrel-cap`), explicitly warning
+  against 3D-printing pressurized water chambers or clamping cylindrical
+  syringe barrels.
+- Compiled an isolated 20-page US Letter preview in Docker under
+  `build/pilot-preview/` with zero TeX diagnostics and passing local link
+  checks; visually inspected rendered pages before and after SVG/bullet
+  polish. Previously approved `build/site/` outputs remain preserved pending
+  independent review, browser/keyboard QA, paper proofs, and prototype bench
+  leak/repeatability tests.

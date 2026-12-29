@@ -10,8 +10,11 @@
     ]
   ],
   "covers": {
-    "build": "assets/diagrams/boom-cover.svg"
+    "build": "assets/illustrations/boomilever-cover.png"
   },
+  "image_led_covers": [
+    "build"
+  ],
   "cover_questions": {
     "build": "How can a light frame carry a heavy load?"
   },

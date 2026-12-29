@@ -1,13 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 319" role="img" aria-labelledby="title desc">
-<title id="title">How the load reaches the wall</title><desc id="desc">A side-frame triangle connects the tip load to the bolt and a lower wall bearing.</desc>
-<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#213c45"/></marker><linearGradient id="dark" x2="1" y2="1"><stop stop-color="#102630"/><stop offset="1" stop-color="#244b52"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#f9d79b"/><stop offset="1" stop-color="#926539"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350" role="img" aria-labelledby="title desc">
+<title id="title">Free-body diagram and member forces in an idealized Boomilever</title>
+<desc id="desc">A triangular side frame connects the hanging load W at horizontal reach L to an upper bolt reaction (V up, H inward) and a lower wall bearing push H outward at vertical separation h, putting the upper chord in tension T and the lower diagonal in compression C.</desc>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#17313C"/></marker>
+  <marker id="arrow-s" markerWidth="7" markerHeight="7" refX="1" refY="3.5" orient="auto"><path d="M7 0L0 3.5L7 7Z" fill="#526870"/></marker>
+  <marker id="arrow-e" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#526870"/></marker>
+</defs>
+<rect x="2" y="2" width="836" height="346" rx="10" fill="#f4f8f8" stroke="#c0d2d4" stroke-width="1.4"/>
 
-<rect width="810" height="319" rx="12" fill="#f0f5f4" stroke="#abc0bc"/>
-<path d="M109 51V272" stroke="#355259" stroke-width="14"/>
-<path d="M132 99H624" stroke="#ce8841" stroke-width="12" stroke-linecap="round"/>
-<path d="M132 247L624 99" stroke="#368075" stroke-width="12" stroke-linecap="round"/>
-<g fill="#e6efed" stroke="#203a41" stroke-width="3"><circle cx="132" cy="99" r="11"/><circle cx="132" cy="247" r="11"/><circle cx="624" cy="99" r="11"/></g>
-<g stroke="#213c45" stroke-width="3" marker-end="url(#arrow)"><path d="M131 86V53"/><path d="M120 99H60"/><path d="M130 247H204"/><path d="M624 115V209"/></g>
-<g font-family="DejaVu Sans,sans-serif" font-size="22" fill="#203a41"><text x="158" y="55">Bolt pushes up and pulls inward</text><text x="264" y="88" font-weight="700">Tension: upper link</text><text x="295" y="235" font-weight="700">Compression: lower diagonal</text><text x="151" y="278">Lower bearing: wall pushes out</text><text x="643" y="182">Load</text></g>
+<!-- Test wall -->
+<rect x="108" y="42" width="16" height="252" fill="#355259"/>
 
+<!-- Truss members -->
+<path d="M144 102H632" stroke="#c57f35" stroke-width="11" stroke-linecap="round"/>
+<path d="M144 252L632 102" stroke="#087D89" stroke-width="11" stroke-linecap="round"/>
+
+<!-- Angle arc theta at tip -->
+<path d="M560 102 A72 72 0 0 0 564 123" fill="none" stroke="#17313C" stroke-width="1.8"/>
+
+<!-- Nodes -->
+<g fill="#f4f8f8" stroke="#17313C" stroke-width="2.6">
+  <circle cx="144" cy="102" r="10"/>
+  <circle cx="144" cy="252" r="10"/>
+  <circle cx="632" cy="102" r="10"/>
+</g>
+
+<!-- Reaction & load force arrows (cleanly outside wall and nodes) -->
+<g stroke="#17313C" stroke-width="2.8" marker-end="url(#arrow)">
+  <!-- Vertical bolt reaction V -->
+  <path d="M144 90V44"/>
+  <!-- Horizontal bolt pull H (shown cleanly to left of wall) -->
+  <path d="M104 102H46"/>
+  <!-- Lower wall bearing push H -->
+  <path d="M158 252H228"/>
+  <!-- Tip load W -->
+  <path d="M632 116V214"/>
+</g>
+
+<!-- Dimension lines L and h -->
+<g stroke="#526870" stroke-width="1.5">
+  <path d="M144 294H632" marker-start="url(#arrow-s)" marker-end="url(#arrow-e)"/>
+  <path d="M144 266V302M632 222V302" stroke-dasharray="4 4"/>
+  <path d="M74 108V246" marker-start="url(#arrow-s)" marker-end="url(#arrow-e)"/>
+  <path d="M68 252H130" stroke-dasharray="4 4"/>
+</g>
+
+<!-- Labels -->
+<g font-family="DejaVu Sans,sans-serif" fill="#17313C">
+  <text x="160" y="50" font-size="16.5" font-weight="700">Bolt shear V = W (up)</text>
+  <text x="98" y="84" text-anchor="end" font-size="14.5" font-weight="700">H = W·L/h</text>
+  <text x="98" y="128" text-anchor="end" font-size="13" fill="#466068">(bolt pull)</text>
+  <text x="64" y="183" text-anchor="end" font-size="17" font-weight="700" fill="#526870">h</text>
+
+  <text x="388" y="86" text-anchor="middle" font-size="18" font-weight="700" fill="#9a5d1c">Tension T = H (upper chord)</text>
+  <text x="536" y="124" font-size="17" font-weight="700">θ</text>
+  <text x="456" y="218" text-anchor="middle" font-size="16.5" font-weight="700" fill="#087D89">Compression C = W / sin θ</text>
+  <text x="456" y="238" text-anchor="middle" font-size="14" fill="#466068">(carries both W and H)</text>
+
+  <text x="238" y="257" font-size="16" font-weight="700">Wall pushes out (H)</text>
+  <text x="648" y="172" font-size="18" font-weight="700">Load W</text>
+  <text x="648" y="193" font-size="14" fill="#466068">(downward)</text>
+
+  <text x="388" y="320" text-anchor="middle" font-size="16" font-weight="700" fill="#526870">Horizontal reach L</text>
+</g>
 </svg>

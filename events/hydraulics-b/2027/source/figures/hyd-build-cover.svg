@@ -1,18 +1,193 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
-<rect x="0" y="0" width="800" height="420" fill="#193039" stroke="none" stroke-width="2" rx="10" />
-<polygon points="87.00,286.00 282.00,161.00 491.00,226.00 287.00,366.00" fill="#5d7274" stroke="#e5ece9" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="292.00,200.00 296.00,124.00 271.00,118.00 267.00,190.00" fill="#9bb8be" stroke="#f6f4ee" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="272.00,112.00 663.00,61.00 698.00,91.00 308.00,145.00" fill="#a8d2d3" stroke="#f6f4ee" stroke-width="2" stroke-linejoin="round"/>
-<line x1="310" y1="130" x2="670" y2="82" stroke="#20363b" stroke-width="4" />
-<ellipse cx="295" cy="130" rx="7" ry="7" fill="#e8c09d" stroke="#f6f4ee" stroke-width="2"/>
-<polygon points="562.00,71.00 592.00,92.00 563.00,104.00 536.00,81.00" fill="#d8c5aa" stroke="#f6f4ee" stroke-width="2" stroke-linejoin="round"/>
-<path d="M571 99 V216 H557" fill="none" stroke="#f1d9bd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M330 156 C385 271 468 301 591 300 M491 121 C483 179 403 312 534 345" fill="none" stroke="#8ec1ca" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="576" y="285" width="106" height="30" fill="#a9c7c8" stroke="#f6f4ee" stroke-width="2" rx="5" />
-<rect x="527" y="331" width="106" height="30" fill="#a9c7c8" stroke="#f6f4ee" stroke-width="2" rx="5" />
-<rect x="553" y="205" width="16" height="33" fill="#d9ab77" stroke="#f6f4ee" stroke-width="2" rx="2" />
-<rect x="615" y="196" width="16" height="33" fill="#d9ab77" stroke="#f6f4ee" stroke-width="2" rx="2" />
-<rect x="673" y="186" width="16" height="33" fill="#d9ab77" stroke="#f6f4ee" stroke-width="2" rx="2" />
-<text x="61" y="62" font-size="38" font-weight="700" text-anchor="start" fill="#f6f4ee">One finger, two motions</text>
-<text x="702" y="384" font-size="20" font-weight="400" text-anchor="end" fill="#dce6e6">Concept view</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" role="img" aria-labelledby="title desc">
+<title id="title">Hydraulics selective battery pusher isometric cover</title>
+<desc id="desc">Architectural isometric illustration of a water-hydraulic overhead-boom battery pusher standing inside its 25 by 25 cm device box, reaching out over a 60-degree taped testing wedge with four upright 9-volt batteries along the start tape and a 10 by 10 cm goal zone on the finish tape.</desc>
+<defs>
+  <radialGradient id="glow" cx="52%" cy="50%" r="48%">
+    <stop offset="0%" stop-color="#133a4a"/>
+    <stop offset="55%" stop-color="#0a1f2e"/>
+    <stop offset="100%" stop-color="#071522"/>
+  </radialGradient>
+  <linearGradient id="ply-top" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#d7b483"/>
+    <stop offset="100%" stop-color="#a88153"/>
+  </linearGradient>
+  <linearGradient id="ply-side" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8c6841"/>
+    <stop offset="100%" stop-color="#6b4d2e"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#e3eef0"/>
+    <stop offset="50%" stop-color="#9cb5bd"/>
+    <stop offset="100%" stop-color="#536d76"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#52d6e0" stop-opacity="0.88"/>
+    <stop offset="50%" stop-color="#28a8b8" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#7cecf3" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="petg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#2c6f7a"/>
+    <stop offset="100%" stop-color="#17444d"/>
+  </linearGradient>
+  <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#d89259"/>
+    <stop offset="55%" stop-color="#b46936"/>
+    <stop offset="100%" stop-color="#8a4c22"/>
+  </linearGradient>
+  <linearGradient id="topfade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#071522" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#071522" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="botfade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#071522" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#071522" stop-opacity="1"/>
+  </linearGradient>
+</defs>
+
+<!-- Full-bleed midnight navy backdrop -->
+<rect width="612" height="792" fill="url(#glow)"/>
+
+<!-- Subtle isometric blueprint grid lines across center band -->
+<g stroke="#1a4759" stroke-width="0.7" opacity="0.45">
+  <path d="M-40 480 L300 280 M-10 530 L380 300 M30 575 L460 320 M90 610 L540 345 M170 630 L620 365 M270 638 L660 408"/>
+  <path d="M60 350 L560 640 M120 315 L620 605 M190 285 L660 558 M270 265 L670 495 M20 400 L490 672"/>
+</g>
+
+<!-- Testing board surface (isometric diamond) -->
+<polygon points="306,274 584,434 306,594 28,434" fill="#0c2331" stroke="#255769" stroke-width="1.5"/>
+
+<!-- Taped 60-degree wedge OUTSIDE device box (origin at front midpoint 262,438) -->
+<polygon points="262,438 358,314 484,412" fill="#123d4a" fill-opacity="0.55"/>
+<!-- Start tape ray (upper-right) -->
+<line x1="262" y1="438" x2="368" y2="306" stroke="#c8d9dc" stroke-width="6" stroke-linecap="round" opacity="0.78"/>
+<!-- Finish tape ray (right) -->
+<line x1="262" y1="438" x2="496" y2="410" stroke="#4cc3cf" stroke-width="6" stroke-linecap="round" opacity="0.88"/>
+
+<!-- 10x10 cm Goal box outside finish ray -->
+<polygon points="348,427 424,418 450,468 374,478" fill="#1e5c69" fill-opacity="0.55" stroke="#5ad6e2" stroke-width="2" stroke-dasharray="5 3"/>
+
+<!-- 25x25 cm Device Box tape outline (lower-left of origin) -->
+<polygon points="154,376 262,438 154,500 46,438" fill="#102c3b" stroke="#85a6ae" stroke-width="3.5"/>
+
+<!-- Plywood base sitting strictly inside 25x25 cm device box -->
+<polygon points="154,386 248,440 154,494 60,440" fill="url(#ply-top)" stroke="#5c4228" stroke-width="1.2"/>
+<polygon points="60,440 154,494 154,504 60,450" fill="url(#ply-side)" stroke="#4c3520" stroke-width="1"/>
+<polygon points="248,440 154,494 154,504 248,450" fill="#775735" stroke="#4c3520" stroke-width="1"/>
+
+<!-- Braced wooden uprights + triangular gussets -->
+<polygon points="168,424 196,440 196,348 168,332" fill="#b79162" stroke="#5a4026" stroke-width="1.2"/>
+<polygon points="196,440 210,432 210,340 196,348" fill="#89653f" stroke="#5a4026" stroke-width="1.1"/>
+<!-- Gusset triangle -->
+<polygon points="134,432 168,424 168,376" fill="#9c754b" stroke="#5a4026" stroke-width="1"/>
+<!-- Top pivot deck overhanging front edge over front midpoint (262,438) -->
+<polygon points="156,336 266,374 252,386 142,348" fill="url(#ply-top)" stroke="#5a4026" stroke-width="1.2"/>
+<polygon points="142,348 252,386 252,394 142,356" fill="url(#ply-side)" stroke="#4c3520" stroke-width="1"/>
+
+<!-- Four upright 9V batteries OUTSIDE the box along the start tape -->
+<!-- Battery 1 (near) -->
+<g transform="translate(292,384)">
+  <polygon points="0,0 14,-7 24,-1 10,6" fill="#3a4449"/>
+  <polygon points="0,0 10,6 10,34 0,28" fill="#182026" stroke="#3c4b52" stroke-width="0.9"/>
+  <polygon points="10,6 24,-1 24,27 10,34" fill="#232f37" stroke="#3c4b52" stroke-width="0.9"/>
+  <polygon points="0,0 10,6 10,16 0,10" fill="url(#copper)"/>
+  <polygon points="10,6 24,-1 24,9 10,16" fill="#a85e2e"/>
+  <circle cx="8" cy="-1" r="2.2" fill="#b8c7cc"/><circle cx="15" cy="-3" r="2.2" fill="#b8c7cc"/>
+</g>
+<!-- Battery 2 (marked unmovable - highlighted ring on tape) -->
+<ellipse cx="326" cy="378" rx="18" ry="10" fill="none" stroke="#df9d43" stroke-width="2" stroke-dasharray="4 3"/>
+<g transform="translate(314,352)">
+  <polygon points="0,0 14,-7 24,-1 10,6" fill="#3a4449"/>
+  <polygon points="0,0 10,6 10,34 0,28" fill="#182026" stroke="#df9d43" stroke-width="1.2"/>
+  <polygon points="10,6 24,-1 24,27 10,34" fill="#232f37" stroke="#df9d43" stroke-width="1.2"/>
+  <polygon points="0,0 10,6 10,16 0,10" fill="url(#copper)"/>
+  <polygon points="10,6 24,-1 24,9 10,16" fill="#a85e2e"/>
+  <circle cx="8" cy="-1" r="2.2" fill="#b8c7cc"/><circle cx="15" cy="-3" r="2.2" fill="#b8c7cc"/>
+</g>
+<!-- Battery 3 (target being approached cleanly from behind) -->
+<g transform="translate(338,322)">
+  <polygon points="0,0 14,-7 24,-1 10,6" fill="#3a4449"/>
+  <polygon points="0,0 10,6 10,34 0,28" fill="#182026" stroke="#53c9d4" stroke-width="1.1"/>
+  <polygon points="10,6 24,-1 24,27 10,34" fill="#232f37" stroke="#53c9d4" stroke-width="1.1"/>
+  <polygon points="0,0 10,6 10,16 0,10" fill="url(#copper)"/>
+  <polygon points="10,6 24,-1 24,9 10,16" fill="#a85e2e"/>
+  <circle cx="8" cy="-1" r="2.2" fill="#b8c7cc"/><circle cx="15" cy="-3" r="2.2" fill="#b8c7cc"/>
+</g>
+<!-- Battery 4 (far) -->
+<g transform="translate(362,294)">
+  <polygon points="0,0 13,-6 22,-1 9,5" fill="#3a4449"/>
+  <polygon points="0,0 9,5 9,31 0,26" fill="#182026" stroke="#3c4b52" stroke-width="0.9"/>
+  <polygon points="9,5 22,-1 22,25 9,31" fill="#232f37" stroke="#3c4b52" stroke-width="0.9"/>
+  <polygon points="0,0 9,5 9,14 0,9" fill="url(#copper)"/>
+  <polygon points="9,5 22,-1 22,8 9,14" fill="#a85e2e"/>
+</g>
+
+<!-- Vertical M6 main pivot shaft centered over front midpoint -->
+<rect x="252" y="346" width="12" height="36" rx="4" fill="url(#steel)" stroke="#1a2f38" stroke-width="1"/>
+<ellipse cx="258" cy="346" rx="10" ry="5" fill="#d9e7ea" stroke="#28424d" stroke-width="1.2"/>
+
+<!-- Overhead pivoting twin-rod boom extending smoothly over the start tape -->
+<g>
+  <!-- Rear 3D-printed end block -->
+  <polygon points="212,352 232,340 246,348 226,360" fill="url(#petg)" stroke="#5fc4cf" stroke-width="0.9"/>
+  <polygon points="212,352 226,360 226,374 212,366" fill="#133840"/>
+  <!-- Twin parallel polished steel rods -->
+  <line x1="226" y1="358" x2="412" y2="274" stroke="url(#steel)" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="238" y1="364" x2="424" y2="280" stroke="url(#steel)" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Front 3D-printed end block -->
+  <polygon points="404,274 422,265 436,273 418,282" fill="url(#petg)" stroke="#5fc4cf" stroke-width="0.9"/>
+  <polygon points="404,274 418,282 418,295 404,287" fill="#133840"/>
+  <polygon points="418,282 436,273 436,286 418,295" fill="#1c515c"/>
+  <!-- Sliding PETG carriage riding on twin rods behind Battery 3 -->
+  <polygon points="316,313 340,302 358,312 334,323" fill="url(#petg)" stroke="#7cecf3" stroke-width="1.2"/>
+  <polygon points="316,313 334,323 334,339 316,329" fill="#143c45"/>
+  <polygon points="334,323 358,312 358,328 334,339" fill="#1f5a66"/>
+  <!-- Slender vertical pusher finger descending to lower side of Battery 3 -->
+  <rect x="331" y="334" width="7" height="46" rx="3" fill="#2c7a86" stroke="#7cecf3" stroke-width="0.9"/>
+</g>
+
+<!-- Mounted water-filled actuator syringe along top of boom -->
+<g transform="translate(242,326) rotate(-24)">
+  <rect x="0" y="0" width="62" height="14" rx="3" fill="#c7eef2" fill-opacity="0.28" stroke="#9beaf0" stroke-width="1.2"/>
+  <rect x="4" y="2.5" width="38" height="9" rx="1.5" fill="url(#water)"/>
+  <rect x="40" y="1.5" width="6" height="11" fill="#1b2d36"/>
+  <line x1="46" y1="7" x2="74" y2="7" stroke="#d4edf0" stroke-width="3"/>
+</g>
+
+<!-- Sweep actuator syringe alongside base -->
+<g transform="translate(154,394) rotate(-24)">
+  <rect x="0" y="0" width="58" height="14" rx="3" fill="#c7eef2" fill-opacity="0.28" stroke="#9beaf0" stroke-width="1.2"/>
+  <rect x="4" y="2.5" width="34" height="9" rx="1.5" fill="url(#water)"/>
+  <rect x="36" y="1.5" width="6" height="11" fill="#1b2d36"/>
+  <line x1="42" y1="7" x2="68" y2="7" stroke="#d4edf0" stroke-width="3"/>
+</g>
+
+<!-- Clear flexible water-filled tubing arcing cleanly to two handheld control syringes -->
+<g fill="none" stroke-linecap="round">
+  <!-- Reach hydraulic line -->
+  <path d="M242,333 C170,350 96,465 186,542 C226,576 286,582 324,562" stroke="#53d6e2" stroke-width="6.5" opacity="0.28"/>
+  <path d="M242,333 C170,350 96,465 186,542 C226,576 286,582 324,562" stroke="#8ff2f8" stroke-width="2.5" opacity="0.9"/>
+  <!-- Sweep hydraulic line -->
+  <path d="M154,401 C104,458 122,554 226,588 C278,604 334,598 370,578" stroke="#53d6e2" stroke-width="6.5" opacity="0.28"/>
+  <path d="M154,401 C104,458 122,554 226,588 C278,604 334,598 370,578" stroke="#8ff2f8" stroke-width="2.5" opacity="0.9"/>
+</g>
+
+<!-- Two handheld control syringes resting in lower-right foreground -->
+<g transform="translate(324,554) rotate(-28)">
+  <rect x="0" y="0" width="76" height="18" rx="4" fill="#c7eef2" fill-opacity="0.22" stroke="#a6edf2" stroke-width="1.3"/>
+  <rect x="5" y="3" width="42" height="12" rx="2" fill="url(#water)"/>
+  <rect x="46" y="2" width="7" height="14" fill="#182830"/>
+  <line x1="53" y1="9" x2="94" y2="9" stroke="#d4edf0" stroke-width="4"/>
+  <rect x="94" y="1" width="5" height="16" rx="2" fill="#d4edf0"/>
+</g>
+<g transform="translate(368,572) rotate(-28)">
+  <rect x="0" y="0" width="76" height="18" rx="4" fill="#c7eef2" fill-opacity="0.22" stroke="#a6edf2" stroke-width="1.3"/>
+  <rect x="5" y="3" width="48" height="12" rx="2" fill="url(#water)"/>
+  <rect x="52" y="2" width="7" height="14" fill="#182830"/>
+  <line x1="59" y1="9" x2="98" y2="9" stroke="#d4edf0" stroke-width="4"/>
+  <rect x="98" y="1" width="5" height="16" rx="2" fill="#d4edf0"/>
+</g>
+
+<!-- Clean dark-navy top and bottom vignette bands guaranteeing WCAG-AAA contrast for white cover typography -->
+<rect x="0" y="0" width="612" height="225" fill="url(#topfade)"/>
+<rect x="0" y="595" width="612" height="197" fill="url(#botfade)"/>
 </svg>

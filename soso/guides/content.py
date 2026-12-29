@@ -120,12 +120,26 @@ class Content:
 
     def panel_parts(self, p):
         if isinstance(p, dict):
-            return p.get("title", p.get("heading", "")), p.get(
-                "body", p.get("text", p.get("content", ""))
+            return (
+                p.get("title", p.get("heading", "")),
+                p.get("body", p.get("text", p.get("content", ""))),
+                str(p.get("kind", "") or ""),
             )
         if isinstance(p, (list, tuple)):
-            return (p[0] if p else ""), (p[1] if len(p) > 1 else "")
-        return "", str(p)
+            return (
+                (p[0] if p else ""),
+                (p[1] if len(p) > 1 else ""),
+                (str(p[2]) if len(p) > 2 and p[2] else ""),
+            )
+        return "", str(p), ""
+
+    def panel_kind(self, p):
+        kind = str(p[2]).strip().lower() if len(p) > 2 and p[2] else ""
+        if kind:
+            return kind
+        if str(p[0]).lower().startswith("worked"):
+            return "worked"
+        return ""
 
     def equations(self, d, index):
         if getattr(d, "layout", None) is not None:
@@ -144,10 +158,15 @@ class Content:
 
     def numbered_steps(self, p):
         heading = str(p[0]).lower()
-        if heading in (
-            "questions",
-            "answers",
-            "worked example: trial sequence",
+        kind = self.panel_kind(p)
+        if (
+            kind == "steps"
+            or heading
+            in (
+                "questions",
+                "answers",
+                "worked example: trial sequence",
+            )
         ) and isinstance(p[1], list):
             return p[1]
         # Only the authored construction panels; decimal values are not list markers.
@@ -197,14 +216,35 @@ class Content:
             if steps
             else self.paras(p[1])
         )
-        return (
+        kind = self.panel_kind(p)
+        badges = {
+            "safety": "Safety",
+            "rule": "Rule check",
+            "print": "3D-printing note",
+            "theory": "Why it works",
+        }
+        head = (
             "<h4>"
-            + (icon("worked") if str(p[0]).lower().startswith("worked") else "")
+            + (icon("worked") if kind == "worked" else "")
             + self.body(p[0])
             + "</h4>"
             if p[0]
             else ""
-        ) + content
+        )
+        if kind == "worked":
+            return '<div class="panel-card panel-worked">' + head + content + "</div>"
+        if kind in badges:
+            return (
+                '<div class="panel-card panel-'
+                + kind
+                + '"><div class="panel-badge">'
+                + badges[kind]
+                + "</div>"
+                + head
+                + content
+                + "</div>"
+            )
+        return head + content
 
     def source_ids(self, d):
         ids = []

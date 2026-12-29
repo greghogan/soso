@@ -6,12 +6,17 @@
 \setsansfont{DejaVu Sans}[Scale=0.92,Ligatures=TeX]
 \setmathfont{DejaVu Math TeX Gyre}
 \newfontfamily\cipherface{DejaVu Sans Mono}[Scale=0.95,Ligatures=NoCommon]
-\usepackage{graphicx,xcolor,tikz,contour,ragged2e,enumitem,booktabs,longtable,array,tabularx,multicol,needspace,titlesec,fancyhdr,hyperref}
+\usepackage{graphicx,xcolor,tikz,contour,ragged2e,enumitem,booktabs,longtable,array,tabularx,multicol,needspace,titlesec,fancyhdr,hyperref,colortbl,tcolorbox}
+\tcbuselibrary{breakable,skins}
 \contourlength{0.45pt}
 \definecolor{Ink}{HTML}{17313C}
 \definecolor{Teal}{HTML}{087D89}
 \definecolor{Gold}{HTML}{A96D16}
 \definecolor{Pale}{HTML}{EDF5F5}
+\definecolor{PaleSoft}{HTML}{F5FAFA}
+\definecolor{WarmBg}{HTML}{FDF8F0}
+\definecolor{SlateBg}{HTML}{F3F6F8}
+\definecolor{RuleLine}{HTML}{C6D8DC}
 \definecolor{Navy}{HTML}{071522}
 \definecolor{Muted}{HTML}{536773}
 \color{Ink}
@@ -74,14 +79,43 @@ Compare your reasoning with the answer, not just your final words or number. Rev
 \fancyhead[R]{\sffamily\fontsize{7.2}{9}\selectfont\color{Muted}\parbox[b]{.61\textwidth}{\raggedleft\nouppercase{\leftmark}}}
 \fancyfoot[R]{\sffamily\fontsize{8}{10}\selectfont\color{Muted}\thepage}
 \renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}
-\newcommand{\lesson}[3]{\Needspace{105pt}\subsection{#2}\hypertarget{lesson:#1}{}\label{lesson:#1}{\sffamily\small\color{Teal}#3}\par\nobreak\smallskip}
-\newcommand{\subhead}[1]{\par\Needspace{48pt}{\sffamily\fontsize{10.5}{13}\selectfont\bfseries #1}\par\nobreak}
+\newcommand{\lesson}[3]{\Needspace{95pt}\subsection{#2}\hypertarget{lesson:#1}{}\label{lesson:#1}{\sffamily\small\color{Teal}#3}\par\nobreak\smallskip}
+\newcommand{\subhead}[1]{\par\Needspace{44pt}{\sffamily\fontsize{10.5}{13}\selectfont\bfseries #1}\par\nobreak}
 \newcommand{\captiontext}[1]{\par\nobreak\vspace{3pt}{\sffamily\fontsize{9}{11.5}\selectfont\color{Muted}\RaggedRight #1\par}\smallskip}
-\newcommand{\checkquestion}[1]{\par\Needspace{50pt}\smallskip\learningcue{think}{Think it through}\quad #1\par\nobreak\smallskip}
-\newcommand{\chapterlabel}[1]{\Needspace{180pt}\section{#1}}
+\newcommand{\checkquestion}[1]{\learningcue{think}{Think it through}\quad #1\par\nobreak\smallskip}
+\newcommand{\chapterlabel}[1]{\Needspace{150pt}\section{#1}}
 \setcounter{secnumdepth}{0}
 
-\newcommand{\workedhead}[1]{\par\Needspace{55pt}\learningcue{worked}{#1}\par\nobreak}
+\newcommand{\workedhead}[1]{{\learningcue{worked}{#1}}\par\nobreak\vspace{3pt}}
+
+% Breakable, monochrome-safe semantic cards for worked reasoning, checks, and build callouts.
+\newtcolorbox{workedbox}{
+  enhanced,breakable,
+  colback=PaleSoft,colframe=RuleLine,boxrule=0.45pt,
+  borderline west={2.4pt}{0pt}{Teal},
+  arc=1.5pt,outer arc=1.5pt,
+  left=9pt,right=9pt,top=6.5pt,bottom=6.5pt,
+  before skip=7pt,after skip=7pt,
+  before upper={\RaggedRight\setlength{\parskip}{4pt plus1pt minus1pt}}
+}
+\newtcolorbox{thinkbox}{
+  enhanced,breakable,
+  colback=PaleSoft,colframe=RuleLine,boxrule=0.45pt,
+  borderline west={2.2pt}{0pt}{Teal},
+  arc=1.5pt,outer arc=1.5pt,
+  left=9pt,right=9pt,top=6.5pt,bottom=6.5pt,
+  before skip=8pt,after skip=8pt,
+  before upper={\RaggedRight\setlength{\parskip}{4pt plus1pt minus1pt}}
+}
+\newtcolorbox{calloutbox}[3]{
+  enhanced,breakable,
+  colback=#2,colframe=RuleLine,boxrule=0.45pt,
+  borderline west={2.4pt}{0pt}{#1},
+  arc=1.5pt,outer arc=1.5pt,
+  left=9pt,right=9pt,top=6.5pt,bottom=6.5pt,
+  before skip=7pt,after skip=7pt,
+  before upper={\RaggedRight\setlength{\parskip}{4pt plus1pt minus1pt}{\sffamily\fontsize{7.5}{9}\selectfont\bfseries\color{#1}\MakeUppercase{#3}}\par\nobreak\vspace{2pt}}
+}
 
 % Measure unbreakable diagram/text rows rather than guessing their height.
 % Argument 1 reserves heading space; argument 2 is the heading; argument 3 the row.

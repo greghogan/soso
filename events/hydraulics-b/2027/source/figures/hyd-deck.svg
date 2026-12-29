@@ -1,23 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 244" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
-<rect x="0" y="0" width="800" height="244" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
-<line x1="33" y1="200" x2="765" y2="200" stroke="#20363b" stroke-width="3" />
-<rect x="60" y="182" width="296" height="18" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
-<rect x="151" y="98" width="35" height="84" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
-<rect x="317" y="98" width="28" height="84" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
-<rect x="126" y="90" width="248" height="12" fill="#c8bfac" stroke="#20363b" stroke-width="2" rx="0" />
-<rect x="321" y="69" width="319" height="20" fill="#d9eaed" stroke="#20363b" stroke-width="2" rx="0" />
-<line x1="342" y1="53" x2="342" y2="105" stroke="#20363b" stroke-width="4" />
-<rect x="611" y="53" width="33" height="16" fill="#f6f4ee" stroke="#20363b" stroke-width="2" rx="0" />
-<line x1="627" y1="68" x2="627" y2="190" stroke="#20363b" stroke-width="7" />
-<rect x="661" y="140" width="26" height="59" fill="#d6bb9a" stroke="#20363b" stroke-width="2" rx="0" />
-<rect x="671" y="134" width="9" height="6" fill="#d6bb9a" stroke="#20363b" stroke-width="2" rx="0" />
-<text x="257" y="39" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Pivot</text>
-<line x1="296" y1="38" x2="340" y2="58" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="476" y="56" font-size="22" font-weight="700" text-anchor="middle" fill="#20363b">Boom and slider</text>
-<text x="478" y="140" font-size="21" font-weight="400" text-anchor="middle" fill="#20363b">Overhead clearance</text>
-<text x="478" y="170" font-size="21" font-weight="400" text-anchor="middle" fill="#20363b">≥65 mm</text>
-<text x="719" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#20363b">Tip</text>
-<line x1="700" y1="177" x2="634" y2="189" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="209" y="227" font-size="21" font-weight="700" text-anchor="middle" fill="#20363b">240 mm base</text>
-<path d="M599 93V196M592 100L599 93L606 100M592 189L599 196L606 189" stroke="#006d70" stroke-width="2" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 278" font-family="DejaVu Sans, sans-serif">
+<title>Side elevation of Hydraulics deck, overhanging pivot, twin-rod boom, and low battery contact</title>
+<desc>Side view showing the 240 mm plywood base, braced wooden uprights with triangular gussets, top deck overhanging 20 mm past the front edge with the vertical pivot centered above the front edge, twin-rod boom maintaining at least 65 mm overhead clearance, and the pusher finger contacting an upright 9-volt battery at 8 to 12 mm above the board with 6 to 8 mm floor clearance.</desc>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#17313C"/></marker>
+  <marker id="arrow-s" markerWidth="7" markerHeight="7" refX="1" refY="3.5" orient="auto"><path d="M7 0L0 3.5L7 7Z" fill="#087D89"/></marker>
+  <marker id="arrow-e" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#087D89"/></marker>
+</defs>
+<rect x="2" y="2" width="816" height="274" fill="#f4f8f8" stroke="#c0d2d4" stroke-width="1.4" rx="10"/>
+
+<!-- Testing board surface -->
+<line x1="28" y1="226" x2="792" y2="226" stroke="#17313C" stroke-width="3"/>
+
+<!-- 240 mm plywood base (x=64 to x=340 -> 276 px = 240 mm -> 1.15 px/mm) -->
+<rect x="64" y="208" width="276" height="18" fill="#d3bf9f" stroke="#17313C" stroke-width="2"/>
+<!-- Front-edge datum vertical line (x=340) -->
+<line x1="340" y1="42" x2="340" y2="256" stroke="#859fa4" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+<!-- Braced uprights + triangular gussets -->
+<rect x="148" y="114" width="32" height="94" fill="#d3bf9f" stroke="#17313C" stroke-width="2"/>
+<polygon points="104,208 148,208 148,158" fill="#c1aa86" stroke="#17313C" stroke-width="1.6"/>
+<rect x="292" y="114" width="30" height="94" fill="#d3bf9f" stroke="#17313C" stroke-width="2"/>
+<polygon points="248,208 292,208 292,158" fill="#c1aa86" stroke="#17313C" stroke-width="1.6"/>
+
+<!-- Top deck extending 20 mm BEYOND base front edge (x=340 -> x=363) -->
+<rect x="128" y="102" width="235" height="12" fill="#d3bf9f" stroke="#17313C" stroke-width="2"/>
+
+<!-- Vertical M6 pivot centered directly over base front edge (x=340) -->
+<line x1="340" y1="60" x2="340" y2="122" stroke="#17313C" stroke-width="5"/>
+<rect x="332" y="56" width="16" height="6" fill="#546b72" stroke="#17313C" stroke-width="1.2"/>
+
+<!-- Overhead boom + twin rods (overhead clearance >= 65 mm above board: y=102 to 226 -> 124 px, boom underside at y=98) -->
+<rect x="294" y="78" width="376" height="20" fill="#d4eaec" stroke="#17313C" stroke-width="2"/>
+<line x1="316" y1="70" x2="656" y2="70" stroke="#536b73" stroke-width="4"/>
+<!-- Sliding carriage & pusher finger -->
+<rect x="572" y="60" width="36" height="20" rx="2" fill="#2c6f7a" stroke="#17313C" stroke-width="1.8"/>
+<rect x="586" y="78" width="8" height="136" rx="3" fill="#17313C"/>
+
+<!-- Upright 9V battery (48.5 mm tall -> ~56 px, y=170..226) -->
+<rect x="614" y="170" width="24" height="56" rx="1.5" fill="#263238" stroke="#17313C" stroke-width="1.8"/>
+<rect x="614" y="170" width="24" height="17" fill="#c78349" stroke="#17313C" stroke-width="1.5"/>
+<rect x="620" y="164" width="5" height="6" fill="#9fb0b5" stroke="#17313C" stroke-width="1.2"/>
+<rect x="628" y="164" width="5" height="6" fill="#9fb0b5" stroke="#17313C" stroke-width="1.2"/>
+
+<!-- Overhead clearance dimension arrow -->
+<path d="M540,100V223" stroke="#087D89" stroke-width="2" marker-start="url(#arrow-s)" marker-end="url(#arrow-e)"/>
+
+<!-- Labels -->
+<g fill="#17313C">
+  <text x="278" y="42" font-size="16" font-weight="700" text-anchor="end">Vertical M6 pivot</text>
+  <text x="278" y="59" font-size="13.5" fill="#466068" text-anchor="end">Centered over base front edge</text>
+  <line x1="284" y1="46" x2="332" y2="62" stroke="#17313C" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <text x="510" y="46" font-size="16" font-weight="700" text-anchor="middle">Boom, twin 6 mm rods, and sliding carriage</text>
+
+  <text x="444" y="154" font-size="15.5" font-weight="700" text-anchor="middle" fill="#087D89">Overhead clearance</text>
+  <text x="444" y="175" font-size="15" text-anchor="middle" fill="#087D89">≥ 65 mm above board</text>
+
+  <text x="654" y="182" font-size="15" font-weight="700">9 V cell (48.5 mm)</text>
+  <text x="654" y="201" font-size="13.5" fill="#466068">Push at 8–12 mm</text>
+  <text x="654" y="219" font-size="13.5" fill="#466068">6–8 mm floor gap</text>
+  <line x1="648" y1="208" x2="600" y2="210" stroke="#17313C" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <text x="202" y="254" font-size="16" font-weight="700" text-anchor="middle">240 mm plywood base + gussets</text>
+  <text x="372" y="114" font-size="13" fill="#466068">Top deck +20 mm</text>
+</g>
 </svg>

@@ -49,3 +49,22 @@ The isolated candidate retained 17 pages. Inspected every changed page at full 9
 No apparatus was built, loaded or tested for leaks. Verify clearances with a full-size pattern. This author review covers the staged build guide. Release checks and independent review are separate.
 
 A second reviewer checked the final changed pages, calculations and model tests. No unresolved issue was reported.
+
+## Visual, language, layout, and DfAM pilot · December 19, 2026
+
+- Inherited the upgraded shared semantic card layout, rule-accurate
+  full-bleed isometric cover (`hyd-build-cover.svg`), conceptual mechanism
+  close-up (`hydraulics-mechanism.png`), repaired technical SVGs, and 9
+  rewritten shared build lessons from Hydraulics B, and rewrote the
+  Division C build overrides (`hyd-fixture`, `hydc-routing`, `hydc-dry-run`)
+  preserving all 13 canonical lesson IDs and source references.
+- Added displayed Hagen–Poiseuille scaling ($\Delta p = 128 \mu L Q / \pi D^4$),
+  hydrodynamic entrance-length ($L_e \approx 0.06\,\mathrm{Re}\,D$), and
+  narrow Luer-barb minor-loss caveats alongside tubing wall-expansion
+  trade-offs in `hydc-routing`.
+- Compiled an isolated 22-page US Letter build-guide preview in Docker under
+  `build/pilot-preview/` with zero missing glyphs or undefined references and
+  passing link/pixel-hash checks; visually inspected all 22 rendered pages
+  and re-verified every corrected SVG and bulleted card. Previously approved
+  `build/site/` outputs remain intact pending independent review, browser QA,
+  paper proofs, and physical bench testing.

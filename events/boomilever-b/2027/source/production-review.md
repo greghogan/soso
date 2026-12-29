@@ -75,3 +75,38 @@ for dark marks on each changed page. I also inspected the diagram on page
 The event’s Node checks passed. Chromium at 390 and 1280 CSS pixels
 supported keyboard submission of the new exercise with no page overflow.
 The five-trial model returned 1,260 at four full holds and 1,186.7 at three. Node checks include a threshold of 17/22 and both extreme cases. No loading or physical fit test was performed. This is an author check. It does not measure student outcomes.
+
+## Visual, language, layout, and DfAM pilot · December 19, 2026
+
+- Adopted the shared breakable monochrome-safe card components in
+  `shared/guide-style.tex` and `shared/thermo-style.css` (`workedbox`,
+  `thinkbox`, and labeled `calloutbox` cards for safety, rule checks,
+  engineering models, and 3D-printing notes) and added square-root glyph
+  mapping in `soso/guides/print_text.py`.
+- Generated and registered two new conceptual illustrations with provenance
+  recorded in `source/image-provenance.json`, `manifests/rights-inventory.json`,
+  and `manifests/raster-masters.json`: full-bleed cover `boomilever-cover.png`
+  (864 × 1152, grayscale contrast 20.1:1 top / 19.7:1 bottom against white
+  typography) and wood/joinery study `boomilever-joints.png` (1344 × 756).
+- Upgraded all five technical SVGs (`geometry-check.svg`, `force-path.svg`,
+  `failure-signs.svg`, `baseline-datums.svg`, `boom-template-failures.svg`),
+  adding explicit free-body member-force labels and clearing all text and
+  leader collisions.
+- Rewrote all 13 canonical lessons in clear student-facing language while
+  preserving canonical IDs, worksheets (`boom-trial`, `boom-decision`),
+  sources, 2027 Division B rules, and division-neutral compatibility for the
+  four lessons imported by Boomilever C (`boom-fixture`, `boom-stability`,
+  `boom-test`, `boom-revise`). Added explicit statics moment-balance and
+  Euler column-buckling derivations with worked 15 kg calculations, balsa vs.
+  basswood selection and bench-deflection stiffness testing, CA vs. PVA
+  adhesive and lap/gusset joinery guidance, and shop-only PLA jig DfAM
+  guidance linked to Print Lab models (`boom-pad-locator`,
+  `boomilever-seat-spacer`).
+- Compiled an isolated 23-page US Letter preview in Docker under
+  `build/pilot-final/` (also compiling Boomilever C to verify the four
+  imported lessons) with zero TeX diagnostics and passing link/pixel-hash
+  checks; visually inspected every rendered page. Note: `boom-template-evidence`'s
+  `Think it through` box currently lands at the top of page 18 right before
+  the worksheets (candidate for a small spacing trim on the next pass).
+  Previously approved `build/site/` outputs remain intact pending independent
+  review, browser/keyboard QA, paper proofs, and supervised bench testing.

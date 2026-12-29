@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-12-19",
+    "tool": "Google Nano Banana image generation",
+    "reference_images": [],
+    "asset": "events/boomilever-b/2027/assets/illustrations/boomilever-cover.png",
+    "purpose": "Boomilever B build-guide full-bleed cover illustrating a solid-wood cantilever truss, wall mounting bolt, lower bearing pads, loading block, and hanging chain.",
+    "prompt_summary": "Photorealistic studio engineering illustration of an ultralight solid balsa/basswood triangular cantilever truss on a dark steel test wall with upper mounting bolt, lower wooden bearing pads, square loading block, chain, and bucket on a deep midnight-navy background with clean dark top/bottom text zones. No text or labels.",
+    "limitations": "Conceptual cover illustration, not a scaled build pattern or certified competition design. Top-chord angle under load is schematic.",
+    "review": "Visually inspected at full resolution. Solid wood only (no metal brackets/plastic on truss), clean wall contact and chain alignment, zero text, high contrast dark zones for white cover typography."
+  },
+  {
+    "date": "2026-12-19",
+    "tool": "Google Nano Banana image generation",
+    "reference_images": [],
+    "asset": "events/boomilever-b/2027/assets/illustrations/boomilever-joints.png",
+    "purpose": "Boomilever wood-selection and joinery study showing a gusseted lap joint, straight-grain vs cross-grain fracture, and parallel loading-block seat rails.",
+    "prompt_summary": "Studio engineering illustration on light drafting paper showing three solid-wood Boomilever studies side-by-side: gusseted lap joint with neat fillets, straight-grain flex vs diagonal cross-grain break, and twin parallel basswood seat rails with square loading block and chain. No text or labels.",
+    "limitations": "Conceptual joinery and grain illustration, not measured strength data or an official template.",
+    "review": "Visually inspected at full resolution. All three wood studies are physically grounded with crisp wood grain and grayscale legibility, zero text."
+  }
+]

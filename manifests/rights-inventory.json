@@ -13,7 +13,7 @@
       "sha256": "57c0f5fc16d58f25c59291b3c4108e4719de1c4c6617864123d0ae849ae9bfd1",
       "kind": "micrograph",
       "review_status": "third_party_license_verified",
-      "creator": "Y. Li, L. Lu and J. Li, O. Im et al., A. Nieto-Claudín et al., X. Chen et al.",
+      "creator": "Y. Li, L. Lu and J. Li, O. Im et al., A. Nieto-Claud\u00edn et al., X. Chen et al.",
       "title": "Four vertebrate blood smears at the same scale",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -28,9 +28,9 @@
         "https://doi.org/10.1093/conphys/coab019",
         "https://doi.org/10.7717/peerj.13915/fig-1"
       ],
-      "modifications": "Four approximately 28 × 20 µm crops arranged at constant scale with calibrated 10 µm bars, labels and credits. Component records give the original sources, pixel bounds and checksums.",
+      "modifications": "Four approximately 28 \u00d7 20 \u00b5m crops arranged at constant scale with calibrated 10 \u00b5m bars, labels and credits. Component records give the original sources, pixel bounds and checksums.",
       "reviewed": "2026-11-30",
-      "visual_review": "Four published peripheral blood smears. Duck and frog use Wright–Giemsa, tortoise modified Wright–Giemsa, human Giemsa and Wright.",
+      "visual_review": "Four published peripheral blood smears. Duck and frog use Wright\u2013Giemsa, tortoise modified Wright\u2013Giemsa, human Giemsa and Wright.",
       "release_gate": "Preserve panel labels, separate source links and scale.",
       "components": [
         {
@@ -52,7 +52,7 @@
             "https://doi.org/10.1007/s12013-016-0755-4",
             "https://creativecommons.org/licenses/by/4.0/"
           ],
-          "modifications": "Cropped an approximately 28 × 20 µm field at embedded-figure pixel bounds (35.0, 84.0, 387.8, 336.0) and resampled without changing aspect ratio. Replotted the 10 µm bar below the crop from the source bar, about 126 source pixels. No retouching or color adjustment.",
+          "modifications": "Cropped an approximately 28 \u00d7 20 \u00b5m field at embedded-figure pixel bounds (35.0, 84.0, 387.8, 336.0) and resampled without changing aspect ratio. Replotted the 10 \u00b5m bar below the crop from the source bar, about 126 source pixels. No retouching or color adjustment.",
           "reviewed": "2026-11-30",
           "visual_review": "Giemsa and Wright stain. Human control. The mature red cells have pale centers and no nuclei."
         },
@@ -75,15 +75,15 @@
             "https://doi.org/10.1371/journal.pone.0334942.g001",
             "https://creativecommons.org/licenses/by/4.0/"
           ],
-          "modifications": "Cropped an approximately 28 × 20 µm field at embedded-figure pixel bounds (52.0, 115.0, 768.8, 627.0) and resampled without changing aspect ratio. Replotted the 10 µm bar below the crop from the source bar, about 256 source pixels. No retouching or color adjustment.",
+          "modifications": "Cropped an approximately 28 \u00d7 20 \u00b5m field at embedded-figure pixel bounds (52.0, 115.0, 768.8, 627.0) and resampled without changing aspect ratio. Replotted the 10 \u00b5m bar below the crop from the source bar, about 256 source pixels. No retouching or color adjustment.",
           "reviewed": "2026-11-30",
-          "visual_review": "Wright–Giemsa stain. Eastern spot-billed duck. Oval red cells surround the arrowed white cell."
+          "visual_review": "Wright\u2013Giemsa stain. Eastern spot-billed duck. Oval red cells surround the arrowed white cell."
         },
         {
           "id": "forensics-blood-tortoise",
           "kind": "micrograph",
           "review_status": "third_party_license_verified",
-          "creator": "Ainoa Nieto-Claudín, Julie L. Palmer, Fernando Esperón and Sharon L. Deem",
+          "creator": "Ainoa Nieto-Claud\u00edn, Julie L. Palmer, Fernando Esper\u00f3n and Sharon L. Deem",
           "title": "Haematology and plasma biochemistry reference intervals for the critically endangered western Santa Cruz Galapagos tortoise (Chelonoidis porteri), Figure 2a",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -98,9 +98,9 @@
             "https://doi.org/10.1093/conphys/coab019",
             "https://creativecommons.org/licenses/by/4.0/"
           ],
-          "modifications": "Cropped an approximately 28 × 20 µm field at embedded-figure pixel bounds (200.0, 149.0, 440.8, 321.0) and resampled without changing aspect ratio. Replotted the 10 µm bar below the crop from the source bar, about 86 source pixels. No retouching or color adjustment.",
+          "modifications": "Cropped an approximately 28 \u00d7 20 \u00b5m field at embedded-figure pixel bounds (200.0, 149.0, 440.8, 321.0) and resampled without changing aspect ratio. Replotted the 10 \u00b5m bar below the crop from the source bar, about 86 source pixels. No retouching or color adjustment.",
           "reviewed": "2026-11-30",
-          "visual_review": "modified Wright–Giemsa stain. Western Santa Cruz Galápagos tortoise. The violet nuclei look round inside oval red cells."
+          "visual_review": "modified Wright\u2013Giemsa stain. Western Santa Cruz Gal\u00e1pagos tortoise. The violet nuclei look round inside oval red cells."
         },
         {
           "id": "forensics-blood-frog",
@@ -121,9 +121,9 @@
             "https://doi.org/10.7717/peerj.13915/fig-1",
             "https://creativecommons.org/licenses/by/4.0/"
           ],
-          "modifications": "Cropped an approximately 28 × 20 µm field at embedded-figure pixel bounds (12.0, 10.0, 726.0, 520.0) and resampled without changing aspect ratio. Replotted the 10 µm bar below the crop from the source bar, about 255 source pixels. No retouching or color adjustment.",
+          "modifications": "Cropped an approximately 28 \u00d7 20 \u00b5m field at embedded-figure pixel bounds (12.0, 10.0, 726.0, 520.0) and resampled without changing aspect ratio. Replotted the 10 \u00b5m bar below the crop from the source bar, about 255 source pixels. No retouching or color adjustment.",
           "reviewed": "2026-11-30",
-          "visual_review": "Wright–Giemsa stain. Tiger frog. The arrow points to a mature oval red cell with a visible nucleus."
+          "visual_review": "Wright\u2013Giemsa stain. Tiger frog. The arrow points to a mature oval red cell with a visible nucleus."
         }
       ]
     },
@@ -151,9 +151,9 @@
         "https://doi.org/10.1021/acs.cgd.3c01035",
         "https://creativecommons.org/licenses/by/4.0/"
       ],
-      "modifications": "Cropped the instrument footer and added a 20 µm scale bar using the TIFF pixel pitch. Original horizontal field and image samples preserved.",
+      "modifications": "Cropped the instrument footer and added a 20 \u00b5m scale bar using the TIFF pixel pitch. Original horizontal field and image samples preserved.",
       "reviewed": "2026-11-30",
-      "visual_review": "Uncrystallized 1,000× SEM view with a 127 µm horizontal field. Bat species and hair grades unreported.",
+      "visual_review": "Uncrystallized 1,000\u00d7 SEM view with a 127 \u00b5m horizontal field. Bat species and hair grades unreported.",
       "release_gate": "Retain separate creator credits, data link and scale. Preserve equal widths when presenting the pair."
     },
     {
@@ -180,9 +180,9 @@
         "https://doi.org/10.1021/acs.cgd.3c01035",
         "https://creativecommons.org/licenses/by/4.0/"
       ],
-      "modifications": "Cropped the instrument footer and added a 20 µm scale bar using the TIFF pixel pitch. Original horizontal field and image samples preserved.",
+      "modifications": "Cropped the instrument footer and added a 20 \u00b5m scale bar using the TIFF pixel pitch. Original horizontal field and image samples preserved.",
       "reviewed": "2026-11-30",
-      "visual_review": "Uncrystallized 1,000× SEM view with a 127 µm horizontal field. Bat species and hair grades unreported.",
+      "visual_review": "Uncrystallized 1,000\u00d7 SEM view with a 127 \u00b5m horizontal field. Bat species and hair grades unreported.",
       "release_gate": "Retain separate creator credits, data link and scale. Preserve equal widths when presenting the pair."
     },
     {
@@ -209,7 +209,7 @@
       ],
       "modifications": "Exact shared publisher PNG retained. Forensics C shows the full figure and directs attention to the cow C and horse D panels.",
       "reviewed": "2026-11-30",
-      "visual_review": "Full Figure 3 with shared 62.5 µm bar from A. Cow C and horse D show contrasting medullary widths.",
+      "visual_review": "Full Figure 3 with shared 62.5 \u00b5m bar from A. Cow C and horse D show contrasting medullary widths.",
       "release_gate": "Retain the image credit and source link."
     },
     {
@@ -236,7 +236,7 @@
       ],
       "modifications": "Exact PMC JPG preserved. The print copy expands the grayscale samples into equal RGB channels to match the embedded color profile. The full figure is shown at proportional scale.",
       "reviewed": "2026-11-30",
-      "visual_review": "Complete plate with own 20, 25 and 50 µm scale bars across the turtle, little penguin and platypus panels.",
+      "visual_review": "Complete plate with own 20, 25 and 50 \u00b5m scale bars across the turtle, little penguin and platypus panels.",
       "release_gate": "Retain the image credit and source link."
     },
     {
@@ -263,7 +263,7 @@
       ],
       "modifications": "Full publisher PNG retained. Print adds a crop of dog H and cat I beside the unaltered full figure.",
       "reviewed": "2026-11-30",
-      "visual_review": "Full Figure 3 with 62.5 µm shared scale. H and I are mounted dog and cat hairs.",
+      "visual_review": "Full Figure 3 with 62.5 \u00b5m shared scale. H and I are mounted dog and cat hairs.",
       "release_gate": "Retain the image credit and source link."
     },
     {
@@ -290,7 +290,7 @@
       ],
       "modifications": "Exact source retained unchanged. Displayed with proportional scaling.",
       "reviewed": "2026-11-30",
-      "visual_review": "Human hair surface SEM, overlapping cuticle edges; 50 µm scale.",
+      "visual_review": "Human hair surface SEM, overlapping cuticle edges; 50 \u00b5m scale.",
       "release_gate": "Retain the image credit and source link."
     },
     {
@@ -317,7 +317,7 @@
       ],
       "modifications": "Exact source retained unchanged. Displayed with proportional scaling.",
       "reviewed": "2026-11-30",
-      "visual_review": "High-magnification cotton fiber surface with 5 µm scale.",
+      "visual_review": "High-magnification cotton fiber surface with 5 \u00b5m scale.",
       "release_gate": "Retain the image credit and source link."
     },
     {
@@ -371,7 +371,7 @@
       ],
       "modifications": "Exact source retained unchanged. Displayed with proportional scaling.",
       "reviewed": "2026-11-30",
-      "visual_review": "Relatively smooth polyester fiber in electron view with 18 µm scale.",
+      "visual_review": "Relatively smooth polyester fiber in electron view with 18 \u00b5m scale.",
       "release_gate": "Retain the image credit and source link."
     },
     {
@@ -380,7 +380,7 @@
       "sha256": "bf9b73273f4d599f5bdb81639eb6f46b6dd9c538b1ac2339a467d14d2ba0fea8",
       "kind": "micrograph",
       "review_status": "third_party_license_verified",
-      "creator": "Mikael Häggström, M.D.",
+      "creator": "Mikael H\u00e4ggstr\u00f6m, M.D.",
       "title": "Cross-section histology of small intestinal villi of the terminal ileum",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -407,7 +407,7 @@
       "sha256": "cdcbdb161d73c9c79197c7bad97a099ab78f40d03567a039d21c5281de7c612e",
       "kind": "micrograph",
       "review_status": "third_party_license_verified",
-      "creator": "Mikael Häggström, M.D.",
+      "creator": "Mikael H\u00e4ggstr\u00f6m, M.D.",
       "title": "Histology of a normal colonic mucosal epithelium",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -489,7 +489,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA and T. M. Brown (STScI)",
-      "title": "Young and Old Stars Found in Andromeda’s Halo",
+      "title": "Young and Old Stars Found in Andromeda\u2019s Halo",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/opo0315a/",
@@ -506,7 +506,7 @@
       ],
       "modifications": "Release JPEG retained unchanged. Scaled in the guide.",
       "reviewed": "2026-11-29",
-      "visual_review": "Deep, small ACS field resolves stars and background galaxies in Andromeda’s halo.",
+      "visual_review": "Deep, small ACS field resolves stars and background galaxies in Andromeda\u2019s halo.",
       "release_gate": "Retain full credit, source link and license."
     },
     {
@@ -516,7 +516,7 @@
       "kind": "scientific figure",
       "review_status": "third_party_license_verified",
       "creator": "G. Zullo et al. (2026), A&A 709, A212, Figure 8",
-      "title": "Observed near-infrared color–magnitude diagram of Terzan 5",
+      "title": "Observed near-infrared color\u2013magnitude diagram of Terzan 5",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://doi.org/10.1051/0004-6361/202659349",
@@ -530,7 +530,7 @@
       ],
       "modifications": "Figure 8 image extracted from page 11 of the publisher PDF. Both panels are retained and the image is scaled in the guide.",
       "reviewed": "2026-11-29",
-      "visual_review": "Original measured color–magnitude diagram and two fitted model curves. Text describes selection regions by position for grayscale.",
+      "visual_review": "Original measured color\u2013magnitude diagram and two fitted model curves. Text describes selection regions by position for grayscale.",
       "release_gate": "Retain article and Figure 8 citation and CC BY attribution."
     },
     {
@@ -2670,7 +2670,7 @@
       ],
       "scope_note": "Individual source license and visible subject reviewed; see event provenance.",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Diadem_urchins.jpg",
-      "description": "A bunch of diadem sea urchins : those with an orange circle are Diadema setosum, those with only blue patterns are Diadema savignyi.",
+      "description": "A bunch of diadem sea urchins\u00a0: those with an orange circle are Diadema setosum, those with only blue patterns are Diadema savignyi.",
       "title": "Recognize a group of urchins",
       "width": 5616,
       "height": 3744,
@@ -2728,7 +2728,7 @@
       "scope_note": "Individual source license and visible subject reviewed; see event provenance.",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Algas_%28Dictyota_dichotoma%29%2C_isla_de_Mouro%2C_Santander%2C_Espa%C3%B1a%2C_2019-08-14%2C_DD_26.jpg",
       "description": "Seaweed (Dictyota dichotoma), Mouro Island, Santander, Spain",
-      "title": "File:Algas (Dictyota dichotoma), isla de Mouro, Santander, España, 2019-08-14, DD 26.jpg",
+      "title": "File:Algas (Dictyota dichotoma), isla de Mouro, Santander, Espa\u00f1a, 2019-08-14, DD 26.jpg",
       "width": 1639,
       "height": 2458,
       "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Algas_%28Dictyota_dichotoma%29%2C_isla_de_Mouro%2C_Santander%2C_Espa%C3%B1a%2C_2019-08-14%2C_DD_26.jpg/960px-Algas_%28Dictyota_dichotoma%29%2C_isla_de_Mouro%2C_Santander%2C_Espa%C3%B1a%2C_2019-08-14%2C_DD_26.jpg",
@@ -2785,7 +2785,7 @@
       "evidence": [],
       "scope_note": "Individual source license and visible subject reviewed; see event provenance.",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg",
-      "description": "Acropora hemprichii, Ras Katy, Sharm el-Sheikh, Red Sea, Egypt. This species of acroporid coral is found in shallow reefs in marine environments, occurs at depths of 3 to 15 m (9.8 to 49.2 ft), and lives for between 13 and 24 years. The species is listed as vulnerable on the IUCN Red List, and has a decreasing population. It's found in colonies of densely-packed branches, which are flat or upward-facing, are often more than 2 m (6.6 ft) wide, and can exist without the presence of any other species. Acropora hemprichii is common but only found in a small area; the Gulf of Aden, the Red Sea, the Philippines, and the Indian Ocean. The guy in the top right corner is a blackside hawkfish (Paracirrhites forsteri) and the two guys hidding in the coral are yellow chromis (Chromis analis).",
+      "description": "Acropora hemprichii, Ras Katy, Sharm el-Sheikh, Red Sea, Egypt. This species of acroporid coral is found in shallow reefs in marine environments, occurs at depths of 3 to 15\u00a0m (9.8 to 49.2\u00a0ft), and lives for between 13 and 24 years. The species is listed as vulnerable on the IUCN Red List, and has a decreasing population. It's found in colonies of densely-packed branches, which are flat or upward-facing, are often more than 2\u00a0m (6.6\u00a0ft) wide, and can exist without the presence of any other species. Acropora hemprichii is common but only found in a small area; the Gulf of Aden, the Red Sea, the Philippines, and the Indian Ocean. The guy in the top right corner is a blackside hawkfish (Paracirrhites forsteri) and the two guys hidding in the coral are yellow chromis (Chromis analis).",
       "title": "File:Coral (Acropora hemprichii), Ras Katy, Sharm el-Sheij, Egipto, 2022-03-26, DD 108.jpg",
       "width": 4322,
       "height": 4322,
@@ -2841,8 +2841,8 @@
       "evidence": [],
       "scope_note": "Individual source license and visible subject reviewed; see event provenance.",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Loro_barbazul_%28Scarus_ghobban%29%2C_La_Paz%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-20%2C_DD_55.jpg",
-      "description": "Blue-barred parrotfish (Scarus ghobban), La Paz, Baja California, Mexico. Scarus ghobban grows to approximately 46 centimetres (18 in) and can live up to 13 years. It's widespread throughout the Indo-Pacific, known from East Africa to Indonesia. Like all other parrotfishes, their teeth grow continuously and they feed on coral, rock or seagrasses. After they digest the edible portions from the rock, they excrete it as sand, helping create small islands and the sandy beaches. The humphead parrotfish can produce on average 250 grains (0.57 oz) of sand per day.",
-      "title": "File:Loro barbazul (Scarus ghobban), La Paz, Baja California, México, 2024-12-20, DD 55.jpg",
+      "description": "Blue-barred parrotfish (Scarus ghobban), La Paz, Baja California, Mexico. Scarus ghobban grows to approximately 46 centimetres (18\u00a0in) and can live up to 13 years. It's widespread throughout the Indo-Pacific, known from East Africa to Indonesia. Like all other parrotfishes, their teeth grow continuously and they feed on coral, rock or seagrasses. After they digest the edible portions from the rock, they excrete it as sand, helping create small islands and the sandy beaches. The humphead parrotfish can produce on average 250 grains (0.57\u00a0oz) of sand per day.",
+      "title": "File:Loro barbazul (Scarus ghobban), La Paz, Baja California, M\u00e9xico, 2024-12-20, DD 55.jpg",
       "width": 4917,
       "height": 3278,
       "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Loro_barbazul_%28Scarus_ghobban%29%2C_La_Paz%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-20%2C_DD_55.jpg/960px-Loro_barbazul_%28Scarus_ghobban%29%2C_La_Paz%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-20%2C_DD_55.jpg",
@@ -3480,8 +3480,8 @@
       "creator": "Diego Delso, delso.photo",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Langosta_común_(Palinurus_elephas),_Parque_natural_de_la_Arrábida,_Portugal,_2021-09-10,_DD_03.jpg",
-      "original_source": "https://commons.wikimedia.org/wiki/File:Langosta_común_(Palinurus_elephas),_Parque_natural_de_la_Arrábida,_Portugal,_2021-09-10,_DD_03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Langosta_com\u00fan_(Palinurus_elephas),_Parque_natural_de_la_Arr\u00e1bida,_Portugal,_2021-09-10,_DD_03.jpg",
+      "original_source": "https://commons.wikimedia.org/wiki/File:Langosta_com\u00fan_(Palinurus_elephas),_Parque_natural_de_la_Arr\u00e1bida,_Portugal,_2021-09-10,_DD_03.jpg",
       "modifications": "Full original JPEG reversibly archived as JPEG XL; no project crop or retouching. Published derivatives resized and re-encoded under the stated image license.",
       "evidence": [
         "events/water-quality-b/2027/source/supplemental-images.json"
@@ -3639,14 +3639,14 @@
       "modifications": "Wikimedia-generated thumbnail; no cropping, retouching or content changes.",
       "evidence": [],
       "release_gate": "Retain attribution and original image license; ShareAlike applies to adaptations of applicable photographs.",
-      "scope_note": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work This  image was created with darktable.",
+      "scope_note": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work\u00a0This  image was created with darktable.",
       "title": "Find the many arms beneath the spines",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Acanthaster_planci_-_Sirinat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3000,
       "height": 2250,
       "downloaded_width": 960,
       "downloaded_height": 720,
-      "rights_evidence": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work This  image was created with darktable.",
+      "rights_evidence": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work\u00a0This  image was created with darktable.",
       "visual_review": "2026-11-18: Downloaded photograph inspected directly; visible diagnostic features and limitations stated in caption.",
       "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Acanthaster_planci_-_Sirinat.jpg/960px-Acanthaster_planci_-_Sirinat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "reviewed": "2026-11-18",
@@ -3788,14 +3788,14 @@
       "modifications": "Wikimedia-generated thumbnail; no cropping, retouching or content changes.",
       "evidence": [],
       "release_gate": "Retain attribution and original image license; ShareAlike applies to adaptations of applicable photographs.",
-      "scope_note": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work This  image was created with darktable.",
+      "scope_note": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work\u00a0This  image was created with darktable.",
       "title": "Compare another grouper species",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Epinephelus_lanceolatus.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5026,
       "height": 2715,
       "downloaded_width": 960,
       "downloaded_height": 519,
-      "rights_evidence": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work This  image was created with darktable.",
+      "rights_evidence": "Individual Commons file metadata identifies The Cosmonaut and CC BY-SA 2.5 ca. Source: Own work\u00a0This  image was created with darktable.",
       "visual_review": "2026-11-18: Downloaded photograph inspected directly; visible diagnostic features and limitations stated in caption.",
       "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Epinephelus_lanceolatus.jpeg/960px-Epinephelus_lanceolatus.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "reviewed": "2026-11-18",
@@ -4021,7 +4021,7 @@
       "original_file_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/multimediaFile-2877.jpg",
       "download_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/multimediaFile-2877.jpg",
       "sha256_verified": true,
-      "title": "Interferogram shows range change at Mauna Loa and Kīlauea",
+      "title": "Interferogram shows range change at Mauna Loa and K\u012blauea",
       "original_source": "https://www.usgs.gov/media/images/interferogram-shows-range-change-mauna-loa-and-kilauea",
       "modifications": "The full original is unchanged; the print detail is cropped and magnified. Published derivatives may be resized or re-encoded.",
       "release_gate": "Retain credit to USGS Hawaiian Volcano Observatory and the ESA data attribution.",
@@ -5067,7 +5067,7 @@
       "previous_file_sha256": "bcc9171650b09a2a2c9f5185f8d8e6f209b7a3b871d23a929bf6ba52dbe66eb3",
       "original_sha256": "bcc9171650b09a2a2c9f5185f8d8e6f209b7a3b871d23a929bf6ba52dbe66eb3",
       "review_status": "third_party_license_verified",
-      "creator": "Contains modified Copernicus Sentinel data (2024), processed by ESA; road layer © OpenStreetMap contributors",
+      "creator": "Contains modified Copernicus Sentinel data (2024), processed by ESA; road layer \u00a9 OpenStreetMap contributors",
       "license": "CC BY-SA 3.0 IGO",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
       "source_url": "https://www.esa.int/media/flooded-areas-around-valencia-captured-by-sentinel-1",
@@ -5715,7 +5715,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-19",
-      "visual_review": "The large transparent crystal has three square-looking faces that meet at right angles. Do not use the blue backdrop to judge the mineral’s color.",
+      "visual_review": "The large transparent crystal has three square-looking faces that meet at right angles. Do not use the blue backdrop to judge the mineral\u2019s color.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -6073,7 +6073,7 @@
       "download_url": "https://www.mrlc.gov/sites/default/files/inline-images/ChangeIndexMap.jpeg",
       "original_source": "https://www.mrlc.gov/data/type/land-cover-change-index",
       "sha256_verified": true,
-      "title": "Annual NLCD Collection 1.0 Summary Land Cover Change Index, 1985–2023, conterminous U.S.",
+      "title": "Annual NLCD Collection 1.0 Summary Land Cover Change Index, 1985\u20132023, conterminous U.S.",
       "modifications": "Exact source JPEG retained. PDF may resize the map; separate legend swatches are matched to this published map.",
       "release_gate": "Retain the USGS source, edition and credit. Do not imply agency endorsement.",
       "evidence": [
@@ -6193,7 +6193,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-19",
-      "visual_review": "Overlapping cream-colored plates stand out from the cluster. Barite’s unusual heft for a pale mineral is not visible in a photo.",
+      "visual_review": "Overlapping cream-colored plates stand out from the cluster. Barite\u2019s unusual heft for a pale mineral is not visible in a photo.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -6391,7 +6391,7 @@
       "path": "events/remote-sensing-b/2027/assets/observations/bukadaban-aster-night.png",
       "sha256": "c2a4dd5f66678fd9338c634a3eb898995ff28ba7986bc3b0819b4fe22d96825e",
       "review_status": "third_party_license_verified",
-      "creator": "Kääb et al. (2026), Fig. 3; ASTER data: NASA/METI/AIST/Japan Space Systems and U.S./Japan ASTER Science Team",
+      "creator": "K\u00e4\u00e4b et al. (2026), Fig. 3; ASTER data: NASA/METI/AIST/Japan Space Systems and U.S./Japan ASTER Science Team",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://www.nature.com/articles/s43247-025-03125-z/figures/3",
@@ -7435,7 +7435,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-20",
-      "visual_review": "Pale, elongated bladelike areas show at the upper right. Color is weak evidence; use the supplied properties and the collection’s skarn or metamorphic setting as context.",
+      "visual_review": "Pale, elongated bladelike areas show at the upper right. Color is weak evidence; use the supplied properties and the collection\u2019s skarn or metamorphic setting as context.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -7678,7 +7678,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-20",
-      "visual_review": "Yellow-green grains cluster together in darker basalt. The label applies to those grains, not to the whole rock. Color does not establish the grains’ exact composition.",
+      "visual_review": "Yellow-green grains cluster together in darker basalt. The label applies to those grains, not to the whole rock. Color does not establish the grains\u2019 exact composition.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -8055,7 +8055,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-20",
-      "visual_review": "The dark specimen has elongated surfaces, but the cleavage angle is not measurable here. Use supplied angles: roughly 56° and 124° for hornblende versus nearly 90° for augite.",
+      "visual_review": "The dark specimen has elongated surfaces, but the cleavage angle is not measurable here. Use supplied angles: roughly 56\u00b0 and 124\u00b0 for hornblende versus nearly 90\u00b0 for augite.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -8271,7 +8271,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-20",
-      "visual_review": "Compare the blue material with other blue minerals; color alone does not establish a specimen’s composition.",
+      "visual_review": "Compare the blue material with other blue minerals; color alone does not establish a specimen\u2019s composition.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -8654,7 +8654,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "U.S. Geological Survey EROS Center",
-      "title": "Mamoré River, Bolivia · Landsat 8 OLI · August 1, 2015",
+      "title": "Mamor\u00e9 River, Bolivia \u00b7 Landsat 8 OLI \u00b7 August 1, 2015",
       "license": "Public domain (U.S. Geological Survey)",
       "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
       "source_url": "https://eros.usgs.gov/earthshots/oxbow-lakes",
@@ -8669,7 +8669,7 @@
         "https://eros.usgs.gov/earthshots/oxbow-lakes",
         "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
       ],
-      "modifications": "USGS-supplied crop and 6–5–4 display retained. Publication derivatives resized and re-encoded; no image content or colors edited.",
+      "modifications": "USGS-supplied crop and 6\u20135\u20134 display retained. Publication derivatives resized and re-encoded; no image content or colors edited.",
       "reviewed": "2026-11-21",
       "visual_review": "Compared four Earthshots frames in color and gray. Selected this frame for legible channel geometry and common landmarks. No georeferencing or scale claimed.",
       "release_gate": "Retain USGS EROS credit, acquisition date, platform and source link."
@@ -8681,7 +8681,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "U.S. Geological Survey EROS Center",
-      "title": "Mamoré River, Bolivia · Landsat 8 OLI · June 20, 2023",
+      "title": "Mamor\u00e9 River, Bolivia \u00b7 Landsat 8 OLI \u00b7 June 20, 2023",
       "license": "Public domain (U.S. Geological Survey)",
       "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
       "source_url": "https://eros.usgs.gov/earthshots/oxbow-lakes",
@@ -8696,7 +8696,7 @@
         "https://eros.usgs.gov/earthshots/oxbow-lakes",
         "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
       ],
-      "modifications": "USGS-supplied crop and 6–5–4 display retained. Publication derivatives resized and re-encoded; no image content or colors edited.",
+      "modifications": "USGS-supplied crop and 6\u20135\u20134 display retained. Publication derivatives resized and re-encoded; no image content or colors edited.",
       "reviewed": "2026-11-21",
       "visual_review": "Compared four Earthshots frames in color and gray. Selected this frame for legible channel geometry and common landmarks. No georeferencing or scale claimed.",
       "release_gate": "Retain USGS EROS credit, acquisition date, platform and source link."
@@ -8734,7 +8734,7 @@
       "id": "rm-sheet-photo-zircon-parent",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Géry Parent",
+      "creator": "G\u00e9ry Parent",
       "title": "Zircon crystals with orthoclase, Chilas, Pakistan",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -9379,7 +9379,7 @@
       "id": "rm-sheet-photo-fluorapatite-green",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Géry Parent",
+      "creator": "G\u00e9ry Parent",
       "title": "Green fluorapatite with arsenopyrite and muscovite",
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -9457,7 +9457,7 @@
       "id": "rm-sheet-photo-rutile-needles",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Géry PARENT",
+      "creator": "G\u00e9ry PARENT",
       "title": "Rutile needles in quartz",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -9808,7 +9808,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "Darla Sondrol",
-      "title": "Barite “roses” (GeoDIL 573)",
+      "title": "Barite \u201croses\u201d (GeoDIL 573)",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://geodil.dperkins.org/h/573.html",
@@ -10370,7 +10370,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "Alexandre Albore (Ruthven)",
-      "title": "Tuff breccia, Università dell’Insubria RE 30, Monti Vulsini",
+      "title": "Tuff breccia, Universit\u00e0 dell\u2019Insubria RE 30, Monti Vulsini",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tufo_breccia_-_Collezione_mineralogica_-_Universit%C3%A0_dell%E2%80%99Insubria.jpg",
@@ -10438,7 +10438,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-23",
-      "visual_review": "This electron micrograph shows a fossil calcite plate of the kind that can contribute to chalk. The specimen is from Arnager Limestone, not the Dover chalk on the front. The scale bar is 2 µm.",
+      "visual_review": "This electron micrograph shows a fossil calcite plate of the kind that can contribute to chalk. The specimen is from Arnager Limestone, not the Dover chalk on the front. The scale bar is 2 \u00b5m.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -10712,7 +10712,7 @@
       "id": "rm-sheet-photo-aventurine-forms",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Ra’ike",
+      "creator": "Ra\u2019ike",
       "title": "Aventurine quartz in three preparations",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -10740,7 +10740,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "James St. John",
-      "title": "Tiger’s eye quartz, rough specimen",
+      "title": "Tiger\u2019s eye quartz, rough specimen",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tiger%27s_eye_quartz_8.jpg",
@@ -10835,7 +10835,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-23",
-      "visual_review": "Under a microscope, the large pale hornblende grain shows several crossing traces. Do not measure a cleavage angle from an arbitrary section or count every crack as cleavage. At a station use the supplied 56° and 124° geometry.",
+      "visual_review": "Under a microscope, the large pale hornblende grain shows several crossing traces. Do not measure a cleavage angle from an arbitrary section or count every crack as cleavage. At a station use the supplied 56\u00b0 and 124\u00b0 geometry.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -12377,8 +12377,8 @@
       "id": "rm-sheet-photo-rhodochrosite-banded",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Michael Gäbler",
-      "title": "Banded rhodochrosite from Argentina, Niedersächsisches Landesmuseum collection",
+      "creator": "Michael G\u00e4bler",
+      "title": "Banded rhodochrosite from Argentina, Nieders\u00e4chsisches Landesmuseum collection",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rhodochrosit_aus_Argentinien_mit_Kristallisations-Zyklen.jpg",
@@ -12713,7 +12713,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-23",
-      "visual_review": "Two families of dark traces cross at oblique angles in the pale amphibole grain. Compare the approximately 60° and 120° amphibole cleavage directions with near-right-angle pyroxene. This micrograph shows amphibole, not confirmed hornblende.",
+      "visual_review": "Two families of dark traces cross at oblique angles in the pale amphibole grain. Compare the approximately 60\u00b0 and 120\u00b0 amphibole cleavage directions with near-right-angle pyroxene. This micrograph shows amphibole, not confirmed hornblende.",
       "release_gate": "Retain collection link, creator credit and individual license."
     },
     {
@@ -12909,7 +12909,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "A. Junique et al.",
-      "title": "Châlons chalk before heating, Figure 4a",
+      "title": "Ch\u00e2lons chalk before heating, Figure 4a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://www.mdpi.com/2076-3417/11/2/559",
@@ -12925,7 +12925,7 @@
       ],
       "modifications": "Exact source retained. PDF derivative is cropped, resized and re-encoded.",
       "reviewed": "2026-11-25",
-      "visual_review": "In this electron micrograph of Châlons chalk, arrows mark tiny calcite plates called coccoliths. The bar is 20 µm. These plates are too small to pick out in the hand specimens.",
+      "visual_review": "In this electron micrograph of Ch\u00e2lons chalk, arrows mark tiny calcite plates called coccoliths. The bar is 20 \u00b5m. These plates are too small to pick out in the hand specimens.",
       "release_gate": "Retain creator and source credit and individual license."
     },
     {
@@ -13410,8 +13410,8 @@
       ],
       "modifications": "NASA comparison rendition unchanged in storage; resized and encoded for publication. Not the separate poster download.",
       "reviewed": "2026-11-29",
-      "visual_review": "NASA’s own paired view; same orientation and approximately matched extent. Do not use as an area measurement.",
-      "release_gate": "Retain NASA’s stated credit and dates, the display band assignments and source link. No implied endorsement."
+      "visual_review": "NASA\u2019s own paired view; same orientation and approximately matched extent. Do not use as an area measurement.",
+      "release_gate": "Retain NASA\u2019s stated credit and dates, the display band assignments and source link. No implied endorsement."
     },
     {
       "id": "rs-chesapeake-ice-2026",
@@ -13437,8 +13437,8 @@
       ],
       "modifications": "NASA comparison rendition unchanged in storage; resized and encoded for publication. Not the separate poster download.",
       "reviewed": "2026-11-29",
-      "visual_review": "NASA’s own paired view; same orientation and approximately matched extent. Do not use as an area measurement.",
-      "release_gate": "Retain NASA’s stated credit and dates, the display band assignments and source link. No implied endorsement."
+      "visual_review": "NASA\u2019s own paired view; same orientation and approximately matched extent. Do not use as an area measurement.",
+      "release_gate": "Retain NASA\u2019s stated credit and dates, the display band assignments and source link. No implied endorsement."
     },
     {
       "path": "events/thermodynamics-b/2027/assets/diagrams/emissivity-can.svg",
@@ -13480,7 +13480,7 @@
       ],
       "modifications": "Original bytes retained; PDF derivatives may be resized and re-encoded.",
       "reviewed": "2026-11-29",
-      "visual_review": "Follow the straight edges to the sloping end of this loose 41 × 22 mm zircon. Rutile can also form prisms. If supplied, the formula distinguishes zircon (ZrSiO₄) from rutile (TiO₂).",
+      "visual_review": "Follow the straight edges to the sloping end of this loose 41 \u00d7 22 mm zircon. Rutile can also form prisms. If supplied, the formula distinguishes zircon (ZrSiO\u2084) from rutile (TiO\u2082).",
       "release_gate": "Retain collection or paper link, creator credit and individual license."
     },
     {
@@ -13545,7 +13545,7 @@
       "sha256": "8a03a4070a666c9a676bf59fba0ac484d781d9c0328309de838175b8715e9c03",
       "kind": "scientific figure",
       "review_status": "third_party_license_verified",
-      "creator": "Richard J. Huizinga, U.S. Geological Survey, SIR 2017–5076, Figure 40",
+      "creator": "Richard J. Huizinga, U.S. Geological Survey, SIR 2017\u20135076, Figure 40",
       "title": "Multibeam bathymetry of the Mississippi River at the Interstate 70 bridge, May 25, 2016",
       "license": "U.S. public domain (USGS bathymetry)",
       "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
@@ -13765,7 +13765,7 @@
       "review_status": "source_confirmed",
       "creator": "NOAA/NWS Aberdeen",
       "title": "Shelf cloud at the Aberdeen forecast office, July 19, 2019 at 8:35 a.m.",
-      "license": "US federal government work · public domain",
+      "license": "US federal government work \u00b7 public domain",
       "license_url": "https://www.noaa.gov/office-education/outreach-communication/faq",
       "source_url": "https://www.weather.gov/abr/20190719_SevereWind",
       "original_source": "https://www.weather.gov/images/abr/EventSummaries/Thunderstorms_Tornadoes/20190719/20190719_835am_OfficeShelfCloud_Lueck.jpg",
@@ -13813,7 +13813,7 @@
       "review_status": "source_confirmed",
       "creator": "NOAA/NESDIS/STAR",
       "title": "GOES-16 infrared image of Helene before landfall, 02 UTC September 27, 2024",
-      "license": "US federal government work · public domain",
+      "license": "US federal government work \u00b7 public domain",
       "license_url": "https://www.noaa.gov/office-education/outreach-communication/faq",
       "source_url": "https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf",
       "original_source": "https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf",
@@ -13850,7 +13850,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA, B. Williams (University of Washington)",
-      "title": "Andromeda Galaxy (M31) · heic2501a",
+      "title": "Andromeda Galaxy (M31) \u00b7 heic2501a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic2501a/",
@@ -13877,7 +13877,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "ESA/Hubble & NASA, K. Noll",
-      "title": "Sombrero Galaxy (M104) · heic2506a",
+      "title": "Sombrero Galaxy (M104) \u00b7 heic2506a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic2506a/",
@@ -13904,7 +13904,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA, S. Beckwith (STScI), and The Hubble Heritage Team (STScI/AURA)",
-      "title": "Whirlpool Galaxy (M51) · heic0506a",
+      "title": "Whirlpool Galaxy (M51) \u00b7 heic0506a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic0506a/",
@@ -13931,7 +13931,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "ESA/Hubble & NASA",
-      "title": "NGC 4536 · potw1715a",
+      "title": "NGC 4536 \u00b7 potw1715a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/potw1715a/",
@@ -13958,7 +13958,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "ESA/Hubble & NASA and N. Grogin (STScI)",
-      "title": "MCG+07-33-027 · potw1628a",
+      "title": "MCG+07-33-027 \u00b7 potw1628a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/potw1628a/",
@@ -13984,8 +13984,8 @@
       "sha256": "5a3e716336ab7af69f1aa073b02c45b92c7960146bf9c302c6d00b06b67cc3bc",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "European Space Agency, NASA & Peter Anders (Göttingen University Galaxy Evolution Group, Germany)",
-      "title": "NGC 1569 · heic0402a",
+      "creator": "European Space Agency, NASA & Peter Anders (G\u00f6ttingen University Galaxy Evolution Group, Germany)",
+      "title": "NGC 1569 \u00b7 heic0402a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic0402a/",
@@ -14012,7 +14012,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration. Acknowledgement: B. Whitmore (Space Telescope Science Institute) and James Long (ESA/Hubble).",
-      "title": "Antennae Galaxies · heic0615a",
+      "title": "Antennae Galaxies \u00b7 heic0615a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic0615a/",
@@ -14039,7 +14039,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA, STScI, and J. Dalcanton (Center for Computational Astrophysics/Flatiron Inst., UWashington)",
-      "title": "Arp 143 · heic2201a",
+      "title": "Arp 143 \u00b7 heic2201a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic2201a/",
@@ -14066,7 +14066,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA and M. Livio (STScI)",
-      "title": "Arp 147 · heic0820a",
+      "title": "Arp 147 \u00b7 heic0820a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic0820a/",
@@ -14083,7 +14083,7 @@
       ],
       "modifications": "Release JPEG unmodified; scaled for PDF display.",
       "reviewed": "2026-11-29",
-      "visual_review": "The ‘10’ pair: a smoother nearly edge-on companion beside a blue clumpy ring with a redder knot.",
+      "visual_review": "The \u201810\u2019 pair: a smoother nearly edge-on companion beside a blue clumpy ring with a redder knot.",
       "release_gate": "Retain individual credit, source link and license. No source logos used."
     },
     {
@@ -14093,7 +14093,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA, CSA, STScI",
-      "title": "Cartwheel Galaxy · weic2211a",
+      "title": "Cartwheel Galaxy \u00b7 weic2211a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esawebb.org/images/weic2211a/",
@@ -14120,7 +14120,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA, ESA and the Hubble Heritage Team (STScI/AURA). Acknowledgment: J. Gallagher (University of Wisconsin), M. Mountain (STScI) and P. Puxley (NSF).",
-      "title": "M82, X-1, X-2 and SN 2014J · heic0604a",
+      "title": "M82, X-1, X-2 and SN 2014J \u00b7 heic0604a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic0604a/",
@@ -14147,7 +14147,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "NASA and ESA. Acknowledgment: A.J. Levan (U. Warwick), N.R. Tanvir (U. Leicester), and A. Fruchter and O. Fox (STScI)",
-      "title": "GW170817 · heic1717a",
+      "title": "GW170817 \u00b7 heic1717a",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://esahubble.org/images/heic1717a/",
@@ -14312,7 +14312,7 @@
       "id": "rm-sheet-photo-beryl-wah-wah-matrix",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Géry Parent",
+      "creator": "G\u00e9ry Parent",
       "title": "Red beryl in pale matrix, Ruby Violet claims, Utah",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -14334,7 +14334,7 @@
     {
       "id": "rs-aster-iceland-apr19",
       "path": "events/remote-sensing-b/2027/assets/observations/aster-iceland-apr19.jpg",
-      "title": "Terra ASTER reflected-light and thermal composites, Eyjafjallajökull, April 19, 2010",
+      "title": "Terra ASTER reflected-light and thermal composites, Eyjafjallaj\u00f6kull, April 19, 2010",
       "creator": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team",
       "license": "NASA educational media guidelines",
       "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
@@ -14375,7 +14375,7 @@
         "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
       ],
       "modifications": "Page 2 upper map and its original scales cropped together, with no recoloring.",
-      "visual_review": "First map in USGS Fact Sheet 2019–3067. The authors identify ESA Sentinel-1A observations and separate GPS measurements."
+      "visual_review": "First map in USGS Fact Sheet 2019\u20133067. The authors identify ESA Sentinel-1A observations and separate GPS measurements."
     },
     {
       "id": "rs-kellogg-topo",
@@ -14403,7 +14403,7 @@
     {
       "id": "rs-c-oco2-first-map",
       "path": "events/remote-sensing-c/2027/assets/observations/oco2-first-map.png",
-      "title": "OCO-2 column CO₂ mean, November 21 to December 27, 2014",
+      "title": "OCO-2 column CO\u2082 mean, November 21 to December 27, 2014",
       "creator": "NASA/JPL-Caltech",
       "license": "NASA educational media guidelines",
       "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
@@ -14421,14 +14421,14 @@
         "https://www.nasa.gov/nasa-brand-center/images-and-media/"
       ],
       "modifications": "Unchanged NASA SVS full-size F5a.png.",
-      "visual_review": "The plotted range is 387–407.25 ppm. Gray and black beyond the colored field have no plotted value."
+      "visual_review": "The plotted range is 387\u2013407.25 ppm. Gray and black beyond the colored field have no plotted value."
     },
     {
       "id": "rs-c-cris-window-map",
       "path": "events/remote-sensing-c/2027/assets/observations/cris-global.png",
       "title": "Suomi NPP CrIS brightness temperature, July 24, 2016",
       "creator": "NOAA JPSS Long-Term Monitoring and NCEI",
-      "license": "U.S. federal government work · public domain",
+      "license": "U.S. federal government work \u00b7 public domain",
       "license_url": "https://www.noaa.gov/office-education/outreach-communication/faq",
       "source_url": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C01428/html",
       "original_source": "https://data.noaa.gov/docucomp/image/b8870515-2751-47e3-bce1-727751bac295",
@@ -14444,7 +14444,7 @@
         "https://www.noaa.gov/office-education/outreach-communication/faq"
       ],
       "modifications": "NOAA browse graphic, unchanged.",
-      "visual_review": "The 900 cm⁻¹ window-channel map has a legible colorbar and white stripes between samples."
+      "visual_review": "The 900 cm\u207b\u00b9 window-channel map has a legible colorbar and white stripes between samples."
     },
     {
       "id": "rs-c-bill-cloudsat-aqua",
@@ -14513,7 +14513,7 @@
         "https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdMH1sstdmday_R2022SQMasked.graph"
       ],
       "modifications": "SOSO chart of a regional ERDDAP subset with sample stride 7. Added labels around two actual grid cells and preserved missing values.",
-      "visual_review": "Original data and chart display °C. Underlying values at A and B are 25.300 and 17.985 °C."
+      "visual_review": "Original data and chart display \u00b0C. Underlying values at A and B are 25.300 and 17.985 \u00b0C."
     },
     {
       "id": "rs-c-ceres-aqua-flux",
@@ -14545,8 +14545,8 @@
       "id": "rm-photo-cenieh-quartz-arenite",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Alejandro Prieto, Paula Cristóbal, Javier Llamazares González and Felipe Cuartero",
-      "title": "Quartz sandstone interior, 50×, CENIEH.F.017",
+      "creator": "Alejandro Prieto, Paula Crist\u00f3bal, Javier Llamazares Gonz\u00e1lez and Felipe Cuartero",
+      "title": "Quartz sandstone interior, 50\u00d7, CENIEH.F.017",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://zenodo.org/api/records/11198773/files/Cenieh_LithoQ_Report.pdf/content#page=158",
@@ -14571,8 +14571,8 @@
       "id": "rm-photo-cenieh-quartzite",
       "kind": "photograph",
       "review_status": "third_party_license_verified",
-      "creator": "Alejandro Prieto, Paula Cristóbal, Javier Llamazares González and Felipe Cuartero",
-      "title": "Recrystallized quartzite interior, 50×, CENIEH.216",
+      "creator": "Alejandro Prieto, Paula Crist\u00f3bal, Javier Llamazares Gonz\u00e1lez and Felipe Cuartero",
+      "title": "Recrystallized quartzite interior, 50\u00d7, CENIEH.216",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://zenodo.org/api/records/11198773/files/Cenieh_LithoQ_Report.pdf/content#page=86",
@@ -14598,7 +14598,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "GemSelect",
-      "title": "Amazing Play of Color – Opal from GemSelect (view A, 2.503 s)",
+      "title": "Amazing Play of Color \u2013 Opal from GemSelect (view A, 2.503 s)",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Amazing_Play_of_Color_-_Opal_from_GemSelect..webm",
@@ -14621,7 +14621,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "GemSelect",
-      "title": "Amazing Play of Color – Opal from GemSelect (view B, 18.519 s)",
+      "title": "Amazing Play of Color \u2013 Opal from GemSelect (view B, 18.519 s)",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Amazing_Play_of_Color_-_Opal_from_GemSelect..webm",
@@ -14662,7 +14662,7 @@
       ],
       "modifications": "Exact original figure, resized in print.",
       "reviewed": "2026-11-30",
-      "visual_review": "Both original 100 µm bars, author tracings and panel labels are intact. The photographs show thin sections taken after impact tests.",
+      "visual_review": "Both original 100 \u00b5m bars, author tracings and panel labels are intact. The photographs show thin sections taken after impact tests.",
       "release_gate": "Keep the original bars, author markings, figure credit and individual license with the image."
     },
     {
@@ -14690,7 +14690,7 @@
       ],
       "modifications": "Panel B cropped; converted from the embedded CMYK profile to sRGB; PNG retained losslessly after conversion.",
       "reviewed": "2026-11-30",
-      "visual_review": "Fine material surrounds larger grains. This is a thin section, with the original 1000 μm scale bar.",
+      "visual_review": "Fine material surrounds larger grains. This is a thin section, with the original 1000 \u03bcm scale bar.",
       "release_gate": "Retain image credit, source supplement and individual license.",
       "study_view": "Study guide shows the retained field with a locator box and a labeled enlargement of that region. Detail scale bar follows the original 1 mm bar."
     },
@@ -14719,7 +14719,7 @@
       ],
       "modifications": "Panel B cropped; converted from the embedded CMYK profile to sRGB; PNG retained losslessly after conversion.",
       "reviewed": "2026-11-30",
-      "visual_review": "Larger grains are plainly visible. The dark granular patch alone does not show the proportion of matrix. A 1000 μm scale bar is part of the panel.",
+      "visual_review": "Larger grains are plainly visible. The dark granular patch alone does not show the proportion of matrix. A 1000 \u03bcm scale bar is part of the panel.",
       "release_gate": "Retain image credit, source supplement and individual license.",
       "study_view": "Study guide shows the retained field with a locator box and a labeled enlargement of that region. Detail scale bar follows the original 1 mm bar."
     },
@@ -14755,7 +14755,7 @@
       "path": "events/solar-system-b/2027/assets/observations/jezero-orbit.jpg",
       "sha256": "391124738bb6650b5c10caa7f3daa1537fac4904afb0057b1bcc5eda95c89060",
       "kind": "photograph",
-      "title": "Jezero Crater’s Kodiak and Scarps · HiRISE PIA24814",
+      "title": "Jezero Crater\u2019s Kodiak and Scarps \u00b7 HiRISE PIA24814",
       "creator": "NASA/JPL-Caltech/University of Arizona/USGS",
       "license": "NASA/JPL image use policy",
       "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
@@ -14782,7 +14782,7 @@
       "path": "events/solar-system-b/2027/assets/observations/jezero-kodiak.jpg",
       "sha256": "2430c09494b985010cc1fc5fa23cd48f29915c20d6486356c507accbc09c8bb6",
       "kind": "photograph",
-      "title": "Perseverance Captures Image of Kodiak · Mastcam-Z PIA24802",
+      "title": "Perseverance Captures Image of Kodiak \u00b7 Mastcam-Z PIA24802",
       "creator": "NASA/JPL-Caltech/ASU/MSSS",
       "license": "NASA/JPL image use policy",
       "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
@@ -14836,7 +14836,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "Chd",
-      "title": "Garnet–mica schist in plane-polarized light",
+      "title": "Garnet\u2013mica schist in plane-polarized light",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Garnet-mica-shist-ll-nicols_1.jpg",
@@ -14861,7 +14861,7 @@
       "kind": "photograph",
       "review_status": "third_party_license_verified",
       "creator": "Chd",
-      "title": "Garnet–mica schist in cross-polarized light",
+      "title": "Garnet\u2013mica schist in cross-polarized light",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Garnet-mica-shist-x-nicols.jpg",
@@ -14901,9 +14901,9 @@
         "https://commons.wikimedia.org/wiki/File:Apollo_15_PSR_fig_6-4_sample_15076_thin_section_%28S71-52494%29.jpg",
         "https://ilrs.gsfc.nasa.gov/docs/2026/lunar/Apollo15-Preliminary_Science_Report_NASA-SP-289.pdf"
       ],
-      "modifications": "Exact original. Resized in layout. The source file is the Wikimedia reconstruction of NASA figure 6–4 from the LPI scan.",
+      "modifications": "Exact original. Resized in layout. The source file is the Wikimedia reconstruction of NASA figure 6\u20134 from the LPI scan.",
       "reviewed": "2026-11-30",
-      "visual_review": "NASA figure 6–4 documents augite in the outer zone of clinopyroxene in sample 15076,12 and a 1 mm scale."
+      "visual_review": "NASA figure 6\u20134 documents augite in the outer zone of clinopyroxene in sample 15076,12 and a 1 mm scale."
     },
     {
       "id": "rm-c-thin-basalt-xpl",
@@ -15130,7 +15130,7 @@
       ],
       "modifications": "Exact downloaded original kept in the asset cache. Resized in layout.",
       "reviewed": "2026-11-30",
-      "visual_review": "The 40× perspective shows both a cropped curved outside edge and recognizable bundles scattered farther into the ground tissue."
+      "visual_review": "The 40\u00d7 perspective shows both a cropped curved outside edge and recognizable bundles scattered farther into the ground tissue."
     },
     {
       "id": "botany-sunflower-stem",
@@ -15439,6 +15439,81 @@
       ],
       "scope_note": "Original text-only generation for the project. Conceptual teaching illustration only. No observations, scale measurements or identification evidence.",
       "decoded_rgb_sha256": "75a48514dd8bb950640eda84b6e4e7be3614e96f562e7be69470139a72910d16"
+    },
+    {
+      "path": "events/boomilever-b/2027/assets/illustrations/boomilever-cover.png",
+      "sha256": "b9650fdc33f947fe6ae9f4a7100f216d62149188db23d72ee11923cfec30e654",
+      "decoded_rgb_sha256": "39fa6463e79f994fb7ea6442e1bf4ee97d04be99ee5e45887a4b10cfc7122a63",
+      "sha256_verified": true,
+      "review_status": "provenance_supported_generated",
+      "license": null,
+      "source_url": null,
+      "proposed_license": "CC-BY-4.0 only to extent project holds rights",
+      "release_gate": "Retain generation provenance and conceptual-use scope.",
+      "evidence": [
+        "events/boomilever-b/2027/source/image-provenance.json"
+      ],
+      "scope_note": "Original text-only generation for the project. Conceptual cover illustration, not a scaled build pattern or certified competition design. Top-chord angle under load is schematic."
+    },
+    {
+      "path": "events/boomilever-b/2027/assets/illustrations/boomilever-joints.png",
+      "sha256": "5a122d2416d96775df9df445aec6c0692a4d26919953fc4088998350bc1f99ab",
+      "decoded_rgb_sha256": "8bd4c74f20c26f4f773d9f839e5ac4de3295a3bc57d686c7745e57d6438cf7ef",
+      "sha256_verified": true,
+      "review_status": "provenance_supported_generated",
+      "license": null,
+      "source_url": null,
+      "proposed_license": "CC-BY-4.0 only to extent project holds rights",
+      "release_gate": "Retain generation provenance and conceptual-use scope.",
+      "evidence": [
+        "events/boomilever-b/2027/source/image-provenance.json"
+      ],
+      "scope_note": "Original text-only generation for the project. Conceptual joinery and grain illustration, not measured strength data or an official template."
+    },
+    {
+      "path": "events/scrambler-b/2027/assets/illustrations/scrambler-cover.png",
+      "sha256": "1d38f255478e15657e1cdabbda77475cd09ef4e89efaaf07ce3e53a4d70f85f9",
+      "decoded_rgb_sha256": "17e053ed2f7bb77e1d04a67a26debba5900c1ec6758032a8a7f5af729aaaa51c",
+      "sha256_verified": true,
+      "review_status": "provenance_supported_generated",
+      "license": null,
+      "source_url": null,
+      "proposed_license": "CC-BY-4.0 only to extent project holds rights",
+      "release_gate": "Retain generation provenance and conceptual-use scope.",
+      "evidence": [
+        "events/scrambler-b/2027/source/image-provenance.json"
+      ],
+      "scope_note": "Original text-only generation for the project. Conceptual studio cover scene, not a scaled competition blueprint or rules compliance certificate."
+    },
+    {
+      "path": "events/scrambler-b/2027/assets/illustrations/scrambler-mechanism.png",
+      "sha256": "da55dbd1a21e7965f52b652607a9dbe2e6f63f7e34849c0073e0d2918193feee",
+      "decoded_rgb_sha256": "804bd7f684aaa1b14420b355da794760020d7e1895aec55a4710368a5c4ea2ed",
+      "sha256_verified": true,
+      "review_status": "provenance_supported_generated",
+      "license": null,
+      "source_url": null,
+      "proposed_license": "CC-BY-4.0 only to extent project holds rights",
+      "release_gate": "Retain generation provenance and conceptual-use scope.",
+      "evidence": [
+        "events/scrambler-b/2027/source/image-provenance.json"
+      ],
+      "scope_note": "Original text-only generation for the project. Conceptual mechanical cutaway illustrating drivetrain alignment and FDM print orientation; verify clearances and hardware on your own vehicle."
+    },
+    {
+      "path": "events/hydraulics-b/2027/assets/illustrations/hydraulics-mechanism.png",
+      "sha256": "937d7ed39219092326ba34c521453d21b8c589e237be98fa6f229377f5fcc97a",
+      "decoded_rgb_sha256": "8fb484f75294aebd678a922f18d902168c35132938da4d2c954bed379a11acc6",
+      "sha256_verified": true,
+      "review_status": "provenance_supported_generated",
+      "license": null,
+      "source_url": null,
+      "proposed_license": "CC-BY-4.0 only to extent project holds rights",
+      "release_gate": "Retain generation provenance and conceptual-use scope.",
+      "evidence": [
+        "events/hydraulics-b/2027/source/image-provenance.json"
+      ],
+      "scope_note": "Original text-only generation for the project. Conceptual mechanism close-up. Notice the small trapped air pocket visible near the top of the syringe barrel\u2014purge every air bubble completely before testing and clamp only the syringe rear flange rather than squeezing the cylindrical barrel."
     }
   ],
   "remote_history_review": {

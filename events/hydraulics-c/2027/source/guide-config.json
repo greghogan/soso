@@ -20,6 +20,9 @@
     "study": "source/figures/hydc-study-cover.svg",
     "build": "../../hydraulics-b/2027/source/figures/hyd-build-cover.svg"
   },
+  "image_led_covers": [
+    "build"
+  ],
   "cover_questions": {
     "study": "Where does the pressure go?",
     "build": "Can your pusher pass one battery without moving it?"

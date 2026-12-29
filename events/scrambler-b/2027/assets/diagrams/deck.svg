@@ -22,11 +22,11 @@
 <text transform="rotate(-90 37 130)" x="37" y="130" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">150 wheel track</text>
 <text x="255" y="116" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Straight rear axle</text>
 <path d="M246,110 L158,110" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
-<text x="380" y="161" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Front carrier</text>
-<path d="M485,157 L565,134" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+<text x="458" y="161" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Front carrier</text>
+<path d="M466,156 L565,134" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
 <text x="742" y="44" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Rigid backstop</text>
 <path d="M724,48 L679,91" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
-<text x="715" y="165" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
-<path d="M739,157 L749,124" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+<text x="738" y="176" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
+<path d="M742,160 L749,126" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
 
 </svg>

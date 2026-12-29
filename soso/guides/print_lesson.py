@@ -21,10 +21,11 @@ class PrintLesson:
             heads = t.get("headers", [])
             if t.get("compact") and heads:
                 out += (
-                    r"\par\smallskip\noindent\begin{tabularx}{\linewidth}{@{}"
+                    r"\par\smallskip\begingroup\renewcommand{\arraystretch}{1.18}\noindent\begin{tabularx}{\linewidth}{@{}"
                     + ("Y" * len(heads))
                     + r"@{}}\toprule"
                     + "\n"
+                    + r"\rowcolor{Pale}"
                 )
                 out += (
                     " & ".join(r"\textbf{" + self.tx(h) + "}" for h in heads)
@@ -35,7 +36,7 @@ class PrintLesson:
                     " & ".join(self.tx(str(cell)) for cell in row) + r"\\" + "\n"
                     for row in t.get("rows", [])
                 )
-                out += r"\bottomrule\end{tabularx}\par\medskip" + "\n"
+                out += r"\bottomrule\end{tabularx}\endgroup\par\medskip" + "\n"
                 continue
             # Narrative table cells reflow safely; all headers remain visible.
             for row in t.get("rows", []):
@@ -239,17 +240,17 @@ class PrintLesson:
                 + "\n"
             )
         if question := components(d).question:
-            out += "\\begin{samepage}"
+            out += "\\begin{thinkbox}\n"
             if isinstance(question, list):
                 out += "\\checkquestion{}" + self.numbered_tex(question)
             else:
                 out += "\\checkquestion{" + self.tx(question) + "}"
             out += (
-                "\\nopagebreak\n{\\small\\hyperlink{answer:"
+                "\\nopagebreak\n{\\sffamily\\small\\hyperlink{answer:"
                 + d["id"]
                 + "}{See the explanation (page~\\pageref*{answer:"
                 + d["id"]
-                + "}).}}\\par\\end{samepage}\n"
+                + "}).}}\\par\\end{thinkbox}\n"
             )
         if (
             not figs

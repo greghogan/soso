@@ -1,28 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 367" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
-<rect x="0" y="0" width="800" height="367" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
-<rect x="324" y="210" width="104" height="105" fill="#d3d5cc" stroke="#20363b" stroke-width="2" rx="0" />
-<text x="376" y="259" font-size="20" font-weight="700" text-anchor="middle" fill="#20363b">Device</text>
-<text x="376" y="285" font-size="17" font-weight="400" text-anchor="middle" fill="#20363b">25 × 25 cm</text>
-<polygon points="376.00,210.00 313.00,100.88 439.00,100.88" fill="#d9eaed" stroke="none" stroke-width="2" stroke-linejoin="round"/>
-<line x1="376" y1="210" x2="313.0" y2="100.88079912316073" stroke="#20363b" stroke-width="4" />
-<line x1="376" y1="210" x2="439.0" y2="100.88079912316074" stroke="#20363b" stroke-width="4" />
-<polygon points="397.00,173.63 418.00,137.25 454.37,158.25 433.37,194.63" fill="#e0dac8" stroke="#20363b" stroke-width="2" stroke-linejoin="round"/>
-<rect x="360.0" y="187.8134665205268" width="11" height="8" fill="#fff" stroke="#20363b" stroke-width="2" rx="1" />
-<rect x="346.35" y="164.1709729972116" width="11" height="8" fill="#fff" stroke="#20363b" stroke-width="2" rx="1" />
-<rect x="332.7" y="140.52847947389643" width="11" height="8" fill="#20363b" stroke="#20363b" stroke-width="2" rx="1" />
-<rect x="315.90000000000003" y="111.43002590673929" width="11" height="8" fill="#fff" stroke="#20363b" stroke-width="2" rx="1" />
-<ellipse cx="376" cy="210" rx="4" ry="4" fill="#20363b" stroke="#20363b" stroke-width="2"/>
-<text x="40" y="29" font-size="24" font-weight="700" text-anchor="start" fill="#20363b">60° example</text>
-<text x="54" y="78" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Start tape</text>
-<line x1="171" y1="74" x2="318" y2="103" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="53" y="127" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Marked unmovable</text>
-<line x1="278" y1="126" x2="333" y2="145" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="484" y="64" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Finish tape</text>
-<line x1="477" y1="72" x2="430" y2="114" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="530" y="137" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Goal · 10 × 10 cm</text>
-<line x1="522" y1="139" x2="441" y2="176" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="510" y="198" font-size="22" font-weight="400" text-anchor="start" fill="#20363b">Finish zone</text>
-<text x="469" y="263" font-size="22" font-weight="400" text-anchor="start" fill="#20363b">Front midpoint</text>
-<line x1="464" y1="246" x2="383" y2="213" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="398" y="346" font-size="19" font-weight="400" text-anchor="middle" fill="#20363b">The two goal corners on the finish tape are 10 and 20 cm from the midpoint.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 385" font-family="DejaVu Sans, sans-serif">
+<title>Hydraulics battery field layout, wedge angles, and goal box</title>
+<desc>Plan view showing the 25 by 25 cm device box, front midpoint polar origin, 60-degree National wedge (and 45-degree Regional/State reference ray), four varied 9-volt battery footprints spaced at least 3 cm apart along the 30 cm start line with one marked unmovable, and the 10 by 10 cm goal box along the finish tape.</desc>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#17313C"/></marker>
+  <marker id="arrow-s" markerWidth="7" markerHeight="7" refX="1" refY="3.5" orient="auto"><path d="M7 0L0 3.5L7 7Z" fill="#17313C"/></marker>
+</defs>
+<rect x="2" y="2" width="816" height="381" fill="#f4f8f8" stroke="#c0d2d4" stroke-width="1.4" rx="10"/>
+
+<!-- Finish zone soft shading -->
+<polygon points="386,216 462,84 620,84 620,318 446,318" fill="#eaf3f3" opacity="0.6"/>
+<!-- 60-degree National wedge (between -30 deg and +30 deg from vertical, radius 152 px = 30 cm -> ~5.07 px/cm) -->
+<polygon points="386,216 310,84 462,84" fill="#d3e9ec"/>
+<!-- 45-degree Regional/State dashed reference line -->
+<line x1="386" y1="216" x2="439" y2="76" stroke="#5a7b84" stroke-width="2" stroke-dasharray="5 4"/>
+
+<!-- Start and Finish 1-inch tape rays -->
+<line x1="386" y1="216" x2="310" y2="84" stroke="#17313C" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="386" y1="216" x2="462" y2="84" stroke="#087D89" stroke-width="4.5" stroke-linecap="round"/>
+
+<!-- Angle arc 60 deg -->
+<path d="M362,174 A48,48 0 0 1 410,174" fill="none" stroke="#17313C" stroke-width="1.8"/>
+<text x="386" y="160" font-size="14.5" font-weight="700" text-anchor="middle" fill="#17313C">60°</text>
+
+<!-- 10 x 10 cm Goal square (10 to 20 cm from origin along finish ray, outside wedge) -->
+<polygon points="411.3,172.0 436.7,128.0 480.7,153.4 455.3,197.4" fill="#e5d9bf" stroke="#17313C" stroke-width="2" stroke-linejoin="round"/>
+
+<!-- 25 x 25 cm Device box -->
+<rect x="323" y="216" width="126" height="126" fill="#d5dedd" stroke="#17313C" stroke-width="2.2"/>
+<text x="386" y="274" font-size="18" font-weight="700" text-anchor="middle" fill="#17313C">Device box</text>
+<text x="386" y="298" font-size="15.5" text-anchor="middle" fill="#466068">25 × 25 cm</text>
+
+<!-- Four upright 9V batteries with varied orientations along start line (3–30 cm, >=3 cm clear gaps) -->
+<rect x="366" y="185" width="12" height="8" transform="rotate(-15 372 189)" fill="#ffffff" stroke="#17313C" stroke-width="1.8" rx="1"/>
+<rect x="348" y="156" width="10" height="13" transform="rotate(20 353 162)" fill="#17313C" stroke="#A96D16" stroke-width="2.2" rx="1"/>
+<rect x="331" y="128" width="13" height="9" transform="rotate(-35 337 132)" fill="#ffffff" stroke="#17313C" stroke-width="1.8" rx="1"/>
+<rect x="313" y="96" width="11" height="12" transform="rotate(5 318 102)" fill="#ffffff" stroke="#17313C" stroke-width="1.8" rx="1"/>
+
+<!-- Front midpoint polar origin -->
+<circle cx="386" cy="216" r="5" fill="#A96D16" stroke="#17313C" stroke-width="1.8"/>
+
+<!-- Labels & leaders -->
+<g fill="#17313C">
+  <text x="26" y="34" font-size="20" font-weight="700">Field geometry · National 60° (Regional/State 45°)</text>
+
+  <text x="38" y="88" font-size="16.5" font-weight="700">Start tape (≤ 30 cm)</text>
+  <text x="38" y="108" font-size="14" fill="#466068">≥ 3 cm clear gap between cells</text>
+  <line x1="226" y1="84" x2="304" y2="95" stroke="#17313C" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <text x="38" y="164" font-size="16.5" font-weight="700" fill="#8b560c">Marked unmovable cell</text>
+  <text x="38" y="183" font-size="14" fill="#466068">Must stay upright on start tape</text>
+  <line x1="242" y1="160" x2="340" y2="162" stroke="#8b560c" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <text x="510" y="76" font-size="16.5" font-weight="700" fill="#087D89">Finish tape (60°)</text>
+  <line x1="504" y1="72" x2="466" y2="92" stroke="#087D89" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="454" y="66" font-size="13.5" fill="#466068" text-anchor="end">45° ray</text>
+
+  <text x="538" y="148" font-size="16.5" font-weight="700">Goal · 10 × 10 cm</text>
+  <text x="538" y="168" font-size="14" fill="#466068">Corners at 10 and 20 cm</text>
+  <line x1="530" y1="148" x2="468" y2="164" stroke="#17313C" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <text x="538" y="216" font-size="16" font-weight="600" fill="#087D89">Finish zone</text>
+  <text x="538" y="235" font-size="14" fill="#466068">Clear tape and device box</text>
+
+  <text x="488" y="286" font-size="16" font-weight="700">Front midpoint (origin)</text>
+  <line x1="482" y1="278" x2="394" y2="222" stroke="#17313C" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <text x="410" y="366" font-size="14.5" text-anchor="middle" fill="#466068">Measure all distances from the front midpoint. Nearest battery edge ≥ 3 cm from the box.</text>
+</g>
 </svg>

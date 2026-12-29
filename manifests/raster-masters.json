@@ -5943,6 +5943,66 @@
       ],
       "reversible_jpeg": false,
       "effort": 8
+    },
+    {
+      "path": "events/boomilever-b/2027/assets/illustrations/boomilever-cover.png",
+      "original_path": "events/boomilever-b/2027/assets/illustrations/boomilever-cover.png",
+      "original_sha256": "b9650fdc33f947fe6ae9f4a7100f216d62149188db23d72ee11923cfec30e654",
+      "sha256": "b9650fdc33f947fe6ae9f4a7100f216d62149188db23d72ee11923cfec30e654",
+      "decoded_rgb_sha256": "39fa6463e79f994fb7ea6442e1bf4ee97d04be99ee5e45887a4b10cfc7122a63",
+      "dimensions": [
+        864,
+        1152
+      ],
+      "reversible_jpeg": false
+    },
+    {
+      "path": "events/boomilever-b/2027/assets/illustrations/boomilever-joints.png",
+      "original_path": "events/boomilever-b/2027/assets/illustrations/boomilever-joints.png",
+      "original_sha256": "5a122d2416d96775df9df445aec6c0692a4d26919953fc4088998350bc1f99ab",
+      "sha256": "5a122d2416d96775df9df445aec6c0692a4d26919953fc4088998350bc1f99ab",
+      "decoded_rgb_sha256": "8bd4c74f20c26f4f773d9f839e5ac4de3295a3bc57d686c7745e57d6438cf7ef",
+      "dimensions": [
+        1344,
+        756
+      ],
+      "reversible_jpeg": false
+    },
+    {
+      "path": "events/scrambler-b/2027/assets/illustrations/scrambler-cover.png",
+      "original_path": "events/scrambler-b/2027/assets/illustrations/scrambler-cover.png",
+      "original_sha256": "1d38f255478e15657e1cdabbda77475cd09ef4e89efaaf07ce3e53a4d70f85f9",
+      "sha256": "1d38f255478e15657e1cdabbda77475cd09ef4e89efaaf07ce3e53a4d70f85f9",
+      "decoded_rgb_sha256": "17e053ed2f7bb77e1d04a67a26debba5900c1ec6758032a8a7f5af729aaaa51c",
+      "dimensions": [
+        864,
+        1152
+      ],
+      "reversible_jpeg": false
+    },
+    {
+      "path": "events/scrambler-b/2027/assets/illustrations/scrambler-mechanism.png",
+      "original_path": "events/scrambler-b/2027/assets/illustrations/scrambler-mechanism.png",
+      "original_sha256": "da55dbd1a21e7965f52b652607a9dbe2e6f63f7e34849c0073e0d2918193feee",
+      "sha256": "da55dbd1a21e7965f52b652607a9dbe2e6f63f7e34849c0073e0d2918193feee",
+      "decoded_rgb_sha256": "804bd7f684aaa1b14420b355da794760020d7e1895aec55a4710368a5c4ea2ed",
+      "dimensions": [
+        1344,
+        756
+      ],
+      "reversible_jpeg": false
+    },
+    {
+      "path": "events/hydraulics-b/2027/assets/illustrations/hydraulics-mechanism.png",
+      "original_path": "events/hydraulics-b/2027/assets/illustrations/hydraulics-mechanism.png",
+      "original_sha256": "937d7ed39219092326ba34c521453d21b8c589e237be98fa6f229377f5fcc97a",
+      "sha256": "937d7ed39219092326ba34c521453d21b8c589e237be98fa6f229377f5fcc97a",
+      "decoded_rgb_sha256": "8fb484f75294aebd678a922f18d902168c35132938da4d2c954bed379a11acc6",
+      "dimensions": [
+        1344,
+        756
+      ],
+      "reversible_jpeg": false
     }
   ]
 }

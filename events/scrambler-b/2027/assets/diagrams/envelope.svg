@@ -19,7 +19,7 @@
 <text x="270" y="132" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Start dot</text>
 <rect x="350" y="175" width="62" height="39" fill="#e5eef0" stroke="#1d6575"/>
 <circle cx="379" cy="194" r="16" fill="#b98b5a" stroke="#1c333f" stroke-width="1.6"/>
-<text x="341" y="168" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Floor cushion</text>
+<text x="342" y="190" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="14.5" font-weight="500">Floor cushion</text>
 <path d="M442,33 L442,249" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
 <path d="M473,216 L758,216" fill="none" stroke="#1c333f" stroke-width="1.2" stroke-linejoin="round" />
 <rect x="512" y="209" width="181" height="7" fill="#bdcfcc" stroke="#1c333f"/>

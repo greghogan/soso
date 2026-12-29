@@ -16,7 +16,7 @@
 <text x="364" y="139" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Inside can</text>
 <text x="61" y="201" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Start Point</text>
 <text x="666" y="244" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Barrier and Target Point</text>
-<text x="382" y="155" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Bonus line</text>
+<text x="368" y="158" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Bonus line</text>
 <path d="M61,221 L380,221" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
 <text x="219" y="246" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Half the target distance</text>
 <text x="530" y="192" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Imaginary centerline</text>

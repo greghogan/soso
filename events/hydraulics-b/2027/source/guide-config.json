@@ -20,6 +20,9 @@
     "study": "source/figures/hyd-study-cover.svg",
     "build": "source/figures/hyd-build-cover.svg"
   },
+  "image_led_covers": [
+    "build"
+  ],
   "cover_questions": {
     "study": "Where did the pressure and stroke go?",
     "build": "Can your pusher pass one battery without moving it?"

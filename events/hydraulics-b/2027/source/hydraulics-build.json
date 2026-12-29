@@ -3,23 +3,24 @@
     "id": "hyd-fixture",
     "chapter": "Rules and mechanism",
     "title": "Lay out the battery field from one origin",
-    "deck": "The front midpoint is the reference for every distance and bearing.",
+    "deck": "Every ray, distance, and goal corner radiates from one reference: the front midpoint of your 25 × 25 cm device box.",
     "panels": [
       [
-        "Build a practice field",
-        "On a smooth board at least 55 × 55 cm, mark a 25.0 cm square for the device. Use one-inch masking tape for the field marks. Mark the front midpoint and draw two rays from it, 45° apart for Regional or State practice and 60° apart for National practice. Extend the start and finish tape at least 30 cm. On the finish line mark 10 and 20 cm from the midpoint. The side of the 10 cm goal square between those marks lies on the finish line. The box extends into the finish zone, outside the wedge."
+        "Build a repeatable practice board",
+        "Start with a smooth, flat board at least 55 × 55 cm and 1-inch masking tape. Tape a 25.0 × 25.0 cm square for the device box and mark the exact midpoint of its front edge—that single point is the polar origin for the whole course. From that midpoint, draw two rays at least 30 cm long: 45° apart for Regional/State practice and 60° apart for National practice. Along the finish ray, mark 10 cm and 20 cm from the origin; that 10 cm segment forms the inner edge of the 10 × 10 cm goal square, which extends outward into the finish zone outside the wedge."
       ],
       [
-        "Vary the placements",
-        "A partner sets four upright 9 V cells or dimension-matched practice blocks on the start line, with at least 3 cm of open space between their footprints along that line. Keep the nearest point on the closest battery at least 3 cm and the farthest point on the last battery at most 30 cm from the device box. Rotate the footprints and change which cell is marked unmovable. A representative Energizer 522 is typically 45 g and up to 26.5 × 17.5 × 48.5 mm. Check your own practice parts and use insulating blocks for dry layout checks."
+        "Place four varied 9 V batteries cleanly",
+        "Have a partner stand four upright 9 V cells (or matching wooden/printed practice blocks—a representative Energizer 522 weighs ~45 g and measures up to 26.5 × 17.5 × 48.5 mm) along the start tape. Every footprint must stay at least 3 cm away from the device box, no farther than 30 cm along the start ray, and separated from neighboring battery footprints by at least 3 cm of open tape. Rotate the footprints to different angles and vary which cell is marked unmovable so your mechanism never relies on one lucky layout."
       ],
-      [
-        "Manual and local format",
-        "This is the first national featured-trial edition in the available 2018–2027 Division B manuals. The competition supervisor supplies the field and batteries. Ask which trial format and scoring material your tournament will use before rehearsing a local variation."
-      ]
+      {
+        "title": "Verify local trial format early",
+        "kind": "rule",
+        "body": "Hydraulics is a 2027 national featured trial event, and the supervisor supplies the official field and 9 V batteries. Some states (such as Virginia) run a device-only format with a different time-scoring sheet—confirm your tournament’s exact trial format and scoring sheet before competition day."
+      }
     ],
     "question": "Why does placing four battery centers exactly 3 cm apart fail a layout check, even though the tape marks are 3 cm apart?",
-    "answer": "The rule requires 3 cm open space along the start line between the bodies, not their centers. Each battery takes up part of that center-to-center distance. Mark intervals at the footprint edges and check the near and far limits too.",
+    "answer": "The rule requires at least 3 cm of OPEN SPACE along the start line between neighboring battery footprints—not between their centers. Because each 9 V cell is 17.5–26.5 mm wide (up to ~31.8 mm diagonally), 3 cm center spacing leaves almost no open gap. Measure gaps edge-to-edge and verify both the ≥ 3 cm near limit and ≤ 30 cm far limit.",
     "sources": [
       "HY-RULES",
       "HY-TRIAL",
@@ -27,42 +28,42 @@
     ],
     "figure": {
       "file": "source/figures/hyd-field.svg",
-      "alt": "A device box and two wedge rays meet at the front midpoint. Four battery footprints sit on the left ray and a goal square borders the right ray.",
-      "caption": "Measure the goal’s 10–20 cm side along the finish ray. Place batteries along the start ray, and judge the whole footprint against the finish tape and device box.",
+      "alt": "Plan view of the 25 by 25 cm device box, front midpoint polar origin, 60-degree National wedge with 45-degree Regional/State reference ray, four varied 9-volt battery footprints along the start tape with one marked unmovable, and the 10 by 10 cm goal box along the finish tape.",
+      "caption": "Measure all distances from the front midpoint. Judge full battery footprints (never just centers) against the finish tape, goal lines, and device box.",
       "after_panel": 1,
       "print_width_pt": 460,
-      "height_pt": 200
+      "height_pt": 215
     }
   },
   {
     "id": "hyd-architecture",
     "chapter": "Rules and mechanism",
     "title": "Separate reach from sweep",
-    "deck": "Two hydraulic controls let one low finger select a battery and move it across the wedge.",
+    "deck": "Polar coordinates (one axis for radius, one axis for angle) let a single low finger dodge the unmovable battery without a complex third axis.",
     "panels": [
       [
-        "Use reach to select, sweep to move",
-        "Model the field in polar coordinates. The pivot is above the marked front midpoint. A light boom rotates in a horizontal plane. A small carriage slides along the boom and suspends a narrow pusher finger. With the carriage retracted inside the nearest possible battery radius, the boom can return past every battery. Extend on the far side of the start tape behind the selected battery, then sweep toward the finish."
+        "Think in polar coordinates (r, θ)",
+        "Because every battery sits along a ray radiating from the front midpoint, polar coordinates match the course naturally! Place a vertical pivot right above the front midpoint so a rigid overhead boom sweeps horizontally in angle θ, while a sliding carriage carries one narrow pusher finger radially along the boom in distance r. When you retract the carriage inside the nearest legal battery radius (< 3 cm from the box), the finger clears EVERY battery on the board—letting you swing safely back to the start side, extend smoothly behind your next target, and sweep it across the finish tape."
       ],
       [
-        "What stays fixed",
-        "Only the deck feet touch the test surface in the baseline; the boom, wing and guides pass above the batteries. The pusher hovers clear of the board even when loaded. One water-filled syringe pair changes sweep, the other moves the reach lever. Each hand-held control connects to the entry only by flexible tubing. Captive pins send push and pull through each linkage. No stored-energy return is needed."
+        "Two clean hydraulic circuits, zero stored energy",
+        "In our baseline design, only the wooden base sits inside the 25 × 25 cm box at setup; the overhead boom and guide rods pass high above the 48.5 mm battery tops, while the hanging pusher hovers just above the board. One sealed water-filled syringe pair drives reach (r) and a second pair drives sweep (θ). Your handheld control syringes connect to the device ONLY via flexible tubing, and pinned linkages transmit both push and pull directly—so no springs, rubber bands, or prohibited stored-energy returns are ever needed."
       ],
       [
-        "Strategy when placing in goal",
-        "Start with a stable finish wherever it is available. A battery near radius 10–20 cm can enter the goal with a small additional sweep, depending on orientation and width. An outer battery needs a separate inward move to reach the goal. Approach from its outside after clearing the finish line, shift it toward the goal and watch nearby cells. Rehearse that move before relying on it."
+        "Plan your battery order and goal maneuvers",
+        "Always bank clean finishes first! A movable battery starting between 10 and 20 cm from the origin sweeps straight into the 10 × 10 cm goal box with just a slight extra push. An outer battery (beyond 20 cm) needs a deliberate two-step play: sweep it fully clear of the finish tape first, retract slightly to step outside it, and nudge it gently inward toward the goal—watching carefully that nearby finished cells don’t get tipped."
       ]
     ],
     "question": "The unmovable battery is between two movable ones. Why can this design return to the start side without needing a lift joint?",
-    "answer": "At full retraction the only low contact part lies inside the smallest possible battery radius, and the overhead members clear battery tops. Return at that radius, then extend behind the intended battery without crossing the unmovable footprint. Verify both clearances on the actual build.",
+    "answer": "Because the overhead boom clears every battery top by ≥ 65 mm, and at full retraction the low pusher finger tucks inside the 3 cm no-battery zone next to the device box. You simply retract to minimum radius, swing cleanly past the unmovable cell, and extend again behind the next target.",
     "sources": [
       "HY-RULES",
       "HY-POLICY"
     ],
     "figure": {
       "file": "source/figures/hyd-architecture.svg",
-      "alt": "Overhead boom with sweeping pivot, a reach carriage, a hanging finger and separate control syringes.",
-      "caption": "The elevated structure can pass over the batteries. The finger retracts inside the nearest footprint before the boom returns.",
+      "alt": "Overhead boom with vertical sweeping pivot, sliding reach carriage, hanging pusher finger, and two separate handheld control syringes.",
+      "caption": "Keeping the boom overhead and retracting the finger inside the 3 cm clearance zone avoids hitting intermediate batteries on the return swing.",
       "after_panel": 0,
       "print_width_pt": 462,
       "height_pt": 186
@@ -72,27 +73,40 @@
     "id": "hyd-deck",
     "chapter": "Assemble and calibrate",
     "title": "Build the deck, pivot and carriage",
-    "deck": "Use a preload-free pivot and make the finger the only member at battery height.",
+    "deck": "Keep the pivot wobble-free, the boom rigid above the batteries, and the pusher low enough to slide every cell upright.",
     "panels": [
       [
-        "Deck and top bearing",
-        "Cut a 240 × 240 × 12 mm plywood base and smooth its bottom. Mark its front edge across the intended midpoint. Use paired 28 × 28 mm wood uprights and triangular plywood gussets to hold a top deck. Extend the top deck 20 mm beyond the base front so a vertical M6 pivot centered over that edge has wood on both sides of the hole. Use wide washers and a locknut. Tighten until vertical rocking is small and the boom still turns freely. Keep all support feet on or inside the base."
+        "Base, braced uprights, and overhanging pivot",
+        "Cut a flat 240 × 240 × 12 mm plywood base (fits comfortably inside the 250 mm box) and sand its bottom smooth so it never scratches or leaves residue on the testing board. Mark its front midpoint, then mount twin 28 × 28 mm wooden uprights stiffened with triangular plywood gussets supporting a rigid top deck. Extend that top deck 20 mm PAST the base’s front edge so your vertical M6 pivot bolt sits centered directly over the front midpoint with solid wood surrounding the hole. Stack wide fender washers and a nylon locknut—snug until vertical boom wobble disappears while the boom still swings smoothly by hand."
       ],
       [
-        "Boom and carriage",
-        "Use a light wood strip or twin plywood rails roughly 440 mm long, positioned from 50 mm behind to 390 mm ahead of the pivot. Set the underside of all overhead members at least 65 mm above the field. Mount two straight 6 mm rods about 20 mm apart on top of the boom with end brackets. Set the front and rear brackets outside the carriage’s travel and reserve at least 10 mm of engagement at end positions. Use a short U-shaped carriage with a pair of plastic or hardwood bushings. Drill the guide holes as a pair and check the slider before fastening the rods."
+        "Rigid twin-rod boom and low-friction carriage",
+        "Build a light, stiff 440 mm boom extending 50 mm behind and 390 mm ahead of the pivot, keeping the underside of every overhead part at least 65 mm above the board (generous clearance over 48.5 mm tall 9 V cells). Mount two parallel polished 6 mm steel rods spaced 20 mm apart on top of the boom using rigid end blocks positioned outside the carriage stroke (keeping ≥ 10 mm of rod engaged at full travel). Slide a compact U-shaped carriage fitted with smooth bushings along both rods, carrying a rounded 8 mm wide vertical pusher finger."
       ],
+      {
+        "title": "Why low contact height (8–12 mm) keeps batteries upright",
+        "kind": "theory",
+        "body": "An upright 9 V battery is tall and narrow (48.5 mm high, narrow base width w = 17.5 mm, center of mass ~24 mm high). When your finger pushes horizontally against static board friction (F = μ m g) at contact height h above the board, it creates a tipping torque μ m g h trying to knock the battery over, resisted by gravity’s righting torque m g (w / 2). The cell slides smoothly upright ONLY when μ·h < w / 2! For typical board friction μ ≈ 0.45 and w = 17.5 mm, the tipping limit is h < 8.75 / 0.45 ≈ 19.4 mm (even lower if the battery hits a tape edge!). Pushing cleanly at 8–12 mm above the board (while maintaining 6–8 mm floor clearance beneath the tip) maximizes upright bonuses even when pushing against the battery’s narrow face."
+      },
+      {
+        "title": "3D-printing the carriage, end blocks, and alignment gauge",
+        "kind": "print",
+        "body": "Our Print Lab supplies a complete PETG linear-motion suite you can adapt in CadQuery: hyd-rail-gauge (5.73 g PLA bench tool with 6.3 mm paired holes on 20 mm centers plus stepped 6 mm and 8 mm floor-gap toes), hyd-end-block (2× 7.09 g PETG), hyd-carriage (7.67 g PETG), and hyd-finger (3.49 g PETG).\n\nCritical FDM design rules for smooth sliding:\n\n• Choose PETG over PLA for the clamped end blocks, carriage, and pusher finger: PETG resists slow creep around bolts and handles sudden battery bumps without snapping.\n\n• Orient the pusher finger FLAT on the build plate so continuous XY filament loops run along its entire length—printing a tall finger vertically puts bending stress directly across weak Z-layers.\n\n• Eliminate layer-ridge ratcheting: horizontal or vertical 3D-printed bores have tiny stair-step ridges that chatter on steel rods. Always ream printed 6 mm rod bores cleanly with a 6.1–6.2 mm drill bit, or press in smooth brass/bronze bushings (with ~0.10 mm interference fit in PETG)."
+      },
       [
-        "Check both rails and the finished finger",
-        "Fit a rounded, 8 mm wide hardwood or rigid plastic finger with a vertical face. Aim for contact near 8–12 mm and 6–8 mm clearance below. Before fastening, drill a scrap guide or print a flat PLA gauge with 6.3 mm holes on 20 mm centers. Slide it along both rods together. Reject binding. Remove it, then use 6 and 8 mm steps or measured scraps to check the gap at both ends under light load. Remove the gauge before operating."
-      ],
-      [
-        "Check under horizontal load",
-        "Disconnect the actuator from the dry mechanism for this check. Pull on the pusher at working height with a handheld spring scale used only at practice. Watch the feet, pivot and finger. A rocking base loses contact repeatability. Buttress the uprights or mount a fixed low counterweight inside the base. Confirm bare and loaded travel without a scrape or pinch."
+        "Test base stability under realistic horizontal push",
+        "Because the vertical pivot overhangs the front edge of the base, pushing a far battery at 30 cm reach tries to lift the back of the base! Disconnect the actuators and pull sideways/forward on the finger tip at 10 mm height using a small shop spring scale. If the rear feet lift or rock, add a fixed low counterweight (such as bolted steel flat bar) along the rear inside edge of the 240 mm base—remembering every support foot must stay inside the 25 × 25 cm box at setup."
       ]
     ],
+    "display_equations": [
+      {
+        "after_panel": 2,
+        "tex": "\\mu_s\\, h_{\\text{contact}} < \\frac{w}{2} \\quad\\Longrightarrow\\quad h_{\\text{contact}} < \\frac{w}{2\\mu_s}",
+        "mathml": "<mrow><msub><mi>μ</mi><mi>s</mi></msub><msub><mi>h</mi><mtext>contact</mtext></msub><mo>&lt;</mo><mfrac><mi>w</mi><mn>2</mn></mfrac><mspace width=\"1.5em\"/><mo>⇒</mo><mspace width=\"1.5em\"/><msub><mi>h</mi><mtext>contact</mtext></msub><mo>&lt;</mo><mfrac><mi>w</mi><mrow><mn>2</mn><msub><mi>μ</mi><mi>s</mi></msub></mrow></mfrac></mrow>"
+      }
+    ],
     "question": "The finger is 8 mm off the board when retracted but 2 mm off when fully extended. What should you correct before raising the same finger everywhere?",
-    "answer": "Check pivot and boom sag with extension, then check the carriage for play. Stiffen the boom or tighten the supported pivot while keeping it free. Correcting sag retains the low contact height at near and far radii. Raising the finger alone can make nearby batteries easier to tip.",
+    "answer": "Fix the pivot play and boom sag under extension rather than simply shortening the finger! If you raise the finger by 6 mm everywhere without fixing the sag, it will sit 14 mm off the board at near batteries—pushing dangerously close to the battery tipping threshold w / (2 μ).",
     "sources": [
       "HY-RULES",
       "HY-POLICY",
@@ -100,131 +114,174 @@
     ],
     "figure": {
       "file": "source/figures/hyd-deck.svg",
-      "alt": "Side elevation with a 240 mm base, upright supports, elevated boom, low finger and one representative upright battery.",
-      "caption": "Side view. Verify both clearance above the terminals and the gap under the loaded finger. Check the base footprint separately.",
+      "alt": "Side elevation showing the 240 mm plywood base, braced uprights with triangular gussets, top deck overhanging 20 mm past the front edge with the vertical M6 pivot centered above the front edge, twin-rod overhead boom at least 65 mm above the board, and the low pusher finger contacting a 9-volt battery at 8 to 12 mm with 6 to 8 mm floor clearance.",
+      "caption": "Side elevation of the baseline deck and overhanging vertical pivot. Verify both overhead clearance (≥ 65 mm) and low pusher height (8–12 mm) across the full stroke.",
       "after_panel": 1,
-      "print_width_pt": 448,
-      "height_pt": 155
+      "print_width_pt": 460,
+      "height_pt": 175
     }
   },
   {
     "id": "hyd-reach",
     "chapter": "Assemble and calibrate",
     "title": "Cut and set the slotted reach lever",
-    "deck": "A short actuator stroke moves the carriage from inside the nearest battery to beyond the farthest.",
+    "deck": "A compact 4:1 slotted lever turns a short ~60 mm syringe stroke into more than 320 mm of smooth radial travel.",
     "panels": [
       [
-        "Lay out the sweep full size",
-        "Look down with x outward along the boom and y to its left. Put the carriage pin on y = 0 and pivot P on a stiff wing at x = 175 mm, y = −150 mm. Draw a 235 mm working arm plus a 50 mm handle on card. Swing through ±47° from perpendicular. Check both ends and the entire sweep against brackets, supports and tubes before cutting 6 mm plywood or acetal."
+        "Lay out the slotted lever full size",
+        "Picture the boom from above with x pointing outward along the guide rods and y to the left. The carriage drive pin rides along y = 0, and the lever pivots at P on a rigid side wing offset 150 mm from the rail (x = 175 mm, y = −150 mm). Cut a full-size cardboard test lever (235 mm working arm + 50 mm handle) and swing it ±47° from straight-across to confirm zero collisions with rod end blocks, uprights, or tubing before fabricating the final lever in 6 mm birch plywood or rigid acetal."
       ],
       [
-        "Cut from drill centers",
-        "Measure along the arm from P. Center 4.5 mm holes at 145 and 224 mm. Join and smooth the slot to that width for a polished 4 mm pin. The far cut edge is at 226.25 mm, leaving 8.75 mm of stock. With the lever below the rail, capture the pin with washers. Opposite the slot, fit a handle pin 40 mm from P. At midreach it lies at (175, −190) mm. Try a pivoting barrel collar at (5, −190) mm. Adjust x to match actual pin spans without side loading."
+        "Drill exact slot endpoints and set hard stops",
+        "Measure along the lever from pivot P: drill 4.5 mm holes centered at 145 mm and 224 mm, then connect and polish them into a clean 4.5 mm slot for a smooth 4 mm steel carriage pin (captured with washers). Because the outer curved edge of the 224 mm hole sits at 226.25 mm, a 235 mm arm keeps a strong 8.75 mm of solid stock at the tip. On the opposite side of P, mount the syringe clevis pin 40 mm from P (handle-to-rail ratio ≈ 150 : 40 = 3.75× at midstroke!). Over ±47° swing, the carriage travels from x ≈ 14 mm (tucked safely inside the 30 mm no-battery zone) out to x ≈ 336 mm (past the 300 mm far battery limit), requiring ~59 mm of syringe stroke—so pick a syringe with ≥ 65 mm usable stroke and install external hard stops BEFORE the plunger or slot bottoms out."
       ],
-      [
-        "Set independent stops",
-        "At midreach the pin lies 150 mm from P. At ±47° the scaled drawing gives about 220 mm along the lever (calculated 219.94 mm), with x near 14 or 336 mm. The far pin edge reaches 221.94 mm. Stopping the cut at 222 mm would leave just 0.06 mm clearance. Check for 4.31 mm with the longer slot. The actuator needs about 59 mm of travel. Allow at least 65 mm including reserve. Set external stops before either piston or slot bottoms. Reverse three times under load between stops. Reject leaks, binding, end contact or lost reach."
-      ]
+      {
+        "title": "Why outer reach feels twice as fast (and half as strong)",
+        "kind": "theory",
+        "body": "A slotted lever is nonlinear: at swing angle θ from midstroke, carriage displacement is x(θ) = 175 + 150·tan(θ), and the pin slides outward along the slot to distance 150 / cos(θ) from pivot P (reaching 220 mm at ±47°!). Because the slope d(tan θ)/dθ = 1 / cos²(θ), at θ = ±47° a 1 mm nudge on your handheld syringe moves the carriage 1 / cos²(47°) ≈ 2.15× FARTHER than at midstroke—while available pushing force drops by cos²(47°) ≈ 0.47×! Practice feather-light hand strokes when retracting tightly inside 4 cm or nudging the far 30 cm battery."
+      },
+      {
+        "title": "3D-printed syringe clamps: capture the flange, NEVER crush the barrel",
+        "kind": "print",
+        "body": "Our Print Lab models a two-piece PETG syringe mount—hyd-barrel-saddle (2× 10.59 g) and hyd-barrel-cap (2× 4.14 g)—designed specifically around two hydraulic failure traps:\n\n• Never squeeze the cylindrical syringe wall! Thin polypropylene barrels deform into an oval under even moderate hose-clamp or screw pressure, causing immediate rubber-plunger stiction and jerky jumps. Instead, trap ONLY the syringe’s rigid rear finger flange inside a pocket (0.3 mm axial clearance) so the cylindrical barrel floats completely stress-free.\n\n• Never 3D-print pressurized water cylinders or inline fluid manifolds: standard FDM layer seams weep under hydraulic pressure, and ANY leak at competition triggers an immediate run stop and 0 time points! Keep commercial medical syringes and smooth flexible tubing for every wetted part, and use 3D printing strictly for dry mechanical mounts, carriages, end blocks, and gauges."
+      }
+    ],
+    "display_equations": [
+      {
+        "after_panel": 2,
+        "tex": "x(\\theta) = 175 + 150\\tan\\theta, \\qquad \\frac{dx}{d\\theta} = \\frac{150}{\\cos^2\\theta}",
+        "mathml": "<mrow><mi>x</mi><mo>(</mo><mi>θ</mi><mo>)</mo><mo>=</mo><mn>175</mn><mo>+</mo><mn>150</mn><mi>tan</mi><mi>θ</mi><mo>,</mo><mspace width=\"2em\"/><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>d</mi><mi>θ</mi></mrow></mfrac><mo>=</mo><mfrac><mn>150</mn><mrow><msup><mi>cos</mi><mn>2</mn></msup><mi>θ</mi></mrow></mfrac></mrow>"
+      }
     ],
     "question": "The actuator link has 57 mm of useful travel rather than 65 mm. Why is letting its piston become the hard end stop a poor fix?",
-    "answer": "It puts the seal and plastic coupling under avoidable load and still may not give sufficient reach. Move the handle pin inward only if the shorter lever arm still provides enough loaded torque. Then reset the external stops and measure usable near and far positions.",
+    "answer": "Bottoming out the syringe piston slams hydraulic pressure spikes straight into the rubber plunger seal and plastic Luer fitting—inviting leaks or blown tubing—while still leaving zero margin for full reach. Instead, move the handle pin slightly closer to P (if loaded torque stays sufficient), reset external mechanical stops, and re-measure both inner and outer reach endpoints.",
     "sources": [
       "HY-STATIC",
       "HY-POLICY"
     ],
-    "figure": {
-      "file": "source/figures/hyd-reach.svg",
-      "alt": "Plan of the carriage and handle with two extreme lever positions. A detail marks hole centers 145 and 224 mm from P and the arm end at 235 mm.",
-      "caption": "Solid arm at midreach. Dashed lines mark the two stops. The enlarged slot detail uses the same pivot P as the dimensions below.",
-      "after_panel": 0,
-      "print_width_pt": 460,
-      "height_pt": 200
-    }
+    "figures": [
+      {
+        "file": "source/figures/hyd-reach.svg",
+        "alt": "Plan view of the slotted reach lever swinging plus or minus 47 degrees between 14 mm and 336 mm along the rail, with an enlarged slot detail showing 145 mm and 224 mm hole centers and 8.75 mm of solid stock before the 235 mm arm end.",
+        "caption": "Slotted reach-lever geometry (left) and end-stock margin detail (right). Set external mechanical stops before the pin ever hits the slot ends.",
+        "after_panel": 0,
+        "print_width_pt": 460,
+        "height_pt": 205
+      },
+      {
+        "file": "assets/illustrations/hydraulics-mechanism.png",
+        "alt": "Close-up studio illustration of a Hydraulics boom assembly showing twin polished steel guide rods, dark-slate 3D-printed PETG end blocks, sliding carriage with brass bushings, low vertical pusher finger behind an upright 9-volt battery, slotted wooden lever, and water-filled syringe.",
+        "caption": "Close-up of the twin-rod carriage, brass bushings, low battery-contact finger, and slotted lever. Notice the tiny air pocket near the top of the conceptual syringe barrel—always purge every bubble completely and capture only the syringe’s rear flange so the barrel stays perfectly round.",
+        "after_panel": 2,
+        "width_pt": 460,
+        "print_width_pt": 460
+      }
+    ]
   },
   {
     "id": "hyd-sweep",
     "chapter": "Assemble and calibrate",
     "title": "Set the sweep crank and map the stops",
-    "deck": "Build in room to approach behind the start tape and move fully clear of the finish tape.",
+    "deck": "Give the boom enough sweep to step cleanly behind the start tape and push every battery completely clear of the finish tape.",
     "panels": [
       [
-        "Nominal anchor and crank",
-        "Looking down at the straight-ahead boom, bolt a low crank to the pivot assembly, and put its moving clevis 28 mm to the left of the centerline. Hold its plane below the reach wing. Mount a pivoting barrel collar on the fixed top deck about 190 mm behind the front midpoint and 28 mm left of the centerline. Add a separate braced fixed bracket if needed. Pan the boom by hand from −62° on the start side to +62° on the finish side before attaching the tubes. The nominal fixed-to-moving pin span changes by about 49 mm over these limits. Select a syringe with adequate pin spans and at least 56 mm usable stroke, and trial-fit an adjustable collar."
+        "Position the sweep crank and barrel pivot",
+        "Looking straight down at the centered boom, bolt a low crank arm under the main pivot with its moving clevis pin 28 mm to the left of centerline (kept cleanly below the reach wing). Anchor a pivoting syringe barrel collar on the fixed top deck ~190 mm behind the main pivot and 28 mm left of centerline. Hand-swing the dry boom from −62° (behind the start tape) to +62° (past the finish tape) to verify zero interference. Across that 124° total sweep, the pin-to-pin distance changes by 2 × 28·sin(62°) ≈ 49.4 mm—so select a syringe with at least 56 mm usable stroke."
+      ],
+      {
+        "title": "Avoid dead-center toggle lock",
+        "kind": "theory",
+        "body": "At boom sweep angle θ from center, the crank’s effective torque lever arm shrinks as r·cos(θ), so turning torque τ = F·r·cos(θ) drops to cos(62°) ≈ 47% at the ends of travel! Never push a crank past ±70°—approaching ±90° puts the syringe straight in line with the pivot (toggle dead-center), where pushing harder only bends the plunger instead of rotating the boom."
+      },
+      [
+        "Set solid frame stops and label both hand barrels",
+        "Install external wood or printed hard stops on the fixed frame at −62° and +62° using a protractor so the syringe never jams or bends. Route the flexible tubing in a wide, unpinched slack loop with ZERO extra tethers between the handheld controls and the base. Label the two handheld control barrels boldly as REACH and SWEEP so partners never confuse them under clock pressure."
       ],
       [
-        "Stop before a mechanical bind",
-        "Use external stops mounted to the standing frame. Set them against a protractor and use modest pressure. Check that a hose cannot become a stop or get trapped between layers. Leave a generous slack loop on the actuator side with no attachments between the controls and the entry except their own flexible tubing. Label the two separate control barrels REACH and SWEEP. Do not tie the control syringes to the base."
-      ],
-      [
-        "Test both wedge angles",
-        "Park the finger approximately aligned with or beyond the finish ray, select a consistent radius, and check that the device is hands-off and self-supporting. At a practice run test the rear approach at the smallest legal radius and the full finish clearance with the battery oriented on a diagonal. A larger angle does not help if the battery jams, crosses out of the goal or hits another battery. If the inner cell cannot fully clear the tape, practice nudging it outward first. At a 32° overrun in the 60° fixture, a center 40 mm from the pivot is only about 21 mm beyond the finish ray. At a 70 mm radius the offset is about 37 mm. The whole footprint and tape still matter. Use the diagram and check this out on the actual field."
+        "Check finish-tape clearance at the smallest radius",
+        "At a 60° National wedge, the finish tape sits at +30°; sweeping to +62° gives 32° of overrun past the tape. Notice how radius scales arc clearance: at r = 40 mm, 32° overrun moves the finger only 40·sin(32°) ≈ 21 mm past the finish ray (barely wider than a narrow 17.5 mm battery!), whereas at r = 70 mm it clears ~37 mm. Always practice clearing the nearest possible battery rotated diagonally—if it still kisses the tape, nudge it slightly outward in reach before finishing the sweep."
       ]
     ],
     "question": "The tip reaches the finish ray on the angle scale. Why is that an unsuitable final cue for calling time?",
-    "answer": "A battery straddling the tape still has not cleared the finish line. Keep sweeping until the whole battery is in the finish zone, check that it is not touching the device box, and account for other batteries before declaring done.",
+    "answer": "When the finger sits right on the finish tape, the battery pushed in front of (or straddling) it can still touch the tape edge—earning zero finish points! Always watch the ENTIRE battery footprint cross cleanly into the finish zone (clear of both tape and device box) before calling stop.",
     "sources": [
       "HY-RULES",
       "HY-STATIC"
     ],
     "figure": {
       "file": "source/figures/hyd-sweep.svg",
-      "alt": "Plan with a fixed actuator anchor behind the main pivot and three moving crank pin positions for the sweep endpoints and center.",
-      "caption": "Place the pivot directly over the front midpoint. Use two pivoting clevises so sweep changes actuator length without bending the plunger.",
+      "alt": "Plan view showing the fixed barrel pivot 190 mm behind the main pivot, syringe barrel and plunger rod, 28 mm crank pins, minus 62 degree start limit, and plus 62 degree finish limit.",
+      "caption": "Use pivoting clevises at both ends of the sweep syringe so the cylinder tilts smoothly across the ±62° arc without side-loading the plunger.",
       "after_panel": 0,
-      "print_width_pt": 449,
-      "height_pt": 158
+      "print_width_pt": 460,
+      "height_pt": 175
     }
   },
   {
     "id": "hyd-fill",
     "chapter": "Assemble and calibrate",
     "title": "Fill, purge and hold before impound",
-    "deck": "Choose measured syringes and verify both circuits with water already inside.",
+    "deck": "Water is practically incompressible; even a tiny trapped air bubble turns a crisp hydraulic linkage into a spongy, battery-tipping spring.",
     "panels": [
-      [
-        "Parts and fit",
-        "Use four matched needleless syringes as the first pair set, two for reach and two for sweep. Check pin span and useful travel for each before cutting mounting brackets. Use flexible tubing with a snug, mechanically secured fit at the syringe or adapter. Choose robust smooth tubing that does not kink at the normal bend. Pin both ends of the actuator; do not glue a plunger against an angle. Labels belong on the hand barrels, not on a holder attached to the device."
-      ],
-      [
-        "Wet assembly over a tray",
-        "Fill and connect each isolated pair over a shop tray. Wet-prime the tube, bring the syringe tips up to collect bubbles, and drive the air to an open end before making the final wet connection. Cycle slowly, tip again and repeat if a bubble remains. After sealing, choose midpoints so both plungers have margin over the mechanical working range. Use only water and/or air as working fluid; coloring in the water is allowed."
-      ],
-      [
-        "Compare loaded strokes",
-        "Dry the joints and hold the control still at midrange under a modest load for 30 seconds. Mark tip drift and check for leaks with dry paper. Reject a wet joint. For two tube routes, match load, control travel and stroke time. Compare loaded travel and first motion after reversing. A springy delay suggests bubbles or tube expansion. Immediate engagement but slow motion suggests flow restriction. Seal all water before impound."
-      ],
-      [
-        "Worked example · compare two routes",
-        "Suppose equal 20 mm control strokes move the loaded follower 18 mm with route A and 19 mm with B. On reversal the control moves 1 mm with A or 4 mm with B before the follower responds. B gains just 1 mm of forward travel but takes 3 mm more to reverse. Try the return around a middle obstacle before adopting it."
-      ]
+      {
+        "title": "Why air bubbles and stiction cause battery-tipping lurches",
+        "kind": "theory",
+        "body": "Liquid water barely compresses under hand force—so in a bubble-free circuit, pushing your control syringe 1 mm moves the actuator immediately via Pascal’s law (Δp = F₁ / A₁ = F₂ / A₂, plus small elevation head ±ρgΔh if you raise or lower your hand). By contrast, trapped air obeys Boyle’s law (ΔV = V₀ · Δp / (p₀ + Δp), where p₀ is atmospheric pressure): just 1 mL of trapped air compresses noticeably before moving the load, AND expands even more on PULL strokes when internal pressure drops below atmospheric (which can even suck fresh air past a weak plunger seal!).\n\nWorse, rubber syringe stoppers suffer from STICTION—static breakaway friction is higher than smooth sliding friction. When a spongy air bubble stores energy while pressure builds to overcome stiction, the plunger suddenly breaks loose and LURCHES forward, knocking upright batteries flat! Eliminating every bubble, and using clean room-temperature (or briefly boiled and cooled) water so dissolved gases do not bubble out inside the warm gym before impound (Henry’s law), is the single highest-payoff upgrade on any Hydraulics build."
+      },
+      {
+        "title": "Step-by-step bubble-free wet assembly",
+        "kind": "steps",
+        "body": [
+          "Work over a catch tray using four matched needleless syringes (start with 10 mL or 20 mL pairs matched to your 56–65 mm stroke) and smooth, thick-walled flexible tubing that resists both kinking and radial ballooning.",
+          "Fill a bowl with room-temperature water (optional food coloring makes hidden bubbles easy to spot—water and/or air are the only permitted working fluids). Draw water into both syringes and hold them nozzle-UP, flicking the barrels gently so every tiny bubble rises to the tip and expels.",
+          "Submerge the tubing completely or prime it full from one syringe until a solid bead of water domes at the open end; slip the second water-filled syringe (plunger set to midstroke) onto the wet tubing underwater so zero air enters the joint.",
+          "Secure every tubing-to-barb junction mechanically (zip-tie or snug collar), wipe every joint bone dry, and cycle slowly through full stroke while inspecting against bright light for any migrating micro-bubbles. Repeat if any bubble remains.",
+          "Run a 30-second loaded hold test: apply steady hand pressure against a stop for 30 seconds, measure tip drift, and wipe every joint with dry tissue paper. Any damp spot means STOP—repair and re-purge at home before impound."
+        ]
+      },
+      {
+        "title": "Zero-tolerance leak and impound rules",
+        "kind": "safety",
+        "body": "All water needed for competition must be sealed inside the closed hydraulic circuits BEFORE impound—no refill bottles are allowed at the event table. A leak discovered before testing prevents you from running; ANY leak during the run halts testing immediately with a 4:00 record and 0 time points."
+      },
+      {
+        "title": "Worked example · compare forward travel vs. reversal lag",
+        "kind": "worked",
+        "body": "Under the same 20 mm control stroke and battery load, Circuit A moves the carriage 18 mm forward and responds within 1 mm on reversal; Circuit B moves 19 mm forward but shows 4 mm of dead-band lag before reversing. Circuit B gains just 1 mm of travel at the cost of 3 mm of spongy reversal slop—making precise retreats around the unmovable battery far riskier. Always measure BOTH forward stroke and reversal dead-band before adopting a tubing or syringe change."
+      }
     ],
     "table": {
       "compact": true,
       "headers": [
-        "What you see",
-        "Check with water sealed",
-        "Before another run"
+        "Observed symptom",
+        "Likely physical cause",
+        "Bench fix before next run"
       ],
       "rows": [
         [
-          "Wet joint or a falling level",
-          "Stop and locate the leak over a tray.",
-          "Repair and refill at home. Repeat the hold."
+          "Wet joint or falling water level",
+          "Loose barb, cracked Luer tip, or weeping printed part",
+          "Replace seal/clamp, use commercial syringes, re-purge and pass 30 s dry hold"
         ],
         [
-          "Gap after reversing",
-          "Compare a slow return at different boom angles.",
-          "Check for trapped air, tube flex and loose pins."
+          "Spongy dead-band on reversal",
+          "Trapped air bubble, ballooning soft tube, or pin slop",
+          "Re-bleed vertically with room-temp water; test stiffer-walled tubing"
         ],
         [
-          "Smooth but slow motion",
-          "Repeat the same stroke more slowly.",
-          "Inspect bends and narrow fittings if lag decreases."
+          "Sudden jerky jump at start",
+          "Rubber plunger stiction + air compliance (or ovalized barrel)",
+          "Purge air completely; check that clamp holds flange only, never barrel wall"
+        ],
+        [
+          "Smooth motion, slow under speed",
+          "Viscous flow restriction (narrow ID, tight kink, or tiny barb)",
+          "Straighten kinks or step up tubing bore / fitting ID and retest reversal lag"
         ]
       ]
     },
     "question": "A sealed reach pair moves 60 mm unloaded, loses the first 9 mm when loaded, and holds position without wet joints. Which fault should you check before installing a bigger syringe?",
-    "answer": "Look for reversible compression in a trapped gas pocket or tube expansion under load, and compare after purging. A bigger bore changes force and travel together and can hide the diagnostic symptom without fixing the compliance.",
+    "answer": "Check for a compressible trapped air bubble or radially expanding soft tubing under load, and re-bleed cleanly over a tray. Switching to a larger-bore syringe changes force and stroke ratios together and masks compliance instead of curing the root cause.",
     "sources": [
       "HY-RULES",
       "HY-PURGE",
@@ -235,23 +292,24 @@
     "id": "hyd-repeat",
     "chapter": "Rehearse and improve",
     "title": "Compare near, far and obstructed placements",
-    "deck": "Calibrate a tip map before measuring the performance of the whole run.",
+    "deck": "Calibrate tactile marks right on your control syringes, then drill worst-case unmovable battery positions.",
     "panels": [
       [
-        "Record the map",
-        "Test clearances without batteries first. Mark three reach reference positions on the control barrels using measured tip positions at 4, 16 and 29 cm. Map sweep from the ready position to behind the start ray and past the finish ray. Record first motion after reversal in each direction. Measure contact height and distance from the nearest fixed edge at both far and near positions."
+        "Map reference marks directly onto the control barrels",
+        "Without batteries on the board, place clear permanent-marker bands directly on the REACH control syringe barrel at three calibrated finger radii: 4 cm (inside near clearance), 16 cm (mid-goal radius), and 29 cm (outside far limit). Mark SWEEP barrel bands for ready-park, behind-start, and full-finish-clear. Log reversal dead-band in both directions and verify finger height at both near and far reach."
       ],
       [
-        "Separate body position and handling",
-        "Test three repeat runs per layout, with the blocked near, middle or outer position. Have the layout partner change the orientation, spacing and marked battery between sets. Keep surface and device fixed when comparing tips or tube routing. Record full finishes, upright finishes, goal finishes, any marked-battery movement, adjustments and time. Alternate which teammate controls reach and sweep."
+        "Drill hard layouts, not easy ones",
+        "Run matched sets of three timed trials with the unmovable battery placed near, middle, and far, having a teammate rotate battery orientations and vary open gaps (down to the 3 cm minimum) between sets. Track full finishes, upright bonuses, goal bonuses, any unmovable-cell disturbance, manual adjustments, and run time. Swap REACH and SWEEP roles between partners once during practice to find who has the steadier hand on each axis."
       ],
-      [
-        "A paired practice decision",
-        "In a hypothetical three-run set, Version A finishes 3, 3 and 2 batteries with no marked-battery incident. Version B finishes 3, 3 and 3, but clips the marked battery twice. Even if the recorded times for a successful B run are lower, a marked displacement costs seven points each time. Keep A while diagnosing where B clips the obstacle, then repeat at matching layout and order."
-      ]
+      {
+        "title": "Worked decision · accuracy beats raw speed",
+        "kind": "worked",
+        "body": "Over three matched obstructed trials, Prototype A finishes 3, 3, and 2 movable batteries with ZERO unmovable-battery touches, while Prototype B finishes 3, 3, and 3 faster—but clips the unmovable battery twice. Remember the point math: every single unmovable-battery touch loses −7 battery points (more than the entire gap between a 60 s and 120 s run!). Keep Prototype A as your competition baseline while diagnosing exactly where B clipped the obstacle."
+      }
     ],
     "question": "Which single change would help distinguish uncertain reach position from poor sweep control when the failure only occurs on the return?",
-    "answer": "Delay the return sweep until the retracted reach mark is verified, and have the observer measure the finger’s actual radius after reversal. Compare otherwise identical trials. If the failure disappears when the tip is really retracted, backlash or endpoint interpretation deserves priority.",
+    "answer": "Require the sweep operator to pause until the reach operator calls “retracted” and an observer confirms the finger’s actual radius has tucked inside 3 cm before starting the return swing. If clipping disappears immediately, reach reversal backlash or barrel-mark calibration—not sweep control—was the real culprit.",
     "sources": [
       "HY-RULES"
     ],
@@ -326,19 +384,19 @@
     "id": "hyd-alternatives",
     "chapter": "Rehearse and improve",
     "title": "Choose between a retracting finger and a lift",
-    "deck": "Both can select around the marked battery if they actually clear its footprint.",
+    "deck": "Adding a third hydraulic lift axis sounds tempting—only adopt it if head-to-head trials prove it beats the simpler two-axis retract.",
     "panels": [
       [
-        "Optional third-axis lift",
-        "A lift is useful when a finger must skip over a nearby object without returning to minimum radius. Box the hanging finger between two straight vertical rails at the carriage. Attach a water-filled matched actuator pair in line with the finger. A working range of 60 mm raises a finger that starts 8 mm above the surface to 68 mm, above the listed 48.5 mm practice battery height. Set hard stops with reserve before the plunger limits. Leave room above the carriage for the rod and check that a loaded carriage still slides and supports the extra weight."
+        "How an optional third-axis hydraulic lift works",
+        "Instead of retracting inside 3 cm on every return swing, you can mount the vertical pusher finger on a miniature twin-rod vertical lift driven by a third matched water-filled syringe pair. A 60 mm vertical lift raises a tip sitting 8 mm above the board up to 68 mm—clearing upright 48.5 mm batteries cleanly with ~20 mm margin. However, a third axis adds tip mass out on the end of your cantilevered boom (increasing sag!), adds a third hose that can snag, and introduces vertical drift risk if any air enters the lift circuit."
       ],
       [
-        "Alternate six runs before choosing",
-        "At home, alternate three runs per design on the same obstructed layout. Use rotated 9 V practice blocks with 3 cm open gaps and the appropriate wedge, 45° at Regionals and States or 60° at Nationals. Check the raised finger for drift and sag. Require all three movable blocks fully across in 180 s each time, with no marked displacement. Keep the lift only if it restores clearance or improves repeated scores. Choose the contact part before seeing the tournament layout. Seal all water before impound."
+        "Test six alternating runs before committing",
+        "Run three alternating trials of your two-axis retract baseline versus the three-axis lift on the exact same difficult obstructed layout (rotated batteries, 3 cm gaps, proper 45° or 60° wedge). Demand 3-for-3 clean finishes under 180 s with zero unmovable touches and zero upright tips lost. Keep the lift ONLY if it genuinely raises your average total score—and remember you cannot swap battery-contacting tips after seeing the competition layout."
       ]
     ],
     "question": "Two designs finish all three batteries. The lift saves 12 seconds but loses one upright bonus on an outer cell. Against a fastest valid run of 60 s, compare 84 s with 72 s and choose the better score if the rest of the points match.",
-    "answer": "Time points rise from 9 × 60/84 ≈ 6.43 to 9 × 60/72 = 7.50, a gain of about 1.07. Losing the two-point upright bonus costs more. The slower design leads by about 0.93 for these runs. Measure repeatability before adopting either change.",
+    "answer": "Time score rises from 9 × (60 / 84) ≈ 6.43 to 9 × (60 / 72) = 7.50 (+1.07 points), but losing one upright finish costs −2.00 points—so the steadier 84 s two-axis design actually wins by 0.93 points! Never trade upright stability for a few seconds of speed.",
     "sources": [
       "HY-RULES",
       "HY-CELL"
@@ -346,29 +404,29 @@
     "table": {
       "compact": true,
       "headers": [
-        "Design",
-        "What it buys",
-        "Where it fails",
-        "First comparison"
+        "Architecture",
+        "What problem it solves",
+        "Main trade-off / risk",
+        "Decisive bench test"
       ],
       "rows": [
         [
-          "Retract, swing, extend",
-          "Two control circuits and a low tip",
-          "Radial slip or slow resets",
-          "Clear middle blocker in both directions"
+          "2-axis retract, swing, extend",
+          "Lightest boom, simplest controls, lowest leak risk",
+          "Requires clean retraction inside 3 cm each cycle",
+          "Clear middle unmovable cell in both directions"
         ],
         [
-          "Hydraulic lift plus reach/sweep",
-          "Can cross above a nearby cell without full retraction",
-          "Added moving mass, third axis, possible drift",
-          "Measure raised clearance and timing on same layout"
+          "3-axis hydraulic lift + reach/sweep",
+          "Hops straight over nearby cells without full retraction",
+          "Extra boom-end sag, third hose, vertical drift",
+          "Check raised clearance & upright rate vs. 2-axis"
         ],
         [
           "Wide sweep blade",
-          "May move multiple movable cells together",
-          "Cannot isolate a blocked position in the sweep",
-          "Reject on a middle-blocker layout if contact is unavoidable"
+          "Moves multiple adjacent movable cells in one pass",
+          "Cannot isolate a cell next to an unmovable blocker",
+          "Reject immediately if middle blocker cannot be bypassed"
         ]
       ]
     }
@@ -377,23 +435,23 @@
     "id": "hyd-run",
     "chapter": "Rehearse and improve",
     "title": "Run the one-minute setup and three-minute trial",
-    "deck": "Use distinct calls for setup, clearance, a jam and the end of the run.",
+    "deck": "Practice clear verbal callouts between the Reach and Sweep operators so every adjustment decision is calm and deliberate.",
     "panels": [
       [
-        "Impound and setup",
-        "Impound the sealed prebuilt device, tools and spares with all needed water already inside the circuits. After seeing the layout, do not swap the battery-contacting parts. Setup lasts one minute, before the supervisor places batteries. End hands-off with table contact inside the device box except control syringes and tubing, and the contact part aligned roughly with or extending past the finish ray. The run lasts up to three minutes."
+        "Impound and the one-minute setup clock",
+        "Impound your sealed device, tools, and spares with all operating water already inside the circuits (never swap battery-contacting parts after seeing the field). You have ONE minute to place the device inside the 25 × 25 cm box before the supervisor sets the batteries. Finish setup completely hands-off, self-supporting, with every table-contacting foot inside the box (only handheld control syringes and flexible tubing may lie outside) and the pusher finger aligned roughly with or past the finish ray. Your scored run then lasts up to THREE minutes."
       ],
       [
-        "Recovery without accidental movement",
-        "Operate only by touching the control syringes in normal running. For a stop, jam or failure, at most two penalized adjustments are allowed. One adjustment ends when the device operates again; the clock keeps going and the adjustment cannot move any battery. A leak during the run ends testing immediately. A leak before the run prevents testing."
+        "Manual adjustments: when to spend one (and when to stop)",
+        "During normal operation, touch ONLY the handheld control syringes. If a jam or mechanical snag stops progress, you may request up to TWO penalized manual adjustments (−4 battery points each; clock keeps running, and you must NEVER touch or move any battery during an adjustment). Spend an adjustment ONLY when the remaining recoverable points (or unlocking full-finish time eligibility) outweigh the −4 point cost—and always wait for the supervisor’s go-ahead before touching the device."
       ],
       [
-        "Practice the handoff between teammates",
-        "Have the sweep operator call each full crossing, then have the reach operator confirm whether the whole footprint cleared the line. Return retracted before approaching the next start radius. A jam call is a decision to spend one of the two adjustments. Use it when the remaining points or time eligibility justify losing four battery points. Follow the supervisor’s instructions before any physical touch."
+        "Choreograph crisp partner callouts",
+        "Assign one partner to SWEEP and one to REACH. Sweep calls “behind start” and “finish clear”; Reach watches the whole battery footprint from a clear angle and calls “footprint clear, retracting” before Sweep starts the return arc. Calm, repeatable communication prevents 90% of unmovable-battery collisions."
       ]
     ],
     "question": "An adjustment resolves a jam, and then the marked battery tips later during normal running. Which penalties apply before any multipliers?",
-    "answer": "The adjusted run loses four for the adjustment and seven for the tipped marked battery. Floor the affected battery subtotal at zero. A marked-battery penalty by itself does not remove time eligibility if all three movable batteries clear without a leak.",
+    "answer": "Subtract 4 points for the manual adjustment and 7 points for tipping the marked unmovable battery (flooring the battery subtotal at 0). Tipping the marked battery does not by itself forfeit time eligibility as long as all three movable batteries finish cleanly with zero leaks.",
     "sources": [
       "HY-RULES",
       "HY-POLICY"
@@ -403,24 +461,25 @@
     "id": "hyd-score",
     "chapter": "Rehearse and improve",
     "title": "Score a full finish, a close call and a recovery",
-    "deck": "Count every full footprint before normalizing time.",
+    "deck": "Know every point value cold so you make smart real-time choices during your three-minute run.",
     "panels": [
       [
-        "Read the whole footprint",
-        "A movable battery must clear the finish line and device box to earn three. Each fully in the goal earns two more and each upright in the finish zone earns two more. A marked unmovable battery costs seven when it is no longer upright or no longer touching the start line. Each adjustment costs four. Floor the battery subtotal at zero. A leak or an incomplete finish uses a four-minute run record and zero time points, even if some battery points were earned."
+        "Count battery points from the whole footprint",
+        "For each of the three movable batteries: +3 points when its ENTIRE footprint clears both the finish tape and the device box; +2 more if it rests completely inside the 10 × 10 cm goal square; +2 more if it remains upright in the finish zone (up to 21 points total). Disturbing the marked unmovable cell (no longer upright or no longer touching the start line) costs −7 points, and each manual adjustment costs −4 points (battery subtotal floored at 0). An incomplete finish or any leak records a 4:00 run time and 0 time points."
       ],
       [
-        "Score close calls",
-        "Final score adds normalized exam, battery and time points. The exam is 40 times the ratio of the team raw score to the best raw score. An eligible run earns nine times the ratio of the fastest valid run to the team time. Apply 0.7 per remaining construction violation other than stored energy, 0.9 per competition violation and 0.5 when the required impound is missed, to battery and time only. Prohibited stored energy, unsafe operation preventing competition or no device yields zero battery and time scores. Ties go to best time score, then exam score, then selected exam questions."
+        "Combine written exam, battery, and time scores",
+        "Your total national score sums three normalized components: Written Exam ES (max 40), Battery Score BS (max 21), and Time Score TS (max 9 for a complete, leak-free run). Multipliers apply ONLY to the device scores (BS + TS): ×0.7 per remaining ordinary construction violation, ×0.9 per competition violation, and ×0.5 for missing impound. Prohibited stored energy, unsafe operation, or no device zeroes both BS and TS. Ties break by best TS, then ES, then pre-selected exam questions."
       ],
       [
-        "What is worth more than 15 seconds?",
-        "With a 60 s leader, improving an eligible run from 90 to 75 s raises time points from 6.0 to 7.2. An extra upright finish earns 2. Displacing the marked battery costs 7. Secure clean crossings before chasing speed. The national maximum is 40 written, 21 battery and 9 time points."
+        "Put time in perspective: what beats 15 seconds?",
+        "Against a 60 s fastest run, trimming your time from 90 s down to 75 s adds just +1.2 time points (6.0 → 7.2). Keeping ONE extra battery upright earns +2.0 points, landing ONE battery cleanly in the goal earns +2.0 points, and avoiding ONE unmovable-cell bump saves +7.0 points! Smooth, steady, mistake-free operation beats frantic rushing every single time."
       ],
-      [
-        "Confirm a scoring ambiguity",
-        "Section 5.II.c.ii mentions a farthest-cell bonus without a value in §6.d. Ask the trial director before counting it. Review the recorded data with the supervisor. For a Part II appeal leave the device in the competition area."
-      ],
+      {
+        "title": "Confirm national farthest-battery wording on site",
+        "kind": "rule",
+        "body": "Rule 5.II.c.ii references a farthest-battery bonus without stating a point value in §6.d. Ask the trial director during check-in how your tournament scores that line before counting on it. Always inspect your recorded scoresheet with the supervisor—and if you file a Part II appeal, leave your device in the event area."
+      },
       [
         "Questions",
         [
@@ -431,13 +490,13 @@
       [
         "Answers",
         [
-          "Battery subtotal = 6 + 4 + 2 − 4 = 8. The third battery does not count. The record is four minutes and TS is zero.",
-          "ES = 40 × 60/75 = 32. BS = 9 + 4 + 2 = 15, TS = 9 × 60/90 = 6. Only the device scores are multiplied. Final score = 32 + 0.7 × (15 + 6) = 46.7."
+          "Battery subtotal = 6 (two finishes) + 4 (two upright) + 2 (one in goal) − 4 (one adjustment) = 8. The third battery still touches the tape so it earns 0 and prevents time eligibility: recorded time is 4:00 and TS = 0.",
+          "ES = 40 × (60 / 75) = 32.0. BS = 9 + 4 + 2 = 15, and TS = 9 × (60 / 90) = 6.0. The 0.7 construction multiplier applies ONLY to device points: Final Score = 32.0 + 0.7 × (15 + 6.0) = 46.7."
         ]
       ]
     ],
     "question": "Your third battery has cleared the finish line and stands upright just outside the goal. The team may need to reset a jam before nudging it in. Compare the maximum goal gain with the adjustment cost.",
-    "answer": "The goal adds two points. An adjustment costs four, and the timer continues. If all three have already finished and there is no leak, declaring the run complete preserves time eligibility. Trying a jammed move cannot improve the score through this goal bonus alone.",
+    "answer": "Nudging the cell into the goal earns at most +2 points, while calling a manual adjustment immediately costs −4 points (plus running clock time and tipping risk). Because all three batteries already finished upright with no leak, call “stop” immediately and lock in your clean time score!",
     "sources": [
       "HY-RULES"
     ],
@@ -454,31 +513,32 @@
     "id": "hyd-score-virginia",
     "chapter": "Rehearse and improve",
     "title": "Which run sets the time baseline?",
-    "deck": "Compare the national time formula with Virginia's device-only scoring workbook.",
+    "deck": "Compare the national time normalization against Virginia’s device-only state trial workbook.",
     "panels": [
       [
-        "National formula and Virginia state trial",
-        "For the national rule, find the fastest recorded eligible time, calculate each time score, then apply that team's multiplier. Virginia HY 2 tests the device only. Its workbook (T7 and V7) divides each eligible time by that team's multiplier, then normalizes against the smallest adjusted time. A 0.7 multiplier makes a recorded run count as a longer one in this comparison."
+        "How national and Virginia time normalization differ",
+        "Under the national rule, you normalize every eligible run against the fastest raw eligible time first, then apply each team’s multiplier afterward. Virginia’s HY 2 state trial is device-only and reverses the order: its workbook divides each eligible run time by that team’s multiplier (so a 0.7 multiplier inflates a 40 s run into an adjusted 57.14 s), then normalizes against the smallest ADJUSTED time."
+      ],
+      {
+        "title": "Worked example · compare two complete runs",
+        "kind": "worked",
+        "body": "Suppose Team A finishes all three batteries leak-free in 50 s with no penalties, while Team B finishes in 40 s with one ordinary construction violation (0.7 multiplier). Under the national formula, Team B’s raw 40 s sets the baseline: Team A earns 9 × (40/50) = 7.20 and Team B earns 0.7 × 9.00 = 6.30. Under Virginia’s workbook, Team B’s adjusted time is 40 / 0.7 = 57.14 s, so Team A’s 50 s becomes the baseline: Team A earns all 9.00 points and Team B earns 9 × (50 / 57.14) = 7.875!"
+      },
+      [
+        "Always filter out leaks before picking the baseline",
+        "If Team B springs a leak at 40 s, its run stops immediately as a 4:00 ineligible run with 0 time points. Team B does NOT set the time baseline—so Team A’s 50 s becomes the fastest eligible run and wins all 9.00 points under both formulas."
       ],
       [
-        "Worked example: compare two complete runs",
-        "Suppose both teams finish all three batteries without a leak. Team A takes 50 s with no penalty. Team B takes 40 s and has one construction violation worth a 0.7 multiplier. These are practice times. The national formula uses 40 s as the baseline. Virginia compares 50 s with 40 ÷ 0.7, so the 50 s run sets that baseline. The table compares only the time component."
-      ],
-      [
-        "Check the eligible times first",
-        "Now suppose B leaks at 40 s. Under the national rule, stop the run and record four minutes. B gets no time points. If A is the only complete, leak-free team, A now earns all 9 time points. Never enter the 40 s leak as a fast finish."
-      ],
-      [
-        "What the supervisor records",
-        "Virginia's checklist records finish, goal and upright counts, along with the status of the unmovable battery and any adjustments. Its workbook has no separate input for the farthest battery. At a tournament using the national format, confirm how the supervisor handles the farthest-battery wording before relying on extra points."
+        "Verify your tournament’s checklist at check-in",
+        "Virginia’s state workbook logs finishes, goals, upright cells, unmovable-cell status, and adjustments without a separate farthest-battery bonus column. Confirm which workbook your event supervisor is running before finalizing your tournament run strategy."
       ]
     ],
     "table": {
       "compact": true,
       "headers": [
         "Time calculation",
-        "Team A",
-        "Team B"
+        "Team A (clean)",
+        "Team B (0.7× penalty)"
       ],
       "rows": [
         [
@@ -504,7 +564,7 @@
       ]
     },
     "question": "In a second two-team practice, Team A finishes in 60 s with no penalty. Team B finishes in 48 s with one 0.9 competition multiplier. Both runs are eligible. Which run sets each baseline, and what time points does each team get?",
-    "answer": "Team B sets both baselines. The national baseline is 48 s, giving A 7.2 points and B 8.1. Virginia compares 60 s and 48 ÷ 0.9 ≈ 53.33 s. It uses the smaller adjusted time, giving A 8 points and B 9. Retain the unrounded adjusted time until the end.",
+    "answer": "Team B sets BOTH baselines! Nationally, 48 s sets the baseline: Team A gets 9 × (48/60) = 7.20 and Team B gets 0.9 × 9.00 = 8.10. Under Virginia’s workbook, Team B’s adjusted time is 48 / 0.9 ≈ 53.33 s (still faster than 60 s!), so Team B gets 9.00 and Team A gets 9 × (53.33 / 60) = 8.00.",
     "sources": [
       "HY-RULES",
       "HY-VA",

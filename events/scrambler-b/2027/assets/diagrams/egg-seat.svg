@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 239">
 <title>Wood backstop, two dowels, center tape and egg height</title>
 <defs><marker id="arrow" viewBox="0 -4 8 8" refX="7" refY="0" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,-3.5 L7,0 L0,3.5" fill="none" stroke="#1c333f"/></marker></defs>
-<text x="30" y="22" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Front view</text>
-<text x="419" y="22" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Side view</text>
+<text x="16" y="21" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">Front view</text>
+<text x="419" y="21" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">Side view</text>
 <rect x="105" y="46" width="127" height="127" fill="#f1d5a6" stroke="#1c333f"/>
 <path d="M105,39 L232,39" fill="none" stroke="#1c333f" stroke-width="1.1" stroke-linejoin="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
-<text x="267" y="43" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">50 mm</text>
+<text x="168" y="31" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="14.5" font-weight="500">50 mm</text>
 <circle cx="138" cy="154" r="10" fill="#b78859" stroke="#1c333f" stroke-width="1.6"/>
 <circle cx="199" cy="154" r="10" fill="#b78859" stroke="#1c333f" stroke-width="1.6"/>
 <path d="M113 115 Q111 94 125 75 Q144 55 172 61 Q206 62 222 85 Q234 107 216 135 Q202 154 168 154 Q133 153 120 136Z" fill="#fff6de" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
@@ -26,7 +26,7 @@
 <path d="M523,168 L618,168" fill="none" stroke="#8e9da3" stroke-width="1.2" stroke-linejoin="round" />
 <text x="616" y="85" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Tape midway</text>
 <path d="M609,82 L500,88" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
-<text x="571" y="141" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
-<path d="M590,127 L572,117" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
+<text x="616" y="144" text-anchor="start" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
+<path d="M610,139 L576,118" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
 
 </svg>

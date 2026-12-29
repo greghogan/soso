@@ -1,38 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#102d3d">
-<title>Reach lever at midstroke and at both stops</title>
-<desc>The rail lies 150 mm from P. The pin can travel along the rail from about 14 to 336 mm. The slot is formed between 4.5 mm holes centered 145 and 224 mm from P.</desc>
-<rect width="900" height="390" fill="#eff6f5"/>
-<path d="M518 16V374" stroke="#9ab5ba" stroke-width="2"/>
-<text x="20" y="33" font-weight="700" font-size="22">1   Swing the full arm</text>
-<text x="537" y="33" font-weight="700" font-size="22">2   Mark from P in mm</text>
-<g text-anchor="middle">
- <text x="99" y="123">14 mm</text><text x="328" y="123">175 mm</text><text x="421" y="123">336 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#17313C">
+<title>Reach lever geometry at midstroke and stops, plus slotted arm end detail</title>
+<desc>The guide rail lies 150 mm from pivot P. The carriage pin travels from 14 to 336 mm along the rail across a plus or minus 47 degree lever swing. The 4.5 mm slot runs between hole centers at 145 mm and 224 mm from P, leaving 8.75 mm of solid wood before the arm end at 235 mm.</desc>
+<defs>
+  <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#17313C"/></marker>
+  <marker id="arrow-s" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto"><path d="M6 0L0 3L6 6Z" fill="#17313C"/></marker>
+</defs>
+<rect x="2" y="2" width="896" height="396" rx="10" fill="#f4f8f8" stroke="#c0d2d4" stroke-width="1.4"/>
+<path d="M518 18V382" stroke="#b3c7ca" stroke-width="1.8"/>
+<text x="22" y="36" font-weight="700" font-size="20">1 · Swing the full arm (±47°)</text>
+<text x="538" y="36" font-weight="700" font-size="20">2 · Mark slot from P (mm)</text>
+
+<!-- Panel 1: reach lever geometry -->
+<!-- Carriage rail -->
+<rect x="74" y="138" width="386" height="22" rx="2" fill="#d0e5e7" stroke="#17313C" stroke-width="1.8"/>
+<!-- Extreme ±47 deg lever centerlines -->
+<path d="M88 140L292 332M432 140L228 332" stroke="#5a747e" stroke-dasharray="6 5" stroke-width="2.5" fill="none"/>
+<!-- Midstroke lever -->
+<rect x="250" y="64" width="20" height="284" rx="3" fill="#087D89"/>
+<path d="M260 76V154" stroke="#ffffff" stroke-linecap="round" stroke-width="6"/>
+<!-- Carriage pin positions -->
+<g fill="#17313C"><circle cx="99" cy="149" r="5.5"/><circle cx="260" cy="149" r="5.5"/><circle cx="421" cy="149" r="5.5"/></g>
+<!-- Clean labels directly above pins (175 mm shifted cleanly above top of arm with leader!) -->
+<text x="99" y="122" text-anchor="middle" font-size="15.5" font-weight="600">14 mm</text>
+<text x="260" y="57" text-anchor="middle" font-size="15" font-weight="700" fill="#087D89">175 mm (center)</text>
+<text x="421" y="122" text-anchor="middle" font-size="15.5" font-weight="600">336 mm</text>
+
+<!-- Swing angle arcs -->
+<path d="M214 252A64 64 0 0 1 249 234M271 234A64 64 0 0 1 306 252" fill="none" stroke="#A96D16" stroke-width="2.6"/>
+<text x="192" y="224" font-size="15.5" font-weight="700" fill="#A96D16">47°</text>
+<text x="296" y="224" font-size="15.5" font-weight="700" fill="#A96D16">47°</text>
+
+<!-- Lever pivot P -->
+<circle cx="260" cy="298" r="7" fill="#ffffff" stroke="#17313C" stroke-width="2.8"/>
+<text x="278" y="303" font-weight="700" font-size="18">P</text>
+
+<!-- Reach syringe actuator bar -->
+<path d="M90 338H260" stroke="#A96D16" stroke-width="9" stroke-linecap="round"/>
+<g fill="#ffffff" stroke="#17313C" stroke-width="2.6"><circle cx="90" cy="338" r="6.5"/><circle cx="260" cy="338" r="6.5"/></g>
+<text x="90" y="374" text-anchor="middle" font-size="15">Barrel pivot</text>
+<line x1="90" y1="358" x2="90" y2="346" stroke="#17313C" stroke-width="1.3"/>
+<text x="260" y="374" text-anchor="middle" font-size="15">Handle pin</text>
+<line x1="260" y1="358" x2="260" y2="346" stroke="#17313C" stroke-width="1.3"/>
+
+<!-- 150 mm dimension line extending cleanly to P -->
+<path d="M466 149H492M272 298H492" stroke="#859fa4" stroke-width="1.3" stroke-dasharray="4 4"/>
+<path d="M484 153V294" stroke="#17313C" stroke-width="1.8" marker-start="url(#arrow-s)" marker-end="url(#arrow)"/>
+<text x="472" y="232" text-anchor="middle" font-size="15.5" font-weight="700" transform="rotate(-90 472 232)">150 mm</text>
+
+<!-- Panel 2: Slot end detail -->
+<text x="538" y="76" font-size="16" fill="#466068">End detail · 4.5 mm wide slot</text>
+<g stroke="#17313C" stroke-width="2" fill="none">
+  <path d="M550 164H826V214H550L558 202L550 190L558 177Z" fill="#cde5e2"/>
+  <rect x="590" y="182" width="206" height="14" rx="7" fill="#ffffff"/>
+  <!-- Center marks for 145 and 224 mm hole centers -->
+  <path d="M597 189V132M789 189V132M826 216V254" stroke-width="1.4" stroke-dasharray="4 3"/>
 </g>
-<rect x="85" y="137" width="382" height="22" fill="#cadfe0" stroke="#102d3d" stroke-width="2"/>
-<path d="M88 138L296.6 332.1M432 138L223.4 332.1" stroke="#516a77" stroke-dasharray="7 5" stroke-width="3" fill="none"/>
-<rect x="250" y="63" width="20" height="285" rx="3" fill="#006d70"/>
-<path d="M260 74V153" stroke="#fff" stroke-linecap="round" stroke-width="6"/>
-<g fill="#102d3d"><circle cx="99" cy="148" r="6"/><circle cx="260" cy="148" r="6"/><circle cx="421" cy="148" r="6"/></g>
-<path d="M212 253A66 66 0 0 1 249 233M271 233A66 66 0 0 1 308 253" fill="none" stroke="#985b16" stroke-width="3"/>
-<text x="190" y="220">47°</text><text x="294" y="220">47°</text>
-<circle cx="260" cy="298" r="7" fill="white" stroke="#102d3d" stroke-width="3"/>
-<text x="281" y="300" font-weight="700">P</text>
-<path d="M90 338H260" stroke="#985b16" stroke-width="10"/>
-<g fill="white" stroke="#102d3d" stroke-width="3"><circle cx="90" cy="338" r="7"/><circle cx="260" cy="338" r="7"/></g>
-<text x="34" y="372">Barrel pivot</text>
-<text x="238" y="372">Handle pin</text>
-<path d="M469 148H491V298H444M483 156L491 148L499 156M483 290L491 298L499 290" fill="none" stroke="#102d3d" stroke-width="2"/>
-<text x="475" y="267" transform="rotate(-90 475 267)">150 mm</text>
-<text x="535" y="76">End detail · 4.5 mm slot</text>
-<g stroke="#102d3d" stroke-width="2" fill="none">
- <path d="M547 169H818V216H547L555 205L547 194L555 181Z" fill="#c7e3df"/>
- <rect x="587.5" y="186.9" width="208.75" height="11.25" rx="5.625" fill="#fff"/>
- <path d="M593 195V143H556M791 195V143H735M818 217V250H810"/>
-</g>
-<text x="555" y="133">145</text>
-<text x="735" y="133">224</text>
-<text x="535" y="252">Arm end</text><text x="749" y="253">235</text>
-<text x="535" y="298">Outer cut edge at 226.25</text>
-<text x="535" y="332" font-weight="700">8.75 mm of solid stock</text>
-<text x="535" y="362">Limit travel with stops.</text>
+<!-- Clean centered labels above witness lines -->
+<text x="597" y="124" text-anchor="middle" font-size="15.5" font-weight="700">145 mm</text>
+<text x="789" y="124" text-anchor="middle" font-size="15.5" font-weight="700">224 mm</text>
+<text x="826" y="274" text-anchor="middle" font-size="15.5" font-weight="700">235 mm</text>
+<text x="826" y="292" text-anchor="middle" font-size="13.5" fill="#466068">(arm end)</text>
+
+<!-- 8.75 mm solid stock callout arrow -->
+<path d="M796 232H825" stroke="#A96D16" stroke-width="2" marker-start="url(#arrow-s)" marker-end="url(#arrow)"/>
+<text x="538" y="250" font-size="15" fill="#466068">Outer cut edge at 226.25 mm</text>
+<text x="538" y="330" font-size="16" font-weight="700" fill="#A96D16">8.75 mm solid stock past slot</text>
+<text x="538" y="358" font-size="13.5" fill="#466068">Set external stops before pin hits slot ends.</text>
 </svg>

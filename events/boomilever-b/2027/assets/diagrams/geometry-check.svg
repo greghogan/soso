@@ -1,15 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="title desc">
-<title id="title">Two views, different checks</title><desc id="desc">An original diagram distinguishing reach, block height with the full empty assembly hanging and face contact; not a template.</desc>
-<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#213c45"/></marker><linearGradient id="dark" x2="1" y2="1"><stop stop-color="#102630"/><stop offset="1" stop-color="#244b52"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#f9d79b"/><stop offset="1" stop-color="#926539"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+<title id="title">Two views, different checks</title>
+<desc id="desc">An original diagram distinguishing chain reach (40 to 45 cm), empty loading-block height above the bolt plane, and wall-face contact inside plus or minus 4 cm and above the 15 cm or 20 cm line.</desc>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#17313C"/></marker>
+  <marker id="arrow-s" markerWidth="7" markerHeight="7" refX="1" refY="3.5" orient="auto"><path d="M7 0L0 3.5L7 7Z" fill="#17313C"/></marker>
+</defs>
+<g font-family="DejaVu Sans,sans-serif" fill="#17313C">
+  <rect x="6" y="6" width="438" height="378" rx="10" fill="#f4f8f8" stroke="#c0d2d4" stroke-width="1.4"/>
+  <text x="24" y="34" font-size="19" font-weight="700">Side view · reach and initial height</text>
+  <rect x="456" y="6" width="438" height="378" rx="10" fill="#f4f8f8" stroke="#c0d2d4" stroke-width="1.4"/>
+  <text x="474" y="34" font-size="19" font-weight="700">Wall face · contact zones (Div B)</text>
 
-<g font-family="DejaVu Sans,sans-serif" font-size="21" fill="#203a41"><rect x="7" y="8" width="435" height="359" rx="12" fill="#f0f5f4" stroke="#abc0bc"/><text x="24" y="38" font-weight="700">View along the side</text><rect x="457" y="8" width="435" height="359" rx="12" fill="#f0f5f4" stroke="#abc0bc"/><text x="474" y="38" font-weight="700">Look straight at the wall</text>
-<path d="M89 78V305" stroke="#355259" stroke-width="12"/><path d="M90 135H397" stroke="#839e9e" stroke-width="2" stroke-dasharray="6 7"/>
-<path d="M99 135L346 101L99 238" fill="none" stroke="#378176" stroke-width="10" stroke-linejoin="round"/><circle cx="100" cy="135" r="9" fill="#d29a57"/>
-<rect x="319" y="81" width="54" height="22" fill="#d29a57" stroke="#633e25"/><path d="M346 104V196" stroke="#213c45" stroke-width="2" stroke-dasharray="4 5"/><path d="M346 195L320 211H372Z M320 211L331 233H361L372 211" fill="#e6efed" stroke="#213c45" stroke-width="2"/><path d="M346 234V253" stroke="#839e9e" stroke-width="2" stroke-dasharray="4 5"/><path d="M106 258H339" stroke="#213c45" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="116" y="290">Measure reach to chain axis</text><text x="111" y="159" font-size="18">Bolt plane</text><text x="162" y="75" font-size="18">Block bottom above plane</text><text x="132" y="242" font-size="18">Empty bucket hanging</text>
-<rect x="524" y="79" width="304" height="203" fill="#fff" stroke="#b3c1c3"/><path d="M615 81V282M737 81V282" stroke="#2d766f" stroke-width="3" stroke-dasharray="6 5"/><path d="M525 190H828M525 236H828" stroke="#51666b" stroke-width="3"/>
-<path d="M676 85V281" stroke="#839e9e" stroke-dasharray="4 5"/><circle cx="676" cy="111" r="9" fill="#d29a57"/>
-<circle cx="648" cy="166" r="9" fill="#397b73"/><circle cx="704" cy="166" r="9" fill="#397b73"/>
-<text x="541" y="185" font-size="18">15 cm</text><text x="541" y="230" font-size="18">20 cm</text><text x="500" y="316">Both contacts stay inside the</text><text x="500" y="342">side marks and above the target.</text></g>
+  <!-- Left panel: side view -->
+  <path d="M84 68V310" stroke="#355259" stroke-width="12"/>
+  <path d="M84 142H412" stroke="#6f898e" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <path d="M96 142L346 112L96 246" fill="none" stroke="#087D89" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="96" cy="142" r="8" fill="#c9893d" stroke="#5c3a14" stroke-width="1.5"/>
+  <rect x="319" y="88" width="54" height="22" rx="2" fill="#d79b52" stroke="#633e25" stroke-width="1.5"/>
+  <!-- Leader pointing explicitly to block bottom -->
+  <path d="M312 72L324 106" fill="none" stroke="#17313C" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="104" y="68" text-anchor="start" font-size="14.5" font-weight="600">Block bottom above bolt plane</text>
+  <text x="104" y="162" font-size="14.5" fill="#466068">Bolt plane</text>
 
+  <!-- Chain and hanging empty bucket -->
+  <path d="M346 112V208" stroke="#17313C" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M346 208L322 224H370Z M322 224L331 250H361L370 224" fill="#dce8e8" stroke="#17313C" stroke-width="1.8"/>
+  <path d="M346 254V296" stroke="#6f898e" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <text x="310" y="242" text-anchor="end" font-size="15">Empty assembly</text>
+  <text x="310" y="260" text-anchor="end" font-size="15">hanging freely</text>
+
+  <!-- Reach dimension -->
+  <path d="M96 296H340" stroke="#17313C" stroke-width="1.8" marker-start="url(#arrow-s)" marker-end="url(#arrow)"/>
+  <text x="218" y="322" text-anchor="middle" font-size="16" font-weight="700">40–45 cm reach to chain axis</text>
+  <text x="218" y="346" text-anchor="middle" font-size="14" fill="#466068">Lateral offset ≤ 2.5 cm from wall center</text>
+
+  <!-- Right panel: front wall view (proportional: 1 cm = 9 px vertically, 1 cm = 14 px horizontally) -->
+  <rect x="524" y="64" width="302" height="234" fill="#ffffff" stroke="#a6babd" stroke-width="1.5"/>
+  <!-- Shaded legal bonus zone (above 15 cm, inside ±4 cm) -->
+  <rect x="619" y="102" width="112" height="108" fill="#e6f4f4"/>
+  <!-- Shaded legal base zone (15–20 cm, inside ±4 cm) -->
+  <rect x="619" y="210" width="112" height="45" fill="#f7f0e4"/>
+  <!-- Centerline and ±4 cm width marks -->
+  <path d="M675 66V296" stroke="#89a2a6" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <path d="M619 66V296M731 66V296" stroke="#087D89" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <!-- 15 cm bonus line and 20 cm base line -->
+  <path d="M525 210H825" stroke="#087D89" stroke-width="2.5"/>
+  <path d="M525 255H825" stroke="#526870" stroke-width="2.5"/>
+  <!-- Bolt and two bearing contacts -->
+  <circle cx="675" cy="102" r="8" fill="#d79b52" stroke="#633e25" stroke-width="1.5"/>
+  <text x="690" y="96" font-size="14" fill="#466068">Bolt</text>
+  <circle cx="649" cy="186" r="8" fill="#087D89" stroke="#17313C" stroke-width="1.2"/>
+  <circle cx="701" cy="186" r="8" fill="#087D89" stroke="#17313C" stroke-width="1.2"/>
+
+  <!-- Dimension and zone labels -->
+  <text x="619" y="58" text-anchor="middle" font-size="13.5" fill="#087D89" font-weight="700">−4 cm</text>
+  <text x="731" y="58" text-anchor="middle" font-size="13.5" fill="#087D89" font-weight="700">+4 cm</text>
+  <text x="533" y="204" font-size="15" font-weight="700" fill="#087D89">15 cm</text>
+  <text x="742" y="204" font-size="13.5" fill="#087D89">Bonus line</text>
+  <text x="533" y="249" font-size="15" font-weight="700">20 cm</text>
+  <text x="742" y="249" font-size="13.5" fill="#466068">Base line</text>
+
+  <text x="675" y="324" text-anchor="middle" font-size="15.5" font-weight="600">All wall contact stays inside ±4 cm</text>
+  <text x="675" y="346" text-anchor="middle" font-size="14" fill="#466068">Above 15 cm for bonus · above 20 cm for Tier 1</text>
+</g>
 </svg>

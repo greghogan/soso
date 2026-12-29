@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-12-19",
+    "tool": "Google Nano Banana image generation",
+    "reference_images": [],
+    "asset": "events/scrambler-b/2027/assets/illustrations/scrambler-cover.png",
+    "purpose": "Scrambler B build-guide full-bleed cover showing a mechanical falling-mass launcher and egg-carrying vehicle with wingnut brake and wooden backstop.",
+    "prompt_summary": "Photorealistic studio engineering illustration of a purely mechanical Science Olympiad Scrambler vehicle with birch deck, rubber-tired wheels, visible threaded rear axle and brass wingnut brake, unpadded square hardwood backstop with twin dowels and centrally taped raw egg poised in front of a wooden falling-mass launcher tower on a dark slate track with clean dark midnight-navy top/bottom zones. No text, wires, or electronics.",
+    "limitations": "Conceptual studio cover scene, not a scaled competition blueprint or rules compliance certificate.",
+    "review": "Visually inspected at full resolution. Purely mechanical (no wires/electronics), egg pointed end forward with central tape leaving both ends clear, zero text, high contrast dark text zones."
+  },
+  {
+    "date": "2026-12-19",
+    "tool": "Google Nano Banana image generation",
+    "reference_images": [],
+    "asset": "events/scrambler-b/2027/assets/illustrations/scrambler-mechanism.png",
+    "purpose": "Scrambler B rear drivetrain and wingnut-brake cutaway showing 3D-printed horizontal-layer bearing blocks, flanged bearings, threaded M6 axle, guided brass wingnut, and locked jam nuts.",
+    "prompt_summary": "Photorealistic rear underside cutaway on light drafting background showing a birch plywood deck, dark-teal 3D-printed bearing blocks with horizontal FDM layer texture, flanged ball bearings, M6 threaded steel axle, brass wingnut riding in an aluminum U-channel guide toward locked hex jam nuts, and O-ring tired wheels. No text or labels.",
+    "limitations": "Conceptual mechanical cutaway illustrating drivetrain alignment and FDM print orientation; verify clearances and hardware on your own vehicle.",
+    "review": "Visually inspected at full resolution. Clean horizontal layer-line orientation visible on bearing blocks, accurate wingnut-in-channel and twin jam-nut geometry, crisp grayscale contrast, zero text."
+  }
+]

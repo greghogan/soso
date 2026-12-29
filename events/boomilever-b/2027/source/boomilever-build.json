@@ -3,23 +3,28 @@
     "id": "boom-mission",
     "chapter": "The competition geometry",
     "title": "The event in one load path",
-    "deck": "Keep the structure light, but make the load reach the wall reliably.",
+    "deck": "Carry up to 15 kg out from a vertical wall using as few grams of wood and glue as possible.",
     "panels": [
       [
-        "What the team brings",
-        "Bring one integrated wood-and-adhesive structure and Category B impact eye protection marked Z87+. There is no impound. At an in-person tournament, the supervisor supplies the testing apparatus; teams may not measure or adjust it or bring their own equipment, tools, or instruments. Be able to explain your construction and how the device works."
+        "The engineering challenge",
+        "A Boomilever is a cantilevered bridge anchored to a vertical test wall instead of resting on two piers. You hang a loading block and sand bucket 40–45 cm out from the wall, and your structure has to carry every newton of that weight safely back into a single steel mounting bolt and a flat wall contact patch below it. Because your score divides the supported load (plus any bonus) by your structure’s mass, every gram of wood and glue has to earn its keep."
       ],
       [
-        "What changes at check-in",
-        "Submit an estimated load supported for the tie-breaker, not an estimated score. Check-in starts a closed period: stay in the event area and do not seek outside help or materials, communicate outside the event, or alter the structure. The supervisor verifies eye protection, the construction requirements, and the estimate, then records the structure mass."
+        "What your team brings",
+        "Bring one completely integrated wood-and-adhesive structure (no loose spacers, shims, or detachable pieces) and Category B impact-rated eye protection marked Z87+ for both partners. There is no impound. At an in-person tournament, the supervisor supplies the test wall, mounting bolt, loading block, chain, and bucket. Teams may not bring tools, rulers, or measuring devices into the event area, nor measure or adjust the supervisor’s fixture. Be ready to explain clearly how you designed, built, and tested your Boomilever."
       ],
+      {
+        "title": "What locks in at check-in",
+        "kind": "rule",
+        "body": "At check-in you submit an estimated load supported (in grams) for the second tie-breaker—not an estimated score. Check-in starts a closed period: stay in the event area, do not communicate outside the event, and make no alterations to the structure. The supervisor inspects your eye protection and construction rules, records your load estimate, and weighs the structure."
+      },
       [
-        "Our preparation sequence",
-        "First make a repeatable legal fit on a supervised practice fixture. If you have a 2026 design, recheck it: for 2027 the empty loading-block height is measured from the bolt centerline plane, and the base wall contact must sit above the 20 cm line. Then use supervised practice loads to watch for a poor joint or twisted side frame, try a targeted change, and retest."
+        "How to prepare step by step",
+        "Start by building a repeatable, rule-legal baseline on a supervised practice wall before chasing ultra-low mass. Returning from 2026? Recheck two major 2027 changes: the empty loading block’s bottom must start above the horizontal plane through the mounting bolt centerline, and Division B’s base contact boundary sits at 20 cm below the bolt (with the 5,000 g bonus line at 15 cm). Once your baseline fits reliably, use guarded load tests to spot the first joint or stick that yields, make one targeted improvement, and retest."
       ]
     ],
     "question": "Should you put spare mounting wood in a bag to add during check-in if the fit is loose?",
-    "answer": "No. The device is one structure without detachable pieces, and no alterations are allowed once check-in starts. Improve the seating and rehearse on the practice fixture beforehand.",
+    "answer": "No. The device must be one integrated structure with no detachable pieces, and no alterations are permitted once check-in begins. Refine the mounting saddle and rehearse seating on your practice fixture beforehand.",
     "sources": [
       "R01",
       "R04",
@@ -31,23 +36,24 @@
     "id": "boom-fit",
     "chapter": "The competition geometry",
     "title": "Check the three directions before loading",
-    "deck": "Measure from the wall and the designated centerlines.",
+    "deck": "Every legal setup is measured from three references: the wall face, the bolt centerline plane, and the vertical center mark.",
     "panels": [
       [
-        "Reach and centering",
-        "The load-chain centerline must be 40–45 cm horizontally out from the wall, and at most 2.5 cm to either side of the perpendicular line out from the wall center. This is the chain’s position, not the overall length or the outer edge of the frame. The body rests on the prescribed mounting bolt and supports only the loading block."
+        "Horizontal reach and side centering",
+        "With the structure seated on the mounting bolt, the centerline of the hanging load chain must sit between 40 cm and 45 cm horizontally out from the wall face, and no more than 2.5 cm to the left or right of the perpendicular line coming out from the wall’s center. Notice what is actually measured: the chain’s centerline, not the front nose of your wood frame. Your structure may rest only on the mounting bolt and may support only the loading block."
       ],
       [
-        "Wall bearing and initial height",
-        "All face contact must stay inside the width lines, 4 cm either side of center. No contact at the wall’s side, top, or bottom edges. With the entire empty loading assembly hanging, before any sand is added, the loading block’s bottom must be above the horizontal plane through the mounting bolt. Later deflection below that plane by the block itself is allowed; it is not a waiver for wall contact or other support."
+        "Wall contact zone and starting block height",
+        "Every point where your wood presses against the test wall must stay inside the vertical width lines (4 cm to each side of center), and nothing may wrap around the wall’s side, top, or bottom edges. Before any sand is poured, with the entire empty loading block, chain, and bucket hanging freely, the bottom face of the loading block must sit above the horizontal plane passing through the mounting bolt’s center. Once sand loading begins, the frame is allowed to flex downward so the block drops below that plane; however, wall-contact limits remain enforced throughout the entire test."
       ],
-      [
-        "Margins are a design choice",
-        "The base contact boundary is 20 cm below the bolt; the bonus boundary is 15 cm below it. Use §3 and the actual fixture marks, leaving a clear margin above the relevant line during loading. The 10 cm mark is not another score threshold. Don’t design a joint or contact patch to sit right on a boundary."
-      ]
+      {
+        "title": "Build margins, never knife-edge fits",
+        "kind": "rule",
+        "body": "For Division B, the base Tier 1 contact boundary is 20 cm below the bolt, and the optional bonus boundary is 15 cm below the bolt (the 10 cm line on shared test walls is for Division C, not an extra Division B bonus). Never place a contact pad 1 mm above a line: wood compresses and shifts slightly under 15 kg. Give yourself at least 8–15 mm of upward margin above your target line."
+      }
     ],
     "question": "With the entire empty assembly hanging, the chain is 43 cm out and 2.2 cm sideways. The bottom of the loading block is below the bolt plane. Do the acceptable horizontal measurements fix this?",
-    "answer": "No. Reach and side offset meet their own bounds, but the initial block-height requirement is independent. On a practice fixture, change the seating or tip geometry before presenting the device.",
+    "answer": "No. Reach and lateral offset each pass on their own, but the pre-sand loading-block height is a separate requirement. Before bringing the frame to competition, raise the seat rails or adjust the bolt-mount geometry on your practice wall so the block bottom clears the bolt centerline plane with the full empty assembly hanging.",
     "sources": [
       "R01",
       "R04"
@@ -55,9 +61,10 @@
     "figures": [
       {
         "file": "assets/diagrams/geometry-check.svg",
-        "caption": "Check this geometry with the complete empty assembly hanging, before adding sand. Use the diagram to locate the checks, not as a build pattern.",
-        "alt": "Side: empty bucket hangs from chain; check chain reach along the wall normal and block bottom relative to bolt plane. Face: contact must remain inside width marks and above the chosen depth line.",
-        "width_pt": 435,
+        "caption": "Check all three directions with the complete empty assembly hanging before adding sand. Use this diagram to locate each measurement boundary, not as a scaled build template.",
+        "alt": "Side view showing 40 to 45 cm chain reach, bolt centerline plane, block bottom above the plane, and free-hanging empty assembly; wall view showing contacts inside plus or minus 4 cm and above the 15 cm bonus or 20 cm base lines.",
+        "width_pt": 455,
+        "print_width_pt": 455,
         "after_panel": 0
       }
     ]
@@ -66,23 +73,23 @@
     "id": "boom-fixture",
     "chapter": "The competition geometry",
     "title": "Rehearse the fixture, not a guess",
-    "deck": "Distinguish what the supervisor supplies from what you check at home.",
+    "deck": "Know what the supervisor controls, build a rigid practice wall, and rehearse the six-minute clock.",
     "panels": [
       [
-        "Practice fit checklist",
-        "With an adult, use a rigid, securely mounted, plumb practice wall and confirm §6 against the current manual. On the prescribed bolt, the nearest face of the head has 3.0 ± 0.1 cm clearance from the wall. The loading block has a 5 cm square footprint and is about 2 cm high; check seating and then check fit and clearance with the entire empty loading assembly suspended, before adding sand."
+        "Match your practice wall to the rules",
+        "With an adult, build or verify a rigid, securely anchored, plumb (perfectly vertical) practice wall that matches §6 of the current manual. On the prescribed mounting bolt, the nearest face of the bolt head sits 3.0 ± 0.1 cm (29–31 mm) from the wall face—a 2 mm range that can slightly shift how a mount seats. The square loading block measures 5 cm × 5 cm and about 2 cm tall. Always dry-fit your structure with the complete empty block, chain, and bucket suspended before adding a single scoop of sand."
       ],
       [
-        "Prevent false results",
-        "A bowed practice wall, a slipping bolt, a tipped bucket, or a bucket brushing the floor changes the load path. Stop and correct the fixture without load. Never use an improvised fitting for high loads. The event loading assembly alone must be no more than 1,500 g; learn its mass on your practice rig and distinguish it from the sand."
+        "Spot fixture errors before they corrupt your data",
+        "A flexing wall, a loose bolt, a tilted bucket, or a bucket scraping the floor completely changes how force flows through your frame. Stop and fix any fixture issue unloaded; never use an improvised bolt or makeshift hanger for heavy loads. Remember that the official empty loading assembly can weigh up to 1,500 g. Weigh your own practice assembly separately so you never confuse sand mass with total supported load."
       ],
       [
-        "Competition rehearsal",
-        "The six-minute window includes setup and loading. Before a supervised practice run, assign one partner to seat the structure and the other to prepare the loading assembly. Rehearse the handoff with no sand, record the setup time, and subtract it from six minutes to see what would remain for loading. If you take 95 seconds to get to the first safe loading position, 265 seconds remain. Leave room for bucket tilt or frame deflection. If needed, take apart only the loading assembly and reassemble it in the order provided. Never adjust or disassemble the test wall’s mounting bolt assembly."
+        "Choreograph the six-minute competition window",
+        "Your six-minute clock covers both setup and sand loading. Split roles cleanly: one partner seats the Boomilever straight on the bolt and checks wall contact, while the second partner prepares the loading block, chain, and bucket. Time your unloaded handoff and subtract it from 360 seconds—taking 95 seconds to reach a clean, steady setup leaves 265 seconds to pour sand smoothly without shocking the frame. Leave ample floor clearance beneath the empty bucket so frame deflection or tilt never lets it touch down. If you must disassemble the supervisor’s loading assembly to thread it through your frame, reassemble it in the exact order provided—and never touch or adjust the wall’s mounting bolt."
       ]
     ],
     "question": "On your practice fixture the bucket touches the floor just before failure. Can you compare this result with a free-hanging trial?",
-    "answer": "No. The floor carries some of the force, so the added mass is not evidence that the frame carried that load. Stop, unload safely, fix clearance, and record the trial as invalid.",
+    "answer": "No. The floor supported part of the load, so the bucket mass no longer reflects what your wood structure carried. Stop, unload safely, increase bucket clearance, and log the run as invalid rather than comparing it to clean free-hanging trials.",
     "sources": [
       "R01",
       "R04"
@@ -92,23 +99,40 @@
     "id": "boom-path",
     "chapter": "Follow the forces",
     "title": "Trace the load back to the wall",
-    "deck": "Read the arrows as forces, not moving pieces.",
+    "deck": "Every gram in the bucket multiplies into a much larger horizontal push and pull at the wall.",
     "panels": [
       [
-        "Start at the tip",
-        "The suspended assembly pulls down on the loading block and the frame transfers that load back to the wall. In an idealized triangle with the outer load at the node, the upper link pulls along its axis (tension) and the lower diagonal pushes along its axis (compression). The frame pushes into the wall at a lower bearing point; the bolt provides the permitted vertical reaction."
+        "Follow the forces from the chain to the wall",
+        "Picture a simplified triangular side frame carrying a downward load W at horizontal reach L from the wall. Because the hanging load sits far out in front of the wall, gravity tries to rotate the entire Boomilever downward around the lower wall bearing like a crowbar. To stop that rotation, the upper chord has to pull tightly away from the mounting bolt (pure tension, T), while the lower diagonal has to push hard against the wall bearing pads below (pure compression, C). Meanwhile, the bolt carries the vertical weight W upward (shear) while pulling inward with horizontal force H, and the wall pushes back outward with an equal and opposite horizontal force H."
       ],
+      {
+        "title": "Why depth controls every force in your frame",
+        "kind": "theory",
+        "body": "Balance torques (turning effects) around the lower wall bearing: the clockwise torque from the hanging weight (W × L) must equal the counterclockwise torque from the bolt’s horizontal pull (H × h), where h is the vertical separation between the bolt and the wall bearing center. Solving for H gives H = W L / h. Because the upper chord is nearly horizontal, its tension is roughly T ≈ H. The sloping lower diagonal carries both the horizontal push H and the vertical load W, so its axial compression is even larger: C = √(W² + H²) = W / sin θ, where tan θ = h / L. Shortening h to chase a shallow bonus line shrinks the lever arm—so both tension and compression jump dramatically!"
+      },
+      {
+        "title": "Worked example · calculate member loads for 15 kg",
+        "kind": "worked",
+        "body": [
+          "Suppose a Division B Boomilever carries the full 15,000 g (W ≈ 147 N) at reach L = 425 mm, split equally across two identical side frames (73.5 N per side). First test a base bearing depth of h = 175 mm:",
+          "Total horizontal reaction: H = 147 × (425 / 175) ≈ 357 N (~179 N tension in each upper chord). Diagonal angle: tan θ = 175 / 425 = 0.412 (θ ≈ 22.4°), so total compression along the sloping chords is C = √(147² + 357²) ≈ 386 N (~193 N per side)—more than 2.6 times the bucket’s weight!",
+          "Now move the wall bearing pads up to h = 135 mm to clear the 15 cm bonus line. Horizontal reaction rises to H = 147 × (425 / 135) ≈ 463 N (+30%), and total compression climbs to C = √(147² + 463²) ≈ 486 N (~243 N per side). That extra 50 N per side is why shallow bonus builds need stiffer compression paths and stronger wall-bolt joints."
+        ]
+      },
       [
-        "Turn versus force",
-        "A load farther from the wall creates a larger turning effect at the same weight. The bolt and bearing contact act at separated heights. In a simple rigid two-dimensional picture, the horizontal reaction needed to balance the load moment is approximately weight × reach ÷ vertical separation. The model measures reach from the bolt’s vertical reaction line to the chain; wall-to-chain distance is an approximation. A smaller separation demands more force, not less. Ignore frame weight and friction for this comparison only."
-      ],
-      [
-        "Limits of the model",
-        "Real joints are not perfect pins and real bearing is distributed. Multiple contacts, twist, glue peel, wood crushing, or a member bending can dominate. The model explains a trend; it cannot certify a geometry or predict failure load."
+        "Where the simple triangle stops",
+        "An idealized pin-jointed triangle ignores frame weight, wall friction, twisting from an off-center chain (up to 2.5 cm sideways puts extra load on one side frame), and local bending at the loading-block nose. Treat the equations as a compass that predicts which members work hardest—then verify real failure modes on your practice wall."
       ]
     ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "H = \\frac{W L}{h}, \\qquad C = \\sqrt{W^2 + H^2} = \\frac{W}{\\sin\\theta}",
+        "mathml": "<mi>H</mi><mo>=</mo><mfrac><mrow><mi>W</mi><mi>L</mi></mrow><mi>h</mi></mfrac><mo>,</mo><mspace width=\"2em\"/><mi>C</mi><mo>=</mo><msqrt><msup><mi>W</mi><mn>2</mn></msup><mo>+</mo><msup><mi>H</mi><mn>2</mn></msup></msqrt><mo>=</mo><mfrac><mi>W</mi><mrow><mi>sin</mi><mi>θ</mi></mrow></mfrac>"
+      }
+    ],
     "question": "At the same suspended weight and reach, separation drops from 18 cm to 12 cm. By what factor does the modeled horizontal reaction change?",
-    "answer": "It increases by a factor of 18 ÷ 12 = 1.5. The load moment has not changed; the shorter reaction arm requires a larger reaction. This does not imply the real capacity falls by exactly that factor.",
+    "answer": "It increases by a factor of 18 ÷ 12 = 1.5 (a 50% jump). Because the turning moment W × L stayed the same, cutting the vertical lever arm h by a third demands 1.5 times as much horizontal pull at the bolt and push at the wall. Real capacity can drop even faster if compression buckling or joint peel intervenes.",
     "sources": [
       "R01",
       "S03"
@@ -116,9 +140,10 @@
     "figures": [
       {
         "file": "assets/diagrams/force-path.svg",
-        "caption": "An idealized side frame for reasoning. The distributed reactions and connections of a real build are more complicated.",
-        "alt": "Triangular frame with a top tension link, lower compression diagonal, downward force at its outer tip, a bolt at the upper wall point, and lower wall bearing.",
-        "width_pt": 435,
+        "caption": "Idealized two-dimensional free-body diagram of a Boomilever side frame. Real builds distribute reactions across finite pads and glued joints, so expect extra local bending and twist if the load sits off-center.",
+        "alt": "Triangular side-frame free-body diagram showing vertical bolt reaction V up, horizontal bolt pull H inward, wall bearing push H outward at vertical separation h, reach L, downward load W, tension T in the upper chord, and compression C in the lower diagonal at angle theta.",
+        "width_pt": 455,
+        "print_width_pt": 455,
         "after_panel": 0
       }
     ]
@@ -127,23 +152,39 @@
     "id": "boom-stability",
     "chapter": "Follow the forces",
     "title": "Keep compression from bowing sideways",
-    "deck": "An intact stick can buckle before it crushes.",
+    "deck": "A slender wood stick under compression almost always snaps by sudden sideways buckling long before the wood fibers crush.",
     "panels": [
       [
-        "What to watch for",
-        "A slender compression member pushed on its ends can bend sideways suddenly. The weaker direction may be across the narrow side, and the effective unbraced length matters. In a two-frame build, braces or connectors can keep a compression member from moving sideways if those braces themselves have reliable joints."
+        "Why slender sticks bow suddenly (Euler buckling)",
+        "Pull on a thin balsa strip and it can hold tens of kilograms in tension. Push on the exact same strip and it bows sideways and snaps at a tiny fraction of that load. That sudden sideways collapse is called Euler column buckling. A column always buckles about its weakest (narrowest) axis, and its critical buckling load rises with wood stiffness (Young’s modulus E) and cross-sectional geometry (second moment of area I = b h³ / 12), while dropping with the SQUARE of its unsupported length L."
       ],
+      {
+        "title": "The leverage hidden in L² and h³",
+        "kind": "theory",
+        "body": "Look closely at the exponents in Euler’s equation below. First, because L is squared in the denominator, adding a single well-glued midspan brace that cuts an unbraced compression span in half multiplies its buckling load by 2² = 4×! Second, for a rectangular strip of width b and thickness h, I = b h³ / 12—doubling thickness h increases stiffness 8× while only doubling mass. That is why low-density, wider-section balsa sticks (or hollow laminated box/L-sections) dramatically outperform thin dense sticks in compression. The end-fixity factor K reflects how rigidly the ends are held (K ≈ 1.0 for pinned ends; rigid gusseted joints lower K slightly, though real balsa joints behave closer to K ≈ 0.8–1.0)."
+      },
+      {
+        "title": "Worked example · brace spacing vs. heavier stick",
+        "kind": "worked",
+        "body": [
+          "Suppose a 440 mm lower compression stick bows sideways at 95 N—well short of the ~193 N per side needed for a full 15,000 g hold. You consider two fixes: (A) double the stick’s cross-section area to boost I, which roughly doubles the stick’s mass; or (B) tie both side frames together with light cross-braces every 145 mm (splitting the 440 mm span into three ~147 mm segments).",
+          "Cutting the unbraced length by a factor of 3 raises the theoretical sideways buckling limit by 3² = 9×—at the cost of only a few tenths of a gram of thin cross-bracing! Check both directions: braces between the left and right frames stop out-of-plane (sideways) bowing, while diagonal web struts inside each side frame stop in-plane (up-and-down) bowing."
+        ]
+      },
       [
-        "Worked example: choose a hypothesis",
-        "Suppose both sides seat correctly and one lower member visibly sweeps out just before failure. First check side-to-side symmetry and bearing, since uneven loading makes one member see more force. If the pattern repeats at the same place, compare a shorter lateral restraint span against an otherwise matching control."
-      ],
-      [
-        "Use damage as a clue",
-        "A wood split near the bolt may indicate concentrated contact or cross-grain weakness. A separated bond with smooth wood on both faces suggests an adhesion or assembly problem; torn wood suggests the wood participated in failure. These are clues, not proof of what moved first."
+        "Read the wreckage like a structural detective",
+        "Always watch (or film from outside the safety barrier) what moves FIRST—not just where the wood lands after explosion. A smooth bow before snapping points to buckling or uneven loading between left and right sides. A clean separation with smooth wood on both sides points to a starved, poorly fitted, or uncured glue joint, whereas fuzzy torn wood fibers prove the glue held and the wood itself failed. A dent or diagonal split near the bolt or loading seat points to concentrated bearing stress or short-grain shear tear-out."
       ]
     ],
+    "display_equations": [
+      {
+        "after_panel": 1,
+        "tex": "P_{\\text{cr}} = \\frac{\\pi^2 E I}{(K L)^2}, \\qquad I = \\frac{b h^3}{12}",
+        "mathml": "<msub><mi>P</mi><mtext>cr</mtext></msub><mo>=</mo><mfrac><mrow><msup><mi>π</mi><mn>2</mn></msup><mi>E</mi><mi>I</mi></mrow><msup><mrow><mo>(</mo><mi>K</mi><mi>L</mi><mo>)</mo></mrow><mn>2</mn></msup></mfrac><mo>,</mo><mspace width=\"2em\"/><mi>I</mi><mo>=</mo><mfrac><mrow><mi>b</mi><msup><mi>h</mi><mn>3</mn></msup></mrow><mn>12</mn></mfrac>"
+      }
+    ],
     "question": "Why might making only the upper tension link thicker add mass without solving a repeated sideways failure?",
-    "answer": "It does not directly stabilize the lower compression member or correct off-center loading. Identify the first motion before changing material. A thicker tension link might improve a different failure mode but still leave this weak link intact.",
+    "answer": "Thickening the tension member does not shorten the unbraced length L or increase the bending stiffness I of the lower compression member, nor does it correct uneven left-right loading. Always diagnose which member buckled or separated first before adding wood.",
     "sources": [
       "S01",
       "S02",
@@ -152,9 +193,9 @@
     "figures": [
       {
         "file": "assets/diagrams/failure-signs.svg",
-        "caption": "Three different observations suggest different next tests. Look for the first change while the load is guarded, not only where the broken pieces end up.",
-        "alt": "A straight compression strip and a bowed strip, a joint separating at its edge, and a locally crushed bearing seat.",
-        "width_pt": 435,
+        "caption": "Three distinct failure signatures point to three completely different engineering fixes. Film trials from outside the exclusion zone so you catch the first motion before secondary breaks scatter pieces.",
+        "alt": "Three panels illustrating sideways Euler buckling of a compression member, peel separation at a joint edge, and local bearing crush against a support pad.",
+        "width_pt": 455,
         "after_panel": 0,
         "print_width_pt": 455
       }
@@ -163,24 +204,39 @@
   {
     "id": "boom-wood",
     "chapter": "Make a reproducible build",
-    "title": "Select wood for its job",
-    "deck": "Sort and label stock before cutting.",
+    "title": "Select wood, adhesives, and joints for their job",
+    "deck": "Match wood density to tension vs. compression, test stiffness quantitatively, and design joints that transfer load through side-grain shear.",
     "panels": [
+      {
+        "title": "Permitted materials under 2027 rules",
+        "kind": "rule",
+        "body": "Use only permitted solid wood and commercially available adhesive used to join pieces. Plywood, commercial laminates, particleboard, composites, paper, and bamboo are prohibited. Never soak, paint, coat with glue, chemically modify, or dye the wood, and leave no tape or labels attached. You MAY laminate your own permitted solid wood strips together, keep ink layout marks, and use laser-cut solid wood parts (confirmed by the October 1, 2026 Division B clarification)."
+      },
       [
-        "Competition materials",
-        "Use only permitted wood and commercially available adhesive used to join it. No plywood, commercial laminates, particleboard, composites, paper, or bamboo. Don’t soak, paint, apply a glue coating, chemically modify, or color-enhance wood, or attach tape or labels. Teams may laminate their own permitted wood pieces; ink markings from construction may remain. Official Division B clarification permits laser-cut wood parts but does not waive those limits."
+        "Match wood species and density to each load path",
+        "Wood is anisotropic—it is dramatically stronger along the grain than across it—and two sticks from the exact same hobby-store bin can differ by 2× in density and stiffness. Sort sticks by mass and grain before cutting a single piece:\n\n• Tension chords (upper links) need high tensile strength per gram (σ/ρ) and zero grain runoff. Straight-grained, denser basswood (or high-density balsa, e.g., 1/8 × 1/8 in or 3 × 3 mm to 3 × 5 mm stock) excels here because it resists necking and holds tight at the mounting-bolt joint.\n\n• Compression members (lower diagonals) are usually buckling-limited, so they reward a large cross-section (high I = bh³/12) at low mass. Medium-light, straight-grained balsa (e.g., 1/4 × 1/4 in or 6 × 6 mm square, or team-laminated L/T/box sections) gives far more buckling stiffness per gram than a skinnier heavy basswood stick.\n\n• Bearing pads, loading-block seat rails, and the bolt saddle carry intense local crushing and shear loads—use straight-grained basswood (or spruce) oriented so loads press across solid grain with generous shear length behind the bolt hole to prevent short-grain tear-out."
       ],
       [
-        "Stock variation",
-        "Even sticks from the same species and nominal size differ. Prefer straight grain with no splits, dents, or visible runoff at strength-critical locations. Compare equal-length, equal-section strips by mass; keep matching pairs for paired frames. A light piece is not automatically the strongest per gram. Reserve stock that proved stiff or sound for demanding members rather than assuming a species label guarantees it."
+        "Measure stick stiffness on a two-minute bench rig",
+        "Never judge a stick by feel alone. Rest equal-length strips across two wood blocks spaced 300 mm apart, hang a small known weight (say 100 g) at midspan, and measure the downward deflection δ with a ruler or caliper. Because δ ∝ 1 / (E I), smaller deflection means higher stiffness E for identical dimensions. Weigh each stick to 0.01 g, label its mass and deflection in pencil, and always pair matching sticks for the left and right side frames so one side never steals the load."
       ],
       [
-        "A fair coupon comparison",
-        "For a joint sample, fix the wood dimensions, grain direction, overlap, adhesive, cure time, and loading setup. Change one factor and repeat on multiple samples. Adult supervision and guarding are needed whenever a test can snap parts or release a load. Coupon results rank choices under those conditions, not an entire cantilever’s capacity."
+        "Choose adhesives and joint geometry deliberately",
+        "A glued joint is strongest in pure side-grain shear and weakest in peel or end-grain butt contact. Avoid simple end-to-face butt joints on major load paths: overlap members cleanly in a lap joint (typically 10–15 mm overlap) or bridge flush nodes with thin solid-wood triangular gusset plates whose grain spans the load path. For adhesives:\n\n• Medium cyanoacrylate (CA) grabs in seconds for rapid jig assembly and bridges tiny micro-gaps, while thin CA wicks into razor-tight pre-fitted joints—but CA is brittle under peel and adds mass quickly if over-applied.\n\n• Aliphatic wood glue (yellow PVA) cures slower (requiring pinning on the jig) but forms a tougher, slightly less brittle wood-to-wood bond with excellent shear strength and easy mass control when wiped thin.\n\nWhichever adhesive you pick, budget glue mass (on an 8–14 g Boomilever, sloppy glue fillets can easily waste 1.5–2.5 g!) and run matched coupon pull/shear tests changing only one variable at a time."
       ]
     ],
+    "figures": [
+      {
+        "file": "assets/illustrations/boomilever-joints.png",
+        "caption": "Three woodworking essentials: (left) a solid-wood gusseted lap joint transferring load through side-grain shear with neat fillets; (center) straight-grained wood flexing cleanly versus cross-grained runoff splitting diagonally; (right) parallel seat rails holding the loading block with the chain centered between them. Conceptual studio illustration.",
+        "alt": "Three solid-wood Boomilever studies side by side: a gusseted lap joint, a straight-grain versus diagonally split cross-grain strip, and parallel basswood rails supporting a square loading block with hanging chain.",
+        "width_pt": 465,
+        "print_width_pt": 465,
+        "after_panel": 2
+      }
+    ],
     "question": "Two sample strips of equal length weigh the same but have different cross-sections. Does that establish the same density or stiffness?",
-    "answer": "No. Density requires volume, and stiffness depends on geometry as well as the material and grain direction. Compare equal dimensions or calculate volume, and record the bending orientation.",
+    "answer": "No. Density equals mass divided by volume, so a wider stick of the same mass actually has lower density—yet its larger thickness h can give it a much higher area moment of inertia I = bh³/12 and far greater buckling resistance! Always measure dimensions, mass, and deflection orientation together.",
     "sources": [
       "R01",
       "R02",
@@ -193,35 +249,36 @@
     "practice_id": "boom-baseline-datums-check",
     "chapter": "Make a reproducible build",
     "title": "Lay out a first build from measured datums",
-    "deck": "Set chain reach, empty-block height, and wall bearing before cutting wood.",
+    "deck": "Lock in chain reach, empty-block height, wall bearing depth, and bolt-mount clearance before cutting wood.",
     "panels": [
       [
-        "Use the wall face and bolt plane as zero",
-        "On a practice sketch, pick a nominal chain center 425 mm out from the wall face and centered left to right. Aim for the bottom of the full empty loading block to sit 8 mm above the bolt plane after seating. A 425 mm starting reach leaves 25 mm to either boundary. An 8 mm target also leaves room to detect sag or a seat error in the dry fit."
+        "Set your three starting datums",
+        "Draw a full-size side view on graph or butcher paper using the wall face and bolt centerline plane as zero. Place your target chain center 425 mm out from the wall face (centered cleanly in the middle of the 400–450 mm legal window, giving ±25 mm margin). Set the bottom of the empty loading block 8 mm above the bolt centerline plane—high enough to catch small seating sag during dry-fit without wasting excessive upward angle."
       ],
       [
-        "Mark both wall pads and seat rails",
-        "Try two flat wooden pads 10 mm wide and 12 mm high. Center them 19 mm either side of center and 175 mm below the bolt. Their outer edges sit 24 mm from center, 16 mm inside the width lines. The lowest edge leaves 19 mm above the 200 mm line. Watch every wall contact under load. Center the seat rails 38 mm apart. With 4 mm rails, the 42 mm outside span leaves 4 mm of overhang per side under a centered 50 mm block. Check both rails bear evenly and the eye and chain hang free."
+        "Size the wall pads, bolt saddle, and loading seat",
+        "For a reliable Tier 1 base build, start with two flat basswood wall pads (10 mm wide × 12 mm high) centered 19 mm left and right of the vertical centerline and 175 mm below the bolt. Their outer edges sit 24 mm from center (16 mm inside the ±40 mm width marks) and their lower edges sit 19 mm above the 200 mm base line. At the upper bolt, build a laminated solid-wood mounting saddle with enough wood behind the bolt seat (at least 10–12 mm along the grain) so the upward shear and inward pull cannot split the tension grain. At the distal nose, space two 4 mm basswood seat rails on 38 mm centers (34 mm clear gap between them): a centered 50 mm loading block overhangs 4 mm past each rail while the eye-bolt and chain drop completely free between them."
       ],
       [
-        "Lay out matching side frames",
-        "Mark the actual position where the wood rests on the mounted bolt, the contact centers at the wall, and the seat at the load end. If two joint centers on your drawing are separated by 400 mm horizontally and 183 mm vertically, their center-to-center diagonal is about 440 mm. Mark the cut lines where your actual pieces meet, including any overlap. Dry-fit the contact ends and mounting block on the adult-supervised practice fixture. Check the full empty loading assembly at both fixture-clearance settings before committing the final glue joints."
+        "Lay out matching side frames and dry-fit both bolt settings",
+        "Mark exact joint centers on your full-size drawing. With 400 mm horizontal separation and 183 mm vertical drop between wall and nose nodes, the center-to-center diagonal is √(400² + 183²) ≈ 440 mm. Lay your actual sticks directly over the drawing to mark bevel cuts and lap overlaps. Before gluing the final mount, dry-fit the assembly on your adult-supervised practice wall at BOTH extremes of bolt-head clearance (29 mm and 31 mm from the wall) with the full empty loading assembly hanging."
       ],
-      [
-        "Worked fit check",
-        "A mockup's seated chain measures 428 mm from the wall. Its centered block bottom is 3 mm above the bolt plane with the full empty assembly installed. The reach has a 22 mm margin at the nearer edge. The block barely has a height margin. Look for seating, joint alignment, or block support that explains the change from the 8 mm target before testing further."
-      ]
+      {
+        "title": "Worked fit check · diagnosing a lost margin",
+        "kind": "worked",
+        "body": "During dry-fit with the empty assembly hanging, your chain sits 428 mm from the wall (22 mm inside the 450 mm max—great!), but the loading-block bottom sits only 3 mm above the bolt plane instead of your 8 mm target. Do not test yet: a 5 mm drop unloaded means the bolt saddle has play, the wall pads sit too far forward, or the frame joints flexed. Find and fix that 5 mm shift unloaded before trusting the build under 15 kg."
+      }
     ],
     "question": "A mockup reaches 425 mm, but the right side of the loading block sits visibly lower than the left. What two unloaded measurements would tell you whether to refit the seat or square the frame?",
-    "answer": "Check both rail elevations from the bolt plane and compare the cross-diagonals between the same paired nodes. Unequal rail heights on a square frame point toward seat or joint fit. Unequal diagonals point toward skew in the assembled frame. Correct the unloaded fit and recheck with the full empty assembly before supervised testing.",
+    "answer": "First measure each rail’s vertical height above the bolt centerline plane; second measure both cross-diagonals between matched front and rear nodes of the two side frames. Unequal rail heights on a square frame point to a crooked loading seat or uneven rail glue-up; unequal cross-diagonals prove the whole truss is racked/skewed. Correct the alignment unloaded and recheck with the empty assembly before load testing.",
     "figures": [
       {
         "file": "assets/diagrams/baseline-datums.svg",
-        "caption": "Original side and plan views show the three starting datums. Dimensions belong to the practice layout. Fit the seat, mount and contact patches to the actual fixture.",
-        "alt": "Side-view sketch of the wall, bolt, bearing centers at 175 mm below the bolt, and a centered loading seat 425 mm from the wall. A plan inset places the chain between two parallel rails.",
-        "width_pt": 440,
-        "print_width_pt": 425,
-        "height_pt": 217,
+        "caption": "Side and plan views of the three starting practice datums. Verify bolt-head clearance, wall contact, and free chain drop on your actual supervised fixture.",
+        "alt": "Side-view sketch showing wall face, bolt centerline plane, wall bearing center 175 mm below bolt, loading block bottom 8 mm above plane, and 425 mm chain reach; plan view showing 38 mm rail centers (34 mm inside gap) under the 50 mm loading block.",
+        "width_pt": 445,
+        "print_width_pt": 435,
+        "height_pt": 225,
         "after_panel": 0
       }
     ],
@@ -237,49 +294,54 @@
     "practice_id": "boom-compare-baselines-check",
     "chapter": "Make a reproducible build",
     "title": "Choose the next structure from its failure mode",
-    "deck": "A lighter design is useful only if it holds a repeatable supported load and stays within its tier.",
+    "deck": "Compare structural architectures and test whether chasing the 15 cm bonus actually raises your expected competition score.",
     "panels": [
       [
-        "Compare a truss with a deeper compression member",
-        "A two-sided truss gives a long compression path several points of lateral restraint. It requires more small pieces, precisely fitted joints and similar left and right geometry. A deeper wood compression member can reduce the number of joints and simplify assembly. It concentrates material in one member and may add mass. Size and support it for bending and sideways buckling, and check its connection at both ends."
+        "Compare two serious compression architectures",
+        "Once your base frame holds reliably, you face a real engineering trade-off:\n\n• Twin braced side trusses divide compression across two lighter sticks tied together with X-bracing or ladder rungs. This slashes unbraced length L so Euler buckling jumps dramatically—but it multiplies the number of small glue joints (adding glue mass and alignment error if the two sides don’t match).\n\n• A single deep laminated compression boom (such as an inverted V-to-single-spar or a hollow box/I-beam built by team-laminating thin balsa sheets) cuts joint count and makes wall-contact alignment dead simple—but concentrates all 386–486 N of compression in one member, requiring careful sizing for both sideways buckling and end-bearing reinforcement."
       ],
       [
-        "Budget for a larger wall reaction",
-        "Hold chain reach and load constant. Moving the pad centers from 175 to 135 mm below the bolt raises the horizontal reaction by a factor of 175/135, about 30%. The lower pad edges start 9 mm above the 150 mm line. Every wall contact must stay above it throughout testing and the frame must hold 15,000 g to earn the 5,000 g bonus."
+        "Budget the 30% force jump for the 15 cm bonus",
+        "Raising your wall pad centers from 175 mm to 135 mm below the bolt puts the bottom pad edges 9 mm above the 150 mm bonus line—but shrinks your vertical lever arm h by 135/175, raising horizontal bolt pull and wall push by 175/135 ≈ 1.30 (+30%). Remember the all-or-nothing bonus rule: you earn the +5,000 g bonus ONLY if every wall contact stays above 15 cm AND the structure holds the full 15,000 g."
       ],
+      {
+        "title": "Worked example · how reliable must a bonus build be?",
+        "kind": "worked",
+        "body": "Suppose your 12.0 g base build reliably holds 15,000 g (no bonus) for a score of 15,000 / 12.0 = 1,250. You test a 15.0 g shallow bonus challenger. If it holds 15,000 g above 15 cm, it scores (15,000 + 5,000) / 15.0 = 1,333 (+83 points). If it snaps just early at 14,500 g, it loses the bonus and drops to 14,500 / 15.0 = 967 (−283 points!). To beat 1,250 on average, the challenger must hit full 15,000 g holds more than 283 / (283 + 83) ≈ 77% of the time—and if misses break lower than 14,500 g, that threshold climbs even higher. Never gamble on a bonus build until repeated tests prove it holds 15 kg with margin."
+      },
       [
-        "Worked example · how often must it hold?",
-        "A 12 g base that holds 15,000 g scores 1,250. Suppose a 15 g challenger in the same tier either earns the bonus and scores 1,333 or holds 14,500 g and scores 967. It must recover 283 points on average. Each full hold gains about 367 over a miss, so it needs full holds more than 77% of the time. Four in five would average 1,260. Five tests tell little about the true rate, and worse misses raise the threshold."
-      ],
-      [
-        "Test depth before changing braces",
-        "Build two frames at each depth with matched stock, seats and cure. Use the same supervised fixture. Film midspan bow and connector opening from outside the guard. Record mass, contact, first motion and last supported load. Keep the deeper frame if either shallow frame misses the bonus. Repeat before trusting a winning pair."
+        "Run a clean head-to-head comparison",
+        "Build two matched frames of each candidate using paired stock density, identical adhesive, and identical cure time. Test on the same supervised wall and film midspan bow and bolt-joint opening from outside the safety barrier. Keep the deeper Tier 1 base architecture unless repeated shallow builds consistently clear 15,000 g with margin."
       ]
     ],
     "question": "Three otherwise comparable base prototypes have different first failures. One bond opens cleanly, one compressive member bows sideways, and one seat tilts. Would a shorter brace spacing be a useful next change for all three?",
-    "answer": "Shorter spans address the observed lateral bowing. For the opened bond, inspect joint fit, preparation and cure before changing the truss. For the tilting seat, check square assembly and equal contact or rail height. Pick one failure hypothesis, then compare it against a matched control.",
+    "answer": "No—only the sideways-bowing compression failure is solved by shortening brace spacing L. The cleanly opened glue bond points to joint fit, surface prep, or cure time, and the tilting seat points to crooked rail heights or a skewed frame. Match each fix directly to the observed first motion.",
     "table": {
       "compact": true,
       "headers": [
-        "Alternative",
+        "Architecture / goal",
+        "Main structural advantage",
         "What to measure first",
-        "Cost or failure to watch"
+        "Failure mode to watch"
       ],
       "rows": [
         [
-          "Two braced side frames",
-          "Symmetry and sway",
-          "Joint count and glue mass"
+          "Twin braced side trusses",
+          "Short unbraced L; high buckling limit",
+          "Left/right mass & diagonal symmetry",
+          "Joint count, glue mass, twist"
         ],
         [
-          "Deep compression member",
-          "Mass and straightness",
-          "Buckling across thin axis"
+          "Single deep laminated boom",
+          "Fewer joints; simple wall pad alignment",
+          "Cross-section stiffness & straightness",
+          "Weak-axis bow, end-bearing crush"
         ],
         [
-          "Shallower bonus contact",
-          "Full loads, contact margin",
-          "Bearing and joint stress"
+          "Shallow 15 cm bonus frame",
+          "+5,000 g bonus on full 15 kg hold",
+          "Repeat full-load rate & line margin",
+          "+30% higher bolt & pad stress"
         ]
       ]
     },
@@ -297,35 +359,32 @@
     "id": "boom-jig",
     "chapter": "Make a reproducible build",
     "title": "Build two sides that actually match",
-    "deck": "A jig is a reference for consistency, not part of the entry.",
+    "deck": "Symmetry wins Boomilever: build on a pinned jig so both side frames share the load equally.",
     "panels": [
-      [
-        "Lay out an adult-approved work area",
-        "Start with a flat scrap board, a full-size paper sketch, a ruler, a square and scrap stops. Draw the wall and load lines from your measured practice fixture. The board, paper and stops are jig supplies, not competition-device parts. Set up an adult-approved cutting and adhesive station; follow tool, ventilation and cure instructions."
-      ],
-      [
-        "Build from the same datums",
-        "Label paired members on the sketch. Use a stop to make repeated lengths and set each cut piece on the sketch; if a joint needs force or leaves a visible gap, refit it before gluing. Dry-fit both sides against the same stops. After cure, bring the sides together with equal spacers at more than one node. Check the width at both ends and compare cross-diagonals before joining; correct skew unloaded, not by forcing the assembly onto the fixture."
-      ],
-      [
-        "Prepare one set of parts for the frame",
-        "Lay out paired straight-grained wood blanks for the two long tension members, two compression paths, and paired braces. Use wood for the bolt seat, both wall contacts, the block support rails, and the cross-braces that tie the sides together. Mark each blank where its grain and end will sit, weigh the matched pairs, and keep the dimensions and adhesive constant in the first comparison. With 4 mm rails on 38 mm centers, a 34 mm scrap spacer fits between the rail faces. Check the width at the front and back of the seat and aim to match each to the drawing within 1 mm before the glue sets. That tolerance is for the jig. Check the reach, free chain and actual block support separately on the fixture."
-      ],
-      [
-        "Optional: 3D-print alignment aids",
-        "Use square scrap stops and equal-width blocks, or model flat-bottomed PLA stops for matching side frames and a pair of PLA spacer blocks for holding the frames apart. Set each spacer to the intended inside distance between the frames at the nodes you check. Print one, let it cool, and measure it in both directions before printing more. Mount the stops to the jig board so they cannot shift, keep plastic clear of the glue line, and remove every jig piece before testing. These are shop aids only: no printed parts, including wood-filled filament, may remain on the entry or replace any load-bearing practice-fixture parts."
-      ],
-      [
-        "Practice only: check the fit before glue",
-        "If you print the sketch, use Actual Size and check a known length in both directions with a ruler. With an adult, dry-fit a mockup at 29 mm and 31 mm of clearance from the wall to the nearest bolt-head face. At each setting check 40–45 cm from wall face to chain centerline, at most 2.5 cm to either side of center, and the block bottom above the bolt centerline before sand. Mark where the frame touches the wall; verify contact again during supervised load testing. Do not measure or adjust the supervisor’s fixture or bring these tools to an in-person event."
-      ],
+      {
+        "title": "Step-by-step jig assembly workflow",
+        "kind": "steps",
+        "body": [
+          "Tape your full-size datum drawing flat onto a rigid scrap board covered with wax paper (so stray glue never sticks to the drawing). Check printed grids with a ruler in BOTH X and Y directions.",
+          "Cut matched left and right blanks from paired sticks of equal mass and stiffness. Use a simple wooden stop block clamped to your miter box so paired lengths match within 0.5 mm.",
+          "Pin or register the first side frame against fixed alignment stops on the board. Dry-fit every joint before opening the glue—if you have to push a stick to close a gap, re-sand the bevel until it sits flush with zero force.",
+          "Glue side frame #1 with thin, even fillets, let it cure completely, then build side frame #2 over the exact same stops so both silhouettes are twins.",
+          "Stand both cured side frames upright with matched spacing blocks at the wall pads, midspan, and loading seat (for 4 mm seat rails on 38 mm centers, use a 34 mm inside spacer). Measure cross-diagonals across top and bottom nodes before gluing cross-braces—correct any twist unloaded, never by forcing the frame onto the bolt.",
+          "Dry-fit the finished skeleton at both 29 mm and 31 mm bolt clearances on your adult-supervised practice wall with the full empty loading assembly hanging before doing final gusset touch-ups."
+        ]
+      },
+      {
+        "title": "3D-printed workshop jigs: where printing helps (and where it is banned)",
+        "kind": "print",
+        "body": "Under 2027 Boomilever rules, NO 3D-printed part (including wood-filled PLA filament) may ever stay on the competition structure or replace load-bearing practice-fixture hardware. Where 3D printing shines is as reusable, sub-millimeter workshop jigs! Our Print Lab includes two compact PLA bench tools you can inspect or customize in CadQuery: boom-pad-locator (8.77 g, ~56 min, aligning paired 10 × 12 mm wall pads at ±19 mm centers with 0.2 mm/side slip clearance and 0.9 mm corner reliefs so square wood corners seat cleanly) and boomilever-seat-spacer (5.01 g, ~33 min, setting the exact 34 mm inside rail gap for Div B).\n\nDesign & print rules for jigs: print flat on the build plate with a 0.4 mm bottom chamfer (elephant’s-foot relief) so the first layer doesn’t flare and skew your wood width. Print one test piece, let it cool fully on the bed to avoid warping, and verify its width with calipers before building a frame on it. Always apply wax paper or keep plastic ≥ 3 mm back from CA glue lines (CA bonds fiercely to PLA!), and remove every single jig piece before leaving the shop."
+      },
       [
         "Glue a fitted joint, not a gap",
-        "Before bonding the long members, seat the mount on the mock wall and dry-fit the joined frame. The loading seat should be level side to side and the intended wall contacts should meet without twisting. Mark the joint positions, then bond clean, fitted faces. Follow your adhesive’s cure instructions. Extra glue won’t close a bad fit."
+        "Before final bonding of the mounting saddle and wall pads, check that the loading seat sits dead level side to side and both wall pads kiss the vertical test face simultaneously without rocking. Extra glue adds weight without restoring strength across a gaping bevel—five extra minutes of sanding a clean joint is worth hundreds of grams of load capacity."
       ]
     ],
     "question": "Two side frames match in silhouette, but joining them leaves one end twisted. Which check did matching the silhouettes miss?",
-    "answer": "The individual planes can match while the assembled distances between the planes differ. Check spacers at more than one node and compare cross-diagonals or alignment from both ends before curing.",
+    "answer": "Identical flat silhouettes do not guarantee the two frames sit square to each other in 3D. You must hold equal spacer widths at multiple nodes AND check that the cross-diagonals between opposite corners match before gluing the cross-braces.",
     "sources": [
       "R01",
       "S01",
@@ -337,23 +396,24 @@
     "id": "boom-test",
     "chapter": "Test, score, and revise",
     "title": "Observe a guarded test",
-    "deck": "The useful result is an observation tied to a controlled setup.",
+    "deck": "Protect everyone around 15 kg of hanging sand, and collect clean failure evidence from every single run.",
     "panels": [
+      {
+        "title": "Non-negotiable load-testing safety",
+        "kind": "safety",
+        "body": "Every loaded Boomilever stores elastic energy that snaps balsa splinters sharply at failure while dropping up to 15 kg of sand. Test ONLY with a competent adult and a securely anchored fixture rated for the load. Everyone in the zone wears Z87+ Category B eye protection, stays outside a marked exclusion zone (behind a clear barrier where practical), and keeps hands, feet, and faces completely clear of the falling bucket and swinging chain. Never reach under a loaded frame—stop immediately if the test wall shifts or anyone steps inside the zone."
+      },
       [
-        "Safety first",
-        "Use a competent adult and a secured fixture designed for the expected forces. Wear appropriate protection, set an exclusion zone, and use a barrier where practical. Keep feet, faces, and hands out of the path of falling weight, flying wood, and a swinging bucket. Never put any part of your body under the suspended load. Stop if the fixture moves or a person enters the zone."
+        "Increase load smoothly and record first motion",
+        "Once cured, rehearse with the full empty loading block, chain, and bucket first. Verify bolt seating, wall contact, chain centering, and ample floor clearance beneath the bucket for deflection and tilt. During supervised load trials, pour sand steadily in adult-approved increments without jarring the bucket, film from outside the barrier so you can replay frame-by-frame, and unload completely before making any adjustment. Never test to destruction without an appropriate facility and adult approval."
       ],
       [
-        "Increase load only under supervision",
-        "After cure, rehearse with the full block, chain and empty bucket. Check the mount, block, chain and wall contact. Leave floor clearance for tilt or deflection, not just for a level bucket. Practice the partners’ handoff with no sand; the six-minute event clock covers both setup and loading. In load trials use adult-selected increments, watch from outside the hazard zone and unload before adjustments. Do not test to destruction without a suitable facility and approval."
-      ],
-      [
-        "Know the event stop signals",
-        "No structure adjustment after sand starts. Only the tips of the provided stabilizing sticks may steady a moving bucket; do not lift or push it. Loading ends at failure, alternate support of the load, a new vertical support other than the bolt, or time expiry. Record an interrupted or invalid practice run as such. At the tournament, review the recorded scoresheet data with the supervisor before acknowledging it. Leave your structure with the supervisor if you appeal."
+        "Know the tournament stop signals",
+        "Once sand loading starts, you may not touch or adjust the structure. You may use only the tips of the supervisor’s stabilizing sticks to gently damp a swinging bucket—never lift, support, or push it. Testing stops immediately upon structural failure, alternate load support (such as the bucket hitting the floor), a new vertical support other than the bolt, or expiration of the six-minute clock. Before signing off at competition, review your recorded mass, tier, bonus, and supported load with the supervisor; if you appeal, leave the structure with the supervisor."
       ]
     ],
     "question": "Both builds were tested at the same displayed mass, but one trial ended because the wall slipped. Should its mass go in the comparison as a failure load?",
-    "answer": "No. The setup failed, so the structural result is censored or invalid. Keep the observation in the log, fix the fixture, and repeat under the same controlled conditions.",
+    "answer": "No. The test fixture failed before the structure did, so the recorded mass is censored and invalid as a structural limit. Log what happened, reinforce the wall mount, and repeat under identical controlled conditions.",
     "sources": [
       "R01",
       "R05"
@@ -429,30 +489,31 @@
     "id": "boom-score",
     "chapter": "Test, score, and revise",
     "title": "Keep load supported, bonus, and tier separate",
-    "deck": "Grams cancel in the efficiency ratio, but a tier is not a number in that ratio.",
+    "deck": "Higher efficiency wins within a tier, but a single tier drop places you behind every clean Tier 1 build.",
     "panels": [
       [
-        "Count the whole supported assembly",
-        "At the tournament, supported load counts the loading assembly and sand, not sand alone. Remove broken structure pieces from the bucket for the measurement. The maximum recorded supported load is 15,000 g, even if the apparatus can supply more. A device that cannot carry the assembly is participation only."
+        "Count the complete supported load",
+        "Your supported load equals the mass of the loading block, chain, bucket, AND sand combined (with any broken wood fragments removed before weighing). Maximum scored load is capped at 15,000 g even if the bucket holds slightly more. A build that cannot carry the bare empty loading assembly receives participation points only."
       ],
       [
-        "Bonus and tier are different checks",
-        "A build must stay above the 15 cm contact line during testing and hold 15,000 g to gain the 5,000 g bonus. Below the 15 cm line, evaluate the 20 cm base option; above 15 cm without a full 15,000 g earns no bonus but is not itself a violation. A Tier 2 entry for a different rule can still earn the bonus. Below the base 20 cm line is Tier 2 if otherwise safe and loadable."
+        "Keep bonus rules and tier checks distinct",
+        "To earn the +5,000 g Division B bonus, your Boomilever must satisfy BOTH conditions: every wall contact stays above the 15 cm line throughout testing AND it carries the full 15,000 g. Staying above 15 cm while breaking at 14,200 g earns no bonus, but remains a clean Tier 1 run. Contacting between 15 cm and 20 cm is a normal Tier 1 base run (no bonus). Slipping below the 20 cm base line drops a safe, loadable build into Tier 2 (where every Tier 1 score ranks ahead of it)."
       ],
-      [
-        "Worked example: make each extra gram earn its place",
-        [
-          "Compare two builds in the same tier. Build A weighs 15.00 g and supports 12,000 g, scoring 800. Reinforcing it adds 3.00 g. To match 800 without a bonus, the 18.00 g build needs 800 × 18.00 = 14,400 g. That is a loss on the lower-mass tiebreak, so the first winning whole-gram reading is 14,401 g.",
-          "At 15,000 g, the heavier build scores about 833.3 with base contact alone or 1,111.1 if it also meets the bonus contact rule. Use the required load as a target for the reinforcement, not a prediction of what it will hold. Compare tier first; use the score to rank builds within a tier."
+      {
+        "title": "Worked example · make every added gram earn its place",
+        "kind": "worked",
+        "body": [
+          "Compare two Tier 1 builds. Build A weighs 15.00 g and carries 12,000 g, scoring 12,000 / 15.00 = 800.0. You add 3.00 g of reinforcement to create an 18.00 g Build B. Just to tie 800.0 without a bonus, Build B must carry 800 × 18.00 = 14,400 g—and because the first tie-breaker favors lower structure mass, Build B actually needs 14,401 g just to pull ahead!",
+          "If Build B carries the full 15,000 g in the base zone, it scores 15,000 / 18.00 = 833.3; if it also holds above the 15 cm bonus line, it jumps to 20,000 / 18.00 = 1,111.1. Use this calculation as a design target before adding wood—never assume extra grams automatically improve your score."
         ]
-      ],
+      },
       [
-        "If tied",
-        "The first tie-break is lower structure mass. The second is the submitted estimate of supported load closest to the actual supported load. Unloadable or unsafe structures, a non-fit, no required eye protection, or failure to hold the bare assembly are participation only."
+        "Tie-breakers and participation-only cases",
+        "If two teams in the same tier tie on score, the lighter structure wins first; if still tied, the team whose check-in load estimate came closest to its actual supported load wins. Unsafe, unloadable, non-fitting, or bare-assembly failures—or missing Z87+ eye protection—drop to participation only."
       ]
     ],
     "question": "The reinforced build meets the bonus contact requirement but supports 14,100 g. Which build wins within the same tier, and by how much? What if it supports the full 15,000 g but its contact moves between the 15 cm and 20 cm lines?",
-    "answer": "At 14,100 g there is no bonus. The heavier build scores about 783.3, so A wins by about 16.7 even though it held less. At 15,000 g with only base contact, the reinforced build scores about 833.3 and wins by about 33.3 if both remain in the same tier.",
+    "answer": "At 14,100 g there is no bonus, so the 18.00 g build scores 14,100 / 18.00 = 783.3 and loses to the 15.00 g Build A (800.0) by 16.7 points despite holding more weight. At 15,000 g with base contact (between 15 and 20 cm), the reinforced build scores 15,000 / 18.00 = 833.3 and beats Build A by 33.3 points.",
     "sources": [
       "R01"
     ],
@@ -468,23 +529,23 @@
     "id": "boom-revise",
     "chapter": "Test, score, and revise",
     "title": "Pick the next change from evidence",
-    "deck": "A lighter frame is no improvement if it loses repeatable fit or capacity.",
+    "deck": "Change one variable at a time and trust repeatability over a single lucky high score.",
     "panels": [
       [
-        "Before: commit to one change",
-        "Sketch a single modification and write the failure mode it should affect. Hold stock selection, adhesive, cure, fixture, contact target, and loading procedure as constant as practical. Use an unchanged comparison build where feasible."
+        "Before testing: commit to one hypothesis",
+        "Before cutting wood for your next prototype, sketch ONE specific modification and write down which failure mode it should delay (for example: “adding one midspan cross-brace to cut sideways buckling span L in half”). Hold wood density, adhesive, cure time, fixture settings, and loading rate as steady as possible—and test against an unchanged control whenever you can."
       ],
       [
-        "After: compare like with like",
-        "Report the structure mass, supported load, tier/bonus assumptions, and what moved or failed first. Compare repetitions, not the best of several runs. Why might the next team build see a different result? Record any changes in grain, assembly alignment, seating, or environment."
+        "After testing: compare repeats, not outliers",
+        "Log exact structure mass, supported load, tier/bonus status, and the very first visible motion on video. Compare averages and worst runs across repeated builds rather than cherry-picking one lucky peak. Note any subtle shifts in wood grain, humidity, curing time, or seating alignment that could explain scatter between twins."
       ],
       [
-        "Decide without chasing a bigger score",
-        "Keep only changes that solve the observed issue and leave sufficient margin. Rehearse the check-in estimate, seating and hanging procedure, and safety stops. For an optional higher-scoring goal, first show that the base geometry is repeatable; a shorter contact arm can increase member/connection demand."
+        "Decide like a competition engineer",
+        "Keep a change only when it eliminates the observed failure with comfortable margin and repeatable setup. Rehearse your check-in load estimate, seating handoff, and safety stops until the six-minute routine feels automatic. Before chasing a lighter or shallower bonus build, make sure your base geometry seats cleanly every single time."
       ]
     ],
     "question": "In two tests a lighter version scored better once, but in the other it twisted and no longer seated reliably. What next decision would be defensible?",
-    "answer": "Do not select it on the single best score. Diagnose the inconsistent seating and compare repeated trials after one controlled alignment change. Prefer the reliable build for competition until that evidence changes.",
+    "answer": "Do not take the lighter build to competition on the strength of a single lucky test. Diagnose what caused the twist (uneven stock stiffness, crooked jig alignment, or missing cross-bracing), make one controlled alignment fix, and verify repeatable seating across multiple builds—sticking with the reliable baseline until the lighter version proves consistent.",
     "sources": [
       "R01",
       "S01",
@@ -530,20 +591,20 @@
     "id": "boom-template-evidence",
     "chapter": "Test, score, and revise",
     "title": "Compare two tested ladder builds",
-    "deck": "A better score and a different fracture location tell you what to investigate next.",
-    "print_page_start": true,
+    "deck": "When a stronger build moves the fracture to a brand-new spot, that new spot becomes your next engineering target.",
     "panels": [
       [
-        "Two official 2027 Division B tests",
-        "Science Olympiad’s build clinic shows the lattice setup at 3:31, brace placement at 3:57 and the tension member aligned over the unloaded cradle at 5:37. The result slides at 8:30 and 8:55 report two Tier 1 ladder builds. Neither held 15,000 g, so neither earns the load bonus. Their rounded scores are the supported masses divided by the structure masses."
+        "Two official 2027 Division B clinic tests",
+        "Science Olympiad TV’s 2027 template build clinic shows the lattice setup (3:31), cross-brace placement (3:57), and tension alignment over the unloaded cradle (5:37), followed by two Tier 1 Division B load tests at 8:30 and 8:55. Neither build reached 15,000 g, so neither earned the bonus; each score is simply supported mass divided by structure mass."
       ],
+      {
+        "title": "Worked comparison · follow the moving weak link",
+        "kind": "worked",
+        "body": "Test 1 (10.00 g) breaks at 3,310 g (score 331) right near the midpoint of the sloping compression truss—a classic unbraced buckling or uneven-side-load zone. Test 2 adds 5.16 g (15.16 g total) and jumps all the way to 11,870 g (score 783, more than 2.3× higher!). Crucially, the failure moves completely away from the compression truss to the upper tension member right at the wall connector block. That tells you the compression side is no longer the first bottleneck—the wall-bolt tension joint now sets the ceiling. (Because the clinic video does not isolate a single variable between the two builds, treat the location shift as a diagnostic clue, not proof of which single change caused the gain.)"
+      },
       [
-        "Worked comparison · locate the fracture",
-        "Test 1 fractures near the midpoint of the sloping truss. Test 2 fractures in the tension member at its attachment to the connector block. The heavier frame adds 5.16 g and carries 8,560 g more. Its efficiency rises from 331 to about 783. Those two runs show a change in where the structures failed. They cannot establish which construction difference produced it."
-      ],
-      [
-        "Choose a check before changing member size",
-        "For Test 1, a member may bow if its unsupported length is too long or if the cradle loads the two sides unevenly. For Test 2, a connector can split the wood or load the bond unevenly if it seats off-center. Film one legal, guarded trial from the side and another matched trial from the front, with both cameras outside the hazard zone. Keep stock, geometry and cure consistent before changing a single candidate cause."
+        "Turn fracture evidence into your next controlled check",
+        "When your own prototypes mirror Test 1 (midspan compression break), verify left-right cradle centering first, then shorten unbraced compression span L or match stick stiffness. When they mirror Test 2 (tension failure right at the wall connector), inspect the connector for sharp stress edges, off-center bolt seating, short-grain wood shear, or starved glue fillets—and film both side and front views from outside the safety barrier so you see the exact first motion."
       ]
     ],
     "figures": [
@@ -551,9 +612,9 @@
         "file": "assets/diagrams/boom-template-failures.svg",
         "after_panel": 1,
         "width_pt": 465,
-        "print_width_pt": 465,
-        "alt": "Side views mark a midpoint fracture on the sloping truss in Test 1 and a fracture in the tension member by the wall connector in Test 2.",
-        "caption": "Original side-view schematic based on the Science Olympiad TV test evidence at 8:30 and 8:55. Marks indicate the reported fracture regions. The sketches omit construction dimensions."
+        "print_width_pt": 430,
+        "alt": "Side views marking a midpoint fracture on the sloping truss in Test 1 and a tension-member fracture at the wall connector in Test 2.",
+        "caption": "Schematic of the fracture locations reported in Science Olympiad TV’s 2027 Division B clinic tests (8:30 and 8:55). Sketches highlight failure zones and omit construction dimensions."
       }
     ],
     "table": {
@@ -580,7 +641,7 @@
       ]
     },
     "question": "Your video shows one side moving outward before the other at the cradle. Which test could separate load misalignment from a weak compression member?",
-    "answer": "First check fore-aft and left-right cradle seating and whether the load line is centered. Repeat with matched stock and the same geometry while correcting that alignment alone. If the same member still bows at a similar load with a centered cradle, compare a supported-length or stock change separately. One post-failure photograph cannot time the initial motion.",
+    "answer": "First check fore-aft and left-right cradle seating and confirm the load chain sits centered between rails; retest a matched build with only that alignment corrected. If the same compression member still bows outward at a similar load once centered, test a shorter unbraced span or stiffer stock separately. Never rely on a single post-crash photo to judge which side moved first.",
     "sources": [
       "R01",
       "R08",

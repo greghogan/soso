@@ -9,7 +9,8 @@
 <rect x="215" y="34" width="217" height="38" fill="#f1d5a6" stroke="#1c333f"/>
 <path d="M432,38 Q461,26 496,53 Q462,81 432,68Z" fill="#f9ebce" stroke="#1c333f" stroke-width="1.6" stroke-linejoin="round" />
 <circle cx="496" cy="53" r="4" fill="#1c333f" stroke="#1c333f" stroke-width="1.6"/>
-<text x="481" y="33" text-anchor="end" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
+<text x="496" y="23" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Egg tip</text>
+<path d="M496,28 L496,46" fill="none" stroke="#1d6575" stroke-width="1.2" stroke-linejoin="round" />
 <path d="M496,53 H616 V213" fill="none" stroke="#8e9da3" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="7 4"/>
 <path d="M496,53 L616,213" fill="none" stroke="#1d6575" stroke-width="3" stroke-linejoin="round" />
 <text x="556" y="45" text-anchor="middle" fill="#1c333f" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">6 cm short</text>

@@ -9,6 +9,7 @@ import re
 class Panel(NamedTuple):
     title: str
     body: object
+    kind: str = ""
 
 
 class Chapter(NamedTuple):

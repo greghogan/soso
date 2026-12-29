@@ -1,32 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" role="img" aria-labelledby="title desc">
   <title id="title">Reference datums for a first Boomilever fit</title>
-  <desc id="desc">Side and plan views mark the bolt plane, wall bearing, loading-block seat, and chain centerline. The dimensions are starting targets for a practice mockup.</desc>
-  <rect x="1" y="1" width="798" height="390" rx="12" fill="#fcfdfa" stroke="#cddad3"/>
-  <g font-family="DejaVu Sans,sans-serif" fill="#16372f">
-    <text x="28" y="34" font-size="19" font-weight="bold">Side view</text>
-    <path d="M137 58v180" stroke="#344941" stroke-width="7"/>
-    <path d="M91 84h630" stroke="#7a887e" stroke-width="1.5" stroke-dasharray="6 6"/>
-    <path d="M133 84h36" stroke="#292f2a" stroke-width="8"/>
-    <path d="M170 83L655 74 M140 216L655 74" fill="none" stroke="#916546" stroke-width="7"/>
-    <path d="M644 72h26v-16h-26z" fill="#e5ddbf" stroke="#485a4d" stroke-width="1.5"/>
-    <path d="M657 72v137" stroke="#344941" stroke-width="2.5" stroke-dasharray="4 4"/>
-    <circle cx="142" cy="215" r="6" fill="#217062"/>
-    <text x="178" y="103" font-size="15">Bolt centerline plane</text>
-    <text x="123" y="208" text-anchor="end" font-size="15">Bearing center</text>
-    <text x="123" y="228" text-anchor="end" font-size="15">175 mm below</text>
-    <text x="774" y="52" text-anchor="end" font-size="15">Block bottom 8 mm above bolt plane</text>
-    <path d="M138 237h519m-519 -7v14m519 -14v14" stroke="#344941" stroke-width="1.4"/>
-    <text x="398" y="261" text-anchor="middle" font-size="16">425 mm from wall face to chain centerline</text>
-    <path d="M27 276h746" stroke="#d5ddd5"/>
-    <text x="28" y="304" font-size="19" font-weight="bold">Plan view at seat</text>
-    <rect x="371" y="306" width="60" height="60" fill="#e5ddbf" stroke="#485a4d" stroke-width="1.5"/>
-    <path d="M327 336h144" stroke="#75867d" stroke-width="1.5" stroke-dasharray="5 5"/>
-    <path d="M335 313h95m-95 46h95" stroke="#916546" stroke-width="5"/>
-    <circle cx="401" cy="336" r="5" fill="#217062"/>
-    <path d="M324 313v46m-5 -46h10m-10 46h10" stroke="#344941" stroke-width="1.4"/>
-    <text x="314" y="341" text-anchor="end" font-size="15">38 mm rail centers</text>
-    <text x="477" y="320" font-size="15">50 mm square loading block</text>
-    <text x="477" y="358" font-size="15">Chain between rails</text>
-    <text x="29" y="380" font-size="14">Practice targets for a full-size sketch</text>
+  <desc id="desc">Side and plan views mark the bolt plane, wall bearing at 175 mm below the bolt, loading-block seat 8 mm above the bolt plane, and 425 mm chain centerline reach.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#17313C"/></marker>
+    <marker id="arrow-s" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto"><path d="M6 0L0 3L6 6Z" fill="#17313C"/></marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="408" rx="10" fill="#fbfdfc" stroke="#c6d8dc" stroke-width="1.4"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#17313C">
+    <text x="28" y="32" font-size="18" font-weight="700">Side view · starting datums</text>
+    <!-- Wall -->
+    <path d="M148 56v190" stroke="#344941" stroke-width="8"/>
+    <!-- Bolt centerline plane -->
+    <path d="M98 94h640" stroke="#7a8c90" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <!-- Mounting bolt shaft (29-31 mm from wall) -->
+    <path d="M148 94h34" stroke="#263338" stroke-width="8"/>
+    <rect x="180" y="85" width="7" height="18" fill="#263338"/>
+    <!-- Upper tension chord seated over bolt shaft to seat; lower compression diagonal to wall pad -->
+    <path d="M164 90L656 80 M153 224L656 80" fill="none" stroke="#9e6d47" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Loading block sitting 8 mm above bolt plane -->
+    <rect x="636" y="56" width="40" height="22" rx="1.5" fill="#e5d7b4" stroke="#485a4d" stroke-width="1.5"/>
+    <!-- Chain centerline -->
+    <path d="M656 80v148" stroke="#17313C" stroke-width="2" stroke-dasharray="4 4"/>
+    <!-- Wall bearing center -->
+    <circle cx="153" cy="224" r="6" fill="#087D89"/>
+
+    <text x="196" y="114" font-size="14.5" fill="#466068">Bolt centerline plane (0 datum)</text>
+    <text x="134" y="218" text-anchor="end" font-size="14.5" font-weight="600">Bearing center</text>
+    <text x="134" y="237" text-anchor="end" font-size="14.5">175 mm below</text>
+    <text x="772" y="42" text-anchor="end" font-size="14.5" font-weight="600">Block bottom 8 mm above bolt plane</text>
+    <path d="M694 48L678 74" fill="none" stroke="#17313C" stroke-width="1.3" marker-end="url(#arrow)"/>
+
+    <!-- 425 mm dimension -->
+    <path d="M152 246h500" stroke="#17313C" stroke-width="1.5" marker-start="url(#arrow-s)" marker-end="url(#arrow)"/>
+    <text x="404" y="268" text-anchor="middle" font-size="15.5" font-weight="700">425 mm from wall face to chain centerline</text>
+
+    <!-- Divider -->
+    <path d="M26 286h748" stroke="#d5e2e4" stroke-width="1.4"/>
+
+    <!-- Plan view at seat -->
+    <text x="28" y="314" font-size="18" font-weight="700">Plan view at loading seat</text>
+    <!-- Two parallel rails drawn underneath the loading block -->
+    <path d="M326 326h130m-130 44h130" stroke="#9e6d47" stroke-width="6" stroke-linecap="round"/>
+    <!-- 50 mm square loading block resting on top of the rails -->
+    <rect x="371" y="318" width="60" height="60" rx="2" fill="#e5d7b4" fill-opacity="0.88" stroke="#485a4d" stroke-width="1.6"/>
+    <!-- Centerline and chain dot -->
+    <path d="M316 348h154" stroke="#75867d" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <circle cx="401" cy="348" r="5" fill="#087D89"/>
+    <!-- 38 mm rail centers dimension -->
+    <path d="M312 326v44" stroke="#17313C" stroke-width="1.4" marker-start="url(#arrow-s)" marker-end="url(#arrow)"/>
+    <text x="302" y="353" text-anchor="end" font-size="14.5" font-weight="600">38 mm rail centers</text>
+    <text x="302" y="372" text-anchor="end" font-size="13" fill="#466068">(34 mm inside gap)</text>
+    <text x="480" y="334" font-size="14.5" font-weight="600">50 mm square loading block</text>
+    <text x="480" y="355" font-size="14" fill="#466068">4 mm overhang outside each 4 mm rail</text>
+    <text x="480" y="375" font-size="14" fill="#087D89" font-weight="600">Chain hangs freely between rails</text>
   </g>
 </svg>

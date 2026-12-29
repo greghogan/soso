@@ -1,27 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" font-family="DejaVu Sans, sans-serif"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7Z" fill="#20363b"/></marker></defs>
-<rect x="0" y="0" width="800" height="290" fill="#f6f4ee" stroke="none" stroke-width="2" rx="10" />
-<line x1="57" y1="143" x2="490" y2="143" stroke="#a8babd" stroke-width="2" stroke-dasharray="7 6"/>
-<line x1="148.0" y1="92.6" x2="490.0" y2="92.6" stroke="#096875" stroke-width="10" />
-<line x1="148.0" y1="92.6" x2="445.4994413199101" y2="119.3386332355911" stroke="#465b62" stroke-width="2" stroke-dasharray="9 6"/>
-<line x1="148.0" y1="92.6" x2="534.50055868009" y2="119.3386332355911" stroke="#465b62" stroke-width="2" stroke-dasharray="9 6"/>
-<line x1="490" y1="143" x2="445.4994413199101" y2="119.3386332355911" stroke="#20363b" stroke-width="2" />
-<ellipse cx="445.4994413199101" cy="119.3386332355911" rx="5" ry="5" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
-<line x1="490" y1="143" x2="490.0" y2="92.6" stroke="#20363b" stroke-width="2" />
-<ellipse cx="490.0" cy="92.6" rx="5" ry="5" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
-<line x1="490" y1="143" x2="534.50055868009" y2="119.3386332355911" stroke="#20363b" stroke-width="2" />
-<ellipse cx="534.50055868009" cy="119.3386332355911" rx="5" ry="5" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
-<line x1="490" y1="143" x2="553.3786609760953" y2="23.802074964044877" stroke="#465b62" stroke-width="3" stroke-dasharray="8 6"/>
-<line x1="490" y1="143" x2="625.0" y2="143.0" stroke="#20363b" stroke-width="3" />
-<line x1="490" y1="143" x2="553.3786609760953" y2="262.1979250359551" stroke="#465b62" stroke-width="3" stroke-dasharray="8 6"/>
-<ellipse cx="148.0" cy="92.6" rx="7" ry="7" fill="#f6f4ee" stroke="#20363b" stroke-width="2"/>
-<ellipse cx="490" cy="143" rx="7" ry="7" fill="#20363b" stroke="#20363b" stroke-width="2"/>
-<text x="67" y="33" font-size="23" font-weight="700" text-anchor="start" fill="#20363b">Fixed barrel pivot</text>
-<line x1="167" y1="45" x2="148.0" y2="84.6" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="407" y="29" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Crank pins</text>
-<line x1="475" y1="39" x2="490.0" y2="86.6" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
-<text x="640" y="149" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Boom axis</text>
-<text x="566" y="54" font-size="19" font-weight="400" text-anchor="start" fill="#20363b">−62°</text>
-<text x="578" y="274" font-size="19" font-weight="400" text-anchor="start" fill="#20363b">+62°</text>
-<text x="122" y="246" font-size="22" font-weight="700" text-anchor="start" fill="#20363b">Main pivot at field midpoint</text>
-<line x1="432" y1="223" x2="485" y2="151" stroke="#20363b" stroke-width="2"  marker-end="url(#arrow)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" font-family="DejaVu Sans, sans-serif">
+<title>Sweep crank geometry, syringe barrel vs plunger, and plus or minus 62 degree boom swing</title>
+<desc>Plan view showing the fixed barrel pivot 190 mm from the main pivot, a 28 mm crank arm swinging the boom across minus 62 to plus 62 degrees with a 49 mm syringe stroke, oriented from start side toward finish side.</desc>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#17313C"/></marker>
+  <marker id="arrow-s" markerWidth="7" markerHeight="7" refX="1" refY="3.5" orient="auto"><path d="M7 0L0 3.5L7 7Z" fill="#17313C"/></marker>
+</defs>
+<rect x="2" y="2" width="816" height="306" fill="#f4f8f8" stroke="#c0d2d4" stroke-width="1.4" rx="10"/>
+
+<!-- Main centerline -->
+<line x1="56" y1="156" x2="650" y2="156" stroke="#9eb3b7" stroke-width="1.6" stroke-dasharray="6 5"/>
+
+<!-- Syringe barrel (thicker translucent teal) + plunger rod (slim steel) at midstroke -->
+<rect x="148" y="96" width="166" height="16" rx="3" fill="#b7dfe2" stroke="#087D89" stroke-width="2"/>
+<line x1="314" y1="104" x2="490" y2="104" stroke="#17313C" stroke-width="4.5"/>
+
+<!-- Extreme actuator lines at -62 and +62 deg -->
+<line x1="148" y1="104" x2="444" y2="132" stroke="#6d868e" stroke-width="1.8" stroke-dasharray="7 5"/>
+<line x1="148" y1="104" x2="536" y2="132" stroke="#6d868e" stroke-width="1.8" stroke-dasharray="7 5"/>
+
+<!-- Crank arm (28 mm radius) at three positions -->
+<line x1="490" y1="156" x2="444" y2="132" stroke="#17313C" stroke-width="2.2"/>
+<line x1="490" y1="156" x2="490" y2="104" stroke="#087D89" stroke-width="3"/>
+<line x1="490" y1="156" x2="536" y2="132" stroke="#17313C" stroke-width="2.2"/>
+<circle cx="444" cy="132" r="5" fill="#ffffff" stroke="#17313C" stroke-width="2"/>
+<circle cx="490" cy="104" r="5.5" fill="#ffffff" stroke="#087D89" stroke-width="2.4"/>
+<circle cx="536" cy="132" r="5" fill="#ffffff" stroke="#17313C" stroke-width="2"/>
+
+<!-- Boom stubs at -62, 0, and +62 deg -->
+<line x1="490" y1="156" x2="554" y2="36" stroke="#536b73" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="490" y1="156" x2="646" y2="156" stroke="#17313C" stroke-width="3.5"/>
+<line x1="490" y1="156" x2="554" y2="276" stroke="#536b73" stroke-width="3" stroke-dasharray="7 5"/>
+
+<!-- Angle arcs for -62 and +62 deg -->
+<path d="M524,92 A72,72 0 0 1 562,156" fill="none" stroke="#A96D16" stroke-width="2.2"/>
+<path d="M562,156 A72,72 0 0 1 524,220" fill="none" stroke="#A96D16" stroke-width="2.2"/>
+
+<!-- Pivots -->
+<circle cx="148" cy="104" r="7" fill="#ffffff" stroke="#17313C" stroke-width="2.4"/>
+<circle cx="490" cy="156" r="7.5" fill="#17313C"/>
+
+<!-- 190 mm anchor dimension -->
+<path d="M148,188H486" stroke="#466068" stroke-width="1.5" marker-start="url(#arrow-s)" marker-end="url(#arrow)"/>
+<text x="304" y="206" font-size="14" font-weight="600" text-anchor="middle" fill="#466068">~190 mm anchor span (49 mm stroke)</text>
+
+<!-- Labels -->
+<g fill="#17313C">
+  <text x="48" y="40" font-size="17" font-weight="700">Fixed barrel pivot</text>
+  <line x1="126" y1="48" x2="144" y2="94" stroke="#17313C" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <text x="232" y="84" font-size="14.5" font-weight="600" text-anchor="middle" fill="#087D89">Syringe barrel</text>
+  <text x="384" y="84" font-size="14.5" font-weight="600" text-anchor="middle">Plunger rod</text>
+
+  <text x="424" y="36" font-size="16" font-weight="700" text-anchor="middle">Crank pins (r = 28 mm)</text>
+  <line x1="454" y1="44" x2="486" y2="94" stroke="#17313C" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <text x="578" y="56" font-size="16" font-weight="700" fill="#A96D16">−62° (toward Start)</text>
+  <text x="658" y="162" font-size="17" font-weight="700">Boom axis (0°)</text>
+  <text x="572" y="274" font-size="16" font-weight="700" fill="#A96D16">+62° (toward Finish)</text>
+
+  <text x="108" y="268" font-size="17" font-weight="700">Main vertical pivot (origin)</text>
+  <line x1="364" y1="258" x2="482" y2="165" stroke="#17313C" stroke-width="1.6" marker-end="url(#arrow)"/>
+</g>
 </svg>

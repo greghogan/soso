@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-19",
+    "tool": "Google Nano Banana image generation",
+    "reference_images": [],
+    "asset": "events/hydraulics-b/2027/assets/illustrations/hydraulics-mechanism.png",
+    "purpose": "Hydraulics B/C actuator and linear sliding-carriage cutaway showing twin steel guide rods, 3D-printed PETG end blocks, brass-bushed carriage, low-contact pusher finger behind a 9 V cell, slotted lever, and water-filled syringe.",
+    "prompt_summary": "Photorealistic mechanical close-up on light drafting background showing a wooden boom rail, dark-slate 3D-printed PETG twin-rod end blocks, twin stainless guide rods, sliding carriage with brass bushings and vertical pusher finger aligned low against an unbranded 9V battery, slotted birch lever arm, and clear water-filled syringe with single vinyl tube. No text or logos.",
+    "limitations": "Conceptual mechanism close-up. Notice the small trapped air pocket visible near the top of the syringe barrel\u2014purge every air bubble completely before testing and clamp only the syringe rear flange rather than squeezing the cylindrical barrel.",
+    "review": "Visually inspected at full resolution. Unbranded 9V cell, clean low-height finger contact, twin rods and brass bushings clear in grayscale, zero text or wires."
+  }
+]

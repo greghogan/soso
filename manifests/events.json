@@ -1,5 +1,7 @@
 {
-  "published_years": [2027],
+  "published_years": [
+    2027
+  ],
   "events": [
     {
       "slug": "anatomy-and-physiology-b",
@@ -58,7 +60,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division B manual, B3, §2.c",
+        "rule_source": "2027 Division B manual, B3, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       },
       "photo_asset_globs": [
@@ -116,7 +118,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division C manual, C3, §2.c",
+        "rule_source": "2027 Division C manual, C3, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       }
     },
@@ -171,7 +173,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division B manual, B11, §2.c",
+        "rule_source": "2027 Division B manual, B11, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       },
       "photo_asset_globs": [
@@ -227,7 +229,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division C manual, C13, §2.c",
+        "rule_source": "2027 Division C manual, C13, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       }
     },
@@ -566,7 +568,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division B manual, B39, §2.d",
+        "rule_source": "2027 Division B manual, B39, \u00a72.d",
         "binder": {
           "type": "three-ring",
           "limit": 1,
@@ -602,7 +604,10 @@
         "source/source-registry.json",
         "source/interactives/runtime/score.html",
         "source/interactives/runtime/score.js",
-        "source/interactives/runtime/score.css"
+        "source/interactives/runtime/score.css",
+        "assets/illustrations/boomilever-cover.png",
+        "assets/illustrations/boomilever-joints.png",
+        "source/image-provenance.json"
       ],
       "site_assets": [],
       "documents": {
@@ -621,7 +626,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division B manual, B5–B6, §§1–2 and 4–5",
+        "rule_source": "2027 Division B manual, B5\u2013B6, \u00a7\u00a71\u20132 and 4\u20135",
         "notes": "Competition assesses the structure and load test; no written exam."
       }
     },
@@ -666,7 +671,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division C manual, C7–C8, §§1–2 and 4–5",
+        "rule_source": "2027 Division C manual, C7\u2013C8, \u00a7\u00a71\u20132 and 4\u20135",
         "notes": "Check-in and load test assess a device and construction knowledge."
       },
       "build_dependencies": [
@@ -714,7 +719,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division B manual, B25, §§1–3",
+        "rule_source": "2027 Division B manual, B25, \u00a7\u00a71\u20133",
         "notes": "On-site experiment and supervisor-supplied student report. No team reference in the allowed-materials list."
       }
     },
@@ -760,7 +765,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division C manual, C33, §§1–3",
+        "rule_source": "2027 Division C manual, C33, \u00a7\u00a71\u20133",
         "notes": "On-site experiment and a report form supplied by the supervisor. The permitted materials list provides no team reference."
       },
       "build_dependencies": [
@@ -842,7 +847,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division B manual, B41, §§2.d–h",
+        "rule_source": "2027 Division B manual, B41, \u00a7\u00a72.d\u2013h",
         "binder": {
           "type": "three-ring",
           "limit": 1,
@@ -917,7 +922,7 @@
         "status": "allowed",
         "medium": "paper",
         "sides_per_sheet": 2,
-        "rule_source": "2027 Division B manual, Circuit Lab B, §2.c",
+        "rule_source": "2027 Division B manual, Circuit Lab B, \u00a72.c",
         "allocation": "team",
         "sheet_limit": null,
         "paper_size": "any",
@@ -985,7 +990,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division B manual, B46–B48, §§1–2 and 4–5",
+        "rule_source": "2027 Division B manual, B46\u2013B48, \u00a7\u00a71\u20132 and 4\u20135",
         "notes": "Device testing event; no written exam."
       }
     },
@@ -1033,7 +1038,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division B manual, B37–B38, §§1–2 and 5–6",
+        "rule_source": "2027 Division B manual, B37\u2013B38, \u00a7\u00a71\u20132 and 5\u20136",
         "notes": "Flight competition. The required practice log records actual prior flights and supports the pressure decision."
       }
     },
@@ -1073,7 +1078,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division C manual, C46–C47, §§1–2 and 5–6",
+        "rule_source": "2027 Division C manual, C46\u2013C47, \u00a7\u00a71\u20132 and 5\u20136",
         "notes": "Flight competition. The required practice log records actual prior flights and supports the pressure decision."
       },
       "build_dependencies": [
@@ -1126,7 +1131,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division B manual, Write It Do It B61 §2"
+        "rule_source": "2027 Division B manual, Write It Do It B61 \u00a72"
       }
     },
     {
@@ -1176,7 +1181,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division B manual, B22–B24, §§1–2 and 5",
+        "rule_source": "2027 Division B manual, B22\u2013B24, \u00a7\u00a71\u20132 and 5",
         "notes": "Device event. Flight logs are permitted for the scoring bonus. No written exam."
       }
     },
@@ -1209,7 +1214,10 @@
         "source/interactives/runtime/rehearsal.css",
         "source/interactives/runtime/rehearsal.html",
         "source/interactives/runtime/rehearsal.js",
-        "source/interactives/runtime/scrambler.js"
+        "source/interactives/runtime/scrambler.js",
+        "assets/illustrations/scrambler-cover.png",
+        "assets/illustrations/scrambler-mechanism.png",
+        "source/image-provenance.json"
       ],
       "site_assets": [],
       "documents": {
@@ -1229,7 +1237,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division B manual, B49–B51, §§1–2 and 4.a",
+        "rule_source": "2027 Division B manual, B49\u2013B51, \u00a7\u00a71\u20132 and 4.a",
         "notes": "Device event. Teams may consult papers they impounded. No written exam."
       }
     },
@@ -1298,8 +1306,8 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division B manual B27, §2.c, and official October 28 FAQ",
-        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two."
+        "rule_source": "2027 Division B manual B27, \u00a72.c, and official October 28 FAQ",
+        "notes": "Pages 1\u20132 and 3\u20134 are separate duplex sheets. Each participant may bring one of the two."
       },
       "photo_asset_globs": [
         "assets/illustrations/explore-frozen.jxl"
@@ -1370,8 +1378,8 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division B manual B16, §2.c, and official October 19 and 28 FAQs",
-        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two sheets."
+        "rule_source": "2027 Division B manual B16, \u00a72.c, and official October 19 and 28 FAQs",
+        "notes": "Pages 1\u20132 and 3\u20134 are separate duplex sheets. Each participant may bring one of the two sheets."
       }
     },
     {
@@ -1421,7 +1429,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division B manual, B31–B34, §§1–2 and 4",
+        "rule_source": "2027 Division B manual, B31\u2013B34, \u00a7\u00a71\u20132 and 4",
         "notes": "Device competition. Teams may consult papers and calibration notes that were impounded. Two Class III calculators and nonlaser tools need not be impounded."
       }
     },
@@ -1462,7 +1470,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division C manual, C37–C40, §§1–2 and 4",
+        "rule_source": "2027 Division C manual, C37\u2013C40, \u00a7\u00a71\u20132 and 4",
         "notes": "Device competition. Teams may consult papers and calibration notes that were impounded. Two Class III calculators and nonlaser tools need not be impounded."
       },
       "build_dependencies": [
@@ -1536,7 +1544,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division B manual, Codebusters B, §2"
+        "rule_source": "2027 Division B manual, Codebusters B, \u00a72"
       },
       "model_heading": "Practice tests"
     },
@@ -1581,7 +1589,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division C manual, Codebusters C, §2"
+        "rule_source": "2027 Division C manual, Codebusters C, \u00a72"
       },
       "models": [
         {
@@ -1656,7 +1664,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division C manual, Protein Modeling C, §2.b"
+        "rule_source": "2027 Division C manual, Protein Modeling C, \u00a72.b"
       },
       "promote": {
         "build/exam-reference/exam-reference.pdf": "exam-reference.pdf"
@@ -1730,7 +1738,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division C manual, C16, §2.c",
+        "rule_source": "2027 Division C manual, C16, \u00a72.c",
         "notes": "Unrestricted collection of paper notes; binders, books, notebooks and folders permitted. Pages may be removed."
       }
     },
@@ -1786,7 +1794,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division C manual, C57, §2.c",
+        "rule_source": "2027 Division C manual, C57, \u00a72.c",
         "notes": "Unrestricted collection of paper notes; binders, books, notebooks and folders permitted. Pages may be removed."
       },
       "web_build": [
@@ -1797,7 +1805,7 @@
         {
           "path": "web/interactives/geometry.html",
           "title": "Apparatus geometry",
-          "description": "Change the lamp and collector dimensions and check the cup’s lift path."
+          "description": "Change the lamp and collector dimensions and check the cup\u2019s lift path."
         },
         {
           "path": "web/interactives/heat-flow.html",
@@ -1806,7 +1814,7 @@
         },
         {
           "path": "web/interactives/cycle.html",
-          "title": "Work on a pressure–volume loop",
+          "title": "Work on a pressure\u2013volume loop",
           "description": "Set the pressure and volume limits, predict the work, then reverse the sequence."
         }
       ]
@@ -1871,8 +1879,8 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division C manual C14, §2.c, and official October 28 FAQ",
-        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two."
+        "rule_source": "2027 Division C manual C14, \u00a72.c, and official October 28 FAQ",
+        "notes": "Pages 1\u20132 and 3\u20134 are separate duplex sheets. Each participant may bring one of the two."
       }
     },
     {
@@ -1919,7 +1927,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division B manual, B63, §2.d",
+        "rule_source": "2027 Division B manual, B63, \u00a72.d",
         "notes": "Only supervisor-supplied resources may be used."
       }
     },
@@ -1966,7 +1974,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division C manual, C66, §2.d",
+        "rule_source": "2027 Division C manual, C66, \u00a72.d",
         "notes": "Only supervisor-supplied resources may be used."
       },
       "build_dependencies": [
@@ -2049,7 +2057,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division B manual, Protein Builders B, B67, §2.b",
+        "rule_source": "2027 Division B manual, Protein Builders B, B67, \u00a72.b",
         "notes": "Each participant may bring one duplex Letter sheet, laminated or in a sheet protector sealed with tape if desired, without affixed labels."
       },
       "promote": {
@@ -2132,7 +2140,7 @@
       ],
       "reference_constraints": {
         "status": "not_allowed",
-        "rule_source": "2027 Division C manual, C32, §2.d",
+        "rule_source": "2027 Division C manual, C32, \u00a72.d",
         "notes": "Only supervisor-provided resource materials may be used."
       }
     },
@@ -2186,7 +2194,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division C manual, C62–C64, §§1–2 and 5",
+        "rule_source": "2027 Division C manual, C62\u2013C64, \u00a7\u00a71\u20132 and 5",
         "notes": "Device event. Teams may submit a Flight Log for the score bonus. No written exam."
       }
     },
@@ -2243,7 +2251,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division C manual, C41–C44, §§1–2 and 4.f–5",
+        "rule_source": "2027 Division C manual, C41\u2013C44, \u00a7\u00a71\u20132 and 4.f\u20135",
         "notes": "Device event with a submitted Action Sequence List. No written exam."
       }
     },
@@ -2297,7 +2305,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division C manual, C26–C27, §§1–2 and 4.a",
+        "rule_source": "2027 Division C manual, C26\u2013C27, \u00a7\u00a71\u20132 and 4.a",
         "notes": "Device event. Teams may consult papers they impounded. No written exam."
       }
     },
@@ -2371,8 +2379,8 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division C manual C35, §2.c, and official October 28 FAQ",
-        "notes": "Pages 1–2 and 3–4 are separate duplex sheets. Each participant may bring one of the two."
+        "rule_source": "2027 Division C manual C35, \u00a72.c, and official October 28 FAQ",
+        "notes": "Pages 1\u20132 and 3\u20134 are separate duplex sheets. Each participant may bring one of the two."
       }
     },
     {
@@ -2426,7 +2434,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division C manual, C20–C21, §2.c",
+        "rule_source": "2027 Division C manual, C20\u2013C21, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       }
     },
@@ -2484,7 +2492,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division B manual, B18–B19, §2.c",
+        "rule_source": "2027 Division B manual, B18\u2013B19, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       }
     },
@@ -2537,7 +2545,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division C manual, C22–C23, §2.c",
+        "rule_source": "2027 Division C manual, C22\u2013C23, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       }
     },
@@ -2601,7 +2609,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division B manual, B20, §2.c",
+        "rule_source": "2027 Division B manual, B20, \u00a72.c",
         "notes": "One binder of any size per team. Keep material in the binder during lab station rotations involving samples, specimens, or displays."
       },
       "web_build": [
@@ -2667,7 +2675,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division C manual, C24, §2.c",
+        "rule_source": "2027 Division C manual, C24, \u00a72.c",
         "notes": "One binder of any size per team. Keep material in the binder during lab station rotations involving samples, specimens, or displays."
       },
       "web_build": [
@@ -2740,7 +2748,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division C manual, C50, §2.d",
+        "rule_source": "2027 Division C manual, C50, \u00a72.d",
         "binder": {
           "type": "three-ring",
           "limit": 1,
@@ -2809,7 +2817,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division C manual, C52, §§2.d–h",
+        "rule_source": "2027 Division C manual, C52, \u00a7\u00a72.d\u2013h",
         "notes": "One three-ring binder of any size; commercial field guide and printed 2027 list may be carried separately. Do not remove pages during lab-station rotations except the separately permitted list. No team specimens.",
         "binder": {
           "type": "three-ring",
@@ -2896,7 +2904,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division B manual, B35, §§2.c–e",
+        "rule_source": "2027 Division B manual, B35, \u00a7\u00a72.c\u2013e",
         "notes": "One three-ring binder, any size, pages attached. Leave material in the binder during rotations. Include a U.S. map with state names.",
         "binder": {
           "type": "three-ring",
@@ -2977,7 +2985,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division C manual, C6, §2.a–c",
+        "rule_source": "2027 Division C manual, C6, \u00a72.a\u2013c",
         "binder": {
           "type": "three-ring",
           "limit": 2,
@@ -3043,7 +3051,7 @@
         "sheet_limit": 1,
         "sides_per_sheet": 2,
         "paper_size": "US Letter",
-        "rule_source": "2027 Division B manual, B29–B30, §2.c",
+        "rule_source": "2027 Division B manual, B29\u2013B30, \u00a72.c",
         "notes": "One sheet per team. Lamination or a sheet protector is permitted. No affixed labels or multiple sheets."
       }
     },
@@ -3078,7 +3086,9 @@
         "source/figures/hyd-reach.svg",
         "source/figures/hyd-stability.svg",
         "source/figures/hyd-study-cover.svg",
-        "source/figures/hyd-sweep.svg"
+        "source/figures/hyd-sweep.svg",
+        "assets/illustrations/hydraulics-mechanism.png",
+        "source/image-provenance.json"
       ],
       "site_assets": [],
       "promote": {
@@ -3105,7 +3115,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division B manual, B64, §2.d",
+        "rule_source": "2027 Division B manual, B64, \u00a72.d",
         "notes": "Featured Trial. Unrestricted paper reference collection; pages may be removed.",
         "pages_removable_at_lab_stations": true
       },
@@ -3169,7 +3179,7 @@
         "sheet_limit": null,
         "sides_per_sheet": 2,
         "paper_size": "any",
-        "rule_source": "2027 Division C manual, C67, §2.d",
+        "rule_source": "2027 Division C manual, C67, \u00a72.d",
         "notes": "Featured Trial. Unrestricted paper reference collection; pages may be removed.",
         "pages_removable_at_lab_stations": true
       },
@@ -3237,7 +3247,7 @@
       ],
       "reference_constraints": {
         "status": "not_applicable",
-        "rule_source": "2027 Division C manual, C70–C72, §§2–5",
+        "rule_source": "2027 Division C manual, C70\u2013C72, \u00a7\u00a72\u20135",
         "notes": "On-site build and demonstration. The supervisor supplies the Category 1 recording paper. No separate written exam."
       }
     }
