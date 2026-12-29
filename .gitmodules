@@ -1,0 +1,4 @@
+[submodule "workbench-collection-workbench"]
+	path = .workbench/collections/workbench
+	url = https://github.com/greghogan/workbench.git
+	update = none

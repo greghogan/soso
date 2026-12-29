@@ -1,0 +1,127 @@
+#!/usr/bin/env bash
+# Workbench project push gate
+set -euo pipefail
+
+# Match ordinary command tool selection, as in the pre-commit hook.
+git_exec_path=$(git --exec-path)
+if command -v cygpath >/dev/null 2>&1; then
+    git_exec_path=$(cygpath -u "$git_exec_path")
+fi
+if [[ "${PATH:-}" == "$git_exec_path":* ]]; then
+    export PATH="${PATH#"$git_exec_path":}"
+fi
+
+repository_root=$(git rev-parse --show-toplevel)
+snapshots=$(mktemp -d)
+trap 'rm -rf -- "$snapshots"' EXIT
+checked_updates=()
+mkdir -p -- "$snapshots/receiver-observations"
+export WORKBENCH_PUSH_OBSERVATIONS="${WORKBENCH_PUSH_OBSERVATIONS:-$snapshots/receiver-observations}"
+destination_policy="${BASH_SOURCE[0]%/*}/push-destination.mjs"
+if [[ -n "${WORKBENCH_PUSH_PROJECT_UPDATES:-}" ]]; then
+    exec <"$WORKBENCH_PUSH_PROJECT_UPDATES"
+    unset WORKBENCH_PUSH_PROJECT_UPDATES
+    export WORKBENCH_PUSH_PREFLIGHT=1 WORKBENCH_PUSH_ARCHIVE_CHECKED=1
+elif [[ "${WORKBENCH_PUSH_PREFLIGHT:-}" != 1 && -f "$destination_policy" && -n "${1:-}" && -n "${2:-}" ]]; then
+    cat >"$snapshots/updates"
+    node "$destination_policy" "$repository_root" "$1" "$2" "$snapshots/updates" "$snapshots/project-updates" "" "" "" "$snapshots/plan"
+    if [[ -s "$snapshots/project-updates" ]]; then
+        if [[ -f "$repository_root/bin/workbench.mjs" ]]; then
+            node "$repository_root/bin/workbench.mjs" push-publication-check "$repository_root" "$2" "$snapshots/plan" --plan
+        else
+            workbench push-publication-check "$repository_root" "$2" "$snapshots/plan" --plan
+        fi
+    fi
+    exec <"$snapshots/project-updates"
+    export WORKBENCH_PUSH_PLAN="$snapshots/plan"
+    export WORKBENCH_PUSH_PREFLIGHT=1 WORKBENCH_PUSH_ARCHIVE_CHECKED=1 WORKBENCH_PUSH_POLICY_CHECKED=1
+fi
+
+# Prepare-source and older project hooks receive the destination ref. Plain validation
+# can run once for identical history when the captured source uses this hook.
+checkout_hook=$(git hash-object --no-filters -- "${BASH_SOURCE[0]}")
+
+# Git supplies local and remote refs and object IDs. Deletions and non-commit tags have no project gate.
+while read -r local_ref local_object remote_ref remote_object extra; do
+    if [[ -z "$local_ref" || -z "$remote_ref" || -n "${extra:-}" ||
+        ! "$local_object" =~ ^([0-9a-f]{40}|[0-9a-f]{64})$ ||
+        ! "$remote_object" =~ ^([0-9a-f]{40}|[0-9a-f]{64})$ ]]; then
+        echo 'workbench: invalid pre-push ref update' >&2
+        exit 1
+    fi
+    [[ "$local_object" =~ ^0+$ ]] && continue
+    commit=$(git -C "$repository_root" rev-parse --verify "$local_object^{}")
+    object_type=$(git -C "$repository_root" cat-file -t "$commit")
+    if [[ "$object_type" != commit ]]; then
+        echo "workbench: $local_ref does not name a commit; no project checks apply."
+        continue
+    fi
+    # Check publication markers before dispatching a captured, possibly older hook protocol.
+    if [[ "${WORKBENCH_PUSH_PREFLIGHT:-}" != 1 ]]; then
+        marker_format='%(trailers:key=Workbench-Provisional,only)'
+        marker_command=(git -C "$repository_root" --no-replace-objects -c trailer.separators=: -c trailer.workbench-provisional.key=Workbench-Provisional log --no-show-signature "--format=$marker_format" "$commit")
+        if [[ ! "$remote_object" =~ ^0+$ ]]; then
+            marker_command+=(--not "$remote_object")
+        fi
+        markers=$("${marker_command[@]}")
+        if [[ -n "$markers" ]]; then
+            printf 'workbench: outgoing history contains provisional commits.\n  Complete human review and consolidate or rewrite them before pushing.\n' >&2
+            exit 1
+        fi
+    fi
+    tree=$(git -C "$repository_root" rev-parse "$commit^{tree}")
+    already_checked=false
+    update="$commit-$remote_object"
+    captured_hook=$(git -C "$repository_root" rev-parse --verify --quiet "$tree:.githooks/pre-push" || :)
+    if [[ -n "$captured_hook" && "$captured_hook" != "$checkout_hook" ]] ||
+        git -C "$repository_root" cat-file -e "$tree:.githooks/prepare-source" 2>/dev/null; then
+        update="$update-$(git hash-object --stdin <<<"$remote_ref")"
+    fi
+    for checked in "${checked_updates[@]+"${checked_updates[@]}"}"; do
+        [[ "$checked" == "$update" ]] && already_checked=true
+    done
+    "$already_checked" && continue
+    checked_updates+=("$update")
+    # Reuse the tree's index. Every gate gets its own writable checkout.
+    index="$snapshots/index-$tree"
+    if [[ ! -f "$index" ]]; then
+        GIT_INDEX_FILE="$index" git -C "$repository_root" read-tree --no-sparse-checkout "$tree"
+    fi
+    snapshot="$snapshots/$update"
+    mkdir -- "$snapshot"
+    GIT_INDEX_FILE="$index" git -c core.symlinks=true -C "$repository_root" checkout-index --all --prefix="$snapshot/"
+    if [[ -f "$snapshot/.githooks/pre-push" ]]; then
+        if [[ "$checkout_hook" != "$captured_hook" ]] &&
+            [[ "$checkout_hook" != "$(git hash-object --no-filters -- "$snapshot/.githooks/pre-push")" ]]; then
+            bash "$snapshot/.githooks/pre-push" "$@" <<<"$local_ref $local_object $remote_ref $remote_object"
+            continue
+        fi
+    fi
+    if [[ -f "$snapshot/bin/workbench.mjs" ]]; then
+        launcher=(node "$snapshot/bin/workbench.mjs")
+    elif command -v workbench >/dev/null 2>&1; then
+        launcher=(workbench)
+    else
+        printf '%s\n' 'workbench: pre-push requires Workbench on PATH.' \
+            '  Follow the project README or see:' \
+            "  https://github.com/greghogan/workbench/blob/main/docs/installations.md" >&2
+        exit 1
+    fi
+    if ! command -v node >/dev/null 2>&1; then
+        printf '%s\n' 'workbench: pre-push requires Node.js on PATH.' \
+            "  See https://github.com/greghogan/workbench/blob/main/docs/installations.md" >&2
+        exit 1
+    fi
+    if [[ -f "$snapshot/.githooks/prepare-source" ]]; then
+        WORKBENCH_PUSH_TIP="$commit" WORKBENCH_PUSH_REMOTE="$remote_object" \
+            WORKBENCH_PUSH_REMOTE_URL="${2:-}" WORKBENCH_PUSH_REMOTE_REF="$remote_ref" \
+            bash "$snapshot/.githooks/prepare-source" "$repository_root" "$snapshot"
+    fi
+    local_config_root=$(cd -- "$repository_root" && node -p 'process.cwd()')
+    printf 'Checking outgoing %s (%s).\n' "$local_ref" "$commit"
+    WORKBENCH_PUSH_LOCAL_REF="$local_ref" WORKBENCH_PUSH_REMOTE_REF="$remote_ref" WORKBENCH_PUSH_LOCAL_OBJECT="$local_object" \
+        WORKBENCH_PUSH_TIP="$commit" WORKBENCH_PUSH_REMOTE="$remote_object" \
+        WORKBENCH_PUSH_REMOTE_NAME="${1:-}" WORKBENCH_PUSH_REMOTE_URL="${2:-}" \
+        WORKBENCH_PROJECT_ROOT="$snapshot" WORKBENCH_EPHEMERAL_CHECKOUT=1 WORKBENCH_LOCAL_CONFIG_ROOT="$local_config_root" \
+        "${launcher[@]}" pre-push "$snapshot" </dev/null
+done

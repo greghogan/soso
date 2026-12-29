@@ -1,0 +1,42 @@
+schema_version = 1
+
+[tool]
+repository = "git+https://github.com/greghogan/workbench.git"
+revision = "1a99733562dd9993e12fea5f8d714bf6f819b145"
+
+[markdown]
+wrap_width = 120
+
+[checks]
+environment = "native"
+allow_empty = true
+
+[compatibility]
+required = false
+data = "ask"
+
+[review]
+changes = true
+tasks = true
+task_approvals = true
+signed_commits = true
+serialized_tasks = true
+
+[commit]
+style = "plain"
+subject_width = 50
+body_width = 72
+
+[citations]
+library_dir = "library/citations"
+[collections]
+
+[[collections.sources]]
+id = "workbench"
+revision = "1a99733562dd9993e12fea5f8d714bf6f819b145"
+visibility = "public"
+sha256 = "1a70cc36e3b31a2c6afc350a978c00f568ed9ca1fef1e1d0c5e82bbf429cbd6d"
+scopes = ["."]
+source = "https://github.com/greghogan/workbench.git"
+commit = "1a99733562dd9993e12fea5f8d714bf6f819b145"
+collection = "."

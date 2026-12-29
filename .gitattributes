@@ -1,0 +1,2 @@
+# Preserve citation supporting bytes and upstream digests.
+**/workbench/citations/**/CIT-*/** -text
